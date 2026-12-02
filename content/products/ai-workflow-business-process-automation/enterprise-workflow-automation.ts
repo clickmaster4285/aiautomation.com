@@ -65,7 +65,7 @@ export const enterpriseWorkflowAutomation: ProductPageContent = {
     heading: 'Enterprise Workflow Automation That Holds Up Across Departments',
     accentWords: 3,
     subheading:
-      'When a process passes through finance, operations, HR and IT, automating one team’s part is not enough. We design workflows that run the whole chain, with a named owner, written documentation, controlled changes and a rollout your teams can absorb.',
+      'When a process passes through finance, operations, HR and IT, automating one team’s part is not enough. We design enterprise workflows that run the whole chain, with a named owner, written documentation, controlled changes and a rollout your teams can absorb.',
     primaryCta: { text: 'Book a Free Enterprise Automation Audit', href: '/free-automation-audit' },
     secondaryCta: { text: 'See How It Works', href: '#how-it-works' },
     image: '/images/aiworkflow.webp',
@@ -79,7 +79,7 @@ export const enterpriseWorkflowAutomation: ProductPageContent = {
     eyebrow: 'Automation at Organization Scale',
     heading: 'What Is Enterprise Workflow Automation?',
     paragraphs: [
-      'Enterprise workflow automation is the design and running of automated workflows that span several departments, systems and approval levels. The technology is similar to smaller projects. The difference is the number of people affected, and the need to keep the workflows controlled as they grow.',
+      'Enterprise workflow automation is the design and running of automated workflows that span several departments, systems and approval levels. The technology behind enterprise workflows is similar to smaller projects. The difference is the number of people affected, and the need to keep the workflows controlled as they grow.',
       'In larger organizations, one process often touches five systems and four teams. Each team has built its own workaround: a spreadsheet here, an email chain there, a small script nobody else understands. The result works, mostly. But nobody can see the full process, and a change in one team quietly breaks another.',
       'This page covers the organization-wide side of our [AI workflow and business process automation](/products/ai-workflow-business-process-automation) work: how we standardize, govern and roll out workflows that many teams depend on.',
     ],
@@ -125,7 +125,7 @@ export const enterpriseWorkflowAutomation: ProductPageContent = {
 
   benefits: {
     eyebrow: 'Benefits',
-    heading: 'What Changes When Workflows Are Governed',
+    heading: 'What Changes When Enterprise Workflows Are Governed',
     intro:
       'The benefit is not only speed. It is a process that more people can trust, understand and change safely.',
     items: [
@@ -165,7 +165,7 @@ export const enterpriseWorkflowAutomation: ProductPageContent = {
     eyebrow: 'Governance',
     heading: 'Ownership, Documentation and Change Control',
     paragraphs: [
-      'Automation without governance tends to sprawl. Different teams build overlapping workflows, nobody retires the old ones, and a broken step is only noticed when a customer or auditor asks. We treat governance as part of the build, not paperwork added later.',
+      'Enterprise workflows without governance tend to sprawl. Different teams build overlapping workflows, nobody retires the old ones, and a broken step is only noticed when a customer or auditor asks. We treat governance as part of the build, not paperwork added later.',
       'In practice that means four habits. Every workflow has an owner. Every workflow is documented in plain language. Changes follow an agreed request, test and approval path. And actions are logged, so there is a record of what ran and who approved what, to the extent your platforms support it.',
     ],
     points: [
@@ -198,7 +198,7 @@ export const enterpriseWorkflowAutomation: ProductPageContent = {
       accentWords: 4,
       paragraphs: [
         'Large launches carry large risks. We start with one process, often in one department or region, and run it alongside close review before widening it. Each stage has a clear check before the next one begins.',
-        'Scale is a design question, not a promise. We look at expected volumes, the limits of connected systems, which platform suits the load and how the workflow behaves when an upstream system is slow or down. Where growth is expected, we design so new teams can be added without rebuilding the core.',
+        'Scale is a design question, not a promise. We look at expected volumes, the limits of connected systems, which platform suits the load and how the workflow behaves when an upstream system is slow or down. Where growth is expected, we design enterprise workflows so new teams can be added without rebuilding the core.',
       ],
       points: [
         { title: 'Pilot First', description: 'One process and one group of users before a wider launch.' },
@@ -241,7 +241,7 @@ export const enterpriseWorkflowAutomation: ProductPageContent = {
     eyebrow: 'Why Clickmasters',
     heading: 'Why Organizations Work With Clickmasters on Enterprise Automation',
     intro:
-      'Clickmasters is an AI automation agency. We design and build workflows inside the systems your organization already runs, and hand them over in a state your teams can manage.',
+      'Clickmasters is an AI automation agency. We design and build enterprise workflows inside the systems your organization already runs, and hand them over in a state your teams can manage.',
     items: [
       { title: 'Process Mapping First', description: 'We map the whole chain across teams before automating any part of it.' },
       { title: 'Governance in the Build', description: 'Owners, documentation and change paths are part of the deliverable.' },
@@ -284,6 +284,11 @@ export const enterpriseWorkflowAutomation: ProductPageContent = {
       question: 'What is enterprise workflow automation?',
       answer:
         'Enterprise workflow automation means automating processes that span several departments, systems and approval levels, and governing those workflows with owners, documentation and change control so they stay reliable as they grow.',
+    },
+    {
+      question: 'What makes enterprise workflows hard to automate?',
+      answer:
+        'Enterprise workflows cross several teams, systems and approval levels, so the hard part is rarely the automation itself. It is agreeing one version of the process, naming owners, controlling access and changing the workflow safely once many people depend on it.',
     },
     {
       question: 'How is it different from regular workflow automation?',

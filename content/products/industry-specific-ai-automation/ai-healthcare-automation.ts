@@ -29,9 +29,9 @@ export const AI_HEALTHCARE_AUTOMATION_PATH = '/products/industry-specific-ai-aut
 export const aiHealthcareAutomationSeo: HubSeo = {
   name: 'AI Healthcare Automation',
   path: AI_HEALTHCARE_AUTOMATION_PATH,
-  title: 'Medical Practice Automation with AI | Clickmasters',
+  title: 'Medical and Healthcare Practice Automation with AI | Clickmasters',
   description:
-    'Medical practice automation for scheduling, intake, reminders and referrals, built in your systems with staff approval at each step. Book a free audit.',
+    'Medical practice automation and clinic AI automation for scheduling, intake, reminders and referrals, built in your systems with staff approval at each step.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'Industry-Specific AI Automation', path: '/products/industry-specific-ai-automation' },
@@ -44,6 +44,11 @@ export const aiHealthcareAutomationKeywords = [
   'AI healthcare automation',
   'healthcare administrative automation',
   'clinic workflow automation',
+  'healthcare practice automation',
+  'clinic AI automation',
+  'GP practice workflow automation',
+  'practice management automation',
+  'AI workflow automation tools for medical office',
   'patient intake automation',
   'appointment reminder automation',
   'healthcare front desk automation',
@@ -79,15 +84,15 @@ export const aiHealthcareAutomation: ProductPageContent = {
     heading: 'Medical Practice Automation with AI for Clinics and Care Teams',
     accentWords: 4,
     subheading:
-      'Medical practice automation takes the administrative work that fills a front desk’s day (booking, intake forms, reminders, referral paperwork, after-hours calls) and runs it through workflows built inside the systems your practice already uses. Your clinicians keep every clinical decision, and a staff member approves anything that needs judgment.',
-    primaryCta: { text: 'Book a Free Healthcare Automation Audit', href: '/free-automation-audit' },
+      'Medical practice automation takes the administrative work that fills a front desk’s day (booking, intake forms, reminders, referral paperwork, after-hours calls) and runs it through workflows built inside the systems your practice already uses. It is clinic AI automation for the front office, not for clinical care: your clinicians keep every clinical decision, and a staff member approves anything that needs judgment.',
+    primaryCta: { text: 'Book a Free Healthcare Practice Automation Audit', href: '/free-automation-audit' },
     secondaryCta: { text: 'See How It Works', href: '#how-it-works' },
     image: '/images/datas.png',
     imageAlt:
       'Illustration of a hand pressing a glowing automation button surrounded by workflow icons, representing administrative automation for a medical practice',
     imageWidth: 2370,
     imageHeight: 1264,
-    marquee: ['Scheduling', 'Patient intake', 'Appointment reminders', 'Referral processing', 'After-hours calls', 'Billing paperwork'],
+    marquee: ['Scheduling', 'Patient intake', 'Appointment reminders', 'Referral processing', 'After-hours calls', 'Billing paperwork', 'GP practice workflow automation'],
   },
 
   intro: {
@@ -96,7 +101,7 @@ export const aiHealthcareAutomation: ProductPageContent = {
     paragraphs: [
       'Medical practice automation is the use of rules-based workflows and AI to handle a clinic’s administrative tasks, such as scheduling, patient intake, reminders, referral processing and billing paperwork, inside the practice’s existing systems. Staff review exceptions and approve anything that needs judgment, while clinical decisions remain entirely with clinicians.',
       'Clickmasters designs and builds this kind of AI healthcare automation for clinics, specialist practices and multi-location groups. This page is part of our [AI solutions for specific industries](/products/industry-specific-ai-automation). For the broad view of AI in healthcare, see [our healthcare sector overview](/industries/ai-automation-for-healthcare). Here we cover what we build, how a workflow runs and where people stay in control.',
-      'Most practices don’t face one big problem. They face many small, repetitive tasks that pile up between patients. None of this is clinical work, but patients feel all of it. Clinic workflow automation targets this layer.',
+      'Most practices don’t face one big problem. They face many small, repetitive tasks that pile up between patients. None of this is clinical work, but patients feel all of it. Healthcare practice automation and clinic workflow automation target this layer.',
     ],
     problems: [
       'The phone rings while someone is checking a patient in. Calls roll to voicemail, and callbacks become another task on the list.',
@@ -112,7 +117,7 @@ export const aiHealthcareAutomation: ProductPageContent = {
     eyebrow: 'Approvals',
     heading: 'Who Approves What',
     paragraphs: [
-      'Every workflow is split into what runs automatically, what is prepared for staff and what staff decide. The real split is mapped with your team and approved before anything is built.',
+      'In practice management automation, every workflow is split into what runs automatically, what is prepared for staff and what staff decide. The real split is mapped with your team and approved before anything is built.',
     ],
     points: [
       { title: 'New-Patient Booking', description: 'Automated: capturing details, offering slots or preparing the booking request. The front desk confirms where your rules require it.' },
@@ -126,8 +131,8 @@ export const aiHealthcareAutomation: ProductPageContent = {
 
   features: {
     eyebrow: 'What We Automate',
-    heading: 'What We Automate for Clinics and Practices',
-    intro: 'Most projects start with one or two of these building blocks and add more later.',
+    heading: 'Clinic AI Automation: What We Automate for Practices',
+    intro: 'These are the building blocks practices most often want from AI workflow automation tools for a medical office. Most projects start with one or two and add more later.',
     items: [
       { title: 'Scheduling and Reminders', description: 'Booking, confirmations, reminders and reschedule requests, often the clearest place to start.' },
       { title: 'Patient Intake', description: 'Forms sent ahead of the visit, checked for missing fields and filed in the right place.' },
@@ -144,7 +149,7 @@ export const aiHealthcareAutomation: ProductPageContent = {
     eyebrow: 'How It Works',
     heading: 'A New-Patient Request From First Contact to First Visit',
     intro:
-      'Here is one example workflow. The real steps are mapped with your team and approved before anything is built.',
+      'Here is one example of practice management automation in action. The real steps are mapped with your team and approved before anything is built.',
     steps: [
       { title: 'A Request Arrives', description: 'A patient fills in a web form, calls after hours, or a referral document lands in a shared inbox.' },
       { title: 'Details Are Captured and Structured', description: 'Name, contact details, reason for visit and referral source are pulled into a standard record and checked for required fields.' },
@@ -158,8 +163,8 @@ export const aiHealthcareAutomation: ProductPageContent = {
 
   benefits: {
     eyebrow: 'Benefits',
-    heading: 'What Changes for Your Team',
-    intro: 'The automation takes on the repetitive administration, so your team’s time goes to the patients in front of them.',
+    heading: 'What Healthcare Practice Automation Changes for Your Team',
+    intro: 'Practice management automation takes on the repetitive administration, so your team’s time goes to the patients in front of them.',
     items: [
       { title: 'More Time With Patients', description: 'Front-desk staff spend more time with the patients in front of them.' },
       { title: 'More Complete Intake', description: 'Intake arrives more complete, with fewer gaps to chase.' },
@@ -174,7 +179,7 @@ export const aiHealthcareAutomation: ProductPageContent = {
     heading: 'What the Automation Handles and What Your Staff Decide',
     paragraphs: [
       'The automation handles administration and preparation: booking, reminders, forms and paperwork. Clinical questions and anything that needs medical judgment are flagged to your staff and clinicians with the relevant context.',
-      'Your team sets which visit types need a person to approve, which reply templates are used and where exceptions go. A staff member approves wherever a decision needs judgment.',
+      'In clinic AI automation, your team sets which visit types need a person to approve, which reply templates are used and where exceptions go. A staff member approves wherever a decision needs judgment.',
     ],
     aiDoes: [
       'Captures and structures new-patient requests',
@@ -215,13 +220,44 @@ export const aiHealthcareAutomation: ProductPageContent = {
       heading: 'Example Projects, Scoped Per Practice',
       accentWords: 3,
       paragraphs: [
-        'These are examples we scope per project, not packaged features. Each one starts with a free audit that reviews your current processes and tools and tells you which tasks are worth automating first, and which aren’t.',
+        'These healthcare practice automation examples are scoped per project, not packaged features. Each one starts with a free audit that reviews your current processes and tools and tells you which tasks are worth automating first, and which aren’t.',
       ],
       points: [
         { title: 'A Family Practice', description: 'Automating new-patient intake and reminders, with the front desk confirming bookings for longer visit types.' },
         { title: 'A Specialist Clinic', description: 'Processing referrals from several sources into one queue, with a coordinator approving each match.' },
         { title: 'A Physical Therapy or Rehab Clinic', description: 'Sending recurring visit reminders and rebooking prompts based on the plan the clinician sets.' },
         { title: 'A Multi-Location Group', description: 'Routing after-hours calls to the right location’s queue and producing a morning summary for each front desk.' },
+        { title: 'A GP Practice', description: 'GP practice workflow automation for incoming hospital letters: each letter read, matched to a patient and queued for the document team to review.' },
+      ],
+    },
+    {
+      eyebrow: 'Primary Care',
+      heading: 'GP Practice Workflow Automation for Primary Care Admin',
+      accentWords: 4,
+      paragraphs: [
+        'GP practice workflow automation applies the same approach to UK primary care, where reception and admin teams handle a constant flow of appointment requests, online consultation forms, hospital letters and repeat prescription requests. Most of this is administrative routing, and that is the part we automate.',
+        'A typical GP practice workflow automation project captures each incoming request, sorts it by type, matches it to the right patient where your clinical system offers an API or integration, and places it in the right team’s queue. GP practice workflow automation stops at administration: clinicians decide anything clinical, including prescriptions and how urgent a request is. We design with privacy in mind; formal compliance such as UK GDPR is a shared responsibility that depends on your specific setup, agreements and processes, and is confirmed for your project.',
+      ],
+      points: [
+        { title: 'Appointment Requests', description: 'Requests from forms, messages and after-hours calls are captured and passed to reception with the details already structured.' },
+        { title: 'Repeat Prescription Requests', description: 'Requests are captured and routed to the right team’s queue. Clinicians review and authorise every prescription.' },
+        { title: 'Incoming Letters', description: 'Hospital and specialist letters are read, matched to a patient and queued for your document team or a clinician to review.' },
+        { title: 'Online Messages', description: 'Patient messages are sorted by type, with anything clinical flagged to staff straight away.' },
+      ],
+    },
+    {
+      eyebrow: 'Choosing Tools',
+      heading: 'AI Workflow Automation Tools for a Medical Office',
+      accentWords: 4,
+      paragraphs: [
+        'Practices comparing AI workflow automation tools for a medical office usually find two kinds: all-in-one apps that replace part of the front desk, and automation platforms that connect the systems the practice already uses. We build with the second kind, so practice management automation happens inside your existing scheduling, EHR and messaging tools rather than in yet another system staff have to learn.',
+        'Whichever AI workflow automation tools for a medical office you consider, test them on your real workload: a week of intake forms, referral letters and patient messages. Clinic AI automation is only useful if it handles the messy cases, flags what it cannot handle and keeps patient data where you need it.',
+      ],
+      points: [
+        { title: 'Automation Platform', description: 'Zapier, Make or n8n runs the workflow, and n8n can be self-hosted to keep data in your environment.' },
+        { title: 'AI Model', description: 'Reads forms, letters and messages and drafts routine replies, chosen with your data requirements in mind.' },
+        { title: 'Practice Systems', description: 'Practice management automation connects your EHR, scheduling and portal where they offer an API or integration, confirmed during discovery.' },
+        { title: 'Questions to Ask', description: 'Where does patient data go, who approves each step, what happens on an exception, and who owns the workflows?' },
       ],
     },
     {
@@ -246,9 +282,10 @@ export const aiHealthcareAutomation: ProductPageContent = {
     heading: 'Who Medical Practice Automation Is For',
     items: [
       { title: 'Practice Owners', description: 'Owners who want routine administration handled inside the systems they already run.' },
-      { title: 'Office and Practice Managers', description: 'Managers whose front desk spends its day on repeat tasks.' },
+      { title: 'Office and Practice Managers', description: 'Managers comparing AI workflow automation tools for a medical office because the front desk spends its day on repeat tasks.' },
       { title: 'Family Practices', description: 'Practices that want intake and reminders to run without constant chasing.' },
-      { title: 'Specialist Clinics', description: 'Clinics receiving referrals from several sources in several formats.' },
+      { title: 'Specialist Clinics', description: 'Clinics receiving referrals from several sources in several formats, where clinic AI automation can sort and route them.' },
+      { title: 'GP Practices', description: 'UK primary care teams looking for GP practice workflow automation for reception and admin tasks.' },
       { title: 'Physical Therapy and Rehab Clinics', description: 'Clinics with recurring visits that need reminders and rebooking prompts.' },
       { title: 'Multi-Location Groups', description: 'Groups that need calls and requests routed to the right location’s team.' },
     ],
@@ -258,8 +295,8 @@ export const aiHealthcareAutomation: ProductPageContent = {
     eyebrow: 'Integrations',
     heading: 'Technologies and Integrations',
     paragraphs: [
-      'We build inside your tools and accounts. Your EHR, practice management system or patient portal is connected where the system offers an API or integration, confirmed during discovery. If there is no usable connection, we design a workflow that prepares the work for staff to enter.',
-      'Around those systems, a project may use Zapier, Make or n8n (with n8n available self-hosted), Twilio for SMS and voice, and AI models chosen with your data requirements in mind, hosted on AWS, Azure or GCP where needed. Our integration page explains the technical side of [connecting AI to EHR and practice systems](/products/general-ai-automation/ai-integration-services).',
+      'We build inside your tools and accounts, because practice management automation depends on good connections. Your EHR, practice management system or patient portal is connected where the system offers an API or integration, confirmed during discovery. If there is no usable connection, we design a workflow that prepares the work for staff to enter.',
+      'Around those systems, the AI workflow automation tools for a medical office we use may include Zapier, Make or n8n (with n8n available self-hosted), Twilio for SMS and voice, and AI models chosen with your data requirements in mind, hosted on AWS, Azure or GCP where needed. Our integration page explains the technical side of [connecting AI to EHR and practice systems](/products/general-ai-automation/ai-integration-services).',
     ],
     groups: [
       { label: 'Practice Systems (Where an API Exists)', items: ['EHR', 'Practice management system', 'Patient portal'] },
@@ -273,7 +310,7 @@ export const aiHealthcareAutomation: ProductPageContent = {
 
   whyUs: {
     eyebrow: 'Why Clickmasters',
-    heading: 'Why Practices Work With Clickmasters',
+    heading: 'Why Practices Choose Clickmasters for Clinic AI Automation',
     intro: 'We build administrative automation around your practice’s systems and rules, with people kept in charge of every decision that matters.',
     items: [
       { title: 'You Own What We Build', description: 'The automations, accounts and documentation belong to your practice, and you pay platform and AI usage costs directly.' },
@@ -285,7 +322,7 @@ export const aiHealthcareAutomation: ProductPageContent = {
 
   gettingStarted: {
     eyebrow: 'Getting Started',
-    heading: 'How a Healthcare Automation Project Runs',
+    heading: 'How a Healthcare Practice Automation Project Runs',
     intro: 'Every project follows our six published steps. You approve the plan before anything is built.',
     steps: [
       { title: 'Discovery', description: 'We walk through your front desk, intake, scheduling and billing workflows with the people who do the work, and confirm which systems offer an API.' },
@@ -300,20 +337,40 @@ export const aiHealthcareAutomation: ProductPageContent = {
 
   cta: {
     bandHeading: 'Not sure where to start?',
-    heading: 'Start With a Free Healthcare Automation Audit',
+    heading: 'Start With a Free Healthcare Practice Automation Audit',
     description:
-      'If your front desk spends its day on repeat tasks, the audit is a practical first step. We review your current processes and tools and tell you which tasks are worth automating first, and which aren’t, with no obligation to proceed.',
+      'If your front desk spends its day on repeat tasks, or you are comparing AI workflow automation tools for a medical office, the audit is a practical first step. We review your current processes and tools and tell you which tasks are worth automating first, and which aren’t, with no obligation to proceed.',
     primary: { text: 'Book a Free Automation Audit', href: '/free-automation-audit' },
     secondary: { text: 'Contact the Team', href: '/contact' },
   },
 
-  faqHeading: 'Medical Practice Automation: Common Questions',
+  faqHeading: 'Medical and Healthcare Practice Automation: Common Questions',
   faqSideText: 'Not sure which front-desk task to automate first? Book a free audit and we will work it out with you.',
   faqs: [
     {
       question: 'How do I automate a medical practice front desk?',
       answer:
-        'Start with one repetitive, rules-based task, such as appointment reminders or intake form follow-up, and automate it inside the systems you already use. Map who approves what before building, then add after-hours call handling or message triage once the first workflow runs well. A free audit helps you choose the first task.',
+        'Healthcare practice automation usually starts with one repetitive, rules-based task, such as appointment reminders or intake form follow-up, and automate it inside the systems you already use. Map who approves what before building, then add after-hours call handling or message triage once the first workflow runs well. A free audit helps you choose the first task.',
+    },
+    {
+      question: 'What is clinic AI automation?',
+      answer:
+        'Clinic AI automation uses AI and workflow tools to handle a clinic’s administrative work, such as booking, intake, reminders, referral paperwork and patient messages. Clinic AI automation prepares and routes the work; staff approve where judgment is needed and clinicians keep every clinical decision.',
+    },
+    {
+      question: 'Can you automate GP practice workflows?',
+      answer:
+        'Yes, on the administrative side. GP practice workflow automation can capture appointment requests, route repeat prescription requests to the right queue and match incoming letters to patients for review. Clinicians decide anything clinical, and connections to your clinical system depend on it offering an API or integration.',
+    },
+    {
+      question: 'What are good AI workflow automation tools for a medical office?',
+      answer:
+        'The most useful AI workflow automation tools for a medical office connect the systems you already run instead of replacing them: an automation platform such as Zapier, Make or self-hosted n8n, an AI model for reading forms and messages, and SMS or voice tools such as Twilio. The right mix depends on your systems and data requirements.',
+    },
+    {
+      question: 'Is practice management automation the same as a practice management system?',
+      answer:
+        'No. A practice management system stores schedules, patients and billing. Practice management automation is the workflow layer around it that books, reminds, chases forms and routes paperwork, connected where the system offers an API or integration.',
     },
     {
       question: 'Can AI handle patient appointment booking?',

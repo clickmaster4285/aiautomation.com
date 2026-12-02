@@ -4,8 +4,8 @@ import { ServiceContent } from '../type';
 export const customAiDevelopment: ServiceContent = {
   slug: 'custom-ai-development',
 title: 'Custom AI Development for Your Systems | Clickmasters',
-metaDescription: 'Custom AI development services: AI systems designed around your data, tools and the exceptions your team still handles. Start with one workflow.',
-keywords: 'ai development services, custom ai development, ai development companies',
+metaDescription: 'Custom AI development and custom AI automation development: AI systems designed around your data, tools and the exceptions your team still handles.',
+keywords: 'ai development services, custom ai development, custom ai automation development, ai development companies',
 
 sections: [
   // ========== HERO ==========
@@ -13,7 +13,7 @@ sections: [
     type: 'hero',
     heading: 'Custom AI Development Services for Business Automation',
     subheading:
-      'Our custom AI development services help businesses build intelligent applications, AI agents, and automated systems based on their specific requirements. Clickmasters develops scalable AI solutions that integrate with existing software, improve business workflows, and support digital transformation.',
+      'Our custom AI development services help businesses build intelligent applications, AI agents, and automated systems based on their specific requirements. From custom AI automation development to full AI applications, Clickmasters builds scalable solutions that integrate with existing software and improve business workflows.',
     content: [
       'Our custom AI development services help businesses build intelligent applications, AI agents, and automated systems based on their specific requirements. Clickmasters develops scalable AI solutions that integrate with existing software, improve business workflows, and support digital transformation.',
     ],
@@ -68,7 +68,7 @@ sections: [
         },
         {
           title: 'AI-Powered Process Systems',
-          description: 'Where automation platforms hit their limits — complex logic, custom interfaces, unusual integrations — we build the custom layer that extends them.',
+          description: 'Where automation platforms hit their limits — complex logic, custom interfaces, unusual integrations — our custom AI automation development builds the layer that extends them.',
           icon: 'Layers',
         },
         {
@@ -76,6 +76,18 @@ sections: [
           description: 'Your data flowing to and from AI models with the validation, error handling, and monitoring production systems require.',
           icon: 'GitBranch',
         },
+      ],
+    },
+
+    // ========== TEXT: Custom AI Automation Development ==========
+    {
+      type: 'text',
+      heading: 'Custom AI Automation Development: When Platforms Are Not Enough',
+      content: [
+        'Many automations run well on n8n, Make or Zapier. Custom AI automation development is for the cases those platforms handle badly: logic too complex for a visual builder, volumes that make per-step billing expensive, systems with no ready-made connector, or AI steps that need careful guardrails and testing.',
+        'In custom AI automation development, we write the parts that need code, such as data pipelines, model calls, validation and approval steps, and connect them to the tools your team already uses. Where a platform still fits part of the process, we keep it and build only what is missing.',
+        '• Complex rules — decision logic that would be fragile as dozens of visual branches\n• High volume — processes that run thousands of times a day\n• Unusual systems — internal tools and legacy software reached through APIs or databases\n• Guarded AI steps — model outputs validated, logged and sent to a person when confidence is low',
+        'Every custom AI automation development project ends with documented code and accounts that you own, so the automation does not depend on us to keep running.'
       ],
     },
 
@@ -93,7 +105,7 @@ sections: [
     {
       type: 'steps',
       heading: 'How We Work on Custom AI',
-      subheading: 'Every step produces either a working system or evidence — never just documents.',
+      subheading: 'How custom AI automation development works with us: every step produces either a working system or evidence — never just documents.',
       items: [
         {
           title: 'Free Audit and Scoping',
@@ -196,6 +208,16 @@ sections: [
       title: 'Do you offer custom AI application development?',
       description:
         'Yes. Our AI application development services include custom applications, AI assistants, business tools, and software integrations.',
+    },
+    {
+      title: 'What is custom AI automation development?',
+      description:
+        'Custom AI automation development is building automation in code, with AI steps where they help, for processes that off-the-shelf automation platforms cannot handle well. It covers data pipelines, model calls, validation, approvals and integrations with your systems.',
+    },
+    {
+      title: 'Is custom AI automation development better than using n8n, Make or Zapier?',
+      description:
+        'Not always. If a platform handles the process reliably at your volume, it is usually faster and cheaper. Custom AI automation development makes sense when logic, volume, integrations or guardrails go beyond what the platform does well. Many systems combine both.',
     },
     {
       title: 'How much does custom AI development cost?',
