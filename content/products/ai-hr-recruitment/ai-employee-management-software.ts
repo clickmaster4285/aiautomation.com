@@ -26,9 +26,9 @@ export const AI_EMPLOYEE_MANAGEMENT_SOFTWARE_PATH = '/products/ai-hr-recruitment
 export const aiEmployeeManagementSoftwareSeo: HubSeo = {
   name: 'AI Employee Management Software',
   path: AI_EMPLOYEE_MANAGEMENT_SOFTWARE_PATH,
-  title: 'AI Employee Management Software for HR Teams | Clickmasters',
+  title: 'AI HR Software for Employee Management | Clickmasters',
   description:
-    'AI employee management software built around your HR system: accurate employee records, joiner, mover and leaver workflows, and every team kept in step.',
+    'AI HR software for employee management, built around your HR system: accurate records, joiner, mover and leaver workflows, and every team kept in step.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI HR & Recruitment', path: '/products/ai-hr-recruitment' },
@@ -38,6 +38,8 @@ export const aiEmployeeManagementSoftwareSeo: HubSeo = {
 
 export const aiEmployeeManagementSoftwareKeywords = [
   'AI employee management software',
+  'AI HR software',
+  'employee relations AI software',
   'employee records automation',
   'employee lifecycle automation',
   'joiners movers leavers process',
@@ -68,7 +70,7 @@ export const aiEmployeeManagementSoftware: ProductPageContent = {
     heading: 'AI Employee Management Software That Keeps Every Record Current',
     accentWords: 3,
     subheading:
-      'We build AI employee management software around the HR system you already use. When someone joins, changes role or leaves, the record is updated once, every connected system follows, and each team gets the tasks that belong to it.',
+      'We build AI employee management software, a focused kind of AI HR software, around the HR system you already use. When someone joins, changes role or leaves, the record is updated once, every connected system follows, and each team gets the tasks that belong to it.',
     primaryCta: { text: 'Book a Free Employee Management Audit', href: '/free-automation-audit' },
     secondaryCta: { text: 'See How It Works', href: '#how-it-works' },
     image: '/images/bussiness.png',
@@ -82,7 +84,7 @@ export const aiEmployeeManagementSoftware: ProductPageContent = {
     eyebrow: 'The Employee Record',
     heading: 'What Is AI Employee Management Software?',
     paragraphs: [
-      'AI employee management software, as we build it, is a set of workflows that keep employee information accurate and act on it. It sits around your existing HR system rather than replacing it. When a detail changes, the change is checked, recorded and passed to every place that depends on it.',
+      'AI employee management software, as we build it, is a set of workflows that keep employee information accurate and act on it. Unlike AI HR software sold as a new HR platform, it sits around your existing HR system rather than replacing it. When a detail changes, the change is checked, recorded and passed to every place that depends on it.',
       'In many companies, the same person exists in five places: the HR system, a spreadsheet, the IT directory, a team chat and a manager’s own notes. Each copy drifts. A promotion is recorded in one place but not the others. A leaver still appears on a team list weeks later. Nobody is careless; there are simply too many places to update by hand.',
       'This page covers the record and lifecycle side of our [AI HR and recruitment system](/products/ai-hr-recruitment). It is about who people are in your systems and what happens when that changes.',
     ],
@@ -96,7 +98,7 @@ export const aiEmployeeManagementSoftware: ProductPageContent = {
 
   features: {
     eyebrow: 'Capabilities',
-    heading: 'What We Build Into Employee Management Workflows',
+    heading: 'What We Build Into AI HR Software for Employee Management',
     intro:
       'Every workflow is designed around your HR system and the tools connected to it. Your team decides which changes run automatically and which wait for approval.',
     items: [
@@ -109,6 +111,7 @@ export const aiEmployeeManagementSoftware: ProductPageContent = {
       { title: 'Document Capture', description: 'Details are read from submitted documents and added to the record after checking.' },
       { title: 'Change History', description: 'Each update is logged with who requested it, who approved it and when.' },
       { title: 'Team Notifications', description: 'The right people hear about a change in the channel they already use.' },
+      { title: 'Employee Relations Records', description: 'Employee relations AI software features, such as structured intake and access-restricted notes, can be scoped around your HR system.' },
     ],
   },
 
@@ -196,6 +199,36 @@ export const aiEmployeeManagementSoftware: ProductPageContent = {
       ],
     },
     {
+      eyebrow: 'Choosing AI HR Software',
+      heading: 'AI HR Software vs Your HR System: What Each Should Do',
+      accentWords: 3,
+      paragraphs: [
+        'Many teams looking for AI HR software expect a new platform to replace the one they have. Usually that is not needed. Your HR system already stores the employee record. What is missing is the layer that checks each change, passes it to the other tools and tells every team what to do next.',
+        'That layer is the AI HR software we build. It runs on automation platforms you own, uses AI only where information arrives messy, and leaves approval of every record change with HR. When comparing AI HR software options, ask what each one does to the systems you already run, not only what it does on its own.',
+      ],
+      points: [
+        { title: 'Keep Your HR System', description: 'It remains the record of truth. The AI HR software works around it instead of replacing it.' },
+        { title: 'Add the Missing Layer', description: 'Record checks, syncing and team tasks are the parts most HR setups still leave to people.' },
+        { title: 'AI Where It Helps', description: 'Documents, free-text requests and change summaries are where AI earns its place.' },
+        { title: 'Questions to Ask', description: 'What does it connect to, who approves changes, and who owns the workflows afterwards?' },
+      ],
+    },
+    {
+      eyebrow: 'Employee Relations',
+      heading: 'Employee Relations AI Software: Records and Communication, Not Decisions',
+      accentWords: 4,
+      paragraphs: [
+        'Teams looking for employee relations AI software usually want the admin around employee matters to be consistent: the right record, the right people informed, and a clear history of what was said and done. That is the part workflows can help with. Investigations, outcomes and conversations with employees stay with HR and managers.',
+        'As employee relations AI software, our workflows can be scoped to collect requests through one structured form, keep each matter linked to the correct employee record, restrict who can see it, and log every update and approval. AI can draft neutral summaries and notices for HR to edit, but it never decides an outcome or contacts an employee on its own.',
+      ],
+      points: [
+        { title: 'Structured Intake', description: 'Requests and concerns arrive through one form with the details HR needs, instead of scattered emails.' },
+        { title: 'Linked to the Record', description: 'Each matter is tied to the right employee record, so history is not lost when people change roles.' },
+        { title: 'Restricted Access', description: 'Only the people you name can see sensitive matters, as agreed during scoping.' },
+        { title: 'People Decide', description: 'Employee relations AI software supports HR. Investigations, decisions and outcomes stay with your team.' },
+      ],
+    },
+    {
       eyebrow: 'Data Quality',
       heading: 'Employee Information You Can Rely On',
       accentWords: 3,
@@ -214,13 +247,14 @@ export const aiEmployeeManagementSoftware: ProductPageContent = {
 
   audience: {
     eyebrow: 'Who It Is For',
-    heading: 'Teams That Benefit From AI Employee Management',
+    heading: 'Teams That Benefit From AI HR Software for Employee Management',
     items: [
       { title: 'Companies With Several Systems', description: 'Businesses where employee details live in an HR system, spreadsheets and other tools at once.' },
       { title: 'Fast-Growing Teams', description: 'Organizations adding people and reorganizing teams faster than records can keep up.' },
       { title: 'Multi-Location Businesses', description: 'Companies where moves between sites need several teams to act together.' },
       { title: 'IT-Heavy Workplaces', description: 'Teams where every joiner, mover and leaver means account and access changes.' },
       { title: 'Lean HR Functions', description: 'Small HR teams responsible for record accuracy across the whole company.' },
+      { title: 'HR and Employee Relations Teams', description: 'HR teams looking for employee relations AI software that keeps records and communications consistent without replacing their HR system.' },
       { title: 'Organizations Going Through Change', description: 'Businesses restructuring, merging teams or cleaning up records after rapid growth.' },
     ],
   },
@@ -275,7 +309,7 @@ export const aiEmployeeManagementSoftware: ProductPageContent = {
     bandHeading: 'Find out where your employee records drift',
     heading: 'Make Every Employee Change Happen Once',
     description:
-      'Book a free, no-obligation audit. We will trace how employee information moves through your business, show you where workflows would keep it accurate, and be honest about what is out of scope.',
+      'Book a free, no-obligation audit. We will trace how employee information moves through your business, show you where workflows or employee relations AI software would keep it accurate, and be honest about what is out of scope.',
     primary: { text: 'Book a Free Audit', href: '/free-automation-audit' },
     secondary: { text: 'Contact the Team', href: '/contact' },
   },
@@ -287,6 +321,16 @@ export const aiEmployeeManagementSoftware: ProductPageContent = {
       question: 'What is AI employee management software?',
       answer:
         'As Clickmasters builds it, AI employee management software is a set of workflows around your HR system. They keep employee records accurate across tools and run the joiner, mover and leaver steps that follow each change.',
+    },
+    {
+      question: 'Is this AI HR software or an HR system?',
+      answer:
+        'It is AI HR software in the sense of workflows that add AI and automation around your HR system. It is not an HR system, payroll or attendance tool, and your existing HR system stays the record of truth.',
+    },
+    {
+      question: 'Do you build employee relations AI software?',
+      answer:
+        'We build the admin side of employee relations AI software: structured intake, accurate records, restricted access and a logged history of each matter, around your HR system. We do not run investigations, decide outcomes or monitor employees; those stay with HR.',
     },
     {
       question: 'Do we need to replace our HR system?',

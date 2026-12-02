@@ -3,16 +3,16 @@ import { ServiceContent } from '../type';
 
 export const healthcare: ServiceContent = {
   slug: 'healthcare',
-  title: 'AI Automation for Healthcare Practices | Clickmasters AI',
-  metaDescription: 'AI automation for healthcare practices covers scheduling, intake, reminders, and follow-up, with clinical decisions left to staff. Book a free audit.',
-  keywords: 'ai automation for healthcare, healthcare automation',
+  title: 'AI Automation Healthcare Practices Can Trust | Clickmasters AI',
+  metaDescription: 'AI automation healthcare practices can use for scheduling, intake, reminders and follow-up, with clinical decisions left to staff. Book a free audit.',
+  keywords: 'ai automation healthcare, ai automation for healthcare, healthcare automation',
   sections: [
     // ========== HERO ==========
     {
       type: 'hero',
       heading: 'AI Automation for Healthcare',
       subheading:
-        'Automate scheduling, intake, reminders, and follow-up securely, with privacy and human oversight built in.',
+        'The AI automation healthcare teams actually need: scheduling, intake, reminders, and follow-up, automated securely with privacy and human oversight built in.',
       content: [
         'Clickmasters builds AI automation for healthcare practices, focused on the heavy administrative load that pulls staff away from patients: appointment scheduling, patient intake, reminders, and follow-up. We automate the repetitive front-office work while keeping sensitive data controlled and every clinical decision firmly with your clinicians. The goal is to free your team for patient care, not to insert AI where judgment belongs.',
         'This page explains where healthcare automation delivers value, what we build, and how we approach the privacy and oversight that healthcare rightly demands.',
@@ -47,7 +47,7 @@ export const healthcare: ServiceContent = {
     // ========== FEATURES: What We Automate in Healthcare ==========
     {
       type: 'features',
-      heading: 'What We Automate in Healthcare',
+      heading: 'The AI Automation Healthcare Practices Ask For Most',
       items: [
         {
           title: 'Appointment scheduling',
@@ -139,10 +139,21 @@ export const healthcare: ServiceContent = {
       ],
     },
 
+    // ========== TEXT: Choosing AI Automation ==========
+    {
+      type: 'text',
+      heading: 'Choosing AI Automation: Healthcare Questions to Ask First',
+      content: [
+        'The AI automation healthcare providers get the most from is usually the least glamorous: the booking, intake, reminder and follow-up work that fills the front desk every day. Before choosing tools or vendors, it helps to answer a few questions about your own practice.',
+        '• Where does staff time go? Track a typical week of calls, forms and messages to see which repetitive tasks cost the most.\n• Which systems hold the data? Scheduling, records and billing tools can be connected where they offer an API or integration.\n• What must stay with a person? Clinical questions, sensitive conversations and anything needing judgment should always be routed to staff.\n• Where should data live? Some workflows can run on infrastructure that keeps patient data in your environment.',
+        'Answering these first keeps AI automation in healthcare focused on administration, where it helps, and away from clinical judgment, where it does not belong. It is also the quickest way to find the AI automation healthcare teams will actually use day to day.',
+      ],
+    },
+
     // ========== FEATURES: Why Clickmasters ==========
     {
       type: 'features',
-      heading: 'Why Clickmasters for Healthcare',
+      heading: 'Why Clickmasters for AI Automation in Healthcare',
       items: [
         {
           title: 'Mapped to your industry\'s workflows',
@@ -187,7 +198,7 @@ export const healthcare: ServiceContent = {
     // ========== TEXT: Where to Start in Healthcare ==========
     {
       type: 'text',
-      heading: 'Where to Start in Healthcare',
+      heading: 'Where AI Automation Healthcare Projects Should Start',
       content: [
         'For most practices, scheduling and reminders are the highest-return starting point, because they address the most visible pain unanswered calls, no-shows, front-desk overload and deliver measurable results quickly. From there, automated patient intake reduces the paperwork chase and improves data completeness before visits, and records automation removes manual re-entry between systems. We start with the administrative pain point that is costing the practice most and expand from there.',
         '  Follow‑up messaging and patient outreach become fully automated as well, ensuring that post‑visit instructions, lab results, and medication reminders reach patients without manual effort. This not only improves patient satisfaction but also frees clinical staff to focus on care rather than chasing administrative loose ends. Over time, the automation layer learns patient preferences and adapts communication channels, making the entire patient journey smoother and more personal.',
@@ -207,7 +218,7 @@ export const healthcare: ServiceContent = {
     // ========== FAQ ==========
     {
       type: 'faq',
-      heading: 'Healthcare automation questions',
+      heading: 'AI Automation Healthcare Questions',
       items: [
         {
           title: 'How is AI automation used in healthcare?',
@@ -218,6 +229,11 @@ export const healthcare: ServiceContent = {
           title: 'Is healthcare automation secure and compliant?',
           description:
             'It must be built with proper access controls, secure data handling, and often infrastructure that keeps data in your environment. We design with privacy in mind; formal compliance such as HIPAA is a shared responsibility that depends on your specific setup and should be confirmed for your situation.',
+        },
+        {
+          title: 'Which AI automation healthcare tasks should a practice start with?',
+          description:
+            'Scheduling and reminders are usually first, then patient intake and records movement between systems. The best AI automation healthcare practices can adopt is the one that removes their most time-consuming administrative task without touching clinical decisions.',
         },
         {
           title: 'Does AI make any clinical decisions?',
@@ -237,7 +253,7 @@ export const healthcare: ServiceContent = {
       type: 'cta',
       heading: 'Free your front desk for patient care.',
       subheading:
-        'Book a free automation audit tailored to your practice.',
+        'Book a free audit to see which AI automation healthcare teams like yours can put to work first.',
       cta: {
         text: 'Book Your Free Audit',
         link: '/free-automation-audit',

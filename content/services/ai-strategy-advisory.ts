@@ -3,17 +3,17 @@ import { ServiceContent } from '../type';
 
 export const aiStrategyAdvisory: ServiceContent = {
   slug: 'ai-strategy-advisory',
-title: 'AI Strategy Advisory for Operating Teams | Clickmasters',
-metaDescription: 'AI strategy advisory: which workflow to automate first, which tools fit your stack, and where a person should stay in the loop. Book a free audit.',
-keywords: 'ai strategy advisory, ai consulting services, ai consulting companies/firms, ai consultant',
+title: 'AI Strategy Advisors & Advisory for Operating Teams | Clickmasters',
+metaDescription: 'AI strategy advisors who tell you which workflow to automate first, which tools fit your stack, and where a person should stay in the loop. Book a free audit.',
+keywords: 'ai strategy advisors, ai strategy advisory, ai strategy advisor, ai consulting services, ai consulting companies/firms, ai consultant',
 
 sections: [
   // ========== HERO ==========
   {
     type: 'hero',
-    heading: 'AI Strategy Consulting & Advisory Services for Businesses',
+    heading: 'AI Strategy Advisors & Consulting Services for Businesses',
     subheading:
-      'Our AI strategy consulting services help businesses identify opportunities, select suitable technologies, and plan successful AI implementation. Clickmasters provides practical AI advisory services, automation assessments, and development roadmaps to help companies adopt AI solutions that support their business goals.',
+      'Our AI strategy advisors help businesses identify opportunities, select suitable technologies, and plan successful AI implementation. Clickmasters provides practical AI advisory services, automation assessments, and development roadmaps to help companies adopt AI solutions that support their business goals.',
     content: [
       'Our AI strategy consulting services help businesses identify opportunities, select suitable technologies, and plan successful AI implementation. Clickmasters provides practical AI advisory services, automation assessments, and development roadmaps to help companies adopt AI solutions that support their business goals.',
     ],
@@ -38,9 +38,9 @@ sections: [
     // ========== TEXT: The Problem with Most AI Consulting ==========
  {
   type: 'text',
-  heading: 'Professional AI Strategy Consulting for Business Growth',
+  heading: 'AI Strategy Advisors for Business Growth',
   content: [
-    'Our AI strategy and advisory services help organizations identify where AI can support productivity, reduce manual work, and improve business processes. Our AI consulting approach connects planning with real implementation.',
+    'As AI strategy advisors, we help organizations identify where AI can support productivity, reduce manual work, and improve business processes. Our AI consulting approach connects planning with real implementation.',
     'From evaluating AI tools to developing custom automation strategies, we help businesses make informed technology decisions and prepare for long-term AI adoption.',
   ],
 },
@@ -112,17 +112,56 @@ sections: [
     // ========== TEXT: Who This Is For ==========
     {
       type: 'text',
-      heading: 'Who This Is For',
+      heading: 'Who Needs AI Strategy Advisors',
       content: [
         'Our advisory fits businesses that suspect AI could remove real cost or unlock real capacity but need clarity before committing: SMBs and mid-market companies without in-house AI expertise, operations leaders who\'ve seen automation pitches but not roadmaps grounded in their process, and teams that tried a tool or two and got noise instead of results.',
         'If you already know exactly what to build, you may not need advisory at all — go straight to our audit and we\'ll scope the build.',
       ],
     },
 
+    // ========== GRID: Questions to Ask ==========
+    {
+      type: 'grid',
+      heading: 'Questions to Ask AI Strategy Advisors Before You Hire',
+      subheading: 'Not all AI strategy advisors work the same way. These questions separate advice you can act on from advice that ends in a slide deck.',
+      items: [
+        {
+          title: 'Do they build what they recommend?',
+          description: 'AI strategy advisors who also implement have to live with their own recommendations, so the roadmap stays realistic.',
+          icon: 'Code',
+        },
+        {
+          title: 'Are they vendor-neutral?',
+          description: 'Ask whether they resell or earn commission on any tool. If they do, their platform advice is not independent.',
+          icon: 'Scale',
+        },
+        {
+          title: 'Will they say no?',
+          description: 'Good AI strategy advisors tell you when a process does not need AI, or when simpler automation will do the job.',
+          icon: 'Shield',
+        },
+        {
+          title: 'What exactly do you receive?',
+          description: 'Look for concrete deliverables: a ranked opportunity list, a sequenced roadmap and a scoped first build, not an open-ended retainer.',
+          icon: 'FileText',
+        },
+        {
+          title: 'How do they handle your data?',
+          description: 'Ask how they assess data readiness and security, and whether self-hosted options are on the table for sensitive information.',
+          icon: 'Database',
+        },
+        {
+          title: 'Who owns the result?',
+          description: 'Make sure you keep the workflows, code and documentation, so your capability does not depend on the advisor.',
+          icon: 'Award',
+        },
+      ],
+    },
+
     // ========== FEATURES: Why Clickmasters ==========
     {
       type: 'features',
-      heading: 'Why Clickmasters for AI Strategy & Advisory',
+      heading: 'Why Choose Clickmasters as Your AI Strategy Advisors',
       items: [
         {
           title: 'Builders, Not Just Consultants',
@@ -179,14 +218,19 @@ sections: [
         'AI strategy consulting services include business assessments, AI opportunities, technology selection, implementation planning, and automation roadmaps.',
     },
     {
-      title: 'Why should I hire an AI strategy consultant?',
+      title: 'Why should I hire AI strategy advisors?',
       description:
-        'An AI strategy consultant helps identify automation opportunities, select suitable technologies, and plan effective AI implementation.',
+        'AI strategy advisors help identify automation opportunities, select suitable technologies, and plan effective AI implementation.',
     },
     {
       title: 'Do you provide AI consulting for small businesses?',
       description:
-        'Yes. Clickmasters provides AI consulting services for small and medium-sized businesses based on their goals, needs, and budgets.',
+        'Yes. We work with small and medium-sized businesses and scope each engagement to their goals, needs, and budgets.',
+    },
+    {
+      title: 'What is the difference between AI strategy advisors and AI consultants?',
+      description:
+        'Many AI consultants stop at a report. Our AI strategy advisors are also builders: the team that maps your opportunities and roadmap is the same team that implements the first automation, so advice is grounded in what actually works.',
     },
     {
       title: 'Can you develop and implement our AI strategy?',

@@ -4,8 +4,8 @@ import { ServiceContent } from '../type';
 export const aiReportingAutomation: ServiceContent = {
   slug: 'ai-reporting-automation',
   title: 'AI Reporting Automation for Finance Teams | Clickmasters',
-  metaDescription: 'Clickmasters automates the reports your team already asks for and pulls the numbers on a set schedule. Book a free audit.',
-  keywords: 'reporting automation, ai reporting automation',
+  metaDescription: 'Use AI to automate management reporting: Clickmasters automates the reports your team already asks for and pulls the numbers on a set schedule. Book a free audit.',
+  keywords: 'reporting automation, ai reporting automation, ai to automate management reporting, management reporting automation',
 
   sections: [
     // ========== HERO ==========
@@ -13,7 +13,7 @@ export const aiReportingAutomation: ServiceContent = {
       type: 'hero',
       heading: 'AI Reporting Automation Services for Faster and Smarter Reporting',
       subheading:
-        'Save hours of manual reporting with AI reporting automation services from Clickmasters. We help businesses collect data, update dashboards, generate reports, and create easy-to-understand AI summaries automatically.',
+        'Save hours of manual reporting with AI reporting automation services from Clickmasters. Use AI to automate management reporting: we collect data, update dashboards, generate reports, and create easy-to-understand AI summaries automatically.',
       content: [
         'Save hours of manual reporting with AI reporting automation services from Clickmasters. We help businesses collect data, update dashboards, generate reports, and create easy-to-understand AI summaries automatically.',
       ],
@@ -44,6 +44,18 @@ export const aiReportingAutomation: ServiceContent = {
     'Clickmasters builds reporting systems that can update dashboards, prepare scheduled reports, and highlight important performance changes. Your team gets faster access to useful information without spending unnecessary time copying numbers between spreadsheets.',
   ],
 },
+
+    // ========== TEXT: Management Reporting ==========
+    {
+      type: 'text',
+      heading: 'Using AI to Automate Management Reporting',
+      content: [
+        'Management reporting is where manual work hurts most: the weekly leadership pack, the monthly board report, the department scorecards. Each one pulls from several systems, needs the same checks every time, and arrives late when the one person who builds it is busy. Using AI to automate management reporting removes that assembly work without changing the numbers leadership relies on.',
+        'The data side is standard automation: pipelines pull figures from your CRM, accounting, billing and operations tools, validate them, and fill the same report structure on schedule. AI adds the part managers actually read first, a short summary of what moved, what looks unusual and what needs a decision, written from the verified figures.',
+        '• Leadership packs — weekly or monthly KPIs assembled and sent on schedule\n• Board and investor updates — consistent structure, with commentary drafted for review\n• Department scorecards — the same metrics for every team, from one source of truth\n• Variance notes — AI highlights the biggest changes against budget or last period',
+        'When you use AI to automate management reporting this way, a person still reviews the commentary before it goes out, and every figure links back to its source.'
+      ],
+    },
 
     // ========== GRID: What We Build for Reporting ==========
     {
@@ -118,7 +130,7 @@ export const aiReportingAutomation: ServiceContent = {
       type: 'text',
       heading: 'What It Replaces',
       content: [
-        'The Monday-morning assembly ritual. The month-end scramble. The spreadsheet only one person understands. The dashboard that\'s technically live but wrong since the API changed. The client report that eats the first three days of every month. And the meeting where twenty minutes go to establishing whose numbers are right.',
+        'The Monday-morning assembly ritual. The month-end scramble. The spreadsheet only one person understands. The dashboard that\'s technically live but wrong since the API changed. The client report that eats the first three days of every month. And the meeting where twenty minutes go to establishing whose numbers are right. That is the work that disappears when you use AI to automate management reporting.',
       ],
     },
 
@@ -126,6 +138,7 @@ export const aiReportingAutomation: ServiceContent = {
     {
       type: 'steps',
       heading: 'How We Deliver Reporting Automation',
+      subheading: 'How we use AI to automate management reporting, from the first map of your reports to the summary leadership reads.',
       items: [
         {
           title: 'Map Your Reports',
@@ -178,6 +191,16 @@ export const aiReportingAutomation: ServiceContent = {
         'Yes. Data can be collected from different systems and combined into one report or dashboard.',
     },
     {
+      title: 'Can we use AI to automate management reporting?',
+      description:
+        'Yes. Management reports are a strong fit because they repeat on a schedule and pull from the same systems each time. We automate the data collection and checks, and use AI to draft the summary and variance commentary for a manager to review.',
+    },
+    {
+      title: 'Will using AI to automate management reporting change our numbers?',
+      description:
+        'No. The figures come from your source systems through validated pipelines. AI only summarises verified data and never invents figures, and any number can be traced back to where it came from.',
+    },
+    {
       title: 'Can reports be sent automatically?',
       description:
         'Yes. Reports can be scheduled and automatically sent to employees, managers, or clients.',
@@ -195,7 +218,7 @@ export const aiReportingAutomation: ServiceContent = {
       type: 'cta',
       heading: 'Still assembling reports by hand?',
       subheading:
-        'Book a free audit — we\'ll count what manual reporting costs you and scope the system that ends it.',
+        'Book a free audit — we\'ll count what manual reporting costs you and scope how to use AI to automate management reporting for your team.',
       cta: {
         text: 'Automate Your Business Reports',
         link: '/free-automation-audit',

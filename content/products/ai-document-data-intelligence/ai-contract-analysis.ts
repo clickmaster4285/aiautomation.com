@@ -26,7 +26,7 @@ export const aiContractAnalysisSeo: HubSeo = {
   path: AI_CONTRACT_ANALYSIS_PATH,
   title: 'AI Contract Analysis for Key Terms and Dates | Clickmasters',
   description:
-    'AI contract analysis that extracts key terms, dates and figures into a searchable contract register with clause search. Legal judgment stays with you.',
+    'Artificial intelligence contract analysis that extracts key terms, dates and figures into a searchable register with clause search. Legal judgment stays with you.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI Document & Data Intelligence', path: '/products/ai-document-data-intelligence' },
@@ -36,6 +36,7 @@ export const aiContractAnalysisSeo: HubSeo = {
 
 export const aiContractAnalysisKeywords = [
   'AI contract analysis',
+  'artificial intelligence contract analysis',
   'automated contract analysis',
   'contract data extraction',
   'AI contract review',
@@ -81,7 +82,7 @@ export const aiContractAnalysis: ProductPageContent = {
     eyebrow: 'Know What You Signed',
     heading: 'What Is AI Contract Analysis?',
     paragraphs: [
-      'AI contract analysis uses language models to read contracts and pull out the information people keep needing to find: who the parties are, when the agreement starts and ends, the notice period, the contract value, payment terms, governing law and similar key terms. Instead of opening a sixty-page PDF to check one date, your team looks it up in a register built from the documents themselves.',
+      'AI contract analysis, short for artificial intelligence contract analysis, uses language models to read contracts and pull out the information people keep needing to find: who the parties are, when the agreement starts and ends, the notice period, the contract value, payment terms, governing law and similar key terms. Instead of opening a sixty-page PDF to check one date, your team looks it up in a register built from the documents themselves.',
       'For most organizations the difficulty is not one contract but hundreds, spread across email attachments, shared drives and a document management system, each drafted differently. Extraction at scale turns that collection into structured data, and AI search lets people find relevant clauses across all of it, with a link back to the source document every time.',
       'What this is not is a substitute for legal review. The software can show you that an agreement contains a limitation of liability clause and exactly where it sits. Whether that clause is acceptable is a question for a qualified person. Contract analysis is one part of our [AI document and data intelligence range](/products/ai-document-data-intelligence).',
     ],
@@ -199,6 +200,21 @@ export const aiContractAnalysis: ProductPageContent = {
 
   extras: [
     {
+      eyebrow: 'Beyond Keyword Search',
+      heading: 'How Artificial Intelligence Contract Analysis Reads an Agreement',
+      accentWords: 4,
+      paragraphs: [
+        'Artificial intelligence contract analysis differs from keyword search and fixed templates in one important way: it reads for meaning. A notice period can be written as “ninety days” or “three months”, or tucked into a schedule, and a termination right can sit under a heading that never uses the word. Language models recognize these variations because they read the sentence, not just the words.',
+        'That reading ability is also why artificial intelligence contract analysis needs guardrails. Every extracted value is tied to its source passage, uncertain or conflicting values are flagged rather than guessed, and the output is information for a person to check. The model reads; your legal team interprets.',
+      ],
+      points: [
+        { title: 'Reads Varied Drafting', description: 'Finds the same term whether it appears in the main body, a schedule or an amendment.' },
+        { title: 'Follows Defined Terms', description: 'Reads defined terms and cross-references instead of treating each sentence in isolation.' },
+        { title: 'Shows Its Source', description: 'Each answer links to the passage it came from, so reviewers read the actual wording.' },
+        { title: 'Knows Its Limits', description: 'Artificial intelligence contract analysis flags what it is unsure about and never assesses legal risk.' },
+      ],
+    },
+    {
       eyebrow: 'Standard vs Scoped',
       heading: 'What We Build as Standard and What We Scope Per Project',
       accentWords: 3,
@@ -262,7 +278,7 @@ export const aiContractAnalysis: ProductPageContent = {
 
   whyUs: {
     eyebrow: 'Why Clickmasters',
-    heading: 'Why Build Contract Analysis With Clickmasters',
+    heading: 'Why Build Artificial Intelligence Contract Analysis With Clickmasters',
     intro:
       'Clickmasters is an AI automation agency, not a law firm. We build the systems that organize your contract information and leave legal judgment with the people qualified to exercise it.',
     items: [
@@ -277,7 +293,7 @@ export const aiContractAnalysis: ProductPageContent = {
 
   gettingStarted: {
     eyebrow: 'Getting Started',
-    heading: 'How We Set Up Your Contract Analysis',
+    heading: 'How We Set Up Artificial Intelligence Contract Analysis',
     intro:
       'We begin with one contract type, often supplier agreements or NDAs, and a short list of fields, then widen the scope once the register is trusted.',
     steps: [
@@ -307,6 +323,11 @@ export const aiContractAnalysis: ProductPageContent = {
       question: 'What is AI contract analysis?',
       answer:
         'It is the use of AI to read contracts, extract key terms, dates and figures, and organize them in a structured register, with search across clauses in your document system. Clickmasters builds it in tools you own, and every result links to the source wording for a person to verify.',
+    },
+    {
+      question: 'Is AI contract analysis the same as artificial intelligence contract analysis?',
+      answer:
+        'Yes. AI contract analysis is the short form of artificial intelligence contract analysis: using language models to read agreements, extract key terms and make them searchable. In both cases, legal judgment stays with qualified people.',
     },
     {
       question: 'Does AI contract analysis replace a lawyer?',

@@ -31,6 +31,7 @@ export default function AboutPage() {
             '@context': 'https://schema.org',
             '@type': 'AboutPage',
             name: 'About Clickmasters | AI Automation Agency',
+            alternateName: 'About Click Masters',
             description: `Clickmasters builds production AI automation for businesses in ${SERVICE_AREA}.`,
             url: `${SITE_URL}/about`,
             mainEntity: { '@id': ORGANIZATION_ID },
@@ -79,7 +80,7 @@ export default function AboutPage() {
                 variants={heroFadeInUp}
                 className="max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg md:text-xl"
               >
-                Clickmasters is an AI automation agency for businesses in the United States, the United Kingdom and Pakistan. We build production systems inside the tools you already use, document every workflow and hand it all over, so nothing is left as a prototype or locked to us.
+                Clickmasters, also known as Click Masters, is an AI automation agency for businesses in the United States, the United Kingdom and Pakistan. We build production systems inside the tools you already use, document every workflow and hand it all over, so nothing is left as a prototype or locked to us.
               </motion.p>
               <motion.div variants={heroFadeInUp}>
                 <HeroCta />
@@ -120,7 +121,7 @@ export default function AboutPage() {
               <p className="border-l-2 border-brand pl-5 text-white/60">
                 Amjad Khan founded Clickmasters after seeing too many AI projects fail in production. 
                 He built the agency to deliver real, working automation that businesses can actually use and scale. 
-                Today, Clickmasters helps companies automate processes across finance, sales, and operations with systems that survive the real world.
+                Today, Click Masters helps companies automate processes across finance, sales, and operations with systems that survive the real world.
               </p>
               <p className="text-justify">
                 We build the version that actually works and keeps working connected to your real tools, owned by you, and built to survive production.
@@ -220,7 +221,7 @@ export default function AboutPage() {
 
               <motion.div variants={fadeInUp} className="mb-6 md:mb-8">
                 <p className="text-sm text-gray-400 leading-relaxed max-w-xl">
-                  Clickmasters serves businesses in the United States, the United Kingdom, and Pakistan.
+                  Click Masters serves businesses in the United States, the United Kingdom, and Pakistan.
                 </p>
               </motion.div>
 
@@ -299,7 +300,7 @@ export default function AboutPage() {
                 Close the gaps between strategy and production
               </h2>
               <p className="mx-auto max-w-3xl px-2 text-base leading-relaxed text-white/60 sm:px-0 sm:text-lg">
-                Most failed AI initiatives die in the gap between a strategy and a system in production. We exist to close that gap to be the partner that actually builds, that tells you the truth about what is worth doing, and that hands you something you own and understand. That is the whole point of Clickmasters.
+                Most failed AI initiatives die in the gap between a strategy and a system in production. We exist to close that gap to be the partner that actually builds, that tells you the truth about what is worth doing, and that hands you something you own and understand. That is the whole point of Click Masters.
               </p>
             </motion.div>
           </motion.div>

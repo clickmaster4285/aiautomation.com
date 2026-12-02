@@ -29,9 +29,9 @@ export const AI_EDUCATION_AUTOMATION_PATH = '/products/industry-specific-ai-auto
 export const aiEducationAutomationSeo: HubSeo = {
   name: 'AI Education Automation',
   path: AI_EDUCATION_AUTOMATION_PATH,
-  title: 'AI Education Automation for School Admin | Clickmasters',
+  title: 'AI Education Automation and School Admin Automation | Clickmasters',
   description:
-    'AI education automation for schools, colleges and training providers: admissions, enrollment, enquiries and reporting, with staff approving each step.',
+    'AI education automation and school admin automation for schools, colleges and training providers: admissions, enquiries and reporting, staff-approved.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'Industry-Specific AI Automation', path: '/products/industry-specific-ai-automation' },
@@ -42,6 +42,7 @@ export const aiEducationAutomationSeo: HubSeo = {
 export const aiEducationAutomationKeywords = [
   'AI education automation',
   'school administration automation',
+  'school admin automation',
   'admissions automation',
   'enrollment workflow automation',
   'student enquiry chatbot',
@@ -113,7 +114,7 @@ export const aiEducationAutomation: ProductPageContent = {
     eyebrow: 'Where the Line Sits',
     heading: 'Administration Only, Not Teaching',
     paragraphs: [
-      'We do not build teaching tools, grading systems, proctoring software or learning content. Nothing on this page touches assessment or classroom instruction. The focus is the office side of education: the admissions inbox, enrollment paperwork, parent and student communication, and the reports leadership asks for.',
+      'We do not build teaching tools, grading systems, proctoring software or learning content. Nothing on this page touches assessment or classroom instruction. The focus is the office side of education, such as school admin automation: the admissions inbox, enrollment paperwork, parent and student communication, and the reports leadership asks for.',
       'Education workflows handle personal information about students and families, so privacy shapes every design decision. We limit what data each automation can see, keep it inside your accounts where possible, and confirm AI provider data settings during discovery. We design with privacy in mind; formal compliance with FERPA and similar student-privacy rules is a shared responsibility that depends on your specific setup and is confirmed for your project.',
     ],
     points: [
@@ -213,6 +214,21 @@ export const aiEducationAutomation: ProductPageContent = {
 
   extras: [
     {
+      eyebrow: 'The School Office',
+      heading: 'School Admin Automation for Busy School Offices',
+      accentWords: 3,
+      paragraphs: [
+        'School admin automation takes the routine work off the school office: answering parent questions about term dates and forms, chasing permission slips and trip forms, booking parents’ evenings and sending reminders. Staff still decide anything about a specific child, and every template and sensitive message is approved by the office.',
+        'Good school admin automation starts small. Pick the task the office repeats most in a typical week, automate it inside the tools you already use, and add the next one once staff trust the first. School admin automation is administration only: it never touches teaching, marking or assessment.',
+      ],
+      points: [
+        { title: 'Parent Questions', description: 'Routine questions about term dates, uniforms, transport and forms answered from approved content, with personal matters passed to the office.' },
+        { title: 'Forms and Permission Slips', description: 'Missing forms tracked and polite reminders sent, so staff stop chasing families one by one.' },
+        { title: 'Events and Meetings', description: 'Parents’ evenings, open days and visits offered, booked, confirmed and reminded.' },
+        { title: 'Admissions for New Families', description: 'Enquiries logged, documents checked for completeness and follow-ups scheduled. Staff make every admissions decision.' },
+      ],
+    },
+    {
       eyebrow: 'Use Cases',
       heading: 'Practical Use Cases in Education Administration',
       accentWords: 2,
@@ -235,7 +251,7 @@ export const aiEducationAutomation: ProductPageContent = {
     items: [
       { title: 'Admissions Teams', description: 'Offices answering the same questions and chasing the same documents every cycle.' },
       { title: 'Registrars', description: 'Teams handling enrollment checklists and course registration paperwork.' },
-      { title: 'School Offices', description: 'Staff fielding parent questions about term dates, forms, transport and events.' },
+      { title: 'School Offices', description: 'Staff who want school admin automation for parent questions about term dates, forms, transport and events.' },
       { title: 'Colleges and Universities', description: 'Institutions where enquiries, applications and enrollment move across several departments.' },
       { title: 'Private Training Providers', description: 'Short-course and training businesses that need speed and volume in bookings and joining instructions.' },
       { title: 'Operations and Leadership', description: 'Leaders who want enrollment progress visible without a manual report before every meeting.' },
@@ -291,7 +307,7 @@ export const aiEducationAutomation: ProductPageContent = {
     bandHeading: 'Find your first education workflow',
     heading: 'Give Your Admissions and Office Staff Their Time Back',
     description:
-      'Start with the enquiry, application or reporting task your team repeats most, and we will show you what automating it involves and where staff stay in control.',
+      'Whether it is school admin automation or a college admissions office, start with the enquiry, application or reporting task your team repeats most, and we will show you what automating it involves and where staff stay in control.',
     primary: { text: 'Book a Free Education Automation Audit', href: '/free-automation-audit' },
     secondary: { text: 'Contact the Team', href: '/contact' },
   },
@@ -302,7 +318,12 @@ export const aiEducationAutomation: ProductPageContent = {
     {
       question: 'How can schools use AI for admin work?',
       answer:
-        'Schools can use AI to answer routine enquiries, log and route applications, chase missing documents, send reminders and compile reports. The automation prepares and handles the repetitive steps, while staff keep decisions about admissions and students. Most schools start with the task that takes the most office time.',
+        'Schools can use AI to answer routine enquiries, log and route applications, chase missing documents, send reminders and compile reports. The automation prepares and handles the repetitive steps, while staff keep decisions about admissions and students. Most schools start their school admin automation with the task that takes the most office time.',
+    },
+    {
+      question: 'What is school admin automation?',
+      answer:
+        'School admin automation uses workflows and AI to handle repetitive school office tasks, such as parent enquiries, form and permission slip reminders, event bookings, admissions paperwork and reports. School admin automation covers administration only, and staff approve anything that affects a student.',
     },
     {
       question: 'Can a chatbot answer admissions questions?',

@@ -4,16 +4,16 @@ import { ServiceContent } from '../type';
 export const professionalServices: ServiceContent = {
   slug: 'professional-services',
   title: 'AI Automation for Professional Services | Clickmasters',
-  metaDescription: 'AI automation for professional services firms covers client intake, scheduling, documents and follow-up, with the professional judgment left to you.',
-  keywords: 'ai automation for professional services, consulting automation',
+  metaDescription: 'Professional services AI automation for firms: covers client intake, scheduling, documents and follow-up, with the professional judgment left to you.',
+  keywords: 'professional services ai automation, ai automation for professional services, ai automation for professional services firms, consulting automation',
   sections: [
     {
       type: 'hero',
       heading: 'AI Automation for Professional Services',
       subheading:
-        'Automate client onboarding, proposals, follow-ups, and billing so your team bills for expertise, not admin.',
+        'Professional services AI automation for client onboarding, proposals, follow-ups, and billing, so your team bills for expertise, not admin.',
       content: [
-        'Clickmasters builds AI automation for consulting firms, agencies, and other professional service businesses. The work that pays the bills is client delivery. The work that eats the week is intake, proposals, status updates, time capture, and invoices. We automate that layer so partners and delivery teams spend their hours on the work clients hired them for.',
+        'Clickmasters builds professional services AI automation for consulting firms, agencies, and other professional service businesses. The work that pays the bills is client delivery. The work that eats the week is intake, proposals, status updates, time capture, and invoices. We automate that layer so partners and delivery teams spend their hours on the work clients hired them for.',
         'This page explains where professional-services admin piles up, what we automate, and how it fits the tools you already run.',
       ],
       stats: [
@@ -26,7 +26,7 @@ export const professionalServices: ServiceContent = {
       ],
       image: {
         src: '/images/strategy.png',
-        alt: 'AI automation for professional services',
+        alt: 'Professional services AI automation workflows',
         width: 1200,
         height: 1000,
         fadeEdges: true,
@@ -37,12 +37,12 @@ export const professionalServices: ServiceContent = {
       heading: 'Where Professional Services Work Piles Up',
       content: [
         'A new client should start cleanly: scope confirmed, documents collected, access granted, kickoff booked. In practice that sequence lives in email, and pieces fall through. Proposals are rewritten from the last one. Follow-ups depend on whoever owns the relationship. Time is entered late, so invoices go out late.',
-        'None of that is the expertise you sell. It is repeatable process, and it is where automation pays for itself without touching the advice, design, or delivery your clients actually buy.',
+        'None of that is the expertise you sell. It is repeatable process, and it is where professional services AI automation pays for itself without touching the advice, design, or delivery your clients actually buy.',
       ],
     },
     {
       type: 'features',
-      heading: 'What We Automate for Professional Services',
+      heading: 'What Professional Services AI Automation Covers',
       items: [
         {
           title: 'Client onboarding',
@@ -112,14 +112,14 @@ export const professionalServices: ServiceContent = {
     },
     {
       type: 'text',
-      heading: 'Connected tools',
+      heading: 'Professional Services AI Automation That Connects Your Tools',
       content: [
-        'We connect the stack professional firms already use: CRM and proposal tools, email, calendars, project management, time tracking, and accounting. The automation moves information between those systems. Your team keeps working where they already work.',
+        'Professional services AI automation only works if it fits the stack your firm already uses. We connect CRM and proposal tools, email, calendars, project management, time tracking, and accounting. The automation moves information between those systems. Your team keeps working where they already work.',
       ],
     },
     {
       type: 'features',
-      heading: 'Why Clickmasters for Professional Services',
+      heading: 'Why Clickmasters for Professional Services AI Automation',
       items: [
         {
           title: 'Mapped to client delivery',
@@ -145,7 +145,7 @@ export const professionalServices: ServiceContent = {
     },
     {
       type: 'text',
-      heading: 'The first workflow',
+      heading: 'Your First Professional Services AI Automation Workflow',
       content: [
         'Most firms should start with whichever handoff is currently dropped: proposal follow-up, client onboarding, or billing. Those are visible, measurable, and they do not require automating the actual delivery work.',
         'A free audit maps one client journey from first conversation to first invoice and shows the steps that are still manual. That is the first build.',
@@ -153,12 +153,17 @@ export const professionalServices: ServiceContent = {
     },
     {
       type: 'faq',
-      heading: 'Professional services questions',
+      heading: 'Professional Services AI Automation FAQs',
       items: [
         {
           title: 'What can professional service firms automate?',
           description:
             'Client onboarding, proposal drafts, follow-ups, status reporting, time capture, and invoicing. Delivery and advice stay with your team.',
+        },
+        {
+          title: 'What is professional services AI automation?',
+          description:
+            'Professional services AI automation uses AI and workflow tools to handle the repeatable admin around client work: intake, proposals, follow-ups, reporting, time capture, and invoicing. The expertise and client advice stay with your people.',
         },
         {
           title: 'Will clients notice a bot instead of us?',
@@ -180,7 +185,7 @@ export const professionalServices: ServiceContent = {
     {
       type: 'cta',
       heading: 'Bill for the work. Automate the rest.',
-      subheading: 'Book a free automation audit tailored to your firm.',
+      subheading: 'Book a free professional services AI automation audit tailored to your firm.',
       cta: {
         text: 'Book Your Free Audit',
         link: '/free-automation-audit',
