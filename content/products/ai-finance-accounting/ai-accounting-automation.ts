@@ -230,12 +230,29 @@ export const aiAccountingAutomation: ProductPageContent = {
       paragraphs: [
         'Automation in accounting, finance and auditing preparation shares one requirement: every number must be traceable. Accounting AI automation records which rule or suggestion produced each code, match and journal, who approved it and which documents support it.',
         'When auditors or reviewers ask for support, that evidence is already organized by period and account instead of being gathered from inboxes and folders. We do not perform audits or certify accounts. The workflows make your records easier to review and audit requests quicker to answer.',
+        'Auditors are also paying closer attention to automated processes themselves. When journals are drafted or invoices approved by a workflow, the question becomes whether a person meaningfully reviewed the output. That is why automation in accounting, finance and auditing preparation has to log the review step as carefully as the entry: who looked at it, what they changed and when they approved it.',
       ],
       points: [
         { title: 'Approval Trail', description: 'Each entry shows who prepared, reviewed and approved it, and when.' },
         { title: 'Linked Evidence', description: 'Invoices, statements and schedules stay attached to the entries they support.' },
         { title: 'Period Workpapers', description: 'Reconciliations and schedules are saved and named consistently for each close.' },
         { title: 'Faster Requests', description: 'Common auditor requests are answered from organized period folders rather than rebuilt by hand.' },
+      ],
+    },
+    {
+      eyebrow: 'Accounting, Finance and Audit',
+      heading: 'Automation in Accounting, Finance and Auditing: What Changes for Each Team',
+      accentWords: 4,
+      paragraphs: [
+        'Automation in accounting, finance and auditing is often discussed as one topic, but each team needs something different from it. Accountants need routine coding, matching and journals prepared so they can focus on review. Finance leads need the same reconciled numbers to flow into reporting and approvals without a second spreadsheet. Auditors, internal or external, need to see how each figure was produced and who signed it off.',
+        'We design the workflows so one record serves all three. A transaction coded during the month carries its suggestion, the evidence behind it and the reviewer’s approval, so the finance report and the audit file draw on the same trail. Done this way, automation in accounting, finance and auditing preparation reduces rework across the year instead of creating a separate clean-up job before each review.',
+        'Some checks can also run continuously rather than only at period end: balances compared with expectations, unusual journals listed for a second look, and missing support flagged while it is still easy to find. These checks surface items for a person to investigate. They do not replace the judgment of your accountants or your auditors.',
+      ],
+      points: [
+        { title: 'For Accounting', description: 'Coding, reconciliation matching and recurring journals prepared for review, with exceptions surfaced during the month.' },
+        { title: 'For Finance', description: 'Reconciled, approved figures feeding reports and approvals, so the numbers match the ledger without re-keying.' },
+        { title: 'For Audit Preparation', description: 'Approval trails, linked source documents and period workpapers organized before requests arrive.' },
+        { title: 'Ongoing Checks', description: 'Variance, unusual-journal and missing-support checks run through the period and route findings to a person.' },
       ],
     },
     {
@@ -295,6 +312,7 @@ export const aiAccountingAutomation: ProductPageContent = {
       { title: 'Accounting Firms', description: 'Practices processing coding, reconciliations and closes across many client files.' },
       { title: 'Multi-Entity Businesses', description: 'Groups that repeat the same close steps for several companies each month.' },
       { title: 'Spreadsheet-Heavy Teams', description: 'Teams whose schedules and reconciliations live in workbooks updated by hand.' },
+      { title: 'Audit-Facing Teams', description: 'Finance teams that want automation in accounting, finance and auditing preparation to cut the scramble before each year-end review.' },
     ],
   },
 
@@ -376,6 +394,16 @@ export const aiAccountingAutomation: ProductPageContent = {
       question: 'Does accounting AI automation help with audits?',
       answer:
         'It helps you prepare for them. Automation in accounting, finance and auditing preparation keeps an approval trail, links each entry to its source documents and saves workpapers by period. We do not perform audits or certify accounts.',
+    },
+    {
+      question: 'What does automation in accounting, finance and auditing look like in practice?',
+      answer:
+        'In accounting, it prepares transaction codes, reconciliation matches and recurring journals for review. In finance, it moves those approved figures into reports and approval steps. For auditing, it keeps the approval trail, source documents and workpapers organized by period so requests are answered from records that already exist.',
+    },
+    {
+      question: 'Will auditors accept records produced by automation?',
+      answer:
+        'Auditors look at whether the process is controlled, not only at the result. Our workflows log each suggestion, the reviewer who approved or changed it and the supporting documents, which gives your auditors a clear trail to test. Whether that meets a particular audit’s requirements is for your auditors to decide.',
     },
     {
       question: 'Can AI do accounting on its own?',

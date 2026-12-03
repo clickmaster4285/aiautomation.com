@@ -3,18 +3,18 @@ import { ServiceContent } from '../type';
 
 export const healthcare: ServiceContent = {
   slug: 'healthcare',
-  title: 'AI Automation Healthcare Practices Can Trust | Clickmasters AI',
-  metaDescription: 'AI automation healthcare practices can use for scheduling, intake, reminders and follow-up, with clinical decisions left to staff. Book a free audit.',
-  keywords: 'ai automation healthcare, ai automation for healthcare, healthcare automation',
+  title: 'AI Automation for Healthcare Practices and Clinics | Clickmasters AI',
+  metaDescription: 'AI automation for healthcare practices: scheduling, intake, reminders, eligibility checks and billing follow-up, with clinical decisions left to staff. Book a free audit.',
+  keywords: 'ai automation for healthcare, ai automation healthcare, healthcare automation, healthcare administrative automation, ai for medical practices, patient scheduling automation, healthcare revenue cycle automation',
   sections: [
     // ========== HERO ==========
     {
       type: 'hero',
       heading: 'AI Automation for Healthcare',
       subheading:
-        'The AI automation healthcare teams actually need: scheduling, intake, reminders, and follow-up, automated securely with privacy and human oversight built in.',
+        'AI automation for healthcare practices that takes scheduling, intake, reminders, and follow-up off the front desk, built securely with privacy and human oversight from day one.',
       content: [
-        'Clickmasters builds AI automation for healthcare practices, focused on the heavy administrative load that pulls staff away from patients: appointment scheduling, patient intake, reminders, and follow-up. We automate the repetitive front-office work while keeping sensitive data controlled and every clinical decision firmly with your clinicians. The goal is to free your team for patient care, not to insert AI where judgment belongs.',
+        'Clickmasters builds AI automation for healthcare practices, clinics and multi-location groups, focused on the heavy administrative load that pulls staff away from patients: appointment scheduling, patient intake, reminders, and follow-up. We automate the repetitive front-office work while keeping sensitive data controlled and every clinical decision firmly with your clinicians. The goal is to free your team for patient care, not to insert AI where judgment belongs.',
         'This page explains where healthcare automation delivers value, what we build, and how we approach the privacy and oversight that healthcare rightly demands.',
       ],
       stats: [
@@ -139,6 +139,96 @@ export const healthcare: ServiceContent = {
       ],
     },
 
+    // ========== GRID: Revenue-Cycle Admin ==========
+    {
+      type: 'grid',
+      heading: 'AI Automation for Healthcare Billing and Revenue-Cycle Admin',
+      subheading:
+        'Behind every visit sits a second layer of paperwork: coverage checks, authorization packets, claim status calls and denial follow-up. This is where automation saves billing teams the most re-keying, while your staff still review and submit everything.',
+      items: [
+        {
+          title: 'Eligibility check preparation',
+          description: 'Before the visit, the workflow gathers the patient\'s insurance details from intake and flags missing or expired coverage so staff can verify it before the appointment, not after the claim.',
+          icon: 'Shield',
+        },
+        {
+          title: 'Prior authorization packets',
+          description: 'Required forms, referral notes and supporting documents are collected into one packet for staff to review and submit. AI does not decide medical necessity; a clinician or authorized staff member does.',
+          icon: 'Clipboard',
+        },
+        {
+          title: 'Claim status follow-up',
+          description: 'Claim status is checked through payer portals or clearinghouse reports where access allows, and aged or stuck claims are listed for the billing team instead of being chased by phone.',
+          icon: 'RefreshCw',
+        },
+        {
+          title: 'Denial work queues',
+          description: 'Denied claims are sorted by reason code, matched to the documents likely needed, and routed to the right person with the context attached, ready for correction or appeal.',
+          icon: 'Bell',
+        },
+        {
+          title: 'Payment and balance reminders',
+          description: 'Patients receive clear, polite reminders about outstanding balances and payment links through the channel they prefer, with disputes routed straight to staff.',
+          icon: 'DollarSign',
+        },
+        {
+          title: 'Document intake and filing',
+          description: 'Faxes, scanned referrals and uploaded forms are read, labelled and filed to the right patient record for staff confirmation, removing the manual sort at the front desk.',
+          icon: 'Database',
+        },
+      ],
+    },
+
+    // ========== TEXT: Why admin first ==========
+    {
+      type: 'text',
+      heading: 'Why AI Automation for Healthcare Should Start With Administration',
+      content: [
+        'Payers and regulators are tightening timelines on prior authorization and asking for more transparency, while practices still handle much of that work by phone, fax and portal. At the same time, industry guidance is consistent on one point: AI in healthcare should support staff, not replace clinical judgment. Administrative workflows sit exactly where those two pressures meet.',
+        'That is why our healthcare automation work stays on the administrative side of the line. A workflow can collect documents, check that a form is complete, chase a missing signature or list which claims have been sitting too long. It does not diagnose, triage symptoms, approve treatment or decide what a payer should cover. Every step that needs professional judgment is routed to a named person, and every action the automation takes is logged so your team can see what happened and why.',
+      ],
+    },
+
+    // ========== GRID: By Practice Type ==========
+    {
+      type: 'grid',
+      heading: 'AI Automation for Healthcare Practices of Every Size',
+      subheading:
+        'The administrative pain looks different in a two-chair dental office and a ten-location specialty group. We shape the automation around the workflows each type of practice actually runs.',
+      items: [
+        {
+          title: 'Primary care and family practices',
+          description: 'High call volume, same-day rebooking and annual recall reminders. Scheduling, intake and reminder automation usually come first.',
+          icon: 'Users',
+        },
+        {
+          title: 'Dental and orthodontic clinics',
+          description: 'Recall campaigns, treatment-plan follow-up and insurance detail collection before appointments, so chairs stay filled and paperwork arrives complete.',
+          icon: 'Calendar',
+        },
+        {
+          title: 'Specialty clinics',
+          description: 'Referral intake, prior authorization packet preparation and pre-visit instructions, where incomplete paperwork delays care the most.',
+          icon: 'Clipboard',
+        },
+        {
+          title: 'Physical therapy and behavioral health',
+          description: 'Recurring appointment series, attendance follow-up and progress-form collection, with sensitive conversations always handled by staff.',
+          icon: 'RefreshCw',
+        },
+        {
+          title: 'Multi-location groups',
+          description: 'One set of workflows across sites: shared call handling, consistent intake and central reporting on no-shows and front-office workload.',
+          icon: 'TrendingUp',
+        },
+        {
+          title: 'Billing and RCM teams',
+          description: 'Claim status checks, denial queues and patient balance reminders that turn scattered follow-up into one prioritised work list.',
+          icon: 'BarChart',
+        },
+      ],
+    },
+
     // ========== TEXT: Choosing AI Automation ==========
     {
       type: 'text',
@@ -146,7 +236,7 @@ export const healthcare: ServiceContent = {
       content: [
         'The AI automation healthcare providers get the most from is usually the least glamorous: the booking, intake, reminder and follow-up work that fills the front desk every day. Before choosing tools or vendors, it helps to answer a few questions about your own practice.',
         '• Where does staff time go? Track a typical week of calls, forms and messages to see which repetitive tasks cost the most.\n• Which systems hold the data? Scheduling, records and billing tools can be connected where they offer an API or integration.\n• What must stay with a person? Clinical questions, sensitive conversations and anything needing judgment should always be routed to staff.\n• Where should data live? Some workflows can run on infrastructure that keeps patient data in your environment.',
-        'Answering these first keeps AI automation in healthcare focused on administration, where it helps, and away from clinical judgment, where it does not belong. It is also the quickest way to find the AI automation healthcare teams will actually use day to day.',
+        'Answering these first keeps AI automation for healthcare focused on administration, where it helps, and away from clinical judgment, where it does not belong. It is also the quickest way to find the AI automation healthcare teams will actually use day to day.',
       ],
     },
 
@@ -195,6 +285,22 @@ export const healthcare: ServiceContent = {
       ],
     },
 
+    // ========== STEPS: Rollout ==========
+    {
+      type: 'steps',
+      heading: 'How We Roll Out Automation in Your Practice',
+      subheading:
+        'Each project starts small, runs on real but low-risk work first, and only expands once your staff trust it.',
+      items: [
+        { title: 'Free audit', description: 'We map a typical week of calls, forms, reminders and billing follow-up to find the task costing your team the most time.' },
+        { title: 'Data and access review', description: 'We confirm which scheduling, records and billing systems offer an API or integration, and what patient data each workflow truly needs.' },
+        { title: 'Workflow design', description: 'Rules, hand-off points to staff, escalation paths and message wording are written down and approved by your practice manager.' },
+        { title: 'Build and test', description: 'The workflow is built in your environment and tested on sample or past cases before it touches a live patient interaction.' },
+        { title: 'Supervised go-live', description: 'Staff watch the first live runs closely, and anything unexpected is adjusted before the automation runs unattended.' },
+        { title: 'Expand', description: 'Once the first workflow is stable, the next administrative bottleneck is added, one step at a time.' },
+      ],
+    },
+
     // ========== TEXT: Where to Start in Healthcare ==========
     {
       type: 'text',
@@ -236,6 +342,21 @@ export const healthcare: ServiceContent = {
             'Scheduling and reminders are usually first, then patient intake and records movement between systems. The best AI automation healthcare practices can adopt is the one that removes their most time-consuming administrative task without touching clinical decisions.',
         },
         {
+          title: 'What is AI automation for healthcare?',
+          description:
+            'AI automation for healthcare uses workflows and AI models to handle repetitive administrative work such as booking, reminders, intake forms, document filing, eligibility preparation and claim follow-up. Staff review the results and keep every clinical and coverage decision.',
+        },
+        {
+          title: 'Can healthcare automation connect to our EHR or practice management system?',
+          description:
+            'Often, yes. Many scheduling, EHR and billing systems offer an API or integration. Where they do, we connect directly; where they do not, we look at exports, secure inboxes or portal steps. What is possible in your setup is confirmed during the free audit.',
+        },
+        {
+          title: 'Does AI handle prior authorizations or claim denials?',
+          description:
+            'It prepares the paperwork, not the decision. The workflow can collect documents for an authorization packet, track claim status and sort denials into work queues, but staff review, submit and appeal, and medical necessity is always decided by qualified people.',
+        },
+        {
           title: 'Does AI make any clinical decisions?',
           description:
             'No. We automate administrative tasks only booking, reminders, intake, records. Clinical decisions and sensitive conversations stay entirely with your clinical staff, by design.',
@@ -253,7 +374,7 @@ export const healthcare: ServiceContent = {
       type: 'cta',
       heading: 'Free your front desk for patient care.',
       subheading:
-        'Book a free audit to see which AI automation healthcare teams like yours can put to work first.',
+        'Book a free audit to see which AI automation for healthcare teams like yours can put to work first, starting with the task that costs your front desk the most time.',
       cta: {
         text: 'Book Your Free Audit',
         link: '/free-automation-audit',
