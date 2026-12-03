@@ -5,7 +5,7 @@ export const aiVoiceAgents: ServiceContent = {
  slug: 'ai-voice-agents',
 title: 'AI Voice Agent Development Services | Clickmasters AI',
 metaDescription: 'AI voice agent development: phone agents that answer and place calls, capture caller details and hand off to your team with context. Book a free audit.',
-keywords: 'ai voice agent services, ai voice agent agency, ai voice agent company, voice automation, ai caller, conversational voice ai',
+keywords: 'ai voice agent services, voice agents, voice agents for marketing automation, marketing automatisierung voice agents, ai voice agent agency, ai voice agent company, voice automation, ai caller, conversational voice ai',
 sections: [
   // ========== HERO ==========
   {
@@ -124,6 +124,31 @@ sections: [
           description: 'Check calendar availability, confirm time slots, and send reminders automatically — cutting down on no-shows and manual scheduling work.',
           icon: 'Calendar',
         },
+      ],
+    },
+
+    // ========== TEXT: Voice Agents for Marketing Automation ==========
+    {
+      type: 'text',
+      heading: 'Voice Agents for Marketing Automation',
+      content: [
+        'Most marketing automation stops at email and SMS. A lead fills in a form, gets a sequence of messages, and waits days for someone to call. Voice agents add the missing channel: a phone call placed within minutes of the form submission, while the lead still remembers why they enquired.',
+        'Connected to your CRM and marketing automation platform (in German-speaking markets usually called Marketing-Automatisierung), voice agents read the lead\'s source, campaign and answers, ask your qualifying questions, and write the outcome straight back to the contact record. That outcome can trigger the next step in your existing workflows: a booked meeting, a nurture sequence, or a hand-off to a sales rep with the call summary attached.',
+      ],
+    },
+
+    // ========== GRID: Marketing use cases ==========
+    {
+      type: 'grid',
+      heading: 'Where Voice Agents Fit in Your Marketing Funnel',
+      subheading: 'Each use case runs on your own lead data, respects opt-outs and calling-hour rules, and hands real conversations to your team.',
+      items: [
+        { title: 'Speed-to-Lead Calls', description: 'New form fills and ad leads get a call within minutes, are qualified against your criteria, and are booked into a rep\'s calendar.', icon: 'Zap' },
+        { title: 'Event and Webinar Reminders', description: 'Registrants receive a reminder call before the session, and no-shows are offered the recording or a new date.', icon: 'Calendar' },
+        { title: 'Dormant Lead Re-Engagement', description: 'Older leads in your CRM are called with a relevant offer, and only those who show interest are passed to sales.', icon: 'RefreshCw' },
+        { title: 'Post-Purchase Follow-Up', description: 'Customers get a short check-in call after delivery, with feedback and upsell interest logged to their record.', icon: 'CheckCircle' },
+        { title: 'Campaign Attribution', description: 'Every call outcome is tagged with its campaign and source, so call results appear next to your email and ad reports.', icon: 'BarChart3' },
+        { title: 'Workflow Triggers', description: 'Call outcomes start actions in HubSpot, GoHighLevel, Salesforce or similar platforms, so voice becomes one more step in Marketing-Automatisierung, not a separate tool.', icon: 'GitBranch' },
       ],
     },
 
@@ -299,6 +324,11 @@ sections: [
       title: 'Can AI voice agents work with my existing phone system?',
       description:
         'Yes. Our AI voice agent developers can integrate compatible voice AI solutions with phone systems, CRM platforms, and appointment scheduling tools. We review your existing setup before recommending an integration.',
+    },
+    {
+      title: 'Can voice agents be part of our marketing automation?',
+      description:
+        'Yes. Voice agents can be triggered by form fills, campaign stages or lead scores in your CRM or marketing automation platform, and every call outcome is written back to the contact so your existing workflows decide the next step.',
     },
     {
       title: 'Can AI voice agents qualify leads and book appointments?',

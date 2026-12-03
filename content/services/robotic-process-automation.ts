@@ -4,8 +4,8 @@ import { ServiceContent } from '../type';
 export const roboticProcessAutomation: ServiceContent = {
   slug: 'robotic-process-automation',
   title: 'Robotic Process Automation Services and Solutions | Clickmasters AI',
-  metaDescription: 'Robotic process automation services and solutions: RPA implementation services, contact center bots and RPA automation for ERPs and legacy systems. Start with one workflow.',
-  keywords: 'robotic process automation services, robotic process automation services and solutions, robotic process automation rpa solutions, robotic process automation implementation services, robotic process automation contact center,robotic process automation (rpa) services, robotic process automation rpa services, rpa automation services, robotic process automation service, robotics process automation services, robotic process automation professional services, robotic rpa services, rpa services company, rpa consulting, custom rpa solutions, rpa development, rpa integration',
+  metaDescription: 'Robotic process automation (RPA) services: implementation, robotic process automation as a service, contact center bots and RPA for ERPs and legacy systems. Start with one workflow.',
+  keywords: 'robotic process automation services, robotic process automation as a service, rpa as a service, rpaaas, robotic process automation services and solutions, robotic process automation rpa solutions, robotic process automation implementation services, robotic process automation contact center,robotic process automation (rpa) services, robotic process automation rpa services, rpa automation services, robotic process automation service, robotics process automation services, robotic process automation professional services, robotic rpa services, rpa services company, rpa consulting, custom rpa solutions, rpa development, rpa integration',
   sections: [
     // ========== HERO ==========
 {
@@ -33,17 +33,17 @@ export const roboticProcessAutomation: ServiceContent = {
     // ========== TEXT: Custom RPA Development Solutions ==========
 {
   type: 'text',
-  heading: 'Robotic Process Automation Services: Automation for Repetitive Computer Tasks',
+  heading: 'What Our Robotic Process Automation (RPA) Services Automate',
   content: [
     'Many employees spend valuable time completing the same digital tasks every day. These tasks may include copying data, checking records, downloading files, updating systems, or preparing reports. Robotic process automation uses software bots to complete these predictable tasks automatically. Clickmasters delivers robotic process automation services and solutions that help your team spend less time on repetitive work and more time on tasks that require human thinking and decision-making.',
-    'Whether you call it a robotic process automation service, robotic RPA services, or robotics process automation services, the goal is the same: a software bot that follows your rules, works inside the applications you already use, and hands exceptions to a person instead of guessing.'
+    'Whether you call it robotic process automation (RPA) services, a robotic process automation service, robotic RPA services, or robotics process automation services, the goal is the same: a software bot that follows your rules, works inside the applications you already use, and hands exceptions to a person instead of guessing.'
   ]
 },
     // ========== FEATURES: RPA Implementation and Integration Services ==========
     {
       type: 'features',
       heading: 'Robotic Process Automation Professional Services: Implementation and Integration',
-      subheading: 'Our robotic process automation professional services cover everything from planning to deployment to long-term support. As a full-service RPA services company, we deliver robotic process automation services and solutions the right way — not just quickly.',
+      subheading: 'Our robotic process automation professional services cover everything from planning to deployment to long-term support. As a full-service RPA services company, we deliver robotic process automation (RPA) services the right way — not just quickly.',
       items: [
         {
           title: 'RPA Consulting Services',
@@ -126,7 +126,7 @@ export const roboticProcessAutomation: ServiceContent = {
     {
       type: 'grid',
       heading: 'Robotic Process Automation (RPA) Solutions by Department',
-      subheading: 'Our robotic RPA services are built around the teams that do the most repetitive screen work. These are the areas where robotics process automation services usually deliver the fastest return.',
+      subheading: 'Our RPA automation services are built around the teams that do the most repetitive screen work. These are the areas where robotics process automation services usually deliver the fastest return.',
       items: [
         {
           title: 'Finance & Accounting',
@@ -190,8 +190,8 @@ export const roboticProcessAutomation: ServiceContent = {
           icon: 'Layers'
         },
         {
-          title: 'Managed RPA',
-          columns: ['Ongoing robotic RPA services: monitoring, fixes when screens change, and new bots as needs grow', 'Businesses without in-house RPA developers'],
+          title: 'Robotic Process Automation as a Service',
+          columns: ['Hosted, monitored bots on a monthly plan, plus ongoing robotic RPA services: monitoring, fixes when screens change, and new bots as needs grow', 'Businesses without in-house RPA developers'],
           icon: 'Gauge'
         },
         {
@@ -199,6 +199,66 @@ export const roboticProcessAutomation: ServiceContent = {
           columns: ['Process assessment, platform selection and an automation roadmap for your own team to build', 'Companies with internal developers'],
           icon: 'Target'
         }
+      ]
+    },
+
+    // ========== TEXT: RPA as a Service ==========
+    {
+      type: 'text',
+      heading: 'Robotic Process Automation as a Service (RPAaaS)',
+      content: [
+        'Not every business wants to buy RPA licences, set up servers and hire developers to keep bots running. Robotic process automation as a service removes that overhead. We build the bots, host and run them, watch every run, and fix them when a website or application changes, all under one monthly plan. You get the output of an automation team without having to build one.',
+        'With robotic process automation as a service, cost follows usage rather than a large upfront project. You start with one or two processes, see the results in your own reports, and add bots as the business case proves itself. It is the same build quality as a full project, delivered as an ongoing service instead of a one-off build.',
+        'If your data must stay in-house, the bots can run on infrastructure you control while we still handle monitoring and maintenance remotely. Either way, the processes, documentation and run logs remain yours, so you are never locked in.'
+      ]
+    },
+
+    // ========== GRID: What RPAaaS includes ==========
+    {
+      type: 'grid',
+      heading: 'What Our Robotic Process Automation as a Service Includes',
+      subheading: 'Our RPAaaS plans cover the full lifecycle of each bot, not just the build. Before you sign, compare these points with any RPA provider.',
+      items: [
+        {
+          title: 'Bot Build and Updates',
+          description: 'Process mapping, development and testing are included, and bots are updated when screens, fields or business rules change.',
+          icon: 'Code'
+        },
+        {
+          title: 'Hosting and Run Environment',
+          description: 'Bots run on secure, dedicated machines in the cloud or in your own environment, never on an employee\'s laptop.',
+          icon: 'Cpu'
+        },
+        {
+          title: 'Monitoring and Restarts',
+          description: 'Every run is monitored. Failed runs are restarted, and stuck items are sent to a named person with the reason attached.',
+          icon: 'Gauge'
+        },
+        {
+          title: 'Agreed Response Times',
+          description: 'A written service level sets how quickly issues are picked up and how changes to a bot are requested and delivered.',
+          icon: 'Clock'
+        },
+        {
+          title: 'Run Reports',
+          description: 'Regular reports show items processed, exceptions raised and time returned to your team, so you can judge value with real numbers.',
+          icon: 'BarChart3'
+        },
+        {
+          title: 'Clear Exit Path',
+          description: 'Documentation, credentials and process definitions are yours. If you move the bots in-house later, we hand everything over.',
+          icon: 'Check'
+        }
+      ]
+    },
+
+    // ========== TEXT: Project vs service ==========
+    {
+      type: 'text',
+      heading: 'RPA Project or Robotic Process Automation as a Service?',
+      content: [
+        'Choose a one-off project when you have an internal IT team ready to own the bots after launch. Our robotic process automation implementation services hand over a documented, production-ready bot, and your team takes it from there.',
+        'Choose robotic process automation as a service when you would rather not manage bots at all, when processes change often, or when you want to start small and pay as you scale. Many clients begin with the service model and move selected bots in-house once their team is ready. Our robotic process automation (RPA) services support both routes, and we will recommend the one that costs you less over time.'
       ]
     },
 
@@ -265,7 +325,7 @@ export const roboticProcessAutomation: ServiceContent = {
     // ========== FEATURES: RPA Automation Benefits ==========
     {
       type: 'features',
-      heading: 'Robotic Process Automation Services: Automation Benefits for Your Business',
+      heading: 'Benefits of RPA Automation Services for Your Business',
       subheading: 'The appeal of robotic process automation services and solutions isn\'t just about "doing less manual work" — it\'s about freeing your team to focus on higher-value tasks while reducing errors in the background.',
       items: [
         {
@@ -304,7 +364,7 @@ export const roboticProcessAutomation: ServiceContent = {
     // ========== FEATURES: Why Choose Our RPA Services ==========
     {
       type: 'features',
-      heading: 'Why Choose Our Robotic Process Automation Services?',
+      heading: 'Why Choose Our Robotic Process Automation (RPA) Services?',
       subheading: 'When you\'re comparing providers of robotic process automation (RPA) solutions, it helps to know who you\'re actually working with. ClickMasters is built around a straightforward idea: automation should make your business easier to run, not harder to manage.',
       items: [
         {
@@ -440,6 +500,14 @@ export const roboticProcessAutomation: ServiceContent = {
       description: 'Yes. Robotic RPA services, robotics process automation services and RPA automation services all describe the same thing: software bots that complete rule-based digital tasks. No physical robots are involved.'
     },
     {
+      title: 'What is robotic process automation as a service?',
+      description: 'Robotic process automation as a service (RPAaaS) is a subscription model where the provider builds, hosts, monitors and maintains your software bots for a monthly fee. You get working automation without buying RPA licences, running servers or hiring bot developers.'
+    },
+    {
+      title: 'How much do RPA automation services cost?',
+      description: 'It depends on the number of processes, how often they run and how many systems each bot touches. A single-bot pilot is the smallest starting point. After the free process assessment we send a written quote for either a one-off project or a monthly robotic process automation (RPA) services plan.'
+    },
+    {
       title: 'Does RPA replace employees?',
       description: 'RPA is mainly used to reduce repetitive manual work so employees can focus on more valuable tasks.'
     },
@@ -453,7 +521,7 @@ export const roboticProcessAutomation: ServiceContent = {
     {
       type: 'cta',
       heading: 'Robotic Process Automation Services: Automation That Starts With One Workflow',
-      subheading: 'Get a free initial process assessment for our robotic process automation services and solutions — our RPA experts will identify which processes are ready for automation and build a clear path to get there.',
+      subheading: 'Get a free initial process assessment for our robotic process automation (RPA) services — our RPA experts will identify which processes are ready for automation and whether a one-off project or robotic process automation as a service fits you best.',
       cta: {
         text: 'Get Free RPA Consultation',
         link: '/free-automation-audit',
