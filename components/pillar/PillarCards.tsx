@@ -20,8 +20,11 @@ import {
   PhoneCall,
   Plug,
   Receipt,
+  ShoppingCart,
   Target,
   TrendingUp,
+  UserCheck,
+  Users,
   Zap,
   type LucideIcon,
 } from 'lucide-react';
@@ -47,8 +50,11 @@ const ICONS: Record<string, LucideIcon> = {
   PhoneCall,
   Plug,
   Receipt,
+  ShoppingCart,
   Target,
   TrendingUp,
+  UserCheck,
+  Users,
 };
 
 export default function PillarCards({ section, marker, tone }: { section: Section; marker: string; tone: Tone }) {
