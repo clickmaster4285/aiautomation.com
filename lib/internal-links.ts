@@ -102,6 +102,12 @@ export const SERVICE_SOLUTION_LINKS: Record<string, { href: string; label: strin
     { href: "/solutions/ai-chatbots/for-ecommerce", label: "AI Chatbots for E-commerce" },
     { href: "/solutions/ai-chatbots/for-law-firms", label: "AI Chatbots for Law Firms" },
   ],
+  "ai-agents-and-assistants": [
+    { href: "/solutions/ai-agents", label: "AI Agents" },
+    { href: "/solutions/ai-chatbots", label: "AI Chatbots" },
+    { href: "/solutions/ai-voice-agents", label: "AI Voice Agents" },
+    { href: "/solutions/customer-support-automation", label: "Customer Support Automation" },
+  ],
   "ai-agent-development": [
     { href: "/solutions/ai-agents", label: "AI Agents" },
     { href: "/solutions/ai-agents/for-saas", label: "AI Agents for SaaS" },
@@ -196,6 +202,12 @@ export const SERVICE_PRODUCT_LINKS: Record<string, string[]> = {
     `${PR}/ai-finance-accounting/ai-financial-automation`,
     `${PR}/ai-marketing-automation/ai-campaign-management-software`,
     `${PR}/ai-document-data-intelligence/ai-data-extraction-software`,
+  ],
+  "ai-agents-and-assistants": [
+    `${PR}/ai-agents-platforms/ai-agent-development`,
+    `${PR}/ai-customer-support/ai-chatbot-software`,
+    `${PR}/ai-customer-support/ai-voice-agent`,
+    `${PR}/ai-customer-support/ai-virtual-assistant`,
   ],
   "ai-agent-development": [
     `${PR}/ai-agents-platforms/ai-agent-development`,

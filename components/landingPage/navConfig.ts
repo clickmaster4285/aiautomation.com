@@ -111,6 +111,7 @@ export const NAV_MENUS: NavMenu[] = [
       },
       {
         heading: 'AI Agents & Assistants',
+        href: '/services/ai-agents-and-assistants',
         links: [
           { label: 'AI Agent Development', href: '/services/ai-agent-development', description: 'Agents that use your tools and data', icon: Brain },
           { label: 'AI Voice Agent Development', href: '/services/ai-voice-agents', description: 'Answer, qualify and book by phone', icon: PhoneCall },

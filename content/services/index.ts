@@ -3,6 +3,7 @@ import { ServiceContent } from '../type';
 
 // ── Core automation ──
 import { aiAutomation } from './ai-automation'; // pillar for the AI Automation menu group
+import { aiAgentsAndAssistants } from './ai-agents-and-assistants'; // pillar for the AI Agents & Assistants menu group
 import { aiWorkflowAutomation } from './ai-workflow-automation';
 import { aiWorkflowAutomationService } from './ai-workflow-automation-service';
 import { businessProcessAutomation } from './business-process-automation';
@@ -46,6 +47,7 @@ import DefaultTemplate from '@/components/templates/ServiceTemplate';
 export const serviceContent: Record<string, ServiceContent> = {
   // Core automation
   'ai-automation': aiAutomation,
+  'ai-agents-and-assistants': aiAgentsAndAssistants,
   'ai-workflow-automation': aiWorkflowAutomation,
   'ai-workflow-automation-service': aiWorkflowAutomationService,
   'business-process-automation': businessProcessAutomation,
@@ -110,6 +112,7 @@ export const serviceCategories: ServiceCategory[] = [
     heroTitle: 'AI Agents & Assistants',
     heroDescription: 'From chatbots to voice agents – create AI assistants that work 24/7 for your business.',
     services: [
+      { title: 'AI Agents & Assistants', slug: 'ai-agents-and-assistants', description: 'Overview: chatbots, voice agents, knowledge assistants, AI agents and support automation, and which one you need.' },
       { title: 'AI Agent Development', slug: 'ai-agent-development', description: 'Build autonomous agents for complex tasks.' },
       { title: 'AI Chatbots', slug: 'ai-chatbots', description: 'AI-powered chatbots for customer engagement.' },
       { title: 'AI Voice Agents', slug: 'ai-voice-agents', description: 'Voice assistants for hands-free operations.' },

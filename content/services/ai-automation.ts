@@ -132,7 +132,7 @@ export const aiAutomation: ServiceContent = {
         {
           title: 'Answer customers or staff in conversation, by chat or phone',
           columns: [
-            'Not this group: see [AI chatbots](/services/ai-chatbots) and [AI voice agents](/services/ai-voice-agents)',
+            'Not this group: see [AI agents and assistants](/services/ai-agents-and-assistants), including [AI chatbots](/services/ai-chatbots) and [AI voice agents](/services/ai-voice-agents)',
             'Website chat that answers from your help content and books appointments',
           ],
         },
@@ -530,7 +530,7 @@ export const aiAutomation: ServiceContent = {
       tone: 'secondary',
       heading: 'Related AI Services and Guides',
       content: [
-        '• **Conversational AI:** [AI chatbots](/services/ai-chatbots), [AI voice agents](/services/ai-voice-agents) and [AI knowledge assistants](/services/ai-knowledge-assistants) that answer from your documents.\n• **Connecting AI to your systems:** [AI integration services](/products/general-ai-automation/ai-integration-services).\n• **Common starting points:** [document automation](/solutions/document-automation), [invoice automation](/solutions/invoice-automation) and [CRM automation](/solutions/crm-automation).\n• **By industry:** [all industries we work with](/industries).\n• **Guides:** [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) and [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).\n• **Everything we offer:** [all AI automation services](/services) and [how we work](/about#our-approach).',
+        '• **Conversational AI:** [AI agents and assistants](/services/ai-agents-and-assistants), covering [AI chatbots](/services/ai-chatbots), [AI voice agents](/services/ai-voice-agents) and [AI knowledge assistants](/services/ai-knowledge-assistants) that answer from your documents.\n• **Connecting AI to your systems:** [AI integration services](/products/general-ai-automation/ai-integration-services).\n• **Common starting points:** [document automation](/solutions/document-automation), [invoice automation](/solutions/invoice-automation) and [CRM automation](/solutions/crm-automation).\n• **By industry:** [all industries we work with](/industries).\n• **Guides:** [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) and [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).\n• **Everything we offer:** [all AI automation services](/services) and [how we work](/about#our-approach).',
       ],
     },
 
