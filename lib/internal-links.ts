@@ -102,6 +102,18 @@ export const SERVICE_SOLUTION_LINKS: Record<string, { href: string; label: strin
     { href: "/solutions/ai-chatbots/for-ecommerce", label: "AI Chatbots for E-commerce" },
     { href: "/solutions/ai-chatbots/for-law-firms", label: "AI Chatbots for Law Firms" },
   ],
+  "business-growth-automation": [
+    { href: "/solutions/lead-generation-automation", label: "Lead Generation Automation" },
+    { href: "/solutions/sales-automation", label: "Sales Automation" },
+    { href: "/solutions/marketing-automation", label: "Marketing Automation" },
+    { href: "/solutions/crm-automation", label: "CRM Automation" },
+  ],
+  "data-and-integration": [
+    { href: "/solutions/document-automation", label: "Document Automation" },
+    { href: "/solutions/invoice-automation", label: "Invoice Automation" },
+    { href: "/solutions/reporting-automation", label: "Reporting Automation" },
+    { href: "/solutions/crm-automation", label: "CRM Automation" },
+  ],
   "ai-agents-and-assistants": [
     { href: "/solutions/ai-agents", label: "AI Agents" },
     { href: "/solutions/ai-chatbots", label: "AI Chatbots" },
@@ -202,6 +214,18 @@ export const SERVICE_PRODUCT_LINKS: Record<string, string[]> = {
     `${PR}/ai-finance-accounting/ai-financial-automation`,
     `${PR}/ai-marketing-automation/ai-campaign-management-software`,
     `${PR}/ai-document-data-intelligence/ai-data-extraction-software`,
+  ],
+  "business-growth-automation": [
+    `${PR}/ai-sales-crm/ai-crm-software`,
+    `${PR}/ai-sales-crm/ai-sales-automation-software`,
+    `${PR}/ai-sales-crm/ai-lead-generation-tools`,
+    `${PR}/ai-marketing-automation/ai-marketing-automation-software`,
+  ],
+  "data-and-integration": [
+    `${PR}/general-ai-automation/ai-integration-services`,
+    `${PR}/ai-document-data-intelligence/intelligent-document-processing`,
+    `${PR}/ai-document-data-intelligence/ai-data-extraction-software`,
+    `${PR}/ai-finance-accounting/ai-invoice-processing-software`,
   ],
   "ai-agents-and-assistants": [
     `${PR}/ai-agents-platforms/ai-agent-development`,

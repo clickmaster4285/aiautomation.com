@@ -138,6 +138,8 @@ export function getServices(): { path: string; subPages: string[] }[] {
   return [
     { path: '/services/ai-automation', subPages: [] },
     { path: '/services/ai-agents-and-assistants', subPages: [] },
+    { path: '/services/business-growth-automation', subPages: [] },
+    { path: '/services/data-and-integration', subPages: [] },
     { path: '/services/ai-workflow-automation', subPages: [] },
     { path: '/services/business-process-automation', subPages: [] },
     { path: '/services/robotic-process-automation', subPages: [] },

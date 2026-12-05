@@ -50,7 +50,7 @@ export const aiAutomation: ServiceContent = {
     {
       type: 'text',
       eyebrow: 'At a glance',
-      tone: 'secondary',
+      tone: 'ink',
       heading: 'AI Process Automation at a Glance',
       content: [
         '• **What it is:** software that runs a business process end to end, using rules for fixed steps and AI for reading, sorting and drafting.\n• **What we build:** [AI workflow automation](/services/ai-workflow-automation), [business process automation](/services/business-process-automation), [robotic process automation (RPA)](/services/robotic-process-automation), [AI reporting automation](/services/ai-reporting-automation), [custom AI development](/services/custom-ai-development) and [AI strategy and advisory](/services/ai-strategy-advisory).\n• **Where it runs:** on Zapier, Make, n8n, your CRM or ERP, or custom code, chosen per process.\n• **Who decides:** a person signs off on anything that needs judgment. Exceptions go to a named owner with the context attached.\n• **How to start:** a [free automation audit](/free-automation-audit) of one process, with no obligation to go further.',
@@ -228,7 +228,7 @@ export const aiAutomation: ServiceContent = {
     {
       type: 'text',
       eyebrow: 'Choosing an approach',
-      tone: 'secondary',
+      tone: 'ink',
       heading: 'Rules, RPA, AI or an Agent: Choosing the Right Approach',
       content: [
         'The cheapest automation that works is the right one. We ask the same questions, in the same order, for every step of a process. A plain integration beats a bot. A bot beats an AI step when the input is fixed. An AI step beats an agent when the path is known. Our guide to [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) goes deeper on that last choice.',
@@ -378,7 +378,7 @@ export const aiAutomation: ServiceContent = {
     {
       type: 'text',
       eyebrow: 'After launch',
-      tone: 'secondary',
+      tone: 'ink',
       heading: 'After Launch: What Running AI Automation Looks Like',
       content: [
         'An automation is a small piece of software, and software needs an owner. After launch, the work is mostly routine. Someone reviews the exception queue, answers approval requests and checks the weekly run summary. Every few months the process changes, a vendor updates its API or a new form field appears, and the automation needs a small change.',
@@ -428,7 +428,7 @@ export const aiAutomation: ServiceContent = {
     {
       type: 'text',
       eyebrow: 'Cost',
-      tone: 'secondary',
+      tone: 'ink',
       heading: 'What AI Process Automation Costs',
       content: [
         'We do not publish fixed prices, because the same request can be a single workflow or a multi-team programme. Every proposal ties the fee to concrete deliverables: the audit, the plan, the build and any ongoing support. You pay platform subscriptions and AI usage directly to the providers, so there is no mark-up hidden in a licence fee.',
@@ -530,7 +530,7 @@ export const aiAutomation: ServiceContent = {
       tone: 'secondary',
       heading: 'Related AI Services and Guides',
       content: [
-        '• **Conversational AI:** [AI agents and assistants](/services/ai-agents-and-assistants), covering [AI chatbots](/services/ai-chatbots), [AI voice agents](/services/ai-voice-agents) and [AI knowledge assistants](/services/ai-knowledge-assistants) that answer from your documents.\n• **Connecting AI to your systems:** [AI integration services](/products/general-ai-automation/ai-integration-services).\n• **Common starting points:** [document automation](/solutions/document-automation), [invoice automation](/solutions/invoice-automation) and [CRM automation](/solutions/crm-automation).\n• **By industry:** [all industries we work with](/industries).\n• **Guides:** [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) and [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).\n• **Everything we offer:** [all AI automation services](/services) and [how we work](/about#our-approach).',
+        '• **Leads, sales and marketing:** [business growth automation](/services/business-growth-automation) for lead response, booking, follow-up, nurture and CRM.\n• **Documents and connected systems:** [data and integration services](/services/data-and-integration) for document automation, app-to-app sync and AI connected to your data.\n• **Conversational AI:** [AI agents and assistants](/services/ai-agents-and-assistants), covering [AI chatbots](/services/ai-chatbots), [AI voice agents](/services/ai-voice-agents) and [AI knowledge assistants](/services/ai-knowledge-assistants) that answer from your documents.\n• **Connecting AI to your systems:** [AI integration services](/products/general-ai-automation/ai-integration-services).\n• **Common starting points:** [document automation](/solutions/document-automation), [invoice automation](/solutions/invoice-automation) and [CRM automation](/solutions/crm-automation).\n• **By industry:** [all industries we work with](/industries).\n• **Guides:** [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) and [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).\n• **Everything we offer:** [all AI automation services](/services) and [how we work](/about#our-approach).',
       ],
     },
 

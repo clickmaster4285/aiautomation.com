@@ -3,10 +3,11 @@
 // first column), stacked cards on mobile so nothing scrolls sideways. Cells support **bold** and links.
 import type { Section } from '@/content/type';
 import { RichText } from '@/components/solutions/sections/variants/RichText';
-import { Figure, SectionHeader, toneText, type Tone } from './shared';
+import { Figure, SectionHeader, linkCls, toneText, type Tone } from './shared';
 
 export default function PillarTable({ section, marker, tone }: { section: Section; marker: string; tone: Tone }) {
   const t = toneText(tone);
+  const link = linkCls(t.dark);
   const columns = section.columns || [];
   const rows = (section.items || []).map((item) => [item.title || '', ...(item.columns || [])]);
 
@@ -19,7 +20,7 @@ export default function PillarTable({ section, marker, tone }: { section: Sectio
         <table className="w-full table-fixed text-left">
           <colgroup>
             {columns.map((_, i) => (
-              <col key={i} className={i === 0 ? 'w-[34%]' : undefined} />
+              <col key={i} className={i === 0 ? 'w-[30%]' : undefined} />
             ))}
           </colgroup>
           <thead>
@@ -39,14 +40,14 @@ export default function PillarTable({ section, marker, tone }: { section: Sectio
                     <th key={c} scope="row" className="px-6 py-6 font-normal">
                       <span className="flex gap-3">
                         <span className="eyebrow pt-1.5 text-xs text-brand tabular-nums">{String(r + 1).padStart(2, '0')}</span>
-                        <span className="display text-lg leading-snug lg:text-xl">
-                          <RichText text={cell} />
+                        <span className="display text-lg leading-snug">
+                          <RichText text={cell} linkClassName={link} />
                         </span>
                       </span>
                     </th>
                   ) : (
-                    <td key={c} className={`px-6 py-6 text-base leading-relaxed ${t.body}`}>
-                      <RichText text={cell} />
+                    <td key={c} className={`px-6 py-6 text-[15px] leading-relaxed ${t.body}`}>
+                      <RichText text={cell} linkClassName={link} />
                     </td>
                   )
                 )}
@@ -63,7 +64,7 @@ export default function PillarTable({ section, marker, tone }: { section: Sectio
             <div className="mb-4 flex gap-3">
               <span className="eyebrow pt-1 text-xs text-brand tabular-nums">{String(r + 1).padStart(2, '0')}</span>
               <h3 className="display text-xl leading-snug">
-                <RichText text={row[0]} />
+                <RichText text={row[0]} linkClassName={link} />
               </h3>
             </div>
             <dl className="space-y-3">
@@ -71,7 +72,7 @@ export default function PillarTable({ section, marker, tone }: { section: Sectio
                 <div key={c}>
                   <dt className={`eyebrow mb-1 text-[11px] ${t.muted}`}>{columns[c + 1]}</dt>
                   <dd className={`text-sm leading-relaxed ${t.body}`}>
-                    <RichText text={cell} />
+                    <RichText text={cell} linkClassName={link} />
                   </dd>
                 </div>
               ))}

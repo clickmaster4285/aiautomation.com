@@ -56,10 +56,10 @@ No `registration.json` was needed, because the site registers services in `conte
 - `components/pillar/`: the homepage/industry design system. It has:
   - the dot-pattern hero with breadcrumb, audit form and marquee
   - numbered section labels and display headings with an italic brand tail
-  - paper/grey/ink sections, tables that stack on mobile, linked service cards
+  - white and ink (black) sections with hairline dividers, card-grid lists, tables that stack on mobile, linked service cards
   - the homepage FAQ (answers in the HTML) and the CTA band
 - **"On this page" bar:**
-  - sticky in the right gutter at ≥1280px, with active-section highlight and progress
+  - sticky in the right gutter at ≥1280px, with active-section highlight and progress; turns dark over black sections
   - collapsible under the hero on smaller screens
 - **Per-section fields:** `eyebrow` (label and contents entry) and `tone` (background).
 - **Scope:** other service pages still use `ServiceTemplate`.

@@ -1,55 +1,52 @@
 'use client';
-
-// "On this page" for the pillar template.
-// - Desktop (xl+): sticky panel in the right gutter, highlights the section in view and shows progress.
-// - Below xl: a collapsible <details> list (rendered by PillarPage under the hero, variant="inline").
-// Active section tracking uses IntersectionObserver on the section ids PillarPage renders.
+// components/pillar/PillarToc.tsx
+// "On this page" contents for the pillar template.
+//   variant="sidebar" (default): sticky card in the right gutter on xl screens, with active-section
+//     highlight, a progress bar and the audit CTA. It switches to a dark style while the active
+//     section is an ink (black) section, so it never sits as a white box on black.
+//   variant="inline": collapsible list under the hero on smaller screens.
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { ChevronDown } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 
-export type TocItem = { id: string; label: string; marker: string };
+export type TocItem = { id: string; label: string; marker: string; dark?: boolean };
 
+/** Id of the section currently in the reading band (20%–40% from the top of the viewport). */
 function useActiveId(ids: string[]) {
   const [active, setActive] = useState(ids[0]);
   useEffect(() => {
     const els = ids.map((id) => document.getElementById(id)).filter((el): el is HTMLElement => !!el);
     if (!els.length) return;
-    const visible = new Map<string, number>();
-    const io = new IntersectionObserver(
+    const obs = new IntersectionObserver(
       (entries) => {
-        for (const e of entries) {
-          if (e.isIntersecting) visible.set(e.target.id, e.boundingClientRect.top);
-          else visible.delete(e.target.id);
-        }
-        // The topmost section in the reading band wins.
-        const first = ids.find((id) => visible.has(id));
-        if (first) setActive(first);
+        const hit = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
+        if (hit) setActive(hit.target.id);
       },
       { rootMargin: '-20% 0px -60% 0px' }
     );
-    els.forEach((el) => io.observe(el));
-    return () => io.disconnect();
+    els.forEach((el) => obs.observe(el));
+    return () => obs.disconnect();
   }, [ids]);
   return active;
 }
 
 export default function PillarToc({ items, variant = 'sidebar' }: { items: TocItem[]; variant?: 'sidebar' | 'inline' }) {
-  const ids = items.map((i) => i.id);
+  const [ids] = useState(() => items.map((i) => i.id));
   const active = useActiveId(ids);
-  const activeIndex = Math.max(0, ids.indexOf(active));
+  const index = Math.max(0, items.findIndex((i) => i.id === active));
+  const pad = (n: number) => String(n).padStart(2, '0');
 
   if (variant === 'inline') {
     return (
       <details className="group border border-border bg-paper">
-        <summary className="flex cursor-pointer list-none items-center justify-between px-5 py-4 [&::-webkit-details-marker]:hidden">
-          <span className="eyebrow text-xs text-ink">On this page</span>
-          <ChevronDown className="h-4 w-4 text-muted-foreground transition-transform group-open:rotate-180" aria-hidden="true" />
+        <summary className="eyebrow flex cursor-pointer list-none items-center justify-between px-5 py-4 text-xs">
+          On this page
+          <span className="text-muted-foreground transition-transform group-open:rotate-45">+</span>
         </summary>
-        <ol className="grid grid-cols-1 gap-px border-t border-border bg-border sm:grid-cols-2">
+        <ol className="grid gap-x-8 border-t border-border px-5 py-4 sm:grid-cols-2">
           {items.map((item) => (
-            <li key={item.id} className="bg-paper">
-              <a href={`#${item.id}`} className="flex gap-3 px-5 py-3 text-sm text-ink/80 transition-colors hover:text-brand">
+            <li key={item.id}>
+              <a href={`#${item.id}`} className="flex gap-3 py-1.5 text-sm text-ink/80 hover:text-brand">
                 <span className="eyebrow pt-0.5 text-[11px] text-brand tabular-nums">{item.marker}</span>
                 {item.label}
               </a>
@@ -60,47 +57,55 @@ export default function PillarToc({ items, variant = 'sidebar' }: { items: TocIt
     );
   }
 
+  const dark = !!items[index]?.dark;
   return (
-    <nav aria-label="On this page" className="border border-border bg-paper/95 shadow-[0_8px_30px_rgba(0,0,0,0.06)] backdrop-blur">
-      <div className="flex items-center justify-between border-b border-border px-5 py-4">
-        <span className="eyebrow text-xs text-ink">On this page</span>
-        <span className="eyebrow text-xs text-muted-foreground tabular-nums">
-          {String(activeIndex + 1).padStart(2, '0')} / {String(items.length).padStart(2, '0')}
+    <nav
+      aria-label="On this page"
+      className={`border transition-colors duration-500 ${
+        dark ? 'border-white/15 bg-ink text-white' : 'border-border bg-paper text-ink'
+      }`}
+    >
+      <div className="flex items-center justify-between px-5 pb-3 pt-4">
+        <span className="eyebrow text-xs">On this page</span>
+        <span className={`eyebrow text-xs tabular-nums ${dark ? 'text-white/60' : 'text-muted-foreground'}`}>
+          {pad(index + 1)} / {pad(items.length)}
         </span>
       </div>
-      {/* Reading progress through the sections */}
-      <div className="h-0.5 bg-border" aria-hidden="true">
-        <div
-          className="h-full bg-brand transition-[width] duration-300"
-          style={{ width: `${((activeIndex + 1) / items.length) * 100}%` }}
-        />
+      <div className={`h-0.5 ${dark ? 'bg-white/10' : 'bg-border'}`}>
+        <div className="h-full bg-brand transition-all duration-300" style={{ width: `${((index + 1) / items.length) * 100}%` }} />
       </div>
       <ol className="max-h-[calc(100svh-19rem)] overflow-y-auto py-1.5">
-        {items.map((item) => {
-          const on = item.id === active;
+        {items.map((item, i) => {
+          const on = i === index;
           return (
             <li key={item.id}>
               <a
                 href={`#${item.id}`}
                 aria-current={on ? 'location' : undefined}
                 className={`flex gap-3 border-l-2 px-5 py-1.5 text-sm leading-snug transition-colors ${
-                  on ? 'border-brand bg-brand/5 text-ink' : 'border-transparent text-muted-foreground hover:text-ink'
+                  on
+                    ? `border-brand ${dark ? 'bg-white/[0.06] text-white' : 'bg-brand/[0.06] text-ink'}`
+                    : `border-transparent ${dark ? 'text-white/60 hover:text-white' : 'text-ink/70 hover:text-ink'}`
                 }`}
               >
-                <span className={`eyebrow pt-0.5 text-[11px] tabular-nums ${on ? 'text-brand' : ''}`}>{item.marker}</span>
-                <span>{item.label}</span>
+                <span className={`eyebrow pt-0.5 text-[11px] tabular-nums ${on ? 'text-brand' : dark ? 'text-white/40' : 'text-muted-foreground'}`}>
+                  {item.marker}
+                </span>
+                {item.label}
               </a>
             </li>
           );
         })}
       </ol>
-      <div className="border-t border-border p-4">
+      <div className={`border-t p-4 ${dark ? 'border-white/15' : 'border-border'}`}>
         <Link
           href="/free-automation-audit"
-          data-cta-position="toc"
-          className="flex items-center justify-center gap-2 bg-ink px-4 py-3 text-sm text-white transition-colors hover:bg-brand"
+          className={`flex items-center justify-center gap-2 py-3 text-sm font-medium transition-colors ${
+            dark ? 'bg-brand text-white hover:bg-brand/90' : 'bg-ink text-white hover:bg-brand'
+          }`}
         >
-          Book a Free Audit <span aria-hidden="true">→</span>
+          Book a Free Audit
+          <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </Link>
       </div>
     </nav>

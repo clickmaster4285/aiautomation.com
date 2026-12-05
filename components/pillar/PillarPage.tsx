@@ -2,7 +2,8 @@
 // Pillar template (ServiceContent.template === 'pillar'), built from the homepage / industry design system:
 // dot-pattern hero with audit form + marquee, numbered label rows, display headings with an italic brand
 // tail, paper / secondary / ink rhythm, homepage FAQ (answers in the HTML) and the ink CTA band.
-// A sticky "On this page" bar sits in the right gutter on xl screens; below xl it is a collapsible list.
+// A sticky "On this page" bar sits in the right gutter from lg (1024px; narrower until xl), dark over
+// ink sections; below lg it is a collapsible list under the hero.
 import type { ServiceContent, Section } from '@/content/type';
 import FAQ from '@/components/landingPage/FAQ';
 import CtaBand from '@/components/landingPage/CtaBand';
@@ -39,6 +40,7 @@ export default function PillarPage({
     id: headingId(s.heading),
     label: s.eyebrow || s.heading || '',
     marker: pad(i + 1),
+    dark: s.tone === 'ink',
   }));
   if (faq) toc.push({ id: 'faq', label: 'FAQ', marker: pad(toc.length + 1) });
 
@@ -54,24 +56,32 @@ export default function PillarPage({
       )}
 
       <div className="relative">
-        {/* Below xl: collapsible contents under the hero */}
-        <div className="border-b border-border bg-paper py-6 xl:hidden">
+        {/* Below lg: collapsible contents under the hero */}
+        <div className="border-b border-border bg-paper py-6 lg:hidden">
           <div className="mx-auto max-w-[84vw] px-6">
             <PillarToc items={toc} variant="inline" />
           </div>
         </div>
 
         {body.map((section, i) => {
-          const tone: Tone = section.tone ?? (i % 2 === 0 ? 'paper' : 'secondary');
+          const tone: Tone = section.tone ?? 'paper';
+          const prev = body[i - 1]?.tone ?? 'paper';
+          // White sections next to each other are separated by a hairline inside the container.
+          const rule = i > 0 && tone !== 'ink' && prev !== 'ink';
           return (
             <section
               key={i}
               id={headingId(section.heading)}
               className={`scroll-mt-24 py-16 md:py-24 ${toneBg[tone]}`}
             >
+              {rule && (
+                <div className="mx-auto -mt-16 mb-16 max-w-[84vw] px-6 md:-mt-24 md:mb-24" aria-hidden="true">
+                  <div className="border-t border-border lg:mr-[calc(16rem+2rem)] xl:mr-[calc(20rem+3rem)]" />
+                </div>
+              )}
               <div className="mx-auto max-w-[84vw] px-6">
-                {/* Leave the right gutter free for the contents bar on xl screens */}
-                <div className="xl:pr-[calc(20rem+3rem)]">
+                {/* Leave the right gutter free for the contents bar from lg */}
+                <div className="lg:pr-[calc(16rem+2rem)] xl:pr-[calc(20rem+3rem)]">
                   <Body section={section} marker={pad(i + 1)} tone={tone} />
                 </div>
               </div>
@@ -79,8 +89,8 @@ export default function PillarPage({
           );
         })}
 
-        {/* xl+: sticky contents bar in the right gutter, aligned with the content container's edge */}
-        <aside className="pointer-events-none absolute inset-y-0 right-[calc(8vw+1.5rem)] hidden w-80 xl:block">
+        {/* lg+: sticky contents bar in the right gutter, aligned with the content container's edge */}
+        <aside className="pointer-events-none absolute inset-y-0 right-[calc(8vw+1.5rem)] hidden w-64 lg:block xl:w-80">
           <div className="pointer-events-auto sticky top-24 pt-8">
             <PillarToc items={toc} />
           </div>

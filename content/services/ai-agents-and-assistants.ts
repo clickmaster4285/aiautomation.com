@@ -50,7 +50,7 @@ export const aiAgentsAndAssistants: ServiceContent = {
     {
       type: 'text',
       eyebrow: 'At a glance',
-      tone: 'secondary',
+      tone: 'ink',
       heading: 'AI Agents and Assistants at a Glance',
       content: [
         '• **What they are:** conversational AI that answers questions from your own content and, where you allow it, takes actions such as booking, looking up an order or updating a record.\n• **What we build:** [AI chatbot development](/services/ai-chatbots) for your website and messaging apps, [AI voice agent development](/services/ai-voice-agents) for phone calls, [AI knowledge assistants](/services/ai-knowledge-assistants) for staff, [AI agent development](/services/ai-agent-development) for multi-step tasks, and [customer support automation](/solutions/customer-support-automation) across your help desk.\n• **Where they run:** on your website, WhatsApp or Messenger, a phone number, Slack or Teams, and inside your help desk and CRM.\n• **Who decides:** each assistant has a written scope. Complaints, money, medical, legal and account-security questions go to a person with the conversation attached.\n• **How to start:** a [free automation audit](/free-automation-audit) of the questions, calls or tasks you want to hand over, with no obligation to go further.',
@@ -221,7 +221,7 @@ export const aiAgentsAndAssistants: ServiceContent = {
     {
       type: 'text',
       eyebrow: 'Choosing what to build',
-      tone: 'secondary',
+      tone: 'ink',
       heading: 'Chatbot, Voice Agent, Knowledge Assistant or AI Agent: How to Choose',
       content: [
         'Start with the least autonomy that solves the problem. An assistant that only answers questions is quicker to build, easier to test and safer to launch than one that changes records. Add actions once the answers are reliable, and add autonomy once the actions are. Our guide to [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) covers the last step in more depth.',
@@ -373,7 +373,7 @@ export const aiAgentsAndAssistants: ServiceContent = {
     {
       type: 'text',
       eyebrow: 'After launch',
-      tone: 'secondary',
+      tone: 'ink',
       heading: 'After Launch: How to Tell If an Assistant Is Working',
       content: [
         'An assistant is never finished. Your prices, policies and products change, customers ask new questions and models are updated. The routine work after launch is reading what the assistant did and fixing the content behind it. These are the measures we review with clients, because each one points to a specific fix:',
@@ -424,7 +424,7 @@ export const aiAgentsAndAssistants: ServiceContent = {
     {
       type: 'text',
       eyebrow: 'Cost',
-      tone: 'secondary',
+      tone: 'ink',
       heading: 'What AI Agents and Assistants Cost',
       content: [
         'We do not publish fixed prices, because the same request can be a single website chatbot or a set of assistants across chat, phone and the help desk. Every proposal ties the fee to concrete deliverables: the audit, the plan, the build and any ongoing support. You pay platform, telephony and AI usage costs directly to the providers, so there is no mark-up hidden in a licence fee.',
@@ -526,7 +526,7 @@ export const aiAgentsAndAssistants: ServiceContent = {
       tone: 'secondary',
       heading: 'Related AI Services and Guides',
       content: [
-        '• **The other half of our AI services:** [AI process automation](/services/ai-automation) for workflows, RPA, reporting and custom AI.\n• **Solutions built on these assistants:** [AI agents](/solutions/ai-agents), [AI chatbots](/solutions/ai-chatbots), [AI voice agents](/solutions/ai-voice-agents) and [appointment booking automation](/solutions/appointment-booking-automation).\n• **Software and platforms:** [AI agent platforms](/products/ai-agents-platforms) and [multi-agent systems](/products/ai-agents-platforms/multi-agent-systems).\n• **Sales and leads:** [AI lead generation](/services/ai-lead-generation) and [lead generation automation](/solutions/lead-generation-automation).\n• **By industry:** [all industries we work with](/industries).\n• **Guides:** [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation).\n• **Everything we offer:** [all AI automation services](/services) and [how we work](/about#our-approach).',
+        '• **Our other AI services:** [AI process automation](/services/ai-automation) for workflows, RPA, reporting and custom AI, and [data and integration services](/services/data-and-integration) for documents and connected systems.\n• **Solutions built on these assistants:** [AI agents](/solutions/ai-agents), [AI chatbots](/solutions/ai-chatbots), [AI voice agents](/solutions/ai-voice-agents) and [appointment booking automation](/solutions/appointment-booking-automation).\n• **Software and platforms:** [AI agent platforms](/products/ai-agents-platforms) and [multi-agent systems](/products/ai-agents-platforms/multi-agent-systems).\n• **Sales and leads:** [business growth automation](/services/business-growth-automation), [AI lead generation](/services/ai-lead-generation) and [lead generation automation](/solutions/lead-generation-automation).\n• **By industry:** [all industries we work with](/industries).\n• **Guides:** [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation).\n• **Everything we offer:** [all AI automation services](/services) and [how we work](/about#our-approach).',
       ],
     },
 

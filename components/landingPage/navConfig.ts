@@ -122,6 +122,7 @@ export const NAV_MENUS: NavMenu[] = [
       },
       {
         heading: 'Business Growth Automation',
+        href: '/services/business-growth-automation',
         links: [
           { label: 'AI Lead Generation', href: '/services/ai-lead-generation', description: 'Capture, qualify and route leads', icon: Target },
           { label: 'Sales Automation', href: '/solutions/sales-automation', description: 'Pipeline updates and follow-up', icon: TrendingUp },
@@ -132,6 +133,7 @@ export const NAV_MENUS: NavMenu[] = [
       },
       {
         heading: 'Data & Integration',
+        href: '/services/data-and-integration',
         links: [
           { label: 'Document Automation', href: '/solutions/document-automation', description: 'Extract, classify and file documents', icon: FileText },
           { label: 'AI Integration Services', href: '/products/general-ai-automation/ai-integration-services', description: 'Connect AI to your systems and data', icon: Plug },

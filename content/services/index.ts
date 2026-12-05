@@ -4,6 +4,8 @@ import { ServiceContent } from '../type';
 // ── Core automation ──
 import { aiAutomation } from './ai-automation'; // pillar for the AI Automation menu group
 import { aiAgentsAndAssistants } from './ai-agents-and-assistants'; // pillar for the AI Agents & Assistants menu group
+import { businessGrowthAutomation } from './business-growth-automation'; // pillar for the Business Growth Automation menu group
+import { dataAndIntegration } from './data-and-integration'; // pillar for the Data & Integration menu group
 import { aiWorkflowAutomation } from './ai-workflow-automation';
 import { aiWorkflowAutomationService } from './ai-workflow-automation-service';
 import { businessProcessAutomation } from './business-process-automation';
@@ -48,6 +50,8 @@ export const serviceContent: Record<string, ServiceContent> = {
   // Core automation
   'ai-automation': aiAutomation,
   'ai-agents-and-assistants': aiAgentsAndAssistants,
+  'business-growth-automation': businessGrowthAutomation,
+  'data-and-integration': dataAndIntegration,
   'ai-workflow-automation': aiWorkflowAutomation,
   'ai-workflow-automation-service': aiWorkflowAutomationService,
   'business-process-automation': businessProcessAutomation,
@@ -103,6 +107,7 @@ export const serviceCategories: ServiceCategory[] = [
       { title: 'Business Process Automation', slug: 'business-process-automation', description: 'End-to-end automation of business processes.' },
       { title: 'Robotic Process Automation (RPA)', slug: 'robotic-process-automation', description: 'Deploy software robots to handle rule-based tasks.' },
       { title: 'AI Reporting Automation', slug: 'ai-reporting-automation', description: 'Automated reports and dashboards with AI summaries.' },
+      { title: 'Data & Integration', slug: 'data-and-integration', description: 'Overview: document automation, app-to-app integration and AI connected to your data, and where to start.' },
     ],
   },
   {
@@ -118,6 +123,7 @@ export const serviceCategories: ServiceCategory[] = [
       { title: 'AI Voice Agents', slug: 'ai-voice-agents', description: 'Voice assistants for hands-free operations.' },
       { title: 'AI Knowledge Assistants', slug: 'ai-knowledge-assistants', description: 'Assistants that retrieve and summarize knowledge.' },
       { title: 'AI Lead Generation', slug: 'ai-lead-generation', description: 'AI-powered lead generation and qualification systems.' },
+      { title: 'Business Growth Automation', slug: 'business-growth-automation', description: 'Overview: lead generation, sales, marketing, CRM and appointment automation, and where to start.' },
     ],
   },
   {
