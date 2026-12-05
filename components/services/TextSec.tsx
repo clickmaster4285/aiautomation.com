@@ -3,6 +3,7 @@
 import { motion } from 'framer-motion';
 import { Section } from '@/content/type';
 import { fadeInUp, staggerContainer } from '../services/Shared/animation';
+import { RichText } from '@/components/solutions/sections/variants/RichText';
 
 // Words that get the brand color in the heading.
 // Matched case-insensitively against the word with punctuation stripped.
@@ -60,10 +61,10 @@ export default function TextSec({ section }: { section: Section }) {
                         {part}
                       </strong>
                     ) : (
-                      <span key={i}>{part}</span>
+                      <RichText key={i} text={part} />
                     )
                   )
-                : numText}
+                : <RichText text={numText} />}
             </span>
           </div>
         );
@@ -88,10 +89,10 @@ export default function TextSec({ section }: { section: Section }) {
                         {part}
                       </strong>
                     ) : (
-                      <span key={i}>{part}</span>
+                      <RichText key={i} text={part} />
                     )
                   )
-                : bulletText}
+                : <RichText text={bulletText} />}
             </span>
           </div>
         );
@@ -126,7 +127,7 @@ export default function TextSec({ section }: { section: Section }) {
 
       return (
         <p key={index} className="text-gray-700 leading-relaxed text-center">
-          {line}
+          <RichText text={line} />
         </p>
       );
     });
@@ -213,6 +214,29 @@ export default function TextSec({ section }: { section: Section }) {
             ))}
           </motion.div>
         </motion.div>
+
+        {/* Diagram: served as-is (no next/image re-encoding) so its text stays sharp. */}
+        {section.figure && (
+          <figure className="mx-auto mt-12 max-w-6xl">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={section.figure.src}
+              srcSet={section.figure.srcSet}
+              sizes="(min-width: 1280px) 1152px, 92vw"
+              alt={section.figure.alt}
+              width={section.figure.width}
+              height={section.figure.height}
+              loading="lazy"
+              decoding="async"
+              className="h-auto w-full rounded-xl border border-border bg-white"
+            />
+            {section.figure.caption && (
+              <figcaption className="mt-3 text-center text-sm text-gray-500">
+                {section.figure.caption}
+              </figcaption>
+            )}
+          </figure>
+        )}
       </div>
     </section>
   );

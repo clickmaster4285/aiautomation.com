@@ -136,6 +136,7 @@ export function getStaticPages(): string[] {
 // so we return a flat list of the 11 live service URLs with no sub-pages.
 export function getServices(): { path: string; subPages: string[] }[] {
   return [
+    { path: '/services/ai-automation', subPages: [] },
     { path: '/services/ai-workflow-automation', subPages: [] },
     { path: '/services/business-process-automation', subPages: [] },
     { path: '/services/robotic-process-automation', subPages: [] },

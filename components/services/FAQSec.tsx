@@ -6,6 +6,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Plus, Minus, Phone, MessageCircle } from 'lucide-react';
 import { Section } from '@/content/type';
 import { fadeInUp, staggerContainer } from '../services/Shared/animation';
+import { RichText } from '@/components/solutions/sections/variants/RichText';
 
 interface FAQSecProps {
   section: Section;
@@ -140,7 +141,7 @@ export default function FAQSec({ section }: FAQSecProps) {
                       >
                         <div className="px-5 pb-5 sm:px-6 sm:pb-6">
                           <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-                            {item.description}
+                            <RichText text={item.description} />
                           </p>
                         </div>
                       </motion.div>

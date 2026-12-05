@@ -2,6 +2,7 @@
 import { ServiceContent } from '../type';
 
 // ── Core automation ──
+import { aiAutomation } from './ai-automation'; // pillar for the AI Automation menu group
 import { aiWorkflowAutomation } from './ai-workflow-automation';
 import { aiWorkflowAutomationService } from './ai-workflow-automation-service';
 import { businessProcessAutomation } from './business-process-automation';
@@ -44,6 +45,7 @@ import DefaultTemplate from '@/components/templates/ServiceTemplate';
 // ── Service content map ──
 export const serviceContent: Record<string, ServiceContent> = {
   // Core automation
+  'ai-automation': aiAutomation,
   'ai-workflow-automation': aiWorkflowAutomation,
   'ai-workflow-automation-service': aiWorkflowAutomationService,
   'business-process-automation': businessProcessAutomation,
@@ -94,6 +96,7 @@ export const serviceCategories: ServiceCategory[] = [
     heroTitle: 'Core Automation Solutions',
     heroDescription: 'Streamline operations, reduce errors, and scale effortlessly with our core automation services.',
     services: [
+      { title: 'AI Automation', slug: 'ai-automation', description: 'Overview: workflows, processes, RPA, reporting, custom AI and strategy, and which one you need.' },
       { title: 'AI Workflow Automation', slug: 'ai-workflow-automation', description: 'Automate repetitive tasks and complex workflows with AI.' },
       { title: 'Business Process Automation', slug: 'business-process-automation', description: 'End-to-end automation of business processes.' },
       { title: 'Robotic Process Automation (RPA)', slug: 'robotic-process-automation', description: 'Deploy software robots to handle rule-based tasks.' },

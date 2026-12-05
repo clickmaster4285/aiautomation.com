@@ -60,7 +60,8 @@ import {
 } from 'lucide-react';
 
 export type NavLink = { label: string; href: string; description?: string; icon?: LucideIcon };
-export type NavGroup = { heading: string; links: NavLink[] };
+/** href: optional pillar page the group heading links to. */
+export type NavGroup = { heading: string; href?: string; links: NavLink[] };
 export type NavMenu = {
   id: string;
   label: string;
@@ -98,6 +99,7 @@ export const NAV_MENUS: NavMenu[] = [
     groups: [
       {
         heading: 'AI Automation',
+        href: '/services/ai-automation',
         links: [
           { label: 'AI Workflow Automation', href: '/services/ai-workflow-automation', description: 'Multi-step workflows with AI decisions', icon: Workflow },
           { label: 'Business Process Automation', href: '/services/business-process-automation', description: 'End-to-end processes across teams', icon: RefreshCw },

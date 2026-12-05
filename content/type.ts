@@ -59,6 +59,12 @@ export interface Section {
     fadeEdges?: boolean;
   };
   cta?: { text: string; link: string; primary?: boolean };
+  /** Pillar template only: label shown in the section's label row (e.g. "How it works"). */
+  eyebrow?: string;
+  /** Pillar template only: section background. Defaults alternate paper / secondary. */
+  tone?: 'paper' | 'secondary' | 'ink';
+  /** Diagram shown under a text section (services TextSec). Separate from `image`, which TextSec ignores. */
+  figure?: { src: string; srcSet?: string; alt: string; width: number; height: number; caption?: string };
 }
 
 export interface ServiceContent {
@@ -66,8 +72,13 @@ export interface ServiceContent {
   title: string;
   metaDescription?: string;
   keywords?: string;
-  template?: 'default' | 'workflow' | 'dark' | 'light';
+  /** 'pillar' renders with components/pillar (homepage design system) instead of ServiceTemplate. */
+  template?: 'default' | 'workflow' | 'dark' | 'light' | 'pillar';
   path?: string;
+  /** Emit FAQPage JSON-LD from the page's faq section (opt-in per page). */
+  faqSchema?: boolean;
+  /** Open Graph image path (1200x630). Falls back to the site default. */
+  ogImage?: string;
   sections: Section[];
 }
 

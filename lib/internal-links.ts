@@ -114,6 +114,12 @@ export const SERVICE_SOLUTION_LINKS: Record<string, { href: string; label: strin
     { href: "/solutions/ai-voice-agents/for-law-firms", label: "AI Voice Agents for Law Firms" },
     { href: "/solutions/ai-voice-agents/for-real-estate", label: "AI Voice Agents for Real Estate" },
   ],
+  "ai-automation": [
+    { href: "/solutions/ai-workflow-automation", label: "AI Workflow Automation" },
+    { href: "/solutions/business-process-automation", label: "Business Process Automation" },
+    { href: "/solutions/reporting-automation", label: "Reporting Automation" },
+    { href: "/solutions/document-automation", label: "Document Automation" },
+  ],
   "ai-workflow-automation": [
     { href: "/solutions/ai-workflow-automation", label: "AI Workflow Automation" },
     { href: "/solutions/ai-workflow-automation/for-healthcare", label: "Workflow Automation for Healthcare" },
@@ -160,6 +166,12 @@ export const BLOG_RESOURCE_LINKS = [
 const PR = "/products";
 
 export const SERVICE_PRODUCT_LINKS: Record<string, string[]> = {
+  "ai-automation": [
+    `${PR}/general-ai-automation/end-to-end-ai-automation`,
+    `${PR}/general-ai-automation/custom-ai-automation-software`,
+    `${PR}/ai-workflow-business-process-automation/business-process-automation-software`,
+    `${PR}/general-ai-automation/ai-process-optimization`,
+  ],
   "ai-workflow-automation": [
     `${PR}/ai-workflow-business-process-automation/ai-workflow-automation-software`,
     `${PR}/ai-workflow-business-process-automation/ai-task-automation`,
