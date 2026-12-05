@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Section, SectionItem } from '@/content/type';
 import { Marker, Dot, splitHeading } from '../landingPage/Shared';
+import { RichText } from '@/components/solutions/sections/variants/RichText';
 
 const INITIAL_LIMIT = 6;
 
@@ -90,7 +91,7 @@ export default function GridSec({ section }: { section: Section }) {
                         key={cIdx}
                         className="px-5 md:px-6 py-5 text-sm md:text-base text-muted-foreground group-hover:text-white/70 leading-relaxed align-top"
                       >
-                        {cell}
+                        <RichText text={cell} />
                       </td>
                     ))}
                   </motion.tr>
@@ -126,7 +127,7 @@ export default function GridSec({ section }: { section: Section }) {
                   </h3>
 
                   <p className="text-sm text-muted-foreground group-hover:text-white/70">
-                    {s.description}
+                    <RichText text={s.description} />
                   </p>
 
                   <div className="mt-4 eyebrow text-muted-foreground group-hover:text-brand text-xs">
@@ -152,7 +153,7 @@ export default function GridSec({ section }: { section: Section }) {
                   </h3>
 
                   <p className="text-md text-muted-foreground group-hover:text-white/70">
-                    {s.description}
+                    <RichText text={s.description} />
                   </p>
 
                   <div className="mt-6 eyebrow text-muted-foreground group-hover:text-brand">
@@ -162,6 +163,24 @@ export default function GridSec({ section }: { section: Section }) {
               ))}
             </div>
           </div>
+        )}
+
+        {/* Diagram under the grid/table: served as-is so its text stays sharp. */}
+        {section.figure && (
+          <figure className="mx-auto mt-10 max-w-6xl">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={section.figure.src}
+              srcSet={section.figure.srcSet}
+              sizes="(min-width: 1280px) 1152px, 92vw"
+              alt={section.figure.alt}
+              width={section.figure.width}
+              height={section.figure.height}
+              loading="lazy"
+              decoding="async"
+              className="h-auto w-full border border-border bg-white"
+            />
+          </figure>
         )}
 
         {/* Show More / Show Less */}

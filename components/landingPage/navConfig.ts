@@ -60,7 +60,8 @@ import {
 } from 'lucide-react';
 
 export type NavLink = { label: string; href: string; description?: string; icon?: LucideIcon };
-export type NavGroup = { heading: string; links: NavLink[] };
+/** href: optional pillar page the group heading links to. */
+export type NavGroup = { heading: string; href?: string; links: NavLink[] };
 export type NavMenu = {
   id: string;
   label: string;
@@ -98,6 +99,7 @@ export const NAV_MENUS: NavMenu[] = [
     groups: [
       {
         heading: 'AI Automation',
+        href: '/services/ai-automation',
         links: [
           { label: 'AI Workflow Automation', href: '/services/ai-workflow-automation', description: 'Multi-step workflows with AI decisions', icon: Workflow },
           { label: 'Business Process Automation', href: '/services/business-process-automation', description: 'End-to-end processes across teams', icon: RefreshCw },
@@ -109,6 +111,7 @@ export const NAV_MENUS: NavMenu[] = [
       },
       {
         heading: 'AI Agents & Assistants',
+        href: '/services/ai-agents-and-assistants',
         links: [
           { label: 'AI Agent Development', href: '/services/ai-agent-development', description: 'Agents that use your tools and data', icon: Brain },
           { label: 'AI Voice Agent Development', href: '/services/ai-voice-agents', description: 'Answer, qualify and book by phone', icon: PhoneCall },
@@ -119,6 +122,7 @@ export const NAV_MENUS: NavMenu[] = [
       },
       {
         heading: 'Business Growth Automation',
+        href: '/services/business-growth-automation',
         links: [
           { label: 'AI Lead Generation', href: '/services/ai-lead-generation', description: 'Capture, qualify and route leads', icon: Target },
           { label: 'Sales Automation', href: '/solutions/sales-automation', description: 'Pipeline updates and follow-up', icon: TrendingUp },
@@ -129,6 +133,7 @@ export const NAV_MENUS: NavMenu[] = [
       },
       {
         heading: 'Data & Integration',
+        href: '/services/data-and-integration',
         links: [
           { label: 'Document Automation', href: '/solutions/document-automation', description: 'Extract, classify and file documents', icon: FileText },
           { label: 'AI Integration Services', href: '/products/general-ai-automation/ai-integration-services', description: 'Connect AI to your systems and data', icon: Plug },

@@ -11,6 +11,8 @@ import { SERVICE_SOLUTION_LINKS, SERVICE_PRODUCT_LINKS } from '@/lib/internal-li
 import { RelatedCards } from '@/components/seo/RelatedCards';
 import { productCards } from '@/lib/product-cards';
 import { HubJsonLd } from '@/components/seo/HubJsonLd';
+import PillarPage from '@/components/pillar/PillarPage';
+import { stripMarkup } from '@/components/solutions/sections/variants/RichText';
 
 // ── Only these services are live under /services/<slug> ──
 const activeServiceSlugs = new Set(allServices.map((s) => s.slug));
@@ -51,6 +53,7 @@ async function serviceMetadata(serviceSlug: string): Promise<Metadata> {
       title: service.title,
       description: service.metaDescription,
       type: 'website',
+      ...(service.ogImage ? { images: [{ url: service.ogImage, width: 1200, height: 630 }] } : {}),
     },
   };
 }
@@ -75,9 +78,17 @@ export default async function ServicePage({
   const related = SERVICE_SOLUTION_LINKS[serviceSlug] || [];
   const path = `/services/${serviceSlug}`;
   const name = allServices.find((s) => s.slug === serviceSlug)?.title ?? service.title;
+  // FAQPage markup mirrors the visible FAQ, only on pages that opt in.
+  const faqs = service.faqSchema
+    ? (service.sections.find((s) => s.type === 'faq')?.items ?? []).map((i) => ({
+        question: i.title ?? '',
+        answer: stripMarkup(i.description ?? ''),
+      }))
+    : undefined;
   return (
     <>
       <HubJsonLd
+        faqs={faqs}
         hub={{
           name,
           title: service.title,
@@ -90,7 +101,18 @@ export default async function ServicePage({
           ],
         }}
       />
-      <Template data={service} />
+      {service.template === 'pillar' ? (
+        <PillarPage
+          data={service}
+          crumbs={[
+            { label: 'Home', href: '/' },
+            { label: 'Services', href: '/services' },
+            { label: name, href: path },
+          ]}
+        />
+      ) : (
+        <Template data={service} />
+      )}
       <RelatedLinks title="Related solutions" links={related} />
       <RelatedCards
         eyebrow="Products"

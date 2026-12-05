@@ -116,7 +116,13 @@ function DesktopPanel({ menu, open, pathname, onNavigate }: { menu: NavMenu; ope
               return (
                 <div key={group.heading} className="min-w-0">
                   <p id={headingId} className="eyebrow mb-1 px-2.5 text-[11px] text-muted-foreground">
-                    {group.heading}
+                    {group.href ? (
+                      <Link href={group.href} onClick={onNavigate} className="hover:text-brand transition-colors">
+                        {group.heading} <span aria-hidden="true">→</span>
+                      </Link>
+                    ) : (
+                      group.heading
+                    )}
                   </p>
                   <ul aria-labelledby={headingId}>
                     {group.links.map((link) => (
@@ -269,7 +275,15 @@ export default function Nav() {
                     </Link>
                     {menu.groups.map((group) => (
                       <div key={group.heading} className="mb-3">
-                        <p className="eyebrow mb-1 text-[11px] text-muted-foreground">{group.heading}</p>
+                        <p className="eyebrow mb-1 text-[11px] text-muted-foreground">
+                          {group.href ? (
+                            <Link href={group.href} onClick={() => setMobileOpen(false)} className="inline-flex min-h-[44px] items-center hover:text-brand">
+                              {group.heading} <span aria-hidden="true" className="ml-1">→</span>
+                            </Link>
+                          ) : (
+                            group.heading
+                          )}
+                        </p>
                         <ul className="border-l border-border">
                           {group.links.map((link) => {
                             const Icon = link.icon;

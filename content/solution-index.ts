@@ -113,14 +113,14 @@ export const SERVICE_PAGES: ServicePage[] = [
   // ── AI Reporting Automation ──
   {
     url: '/services/ai-reporting-automation',
-    title: 'AI Reporting Automation | Reports That Build Themselves | Clickmasters',
+    title: 'AI Reporting Automation Services | Clickmasters',
     description:
       'Clickmasters builds reporting automation — recurring reports and live dashboards assembled from your systems automatically, with AI summaries of what changed and why it matters.',
     metaDescription:
-      'Reporting automation that builds recurring reports and live dashboards from your systems, with AI summaries of what changed and why it matters.',
+      'AI reporting automation services: recurring reports and dashboards built from your systems, checked, sent on schedule, with AI summaries a person reviews.',
     primaryKeyword:
-      'reporting automation (cluster: 15 direct keywords, "reporting automation" ~500 bucket at up to $200 CPC small cluster, strong commercial intent; validate before prioritizing)',
-    keywords: ['reporting automation', 'ai reporting automation'],
+      'AI reporting automation services (the bare term "reporting automation" belongs to /solutions/reporting-automation)',
+    keywords: ['ai reporting automation services', 'ai reporting automation', 'automated management reporting'],
     category: 'core-automation',
     internalLinks: [
       'AI Automation Agency pillar',

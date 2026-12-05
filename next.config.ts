@@ -114,7 +114,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/ai-agents-and-assistants',
-        destination: '/services/ai-agent-development',
+        destination: '/services/ai-agents-and-assistants',
         permanent: true,
       },
       {
@@ -308,11 +308,8 @@ const nextConfig: NextConfig = {
         destination: '/services/ai-workflow-automation',
         permanent: true,
       },
-      {
-        source: '/services/ai-agents-and-assistants',
-        destination: '/services/ai-agent-development',
-        permanent: true,
-      },
+      // /services/ai-agents-and-assistants is live again as the AI Agents & Assistants pillar page
+      // (content/services/ai-agents-and-assistants.ts); it used to redirect to /services/ai-agent-development.
       {
         source: '/services/automation-by-function',
         destination: '/solutions',
