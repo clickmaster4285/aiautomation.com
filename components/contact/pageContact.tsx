@@ -22,6 +22,7 @@ import {
 } from 'lucide-react';
 import HeroBreadcrumb from '@/components/shared/HeroBreadcrumb';
 import HeroCta from '@/components/shared/HeroCta';
+import { trackEvent } from '@/lib/analytics';
 
 type ContactPageProps = {
   /** H1: plain lead words, then the accented words. Defaults to the /contact heading. */
@@ -110,6 +111,7 @@ export default function ContactPage({
       }
 
       if (res.ok) {
+        trackEvent('generate_lead', { form_location: window.location.pathname === '/contact' ? 'contact' : 'audit' });
         setSubmitted(true);
         setTimeout(() => setSubmitted(false), 3000);
         setFormData({ name: '', email: '', phone: '', message: '' });

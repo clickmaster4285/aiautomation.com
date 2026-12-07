@@ -1,7 +1,8 @@
 // scripts/content-images/generate.mjs
 // Renders page diagrams (SVG strings from pages/<slug>.mjs) to WebP with sharp.
 //   node scripts/content-images/generate.mjs [slug ...]   (no args = every page script)
-// Output per image: public/images/<slug>/<file>.webp (3840px wide, lossless) + <file>-1920.webp.
+// Output per image: public/images/<slug>/<file>.webp (3840px wide, lossless) + <file>-2560.webp (palette)
+// + <file>-1920.webp + <file>-960.webp. Pages reference 960/1920/2560 (srcSet); the 3840px file is the master.
 // OG images (og: true): one 1200x630 lossy WebP (quality 90).
 // Also writes <contentDir>/10-images.md (file, size, alt, placement) for the SEO package.
 import fs from 'node:fs';
@@ -42,7 +43,17 @@ for (const file of scripts) {
       // Phone size: about 40 KB instead of about 70 KB for the 1920px file.
       const small = path.join(outDir, `${base}-960.webp`);
       await sharp(full).resize(960).webp({ lossless: true }).toFile(small);
-      rows.push({ ...img, files: [`${base}.webp`, `${base}-1920.webp`, `${base}-960.webp`], size: `3840x${Math.round(img.h * scale)} (+1920, +960)` });
+      // High-DPI size, the largest one pages reference (the diagram column is at most ~1,200 CSS px, so
+      // 2x screens need ~2,400px). Quantized to a 128-colour palette, then lossless: the diagrams are flat
+      // colour, so text stays as sharp as the 3840px file at a fraction of the size (max 63 KB vs 151 KB,
+      // measured 7 Dec 2026), under the 100 KB per-image budget.
+      const wide = path.join(outDir, `${base}-2560.webp`);
+      const palette = await sharp(svg, { density: 72 * (2560 / img.w) })
+        .resize(2560)
+        .png({ palette: true, colours: 128, dither: 0, effort: 10 })
+        .toBuffer();
+      await sharp(palette).webp({ lossless: true, effort: 6 }).toFile(wide);
+      rows.push({ ...img, files: [`${base}.webp`, `${base}-2560.webp`, `${base}-1920.webp`, `${base}-960.webp`], size: `3840x${Math.round(img.h * scale)} (+2560, +1920, +960)` });
     }
     console.log(`  ${page.slug}/${base}`);
   }
