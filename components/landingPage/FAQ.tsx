@@ -1,5 +1,4 @@
 import Image from "next/image";
-import { Plus } from "lucide-react";
 
 import { splitHeading } from "./Shared";
 
@@ -76,21 +75,19 @@ export default function FAQ({
               <details
                 key={faq.question}
                 open={idx === 0}
-                className="group border rounded-2xl transition-colors duration-300 border-gray-200 bg-white hover:border-gray-300 open:border-brand/40 open:bg-brand/5 open:shadow-sm"
+                className="faq-item group"
               >
-                <summary className="w-full flex items-center justify-between gap-3 p-4 sm:p-6 text-left cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-                  <h3 className="font-semibold text-sm sm:text-base text-gray-900 group-open:text-brand transition-colors">
+                <summary className="faq-summary">
+                  <h3 className="faq-question">
                     {faq.question}
                   </h3>
-                  <span
-                    aria-hidden="true"
-                    className="flex-shrink-0 w-7 h-7 sm:w-8 sm:h-8 rounded-full flex items-center justify-center transition-all duration-200 bg-gray-100 text-gray-500 group-open:bg-brand group-open:text-white group-open:rotate-45"
-                  >
-                    <Plus className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
+                  {/* Same plus shape as lucide Plus (M5 12h14, M12 5v14), styled in .faq-toggle svg. */}
+                  <span aria-hidden="true" className="faq-toggle">
+                    <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" /></svg>
                   </span>
                 </summary>
-                <div className="px-4 pb-4 sm:px-6 sm:pb-6">
-                  <p className="text-gray-600 text-sm leading-relaxed">{faq.answer}</p>
+                <div className="faq-answer">
+                  <p>{faq.answer}</p>
                 </div>
               </details>
             ))}

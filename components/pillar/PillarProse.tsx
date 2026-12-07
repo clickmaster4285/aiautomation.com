@@ -149,14 +149,14 @@ export default function PillarProse({ section, marker, tone }: { section: Sectio
                     </span>
                   ) : (
                     <span className="mb-6 flex items-center justify-between">
-                      <span className="h-2 w-8 bg-brand transition-[width] duration-500 ease-out group-hover:w-16" aria-hidden="true" />
+                      <span className="pillar-term-bar" aria-hidden="true" />
                       <span className={`eyebrow text-xs transition-colors group-hover:text-brand ${t.muted}`}>
                         {String(j + 1).padStart(2, '0')}
                       </span>
                     </span>
                   )}
                   {it.term && (
-                    <h3 className="display mb-3 text-xl leading-snug transition-colors group-hover:text-brand md:text-2xl">{it.term}</h3>
+                    <h3 className="pillar-term-title">{it.term}</h3>
                   )}
                   <p className={`text-[15px] leading-relaxed ${t.muted}`}>
                     <RichText text={it.rest} linkClassName={link} />

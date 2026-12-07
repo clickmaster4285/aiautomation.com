@@ -34,7 +34,7 @@ export function RichText({ text, linkClassName }: { text?: string | null; linkCl
           href={href}
           className={
             linkClassName ??
-            'ctx-link font-semibold text-brand underline decoration-brand/40 decoration-2 underline-offset-4 hover:decoration-brand transition-colors'
+            'ctx-link ctx-link-default'
           }
         >
           {label}

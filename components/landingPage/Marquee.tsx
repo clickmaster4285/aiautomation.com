@@ -15,7 +15,7 @@ export default function Marquee({ items = defaultItems }: { items?: string[] }) 
       aria-hidden={hidden ? "true" : undefined}
     >
       {items.map((t) => (
-        <li key={t} className="eyebrow mx-8 md:mx-12 inline-flex items-center gap-8 md:gap-12 whitespace-nowrap text-sm md:text-lg">
+        <li key={t} className="marquee-item">
           <span className="text-brand" aria-hidden="true">•</span>
           {t}
         </li>

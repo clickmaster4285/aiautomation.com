@@ -61,13 +61,11 @@ export function RelatedCards({
               ) : (
                 <Link
                   href={r.href}
-                  className="related-link block h-full bg-paper p-6 md:p-8 group hover:bg-ink hover:text-white transition-colors duration-500"
+                  className="related-link related-card group"
                 >
-                  <h3 className="display text-xl md:text-2xl mb-2">{r.title}</h3>
-                  {r.description && (
-                    <p className="text-sm text-muted-foreground group-hover:text-white/70 leading-relaxed">{r.description}</p>
-                  )}
-                  <span className="mt-4 inline-block eyebrow text-xs text-muted-foreground group-hover:text-brand">
+                  <h3 className="related-card-title">{r.title}</h3>
+                  {r.description && <p className="related-card-desc">{r.description}</p>}
+                  <span className="related-card-more">
                     Explore <span aria-hidden="true">→</span>
                   </span>
                 </Link>

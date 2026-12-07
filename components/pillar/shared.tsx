@@ -28,11 +28,8 @@ export function toneText(tone: Tone) {
   };
 }
 
-/** Quieter in-copy links than the site default: body colour, thin brand underline, brand on hover. */
-export const linkCls = (dark: boolean) =>
-  `font-medium underline decoration-1 underline-offset-[5px] transition-colors hover:text-brand ${
-    dark ? 'text-white decoration-white/40 hover:decoration-brand' : 'text-ink decoration-brand/50 hover:decoration-brand'
-  }`;
+/** Quieter in-copy links than the site default: body colour, thin brand underline, brand on hover (.pillar-link in globals.css). */
+export const linkCls = (dark: boolean) => (dark ? 'pillar-link pillar-link-dark' : 'pillar-link');
 
 export const headingId = (heading = '') =>
   heading
