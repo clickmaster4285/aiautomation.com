@@ -188,6 +188,37 @@
 }
 
 /* ----------------------------------
+   HERO ENTRANCE (homepage)
+   Movement only, no fade: the heading, text and CTA are visible from the first paint
+   and are never hidden waiting for JavaScript. Timings match the former GSAP entrance.
+-----------------------------------*/
+@keyframes hero-rise {
+  from {
+    transform: translateY(var(--hero-rise, 30px));
+  }
+
+  to {
+    transform: translateY(0);
+  }
+}
+
+.hero-title {
+  animation: hero-rise 1s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both;
+}
+
+.hero-meta {
+  --hero-rise: 20px;
+  animation: hero-rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.4s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-title,
+  .hero-meta {
+    animation: none;
+  }
+}
+
+/* ----------------------------------
    FLOAT
 -----------------------------------*/
 @keyframes float-y {

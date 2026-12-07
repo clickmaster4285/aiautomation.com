@@ -84,6 +84,36 @@ const iconMap: Record<string, LucideIcon> = {
   'AI Agent Development for SaaS Companies': Cloud,
 };
 
+// The hub shows over 200 cards, each with a category icon and an arrow. Rendering a full Lucide <svg>
+// per card made up most of the page's 275 KB of inline SVG (measured 7 Dec 2026), repeated again in the
+// RSC payload. Each icon
+// is now defined once as a <symbol> and every card references it with <use>, which draws the same
+// shape and inherits the card's text colour (including hover), so the cards look unchanged.
+const spriteIcons: LucideIcon[] = Array.from(new Set<LucideIcon>([...Object.values(iconMap), BrainCircuit, ArrowRight]));
+const spriteId = (icon: LucideIcon) => `solutions-icon-${spriteIcons.indexOf(icon)}`;
+
+function IconSprite() {
+  return (
+    <svg aria-hidden="true" focusable="false" width="0" height="0" style={{ position: 'absolute', width: 0, height: 0, overflow: 'hidden' }}>
+      <defs>
+        {spriteIcons.map((Icon) => (
+          <symbol key={spriteId(Icon)} id={spriteId(Icon)} viewBox="0 0 24 24">
+            <Icon />
+          </symbol>
+        ))}
+      </defs>
+    </svg>
+  );
+}
+
+function SpriteIcon({ icon, className }: { icon: LucideIcon; className: string }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <use href={`#${spriteId(icon)}`} />
+    </svg>
+  );
+}
+
 export default function SolutionsPage() {
   const allSolutions = getAllSolutions();
 
@@ -116,6 +146,7 @@ export default function SolutionsPage() {
   return (
     <>
       <HubJsonLd hub={hubSeo.solutions} />
+      <IconSprite />
       <HeroSection {...heroData} />
       
       <Section bg="paper" pattern="dots" className="py-20">
@@ -157,7 +188,7 @@ export default function SolutionsPage() {
                       >
                         <div className="mb-5 flex items-center gap-3">
                           <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-brand/30 bg-brand/10 text-brand transition-colors group-hover:bg-brand group-hover:text-white">
-                            <Icon className="h-5 w-5" aria-hidden="true" />
+                            <SpriteIcon icon={Icon} className="h-5 w-5" />
                           </div>
                           <h3 className="display line-clamp-2 text-lg transition-colors group-hover:text-brand md:text-xl">
                             {solution.heroHeading || solution.title}
@@ -168,7 +199,7 @@ export default function SolutionsPage() {
                         </p>
                         <div className="mt-auto flex items-center gap-2 eyebrow text-xs text-brand">
                           <span>Learn More</span>
-                          <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
+                          <SpriteIcon icon={ArrowRight} className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
                         </div>
                       </Link>
                     );

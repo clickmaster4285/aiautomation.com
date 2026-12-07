@@ -1,8 +1,7 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { gsap } from "gsap";
 import Image from "next/image";
 
 import { Dot } from "./Shared";
@@ -42,27 +41,10 @@ export default function Hero({
 
   const y = useTransform(scrollYProgress, [0, 1], [0, 120]);
 
-  useEffect(() => {
-    const ctx = gsap.context(() => {
-      gsap.from(".hero-title", {
-        y: 30,
-        opacity: 0,
-        duration: 1,
-        ease: "power4.out",
-        delay: 0.1,
-      });
-
-      gsap.from(".hero-meta", {
-        opacity: 0,
-        y: 20,
-        duration: 0.8,
-        delay: 0.4,
-        stagger: 0.1,
-      });
-    }, ref);
-
-    return () => ctx.revert();
-  }, []);
+  // Entrance motion is CSS (.hero-title / .hero-meta in globals.css): it starts with the first paint
+  // and only moves the content, never fades it. The previous GSAP `from({ opacity: 0 })` ran after
+  // hydration, so on slow phones the server-rendered heading, text and CTA were painted, then hidden
+  // again until the script loaded and the animation finished.
 
   const heroStats = stats
     .filter((stat) => {
