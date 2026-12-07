@@ -14,7 +14,7 @@ const IMG = '/images/services/ai-lead-generation';
 
 const fig = (file: string, alt: string, height: number, caption?: string) => ({
   src: `${IMG}/${file}-1920.webp`,
-  srcSet: `${IMG}/${file}-1920.webp 1920w, ${IMG}/${file}.webp 3840w`,
+  srcSet: `${IMG}/${file}-960.webp 960w, ${IMG}/${file}-1920.webp 1920w, ${IMG}/${file}.webp 3840w`,
   alt,
   width: 1920,
   height,
@@ -57,7 +57,7 @@ export const aiLeadGeneration: ServiceContent = {
       tone: 'ink',
       heading: 'AI Lead Generation Services at a Glance',
       content: [
-        '• **What we do:** build the system that responds to, qualifies, scores, routes and follows up every lead your business already attracts.\n• **Channels:** web forms, ad lead forms, website chat, inbound email, phone calls and missed calls. Inbound and opted-in contacts only: no bought lists or scraping.\n• **Where it runs:** inside the CRM you already use, such as HubSpot, Salesforce or GoHighLevel, connected with n8n, Make or Zapier.\n• **Who closes:** your salespeople. The system gets them to the right leads sooner, with the conversation and research attached.\n• **Where it fits:** one part of our [business growth automation](/services/business-growth-automation) services. Start with a [free automation audit](/free-automation-audit).',
+        '• **What we do:** build the system that responds to, qualifies, scores, routes and follows up every lead your business already attracts.\n• **Channels:** web forms, ad lead forms, website chat, inbound email, phone calls and missed calls. Inbound and opted-in contacts only: no bought lists or scraping.\n• **Where it runs:** inside the CRM you already use, such as HubSpot, Salesforce or GoHighLevel, connected with n8n, Make or Zapier.\n• **Who closes:** your salespeople. The system gets them to the right leads sooner, with the conversation and research attached.\n• **Where it fits:** the work of an AI automation agency for lead generation, and one part of our [business growth automation](/services/business-growth-automation) services. Start with a [free automation audit](/free-automation-audit).',
       ],
     },
 

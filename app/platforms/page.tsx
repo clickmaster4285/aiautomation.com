@@ -9,7 +9,7 @@ import CtaBand from '@/components/landingPage/CtaBand';
 import { SectionLabel } from '@/components/landingPage/Shared';
 import ProductLeadForm from '@/components/products/ProductLeadForm';
 import { hubSeo } from '@/lib/hub-seo';
-import { motion, Variants } from 'framer-motion';
+import { m as motion, Variants } from 'framer-motion';
 import { ArrowRight, CheckCircle2, Zap, Workflow, GitBranch, Mail, Rocket, Database, Cloud, Server, Shield, Users, Settings, Code } from 'lucide-react';
 
 const platforms = [

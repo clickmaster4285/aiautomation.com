@@ -13,7 +13,7 @@ const IMG = '/images/services/robotic-process-automation';
 
 const fig = (file: string, alt: string, height: number, caption?: string) => ({
   src: `${IMG}/${file}-1920.webp`,
-  srcSet: `${IMG}/${file}-1920.webp 1920w, ${IMG}/${file}.webp 3840w`,
+  srcSet: `${IMG}/${file}-960.webp 960w, ${IMG}/${file}-1920.webp 1920w, ${IMG}/${file}.webp 3840w`,
   alt,
   width: 1920,
   height,
@@ -468,7 +468,7 @@ export const roboticProcessAutomation: ServiceContent = {
       type: 'grid',
       eyebrow: 'Your options',
       tone: 'paper',
-      heading: 'Building Bots In-House, Hiring a Freelancer, or Working With Clickmasters',
+      heading: 'Build Bots In-House, Hire a Freelancer, or Work With Clickmasters',
       subheading: 'Three common routes to working bots, compared on the points buyers ask about most.',
       columns: ['Route', 'Strengths', 'Trade-offs'],
       items: [

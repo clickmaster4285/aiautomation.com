@@ -63,7 +63,7 @@ seo: {
       "An AI phone agent, missed-call text-back and instant replies for trades businesses, tested on 40 test leads. See how the build works.",
     image:
       "/case-study/ai-reception.jpeg",
-    imageAlt: "AI Receptionist That Turns Missed Calls Into Booked Jobs: a dashboard of handled calls, qualified leads and booked appointments",
+    imageAlt: "AI receptionist dashboard of handled calls, qualified leads and booked appointments",
     imageWidth: 1408,
     imageHeight: 768,
   },
@@ -235,7 +235,7 @@ challenge: {
     },
     image: {
       src: "/case-study/ai-reception.jpeg",
-      alt: "AI Receptionist That Turns Missed Calls Into Booked Jobs: dashboard with handled calls, qualified leads, booked appointments and response times",
+      alt: "AI receptionist dashboard: handled calls, qualified leads, booked appointments and response times",
       width: 1408,
       height: 768
     }
@@ -283,13 +283,13 @@ challenge: {
 
        image: {
       src: "/case-study/steps.jpeg",
-      alt: "Flow diagram: calls, texts and emails go to the AI receptionist, then a lead response engine, ending as responded, qualified or booked",
+      alt: "Flow: calls, texts and emails go to the AI receptionist and end as responded, qualified or booked",
       width: 1408,
       height: 768
     }
   },
   solution: {
-    h2: "The solution: an AI receptionist that answers, qualifies and books on every channel",
+    h2: "The solution: an AI receptionist that answers, qualifies and books",
     steps: [
       {
         n: 1,
@@ -364,7 +364,7 @@ challenge: {
     ],
      image: {
       src: "/case-study/dashboard.jpeg",
-      alt: "AI receptionist dashboard showing 30-day answered calls, response time, leads captured, appointments booked and a call outcomes chart",
+      alt: "AI receptionist dashboard: 30-day answered calls, response time, leads, bookings and call outcomes",
       width: 1408,
       height: 768
     }
@@ -431,7 +431,7 @@ challenge: {
     ],
      image: {
       src: "/case-study/conversations.jpeg",
-      alt: "Text conversation in which the AI assistant follows up a missed call, offers consultation times and confirms the booking",
+      alt: "Text chat: the AI assistant follows up a missed call, offers times and confirms the booking",
       width: 1408,
       height: 768
     }
@@ -498,7 +498,7 @@ challenge: {
     ],
      image: {
       src: "/case-study/stages.jpeg",
-      alt: "Lead journey timeline in four stages: incoming call, call transcript, AI summary and appointment booked",
+      alt: "Lead timeline in four stages: incoming call, transcript, AI summary and appointment booked",
       width: 1408,
       height: 768
     }
@@ -725,7 +725,7 @@ challenge: {
          {
           kind: "image",
    src: "/case-study/solution.png",
-   alt: "Architecture diagram: every channel feeds one lead core, with AI agents, coded business rules and a knowledge base above integrations and analytics",
+   alt: "Architecture: every channel feeds one lead core with AI agents, business rules and a knowledge base",
    width: 1016,
    height: 748,
  },
@@ -747,7 +747,7 @@ challenge: {
          {
           kind: "image",
    src: "/case-study/lifecycle.png",
-   alt: "Lead lifecycle in five steps: capture, understand, convert, persist and grow, with dormant leads and past customers re-entering",
+   alt: "Lead lifecycle in five steps: capture, understand, convert, persist and grow, with leads re-entering",
    width: 1016,
    height: 748,
  },
@@ -902,7 +902,7 @@ challenge: {
          {
           kind: "image",
    src: "/case-study/architecture.png",
-   alt: "One engine behind every channel in four steps: capture, decide, act and record, with a reliability layer under every step",
+   alt: "One engine behind every channel: capture, decide, act and record, over a reliability layer",
    width: 1016,
    height: 748,
  },
@@ -1214,7 +1214,7 @@ challenge: {
          {
           kind: "image",
    src: "/case-study/voice-agent.png",
-   alt: "Call flow: the owner gets 15 seconds to answer, then the AI agent answers, transfers emergencies, qualifies the job and books a slot",
+   alt: "Call flow: 15 seconds for the owner, then the AI answers, transfers emergencies, qualifies and books",
    width: 1016,
    height: 748,
  },
@@ -2868,7 +2868,7 @@ challenge: {
                {
           kind: "image",
    src: "/case-study/system-architecture.png",
-   alt: "System diagram: calls go to the AI phone agent, texts and emails to the reply engine, ending booked, handed to a person or queued",
+   alt: "System: calls go to the AI phone agent, texts and emails to the reply engine, then booked or queued",
    width: 1016,
    height: 748,
  },
@@ -3419,7 +3419,7 @@ Business profile
                {
           kind: "image",
    src: "/case-study/build.png",
-   alt: "Fifteen-day build plan in four phases, foundations, text engine, voice agent and proof, each ending at a test gate",
+   alt: "Fifteen-day build plan: foundations, text engine, voice agent and proof, each with a test gate",
    width: 1016,
    height: 748,
  },
@@ -3935,7 +3935,7 @@ Business profile
         {
           kind: "heading",
           level: 2,
-          text: "The solution: an AI receptionist that answers, qualifies and books on every channel"
+          text: "The solution: an AI receptionist that answers, qualifies and books"
         },
         {
           kind: "para",
@@ -4351,7 +4351,7 @@ H3    Why speed to lead is hard for a small business
 
 H2  What the brief left out: nine gaps we closed
 
-H2  The solution: an AI receptionist that answers, qualifies and books on every channel
+H2  The solution: an AI receptionist that answers, qualifies and books
 H3    Rules the AI cannot break
 H3    The Test Lab: proof before a customer calls
 H3    What a handled lead looks like

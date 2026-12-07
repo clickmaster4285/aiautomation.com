@@ -18,6 +18,7 @@ import CTA from "@/components/landingPage/CTA";
 import { homepageData } from "@/content/services/homepage";
 import { withSocialDefaults } from "@/lib/seo";
 import { canonicalUrl } from "@/lib/canonical";
+import { stripMarkup } from "@/components/solutions/sections/variants/RichText";
 
 // SEO metadata comes straight from the content file (handover 2.1).
 // No meta keywords tag. Canonical comes from the root layout.
@@ -46,6 +47,21 @@ export default function HomePage() {
 
   return (
     <div className="bg-paper text-ink">
+      {/* FAQPage markup mirrors the visible FAQ below, question for question, as on the service pages. */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: data.faq.items.map((item) => ({
+              "@type": "Question",
+              name: item.question,
+              acceptedAnswer: { "@type": "Answer", text: stripMarkup(item.answer) },
+            })),
+          }),
+        }}
+      />
       {/* Hero + marquee fill the first screen; the marquee sits on its bottom edge */}
       <div className="flex flex-col min-h-[calc(100svh-4rem)]">
         <Hero data={data.hero} ctaPosition="hero" />

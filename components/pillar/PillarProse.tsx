@@ -1,10 +1,11 @@
 // components/pillar/PillarProse.tsx
 // Text section in the homepage / industry layout. Each content string becomes a block:
 //   first paragraph            → editorial split: large lead on the left, the rest of the block on the right
-//   other paragraphs           → right-hand reading column (lg: columns 6–12)
+//   other paragraphs           → reading column from the left edge
 //   a lone line ending in ":"  → full-width intro line for the list that follows
 //   "• **Term:** text" lines   → bordered card grid (term as the card title), as on the industry pages
-//   "• text" lines (no terms)  → checklist in the right-hand column
+//   "• text" lines (no terms)  → checklist in the reading column
+// Blocks slide in on scroll (.reveal) and cards respond to hover (.pillar-card), see globals.css.
 //   "1. **Term:** text" lines  → numbered card grid with large brand numerals
 // Inline **bold** and [links](/path) go through RichText with the quieter pillar link style.
 import type { Section } from '@/content/type';
@@ -62,7 +63,9 @@ export default function PillarProse({ section, marker, tone }: { section: Sectio
   }, []);
   const leadBlock = blocks.findIndex((b) => b.kind === 'p');
   const body = `text-base leading-relaxed md:text-[17px] ${t.body}`;
-  const right = '2xl:col-span-7 2xl:col-start-6';
+  // Paragraphs and checklists after the lead start at the left edge: in a right-hand column they left
+  // half the section empty, especially after a full-width card grid.
+  const column = 'max-w-4xl';
 
   return (
     <>
@@ -82,7 +85,7 @@ export default function PillarProse({ section, marker, tone }: { section: Sectio
             if (i === leadBlock) {
               const [lead, ...rest] = b.lines;
               return (
-                <div key={i} className={`grid gap-6 2xl:grid-cols-12 2xl:gap-10 ${rest.length ? '' : '2xl:[&>p]:col-span-8'}`}>
+                <div key={i} className={`reveal grid gap-6 2xl:grid-cols-12 2xl:gap-10 ${rest.length ? '' : '2xl:[&>p]:col-span-8'}`}>
                   <p
                     className={`text-lg font-medium leading-relaxed md:text-xl md:leading-[1.6] 2xl:col-span-5 ${t.dark ? 'text-white' : 'text-ink'}`}
                   >
@@ -101,14 +104,12 @@ export default function PillarProse({ section, marker, tone }: { section: Sectio
               );
             }
             return (
-              <div key={i} className="2xl:grid 2xl:grid-cols-12 2xl:gap-10">
-                <div className={`max-w-3xl space-y-5 ${right} ${body}`}>
-                  {b.lines.map((line, j) => (
-                    <p key={j}>
-                      <RichText text={line} linkClassName={link} />
-                    </p>
-                  ))}
-                </div>
+              <div key={i} className={`reveal space-y-5 ${column} ${body}`}>
+                {b.lines.map((line, j) => (
+                  <p key={j}>
+                    <RichText text={line} linkClassName={link} />
+                  </p>
+                ))}
               </div>
             );
           }
@@ -119,18 +120,19 @@ export default function PillarProse({ section, marker, tone }: { section: Sectio
           // Plain bullets: a checklist in the reading column.
           if (b.kind === 'ul' && !termed) {
             return (
-              <div key={i} className="2xl:grid 2xl:grid-cols-12 2xl:gap-10">
-                <ul className={`divide-y border-y ${t.divide} ${t.border} ${right}`}>
-                  {items.map((it, j) => (
-                    <li key={j} className={`flex gap-4 py-4 ${body}`}>
-                      <span className="mt-2.5 h-1.5 w-1.5 shrink-0 bg-brand" aria-hidden="true" />
-                      <span>
-                        <RichText text={it.rest} linkClassName={link} />
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              <ul key={i} className={`reveal divide-y border-y ${column} ${t.divide} ${t.border}`}>
+                {items.map((it, j) => (
+                  <li key={j} className={`group flex gap-4 py-4 transition-colors ${body} ${t.dark ? 'hover:text-white' : 'hover:text-ink'}`}>
+                    <span
+                      className="mt-2.5 h-1.5 w-1.5 shrink-0 bg-brand transition-transform duration-300 group-hover:scale-150"
+                      aria-hidden="true"
+                    />
+                    <span>
+                      <RichText text={it.rest} linkClassName={link} />
+                    </span>
+                  </li>
+                ))}
+              </ul>
             );
           }
 
@@ -138,20 +140,24 @@ export default function PillarProse({ section, marker, tone }: { section: Sectio
           const { grid, span } = cardGrid(items.length);
           const List = b.kind === 'ol' ? 'ol' : 'ul';
           return (
-            <List key={i} className={`grid grid-cols-1 gap-px border ${grid} ${t.border} ${t.gridBg}`}>
+            <List key={i} className={`reveal grid grid-cols-1 gap-px border ${grid} ${t.border} ${t.gridBg}`}>
               {items.map((it, j) => (
-                <li key={j} className={`flex flex-col p-6 md:p-8 ${t.cell} ${span(j)}`}>
+                <li key={j} className={`pillar-card group flex flex-col p-6 md:p-8 ${t.cell} ${span(j)}`}>
                   {b.kind === 'ol' ? (
-                    <span className="display-italic mb-6 text-4xl leading-none text-brand tabular-nums md:text-5xl">
+                    <span className="display-italic mb-6 inline-block origin-left text-4xl leading-none text-brand tabular-nums transition-transform duration-300 group-hover:scale-110 md:text-5xl">
                       {String(j + 1).padStart(2, '0')}
                     </span>
                   ) : (
                     <span className="mb-6 flex items-center justify-between">
-                      <span className="h-2 w-8 bg-brand" aria-hidden="true" />
-                      <span className={`eyebrow text-xs ${t.muted}`}>{String(j + 1).padStart(2, '0')}</span>
+                      <span className="h-2 w-8 bg-brand transition-[width] duration-500 ease-out group-hover:w-16" aria-hidden="true" />
+                      <span className={`eyebrow text-xs transition-colors group-hover:text-brand ${t.muted}`}>
+                        {String(j + 1).padStart(2, '0')}
+                      </span>
                     </span>
                   )}
-                  {it.term && <h3 className="display mb-3 text-xl leading-snug md:text-2xl">{it.term}</h3>}
+                  {it.term && (
+                    <h3 className="display mb-3 text-xl leading-snug transition-colors group-hover:text-brand md:text-2xl">{it.term}</h3>
+                  )}
                   <p className={`text-[15px] leading-relaxed ${t.muted}`}>
                     <RichText text={it.rest} linkClassName={link} />
                   </p>

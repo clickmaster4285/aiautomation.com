@@ -45,8 +45,8 @@ export const homepageData = {
     headline: 'AI Automation Agency',
     headlineAccent: 'for Sales, Support and Operations Teams',
     subheading: signOff.ownershipTerms
-      ? 'Clickmasters AI Automation designs, builds and maintains AI agents, workflow automations and system integrations for growing businesses. We work on n8n, Make, Zapier, HubSpot and Salesforce, and you own every system we build.'
-      : 'Clickmasters AI Automation designs, builds and maintains AI agents, workflow automations and system integrations for growing businesses. We work on n8n, Make, Zapier, HubSpot and Salesforce, and you own every system we build.',
+      ? 'Clickmasters AI Automation is an AI automation agency for growing businesses in the USA, the UK and Pakistan. Through our AI automation services, we design, build and maintain AI agents, workflow automations and system integrations on n8n, Make, Zapier, HubSpot and Salesforce, and you own every system we build.'
+      : 'Clickmasters AI Automation is an AI automation agency for growing businesses in the USA, the UK and Pakistan. Through our AI automation services, we design, build and maintain AI agents, workflow automations and system integrations on n8n, Make, Zapier, HubSpot and Salesforce, and you own every system we build.',
     cta: { text: 'Book a Free Automation Audit', link: AUDIT_URL, primary: true },
     secondaryCta: { text: 'See Our Services', link: '/services', primary: false },
     note: signOff.parentAgencyYears
@@ -83,7 +83,7 @@ export const homepageData = {
     label: 'What We Build',
     heading: 'AI automation services',
     subheading:
-      'We cover the full cycle: finding the right processes, building the automation, connecting it to your systems and maintaining it after launch.',
+      'Our AI automation agency services cover the full cycle: finding the right processes, building the automation, connecting it to your systems and maintaining it after launch. They are AI automation services for businesses of any size, from one workflow to work across several departments.',
     items: [
       {
         title: 'AI Workflow Automation',
@@ -106,7 +106,7 @@ export const homepageData = {
       {
         title: 'AI Chatbots and Customer Support',
         description:
-          'We build chatbots that answer common questions, resolve routine issues and route complex tickets to the right person.',
+          'Our AI automation agency chatbot builds answer common questions, resolve routine issues and route complex tickets to the right person.',
         link: '/services/ai-chatbots',
       },
       {
@@ -395,7 +395,7 @@ export const homepageData = {
           'AI automation services cover the design, build and integration of systems that handle repetitive business tasks, such as lead qualification, customer support and data processing, using AI models and workflow tools.',
       },
       {
-        question: 'What does an AI automation agency do?',
+        question: 'What is an AI automation agency, and what does it do?',
         answer:
           "An AI automation agency finds the manual work in a business that software can do, builds the automations and AI agents to do it, connects them to the company's existing systems and maintains them. Clickmasters AI Automation does this for sales, support and operations teams.",
       },
@@ -412,7 +412,17 @@ export const homepageData = {
       {
         question: 'How much do AI automation services cost?',
         answer:
-          'Cost depends on the number of workflows, the systems involved and how much AI decision-making is needed. After the free audit you receive a written quote that lists the scope, deliverables, platform and usage costs, and support terms.',
+          'AI automation agency pricing depends on the number of workflows, the systems involved and how much AI decision-making is needed. After the free audit you receive a written quote that lists the scope, deliverables, platform and usage costs, and support terms.',
+      },
+      {
+        question: 'Do you offer AI automation services for small businesses?',
+        answer:
+          'Yes. Small businesses usually start with one workflow on tools they already use, such as lead follow-up, appointment booking or invoice entry, and add more once it works. The free audit shows which task to automate first and what it would cost to build and run.',
+      },
+      {
+        question: 'What should you look for in a top AI automation agency?',
+        answer:
+          'Look for an agency that starts from your process rather than a tool, tests on your real cases, keeps a person in the loop for judgment calls, hands over the documentation and accounts, and gives you a written quote with scope, timeline and running costs. Ask to see a working example before you sign.',
       },
       {
         question: 'How long does implementation take?',

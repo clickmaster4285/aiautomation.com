@@ -39,7 +39,7 @@ export const hubSeo = {
   support: solutionHub(
     "Customer Support Automation",
     "/solutions/customer-support-automation",
-    "Customer Support Automation for Service Teams | Clickmasters",
+    "Customer Support Automation for Teams | Clickmasters",
     "Customer support automation that resolves routine tickets and escalates the cases that still need a person on the team. Book a free audit.",
   ),
   document: solutionHub(
@@ -57,7 +57,7 @@ export const hubSeo = {
   booking: solutionHub(
     "Appointment Booking Automation",
     "/solutions/appointment-booking-automation",
-    "Appointment Booking Automation for Busy Teams | Clickmasters",
+    "Appointment Booking Automation for Teams | Clickmasters",
     "Appointment booking automation that schedules, confirms, and reminds so the calendar stays full without a manual chase. Book a free audit.",
   ),
   marketing: solutionHub(

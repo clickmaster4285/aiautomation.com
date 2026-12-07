@@ -1,6 +1,6 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import { m as motion } from 'framer-motion';
 import { Section } from '@/content/type';
 import { Marker, splitHeading } from '../landingPage/Shared';
 import { metricDisplay } from '@/lib/visible-metric';

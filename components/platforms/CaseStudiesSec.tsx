@@ -2,7 +2,7 @@
 
 // Platform case studies in the homepage proof layout: label row, heading with italic tail, then
 // bordered cards with Challenge / Solution / Result rows.
-import { motion } from 'framer-motion';
+import { m as motion } from 'framer-motion';
 import type { Section } from '@/content/type';
 import { SectionLabel, splitHeading } from '@/components/landingPage/Shared';
 import { RichText } from '@/components/solutions/sections/variants/RichText';

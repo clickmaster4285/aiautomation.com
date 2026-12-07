@@ -11,7 +11,7 @@ export const realEstate: ServiceContent = {
       type: 'hero',
       heading: 'AI Automation for Real Estate',
       subheading:
-        'Automate lead follow-up, tour scheduling, and property enquiries so agents respond in minutes, not hours.',
+        'An AI automation agency for real estate teams: we automate lead follow-up, tour scheduling, and property enquiries so agents respond in minutes, not hours.',
       content: [
         'Clickmasters builds AI automation for real estate teams. Leads arrive from portals, ads, and your website at all hours, and the agent who replies first usually wins the conversation. We automate first response, qualification, appointment scheduling, and the document handoffs around a listing or a lease, so your team spends time with serious buyers and renters instead of chasing inboxes.',
         'This page covers where real estate work stalls, what we automate, and how it connects to the CRM and tools you already use.',

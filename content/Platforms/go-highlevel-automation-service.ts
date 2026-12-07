@@ -4,7 +4,7 @@ import { ServiceContent } from '../type';
 
 export const gohighlevelAutomationService : ServiceContent = {
   slug: 'gohighlevel-automation-services',
-  title: 'GoHighLevel Automation Services & GHL Experts | Clickmasters',
+  title: 'GoHighLevel (GHL) Automation Services | Clickmasters',
   metaDescription:
     'GoHighLevel automation services: GHL experts at Clickmasters build follow-up, pipeline and booking workflows that convert more leads. Book a free audit.',
   keywords:

@@ -32,7 +32,7 @@ export const aiAccountingAutomationSeo: HubSeo = {
   path: AI_ACCOUNTING_AUTOMATION_PATH,
   title: 'Accounting AI Automation for Coding and Close | Clickmasters',
   description:
-    'Accounting AI automation for transaction coding, reconciliation matching, journal-entry prep and month-end close, with AI and accounting automation reviewed by your team.',
+    'Accounting AI automation for transaction coding, reconciliation matching, journal-entry prep and month-end close, all reviewed by your team.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI Finance & Accounting', path: '/products/ai-finance-accounting' },
@@ -241,7 +241,7 @@ export const aiAccountingAutomation: ProductPageContent = {
     },
     {
       eyebrow: 'Accounting, Finance and Audit',
-      heading: 'Automation in Accounting, Finance and Auditing: What Changes for Each Team',
+      heading: 'Automation in Accounting, Finance and Audit: What Changes per Team',
       accentWords: 4,
       paragraphs: [
         'Automation in accounting, finance and auditing is often discussed as one topic, but each team needs something different from it. Accountants need routine coding, matching and journals prepared so they can focus on review. Finance leads need the same reconciled numbers to flow into reporting and approvals without a second spreadsheet. Auditors, internal or external, need to see how each figure was produced and who signed it off.',

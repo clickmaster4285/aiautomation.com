@@ -171,7 +171,7 @@ export const aiVirtualAssistant: ProductPageContent = {
 
   spotlight: {
     eyebrow: 'Communication & Information Retrieval',
-    heading: 'Customer Communication and Information Retrieval Without the Back-and-Forth',
+    heading: 'Customer Communication and Information Lookup Without Back-and-Forth',
     paragraphs: [
       'The assistant pulls answers from your help content and live data from connected systems. As a result, a customer asking about a parcel gets the real tracking status, not a link to a policy page.',
       'After the chat ends, it keeps customers informed. Where your tools allow, it sends status updates, reminders and feedback requests, and drafts replies to reviews and survey comments for your approval.',

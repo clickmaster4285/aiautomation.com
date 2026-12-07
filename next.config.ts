@@ -9,6 +9,8 @@ const securityHeaders = [
   { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
   { key: 'X-Content-Type-Options', value: 'nosniff' },
   { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+  // The site never uses the camera, microphone or location; this also stops embedded frames asking.
+  { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
   { key: 'Strict-Transport-Security', value: 'max-age=31536000; includeSubDomains' },
   {
     key: 'Content-Security-Policy',
@@ -36,6 +38,10 @@ const nextConfig: NextConfig = {
   trailingSlash: false,
   images: {
     qualities: [60, 75],
+    // Optimized images were cached for the 4-hour default, so repeat visits re-downloaded them.
+    // 7 days: long enough for PageSpeed's cache check, short enough that a replaced image under the
+    // same file name shows within a week.
+    minimumCacheTTL: 604800,
     deviceSizes: [640, 750, 828, 1080, 1200, 1400, 1920, 2048],
   },
   // Hosts (not ports) allowed to load dev-only assets, besides localhost.
@@ -58,6 +64,15 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // www → apex, keeping the path. nginx should do this first (deploy/nginx); this catches any
+      // www request that still reaches the app, which today answers 200 and duplicates the site.
+      {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'www.clickmastersaiautomation.com' }],
+        destination: 'https://clickmastersaiautomation.com/:path*',
+        permanent: true,
+      },
+
       // Legacy paths from the crawl that 404 or duplicate a live page.
       { source: '/privacy', destination: '/privacy-policy', permanent: true },
       { source: '/industries/ecommerce', destination: '/industries/ai-automation-for-ecommerce', permanent: true },

@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { motion } from 'framer-motion';
+import { m as motion } from 'framer-motion';
 import { Section, SectionItem } from '@/content/type';
 import { Marker, Dot, splitHeading } from '../landingPage/Shared';
 import { RichText } from '@/components/solutions/sections/variants/RichText';

@@ -215,7 +215,7 @@ export const aiEmployeeManagementSoftware: ProductPageContent = {
     },
     {
       eyebrow: 'Employee Relations',
-      heading: 'Employee Relations AI Software: Records and Communication, Not Decisions',
+      heading: 'Employee Relations AI: Records and Communication, Not Decisions',
       accentWords: 4,
       paragraphs: [
         'Teams looking for employee relations AI software usually want the admin around employee matters to be consistent: the right record, the right people informed, and a clear history of what was said and done. That is the part workflows can help with. Investigations, outcomes and conversations with employees stay with HR and managers.',

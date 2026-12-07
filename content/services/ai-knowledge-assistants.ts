@@ -13,7 +13,7 @@ const IMG = '/images/services/ai-knowledge-assistants';
 
 const fig = (file: string, alt: string, height: number, caption?: string) => ({
   src: `${IMG}/${file}-1920.webp`,
-  srcSet: `${IMG}/${file}-1920.webp 1920w, ${IMG}/${file}.webp 3840w`,
+  srcSet: `${IMG}/${file}-960.webp 960w, ${IMG}/${file}-1920.webp 1920w, ${IMG}/${file}.webp 3840w`,
   alt,
   width: 1920,
   height,
@@ -137,7 +137,7 @@ export const aiKnowledgeAssistants: ServiceContent = {
       type: 'text',
       eyebrow: 'Worked example',
       tone: 'ink',
-      heading: 'Example: A Policy and Procedures Assistant for a Property Management Company',
+      heading: 'Example: A Policy Assistant for a Property Management Company',
       content: [
         'Take a property management company with offices in several cities. Lease procedures, maintenance contractor lists and HR policies live in SharePoint, some older guides sit in Google Drive, and the same five questions reach the operations manager every day by Teams message.',
         '1. **Scope:** the assistant covers lease procedures, maintenance and contractor policies, and the staff handbook. Legal advice to tenants and anything about named employees stays out.\n2. **Sources:** the current procedure library and handbook are in scope. Drafts, archived versions and personal folders are excluded, and the old Drive guides are moved or retired.\n3. **Permissions:** office staff see their own region\'s contractor list; HR policies are visible to everyone, HR casework to no one through the assistant.\n4. **Ask:** a property manager asks in Teams, "What notice do we give before entering a tenanted flat for a repair?" The assistant answers from the procedure, quotes the step and links to it.\n5. **Not documented:** asked about a situation the procedures do not cover, it says so and names the operations manager as the owner of that topic.\n6. **Review:** each month the owners see the questions that had no answer and the answers people marked wrong, and update the documents.',

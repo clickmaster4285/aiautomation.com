@@ -74,16 +74,16 @@ export default function PillarCards({ section, marker, tone }: { section: Sectio
   return (
     <>
       <SectionHeader section={section} marker={marker} tone={tone} />
-      <div className={`grid grid-cols-1 gap-px border sm:grid-cols-2 ${cols} ${t.border} ${t.gridBg}`}>
+      <div className={`reveal grid grid-cols-1 gap-px border sm:grid-cols-2 ${cols} ${t.border} ${t.gridBg}`}>
         {items.map((item, i) => {
           const Icon = (item.icon && ICONS[item.icon]) || Zap;
           const body = (
             <>
               <div className="mb-8 flex items-start justify-between">
-                <span className="flex h-11 w-11 items-center justify-center border border-brand/30 bg-brand/10">
-                  <Icon className="h-5 w-5 text-brand" aria-hidden="true" />
+                <span className="flex h-11 w-11 items-center justify-center border border-brand/30 bg-brand/10 text-brand transition-colors duration-300 group-hover:border-brand group-hover:bg-brand group-hover:text-white">
+                  <Icon className="h-5 w-5 transition-transform duration-300 group-hover:scale-110" aria-hidden="true" />
                 </span>
-                <span className={`eyebrow text-xs ${t.muted}`}>{String(i + 1).padStart(2, '0')}</span>
+                <span className={`eyebrow text-xs transition-colors group-hover:text-brand ${t.muted}`}>{String(i + 1).padStart(2, '0')}</span>
               </div>
               {item.title && <h3 className="display mb-3 text-2xl transition-colors group-hover:text-brand md:text-3xl">{item.title}</h3>}
               {item.description && (
@@ -99,7 +99,7 @@ export default function PillarCards({ section, marker, tone }: { section: Sectio
               )}
             </>
           );
-          const cls = `group flex h-full flex-col p-6 md:p-8 transition-colors ${t.cell} ${t.hover} ${span(i)}`;
+          const cls = `pillar-card group flex h-full flex-col p-6 md:p-8 ${t.cell} ${span(i)}`;
           return item.link ? (
             <Link key={item.title} href={item.link} className={cls}>
               {body}

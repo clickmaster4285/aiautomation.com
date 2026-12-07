@@ -15,7 +15,7 @@ const IMG = '/images/services/ai-voice-agents';
 
 const fig = (file: string, alt: string, height: number, caption?: string) => ({
   src: `${IMG}/${file}-1920.webp`,
-  srcSet: `${IMG}/${file}-1920.webp 1920w, ${IMG}/${file}.webp 3840w`,
+  srcSet: `${IMG}/${file}-960.webp 960w, ${IMG}/${file}-1920.webp 1920w, ${IMG}/${file}.webp 3840w`,
   alt,
   width: 1920,
   height,
@@ -438,7 +438,7 @@ export const aiVoiceAgents: ServiceContent = {
       type: 'grid',
       eyebrow: 'Your options',
       tone: 'paper',
-      heading: 'Building It Yourself, Hiring a Freelancer, or Working With Clickmasters',
+      heading: 'Build It Yourself, Hire a Freelancer, or Work With Clickmasters',
       subheading: 'Three common routes to a working voice agent, compared on the points buyers ask about most.',
       columns: ['Route', 'Strengths', 'Trade-offs'],
       items: [

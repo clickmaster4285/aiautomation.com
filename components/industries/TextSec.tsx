@@ -3,7 +3,7 @@
 // Industry text section in the homepage layout: label row, heading with italic tail on the left,
 // the lead paragraph on the right, remaining paragraphs below in two columns.
 // Renders only the page's own content (no hard-coded per-industry chips or numbers).
-import { motion } from 'framer-motion';
+import { m as motion } from 'framer-motion';
 import type { Section } from '@/content/type';
 import { SectionLabel, splitHeading } from '@/components/landingPage/Shared';
 import { RichText } from '@/components/solutions/sections/variants/RichText';

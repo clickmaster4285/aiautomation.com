@@ -14,7 +14,7 @@ const IMG = '/images/services/data-and-integration';
 
 const fig = (file: string, alt: string, height: number, caption?: string) => ({
   src: `${IMG}/${file}-1920.webp`,
-  srcSet: `${IMG}/${file}-1920.webp 1920w, ${IMG}/${file}.webp 3840w`,
+  srcSet: `${IMG}/${file}-960.webp 960w, ${IMG}/${file}-1920.webp 1920w, ${IMG}/${file}.webp 3840w`,
   alt,
   width: 1920,
   height,
@@ -502,7 +502,7 @@ export const dataAndIntegration: ServiceContent = {
       type: 'grid',
       eyebrow: 'Your options',
       tone: 'paper',
-      heading: 'Doing It In-House, Hiring a Systems Integrator, or Working With Clickmasters',
+      heading: 'Do It In-House, Hire a Systems Integrator, or Work With Clickmasters',
       subheading: 'Three common routes to connected data, compared on the points buyers ask about most.',
       columns: ['Route', 'Strengths', 'Trade-offs'],
       items: [

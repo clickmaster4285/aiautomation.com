@@ -5,6 +5,7 @@ import "./globals.css";
 import Nav from "@/components/landingPage/Nav";
 import Footer from "@/components/landingPage/Footer";
 import ErpPageEdits from "@/components/cms/ErpPageEdits";
+import MotionFeatures from "@/components/landingPage/MotionFeatures";
 import { organizationNode, websiteNode } from "@/lib/organization";
 import { SITE_URL } from "@/lib/site-contact"; 
 
@@ -13,9 +14,11 @@ const geistSans = Geist({
   subsets: ["latin"],
 });
 
+// Mono is only used in code/pre blocks, so it is not preloaded on every page (it competed with the hero).
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+  preload: false,
 });
 
 const siteUrl = SITE_URL;
@@ -58,8 +61,11 @@ export default function RootLayout({
 
         {/* Google site verification is emitted once, from metadata.verification above. */}
 
-        {/* Google Tag Manager */}
-        <Script id="gtm-script" strategy="afterInteractive">
+        {/* Google Tag Manager. lazyOnload: the container (and the gtag/Clarity tags it loads, ~200 KB)
+            is fetched once the page has loaded, so on mobile it no longer competes with the page's own
+            CSS, JS and hero for bandwidth. Same container and tags; dataLayer pushes made before it
+            arrives are queued and sent when it loads. */}
+        <Script id="gtm-script" strategy="lazyOnload">
           {`
             (function(w,d,s,l,i){w[l]=w[l]||[];
             w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});
@@ -104,7 +110,7 @@ export default function RootLayout({
         <ErpPageEdits />
         <Nav />
         <main id="main-content" tabIndex={-1} className="flex-1 pt-16 focus:outline-none">
-          {children}
+          <MotionFeatures>{children}</MotionFeatures>
         </main>
      
         <Footer />

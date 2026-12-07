@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { motion, Variants } from 'framer-motion';
+import { m as motion, Variants } from 'framer-motion';
 import { ArrowRight, Shield, Lock, Eye, CheckCircle } from 'lucide-react';
 
 const fadeUp: Variants = {

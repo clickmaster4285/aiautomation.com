@@ -24,6 +24,7 @@
 // at most MAX_LINKS per page, never inside **bold** titles or existing links, anchor = the words already in the copy.
 
 import { TOPICS, SEGMENTS, PLATFORMS } from '@/lib/link-graph';
+import { isNoindexHref } from '@/lib/solution-indexing';
 
 const MAX_LINKS = 16;
 const MAX_PER_PARAGRAPH = 2;
@@ -140,7 +141,8 @@ function buildRules(url: string, live: Set<string>): Rule[] {
   const [, area, slug = '', child = ''] = url.split('/');
   const childOf = (t: string, c: string) => {
     const p = `/solutions/${t}/${c}`;
-    return live.has(p) ? p : undefined;
+    // Noindex siblings (for-<industry> pages) are never linked; the rule falls back to the hub.
+    return live.has(p) && !isNoindexHref(p) ? p : undefined;
   };
   const rules: Rule[] = [];
   const industryRules = () => {

@@ -25,7 +25,7 @@ export const aiAutomationToolsForBusinessesSeo: HubSeo = {
   path: AI_AUTOMATION_TOOLS_FOR_BUSINESSES_PATH,
   title: 'AI Automation Tools for Business, Compared | Clickmasters',
   description:
-    'Compare AI automation tools for business, including Zapier, Make, n8n and HubSpot workflows, and learn how to choose and combine them. Book a free audit.',
+    'Compare AI automation tools for business, including Zapier, Make, n8n and HubSpot workflows, and learn how to choose and combine them.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'General AI Automation', path: '/products/general-ai-automation' },

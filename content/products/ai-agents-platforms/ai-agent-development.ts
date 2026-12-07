@@ -28,7 +28,7 @@ export const AI_AGENT_DEVELOPMENT_PATH = '/products/ai-agents-platforms/ai-agent
 export const aiAgentDevelopmentSeo: HubSeo = {
   name: 'AI Agent Development',
   path: AI_AGENT_DEVELOPMENT_PATH,
-  title: 'AI Agent Development Process and Deliverables | Clickmasters',
+  title: 'AI Agent Development Process & Deliverables | Clickmasters',
   description:
     'Custom AI agent development from discovery and a prototype to integration, testing and launch in your environment, with guardrails and approvals built in.',
   crumbs: [

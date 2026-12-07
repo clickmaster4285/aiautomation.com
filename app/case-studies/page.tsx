@@ -52,8 +52,10 @@ const caseStudies = [
     tag: 'Voice · SMS · Email',
     parts: 12,
     image: '/case-study/ai-reception.jpeg',
+    imageWidth: 1408,
+    imageHeight: 768,
     imageAlt:
-      'AI Receptionist That Turns Missed Calls Into Booked Jobs: a dashboard of handled calls, qualified leads and booked appointments',
+      'AI receptionist dashboard of handled calls, qualified leads and booked appointments',
   },
   // {
   //   slug: 'next-case-study',
@@ -134,9 +136,11 @@ export default function CaseStudiesPage() {
                     <Image
                       src={cs.image}
                       alt={cs.imageAlt}
-                      fill
+                      // Real dimensions instead of `fill`: same absolute cover layout, plus width/height attributes.
+                      width={cs.imageWidth}
+                      height={cs.imageHeight}
                       sizes="(min-width: 768px) 40vw, 90vw"
-                      className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                      className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                     />
                   </div>
                 </Link>

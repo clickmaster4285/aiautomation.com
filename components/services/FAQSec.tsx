@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Image from 'next/image';
-import { motion, AnimatePresence } from 'framer-motion';
+import { m as motion, AnimatePresence } from 'framer-motion';
 import { Plus, Minus, Phone, MessageCircle } from 'lucide-react';
 import { Section } from '@/content/type';
 import { fadeInUp, staggerContainer } from '../services/Shared/animation';

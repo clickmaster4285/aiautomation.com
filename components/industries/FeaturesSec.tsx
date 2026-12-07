@@ -2,7 +2,7 @@
 
 // Industry "items" section (features and grid types) in the homepage layout: label row, heading with
 // italic tail + subheading, then a bordered grid of numbered cards (sharp corners, gap-px borders).
-import { motion } from 'framer-motion';
+import { m as motion } from 'framer-motion';
 import { Zap } from 'lucide-react';
 import type { Section } from '@/content/type';
 import { SectionLabel, splitHeading } from '@/components/landingPage/Shared';

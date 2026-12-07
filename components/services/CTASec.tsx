@@ -2,7 +2,7 @@
 
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
-import { motion } from 'framer-motion';
+import { m as motion } from 'framer-motion';
 import { Section } from '@/content/type';
 import { fadeInUp, staggerContainer } from '../services/Shared/animation';
 

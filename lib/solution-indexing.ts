@@ -19,3 +19,17 @@ export function isIndexableSolutionPath(path: string): boolean {
   if (!child?.startsWith('for-')) return true;
   return REINDEXED_FOR_INDUSTRY_PAGES.has(clean);
 }
+
+/**
+ * True for an internal link to a page that is not offered for indexing (a for-<industry> page).
+ * Link renderers use it to show the link text as plain text instead, so no internal link points at a
+ * noindex URL (SEO ticket AIA-03). Reversible: re-indexing a page above makes its links come back.
+ */
+export function isNoindexHref(href: string | undefined | null): boolean {
+  if (!href) return false;
+  const path = href
+    .replace(/^https?:\/\/(www\.)?clickmastersaiautomation\.com/, '')
+    .split(/[?#]/)[0];
+  if (!path.startsWith('/solutions/')) return false;
+  return !isIndexableSolutionPath(path);
+}

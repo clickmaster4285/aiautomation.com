@@ -15,7 +15,7 @@ export const makeAutomationService: ServiceContent = {
       type: 'hero',
       heading: 'Make.com Automation Services for Complex, Visual Workflows',
       subheading:
-        'Our Make automation services help U.S. businesses create visual workflows that connect applications, process data, and automate complex operational tasks.',
+        'Our Make automation services help U.S. businesses create visual workflows that connect applications, process data, and automate complex operational tasks. As an AI automation agency for Make.com builds, we add AI steps where a scenario needs to read, classify or draft.',
       content: [
         'Our Make automation services help U.S. businesses create visual workflows that connect applications, process data, and automate complex operational tasks. From simple scenarios to advanced multi-route automation, our Make experts build reliable workflows that reduce repetitive work and improve how information moves across your business.',
       ],

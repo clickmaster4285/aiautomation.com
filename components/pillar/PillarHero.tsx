@@ -4,7 +4,7 @@
 // italic brand tail, lead, CTAs on the left; audit form on the right; marquee on the bottom edge).
 // Adds the trust chips (section.stats) as a bordered checklist under the lead.
 import Link from 'next/link';
-import { motion, Variants } from 'framer-motion';
+import { m as motion, Variants } from 'framer-motion';
 import { Check } from 'lucide-react';
 import type { Section } from '@/content/type';
 import { splitHeading } from '@/components/landingPage/Shared';

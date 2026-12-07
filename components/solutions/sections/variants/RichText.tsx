@@ -2,6 +2,7 @@
 // Anything else renders as plain text, so literal "**" never reaches the page.
 import Link from 'next/link';
 import { Fragment } from 'react';
+import { isNoindexHref } from '@/lib/solution-indexing';
 
 // **bold**, ==keyword highlight== (lib/inline-links-core emphasizeKeyword) and [anchor](/path) links.
 const TOKEN = /(\*\*[^*]+\*\*|==[^=]+==|\[[^\]]+\]\((?:\/[^)\s]*|https?:\/\/[^)\s]+)\))/g;
@@ -25,7 +26,9 @@ export function RichText({ text, linkClassName }: { text?: string | null; linkCl
       if (next && /[A-Za-z0-9]/.test(next)) nodes.push(' ');
     } else {
       const [, label, href] = tok.match(/^\[([^\]]+)\]\(([^)]+)\)$/)!;
-      nodes.push(
+      // Links to noindex pages (for-<industry>) keep their words as plain text.
+      if (isNoindexHref(href)) nodes.push(<Fragment key={key++}>{label}</Fragment>);
+      else nodes.push(
         <Link
           key={key++}
           href={href}

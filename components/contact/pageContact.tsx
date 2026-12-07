@@ -1,6 +1,6 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import { m as motion } from 'framer-motion';
 import { useState } from 'react';
 import { fadeInUp, staggerContainer } from '../services/Shared/animation';
 import { Button } from '@/components/ui/button';

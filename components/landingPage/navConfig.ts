@@ -228,7 +228,7 @@ export const NAV_MENUS: NavMenu[] = [
         links: [
           { label: 'n8n Automation', href: '/platforms/n8n-automation-services', description: 'Self-hosted and custom workflows', icon: GitBranch },
           { label: 'Make Automation', href: '/platforms/make-automation-services', description: 'Visual scenarios with complex logic', icon: Workflow },
-          { label: 'Zapier Automation', href: '/platforms/zapier-automation-services', description: 'Fast integrations across 9,000+ apps', icon: Zap },
+          { label: 'Zapier Automation', href: '/platforms/zapier-automation-services', description: 'Quick integrations between the apps Zapier connects', icon: Zap },
         ],
       },
       {

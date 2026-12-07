@@ -15,7 +15,7 @@ const IMG = '/images/services/custom-ai-development';
 
 const fig = (file: string, alt: string, height: number, caption?: string) => ({
   src: `${IMG}/${file}-1920.webp`,
-  srcSet: `${IMG}/${file}-1920.webp 1920w, ${IMG}/${file}.webp 3840w`,
+  srcSet: `${IMG}/${file}-960.webp 960w, ${IMG}/${file}-1920.webp 1920w, ${IMG}/${file}.webp 3840w`,
   alt,
   width: 1920,
   height,
@@ -138,7 +138,7 @@ export const customAiDevelopment: ServiceContent = {
       type: 'text',
       eyebrow: 'Worked example',
       tone: 'ink',
-      heading: 'Example: A Proposal Drafting Tool for a 60-Person Engineering Consultancy',
+      heading: 'Example: A Proposal Drafting Tool for an Engineering Consultancy',
       content: [
         'Take an engineering consultancy with 60 staff. Senior engineers spend hours on each bid, mostly finding and adapting text from past proposals. A general chat assistant was tried, but it did not know the firm\'s past work and staff were pasting client documents into a personal account.',
         '1. **Scope:** the task is a first draft of the method statement and relevant experience sections for a new bid. The measure is time to a reviewable draft and the share of drafts the bid lead uses without major rework. Off-the-shelf proposal tools were checked first; none could use the firm\'s own project library well.\n2. **Data:** past proposals and project sheets are indexed with their sector, client type and date. Confidential client documents are excluded, and access follows the firm\'s existing permissions.\n3. **Prototype:** the tool drafts sections for twenty past bids. Bid leads score each draft against what was actually submitted, which becomes the test set.\n4. **Build:** a simple screen inside the firm\'s existing intranet, with every claim in the draft linked to the past proposal it came from, so reviewers can check it.\n5. **Launch:** one team uses it for live bids, every draft is reviewed by a bid lead, and the measure is tracked against the previous quarter.\n6. **Run:** the test set is re-run whenever the model or prompts change, and the bid team owns the tool with documentation and training.',

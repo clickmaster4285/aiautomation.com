@@ -3,7 +3,7 @@
 // Platform detail hero: same layout as the hub and industry heroes. Breadcrumb, badge, H1 with
 // italic tail, intro and CTA on the left; the audit form on the right; hero + marquee fill the
 // first screen.
-import { motion, Variants } from 'framer-motion';
+import { m as motion, Variants } from 'framer-motion';
 import { usePathname } from 'next/navigation';
 import type { Section } from '@/content/type';
 import { splitHeading } from '@/components/landingPage/Shared';

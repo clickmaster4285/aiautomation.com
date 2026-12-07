@@ -7,7 +7,7 @@
 
 import { Fragment } from 'react';
 import Link from 'next/link';
-import { motion } from 'framer-motion';
+import { m as motion } from 'framer-motion';
 
 import Marquee from '@/components/landingPage/Marquee';
 import CtaBand from '@/components/landingPage/CtaBand';
@@ -23,6 +23,7 @@ import { RelatedCards, type RelatedCardItem } from '@/components/seo/RelatedCard
 import type { HubSeo } from '@/lib/hub-seo';
 import type { ProductPageContent } from '@/content/products/types';
 import type { RelatedProducts } from '@/content/products';
+import { isNoindexHref } from '@/lib/solution-indexing';
 
 
 // ─── Helpers ───────────────────────────────────────────
@@ -35,6 +36,8 @@ function RichText({ text, dark = false }: { text: string; dark?: boolean }) {
       {parts.map((part, i) => {
         const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
         if (!m) return <Fragment key={i}>{part}</Fragment>;
+        // Links to noindex pages (for-<industry>) keep their words as plain text.
+        if (isNoindexHref(m[2])) return <Fragment key={i}>{m[1]}</Fragment>;
         return (
           <Link
             key={i}

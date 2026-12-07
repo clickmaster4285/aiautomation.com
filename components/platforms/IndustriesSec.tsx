@@ -2,7 +2,7 @@
 
 // Platform "industries" section in the homepage Industries layout: label row, heading with italic
 // tail + subheading, then a bordered grid of numbered industry cells.
-import { motion } from 'framer-motion';
+import { m as motion } from 'framer-motion';
 import Link from 'next/link';
 import type { Section } from '@/content/type';
 import { SectionLabel, splitHeading } from '@/components/landingPage/Shared';

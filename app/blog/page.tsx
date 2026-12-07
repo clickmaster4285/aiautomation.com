@@ -9,7 +9,8 @@ import { SectionLabel } from '@/components/landingPage/Shared';
 import { blogArticles } from '@/content/blog';
 import { BLOG_RESOURCE_LINKS } from '@/lib/internal-links';
 import { canonicalUrl } from '@/lib/canonical';
-import { ORGANIZATION_ID } from '@/lib/organization';
+import { ORGANIZATION_ID, organizationRef } from '@/lib/organization';
+import { DEFAULT_SHARE_IMAGE } from '@/lib/seo';
 
 const formatDate = (iso: string) =>
   new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
@@ -30,6 +31,10 @@ export default function BlogPage() {
           url: canonicalUrl(`/blog/${a.slug}`),
           datePublished: a.datePublished,
           dateModified: a.dateModified,
+          description: a.metaDescription,
+          author: organizationRef(),
+          publisher: organizationRef(),
+          image: canonicalUrl(DEFAULT_SHARE_IMAGE.url),
         })),
       },
       {

@@ -29,9 +29,9 @@ export const AI_HEALTHCARE_AUTOMATION_PATH = '/products/industry-specific-ai-aut
 export const aiHealthcareAutomationSeo: HubSeo = {
   name: 'AI Healthcare Automation',
   path: AI_HEALTHCARE_AUTOMATION_PATH,
-  title: 'Medical and Healthcare Practice Automation with AI | Clickmasters',
+  title: 'Medical and Healthcare Practice AI Automation | Clickmasters',
   description:
-    'Medical practice automation and clinic AI automation for scheduling, intake, reminders and referrals, built in your systems with staff approval at each step.',
+    'Medical practice automation and clinic AI automation for scheduling, intake, reminders and referrals, built in your systems with staff approval.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'Industry-Specific AI Automation', path: '/products/industry-specific-ai-automation' },

@@ -39,7 +39,10 @@ for (const file of scripts) {
       const scale = 3840 / img.w;
       await sharp(svg, { density: 72 * scale }).resize(3840).webp({ lossless: true }).toFile(full);
       await sharp(svg, { density: 72 * (1920 / img.w) }).resize(1920).webp({ lossless: true }).toFile(half);
-      rows.push({ ...img, files: [`${base}.webp`, `${base}-1920.webp`], size: `3840x${Math.round(img.h * scale)} (+1920)` });
+      // Phone size: about 40 KB instead of about 70 KB for the 1920px file.
+      const small = path.join(outDir, `${base}-960.webp`);
+      await sharp(full).resize(960).webp({ lossless: true }).toFile(small);
+      rows.push({ ...img, files: [`${base}.webp`, `${base}-1920.webp`, `${base}-960.webp`], size: `3840x${Math.round(img.h * scale)} (+1920, +960)` });
     }
     console.log(`  ${page.slug}/${base}`);
   }

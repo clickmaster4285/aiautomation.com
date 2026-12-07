@@ -16,7 +16,7 @@ export default function PillarTable({ section, marker, tone }: { section: Sectio
       <SectionHeader section={section} marker={marker} tone={tone} />
 
       {/* Desktop table */}
-      <div className={`hidden border md:block ${t.border}`}>
+      <div className={`reveal hidden border md:block ${t.border}`}>
         <table className="w-full table-fixed text-left">
           <colgroup>
             {columns.map((_, i) => (
@@ -34,13 +34,13 @@ export default function PillarTable({ section, marker, tone }: { section: Sectio
           </thead>
           <tbody className={`divide-y ${t.divide}`}>
             {rows.map((row, r) => (
-              <tr key={r} className={`align-top transition-colors ${t.hover}`}>
+              <tr key={r} className={`group align-top transition-colors ${t.hover}`}>
                 {row.map((cell, c) =>
                   c === 0 ? (
                     <th key={c} scope="row" className="px-6 py-6 font-normal">
                       <span className="flex gap-3">
                         <span className="eyebrow pt-1.5 text-xs text-brand tabular-nums">{String(r + 1).padStart(2, '0')}</span>
-                        <span className="display text-lg leading-snug">
+                        <span className="display text-lg leading-snug transition-colors group-hover:text-brand">
                           <RichText text={cell} linkClassName={link} />
                         </span>
                       </span>
@@ -58,7 +58,7 @@ export default function PillarTable({ section, marker, tone }: { section: Sectio
       </div>
 
       {/* Mobile cards */}
-      <div className={`grid grid-cols-1 gap-px border md:hidden ${t.border} ${t.gridBg}`}>
+      <div className={`reveal grid grid-cols-1 gap-px border md:hidden ${t.border} ${t.gridBg}`}>
         {rows.map((row, r) => (
           <div key={r} className={`p-5 ${t.cell}`}>
             <div className="mb-4 flex gap-3">

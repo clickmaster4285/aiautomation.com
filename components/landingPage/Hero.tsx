@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef } from "react";
-import { motion, useScroll, useTransform } from "framer-motion";
+import { m as motion, useScroll, useTransform } from "framer-motion";
 import Image from "next/image";
 
 import { Dot } from "./Shared";
@@ -41,10 +41,8 @@ export default function Hero({
 
   const y = useTransform(scrollYProgress, [0, 1], [0, 120]);
 
-  // Entrance motion is CSS (.hero-title / .hero-meta in globals.css): it starts with the first paint
-  // and only moves the content, never fades it. The previous GSAP `from({ opacity: 0 })` ran after
-  // hydration, so on slow phones the server-rendered heading, text and CTA were painted, then hidden
-  // again until the script loaded and the animation finished.
+  // No entrance motion on the text: the heading, intro and CTA are server-rendered at full opacity and
+  // stay put. Only the decorative image eases in (.hero-decor in globals.css) and drifts on scroll.
 
   const heroStats = stats
     .filter((stat) => {
@@ -67,13 +65,13 @@ export default function Hero({
           {/* TEXT */}
           <div className="relative z-10 py-4 md:py-10">
             {data.badge && (
-              <span className="hero-meta eyebrow text-brand border border-brand inline-block px-3 py-1 mb-5 md:mb-7 text-xs md:text-sm">
+              <span className="eyebrow text-brand border border-brand inline-block px-3 py-1 mb-5 md:mb-7 text-xs md:text-sm">
                 {data.badge}
               </span>
             )}
 
             {/* One heading, inline content only */}
-            <h1 className="hero-title display text-[9vw] sm:text-6xl md:text-[4.4vw] xl:text-[4.6vw] leading-[1.05]">
+            <h1 className="display text-[9vw] sm:text-6xl md:text-[4.4vw] xl:text-[4.6vw] leading-[1.05]">
               {data.headline}
               {data.headlineAccent && (
                 <>
@@ -86,13 +84,13 @@ export default function Hero({
             </h1>
 
             {data.subheading && (
-              <p className="hero-meta mt-5 md:mt-7 text-base md:text-xl text-muted-foreground max-w-2xl leading-relaxed">
+              <p className="mt-5 md:mt-7 text-base md:text-xl text-muted-foreground max-w-2xl leading-relaxed">
                 {data.subheading}
               </p>
             )}
 
             {(data.cta || data.secondaryCta) && (
-              <div className="hero-meta mt-6 md:mt-9 flex flex-col sm:flex-row gap-3 md:gap-4 w-full sm:w-auto">
+              <div className="mt-6 md:mt-9 flex flex-col sm:flex-row gap-3 md:gap-4 w-full sm:w-auto">
                 {data.cta && (
                   <a
                     href={data.cta.link}
@@ -115,7 +113,7 @@ export default function Hero({
             )}
 
             {data.note && (
-              <p className="hero-meta mt-4 text-sm text-muted-foreground max-w-xl leading-relaxed">
+              <p className="mt-4 text-sm text-muted-foreground max-w-xl leading-relaxed">
                 {data.note}
               </p>
             )}
@@ -135,13 +133,13 @@ export default function Hero({
               quality={60}
               priority
               fetchPriority="high"
-              className="w-full max-w-sm md:max-w-none object-contain max-h-[50vh] md:max-h-full"
+              className="hero-decor w-full max-w-sm md:max-w-none object-contain max-h-[50vh] md:max-h-full"
             />
           </motion.div>
         </div>
 
         {(data.description || heroStats.length > 0) && (
-          <div className="mt-8 md:mt-12 grid md:grid-cols-[1.4fr_auto] items-end gap-6 md:gap-8 hero-meta relative z-10">
+          <div className="mt-8 md:mt-12 grid md:grid-cols-[1.4fr_auto] items-end gap-6 md:gap-8 relative z-10">
             {data.description && (
               <p className="text-base md:text-lg text-muted-foreground max-w-md leading-relaxed">
                 {data.description}

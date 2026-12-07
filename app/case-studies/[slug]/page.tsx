@@ -4,7 +4,7 @@ import { use } from 'react';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import Image from 'next/image';
-import { motion } from 'framer-motion';
+import { m as motion } from 'framer-motion';
 import {
   ArrowRight,
   ChevronRight,
@@ -19,7 +19,7 @@ import { SITE_URL } from '@/lib/site-contact';
 import type { CaseStudy } from '@/content/case-studies/clickmasters-ai-lead-response-case-study';
 import { Marker, splitHeading } from '../../../components/caseStudies/Shared';
 import { PartsTabs } from '../../../components/caseStudies/parts-tabs';
-import { ORGANIZATION_ID } from '@/lib/organization';
+import { organizationRef } from '@/lib/organization';
 import { canonicalUrl } from '@/lib/canonical';
 
 export default function CaseStudyPage({
@@ -64,8 +64,8 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
     image: seo.og?.image ? [new URL(seo.og.image, SITE_URL).href] : undefined,
     datePublished: cs.meta.publishedAt,
     dateModified: cs.meta.updatedAt,
-    author: { '@id': ORGANIZATION_ID },
-    publisher: { '@id': ORGANIZATION_ID },
+    author: organizationRef(),
+    publisher: organizationRef(),
     mainEntityOfPage: seo.url,
   };
   const breadcrumbLd = {
@@ -128,7 +128,7 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
           transition={{ duration: 0.7 }}
           className="display text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.05]"
         >
-          {heroH.head}
+          {heroH.head}{' '}
           <br />
           <span className="display-italic text-brand">{heroH.tail}</span>
         </motion.h1>
@@ -349,7 +349,7 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
 
           <div className="grid md:grid-cols-2 gap-8 md:gap-16 mb-10 md:mb-16">
             <h2 className="display text-4xl sm:text-5xl md:text-6xl">
-              {challengeH.head}
+              {challengeH.head}{' '}
               <br />
               <span className="display-italic text-brand">{challengeH.tail}</span>
             </h2>
@@ -431,7 +431,7 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
 
     <div className="grid md:grid-cols-2 gap-8 md:gap-16 mb-10 md:mb-16">
       <h2 className="display text-4xl sm:text-5xl md:text-6xl">
-        {gapsH.head}
+        {gapsH.head}{' '}
         <br />
         <span className="display-italic text-brand">{gapsH.tail}</span>
       </h2>
@@ -500,7 +500,7 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
       {/* Left column — heading + subtitle + robot */}
       <div className="text-center md:text-left">
         <h2 className="display text-4xl sm:text-5xl md:text-6xl lg:text-7xl">
-          {solutionH.head}
+          {solutionH.head}{' '}
           <br />
           <span className="display-italic text-brand">{solutionH.tail}</span>
         </h2>
@@ -687,6 +687,8 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
                     <Image
                       src={timeline.image.src}
                       alt={timeline.image.alt || 'Lead timeline illustration'}
+                    // Quality 60: the dashboard screenshot's largest JPEG fallback was 102.6 KB at 75 (79.5 KB now).
+                    quality={60}
                       width={timeline.image.width || 1600}
                       height={timeline.image.height || 1000}
                       sizes="(min-width: 1024px) 600px, 100vw"
@@ -763,7 +765,7 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
 
           <div className="grid md:grid-cols-2 gap-8 md:gap-16 mb-10 md:mb-16">
             <h2 className="display text-4xl sm:text-5xl md:text-6xl">
-              {stackH.head}
+              {stackH.head}{' '}
               <br />
               <span className="display-italic text-brand">{stackH.tail}</span>
             </h2>
@@ -824,7 +826,7 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
 
           <div className="grid md:grid-cols-2 gap-8 md:gap-16 mb-10 md:mb-16">
             <h2 className="display text-4xl sm:text-5xl md:text-6xl">
-              {resultsH.head}
+              {resultsH.head}{' '}
               <br />
               <span className="display-italic text-brand">{resultsH.tail}</span>
             </h2>
@@ -903,7 +905,7 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
     {/* Heading — centered */}
     <div className="text-center max-w-3xl mx-auto mb-10 md:mb-16">
       <h2 className="display text-4xl sm:text-5xl md:text-6xl">
-        {faqH.head}
+        {faqH.head}{' '}
         <br />
         <span className="display-italic text-brand">{faqH.tail}</span>
       </h2>
