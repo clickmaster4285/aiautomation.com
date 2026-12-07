@@ -166,7 +166,7 @@ const ChartTooltipContent = React.forwardRef<
         )}
 
         <div className="grid gap-1.5">
-          {(payload as any[]).map((item, index) => {
+          {payload.map((item, index) => {
             const indicatorColor =
               color || item.payload?.fill || item.color;
 

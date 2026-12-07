@@ -22,6 +22,11 @@ import { PartsTabs } from '../../../components/caseStudies/parts-tabs';
 import { organizationRef } from '@/lib/organization';
 import { canonicalUrl } from '@/lib/canonical';
 
+// Case-study sections are free-form content objects (typed Record<string, unknown> in the data file);
+// this view reads them by known keys, so one documented loose type replaces the per-site `any` casts.
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+type Loose = any;
+
 export default function CaseStudyPage({
   params,
 }: {
@@ -35,17 +40,17 @@ export default function CaseStudyPage({
 }
 
 function CaseStudyView({ cs }: { cs: CaseStudy }) {
-  const seo       = cs.seo       as any;
-  const hero      = cs.hero      as any;
-  const challenge = cs.challenge as any;
-  const gaps      = cs.gaps      as any;
-  const solution  = cs.solution  as any;
-  const testLab   = cs.testLab   as any;
-  const timeline  = cs.timeline  as any;
-  const stack     = cs.stack     as any;
-  const results   = cs.results   as any;
-  const faq       = cs.faq       as any;
-  const cta       = cs.cta       as any;
+  const seo       = cs.seo       as Loose;
+  const hero      = cs.hero      as Loose;
+  const challenge = cs.challenge as Loose;
+  const gaps      = cs.gaps      as Loose;
+  const solution  = cs.solution  as Loose;
+  const testLab   = cs.testLab   as Loose;
+  const timeline  = cs.timeline  as Loose;
+  const stack     = cs.stack     as Loose;
+  const results   = cs.results   as Loose;
+  const faq       = cs.faq       as Loose;
+  const cta       = cs.cta       as Loose;
 
   const heroH      = splitHeading(hero.h1, 5);
   const challengeH = splitHeading(challenge.h2, 3);
@@ -80,7 +85,7 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
   const faqLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: faq.items.map((it: any) => ({
+    mainEntity: faq.items.map((it: Loose) => ({
       '@type': 'Question',
       name: it.q,
       acceptedAnswer: { '@type': 'Answer', text: it.a },
@@ -316,7 +321,7 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
     </div>
 
  <div>
-  {hero.atAGlance.map((row: any, i: number) => (
+  {hero.atAGlance.map((row: Loose, i: number) => (
     <motion.div
       key={row.label}
       initial={{ opacity: 0, y: 20 }}
@@ -372,7 +377,7 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
           </h3>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-px bg-white/10 border border-white/10">
-            {challenge.h3WhyHard.bullets.map((b: any, i: number) => (
+            {challenge.h3WhyHard.bullets.map((b: Loose, i: number) => (
               <motion.div
                 key={b.title}
                 initial={{ opacity: 0, y: 20 }}
@@ -439,7 +444,7 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
     </div>
 
     <div>
-      {gaps.rows.map((r: any, i: number) => (
+      {gaps.rows.map((r: Loose, i: number) => (
         <motion.div
           key={i}
           initial={{ opacity: 0, y: 20 }}
@@ -527,7 +532,7 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
 
       {/* Right column — steps */}
       <div className="divide-y divide-white/10 border-t border-white/10">
-        {solution.steps.map((s: any, i: number) => (
+        {solution.steps.map((s: Loose, i: number) => (
           <motion.div
             key={s.n}
             initial={{ opacity: 0, x: 30 }}
@@ -711,7 +716,7 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
               <div className="relative">
                 <div className="absolute left-3 top-2 bottom-2 w-px bg-brand/40" />
                 <ul className="space-y-4">
-                  {timeline.rows.map((r: any, i: number) => (
+                  {timeline.rows.map((r: Loose, i: number) => (
                     <motion.li
                       key={i}
                       initial={{ opacity: 0, x: 20 }}
@@ -773,7 +778,7 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-px bg-border border border-border">
-            {stack.rows.map((r: any, i: number) => (
+            {stack.rows.map((r: Loose, i: number) => (
               <motion.div
                 key={i}
                 initial={{ opacity: 0, y: 20 }}
@@ -837,7 +842,7 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
           </div>
 
           <div className="border-t border-white/10">
-            {results.rows.map((r: any, i: number) => (
+            {results.rows.map((r: Loose, i: number) => (
               <motion.div
                 key={r.n}
                 initial={{ opacity: 0, y: 20 }}
@@ -916,7 +921,7 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
 
     {/* Questions — centered column, left-aligned text */}
     <div className="divide-y divide-border border-t border-border max-w-3xl mx-auto">
-      {faq.items.map((it: any, i: number) => (
+      {faq.items.map((it: Loose, i: number) => (
         <motion.details
           key={i}
           initial={{ opacity: 0, y: 20 }}

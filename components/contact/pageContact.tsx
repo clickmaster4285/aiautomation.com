@@ -90,8 +90,6 @@ export default function ContactPage({
         utm_content: new URLSearchParams(window.location.search).get('utm_content') || '',
       };
 
-      console.log('📤 Sending to CRM:', formDataObj);
-
       const res = await fetch('https://crm.clickmasters.pk/api/leads', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -100,7 +98,6 @@ export default function ContactPage({
 
       // Get response text first
       const responseText = await res.text();
-      console.log('📥 Raw Response:', responseText);
 
       let responseData;
       try {
@@ -519,6 +516,7 @@ export default function ContactPage({
                 </p>
 
                 <form id="leadForm" onSubmit={handleSubmit} className="space-y-4 sm:space-y-5">
+                  <label htmlFor="name" className="sr-only">Your name</label>
                   <input
                     type="text"
                     id="name"
@@ -530,6 +528,7 @@ export default function ContactPage({
                     className="w-full border border-border bg-paper px-4 py-3 text-ink placeholder:text-muted-foreground focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand sm:py-3.5 text-sm transition-colors"
                   />
 
+                  <label htmlFor="email" className="sr-only">Your email</label>
                   <input
                     type="email"
                     id="email"
@@ -541,6 +540,7 @@ export default function ContactPage({
                     className="w-full border border-border bg-paper px-4 py-3 text-ink placeholder:text-muted-foreground focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand sm:py-3.5 text-sm transition-colors"
                   />
 
+                  <label htmlFor="phone" className="sr-only">Phone number</label>
                   <input
                     type="tel"
                     id="phone"
@@ -552,6 +552,7 @@ export default function ContactPage({
                     className="w-full border border-border bg-paper px-4 py-3 text-ink placeholder:text-muted-foreground focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand sm:py-3.5 text-sm transition-colors"
                   />
 
+                  <label htmlFor="message" className="sr-only">Your message</label>
                   <textarea
                     id="message"
                     name="message"

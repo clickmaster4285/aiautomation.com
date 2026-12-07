@@ -31,7 +31,7 @@ function TrustedBy() {
               initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }} transition={{ delay: i * 0.1 }}
               className="bg-paper p-14">
-              <div className="text-brand font-serif text-5xl leading-none mb-2">"</div>
+              <div className="text-brand font-serif text-5xl leading-none mb-2">&ldquo;</div>
               <p className="italic font-serif text-xl leading-snug mb-10">{t.quote}</p>
               <div className="border-t border-border pt-8">
                 <div className="font-semibold text-md">{t.name}</div>

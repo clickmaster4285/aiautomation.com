@@ -1,3 +1,5 @@
+// Standalone CommonJS Node script (node verify-videos.js), not app code.
+/* eslint-disable @typescript-eslint/no-require-imports */
 const fs = require('fs');
 const path = require('path');
 

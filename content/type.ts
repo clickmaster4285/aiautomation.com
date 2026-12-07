@@ -4,6 +4,8 @@
 
 export interface SectionItem {
   title?: string;
+  /** Fallback heading some stats items use instead of `title`. */
+  label?: string;
   description?: string;
   icon?: string;
   link?: string;

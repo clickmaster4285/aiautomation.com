@@ -18,6 +18,7 @@ import { SectionLabel } from '@/components/landingPage/Shared';
 import CtaBand from '@/components/landingPage/CtaBand';
 import { canonicalUrl } from '@/lib/canonical';
 import { withSocialDefaults } from '@/lib/seo';
+import { PageJsonLd } from '@/components/seo/PageJsonLd';
 
 export const metadata: Metadata = withSocialDefaults({
   title: 'Clickmasters AI Automation Case Studies | Clickmasters',
@@ -86,6 +87,7 @@ const heroData = {
 export default function CaseStudiesPage() {
   return (
     <>
+      <PageJsonLd type="CollectionPage" name="Case studies" path="/case-studies" description={String(metadata.description)} />
       <HeroSection {...heroData} />
 
       {/* ── 01 PUBLISHED CASE STUDIES (homepage "See how we build" layout) ── */}

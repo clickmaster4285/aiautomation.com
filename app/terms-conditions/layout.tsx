@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { canonicalUrl } from '@/lib/canonical';
 import { withSocialDefaults } from '@/lib/seo';
+import { PageJsonLd } from '@/components/seo/PageJsonLd';
 
 // page.tsx is a client component, so its metadata lives here.
 export const metadata: Metadata = withSocialDefaults({
@@ -12,5 +13,10 @@ export const metadata: Metadata = withSocialDefaults({
 });
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return children;
+  return (
+    <>
+      <PageJsonLd type="WebPage" name="Terms and conditions" path="/terms-conditions" description={String(metadata.description)} />
+      {children}
+    </>
+  );
 }

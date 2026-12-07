@@ -2,7 +2,7 @@
 import * as LucideIcons from 'lucide-react';
 
 // Map icon string names to actual Lucide components
-export const iconMap: Record<string, React.ComponentType<any>> = {
+export const iconMap: Record<string, React.ComponentType<LucideIcons.LucideProps>> = {
   // Common
   Zap: LucideIcons.Zap,
   Search: LucideIcons.Search,
@@ -46,7 +46,7 @@ export const iconMap: Record<string, React.ComponentType<any>> = {
 };
 
 // Helper to get icon component by name with fallback
-export const getIcon = (iconName: string): React.ComponentType<any> | null => {
+export const getIcon = (iconName: string): React.ComponentType<LucideIcons.LucideProps> | null => {
   return iconMap[iconName] || null;
 };
 

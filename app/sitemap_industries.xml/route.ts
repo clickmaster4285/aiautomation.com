@@ -29,7 +29,7 @@ export async function GET() {
   for (const [slug, industry] of Object.entries(industryContent)) {
     addUrl(canonicalUrl(`/industries/${slug}`), '0.8');
 
-    const subPages = (industry as any).subPages as (string | { path: string })[] | undefined;
+    const subPages = (industry as unknown as { subPages?: unknown }).subPages as (string | { path: string })[] | undefined;
     if (!Array.isArray(subPages)) continue;
 
     for (const subPage of subPages) {

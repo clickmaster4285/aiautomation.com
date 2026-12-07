@@ -22,8 +22,8 @@ export async function GET() {
   // Add all pages
   for (const page of pages) {
     const url = canonicalUrl(page === '' ? '/' : page);
-    let priority = page === '' ? '1.0' : '0.8';
-    let changefreq = page === '' ? 'yearly' : 'monthly';
+    const priority = page === '' ? '1.0' : '0.8';
+    const changefreq = page === '' ? 'yearly' : 'monthly';
     
     sitemap += `
   <url>

@@ -1,7 +1,7 @@
 // components/templates/ServiceTemplate.tsx
 'use client';
 
-import { ServiceContent } from '@/content/type';
+import { Section, ServiceContent } from '@/content/type';
 import Hero from '../services/Hero';
 import TextSec from '../services/TextSec';
 import FeatureSec from '../services/FeatureSec';
@@ -13,7 +13,7 @@ import FAQSec from '../services/FAQSec';
 import CTASec from '../services/CTASec';
 
 export default function ServiceTemplate({ data }: { data: ServiceContent }) {
-  const renderSection = (section: any, index: number) => {
+  const renderSection = (section: Section, index: number) => {
     switch (section.type) {
       case 'hero':
         return <Hero key={index} section={section} />;
