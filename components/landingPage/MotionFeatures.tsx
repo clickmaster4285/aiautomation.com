@@ -10,7 +10,7 @@
 
 import { LazyMotion } from 'framer-motion';
 
-const loadFeatures = () => import('./motionFeatures').then((mod) => mod.default);
+const loadFeatures = () => import('./motion-features').then((mod) => mod.default);
 
 export default function MotionFeatures({ children }: { children: React.ReactNode }) {
   return <LazyMotion features={loadFeatures}>{children}</LazyMotion>;

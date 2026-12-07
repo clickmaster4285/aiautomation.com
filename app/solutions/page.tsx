@@ -94,11 +94,14 @@ function oneLine(text = ''): string {
   return end > 0 ? first.slice(0, end + 1) : first;
 }
 
+/** Title tag without the " | Clickmasters" suffix. */
+const shortTitle = (titleTag: string) => titleTag.split(' | ')[0];
+
 type Card = { href: string; title: string; summary: string; icon: LucideIcon };
 
 const typeCards: Card[] = Object.entries(SOLUTION_HUBS).map(([slug, page]) => ({
   href: canonicalPath(page.url),
-  title: TOPICS[slug]?.title ?? page.heroHeading ?? slug,
+  title: TOPICS[slug]?.title ?? shortTitle(page.titleTag),
   summary: oneLine(page.metaDescription),
   icon: topicIcons[slug] ?? BrainCircuit,
 }));
@@ -110,7 +113,7 @@ const platformCards: Card[] = Object.entries(SOLUTION_DETAILS)
     const platform = PLATFORMS[child.slice(5)]?.name;
     return {
       href: canonicalPath(page.url),
-      title: platform ? `${TOPICS[topic]?.title ?? topic} with ${platform}` : (page.heroHeading ?? key),
+      title: platform ? `${TOPICS[topic]?.title ?? topic} with ${platform}` : shortTitle(page.titleTag),
       summary: oneLine(page.metaDescription),
       icon: topicIcons[topic] ?? BrainCircuit,
     };
