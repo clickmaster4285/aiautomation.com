@@ -1,0 +1,69 @@
+// /llms.txt (https://llmstxt.org): a plain-text map of the site for AI assistants and crawlers.
+// Built from the same lists as the sitemaps, so it only names live, indexable pages and stays current
+// with each deploy. The company description is the one used in the Organization schema.
+import { canonicalUrl } from '@/lib/canonical';
+import { organizationNode } from '@/lib/organization';
+import { PHONES, SALES_EMAIL, SITE_NAME } from '@/lib/site-contact';
+import { allServices, getServiceBySlug } from '@/content/services/index';
+import { blogArticles } from '@/content/blog';
+import { getIndustries, getPlatforms, getSolutions } from '../sitemap_utils';
+
+export const dynamic = 'force-static';
+
+const titleFromSlug = (slug: string) =>
+  slug
+    .split('-')
+    .map((w) => (w === 'ai' ? 'AI' : w === 'crm' ? 'CRM' : w.charAt(0).toUpperCase() + w.slice(1)))
+    .join(' ');
+
+const item = (title: string, path: string, description?: string) =>
+  `- [${title}](${canonicalUrl(path)})${description ? `: ${description}` : ''}`;
+
+export async function GET() {
+  const services = allServices
+    .filter((s, i, all) => all.findIndex((x) => x.slug === s.slug) === i)
+    .map((s) => item(s.title, s.path, getServiceBySlug(s.slug)?.metaDescription));
+
+  // Service-level solution hubs only (/solutions/<service>); the deeper pages are linked from them.
+  const solutionHubs = getSolutions()
+    .filter((p) => /^\/solutions\/[^/]+$/.test(p))
+    .map((p) => item(titleFromSlug(p.split('/').pop() as string), p));
+
+  const industries = getIndustries().map((i) => item(titleFromSlug(i.slug), `/industries/${i.slug}`));
+  const platforms = getPlatforms().map((p) => item(titleFromSlug(p), `/platforms/${p}`));
+  const posts = blogArticles.map((a) => item(a.h1, `/blog/${a.slug}`, a.excerpt));
+
+  const text = [
+    `# ${SITE_NAME}`,
+    '',
+    `> ${organizationNode().description}`,
+    '',
+    `Contact: ${SALES_EMAIL}, ${PHONES.map((p) => p.display).join(', ')}. Book a free automation audit: ${canonicalUrl('/free-automation-audit')}`,
+    '',
+    '## Key pages',
+    item('Home', '/'),
+    item('About', '/about', 'Founder and company background'),
+    item('Free automation audit', '/free-automation-audit'),
+    item('Contact', '/contact'),
+    item('Case studies', '/case-studies'),
+    '',
+    '## Services',
+    ...services,
+    '',
+    '## Solutions',
+    item('All solutions', '/solutions'),
+    ...solutionHubs,
+    '',
+    '## Industries',
+    ...industries,
+    '',
+    '## Platforms',
+    ...platforms,
+    '',
+    '## Guides',
+    ...posts,
+    '',
+  ].join('\n');
+
+  return new Response(text, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+}

@@ -29,7 +29,7 @@ export const AI_EDUCATION_AUTOMATION_PATH = '/products/industry-specific-ai-auto
 export const aiEducationAutomationSeo: HubSeo = {
   name: 'AI Education Automation',
   path: AI_EDUCATION_AUTOMATION_PATH,
-  title: 'AI Education Automation and School Admin Automation | Clickmasters',
+  title: 'AI Education and School Admin Automation | Clickmasters',
   description:
     'AI education automation and school admin automation for schools, colleges and training providers: admissions, enquiries and reporting, staff-approved.',
   crumbs: [

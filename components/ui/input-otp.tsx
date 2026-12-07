@@ -37,7 +37,7 @@ const InputOTPSlot = React.forwardRef<
   const inputOTPContext = React.useContext(OTPInputContext);
 
   // `input-otp` context typings vary by version; avoid assuming `slots` exists in the type.
-  const slot = (inputOTPContext as any)?.slots?.[index] as
+  const slot = (inputOTPContext as unknown as { slots?: unknown[] } | null)?.slots?.[index] as
     | {
         char?: React.ReactNode;
         hasFakeCaret?: boolean;

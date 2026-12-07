@@ -6,7 +6,7 @@
 
 import type { ReactNode } from 'react';
 import Image from 'next/image';
-import { motion } from 'framer-motion';
+import { m as motion } from 'framer-motion';
 import { SectionLabel, splitHeading } from '@/components/landingPage/Shared';
 import { RichText } from '@/components/solutions/sections/variants/RichText';
 

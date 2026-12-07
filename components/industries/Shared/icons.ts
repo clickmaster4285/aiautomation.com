@@ -1,7 +1,7 @@
 // components/industries/Shared/icons.ts
 import * as LucideIcons from 'lucide-react';
 
-export const iconMap: Record<string, React.ComponentType<any>> = {
+export const iconMap: Record<string, React.ComponentType<LucideIcons.LucideProps>> = {
   // Common
   Zap: LucideIcons.Zap,
   Search: LucideIcons.Search,
@@ -42,6 +42,6 @@ export const iconMap: Record<string, React.ComponentType<any>> = {
   X: LucideIcons.X,
 };
 
-export const getIcon = (iconName: string): React.ComponentType<any> | null => {
+export const getIcon = (iconName: string): React.ComponentType<LucideIcons.LucideProps> | null => {
   return iconMap[iconName] || null;
 };

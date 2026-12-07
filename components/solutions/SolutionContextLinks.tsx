@@ -7,10 +7,10 @@
 import { usePathname } from "next/navigation";
 import { canonicalUrl } from "@/lib/canonical";
 import { solutionBreadcrumbs } from "@/lib/link-graph";
-import type { SolutionLink } from "@/lib/solution-link-index";
 
-// eslint-disable-next-line @typescript-eslint/no-unused-vars
-export function SolutionContextLinks({ index }: { index: SolutionLink[] }) {
+// Takes no props on purpose: props of a client component are serialized into the page payload,
+// and the full solution index (206 entries) used to be passed here unused, on every /solutions page.
+export function SolutionContextLinks() {
   const pathname = (usePathname() || "/").replace(/\/$/, "");
   const crumbs = solutionBreadcrumbs(pathname);
   if (crumbs.length < 3) return null; // the /solutions hub itself

@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { motion, Variants } from 'framer-motion';
+import { m as motion, Variants } from 'framer-motion';
 import { ArrowRight, Scale, CheckCircle, AlertCircle, Lock, Eye } from 'lucide-react';
 
 const fadeUp: Variants = {
@@ -88,7 +88,7 @@ export default function TermsConditionsPage() {
             <motion.div variants={fadeUp}>
               <h2 className="text-2xl font-bold text-gray-900 mb-4">1. Acceptance of Terms</h2>
               <p className="text-gray-600 leading-relaxed">
-                By accessing or using ClickMasters AI Automation's website and services, you agree to be bound by these Terms and Conditions. If you do not agree to these terms, please do not use our services.
+                By accessing or using ClickMasters AI Automation&apos;s website and services, you agree to be bound by these Terms and Conditions. If you do not agree to these terms, please do not use our services.
               </p>
             </motion.div>
 
@@ -166,7 +166,7 @@ export default function TermsConditionsPage() {
             <motion.div variants={fadeUp} className="mt-10">
               <h2 className="text-2xl font-bold text-gray-900 mb-4">5. Limitation of Liability</h2>
               <p className="text-gray-600 leading-relaxed">
-                ClickMasters AI Automation provides services "as is" without warranties of any kind. We are not liable for any damages arising from the use of our services, including but not limited to:
+                ClickMasters AI Automation provides services &ldquo;as is&rdquo; without warranties of any kind. We are not liable for any damages arising from the use of our services, including but not limited to:
               </p>
               <ul className="space-y-2 mt-3">
                 <li className="flex items-start gap-3">
@@ -230,7 +230,7 @@ export default function TermsConditionsPage() {
             Have Questions About Our Terms?
           </h2>
           <p className="text-gray-400 mb-8 max-w-2xl mx-auto">
-            We're here to help. Contact us for any questions about our terms and conditions.
+            We&apos;re here to help. Contact us for any questions about our terms and conditions.
           </p>
           <Link
             href="/contact"

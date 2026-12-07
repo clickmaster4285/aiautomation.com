@@ -67,7 +67,7 @@ export function getAllRoutes(): string[] {
           
           if (hasPageFile && !isDynamic) {
             // This is a route
-            let routePath = basePath + '/' + item;
+            const routePath = basePath + '/' + item;
             // Clean up the route
             let cleanRoute = routePath.replace(/\/index$/, '').replace(/\/page$/, '');
             

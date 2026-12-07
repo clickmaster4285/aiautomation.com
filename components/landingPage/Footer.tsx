@@ -50,57 +50,57 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/services/ai-workflow-automation" className="text-sm hover:text-brand transition-colors duration-200">
+                <Link href="/services/ai-workflow-automation" className="footer-link">
                   AI Workflow Automation
                 </Link>
               </li>
               <li>
-                <Link href="/services/business-process-automation" className="text-sm hover:text-brand transition-colors duration-200">
+                <Link href="/services/business-process-automation" className="footer-link">
                   Business Process Automation
                 </Link>
               </li>
               <li>
-                <Link href="/services/robotic-process-automation" className="text-sm hover:text-brand transition-colors duration-200">
+                <Link href="/services/robotic-process-automation" className="footer-link">
                   Robotic Process Automation
                 </Link>
               </li>
               <li>
-                <Link href="/services/ai-reporting-automation" className="text-sm hover:text-brand transition-colors duration-200">
+                <Link href="/services/ai-reporting-automation" className="footer-link">
                   AI Reporting Automation
                 </Link>
               </li>
               <li>
-                <Link href="/services/ai-agent-development" className="text-sm hover:text-brand transition-colors duration-200">
+                <Link href="/services/ai-agent-development" className="footer-link">
                   AI Agent Development
                 </Link>
               </li>
               <li>
-                <Link href="/services/ai-chatbots" className="text-sm hover:text-brand transition-colors duration-200">
+                <Link href="/services/ai-chatbots" className="footer-link">
                   AI Chatbots
                 </Link>
               </li>
               <li>
-                <Link href="/services/ai-voice-agents" className="text-sm hover:text-brand transition-colors duration-200">
+                <Link href="/services/ai-voice-agents" className="footer-link">
                   AI Voice Agents
                 </Link>
               </li>
               <li>
-                <Link href="/services/ai-lead-generation" className="text-sm hover:text-brand transition-colors duration-200">
+                <Link href="/services/ai-lead-generation" className="footer-link">
                   AI Lead Generation
                 </Link>
               </li>
               <li>
-                <Link href="/services/ai-knowledge-assistants" className="text-sm hover:text-brand transition-colors duration-200">
+                <Link href="/services/ai-knowledge-assistants" className="footer-link">
                   AI Knowledge Assistants
                 </Link>
               </li>
               <li>
-                <Link href="/services/ai-strategy-advisory" className="text-sm hover:text-brand transition-colors duration-200">
+                <Link href="/services/ai-strategy-advisory" className="footer-link">
                   AI Strategy &amp; Advisory
                 </Link>
               </li>
               <li>
-                <Link href="/services/custom-ai-development" className="text-sm hover:text-brand transition-colors duration-200">
+                <Link href="/services/custom-ai-development" className="footer-link">
                   Custom AI Development
                 </Link>
               </li>
@@ -112,32 +112,32 @@ export default function Footer() {
             <h2 className="text-foreground font-semibold text-sm uppercase tracking-wider mb-5">Company</h2>
             <ul className="space-y-4">
               <li>
-                <Link href="/about" className="text-sm hover:text-brand transition-colors duration-200">
+                <Link href="/about" className="footer-link">
                   About
                 </Link>
               </li>
               <li>
-                <Link href="/platforms" className="text-sm hover:text-brand transition-colors duration-200">
+                <Link href="/platforms" className="footer-link">
                   Platforms
                 </Link>
               </li>
               <li>
-                <Link href="/industries" className="text-sm hover:text-brand transition-colors duration-200">
+                <Link href="/industries" className="footer-link">
                   Industries
                 </Link>
               </li>
               <li>
-                <Link href="/case-studies" className="text-sm hover:text-brand transition-colors duration-200">
+                <Link href="/case-studies" className="footer-link">
                   Case studies
                 </Link>
               </li>
               <li>
-                <Link href="/blog" className="text-sm hover:text-brand transition-colors duration-200">
+                <Link href="/blog" className="footer-link">
                   Blog
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="text-sm hover:text-brand transition-colors duration-200">
+                <Link href="/contact" className="footer-link">
                   Contact
                 </Link>
               </li>
@@ -157,7 +157,7 @@ export default function Footer() {
                 ['GoHighLevel', '/platforms/gohighlevel-automation-services'],
               ].map(([label, href]) => (
                 <li key={href}>
-                  <Link href={href} className="text-sm hover:text-brand transition-colors duration-200">
+                  <Link href={href} className="footer-link">
                     {label}
                   </Link>
                 </li>
@@ -179,7 +179,7 @@ export default function Footer() {
                 ['Marketing Agencies', '/industries/ai-automation-for-marketing-agencies'],
               ].map(([label, href]) => (
                 <li key={href}>
-                  <Link href={href} className="text-sm hover:text-brand transition-colors duration-200">
+                  <Link href={href} className="footer-link">
                     {label}
                   </Link>
                 </li>

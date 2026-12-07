@@ -45,9 +45,9 @@ export async function GET() {
       message: "Connected to CRM successfully!",
       user: meData,
     });
-  } catch (error: any) {
+  } catch (error) {
     return NextResponse.json(
-      { error: "Connection failed", details: error.message },
+      { error: "Connection failed", details: error instanceof Error ? error.message : String(error) },
       { status: 500 }
     );
   }

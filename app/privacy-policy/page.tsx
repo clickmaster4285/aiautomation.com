@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { motion, Variants } from 'framer-motion';
+import { m as motion, Variants } from 'framer-motion';
 import { ArrowRight, Shield, Lock, Eye, CheckCircle } from 'lucide-react';
 
 const fadeUp: Variants = {
@@ -234,7 +234,7 @@ export default function PrivacyPolicyPage() {
             Have Questions About Your Privacy?
           </h2>
           <p className="text-gray-400 mb-8 max-w-2xl mx-auto">
-            We're here to help. Contact us for any questions about how we handle your data.
+            We&apos;re here to help. Contact us for any questions about how we handle your data.
           </p>
           <Link
             href="/contact"

@@ -1,6 +1,6 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import { m as motion } from 'framer-motion';
 import { Section } from '@/content/type';
 import { fadeInUp, staggerContainer } from '../services/Shared/animation';
 import { RichText } from '@/components/solutions/sections/variants/RichText';

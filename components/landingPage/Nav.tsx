@@ -13,7 +13,9 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, ChevronDown, Menu, X, ClipboardCheck } from 'lucide-react';
+import type { LucideIcon } from 'lucide-react';
 import { NAV_CTA, NAV_MENUS, type NavLink, type NavMenu } from './navConfig';
+import { useSyncExternalStore } from 'react';
 import { useNav } from './useNav';
 
 const PANEL_WIDTH: Record<NavMenu['size'], string> = {
@@ -29,6 +31,40 @@ const GRID_COLS: Record<NavMenu['columns'], string> = {
   4: 'grid-cols-4',
 };
 
+// The desktop panels list about 58 links, each with an icon, on every page. Each icon is drawn once as an
+// SVG <symbol> and the links reference it with <use> (same shape, inherits the hover colour), and the
+// repeated class lists are named classes (.nav-item, .nav-item-icon, .nav-item-desc in globals.css).
+// Together that took about 17 KB of HTML off every page (header 93 KB → 76 KB, measured 7 Dec 2026).
+//
+// Icons in the panels (the sprite, each link's icon, the panel arrows) are only visible once a panel is
+// opened, which needs JavaScript, so they render after hydration instead of in the server HTML. Every
+// link and its text stay in the HTML. This keeps the site-wide header from dominating each page's
+// text-to-HTML ratio (about 120 pages were under 10% on 7 Dec 2026, mostly from this header).
+
+/** False in the server HTML and during hydration, true after: for markup that only matters once JS runs. */
+const noopSubscribe = () => () => {};
+function useHydrated() {
+  return useSyncExternalStore(noopSubscribe, () => true, () => false);
+}
+const NAV_ICONS: LucideIcon[] = Array.from(
+  new Set(NAV_MENUS.flatMap((m) => m.groups.flatMap((g) => g.links.map((l) => l.icon)))).values()
+).filter((i): i is LucideIcon => Boolean(i));
+const navIconId = (icon: LucideIcon) => `nav-icon-${NAV_ICONS.indexOf(icon)}`;
+
+function NavIconSprite() {
+  return (
+    <svg aria-hidden="true" focusable="false" width="0" height="0" style={{ position: 'absolute', width: 0, height: 0, overflow: 'hidden' }}>
+      <defs>
+        {NAV_ICONS.map((Icon) => (
+          <symbol key={navIconId(Icon)} id={navIconId(Icon)} viewBox="0 0 24 24">
+            <Icon />
+          </symbol>
+        ))}
+      </defs>
+    </svg>
+  );
+}
+
 /** Path match for aria-current. Fragment links (/about#…) never count as the current page. */
 const isCurrent = (pathname: string, href: string) => !href.includes('#') && pathname === href;
 const inSection = (pathname: string, menu: NavMenu) =>
@@ -36,7 +72,7 @@ const inSection = (pathname: string, menu: NavMenu) =>
   (menu.href !== '/' && pathname.startsWith(`${menu.href}/`)) ||
   menu.groups.some((g) => g.links.some((l) => isCurrent(pathname, l.href)));
 
-function MenuLink({ link, pathname, onNavigate }: { link: NavLink; pathname: string; onNavigate: () => void }) {
+function MenuLink({ link, pathname, onNavigate, icons }: { link: NavLink; pathname: string; onNavigate: () => void; icons: boolean }) {
   const Icon = link.icon;
   const current = isCurrent(pathname, link.href);
   return (
@@ -44,28 +80,30 @@ function MenuLink({ link, pathname, onNavigate }: { link: NavLink; pathname: str
       href={link.href}
       onClick={onNavigate}
       aria-current={current ? 'page' : undefined}
-      className="group flex items-start gap-3 border border-transparent p-2.5 transition-colors duration-150 hover:border-border hover:bg-secondary focus-visible:border-brand focus-visible:outline-none"
+      className="nav-item group"
     >
-      {Icon && (
-        <span className="mt-0.5 flex h-8 w-8 flex-shrink-0 items-center justify-center border border-brand/25 bg-brand/10 text-brand transition-colors group-hover:bg-brand group-hover:text-white">
-          <Icon className="h-4 w-4" aria-hidden="true" />
+      {Icon && icons && (
+        <span className="nav-item-icon">
+          <svg className="h-4 w-4" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <use href={`#${navIconId(Icon)}`} />
+          </svg>
         </span>
       )}
-      <span className="min-w-0">
-        <span className={`block text-sm font-medium leading-snug transition-colors group-hover:text-brand ${current ? 'text-brand' : 'text-ink'}`}>
+      <span className="nav-item-text">
+        <span className={current ? 'nav-item-title text-brand' : 'nav-item-title'}>
           {link.label}
         </span>
-        {link.description && <span className="mt-0.5 block text-xs leading-snug text-muted-foreground">{link.description}</span>}
+        {link.description && <span className="nav-item-desc">{link.description}</span>}
       </span>
     </Link>
   );
 }
 
-function ConsultCard({ onNavigate }: { onNavigate: () => void }) {
+function ConsultCard({ onNavigate, icons }: { onNavigate: () => void; icons: boolean }) {
   return (
     <div className="flex h-full flex-col justify-between bg-ink p-6 text-white">
       <div>
-        <ClipboardCheck className="mb-4 h-6 w-6 text-brand" aria-hidden="true" />
+        {icons ? <ClipboardCheck className="mb-4 h-6 w-6 text-brand" aria-hidden="true" /> : <span className="mb-4 block h-6 w-6" aria-hidden="true" />}
         <p className="display mb-2 text-2xl leading-tight">
           Not sure where to <span className="display-italic text-brand">start?</span>
         </p>
@@ -80,13 +118,13 @@ function ConsultCard({ onNavigate }: { onNavigate: () => void }) {
         className="group mt-6 inline-flex items-center justify-between gap-2 whitespace-nowrap bg-brand px-3.5 py-2.5 text-[13px] font-medium text-white transition-colors hover:bg-white hover:text-ink"
       >
         {NAV_CTA.label}
-        <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+        {icons && <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />}
       </Link>
     </div>
   );
 }
 
-function DesktopPanel({ menu, open, pathname, onNavigate }: { menu: NavMenu; open: boolean; pathname: string; onNavigate: () => void }) {
+function DesktopPanel({ menu, open, pathname, onNavigate, icons }: { menu: NavMenu; open: boolean; pathname: string; onNavigate: () => void; icons: boolean }) {
   // Wide panels centre under the header; narrow ones open under their own label.
   const wide = menu.size === 'xl' || menu.size === 'lg';
   const alignRight = menu.id === 'about' || menu.id === 'resources' || menu.id === 'case-studies';
@@ -97,12 +135,12 @@ function DesktopPanel({ menu, open, pathname, onNavigate }: { menu: NavMenu; ope
   return (
     <div
       id={`nav-panel-${menu.id}`}
-      className={`absolute top-full z-50 ${position} ${PANEL_WIDTH[menu.size]} transition-[opacity,visibility,translate] duration-200 ease-out ${
+      className={`nav-panel ${position} ${PANEL_WIDTH[menu.size]} ${
         open ? 'visible translate-y-0 opacity-100' : 'pointer-events-none invisible -translate-y-1 opacity-0'
       }`}
     >
-      <div className="border border-border bg-paper shadow-2xl shadow-black/10">
-        <div className="flex items-center justify-between gap-6 border-b border-border px-5 py-3">
+      <div className="nav-panel-box">
+        <div className="nav-panel-head">
           <p className="text-xs text-muted-foreground">
             <span className="eyebrow mr-2 text-brand">{menu.label}</span>
             {menu.intro}
@@ -115,7 +153,7 @@ function DesktopPanel({ menu, open, pathname, onNavigate }: { menu: NavMenu; ope
               const headingId = `nav-${menu.id}-${group.heading.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
               return (
                 <div key={group.heading} className="min-w-0">
-                  <p id={headingId} className="eyebrow mb-1 px-2.5 text-[11px] text-muted-foreground">
+                  <p id={headingId} className="nav-group-label">
                     {group.href ? (
                       <Link href={group.href} onClick={onNavigate} className="hover:text-brand transition-colors">
                         {group.heading} <span aria-hidden="true">→</span>
@@ -127,7 +165,7 @@ function DesktopPanel({ menu, open, pathname, onNavigate }: { menu: NavMenu; ope
                   <ul aria-labelledby={headingId}>
                     {group.links.map((link) => (
                       <li key={link.href}>
-                        <MenuLink link={link} pathname={pathname} onNavigate={onNavigate} />
+                        <MenuLink link={link} pathname={pathname} onNavigate={onNavigate} icons={icons} />
                       </li>
                     ))}
                   </ul>
@@ -135,26 +173,26 @@ function DesktopPanel({ menu, open, pathname, onNavigate }: { menu: NavMenu; ope
               );
             })}
           </div>
-          {menu.feature && <ConsultCard onNavigate={onNavigate} />}
+          {menu.feature && <ConsultCard onNavigate={onNavigate} icons={icons} />}
         </div>
 
-        <div className="flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-border bg-secondary px-5 py-3 text-xs font-semibold">
+        <div className="nav-panel-foot">
           {!hubListed && (
-            <Link href={menu.href} onClick={onNavigate} className="group inline-flex items-center gap-1 text-ink hover:text-brand">
+            <Link href={menu.href} onClick={onNavigate} className="nav-panel-link group">
               {menu.hubLabel}
-              <ArrowRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+              {icons && <ArrowRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />}
             </Link>
           )}
           {menu.footerLinks?.map((l) => (
-            <Link key={l.href} href={l.href} onClick={onNavigate} className="group inline-flex items-center gap-1 text-ink hover:text-brand">
+            <Link key={l.href} href={l.href} onClick={onNavigate} className="nav-panel-link group">
               {l.label}
-              <ArrowRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+              {icons && <ArrowRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />}
             </Link>
           ))}
           {!menu.feature && (
             <Link href={NAV_CTA.href} onClick={onNavigate} data-cta-position="nav-menu" className="ml-auto inline-flex items-center gap-1 text-brand hover:underline">
               {NAV_CTA.label}
-              <ArrowRight className="h-3 w-3" aria-hidden="true" />
+              {icons && <ArrowRight className="h-3 w-3" aria-hidden="true" />}
             </Link>
           )}
         </div>
@@ -166,6 +204,7 @@ function DesktopPanel({ menu, open, pathname, onNavigate }: { menu: NavMenu; ope
 export default function Nav() {
   const { pathname, navRef, openMenu, hoverOpen, hoverClose, toggle, closeAll, mobileOpen, setMobileOpen, mobileSection, setMobileSection, scrolled } =
     useNav();
+  const hydrated = useHydrated();
 
   return (
     <header
@@ -174,6 +213,7 @@ export default function Nav() {
         scrolled ? 'border-b border-border bg-white/95 shadow-lg shadow-black/5 backdrop-blur-xl' : 'border-b border-border/60 bg-white/85 backdrop-blur-md'
       }`}
     >
+      {hydrated && <NavIconSprite />}
       <div className="relative mx-auto flex h-20 w-full max-w-[84vw] items-center justify-between gap-6 px-6 xl:max-w-[max(84vw,1264px)] xl:gap-4 xl:px-4 2xl:gap-6 2xl:px-6">
         <Link href="/" className="flex flex-shrink-0 items-center py-2" aria-label="ClickMasters AI automation agency home" onClick={closeAll}>
           <Image src="/images/clickmasters-logo.png" alt="ClickMasters AI Automation" width={180} height={24} className="h-4 w-auto md:h-5 xl:h-4 2xl:h-5" priority />
@@ -193,14 +233,12 @@ export default function Nav() {
                   onMouseEnter={() => hoverOpen(menu.id)}
                   onMouseLeave={hoverClose}
                 >
-                  <div className={`flex items-center gap-0.5 whitespace-nowrap transition-colors ${open || active ? 'text-ink' : 'text-ink/70 hover:text-ink'}`}>
+                  <div className={open || active ? 'nav-top text-ink' : 'nav-top text-ink/70 hover:text-ink'}>
                     <Link
                       href={menu.href}
                       onClick={closeAll}
                       aria-current={pathname === menu.href ? 'page' : undefined}
-                      className={`relative py-2 font-medium after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:bg-brand after:transition-transform after:duration-200 ${
-                        active || open ? 'after:scale-x-100' : 'after:scale-x-0'
-                      }`}
+                      className={active || open ? 'nav-top-link after:scale-x-100' : 'nav-top-link after:scale-x-0'}
                     >
                       {menu.label}
                     </Link>
@@ -211,12 +249,12 @@ export default function Nav() {
                       aria-expanded={open}
                       aria-controls={`nav-panel-${menu.id}`}
                       onClick={() => toggle(menu.id)}
-                      className="flex h-6 w-4 items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand"
+                      className="nav-top-toggle"
                     >
                       <ChevronDown className={`h-3.5 w-3.5 transition-transform duration-200 ${open ? 'rotate-180 text-brand' : ''}`} aria-hidden="true" />
                     </button>
                   </div>
-                  <DesktopPanel menu={menu} open={open} pathname={pathname} onNavigate={closeAll} />
+                  <DesktopPanel menu={menu} open={open} pathname={pathname} onNavigate={closeAll} icons={hydrated} />
                 </li>
               );
             })}

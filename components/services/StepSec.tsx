@@ -1,7 +1,7 @@
 'use client';
 
 import Image from 'next/image';
-import { motion } from 'framer-motion';
+import { m as motion } from 'framer-motion';
 import { Section, SectionItem } from '@/content/type';
 import { Marker, splitHeading } from '../landingPage/Shared';
 

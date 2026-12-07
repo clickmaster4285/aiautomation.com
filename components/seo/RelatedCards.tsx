@@ -4,7 +4,8 @@
 'use client';
 
 import Link from 'next/link';
-import { motion } from 'framer-motion';
+import { m as motion } from 'framer-motion';
+import { isNoindexHref } from '@/lib/solution-indexing';
 import { SectionLabel, splitHeading } from '@/components/landingPage/Shared';
 
 export type RelatedCardItem = { title: string; description?: string; href: string };
@@ -51,18 +52,24 @@ export function RelatedCards({
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-border border border-border">
           {unique.map((r, i) => (
             <motion.div key={r.href} {...fadeUp(i)}>
-              <Link
-                href={r.href}
-                className="related-link block h-full bg-paper p-6 md:p-8 group hover:bg-ink hover:text-white transition-colors duration-500"
-              >
-                <h3 className="display text-xl md:text-2xl mb-2">{r.title}</h3>
-                {r.description && (
-                  <p className="text-sm text-muted-foreground group-hover:text-white/70 leading-relaxed">{r.description}</p>
-                )}
-                <span className="mt-4 inline-block eyebrow text-xs text-muted-foreground group-hover:text-brand">
-                  Explore <span aria-hidden="true">→</span>
-                </span>
-              </Link>
+              {isNoindexHref(r.href) ? (
+                // Noindex pages (for-<industry>) are named but not linked, so no internal link points at them.
+                <div className="block h-full bg-paper p-6 md:p-8">
+                  <h3 className="display text-xl md:text-2xl mb-2">{r.title}</h3>
+                  {r.description && <p className="text-sm text-muted-foreground leading-relaxed">{r.description}</p>}
+                </div>
+              ) : (
+                <Link
+                  href={r.href}
+                  className="related-link related-card group"
+                >
+                  <h3 className="related-card-title">{r.title}</h3>
+                  {r.description && <p className="related-card-desc">{r.description}</p>}
+                  <span className="related-card-more">
+                    Explore <span aria-hidden="true">→</span>
+                  </span>
+                </Link>
+              )}
             </motion.div>
           ))}
           {Array.from({ length: padSm }, (_, i) => (

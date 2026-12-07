@@ -30,7 +30,7 @@ export const AI_ORDER_PROCESSING_AUTOMATION_PATH = '/products/ai-ecommerce-autom
 export const aiOrderProcessingAutomationSeo: HubSeo = {
   name: 'AI Order Processing Automation',
   path: AI_ORDER_PROCESSING_AUTOMATION_PATH,
-  title: 'AI Order Processing Automation for E-commerce | Clickmasters',
+  title: 'AI Order Processing Automation for Ecommerce | Clickmasters',
   description:
     'AI order processing automation that reads, checks, tags and routes every order, flags exceptions for your team and keeps customers updated on their status.',
   crumbs: [

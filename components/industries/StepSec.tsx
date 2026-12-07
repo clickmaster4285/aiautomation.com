@@ -1,6 +1,6 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import { m as motion } from 'framer-motion';
 import { fadeInUp, staggerContainer, scaleUp } from './Shared/animation';
 import type { Section } from '@/content/type';
 

@@ -12,7 +12,7 @@ import { blogArticleBySlug, blogArticles, headingId } from '@/content/blog';
 import type { ArticleBlock } from '@/content/blog/types';
 import { canonicalUrl } from '@/lib/canonical';
 import { withSocialDefaults, DEFAULT_SHARE_IMAGE } from '@/lib/seo';
-import { ORGANIZATION_ID, WEBSITE_ID } from '@/lib/organization';
+import { WEBSITE_ID, organizationRef } from '@/lib/organization';
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -119,14 +119,23 @@ export default async function Page({ params }: Props) {
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'Article',
+        '@type': 'BlogPosting',
         '@id': `${url}#article`,
         headline: article.h1,
         description: article.metaDescription,
         datePublished: article.datePublished,
         dateModified: article.dateModified,
-        author: { '@id': ORGANIZATION_ID },
-        publisher: { '@id': ORGANIZATION_ID },
+        // A Person when the post names its real author (content/blog/types.ts), else the Organization.
+        author: article.author
+          ? {
+              '@type': 'Person',
+              name: article.author.name,
+              ...(article.author.jobTitle ? { jobTitle: article.author.jobTitle } : {}),
+              ...(article.author.url ? { url: article.author.url } : {}),
+              worksFor: organizationRef(),
+            }
+          : organizationRef(),
+        publisher: organizationRef(),
         isPartOf: { '@id': WEBSITE_ID },
         mainEntityOfPage: url,
         image: canonicalUrl(DEFAULT_SHARE_IMAGE.url),
@@ -162,8 +171,15 @@ export default async function Page({ params }: Props) {
             <p className="eyebrow mb-5 inline-flex border border-brand px-3 py-1 text-xs text-brand md:text-sm">{article.category}</p>
             <h1 className="display mb-6 max-w-5xl text-4xl leading-[1.05] sm:text-5xl md:text-6xl">{article.h1}</h1>
             <p className="eyebrow text-xs text-muted-foreground">
-              By the Clickmasters automation team · Updated <time dateTime={article.dateModified}>{formatDate(article.dateModified)}</time> ·{' '}
-              {article.readMinutes} min read
+              By {article.author?.name ?? 'the Clickmasters automation team'} · Published{' '}
+              <time dateTime={article.datePublished}>{formatDate(article.datePublished)}</time>
+              {article.dateModified !== article.datePublished && (
+                <>
+                  {' '}
+                  · Updated <time dateTime={article.dateModified}>{formatDate(article.dateModified)}</time>
+                </>
+              )}{' '}
+              · {article.readMinutes} min read
             </p>
           </div>
         </header>

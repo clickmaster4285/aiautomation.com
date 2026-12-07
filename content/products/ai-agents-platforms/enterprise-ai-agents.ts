@@ -56,8 +56,8 @@ export const enterpriseAiAgentsKeywords = [
 // The five contextual internal links used in the copy below.
 export const internalLinks = [
   { anchor: 'business AI agents', href: '/products/ai-agents-platforms', section: 'What Are Enterprise AI Agents?' },
-  { anchor: 'enterprise workflow automation', href: '/products/ai-workflow-business-process-automation/enterprise-workflow-automation', section: 'Enterprise Agents vs Enterprise Workflow Automation vs Multi-Agent Designs (extras)' },
-  { anchor: 'coordinated multi-agent designs', href: '/products/ai-agents-platforms/multi-agent-systems', section: 'Enterprise Agents vs Enterprise Workflow Automation vs Multi-Agent Designs (extras)' },
+  { anchor: 'enterprise workflow automation', href: '/products/ai-workflow-business-process-automation/enterprise-workflow-automation', section: 'Enterprise Agents vs Workflow Automation vs Multi-Agent Designs (extras)' },
+  { anchor: 'coordinated multi-agent designs', href: '/products/ai-agents-platforms/multi-agent-systems', section: 'Enterprise Agents vs Workflow Automation vs Multi-Agent Designs (extras)' },
   { anchor: 'RPA bots for systems without an API', href: '/services/robotic-process-automation', section: 'Enterprise Systems Your Agents Can Work With' },
   { anchor: 'our AI agent development process', href: '/products/ai-agents-platforms/ai-agent-development', section: 'How We Introduce AI Agents Into Your Organization' },
 ] as const;
@@ -220,7 +220,7 @@ export const enterpriseAiAgents: ProductPageContent = {
     },
     {
       eyebrow: 'Where This Fits',
-      heading: 'Enterprise Agents vs Enterprise Workflow Automation vs Multi-Agent Designs',
+      heading: 'Enterprise Agents vs Workflow Automation vs Multi-Agent Designs',
       accentWords: 3,
       paragraphs: [
         'Not every enterprise process needs an agent. Where the steps are known and the inputs are structured, such as a cross-department approval chain or a scheduled data sync, [enterprise workflow automation](/products/ai-workflow-business-process-automation/enterprise-workflow-automation) is more predictable and easier to govern. Agents are the right tool when requests are unstructured and the next step depends on what is found.',

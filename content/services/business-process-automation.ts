@@ -13,7 +13,7 @@ const IMG = '/images/services/business-process-automation';
 
 const fig = (file: string, alt: string, height: number, caption?: string) => ({
   src: `${IMG}/${file}-1920.webp`,
-  srcSet: `${IMG}/${file}-1920.webp 1920w, ${IMG}/${file}.webp 3840w`,
+  srcSet: `${IMG}/${file}-960.webp 960w, ${IMG}/${file}-1920.webp 1920w, ${IMG}/${file}-2560.webp 2560w`,
   alt,
   width: 1920,
   height,
@@ -345,7 +345,7 @@ export const businessProcessAutomation: ServiceContent = {
       type: 'grid',
       eyebrow: 'Common mistakes',
       tone: 'paper',
-      heading: 'Three Common Business Process Automation Mistakes and How to Avoid Them',
+      heading: 'Three Business Process Automation Mistakes and How to Avoid Them',
       subheading: 'These are the reasons automated processes get worked around, or stop being trusted.',
       columns: ['Mistake', 'What happens', 'How to avoid it'],
       items: [
@@ -449,7 +449,7 @@ export const businessProcessAutomation: ServiceContent = {
       type: 'grid',
       eyebrow: 'Your options',
       tone: 'paper',
-      heading: 'Doing It In-House, Using Your Software\'s Built-In Tools, or Working With Clickmasters',
+      heading: 'Do It In-House, Use Built-In Tools, or Work With Clickmasters',
       subheading: 'Three common routes to an automated process, compared on the points buyers ask about most.',
       columns: ['Route', 'Strengths', 'Trade-offs'],
       items: [

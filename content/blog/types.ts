@@ -32,6 +32,12 @@ export interface BlogArticle {
   /** ISO dates. dateModified changes only when the content changes. */
   datePublished: string;
   dateModified: string;
+  /**
+   * The person who wrote the post, shown in the byline and as a schema.org Person. Only set it to the
+   * real author. Without it the byline reads "the Clickmasters automation team" and the schema author
+   * is the Organization.
+   */
+  author?: { name: string; jobTitle?: string; url?: string };
   readMinutes: number;
   /** Paragraphs under the H1, before the first H2. */
   intro: string[];

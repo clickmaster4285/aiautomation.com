@@ -2,7 +2,7 @@
 
 import { Button } from '@/components/ui/button';
 import { ArrowRight, CheckCircle2, Send } from 'lucide-react';
-import { motion, Variants } from 'framer-motion';
+import { m as motion, Variants } from 'framer-motion';
 import { useState } from 'react';
 import { Section } from '@/content/type';
 import { fadeInUp, heroFadeInUp, heroStaggerContainer } from '../services/Shared/animation';

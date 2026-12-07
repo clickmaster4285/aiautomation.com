@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import ContactPage from '@/components/contact/pageContact';
 import { canonicalUrl } from '@/lib/canonical';
 import { withSocialDefaults } from '@/lib/seo';
+import { PageJsonLd } from '@/components/seo/PageJsonLd';
 
 export const metadata: Metadata = withSocialDefaults({
   title: 'Contact Clickmasters for an Automation Audit | Clickmasters',
@@ -12,5 +13,10 @@ export const metadata: Metadata = withSocialDefaults({
 });
 
 export default function Contact() {
-  return <ContactPage />;
+  return (
+    <>
+      <PageJsonLd type="ContactPage" name="Contact" path="/contact" description={String(metadata.description)} />
+      <ContactPage />
+    </>
+  );
 }

@@ -19,14 +19,10 @@ export const SectionLabel = ({
   marker?: string;
   dark?: boolean;
 }) => (
-  <div className="flex items-center w-full gap-3 md:gap-4 mb-8 md:mb-12">
+  <div className="section-label">
     {marker && <Marker n={marker} />}
-    <div className={`flex-1 h-px ${dark ? "bg-white/10" : "bg-black/10"}`} />
-    <p
-      className={`eyebrow max-w-[70%] text-right text-xs md:max-w-none md:whitespace-nowrap md:text-sm ${
-        dark ? "text-white/60" : "text-muted-foreground"
-      }`}
-    >
+    <div className={dark ? "section-label-rule bg-white/10" : "section-label-rule bg-black/10"} />
+    <p className={dark ? "section-label-text text-white/60" : "section-label-text text-muted-foreground"}>
       {label}
     </p>
   </div>

@@ -1,255 +1,568 @@
 // content/services/ai-knowledge-assistants.ts
-import { ServiceContent } from '../type';  
+// Service page: /services/ai-knowledge-assistants (child of the AI Agents & Assistants pillar, /services/ai-agents-and-assistants).
+// Primary keyword: "AI knowledge assistant development (services)", with "internal AI knowledge base assistant",
+// "RAG development services" and "custom GPT for company documents". Customer-facing chatbots belong to
+// /services/ai-chatbots; multi-step actions to /services/ai-agent-development. Link, do not target.
+// See seo-content/ai-knowledge-assistants-seo/05-cannibalization-audit.md.
+// Source package: seo-content/ai-knowledge-assistants-seo/. Diagrams: scripts/content-images/pages/ai-knowledge-assistants.mjs
+// Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or
+// time-saved promises. Platform and legal facts are dated and sourced in file 06; re-check them before relying on them.
+import { ServiceContent } from '../type';
+
+const IMG = '/images/services/ai-knowledge-assistants';
+
+const fig = (file: string, alt: string, height: number, caption?: string) => ({
+  src: `${IMG}/${file}-1920.webp`,
+  srcSet: `${IMG}/${file}-960.webp 960w, ${IMG}/${file}-1920.webp 1920w, ${IMG}/${file}-2560.webp 2560w`,
+  alt,
+  width: 1920,
+  height,
+  caption,
+});
 
 export const aiKnowledgeAssistants: ServiceContent = {
   slug: 'ai-knowledge-assistants',
-title: 'AI Knowledge Assistants for Internal Teams | Clickmasters',
-metaDescription: 'AI knowledge assistants that answer staff and customer questions from your own documents, cite the source and pass unclear cases to a person.',
-keywords: 'ai knowledge assistant, internal ai, knowledge management, ai search',
-sections: [
-  // ========== HERO ==========
-  {
-    type: 'hero',
-    heading: 'AI Knowledge Assistant Development Services for Businesses',
-    subheading:
-      'Our AI knowledge assistant development services help businesses access internal information quickly and accurately. Clickmasters builds custom AI knowledge assistants that connect company documents, knowledge bases, and business tools to simplify information search, improve employee support, and save valuable working time.',
-    content: [
-      'Our AI knowledge assistant development services help businesses access internal information quickly and accurately. Clickmasters builds custom AI knowledge assistants that connect company documents, knowledge bases, and business tools to simplify information search, improve employee support, and save valuable working time.',
-    ],
-    stats: [
-      { label: 'SEARCH', value: 'Simplify internal information search' },
-      { label: 'SUPPORT', value: 'Improve employee support and answers' },
-      { label: 'TIME', value: 'Save valuable working time every day' },
-      { label: 'CONNECT', value: 'Connect documents, knowledge bases, tools' },
-      { label: 'SECURE', value: 'Secure access grounded in your content' },
-    ],
-    ctas: [
-      { text: 'Get a Free AI Knowledge Assistant Consultation', link: '/free-automation-audit', primary: true },
-    ],
-    image: {
-      src: '/images/ai-knowledge.png',
-      alt: 'AI Knowledge Assistant illustration',
-      width: 612,
-      height: 408,
+  template: 'pillar',
+  faqSchema: true,
+  ogImage: `${IMG}/og.webp`,
+  title: 'AI Knowledge Assistant Development Services | Clickmasters',
+  metaDescription:
+    'AI knowledge assistants that answer staff questions from your own documents in Slack or Teams, cite the source and only show what each person may see.',
+  keywords:
+    'ai knowledge assistant development, ai knowledge assistant, internal ai knowledge base, internal knowledge base ai assistant, rag development services, custom gpt for company documents, ai assistant for internal documents, enterprise ai knowledge assistant, copilot vs custom rag, slack ai assistant, teams ai assistant',
+  sections: [
+    // ========== HERO ==========
+    {
+      type: 'hero',
+      heading: 'AI Knowledge Assistant Development: Answers From Your Company\'s Own Documents',
+      subheading:
+        'An AI knowledge assistant answers your staff\'s questions from your own policies, procedures and documents, in Slack, Teams or a web page, and shows the source for every answer. Clickmasters builds knowledge assistants that only show each person what they are already allowed to see, say when the answer is not documented, and point to the person who owns the topic.',
+      stats: [
+        { label: 'SOURCES', value: 'SharePoint, Google Drive, Confluence, Notion and more' },
+        { label: 'WHERE', value: 'Slack, Microsoft Teams or a web page' },
+        { label: 'ACCESS', value: 'Each person sees only what they may already open' },
+        { label: 'START', value: 'Free audit before anything is built' },
+      ],
+      ctas: [
+        { text: 'Book a Free Automation Audit', link: '/free-automation-audit', primary: true },
+        { text: 'See all AI agents and assistants', link: '/services/ai-agents-and-assistants' },
+      ],
     },
-  },
 
-    // ========== TEXT: The Cost of Knowledge Trapped in Drives and Heads ==========
-{
-  type: 'text',
-  heading: 'Custom AI Knowledge Assistant Solutions for Your Business',
-  content: [
-    'Our AI knowledge assistant services help organizations bring this information together through intelligent search and conversational AI. Clickmasters develops secure AI knowledge base assistants using retrieval-augmented generation (RAG) technology.',
-    'These assistants retrieve relevant information from approved business sources and provide clear, source-supported answers. Our enterprise AI assistant development approach focuses on information accuracy, access control, and simple integration with existing workflows.',
-  ],
-},
-
-    // ========== TEXT: What a Knowledge Assistant Is and Isn't ==========
+    // ========== AT A GLANCE ==========
     {
       type: 'text',
-      heading: 'What a Knowledge Assistant Is and Isn\'t',
+      eyebrow: 'At a glance',
+      tone: 'ink',
+      heading: 'AI Knowledge Assistants at a Glance',
       content: [
-        'A knowledge assistant is an internal-facing AI that answers from your company\'s own content. It is not a public chatbot for customers, and it is not a general-purpose model that answers from the open internet. Its entire value comes from being grounded in your specific, internal, often confidential information your processes, your policies, your product details, your accumulated documentation and answering only from that.',
-        'This grounding is what makes it trustworthy and useful. When an employee asks how a particular process works, what the policy is on something, or where to find a piece of information, the assistant retrieves the relevant content from your real documents and answers based on it, citing or pointing to the source. It is not guessing or generalizing; it is surfacing what your organization actually knows. Where the answer is not in your content, a well-built assistant says so rather than inventing one.'
-      ]
+        '• **What we build:** internal assistants that answer questions about how your company works, from the documents you already have.\n• **Who uses them:** your own staff, such as new starters, support and operations teams, HR and IT help desks and sales. Customer-facing chatbots are a [separate service](/services/ai-chatbots).\n• **How answers stay trustworthy:** each answer is written from passages found in your documents, with links to them. If nothing relevant is found, the assistant says so.\n• **How access works:** the assistant checks the person\'s existing permissions in SharePoint, Google Drive or Confluence before it searches.\n• **Where it fits:** one part of our [AI agents and assistants](/services/ai-agents-and-assistants) services. Start with a [free automation audit](/free-automation-audit).',
+      ],
     },
 
-    // ========== FEATURES: What We Build (now 6 items) ==========
+    // ========== WHAT IT IS ==========
+    {
+      type: 'text',
+      eyebrow: 'What it is',
+      tone: 'paper',
+      heading: 'What AI Knowledge Assistant Development Includes',
+      content: [
+        'A knowledge assistant is search you can talk to. Instead of guessing which folder or keyword holds the travel policy, a person asks "can I book business class to Singapore?" and gets a short answer with a link to the paragraph it came from. The technique behind it is retrieval-augmented generation (RAG): find the relevant passages first, then write the answer only from them.',
+        'Most of the work is not the AI. It is deciding which documents count, keeping permissions intact and making sure someone owns each topic. Our knowledge assistant development covers six parts:',
+        '• **Sources:** choosing which libraries, spaces and folders are in scope, and which are left out, such as drafts, archives and personal folders.\n• **Permissions:** carrying your existing access rules into search, so a question from sales never returns a passage from an HR file.\n• **Indexing:** splitting documents into passages, keeping titles, dates and owners with each one, and updating the index when documents change.\n• **Answers:** short answers written from the retrieved passages, with links, and a clear "not documented" when nothing fits.\n• **Channel:** Slack, Microsoft Teams or a simple web page with single sign-on, wherever people already ask colleagues.\n• **Ownership and review:** a named owner for each topic, a test set of real questions, and a regular review of unanswered and disputed answers.',
+        'A knowledge assistant answers from documents, not from live records. "What is our parental leave policy?" is a document question. "How many days of leave do I have left?" needs a connection to your HR system, and "where is my laptop order?" a connection to IT\'s ticketing tool. We can add such lookups, but they are a different build with their own access checks. If the assistant also needs to take actions, such as raising an IT ticket or updating a record, see [AI agent development](/services/ai-agent-development). If the documents themselves need reading and data extraction, such as invoices or contracts, see [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing).',
+      ],
+      figure: fig(
+        'assistant-anatomy',
+        'How a permission-aware knowledge assistant answers: approved sources such as SharePoint, Google Drive and Confluence are indexed with titles, dates and owners; a staff member asks in Slack or Teams; the assistant checks what that person is allowed to open, searches only those passages, answers with links to the sources, says "not documented" and names the topic owner when nothing fits, and logs questions for review.',
+        1117,
+        'Permissions are checked before the search, not after the answer.'
+      ),
+    },
+
+    // ========== WHAT WE BUILD ==========
     {
       type: 'features',
-      heading: 'What We Build',
+      eyebrow: 'What we build',
+      tone: 'secondary',
+      heading: 'Knowledge Assistants We Build Most Often',
+      subheading:
+        'Most projects start with one team and one well-kept set of documents, then add sources and teams once answers are trusted.',
       items: [
         {
-          title: 'Internal Q&A assistant',
-          description: 'An assistant that answers employee questions from your documents, wikis, and policies via RAG, with sources, so answers are accurate and verifiable.',
-          icon: 'MessageSquare'
+          title: 'HR and Policy Assistant',
+          description:
+            'Leave, expenses, travel, benefits and conduct questions answered from your handbook and policies, with sensitive cases sent to HR.',
+          icon: 'Users',
+          link: '/products/ai-hr-recruitment/ai-hr-automation',
         },
         {
-          title: 'Knowledge base search',
-          description: 'Natural-language search across your company knowledge, so people find answers by asking rather than by guessing keywords.',
-          icon: 'Search'
+          title: 'IT Help Desk Assistant',
+          description:
+            'How-to answers for access, devices and software from your IT guides, with a ticket raised when a person is needed.',
+          icon: 'Settings',
         },
         {
-          title: 'Slack and Teams integration',
-          description: 'The assistant available right where your team works, so asking it is as easy as messaging a colleague.',
-          icon: 'Users'
+          title: 'Support Team Assist',
+          description:
+            'Agents ask about policies, products and known issues while on a case, and get answers with the source to check before replying.',
+          icon: 'Headphones',
+          link: '/products/ai-customer-support/ai-customer-support-software',
         },
         {
-          title: 'Onboarding assistant',
-          description: 'An assistant that helps new hires find answers independently, shortening ramp time and reducing interruptions to the rest of the team.',
-          icon: 'Rocket'
+          title: 'Sales Enablement Assistant',
+          description:
+            'Product details, approved positioning and answers to common objections from your sales library, without guessing at pricing.',
+          icon: 'TrendingUp',
+          link: '/products/ai-sales-crm/ai-sales-assistant',
         },
         {
-          title: 'Secure and private builds',
-          description: 'Assistants built so your internal data stays under your control, with access scoped appropriately.',
-          icon: 'Shield'
-        }
-      ]
+          title: 'Onboarding Assistant',
+          description:
+            'New starters ask the questions they would otherwise save for a busy colleague, and see who owns each topic.',
+          icon: 'Rocket',
+        },
+        {
+          title: 'Procedures and SOP Search',
+          description:
+            'Operations, compliance and site teams find the current version of a procedure, not last year\'s copy in someone\'s downloads.',
+          icon: 'FileText',
+          link: '/solutions/document-automation',
+        },
+      ],
     },
 
-    // ========== TEXT: Keeping It Secure and Accurate ==========
+    // ========== WORKED EXAMPLE ==========
     {
       type: 'text',
-      heading: 'Keeping It Secure and Accurate',
+      eyebrow: 'Worked example',
+      tone: 'ink',
+      heading: 'Example: A Policy Assistant for a Property Management Company',
       content: [
-        'Internal knowledge is sensitive, so security is central, not an afterthought. We build knowledge assistants with proper access controls so people see only what they are permitted to and, where data sensitivity demands it, on self-hostable infrastructure so your information stays entirely within your environment rather than flowing to a third party. The assistant is scoped to your content and your permissions, nothing more.',
-        'Accuracy comes from the same grounding principle that makes customer-facing AI trustworthy: retrieval-augmented generation. The assistant answers from your actual documents rather than from a model\'s general training, and it can point to the source so an employee can verify and read further. Where your content does not contain an answer, the assistant says so instead of fabricating one which matters even more internally than externally, because staff act on these answers directly.',
-        'As with support bots, building a knowledge assistant tends to improve the underlying knowledge itself. Gaps, contradictions, and out-of-date documents become visible because the assistant surfaces them, giving you a clear picture of where your internal documentation needs attention.'
-      ]
+        'Take a property management company with offices in several cities. Lease procedures, maintenance contractor lists and HR policies live in SharePoint, some older guides sit in Google Drive, and the same five questions reach the operations manager every day by Teams message.',
+        '1. **Scope:** the assistant covers lease procedures, maintenance and contractor policies, and the staff handbook. Legal advice to tenants and anything about named employees stays out.\n2. **Sources:** the current procedure library and handbook are in scope. Drafts, archived versions and personal folders are excluded, and the old Drive guides are moved or retired.\n3. **Permissions:** office staff see their own region\'s contractor list; HR policies are visible to everyone, HR casework to no one through the assistant.\n4. **Ask:** a property manager asks in Teams, "What notice do we give before entering a tenanted flat for a repair?" The assistant answers from the procedure, quotes the step and links to it.\n5. **Not documented:** asked about a situation the procedures do not cover, it says so and names the operations manager as the owner of that topic.\n6. **Review:** each month the owners see the questions that had no answer and the answers people marked wrong, and update the documents.',
+        'The operations manager now answers the questions the procedures do not cover, and those answers become new documentation. Similar patterns apply in [real estate](/industries/ai-automation-for-real-estate) and [finance and accounting](/industries/ai-automation-for-finance-accounting). This example is an illustration, not a client case.',
+      ],
     },
 
-    // ========== GRID: Where Knowledge Assistants Deliver Most (now 6 items) ==========
+    // ========== PERMISSIONS ==========
+    {
+      type: 'text',
+      eyebrow: 'Permissions',
+      tone: 'paper',
+      heading: 'Who Can See What: Permission-Aware Retrieval',
+      content: [
+        'A knowledge assistant should never show someone a passage they could not open themselves. The usual way to ensure this is to check the person\'s identity at question time and search only the documents their existing permissions allow. Microsoft describes its own assistant the same way: "Microsoft Copilot only surfaces organizational data to which individual users have at least view permissions" (Microsoft Learn, Copilot privacy page, updated November 2026).',
+        'That rule protects you only as far as your sharing is right. A spreadsheet shared with "everyone in the company" in 2019 was hard to find before; an assistant finds it in seconds. Microsoft\'s security guidance says it plainly: "Overshared or poorly governed content can affect Copilot results and increase risk." Its Restricted Content Discovery feature can hide sites from Copilot and search, but Microsoft calls it "a temporary governance control" that "doesn\'t change existing permissions". The lasting fix is cleaning up sharing.',
+        'Custom assistants carry the same risk in a different place. The OWASP Top 10 for LLM Applications 2026, published 3 August 2026, lists vector and embedding weaknesses as LLM09. OWASP\'s guidance on this risk warns that misaligned access controls can expose "embeddings containing sensitive information", and recommends "permission-aware vector and embedding stores". So we:',
+        '• **Review sharing first.** We list sources with "everyone" or public-link sharing, and you decide what to fix before anything is indexed.\n• **Index permissions with the content.** Each passage carries the access rules of its source document, and they update when sharing changes.\n• **Filter before the model sees anything.** Restricted passages are removed at search time, not hidden in the answer afterwards.\n• **Exclude whole areas.** HR casework, legal matters, board papers and personal folders stay out unless you decide otherwise.\n• **Test with real accounts.** The test set is run as people with different access, including attempts to reach restricted content.',
+      ],
+    },
+
+    // ========== ACCURACY ==========
+    {
+      type: 'text',
+      eyebrow: 'Accuracy',
+      tone: 'secondary',
+      heading: 'How We Keep Knowledge Assistant Answers Accurate',
+      content: [
+        'Answering from your own documents, known as retrieval-augmented generation (RAG), reduces made-up answers. It does not remove them. A Stanford study of AI legal research tools built this way, published in the Journal of Empirical Legal Studies in 2025, found that the tools from LexisNexis and Thomson Reuters "each hallucinate between 17% and 33% of the time" on its test questions (2024 versions of the tools). Microsoft\'s own Copilot documentation says AI responses "aren\'t guaranteed to be 100% factual". So we design for checking, not blind trust:',
+        '• **Sources on every answer.** Each answer links to the passages it used, so people can check before acting, and get used to checking.\n• **"Not documented" is an answer.** When nothing relevant is found, the assistant says so and names the topic owner rather than filling the gap from the model\'s general knowledge.\n• **Current versions only.** Drafts and archives are excluded, and each passage keeps its document date, so a 2021 policy is not quoted as current.\n• **Owners for topics.** Every area in scope has a named person who fixes wrong or missing answers.\n• **A test set.** Before launch we agree a list of real questions and the right answers, including ones the documents do not cover. The assistant must pass it before going live, and again after every change to sources, instructions or model.',
+      ],
+    },
+
+    // ========== WHICH ROUTE ==========
     {
       type: 'grid',
-      heading: 'Where Knowledge Assistants Deliver Most',
-      subheading: 'The value is highest where knowledge is large, scattered, frequently needed, and currently locked in places that are hard to search.',
+      eyebrow: 'Which route',
+      tone: 'ink',
+      heading: 'Copilot, a Knowledge Platform or a Custom Assistant?',
+      subheading: 'You may already pay for an assistant that can search your documents. We recommend the simplest route that answers your questions reliably.',
+      columns: ['Route', 'Good fit when', 'Watch out for'],
       items: [
         {
-          title: 'Onboarding and ramp',
-          description: 'New hires self-serve answers instead of constantly asking, becoming productive faster.',
-          icon: 'Rocket'
+          title: 'Microsoft 365 Copilot',
+          columns: [
+            'Your documents live in SharePoint, OneDrive and Teams. Copilot Chat is included with eligible Microsoft 365 plans; the full Microsoft 365 Copilot licence lists at $30 per user a month on annual billing for enterprise and $21 for Copilot Business (Microsoft, December 2026)',
+            'It sees whatever each person can view, so oversharing shows up fast. Custom agents built in Copilot Studio are billed by credits ($200 a month per pack of 25,000), not per seat',
+          ],
         },
         {
-          title: 'Support and operations teams',
-          description: 'Front-line staff get policy and process answers instantly, improving consistency.',
-          icon: 'Headphones'
+          title: 'Google Workspace with Gemini',
+          columns: [
+            'Your documents live in Google Drive. Business Standard ($14 per user a month on an annual plan) and higher plans include Gemini in Gmail, Docs, Drive and Chat',
+            'Business Starter includes Gemini only in Gmail and the Gemini app. Documents held outside Google need another route',
+          ],
         },
         {
-          title: 'Sales enablement',
-          description: 'Reps find product details, pricing logic, and competitive information on demand.',
-          icon: 'TrendingUp'
+          title: 'AI in your wiki or chat tool',
+          columns: [
+            'Most knowledge sits in one tool, such as Notion (Notion AI is on the Business plan, $20 per seat a month billed monthly), Confluence with Atlassian Rovo, or Slack',
+            'Answers come mainly from that one tool. Slack lists enterprise search only on its Enterprise+ plan. Check connector coverage for your other sources',
+          ],
         },
         {
-          title: 'Internal help desks',
-          description: 'IT and HR questions answered from documented policies, deflecting routine queries.',
-          icon: 'Briefcase'
+          title: 'Enterprise search platform',
+          columns: [
+            'A large organisation with many systems and a team to run it. Glean is a common example',
+            'No public pricing; Glean\'s pricing page offers a demo only. A bigger programme than most mid-sized companies need',
+          ],
         },
         {
-          title: 'Subject-matter resilience',
-          description: 'Critical knowledge stays accessible even when the expert who held it is unavailable or leaves.',
-          icon: 'Shield'
+          title: 'Custom assistant (what we build)',
+          columns: [
+            'Sources span several systems, you need rules a licensed tool cannot apply, or data must stay in your own cloud account',
+            'You pay for the build and model usage, and someone must own the review routine. If a licensed tool passes your test set, use it',
+          ],
         },
-        // ✅ NEW 6th card – makes 2 rows of 3
-        {
-          title: 'Product development',
-          description: 'Engineering and product teams get instant access to technical docs, API references, design specs, and past decisions accelerating development and reducing context‑switching.',
-          icon: 'Code'
-        }
-      ]
+      ],
     },
 
-    // ========== FEATURES: Why Clickmasters (now 6 items) ==========
-    {
-      type: 'features',
-      heading: 'Why Clickmasters',
-      items: [
-        {
-          title: 'Grounded in your real knowledge',
-          description: 'Answers from your documents via RAG, with sources, not generic or invented information.',
-          icon: 'Database'
-        },
-        {
-          title: 'Secure by design',
-          description: 'Access controls and self-hosting where needed, so sensitive internal data stays in your control.',
-          icon: 'Shield'
-        },
-        {
-          title: 'Where your team works',
-          description: 'Deployed in Slack, Teams, or your tools, so it is genuinely used.',
-          icon: 'Users'
-        },
-        {
-          title: 'You own it',
-          description: 'Transparent assistants and a knowledge layer you control.',
-          icon: 'Award'
-        },
-        // ✅ NEW 5th card
-        {
-          title: 'Multi‑source ingestion',
-          description: 'We connect the assistant to all your knowledge sources Google Drive, Confluence, SharePoint, Notion, Slack, and more so no knowledge silo is left untouched.',
-          icon: 'Link2'
-        }
-      ]
-    },
-
-    // ========== STEPS: How We Build a Knowledge Assistant ==========
-    {
-      type: 'steps',
-      heading: 'How We Build a Knowledge Assistant',
-      subheading: 'A knowledge assistant is only as good as the content behind it and the care taken in connecting to it, so our process is deliberate.',
-      items: [
-        {
-          title: 'Identify and connect sources',
-          description: 'We map where your knowledge actually lives documents, wikis, Slack, policy files and connect the assistant to the sources that matter, respecting existing permissions.'
-        },
-        {
-          title: 'Index and ground',
-          description: 'We index that content so the assistant retrieves and answers from it via RAG, with the ability to point back to the source for verification.'
-        },
-        {
-          title: 'Set access and security',
-          description: 'We scope who can see what, and where data is sensitive we build on infrastructure that keeps it in your environment.'
-        },
-        {
-          title: 'Launch for a team, then expand',
-          description: 'We start with a defined team or use case, learn from real questions, and expand sources and scope as the assistant proves its value.'
-        }
-      ]
-    },
-
-    // ========== TEXT: Worked Example ==========
+    // ========== FIVE QUESTIONS ==========
     {
       type: 'text',
-      heading: 'A Worked Example: Cutting New-Hire Ramp Time',
+      eyebrow: 'Are you ready?',
+      tone: 'paper',
+      heading: 'Is Your Company Ready for an AI Knowledge Assistant? Five Questions',
       content: [
-        'Consider onboarding, where the cost of scattered knowledge is most visible. A new hire in their first weeks has constant questions how a process works, where to find something, what the policy is, who owns what. Traditionally each question means searching unfamiliar systems or, more often, interrupting a busy colleague, which slows the new hire and drains the team around them.',
-        'With a knowledge assistant, the new hire simply asks in Slack or Teams, in plain language and gets an accurate, sourced answer drawn from the company\'s real documentation, instantly. They become productive faster because they can self-serve answers without waiting, and the experienced staff who would otherwise field those questions keep their focus. The same assistant that helps the new hire on day one keeps serving the whole team indefinitely, and preserves hard-won knowledge even when the people who held it move on.'
-      ]
+        'An assistant on top of outdated, contradictory or over-shared documents will repeat their problems quickly and confidently. We ask these questions in the audit, in this order, before recommending a build. The first one stops more projects than any other.',
+        'For how assistants and agents differ from fixed workflows, see [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation).',
+      ],
+      figure: fig(
+        'readiness-questions',
+        'Five questions before building an AI knowledge assistant: if the answers people need are not written down anywhere, document them first; if documents are outdated or contradictory with no owners, assign owners and clean up first; if sharing permissions are loose, fix sharing before indexing; if your Microsoft 365, Google Workspace or Atlassian plan already includes an assistant, try it on your real questions first; and if answers feed legal, medical, payroll or safety decisions, keep a person checking the source.',
+        1321
+      ),
+    },
+
+    // ========== PROCESS ==========
+    {
+      type: 'text',
+      eyebrow: 'Our process',
+      tone: 'secondary',
+      heading: 'How We Build a Knowledge Assistant: Six Phases, Each With a Gate',
+      content: [
+        'Knowledge assistants follow the same published process as all our work, from audit to production. Two things matter most here. Before building, we collect the real questions people ask colleagues, from help desk tickets and team channels, and check the sharing settings on every source in scope. And before go-live, the assistant must pass the test set with accounts that have different permissions, then runs with one team before it reaches everyone.',
+        'How long each phase takes depends on the number and state of your sources, how tidy their permissions are, and how quickly access is granted, so the timeline is set in your proposal rather than quoted here.',
+      ],
+      figure: fig(
+        'process-phases',
+        'Six phases of an AI knowledge assistant project with the gate after each: discovery (real questions collected, sources and sharing checked), strategy and design (you approve scope, sources, permissions and topic owners), development (sources indexed with permissions, test set written), testing with accounts that have different access (owners sign off), launch with one team (named owner, feedback on) and monitoring of unanswered questions, disputed answers and stale documents.',
+        1127
+      ),
+    },
+    {
+      type: 'grid',
+      eyebrow: 'Phase gates',
+      tone: 'ink',
+      heading: 'What Each Phase Delivers for Your Knowledge Assistant',
+      subheading: 'Nothing moves to the next phase until its gate is met.',
+      columns: ['Phase', 'What happens', 'Gate before the next phase'],
+      items: [
+        {
+          title: '1. Discovery',
+          columns: [
+            'We collect real questions from tickets and team channels, list the sources that answer them, and check sharing and version control on each',
+            'Agreement on the first team, topics and sources',
+          ],
+        },
+        {
+          title: '2. Strategy and design',
+          columns: [
+            'We define scope, excluded content, how permissions are applied, topic owners, the channel and the platform',
+            'You approve the design in writing',
+          ],
+        },
+        {
+          title: '3. Development',
+          columns: [
+            'We connect and index sources with their permissions, write the instructions, set up the channel and write the test set',
+            'A working assistant in a test environment',
+          ],
+        },
+        {
+          title: '4. Testing',
+          columns: [
+            'The test set is run with accounts that have different access, including questions the documents do not answer and attempts to reach restricted content',
+            'Topic owners sign off on answers and access',
+          ],
+        },
+        {
+          title: '5. Deployment',
+          columns: [
+            'Live with one team first, with feedback buttons on every answer, then wider. Documentation handed over',
+            'A named owner on your side and a review routine',
+          ],
+        },
+        {
+          title: '6. Monitoring and improvement',
+          columns: [
+            'We review unanswered questions, disputed answers and stale sources, fix documents and re-run the test set. Scope and terms are agreed per project',
+            'Regular review and the next team or source',
+          ],
+        },
+      ],
+    },
+
+    // ========== RISK & COMPLIANCE ==========
+    {
+      type: 'text',
+      eyebrow: 'Security & privacy',
+      tone: 'paper',
+      heading: 'Security, Privacy and Compliance for Knowledge Assistants',
+      content: [
+        'An internal assistant reads more of your company than any one employee does. These are the risks we design for, with the source for each. Facts were checked in December 2026; rules and vendor terms change, so we re-check them for every project.',
+        '• **Oversharing.** The most common real problem, covered above: the assistant respects permissions, so wrong permissions become visible answers. Sharing is reviewed before indexing.\n• **Instructions hidden in documents.** OWASP LLM01 (prompt injection) describes "indirect prompt injections" from external sources "such as websites or files", and says RAG and fine-tuning "do not fully mitigate" them. Our knowledge assistants read and answer; they cannot send email, change records or call other systems, and document text is treated as content, never as instructions.\n• **Sensitive information.** OWASP LLM02 recommends limiting access to sensitive data "based on the principle of least privilege". Whole areas such as HR casework and legal matters are excluded, and the test set includes attempts to reach them.\n• **Personal data under GDPR and UK GDPR.** Personal data in indexed documents, questions and logs is still personal data, so access and erasure requests reach the assistant too. We agree retention for questions and logs up front; Microsoft 365 administrators can set Purview retention policies for Copilot interactions.\n• **Model training.** Microsoft says prompts, responses and data accessed through Microsoft Graph "aren\'t used to train foundation LLMs". OpenAI states that API data has not been used for training by default since 1 March 2023, and Anthropic\'s commercial terms say it may not train on customer content. Both keep API data for up to 30 days by default.\n• **Slack data rules.** Slack\'s API terms (effective 10 October 2025) bar apps offered to other organisations from using Slack data to train a large language model, and bar persistent indexes of other organisations\' data through its data access and real-time search APIs. The terms are framed around third-party apps; for an internal assistant on your own workspace we confirm the current terms before building.\n• **Monitoring staff.** Question logs exist to improve answers. Who can read them, and for how long, is agreed with you before launch.',
+      ],
+    },
+
+    // ========== AFTER LAUNCH ==========
+    {
+      type: 'text',
+      eyebrow: 'After launch',
+      tone: 'ink',
+      heading: 'After Launch: How to Tell If Your Knowledge Assistant Is Working',
+      content: [
+        'Documents change every week, and an assistant reading last quarter\'s procedures is worse than none. These are the measures we review with clients, because each one points to a specific fix:',
+        '• **Questions with no answer:** what people asked that the documents do not cover. This is the most useful list the assistant produces: it is your documentation backlog.\n• **Disputed answers:** answers marked wrong or unhelpful, traced to a missing, outdated or confusing document.\n• **Stale sources:** passages cited from documents past their review date.\n• **Access checks:** test questions from accounts with different permissions, re-run after changes to sources or sharing.\n• **Use by team:** which teams ask, and which do not. Low use usually means the wrong channel or missing sources, not the wrong model.\n• **Cost:** model and search usage, so growth in questions or a model change does not surprise you.',
+        'Monitoring and improvement after launch are part of our process, and scope and terms are agreed per project. The index configuration, instructions, test set and logs belong to you, and you pay platform and AI providers directly.',
+      ],
+    },
+
+    // ========== FAILURE MODES ==========
+    {
+      type: 'grid',
+      eyebrow: 'Common mistakes',
+      tone: 'paper',
+      heading: 'Three Common Knowledge Assistant Mistakes and How to Avoid Them',
+      subheading: 'These are the reasons knowledge assistants get switched off, or simply stop being used.',
+      columns: ['Mistake', 'What happens', 'How to avoid it'],
+      items: [
+        {
+          title: 'Indexing everything',
+          columns: [
+            'Drafts, archives and duplicates compete with current policies, and the assistant quotes the wrong version',
+            'Agree sources and exclusions first, keep document dates, and index only current, owned content',
+          ],
+        },
+        {
+          title: 'Ignoring permissions',
+          columns: [
+            'A salary file or disciplinary note shared too widely years ago turns up in someone\'s answer',
+            'Check sharing before indexing, apply permissions before search, and test with restricted accounts',
+          ],
+        },
+        {
+          title: 'No owners after launch',
+          columns: [
+            'Wrong answers are reported but nobody fixes the document, so people stop asking',
+            'A named owner for each topic and a monthly review of unanswered and disputed questions',
+          ],
+        },
+      ],
+      figure: fig(
+        'failure-modes',
+        'Three common knowledge assistant mistakes: indexing everything, avoided by agreeing sources and exclusions and indexing only current, owned content; ignoring permissions, avoided by checking sharing before indexing, applying permissions before search and testing with restricted accounts; and no owners after launch, avoided by a named owner per topic and a monthly review of unanswered and disputed questions.',
+        1011
+      ),
+    },
+
+    // ========== COST ==========
+    {
+      type: 'text',
+      eyebrow: 'Cost',
+      tone: 'ink',
+      heading: 'What an AI Knowledge Assistant Costs',
+      content: [
+        'We do not publish fixed prices, because one project is a handbook assistant for one team and another spans several systems with complex permissions. Every proposal ties the fee to concrete deliverables: the audit, the design, the build and any ongoing support. Platform, search and AI usage are paid by you directly to each provider.',
+        'What moves the cost:',
+        '• **Number of sources.** Each system needs a connector, permission mapping and tests.\n• **State of permissions.** Tidy, group-based sharing is quick to carry over; years of one-off sharing links need clean-up first.\n• **State of documents.** Current, owned documents are ready to use; duplicates and outdated versions need sorting.\n• **Channel.** A Teams or Slack app, a web page with single sign-on, or both.\n• **Hosting and data rules.** Running inside your own cloud account, or keeping data in a region, adds set-up.\n• **Platform or custom.** Configuring an assistant you already license costs less than a custom build, but limits what it can do.',
+        'The cheapest way to find out is the [free automation audit](/free-automation-audit). We look at the questions your teams ask, where the answers live and how they are shared, tell you whether an assistant is worth it and which route fits, and give you a scoped proposal if there is a fit.',
+      ],
+    },
+
+    // ========== WAYS TO WORK ==========
+    {
+      type: 'grid',
+      eyebrow: 'Ways to work',
+      tone: 'paper',
+      heading: 'Ways to Work With Us on Knowledge Assistants',
+      subheading: 'Every engagement starts with the free audit. Scope and terms are agreed per project.',
+      columns: ['Engagement', 'What you get', 'Best for'],
+      items: [
+        {
+          title: 'Free automation audit',
+          columns: [
+            'A review of your questions, sources and sharing, with a plain answer on assistant, better documents or neither',
+            'Teams that want an outside view before spending anything',
+          ],
+        },
+        {
+          title: 'One-team pilot',
+          columns: [
+            'An assistant for one team and one set of sources, tested with real questions and access checks',
+            'Companies that want proof before rolling out',
+          ],
+        },
+        {
+          title: 'Copilot or platform set-up',
+          columns: [
+            'Sharing clean-up, source selection, test set and roll-out for an assistant you already license',
+            'Microsoft 365 or Google Workspace customers who are not getting good answers',
+          ],
+        },
+        {
+          title: 'Custom assistant',
+          columns: [
+            'A permission-aware assistant across several sources, in Slack, Teams or a web page, with documentation',
+            'Sources or rules that licensed tools do not handle',
+          ],
+        },
+        {
+          title: 'Advisory only',
+          columns: [
+            'Scope, platform choice, permission design and a test set your team can build from. See [AI strategy and advisory](/services/ai-strategy-advisory)',
+            'Companies with in-house developers',
+          ],
+        },
+      ],
+    },
+
+    // ========== NOT A FIT ==========
+    {
+      type: 'text',
+      eyebrow: 'Not a fit',
+      tone: 'ink',
+      heading: 'When We Are Not the Right Fit',
+      content: [
+        'We would rather say no early than build an assistant nobody trusts. We are probably not the right partner if:',
+        '• **The answers are not written down.** An assistant cannot find what does not exist. Start by documenting the top questions.\n• **You want the assistant to see everything.** We apply your permissions; we do not build tools that bypass them.\n• **You want to monitor what individual staff ask.** We log questions to improve answers, with retention and access agreed up front, not to watch people.\n• **You want professional advice from it.** It can find your firm\'s guidance; legal, medical and financial judgments stay with qualified people.\n• **You need an enterprise search programme across hundreds of systems.** That needs a dedicated enterprise search vendor and team.',
+      ],
+    },
+
+    // ========== COMPARISON ==========
+    {
+      type: 'grid',
+      eyebrow: 'Your options',
+      tone: 'paper',
+      heading: 'Licensed Copilot Alone, an In-House Build or Working With Clickmasters',
+      subheading: 'Three common routes to a working knowledge assistant, compared on the points buyers ask about most.',
+      columns: ['Route', 'Strengths', 'Trade-offs'],
+      items: [
+        {
+          title: 'Switch on a licensed assistant',
+          columns: [
+            'Quick, with permissions inherited from your existing tools',
+            'Answers are only as good as the documents and sharing underneath. Without clean-up and a test set, people get mixed results and stop using it',
+          ],
+        },
+        {
+          title: 'Build it with your own developers',
+          columns: [
+            'Full control, and knowledge stays in-house',
+            'Permission mapping, testing and the review routine take longer than the first demo suggests',
+          ],
+        },
+        {
+          title: 'Work with Clickmasters',
+          columns: [
+            'Sources, permissions, test set, channel and owners set up together, in accounts you own, whichever route fits',
+            'Costs more up front than switching on a licence. Needs time from the people who own your documents',
+          ],
+        },
+      ],
+    },
+
+    // ========== RELATED ==========
+    {
+      type: 'text',
+      eyebrow: 'Related',
+      tone: 'secondary',
+      heading: 'Related Services and Guides',
+      content: [
+        '• **The wider service:** [AI agents and assistants](/services/ai-agents-and-assistants), and its other parts: [AI chatbot development](/services/ai-chatbots), [AI voice agents](/services/ai-voice-agents), [AI agent development](/services/ai-agent-development) and [customer support automation](/solutions/customer-support-automation).\n• **Data and documents:** [data and integration services](/services/data-and-integration), [document automation](/solutions/document-automation) and [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing).\n• **Software:** [AI HR automation](/products/ai-hr-recruitment/ai-hr-automation), [AI customer support software](/products/ai-customer-support/ai-customer-support-software), [AI sales assistant](/products/ai-sales-crm/ai-sales-assistant) and [AI integration services](/products/general-ai-automation/ai-integration-services).\n• **Guides:** [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation).',
+      ],
     },
 
     // ========== FAQ ==========
-  {
-  type: 'faq',
-  heading: 'Frequently Asked Questions',
-  items: [
     {
-      title: 'What are AI knowledge assistant development services?',
-      description:
-        'AI knowledge assistant development services build intelligent systems that answer questions using company documents, databases, and internal knowledge.',
+      type: 'faq',
+      heading: 'AI Knowledge Assistant FAQs',
+      items: [
+        {
+          title: 'What is an AI knowledge assistant?',
+          description:
+            'It is an internal assistant that answers staff questions from your own documents, such as policies, procedures and guides. It finds the relevant passages, writes a short answer from them and links to the source. It only searches what the person asking is allowed to see, and says when an answer is not documented.',
+        },
+        {
+          title: 'What does AI knowledge assistant development include?',
+          description:
+            'Choosing sources and exclusions, carrying your permissions into search, indexing documents with dates and owners, writing the instructions, setting up Slack, Teams or a web page, building a test set of real questions, a pilot with one team and a review routine after launch. You own the configuration and logs.',
+        },
+        {
+          title: 'Which document sources can it use?',
+          description:
+            'Common sources are SharePoint and OneDrive, Google Drive, Confluence, Notion, help desk articles and PDFs on a file share. Each source needs a connector that also reads its permissions. We check each one in the audit, and leave out drafts, archives and personal folders unless you decide otherwise.',
+        },
+        {
+          title: 'Can people see documents they are not allowed to open?',
+          description:
+            'They should not, and we test for it. The assistant checks the person\'s existing permissions before it searches, so it only uses passages they could already open. The bigger risk is files shared too widely in the past, so we review sharing on every source before indexing and test with restricted accounts.',
+        },
+        {
+          title: 'Should we just use Microsoft 365 Copilot or Gemini?',
+          description:
+            'Often, yes, if you already license it and your documents live in that suite. Microsoft 365 Copilot lists at $30 per user a month for enterprise and $21 for Copilot Business, and Gemini is included in Google Workspace Business Standard and above (December 2026). It inherits your permissions and needs no custom build. It still needs tidy sharing, current documents and a test set to give good answers. A custom assistant makes sense when sources span several systems or need rules a licensed tool cannot apply.',
+        },
+        {
+          title: 'How accurate are the answers?',
+          description:
+            'Accuracy depends mostly on your documents. Retrieval reduces made-up answers but does not remove them, so every answer shows its sources, the assistant says when nothing fits, and a test set of real questions is run before launch and after every change. People should check the source before acting on anything important.',
+        },
+        {
+          title: 'Can it work in Slack or Microsoft Teams?',
+          description:
+            'Yes. Most assistants we build live in Slack or Teams so people can ask where they already ask colleagues, and some also have a web page with single sign-on. The channel is chosen in the design phase, based on where your teams work and the platform rules for each.',
+        },
+        {
+          title: 'Is our data used to train AI models?',
+          description:
+            'Not by default on the business services we use, as of December 2026. Microsoft says Copilot prompts, responses and Microsoft Graph data are not used to train its foundation models, and OpenAI and Anthropic say they do not train on business API data by default. We check the current terms for your project, index only approved sources, and can keep search and storage in your own cloud account.',
+        },
+        {
+          title: 'How do you keep the assistant up to date?',
+          description:
+            'The index updates when documents change, and each passage keeps its document date. Topic owners receive the questions that had no answer and the answers marked wrong, and fix the documents. The test set is re-run after changes to sources or instructions, so a fix in one place does not break another.',
+        },
+        {
+          title: 'How much does an AI knowledge assistant cost?',
+          description:
+            'Cost depends on the number of sources, the state of their permissions and documents, the channel, hosting and data rules, and whether we configure a licensed assistant or build a custom one. We do not publish fixed prices. The free automation audit ends with a scoped proposal if there is a fit. Licences and usage are paid by you.',
+        },
+        {
+          title: 'How long does it take to build?',
+          description:
+            'It depends mostly on your sources and permissions. One team with a tidy SharePoint library is much quicker than several systems with years of one-off sharing. We test with accounts that have different access and launch with one team first. The timeline is agreed in your proposal.',
+        },
+        {
+          title: 'What is the difference between a knowledge assistant and a chatbot?',
+          description:
+            'A knowledge assistant serves your own staff and searches internal documents with each person\'s permissions. A customer chatbot serves the public from approved public content, and often books or looks up orders. They share the same techniques, but the content, access rules and risks are different, so we design them separately.',
+        },
+      ],
     },
-    {
-      title: 'Can you build a custom AI knowledge base assistant?',
-      description:
-        'Yes. Clickmasters builds custom AI knowledge assistants that connect business documents, systems, and internal data.',
-    },
-    {
-      title: 'Do your AI knowledge assistants use RAG technology?',
-      description:
-        'Yes. Our RAG-based AI assistants retrieve relevant information from trusted business sources to provide accurate, source-supported answers.',
-    },
-    {
-      title: 'Can an AI knowledge assistant integrate with our existing software?',
-      description:
-        'Yes. Our AI knowledge assistants integrate with compatible business tools, databases, document platforms, and communication systems.',
-    },
-    {
-      title: 'How long does AI knowledge assistant development take?',
-      description:
-        'Development time depends on project complexity, data sources, integrations, and required features. Clickmasters provides a timeline after reviewing your requirements.',
-    },
-  ],
-},
 
-    // ========== CTA ==========
+    // ========== CLOSING CTA ==========
     {
       type: 'cta',
-      heading: 'Give your team an AI that knows your business.',
-      subheading: 'Book a free automation audit 30 minutes, no obligation.',
+      heading: 'Start With the Questions Your Team Asks Every Day',
+      subheading:
+        'Book a free automation audit. We collect the questions your teams ask, find where the answers live and how they are shared, then send back whether an assistant is worth it, which route fits, what to clean up first and a scoped proposal. If better documents or the assistant you already license would do the job, we will tell you. There is no obligation to go further.',
       cta: {
-        text: 'Book Your Free Audit',
+        text: 'Book a Free Automation Audit',
         link: '/free-automation-audit',
-        primary: true
-      }
-    }
-  ]
+        primary: true,
+      },
+    },
+  ],
 };

@@ -2,7 +2,8 @@
 
 import { useState } from 'react';
 import Image from 'next/image';
-import { motion, AnimatePresence } from 'framer-motion';
+import Link from 'next/link';
+import { m as motion, AnimatePresence } from 'framer-motion';
 import { Plus, Minus, Phone, MessageCircle } from 'lucide-react';
 import { Section } from '@/content/type';
 import { fadeInUp, staggerContainer } from '../services/Shared/animation';
@@ -52,20 +53,20 @@ export default function FAQSec({ section }: FAQSecProps) {
             </p>
 
             <div className="mt-7 flex flex-wrap gap-3">
-              <a
+              <Link
                 href="/free-automation-audit"
                 className="inline-flex items-center gap-2 bg-foreground hover:bg-brand text-background font-medium px-6 py-3 rounded-lg transition-all duration-200 text-sm"
               >
                 <Phone className="w-4 h-4" />
                 Book a Call
-              </a>
-              <a
+              </Link>
+              <Link
                 href="/contact"
                 className="inline-flex items-center gap-2 border border-border hover:border-brand/40 text-foreground font-medium px-6 py-3 rounded-lg transition-all duration-200 text-sm"
               >
                 <MessageCircle className="w-4 h-4 text-brand" />
                 Chat with us
-              </a>
+              </Link>
             </div>
 
             <Image

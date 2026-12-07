@@ -1,6 +1,6 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import { m as motion } from 'framer-motion';
 import { Section } from '@/content/type';
 import { Marker, splitHeading } from '../landingPage/Shared';
 import { metricDisplay } from '@/lib/visible-metric';
@@ -53,7 +53,7 @@ export default function StatsSec({ section }: StatsSectionProps) {
 
         {/* Stats grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 md:gap-0 border-t border-border pt-6 md:pt-12 md:divide-x divide-border">
-          {statsItems.map((item: any, i: number) => {
+          {statsItems.map((item, i: number) => {
             const rawValue =
               typeof item.value === 'string'
                 ? item.value

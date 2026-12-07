@@ -188,6 +188,244 @@
 }
 
 /* ----------------------------------
+   HERO DECORATION (homepage)
+   The heading, text and CTA are static: server-rendered at full opacity and never moved, so the
+   first paint is the final layout. Only the decorative image eases in (movement, no fade).
+-----------------------------------*/
+@keyframes hero-rise {
+  from {
+    transform: translateY(30px);
+  }
+
+  to {
+    transform: translateY(0);
+  }
+}
+
+.hero-decor {
+  animation: hero-rise 1s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-decor {
+    animation: none;
+  }
+}
+
+/* ----------------------------------
+   NAV MEGA-MENU ITEMS (components/landingPage/Nav.tsx)
+   The same utilities as before, named once instead of repeated on ~58 links in every page's HTML.
+-----------------------------------*/
+@layer components {
+  .nav-item {
+    @apply flex items-start gap-3 border border-transparent p-2.5 transition-colors duration-150 hover:border-border hover:bg-secondary focus-visible:border-brand focus-visible:outline-none;
+  }
+
+  .nav-item-icon {
+    @apply mt-0.5 flex h-8 w-8 flex-shrink-0 items-center justify-center border border-brand/25 bg-brand/10 text-brand transition-colors group-hover:bg-brand group-hover:text-white;
+  }
+
+  .nav-item-desc {
+    @apply mt-0.5 block text-xs leading-snug text-muted-foreground;
+  }
+
+  /* Link label. The current page adds the text-brand utility, which wins over this layer. */
+  .nav-item-title {
+    @apply block text-sm font-medium leading-snug text-ink transition-colors group-hover:text-brand;
+  }
+
+  .nav-group-label {
+    @apply eyebrow mb-1 px-2.5 text-[11px] text-muted-foreground;
+  }
+
+  .nav-panel-link {
+    @apply inline-flex items-center gap-1 text-ink hover:text-brand;
+  }
+
+  .nav-item-text {
+    @apply min-w-0;
+  }
+
+  /* Panel frame. Position, width and the open/closed state stay as utilities on the element. */
+  .nav-panel {
+    @apply absolute top-full z-50 transition-[opacity,visibility,translate] duration-200 ease-out;
+  }
+
+  .nav-panel-box {
+    @apply border border-border bg-paper shadow-2xl shadow-black/10;
+  }
+
+  .nav-panel-head {
+    @apply flex items-center justify-between gap-6 border-b border-border px-5 py-3;
+  }
+
+  .nav-panel-foot {
+    @apply flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-border bg-secondary px-5 py-3 text-xs font-semibold;
+  }
+
+  /* Top-level items. Colour and the underline state (after:scale-x-*) stay as utilities. */
+  .nav-top {
+    @apply flex items-center gap-0.5 whitespace-nowrap transition-colors;
+  }
+
+  .nav-top-link {
+    @apply relative py-2 font-medium after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:bg-brand after:transition-transform after:duration-200;
+  }
+
+  .nav-top-toggle {
+    @apply flex h-6 w-4 items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand;
+  }
+
+  /* Section label row (components/landingPage/Shared.tsx SectionLabel), on nearly every section. */
+  .section-label {
+    @apply mb-8 flex w-full items-center gap-3 md:mb-12 md:gap-4;
+  }
+
+  .section-label-rule {
+    @apply h-px flex-1;
+  }
+
+  .section-label-text {
+    @apply eyebrow max-w-[70%] text-right text-xs md:max-w-none md:whitespace-nowrap md:text-sm;
+  }
+}
+
+/* ----------------------------------
+   SHARED BLOCKS: FAQ (components/landingPage/FAQ.tsx, on ~114 pages), marquee, footer links.
+   Same utilities as before, named once. Markup in server components is sent twice (HTML and the RSC
+   payload), so long class lists repeated per item weighed heavily on every page's text-to-HTML ratio.
+-----------------------------------*/
+@layer components {
+  .faq-item {
+    @apply rounded-2xl border border-gray-200 bg-white transition-colors duration-300 hover:border-gray-300 open:border-brand/40 open:bg-brand/5 open:shadow-sm;
+  }
+
+  .faq-summary {
+    @apply flex w-full cursor-pointer list-none items-center justify-between gap-3 p-4 text-left sm:p-6 [&::-webkit-details-marker]:hidden;
+  }
+
+  .faq-question {
+    @apply text-sm font-semibold text-gray-900 transition-colors group-open:text-brand sm:text-base;
+  }
+
+  .faq-toggle {
+    @apply flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-gray-100 text-gray-500 transition-all duration-200 group-open:rotate-45 group-open:bg-brand group-open:text-white sm:h-8 sm:w-8;
+  }
+
+  .faq-toggle svg {
+    @apply h-3.5 w-3.5 sm:h-4 sm:w-4;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .faq-answer {
+    @apply px-4 pb-4 sm:px-6 sm:pb-6;
+  }
+
+  .faq-answer > p {
+    @apply text-sm leading-relaxed text-gray-600;
+  }
+
+  .marquee-item {
+    @apply eyebrow mx-8 inline-flex items-center gap-8 whitespace-nowrap text-sm md:mx-12 md:gap-12 md:text-lg;
+  }
+
+  .footer-link {
+    @apply text-sm transition-colors duration-200 hover:text-brand;
+  }
+
+  /* Service (pillar) pages: in-copy links (components/pillar/shared.tsx linkCls) and term cards. */
+  .pillar-link {
+    @apply font-medium text-ink underline decoration-brand/50 decoration-1 underline-offset-[5px] transition-colors hover:text-brand hover:decoration-brand;
+  }
+
+  .pillar-link-dark {
+    @apply text-white decoration-white/40;
+  }
+
+  .pillar-term-bar {
+    @apply h-2 w-8 bg-brand transition-[width] duration-500 ease-out group-hover:w-16;
+  }
+
+  .pillar-term-title {
+    @apply display mb-3 text-xl leading-snug transition-colors group-hover:text-brand md:text-2xl;
+  }
+
+  /* Default in-text link (RichText). "ctx-link" stays on the element as a marker class. */
+  .ctx-link-default {
+    @apply font-semibold text-brand underline decoration-brand/40 decoration-2 underline-offset-4 transition-colors hover:decoration-brand;
+  }
+
+  /* Related-pages cards (components/seo/RelatedCards.tsx). "related-link" stays as a marker class. */
+  .related-card {
+    @apply block h-full bg-paper p-6 transition-colors duration-500 hover:bg-ink hover:text-white md:p-8;
+  }
+
+  .related-card-title {
+    @apply display mb-2 text-xl md:text-2xl;
+  }
+
+  .related-card-desc {
+    @apply text-sm leading-relaxed text-muted-foreground group-hover:text-white/70;
+  }
+
+  .related-card-more {
+    @apply eyebrow mt-4 inline-block text-xs text-muted-foreground group-hover:text-brand;
+  }
+}
+
+/* ----------------------------------
+   SERVICE PAGES (components/pillar)
+   .reveal: blocks slide up and fade in as they scroll into view. Driven by the scroll position in CSS,
+   not JavaScript, so nothing waits for hydration: anything already on screen at load is fully shown,
+   and browsers without scroll-driven animations (or with reduced motion) show the page static.
+   .pillar-card: hover tint and a brand line along the top edge. Box-shadow and background only,
+   so nothing moves and the gap-px grid lines stay intact.
+-----------------------------------*/
+@keyframes pillar-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: pillar-reveal linear both;
+      animation-timeline: view();
+      /* Fully in place once the block's top edge is 220px above the bottom of the screen. */
+      animation-range: entry 0% entry 220px;
+    }
+  }
+}
+
+.pillar-card {
+  transition:
+    background-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.pillar-card:hover,
+.pillar-card:focus-visible {
+  background-color: color-mix(in oklab, var(--brand) 5%, var(--paper));
+  box-shadow: inset 0 3px 0 var(--brand);
+}
+
+.pillar-card.bg-ink:hover,
+.pillar-card.bg-ink:focus-visible {
+  background-color: color-mix(in oklab, white 6%, var(--ink));
+}
+
+/* ----------------------------------
    FLOAT
 -----------------------------------*/
 @keyframes float-y {

@@ -7,6 +7,7 @@
 
 import { useId, useState } from 'react';
 import { ArrowRight, CheckCircle2, Loader2 } from 'lucide-react';
+import { trackEvent } from '@/lib/analytics';
 
 const CRM_ENDPOINT = 'https://crm.clickmasters.pk/api/leads';
 
@@ -63,6 +64,7 @@ export default function ProductLeadForm({
       });
       if (!res.ok) throw new Error(String(res.status));
       setStatus('sent');
+      trackEvent('generate_lead', { form_location: 'product' });
       setForm({ name: '', email: '', phone: '', message: '' });
     } catch {
       setStatus('error');

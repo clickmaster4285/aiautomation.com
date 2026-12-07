@@ -1,0 +1,49 @@
+// Page-level JSON-LD for standalone pages (about, contact, legal, hubs) that otherwise only carry
+// the site-wide Organization/WebSite graph: a typed WebPage node plus a BreadcrumbList.
+// Uses only the page's own title, description and path; no business facts are added here.
+import { canonicalUrl } from '@/lib/canonical';
+import { ORGANIZATION_ID, WEBSITE_ID } from '@/lib/organization';
+
+type PageType = 'WebPage' | 'AboutPage' | 'ContactPage' | 'CollectionPage';
+
+export function PageJsonLd({
+  type = 'WebPage',
+  name,
+  description,
+  path,
+}: {
+  type?: PageType;
+  /** Short page name, also used as the last breadcrumb. */
+  name: string;
+  description: string;
+  path: string;
+}) {
+  const url = canonicalUrl(path);
+  const graph = [
+    {
+      '@type': type,
+      '@id': `${url}#webpage`,
+      url,
+      name,
+      description,
+      isPartOf: { '@id': WEBSITE_ID },
+      publisher: { '@id': ORGANIZATION_ID },
+      ...(type === 'AboutPage' || type === 'ContactPage' ? { about: { '@id': ORGANIZATION_ID } } : {}),
+      breadcrumb: { '@id': `${url}#breadcrumb` },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${url}#breadcrumb`,
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: canonicalUrl('/') },
+        { '@type': 'ListItem', position: 2, name, item: url },
+      ],
+    },
+  ];
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }) }}
+    />
+  );
+}

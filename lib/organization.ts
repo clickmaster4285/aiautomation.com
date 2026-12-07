@@ -3,7 +3,12 @@ import { PHONES, SALES_EMAIL, SITE_NAME, SITE_URL } from "@/lib/site-contact";
 // One Organization entity for the whole site. Other JSON-LD nodes point at
 // ORGANIZATION_ID instead of repeating a second Organization.
 // No street address is published, so none is included.
-// Do not add Review, AggregateRating or FAQPage markup: there are no verified reviews.
+// Do not add Review or AggregateRating markup: there are no verified reviews. FAQPage markup is fine
+// where it mirrors a visible FAQ (homepage, service pages).
+
+// Brand name in structured data (SEO ticket PF-02). SITE_NAME ("Clickmasters AI Automation") stays the
+// visible site name elsewhere and is listed as an alternate name.
+export const BRAND_NAME = "ClickMasters";
 
 export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
@@ -12,12 +17,17 @@ export const WEBSITE_ID = `${SITE_URL}/#website`;
 // Leave empty until each profile exists (owner sign-off S-6).
 export const PROFILE_URLS: string[] = [];
 
+/** Author/publisher reference with the name inline, so Article checks do not depend on resolving the @id. */
+export function organizationRef() {
+  return { "@type": "Organization", "@id": ORGANIZATION_ID, name: BRAND_NAME, url: `${SITE_URL}/` };
+}
+
 export function organizationNode() {
   return {
     "@type": "Organization",
     "@id": ORGANIZATION_ID,
-    name: SITE_NAME,
-    alternateName: "Clickmasters",
+    name: BRAND_NAME,
+    alternateName: [SITE_NAME, "Clickmasters", "Click Masters"],
     url: `${SITE_URL}/`,
     logo: {
       "@type": "ImageObject",
@@ -53,7 +63,8 @@ export function websiteNode() {
   return {
     "@type": "WebSite",
     "@id": WEBSITE_ID,
-    name: SITE_NAME,
+    name: BRAND_NAME,
+    alternateName: SITE_NAME,
     url: `${SITE_URL}/`,
     publisher: { "@id": ORGANIZATION_ID },
   };

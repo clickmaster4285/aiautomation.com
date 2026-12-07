@@ -26,7 +26,7 @@ export const aiContractAnalysisSeo: HubSeo = {
   path: AI_CONTRACT_ANALYSIS_PATH,
   title: 'AI Contract Analysis for Key Terms and Dates | Clickmasters',
   description:
-    'Artificial intelligence contract analysis that extracts key terms, dates and figures into a searchable register with clause search. Legal judgment stays with you.',
+    'AI contract analysis that extracts key terms, dates and figures into a searchable register with clause search. Legal judgment stays with you.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI Document & Data Intelligence', path: '/products/ai-document-data-intelligence' },

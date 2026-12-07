@@ -1,6 +1,6 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import { m as motion } from 'framer-motion';
 import { Section, SectionItem } from '@/content/type';
 import { Clock, DollarSign, TrendingDown } from 'lucide-react';
 

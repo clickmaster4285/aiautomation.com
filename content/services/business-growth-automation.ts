@@ -10,7 +10,7 @@ const IMG = '/images/services/business-growth-automation';
 
 const fig = (file: string, alt: string, height: number, caption?: string) => ({
   src: `${IMG}/${file}-1920.webp`,
-  srcSet: `${IMG}/${file}-1920.webp 1920w, ${IMG}/${file}.webp 3840w`,
+  srcSet: `${IMG}/${file}-960.webp 960w, ${IMG}/${file}-1920.webp 1920w, ${IMG}/${file}-2560.webp 2560w`,
   alt,
   width: 1920,
   height,
@@ -491,7 +491,7 @@ export const businessGrowthAutomation: ServiceContent = {
       type: 'grid',
       eyebrow: 'Your options',
       tone: 'paper',
-      heading: 'Your CRM\'s Built-in Tools, a Marketing Agency, or Working With Clickmasters',
+      heading: 'Your CRM\'s Built-in Tools, a Marketing Agency, or Clickmasters',
       subheading: 'Three common routes to growth automation, compared on the points buyers ask about most.',
       columns: ['Route', 'Strengths', 'Trade-offs'],
       items: [

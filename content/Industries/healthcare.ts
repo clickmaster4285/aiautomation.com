@@ -3,8 +3,8 @@ import { ServiceContent } from '../type';
 
 export const healthcare: ServiceContent = {
   slug: 'healthcare',
-  title: 'AI Automation for Healthcare Practices and Clinics | Clickmasters AI',
-  metaDescription: 'AI automation for healthcare practices: scheduling, intake, reminders, eligibility checks and billing follow-up, with clinical decisions left to staff. Book a free audit.',
+  title: 'AI Automation for Healthcare Practices | Clickmasters',
+  metaDescription: 'AI automation for healthcare practices: scheduling, intake, reminders, eligibility checks and billing follow-up, with clinical decisions left to staff.',
   keywords: 'ai automation for healthcare, ai automation healthcare, healthcare automation, healthcare administrative automation, ai for medical practices, patient scheduling automation, healthcare revenue cycle automation',
   sections: [
     // ========== HERO ==========

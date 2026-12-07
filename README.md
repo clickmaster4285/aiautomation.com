@@ -34,3 +34,23 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Analytics (Google Tag Manager)
+
+GTM loads from `app/layout.tsx` after the page has loaded (`strategy="lazyOnload"`). GA4 and Microsoft Clarity are configured as tags inside the GTM container, not in code, so neither is loaded twice.
+
+- **Container:** set `NEXT_PUBLIC_GTM_ID` to use a different container. Without it, the site uses the existing container `GTM-5KDWQXP7` (`lib/analytics.ts`).
+- **Events:** the site pushes the events below to `window.dataLayer`. In GTM, create a Custom Event trigger for each event name and map it to a GA4 event tag.
+
+| Event | Sent when | Parameters |
+|---|---|---|
+| `generate_lead` | The contact, audit or product lead form is accepted by the CRM | `form_location` (`contact`, `audit`, `product`), `page_path` |
+| `click_to_call` | Any `tel:` link is clicked | `phone_number`, `page_path` |
+| `click_to_email` | Any `mailto:` link is clicked | `email_address`, `page_path` |
+| `whatsapp_click` | Any `wa.me` / `whatsapp.com` link is clicked | `link_url`, `page_path` |
+| `calendar_booking` | Any Calendly, Cal.com, Google Calendar, Microsoft Bookings, zcal or TidyCal link is clicked | `link_url`, `page_path` |
+| `chat_start` | A link or button with `data-analytics-event="chat_start"` is clicked. No chat widget exists yet, so add this attribute to its launcher when one is added. | `link_text`, `page_path` |
+
+Click events come from one listener (`components/analytics/AnalyticsEvents.tsx`), so links in CMS and ERP-edited content are covered too. Any link can send another event by naming it in `data-analytics-event`. Never put what a visitor typed (name, email, phone, message) in an event.
+
+Calls to action also carry `data-cta-position` (`hero`, `header`, `nav-menu`, `faq`, `mid-page`, ...). GTM click triggers can read it as the button's position.

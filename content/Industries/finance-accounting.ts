@@ -2,7 +2,7 @@ import { ServiceContent } from '../type';
 
 export const financeAccounting: ServiceContent = {
   slug: 'finance-accounting',
-  title: 'AI Automation in Accounting, Finance and Auditing | Clickmasters',
+  title: 'AI Automation in Accounting, Finance & Audit | Clickmasters',
   metaDescription: 'Automation in finance and accounting from a finance automation company: AI automation for accountants, invoices, reconciliations and audit-ready records.',
   keywords: 'automation in accounting finance and auditing, automation in finance and accounting, ai automation for accountants, finance automation company, finance automation, invoice automation, accounting automation, audit automation, AP AR automation',
   sections: [

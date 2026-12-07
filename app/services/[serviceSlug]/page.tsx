@@ -1,7 +1,8 @@
 // app/services/[serviceSlug]/page.tsx
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { allServices, getServiceBySlug, getTemplate } from '@/content/services/index';
+import { allServices, getServiceBySlug } from '@/content/services/index';
+import ServiceTemplate from '@/components/templates/ServiceTemplate';
 import CmsRoute, { cmsRouteMetadata } from '@/components/cms/CmsRoute';
 import { canonicalUrl } from '@/lib/canonical';
 import { withEditedPageSeo } from '@/lib/erp-edits';
@@ -74,7 +75,6 @@ export default async function ServicePage({
     notFound();
   }
 
-  const Template = getTemplate(serviceSlug);
   const related = SERVICE_SOLUTION_LINKS[serviceSlug] || [];
   const path = `/services/${serviceSlug}`;
   const name = allServices.find((s) => s.slug === serviceSlug)?.title ?? service.title;
@@ -111,7 +111,7 @@ export default async function ServicePage({
           ]}
         />
       ) : (
-        <Template data={service} />
+        <ServiceTemplate data={service} />
       )}
       <RelatedLinks title="Related solutions" links={related} />
       <RelatedCards
