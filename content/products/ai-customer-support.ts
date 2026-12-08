@@ -145,7 +145,7 @@ export const aiCustomerSupport: ProductPageContent = {
     eyebrow: 'How It Works',
     heading: 'How AI Customer Support Works, From First Message to Resolved Ticket',
     intro:
-      'Each step is a workflow connected to your help desk. Fixed rules decide what the AI may resolve alone and what always goes to a person; the routing, status and follow-up steps are the same ones described on the [AI customer service automation](/products/ai-customer-support/ai-customer-service-automation) page.',
+      'Each step is a workflow connected to your help desk. Fixed rules decide what the AI may resolve alone and what always goes to a person; the routing, status and follow-up steps are the same ones described on the AI customer service automation page.',
     steps: [
       { title: 'Receive', description: 'A customer writes by chat, email, WhatsApp or Messenger, or calls a voice-enabled line. The help desk records it as a conversation or ticket against the customer.' },
       { title: 'Classify', description: 'The AI identifies the topic and urgency and checks the message against your hand-off rules, such as complaints, cancellations, vulnerable customers or legal threats.' },
