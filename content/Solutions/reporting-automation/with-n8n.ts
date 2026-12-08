@@ -23,7 +23,7 @@ export const reportingAutomationWithN8n: SolutionData = {
   description: 'Clickmasters builds reporting automation on n8n. n8n is an open-source, self-hostable automation platform with no per-task fees and the deepest AI/LLM support of the mainstream tools, and it\'s an excellent fit for high-volume, data-sensitive, or AI-heavy production workflows. Combined with reporting automation, which assembles your recurring reports and dashboards from live data automatically. The Monday pipeline report, the monthly close pack, the operations dashboard, built and delivered on schedule without anyone exporting, copying, or formatting. Decisions get made on current numbers instead of last week\'s, and the hours spent rebuilding the same report disappear, the result is automation that runs on a platform matched to the job.',
   sections: {
     'Why n8n for Reporting Automation': 'n8n is an open-source, self-hostable automation platform with no per-task fees and the deepest AI/LLM support of the mainstream tools. Self-hosting gives full data control — your information never leaves your environment. For reporting automation specifically, that means your automation gets the platform strengths, while we handle the design, build, and reliability engineering that separates a production system from a fragile prototype.\n\nWe\'re platform-honest: if your volume, data requirements, or complexity actually point to a different platform, we\'ll say so. n8n is the right home for this work when it matches high-volume, data-sensitive, or AI-heavy production workflows, and when it does, this combination is hard to beat.\n\nBecause n8n connects to almost any API, the same instance that builds your reports can run neighboring workflows too. We often extend a reporting build to handle data entry between systems and broader workflow automation, so every report draws from sources that stay in sync.',
-    'What a Production Build Includes': 'The gap between a prototype and a system you can rely on is everything that happens when things go wrong. Every reporting automation build we ship on n8n includes error handling on every step (failures caught and retried or escalated, never silent), monitoring and alerting (you know the system is running without checking), documentation (your team can understand and modify the build), and staged rollout (the automation proves itself on real cases with human oversight before it runs unattended).\n\nThis is the difference between automation that saves hours and automation that quietly breaks and costs trust. Most of the rescue projects we take on are builds that skipped these steps.',
+    'What a Production Build Includes': 'The gap between a prototype and a system you can rely on is everything that happens when things go wrong. Every reporting automation build we ship on n8n includes error handling on every step (failures caught and retried or escalated, never silent), monitoring and alerting (you know the system is running without checking), documentation (your team can understand and modify the build), and staged rollout (the automation proves itself on real cases with human oversight before it runs unattended).\n\nThis is the difference between automation that saves hours and automation that quietly breaks and costs trust.',
     'Typical Workflows on n8n': 'The reporting automation workflows we most often build on n8n follow a consistent pattern: an event triggers (a form fill, an inbound message, a record change, a schedule), the workflow gathers context from your systems, AI handles the judgment step where one is needed — classification, extraction, drafting, and the result is executed and logged. n8n\'s strengths make it particularly suited to high-volume, data-sensitive, or AI-heavy production workflows, and the platform\'s ecosystem means your existing tools almost certainly connect without custom code.',
   },
   features: [
@@ -82,9 +82,9 @@ export const reportingAutomationWithN8n: SolutionData = {
   ],
   stats: [
     { value: 'Free', label: 'Automation Audit' },
-    { value: '30 min', label: 'Audit Call, No Obligation' },
-    { value: '1st', label: 'Highest-Return Workflow First' },
-    { value: '100%', label: 'Ownership Guaranteed' },
+    { value: 'Staged', label: 'Rollout With Human Review' },
+    { value: 'One', label: 'Workflow First, Then the Next' },
+    { value: 'Yours', label: 'Built in Your Accounts' },
   ],
   bestFor: [
     'High-volume reporting workflows',
@@ -166,9 +166,9 @@ export const reportingAutomationWithN8n: SolutionData = {
           title: 'Why n8n for Reporting Automation',
           stats: [
             { value: 'Free', label: 'Automation Audit' },
-            { value: '30 min', label: 'Audit Call, No Obligation' },
-            { value: '1st', label: 'Highest-Return Workflow First' },
-            { value: '100%', label: 'Ownership Guaranteed' },
+            { value: 'Staged', label: 'Rollout With Human Review' },
+            { value: 'One', label: 'Workflow First, Then the Next' },
+            { value: 'Yours', label: 'Built in Your Accounts' },
           ],
           cta: { text: 'See Our Process', href: '#how-we-work' },
           background: 'muted',

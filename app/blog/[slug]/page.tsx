@@ -150,6 +150,23 @@ export default async function Page({ params }: Props) {
           { '@type': 'ListItem', position: 3, name: article.h1, item: url },
         ],
       },
+      // The FAQs are visible on the page, so they are marked up the same way as on the other pillar pages.
+      // Answers are rendered with RichText, so markdown links are reduced to their text here.
+      ...(article.faqs && article.faqs.length > 0
+        ? [
+            {
+              '@type': 'FAQPage',
+              mainEntity: article.faqs.map((f) => ({
+                '@type': 'Question',
+                name: f.question,
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: f.answer.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*/g, ''),
+                },
+              })),
+            },
+          ]
+        : []),
     ],
   };
 

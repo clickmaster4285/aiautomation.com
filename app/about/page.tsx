@@ -5,7 +5,7 @@ import { withSocialDefaults } from '@/lib/seo';
 import { PageJsonLd } from '@/components/seo/PageJsonLd';
 
 export const metadata: Metadata = withSocialDefaults({
-  title: 'About Clickmasters AI Automation Agency | Clickmasters AI',
+  title: 'About Our AI Automation Agency | Clickmasters',
   description: 'Clickmasters (Click Masters) builds production AI agents and workflow automation your business owns. Meet founder Amjad Khan and see how we work.',
   alternates: {
     canonical: canonicalUrl('/about'),

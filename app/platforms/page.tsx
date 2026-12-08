@@ -19,7 +19,7 @@ const platforms = [
     slug: 'zapier',
     description:
       'Connect your apps and automate workflows with Zapier\'s no-code platform. We build complex automations that sync data across your entire stack.',
-    capabilities: ['No-code automation', '5000+ app integrations', 'Multi-step workflows'],
+    capabilities: ['No-code automation', 'Thousands of app connectors', 'Multi-step workflows'],
     color: 'from-blue-50 to-transparent',
     badge: 'Most Popular',
   },
@@ -69,7 +69,7 @@ const platforms = [
     slug: 'airtable',
     description:
       'Custom operational systems with AI connections. Build powerful databases that connect to your automation workflows.',
-    capabilities: ['Custom databases', 'AI connections', 'Real-time sync'],
+    capabilities: ['Custom databases', 'AI fields', 'API and sync connections'],
     color: 'from-teal-50 to-transparent',
     badge: 'Flexible',
   },
@@ -99,40 +99,23 @@ const platforms = [
 const features = [
   {
     icon: Shield,
-    title: 'Enterprise Security',
-    desc: 'All automations built with enterprise-grade security, encryption, and compliance standards.',
+    title: 'Built in your accounts',
+    desc: 'Automations run in your own platform accounts, with access limited to what each step needs, so you keep control of the work and the data.',
   },
   {
     icon: Server,
-    title: 'Monitored uptime',
-    desc: 'Reliable automation infrastructure with monitoring, error handling, and automatic retries.',
+    title: 'Alerts on failure',
+    desc: 'Error handling on every step, retries where the platform supports them, and alerts to a named owner when something stops.',
   },
   {
     icon: Users,
-    title: 'Team Collaboration',
-    desc: 'Automation workflows designed for team collaboration with version control and approval flows.',
+    title: 'People approve what matters',
+    desc: 'Anything that commits money or speaks for your business goes to a person for approval before it runs.',
   },
   {
     icon: Settings,
-    title: 'Easy Maintenance',
-    desc: 'Well-documented automations with monitoring dashboards and easy maintenance processes.',
-  },
-];
-
-const testimonials = [
-  {
-    quote: "The automation built on Make has saved our team 20+ hours per week. The visual workflow builder made it easy to understand and maintain.",
-    author: "Sarah Johnson",
-    role: "Operations Director",
-    company: "TechFlow Solutions",
-    platform: "Make",
-  },
-  {
-    quote: "Zapier automations have transformed how we handle customer data. Our sales team now spends 40% less time on data entry.",
-    author: "Michael Chen",
-    role: "VP of Sales",
-    company: "GrowthStack Inc.",
-    platform: "Zapier",
+    title: 'Documented handover',
+    desc: 'Each automation is documented and handed over, so your team can understand it and make small changes.',
   },
 ];
 
@@ -293,32 +276,6 @@ export default function PlatformsClient() {
                 </div>
               );
             })}
-          </div>
-        </div>
-      </section>
-
-      {/* ── 03 TESTIMONIALS ── */}
-      <section className="bg-paper py-16 md:py-24">
-        <div className="mx-auto max-w-[84vw] px-6">
-          <SectionLabel label="Testimonials" marker="03" />
-          <h2 className="display mb-8 text-4xl sm:text-5xl md:mb-10 md:text-6xl">
-            Trusted by teams <span className="display-italic text-brand">like yours</span>
-          </h2>
-          <div className="grid grid-cols-1 gap-px border border-border bg-border md:grid-cols-2">
-            {testimonials.map((t) => (
-              <figure key={t.author} className="flex h-full flex-col bg-paper p-6 md:p-10">
-                <span className="eyebrow mb-6 text-xs text-brand">{t.platform}</span>
-                <blockquote className="display-italic mb-8 text-2xl leading-snug md:text-3xl">
-                  &ldquo;{t.quote}&rdquo;
-                </blockquote>
-                <figcaption className="mt-auto border-t border-border pt-5">
-                  <p className="font-medium text-ink">{t.author}</p>
-                  <p className="text-sm text-muted-foreground">
-                    {t.role}, {t.company}
-                  </p>
-                </figcaption>
-              </figure>
-            ))}
           </div>
         </div>
       </section>

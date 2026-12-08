@@ -23,7 +23,7 @@ export const crmAutomationWithAirtable: SolutionData = {
   description: 'Clickmasters builds CRM automation on Airtable. Airtable is the flexible database-meets-spreadsheet platform that many operations teams quietly run their business onand it\'s an excellent fit for custom operational tools and data workflows without full custom development. Combined with CRM automation, which makes your CRM maintain itself and work for you. Records enriched and updated automatically, activity logged without reps typing, leads routed and sequenced by rules and AI judgment, data kept clean so your pipeline reflects reality, and your CRM connected to the rest of your stack so information flows instead of being re-entered, the result is automation that runs on a platform matched to the job.',
   sections: {
     'Why Airtable for CRM Automation': 'Airtable is the flexible database-meets-spreadsheet platform that many operations teams quietly run their business on. Automation turns airtable bases from records into running systems. For CRM automation specifically, that means your automation gets the platform strengths, while we handle the design, build, and reliability engineering that separates a production system from a fragile prototype.\n\nWe\'re platform-honest: if your volume, data requirements, or complexity actually point to a different platform, we\'ll say so. Airtable is the right home for this work when it matches custom operational tools and data workflows without full custom development, and when it does, this combination is hard to beat.\n\nBecause Airtable often doubles as an operations hub, we connect the build to the workflows around it. New leads can pick up lead scoring before they reach a rep, closed deals can trigger invoices in your billing tool, and status changes can feed the views your team uses for reporting.',
-    'What a Production Build Includes': 'The gap between a prototype and a system you can rely on is everything that happens when things go wrong. Every CRM automation build we ship on Airtable includes error handling on every step (failures caught and retried or escalated, never silent), monitoring and alerting (you know the system is running without checking), documentation (your team can understand and modify the build), and staged rollout (the automation proves itself on real cases with human oversight before it runs unattended).\n\nThis is the difference between automation that saves hours and automation that quietly breaks and costs trust. Most of the rescue projects we take on are builds that skipped these steps.',
+    'What a Production Build Includes': 'The gap between a prototype and a system you can rely on is everything that happens when things go wrong. Every CRM automation build we ship on Airtable includes error handling on every step (failures caught and retried or escalated, never silent), monitoring and alerting (you know the system is running without checking), documentation (your team can understand and modify the build), and staged rollout (the automation proves itself on real cases with human oversight before it runs unattended).\n\nThis is the difference between automation that saves hours and automation that quietly breaks and costs trust.',
     'Typical Workflows on Airtable': 'The CRM automation workflows we most often build on Airtable follow a consistent pattern: an event triggers (a form fill, an inbound message, a record change, a schedule), the workflow gathers context from your systems, AI handles the judgment step where one is needed — classification, extraction, drafting, and the result is executed and logged. Airtable\'s strengths make it particularly suited to custom operational tools and data workflows without full custom development, and the platform\'s ecosystem means your existing tools almost certainly connect without custom code.',
   },
   features: [
@@ -82,9 +82,9 @@ export const crmAutomationWithAirtable: SolutionData = {
   ],
   stats: [
     { value: 'Free', label: 'Automation Audit' },
-    { value: '30 min', label: 'Audit Call, No Obligation' },
-    { value: '1st', label: 'Highest-Return Workflow First' },
-    { value: '100%', label: 'Ownership Guaranteed' },
+    { value: 'Staged', label: 'Rollout With Human Review' },
+    { value: 'One', label: 'Workflow First, Then the Next' },
+    { value: 'Yours', label: 'Built in Your Accounts' },
   ],
   bestFor: [
     'Custom operational tools and data workflows',
@@ -166,9 +166,9 @@ export const crmAutomationWithAirtable: SolutionData = {
           title: 'Why Airtable for CRM Automation',
           stats: [
             { value: 'Free', label: 'Automation Audit' },
-            { value: '30 min', label: 'Audit Call, No Obligation' },
-            { value: '1st', label: 'Highest-Return Workflow First' },
-            { value: '100%', label: 'Ownership Guaranteed' },
+            { value: 'Staged', label: 'Rollout With Human Review' },
+            { value: 'One', label: 'Workflow First, Then the Next' },
+            { value: 'Yours', label: 'Built in Your Accounts' },
           ],
           cta: { text: 'See Our Process', href: '#how-we-work' },
           background: 'muted',

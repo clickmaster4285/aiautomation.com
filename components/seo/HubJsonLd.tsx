@@ -9,9 +9,12 @@ type Faq = { question: string; answer: string };
 export function HubJsonLd({
   hub,
   faqs,
+  breadcrumbs = true,
 }: {
   hub: HubSeo;
   faqs?: Faq[];
+  /** False where a layout already emits the BreadcrumbList (app/solutions/layout.tsx). */
+  breadcrumbs?: boolean;
 }) {
   const graph: Record<string, unknown>[] = [
     {
@@ -31,6 +34,8 @@ export function HubJsonLd({
       provider: { "@id": ORGANIZATION_ID },
     },
   ];
+
+  if (!breadcrumbs) graph.shift();
 
   if (faqs && faqs.length > 0) {
     graph.push({

@@ -23,7 +23,7 @@ export const marketingAutomationWithSalesforce: SolutionData = {
   description: 'Clickmasters builds marketing automation on Salesforce. Salesforce is the enterprise CRM standard, with enormous capability that most orgs use a fraction of, and it\'s an excellent fit for organizations with Salesforce at the core of revenue operations. Combined with marketing automation, which runs the production and follow-through that consumes marketing teams — content drafted at scale with human review, nurture sequences that adapt to behavior, campaigns that trigger and segment themselves, and reporting that assembles automatically. The strategy stays human; the relentless execution becomes automatic, the result is automation that runs on a platform matched to the job.',
   sections: {
     'Why Salesforce for AI Marketing Automation': 'Salesforce is the enterprise CRM standard, with enormous capability that most orgs use a fraction of. Automation and ai extend what admins can build natively. For marketing automation specifically, that means your automation gets the platform strengths, while we handle the design, build, and reliability engineering that separates a production system from a fragile prototype.\n\nWe\'re platform-honest: if your volume, data requirements, or complexity actually point to a different platform, we\'ll say so. Salesforce is the right home for this work when it matches organizations with Salesforce at the core of revenue operations, and when it does, this combination is hard to beat.\n\nMarketing on Salesforce works best when it shares data with the rest of revenue operations. We connect campaigns to lead scoring and CRM automation, so handoffs to sales happen on real buying signals, and email sequences pause on their own when an opportunity opens.',
-    'What a Production Build Includes': 'The gap between a prototype and a system you can rely on is everything that happens when things go wrong. Every marketing automation build we ship on Salesforce includes error handling on every step (failures caught and retried or escalated, never silent), monitoring and alerting (you know the system is running without checking), documentation (your team can understand and modify the build), and staged rollout (the automation proves itself on real cases with human oversight before it runs unattended).\n\nThis is the difference between automation that saves hours and automation that quietly breaks and costs trust. Most of the rescue projects we take on are builds that skipped these steps.',
+    'What a Production Build Includes': 'The gap between a prototype and a system you can rely on is everything that happens when things go wrong. Every marketing automation build we ship on Salesforce includes error handling on every step (failures caught and retried or escalated, never silent), monitoring and alerting (you know the system is running without checking), documentation (your team can understand and modify the build), and staged rollout (the automation proves itself on real cases with human oversight before it runs unattended).\n\nThis is the difference between automation that saves hours and automation that quietly breaks and costs trust.',
     'Typical Workflows on Salesforce': 'The marketing automation workflows we most often build on Salesforce follow a consistent pattern: an event triggers (a form fill, an inbound message, a record change, a schedule), the workflow gathers context from your systems, AI handles the judgment step where one is needed — classification, extraction, drafting, and the result is executed and logged. Salesforce\'s strengths make it particularly suited to organizations with Salesforce at the core of revenue operations, and the platform\'s ecosystem means your existing tools almost certainly connect without custom code.',
   },
   features: [
@@ -82,9 +82,9 @@ export const marketingAutomationWithSalesforce: SolutionData = {
   ],
   stats: [
     { value: 'Free', label: 'Automation Audit' },
-    { value: '30 min', label: 'Audit Call, No Obligation' },
-    { value: '1st', label: 'Highest-Return Workflow First' },
-    { value: '100%', label: 'Ownership Guaranteed' },
+    { value: 'Staged', label: 'Rollout With Human Review' },
+    { value: 'One', label: 'Workflow First, Then the Next' },
+    { value: 'Yours', label: 'Built in Your Accounts' },
   ],
   bestFor: [
     'Organizations with Salesforce at the core of revenue operations',
@@ -166,9 +166,9 @@ export const marketingAutomationWithSalesforce: SolutionData = {
           title: 'Why Salesforce for AI Marketing Automation',
           stats: [
             { value: 'Free', label: 'Automation Audit' },
-            { value: '30 min', label: 'Audit Call, No Obligation' },
-            { value: '1st', label: 'Highest-Return Workflow First' },
-            { value: '100%', label: 'Ownership Guaranteed' },
+            { value: 'Staged', label: 'Rollout With Human Review' },
+            { value: 'One', label: 'Workflow First, Then the Next' },
+            { value: 'Yours', label: 'Built in Your Accounts' },
           ],
           cta: { text: 'See Our Process', href: '#how-we-work' },
           background: 'muted',

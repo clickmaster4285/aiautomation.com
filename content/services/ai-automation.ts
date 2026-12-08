@@ -22,7 +22,7 @@ export const aiAutomation: ServiceContent = {
   template: 'pillar',
   faqSchema: true,
   ogImage: `${IMG}/og.webp`,
-  title: 'AI Process Automation Services | Clickmasters AI',
+  title: 'AI Process Automation Services | Clickmasters',
   metaDescription:
     'AI process automation: workflows, RPA bots, reporting, custom AI and strategy, built in your own tools, with a person approving judgment calls.',
   keywords:
