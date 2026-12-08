@@ -134,9 +134,9 @@ We start with a free audit that identifies your highest-return workflow, automat
   ],
   stats: [
     { value: 'Free', label: 'Automation Audit' },
-    { value: '30 min', label: 'Audit Call, No Obligation' },
-    { value: '1st', label: 'Highest-Return Workflow First' },
-    { value: '100%', label: 'Ownership Guaranteed' },
+    { value: 'Staged', label: 'Rollout With Human Review' },
+    { value: 'One', label: 'Workflow First, Then the Next' },
+    { value: 'Yours', label: 'Built in Your Accounts' },
   ],
   bestFor: [
     'Retail businesses with high sales volume',
@@ -275,7 +275,7 @@ We start with a free audit that identifies your highest-return workflow, automat
       {
         type: 'CTASection',
         props: {
-          subtitle: 'Book a free automation audit. 30 minutes, no obligation, and an honest read on where sales automation pays off for retail.',
+          subtitle: 'Book a free automation audit: no obligation, and an honest read on where sales automation pays off for retail.',
           primaryCta: { text: 'Book a Free Automation Audit', href: { $ref: 'bookingLink' } },
           secondaryCta: { text: 'View All Solutions', href: '/solutions' },
           background: 'light',

@@ -23,7 +23,7 @@ export const marketingAutomationWithHubspot: SolutionData = {
   description: 'Clickmasters builds marketing automation on HubSpot. HubSpot is a leading CRM and marketing platform whose real power emerges when its workflows are extended with AI and connected to your wider stack, and it\'s an excellent fit for teams already running sales and marketing on HubSpot. Combined with marketing automation, which runs the production and follow-through that consumes marketing teams — content drafted at scale with human review, nurture sequences that adapt to behavior, campaigns that trigger and segment themselves, and reporting that assembles automatically. The strategy stays human; the relentless execution becomes automatic, the result is automation that runs on a platform matched to the job.',
   sections: {
     'Why HubSpot for AI Marketing Automation': 'HubSpot is a leading CRM and marketing platform whose real power emerges when its workflows are extended with AI and connected to your wider stack. We build inside your existing instance, transparent, documented, yours. For marketing automation specifically, that means your automation gets the platform strengths, while we handle the design, build, and reliability engineering that separates a production system from a fragile prototype.\n\nWe\'re platform-honest: if your volume, data requirements, or complexity actually point to a different platform, we\'ll say so. HubSpot is the right home for this work when it matches teams already running sales and marketing on HubSpot, and when it does, this combination is hard to beat.\n\nThis build rarely stands alone. Nurture activity feeds lead scoring so sales knows who is ready to talk, CRM automation keeps contact records and lifecycle stages accurate, and campaign reporting draws on the same HubSpot data your sales team already trusts.',
-    'What a Production Build Includes': 'The gap between a prototype and a system you can rely on is everything that happens when things go wrong. Every marketing automation build we ship on HubSpot includes error handling on every step (failures caught and retried or escalated, never silent), monitoring and alerting (you know the system is running without checking), documentation (your team can understand and modify the build), and staged rollout (the automation proves itself on real cases with human oversight before it runs unattended).\n\nThis is the difference between automation that saves hours and automation that quietly breaks and costs trust. Most of the rescue projects we take on are builds that skipped these steps.',
+    'What a Production Build Includes': 'The gap between a prototype and a system you can rely on is everything that happens when things go wrong. Every marketing automation build we ship on HubSpot includes error handling on every step (failures caught and retried or escalated, never silent), monitoring and alerting (you know the system is running without checking), documentation (your team can understand and modify the build), and staged rollout (the automation proves itself on real cases with human oversight before it runs unattended).\n\nThis is the difference between automation that saves hours and automation that quietly breaks and costs trust.',
     'Typical Workflows on HubSpot': 'The marketing automation workflows we most often build on HubSpot follow a consistent pattern: an event triggers (a form fill, an inbound message, a record change, a schedule), the workflow gathers context from your systems, AI handles the judgment step where one is needed — classification, extraction, drafting, and the result is executed and logged. HubSpot\'s strengths make it particularly suited to teams already running sales and marketing on HubSpot, and the platform\'s ecosystem means your existing tools almost certainly connect without custom code.',
   },
   features: [
@@ -82,9 +82,9 @@ export const marketingAutomationWithHubspot: SolutionData = {
   ],
   stats: [
     { value: 'Free', label: 'Automation Audit' },
-    { value: '30 min', label: 'Audit Call, No Obligation' },
-    { value: '1st', label: 'Highest-Return Workflow First' },
-    { value: '100%', label: 'Ownership Guaranteed' },
+    { value: 'Staged', label: 'Rollout With Human Review' },
+    { value: 'One', label: 'Workflow First, Then the Next' },
+    { value: 'Yours', label: 'Built in Your Accounts' },
   ],
   bestFor: [
     'Teams already running sales and marketing on HubSpot',
@@ -166,9 +166,9 @@ export const marketingAutomationWithHubspot: SolutionData = {
           title: 'Why HubSpot for AI Marketing Automation',
           stats: [
             { value: 'Free', label: 'Automation Audit' },
-            { value: '30 min', label: 'Audit Call, No Obligation' },
-            { value: '1st', label: 'Highest-Return Workflow First' },
-            { value: '100%', label: 'Ownership Guaranteed' },
+            { value: 'Staged', label: 'Rollout With Human Review' },
+            { value: 'One', label: 'Workflow First, Then the Next' },
+            { value: 'Yours', label: 'Built in Your Accounts' },
           ],
           cta: { text: 'See Our Process', href: '#how-we-work' },
           background: 'muted',
