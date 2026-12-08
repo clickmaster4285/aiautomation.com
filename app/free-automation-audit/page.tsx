@@ -5,7 +5,7 @@ import { withSocialDefaults } from '@/lib/seo';
 import { PageJsonLd } from '@/components/seo/PageJsonLd';
 
 export const metadata: Metadata = withSocialDefaults({
-  title: 'Schedule Your Free Automation Audit | Clickmasters AI',
+  title: 'Schedule Your Free Automation Audit | Clickmasters',
   description: 'Book a free automation audit. We map one workflow, show where the hours go, and tell you honestly whether automation, and Clickmasters, is the right fit.',
   alternates: {
     canonical: canonicalUrl('/free-automation-audit'),
