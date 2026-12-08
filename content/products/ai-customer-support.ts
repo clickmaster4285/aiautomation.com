@@ -77,7 +77,7 @@ export const internalLinks = [
 export const aiCustomerSupport: ProductPageContent = {
   hero: {
     badge: 'AI Customer Support',
-    heading: 'AI Customer Support That Answers From Your Docs and Knows When to Hand Over',
+    heading: 'AI Customer Support That Knows When to Hand Over',
     accentWords: 4,
     subheading:
       'We add grounded answers, ticket triage, drafted replies and clean hand-offs to Zendesk, Intercom, Freshdesk, Gorgias or Help Scout. Customers get a fast first answer at any hour, and a person whenever the question needs one.',
