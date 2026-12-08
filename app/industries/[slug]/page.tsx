@@ -11,6 +11,8 @@ import { RelatedCards } from '@/components/seo/RelatedCards';
 import { productCards } from '@/lib/product-cards';
 import { HubJsonLd } from '@/components/seo/HubJsonLd';
 import type { Section } from '@/content/type';
+import PillarPage from '@/components/pillar/PillarPage';
+import { stripMarkup } from '@/components/solutions/sections/variants/RichText';
 
 const Hero = dynamic(() => import('@/components/industries/Hero').then((mod) => mod.default));
 const TextSec = dynamic(() => import('@/components/industries/TextSec').then((mod) => mod.default));
@@ -47,6 +49,17 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     alternates: {
       canonical: canonicalUrl(`/industries/${slug}`),
     },
+    // Rewritten (pillar) pages carry their own share image.
+    ...(content.ogImage
+      ? {
+          openGraph: {
+            title: content.title,
+            description: content.metaDescription,
+            type: 'website',
+            images: [{ url: content.ogImage, width: 1200, height: 630 }],
+          },
+        }
+      : {}),
   });
 }
 
@@ -71,6 +84,44 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const path = `/industries/${slug}`;
   const hero = content.sections.find((s) => s.type === 'hero') as { heading?: string } | undefined;
   const name = hero?.heading ?? content.title.split('|')[0].trim();
+  const relatedSolutions = (
+    <RelatedLinks title="Solutions for this industry" links={INDUSTRY_SOLUTION_LINKS[slug] || []} />
+  );
+  const relatedProducts = (
+    <RelatedCards
+      eyebrow="Products"
+      heading="AI Software for This Industry"
+      intro="Product pages for the software we most often build in this sector."
+      items={productCards(INDUSTRY_PRODUCT_LINKS[slug] ?? [])}
+      tone="secondary"
+    />
+  );
+
+  // Rewritten industry pages use the pillar template from /services. Their hero heading is a long H1, so the
+  // schema and breadcrumb name comes from the title tag instead. app/industries/layout.tsx emits no
+  // BreadcrumbList, so HubJsonLd does. FAQPage markup mirrors the visible FAQ only when the page opts in.
+  if (content.template === 'pillar') {
+    const pillarName = content.title.split('|')[0].trim();
+    const crumbs = [
+      { name: 'Home', path: '/' },
+      { name: 'Industries', path: '/industries' },
+      { name: pillarName, path },
+    ];
+    const faqs = content.faqSchema
+      ? (content.sections.find((s) => s.type === 'faq')?.items ?? []).map((i) => ({
+          question: i.title ?? '',
+          answer: stripMarkup(i.description ?? ''),
+        }))
+      : undefined;
+    return (
+      <>
+        <HubJsonLd faqs={faqs} hub={{ name: pillarName, title: content.title, description: content.metaDescription ?? '', path, crumbs }} />
+        <PillarPage data={content} badge="Industries" crumbs={crumbs.map((c) => ({ label: c.name, href: c.path }))} />
+        {relatedSolutions}
+        {relatedProducts}
+      </>
+    );
+  }
 
   return (
     <div className="bg-paper text-ink">
@@ -97,17 +148,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         const bg = bgColors[idx % bgColors.length];
         return <Component key={idx} section={section} bg={bg} />;
       })}
-      <RelatedLinks
-        title="Solutions for this industry"
-        links={INDUSTRY_SOLUTION_LINKS[slug] || []}
-      />
-      <RelatedCards
-        eyebrow="Products"
-        heading="AI Software for This Industry"
-        intro="Product pages for the software we most often build in this sector."
-        items={productCards(INDUSTRY_PRODUCT_LINKS[slug] ?? [])}
-        tone="secondary"
-      />
+      {relatedSolutions}
+      {relatedProducts}
     </div>
   );
 }
