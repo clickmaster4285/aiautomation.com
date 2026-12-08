@@ -181,7 +181,7 @@ function anchorId(title: string): string {
  * On a hub (/solutions/<topic>): cards for every live /solutions/<topic>/for-* and with-* page,
  * generated from the route registry so new detail pages are linked from their hub automatically.
  */
-function ChildPages({ url }: { url: string }) {
+export function ChildPages({ url }: { url: string }) {
   const [, , topic, child] = url.split('/');
   if (!topic || child) return null;
   // Cards show just the industry / platform name: the section heading already says "<Topic> for Your Industry",
@@ -212,7 +212,7 @@ function ChildPages({ url }: { url: string }) {
  * /solutions/<topic>/for-<segment> page the segment's own product page (e.g. AI Healthcare Automation)
  * comes first. Hubs list every related product; detail pages the three most relevant.
  */
-function RelatedProducts({ url }: { url: string }) {
+export function RelatedProducts({ url }: { url: string }) {
   const [, , topic, child = ''] = url.split('/');
   const segment = child.startsWith('for-') ? SEGMENTS[child.slice(4)] : undefined;
   const segmentProducts = (segment?.products ?? []).filter((p) => p.split('/').length === 4);
@@ -239,8 +239,9 @@ export function solutionMetadata(content: SolutionPageContent): Metadata {
       description: content.metaDescription,
       url: canonicalUrl(content.url),
       type: 'website',
+      ...(content.pillar?.ogImage ? { images: [{ url: content.pillar.ogImage, width: 1200, height: 630 }] } : {}),
     },
-    keywords: content.primaryKeyword,
+    keywords: content.pillar?.keywords ?? content.primaryKeyword,
     // Template-generated for-<industry> pages stay out of the index (lib/solution-indexing.ts).
     ...(isIndexableSolutionPath(content.url) ? {} : { robots: { index: false, follow: true } }),
   });

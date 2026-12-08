@@ -176,4 +176,9 @@ export interface SolutionPageContent {
   sections: Record<string, string | string[]>;
   relatedSolutions?: RelatedSolution[];
   page: SolutionPageConfig;
+  /**
+   * Rewritten hubs: the page renders with the pillar template from this content instead of `page.blocks`
+   * (app/solutions/[service]). titleTag/metaDescription above stay the source for /solutions cards and metadata.
+   */
+  pillar?: ServiceContent;
 }
