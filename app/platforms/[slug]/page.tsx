@@ -10,6 +10,8 @@ import { withPlatformLinks, platformRelatedLinks } from '@/lib/inline-links';
 import { RelatedLinks } from '@/components/seo/RelatedLinks';
 import { PLATFORMS } from '@/lib/link-graph';
 import { HubJsonLd } from '@/components/seo/HubJsonLd';
+import PillarPage from '@/components/pillar/PillarPage';
+import { stripMarkup } from '@/components/solutions/sections/variants/RichText';
 
 const Hero = dynamic(() => import('@/components/platforms/Hero').then((mod) => mod.default));
 const TextSec = dynamic(() => import('@/components/platforms/TextSec').then((mod) => mod.default));
@@ -61,6 +63,17 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     alternates: {
       canonical: canonicalUrl(`/platforms/${slug}`),
     },
+    // Rewritten (pillar) pages carry their own share image.
+    ...(content.ogImage
+      ? {
+          openGraph: {
+            title: content.title,
+            description: content.metaDescription,
+            type: 'website',
+            images: [{ url: content.ogImage, width: 1200, height: 630 }],
+          },
+        }
+      : {}),
   });
 }
 
@@ -73,32 +86,47 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const path = `/platforms/${slug}`;
   const platform = Object.values(PLATFORMS).find((p) => p.page === slug);
   const name = platform ? `${platform.name} Automation Services` : content.title.split('|')[0].trim();
+  const crumbs = [
+    { name: 'Home', path: '/' },
+    { name: 'Platforms', path: '/platforms' },
+    { name, path },
+  ];
+  // FAQPage markup mirrors the visible FAQ, only on pages that opt in (rewritten pillar pages).
+  const faqs = content.faqSchema
+    ? (content.sections.find((s) => s.type === 'faq')?.items ?? []).map((i) => ({
+        question: i.title ?? '',
+        answer: stripMarkup(i.description ?? ''),
+      }))
+    : undefined;
+  const related = (
+    <RelatedLinks
+      title={platform ? `What we build on ${platform.name}` : 'Related automation solutions'}
+      eyebrow="Solutions"
+      links={platformRelatedLinks(slug)}
+    />
+  );
+
+  // Rewritten platform pages use the pillar template from /services; their copy carries its own links,
+  // so the automatic inline linker is skipped. app/platforms/layout.tsx emits no BreadcrumbList, so HubJsonLd does.
+  if (content.template === 'pillar') {
+    return (
+      <>
+        <HubJsonLd faqs={faqs} hub={{ name, title: content.title, description: content.metaDescription ?? '', path, crumbs }} />
+        <PillarPage data={content} badge="Platforms" crumbs={crumbs.map((c) => ({ label: c.name, href: c.path }))} />
+        {related}
+      </>
+    );
+  }
 
   return (
     <div className="bg-paper text-ink">
-      <HubJsonLd
-        hub={{
-          name,
-          title: content.title,
-          description: content.metaDescription ?? "",
-          path,
-          crumbs: [
-            { name: 'Home', path: '/' },
-            { name: 'Platforms', path: '/platforms' },
-            { name, path },
-          ],
-        }}
-      />
+      <HubJsonLd hub={{ name, title: content.title, description: content.metaDescription ?? '', path, crumbs }} />
       {withPlatformLinks(slug, content.sections).map((section, idx) => {
         const Component = sectionMap[section.type];
         if (!Component) return null;
         return <Component key={idx} section={section} bg={BG_RHYTHM[idx % BG_RHYTHM.length]} />;
       })}
-      <RelatedLinks
-        title={platform ? `What we build on ${platform.name}` : 'Related automation solutions'}
-        eyebrow="Solutions"
-        links={platformRelatedLinks(slug)}
-      />
+      {related}
     </div>
   );
 }
