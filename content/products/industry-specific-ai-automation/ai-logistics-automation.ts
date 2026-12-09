@@ -1,23 +1,42 @@
 // content/products/industry-specific-ai-automation/ai-logistics-automation.ts
 // Copy + SEO for /products/industry-specific-ai-automation/ai-logistics-automation.
+// Rewritten 9 December 2026. Package: seo-content/products-ai-logistics-automation-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
-// - Primary keyword is "AI logistics automation". Do NOT target "industry-specific AI solutions" (the parent owns
-//   it) or "AI data extraction software" (owned by the AI Document & Data Intelligence child).
-// - Administrative and operational workflows only: documents, emails, calls, data entry, billing, reporting and
-//   follow-up. Clickmasters does NOT build route optimization engines, fleet telematics, load-planning algorithms
-//   or warehouse robotics; an automation can only exchange data with such systems where they offer an API.
-// - TMS, WMS, carrier portals and accounting systems connect only "where the system offers an API or integration,
-//   confirmed during discovery". Say plainly when a connection is not practical. No named TMS is promised.
-// - Extraction accuracy depends on source document quality; extracted data is checked against records and unclear
-//   documents go to a person. Rates, claims, rebooking, customs questions and invoices are approved by people.
-// - Use cases are examples "scoped per project", not packaged products.
-// - No statistics, percentages, time saved, cash-flow figures, prices, testimonials, case results, customer names,
-//   "leading/best" claims, guarantees or ongoing-support promises. Monitoring and improvement after launch:
-//   "scope and terms are agreed per project". The client owns automations, accounts and documentation and pays
-//   platform and AI usage costs directly.
+// - Angle: the office side of freight for forwarders, brokers, 3PLs and carriers: the TMS as the record, the
+//   messages around it (email, EDI, portals, visibility platforms), and the connections we build between them,
+//   traced through one load from tender to paid invoice. There is no /industries logistics page, so this page
+//   carries the sector rules that change the build (fraud, broker records, claims, customs, dangerous goods).
+// - Administrative and operational workflows only. Clickmasters does NOT build route optimisation, fleet
+//   telematics, load planning, warehouse robotics or electronic bill of lading title registries. Automation does
+//   NOT set rates, accept or reject loads, choose or approve carriers, release loads, decide claims, file customs
+//   entries or ISF, sign dangerous goods declarations, or change or confirm bank details. People do.
+// - TMS, WMS, visibility platforms, carrier portals and accounting systems connect only "where the system offers
+//   an API or integration, confirmed during discovery". Vendors are named only with facts from their own pages;
+//   none is presented as a standard integration or a partner.
+// - Extraction accuracy depends on document quality; extracted data is checked against the load record and
+//   unclear documents go to a person.
+// - Vendor facts (Oracle OTM REST, McLeod Innovation Hub, Rose Rocket and its Zapier app, Alvys, Magaya Open API,
+//   Descartes Aljex, CargoWise eAdaptor listing, project44 and FourKites webhooks, X12 204/990/214/210, DCSA
+//   B/L 3.0 and Track & Trace 3.0.0, Azure Document Intelligence, Google Document AI, Power Automate JBHunt and
+//   Uber Freight connectors) and rules (UK Electronic Trade Documents Act 2023, eFTI, ICS2, 19 CFR 111.2 and
+//   149.2, 49 CFR 371.3, the 2024 broker transparency proposal, 49 U.S.C. 14706, 49 CFR 370.5 and 370.9,
+//   49 CFR 172.204, IATA Res. 809 handbook, FBI PSA of 30 Apr 2026, FMCSA Motus notice of 29 Apr 2026, IC3
+//   2025 report, EU AI Act Art. 4, 50 and 113) were opened on 9 December 2026 and are listed in the package's
+//   06 file and in content/products/sources.ts. CFR text is the govinfo 2024 annual edition (ecfr.gov could not
+//   be opened). Not used because the primary page could not be opened: FMCSA QCMobile/SAFER and FMCSA fraud
+//   pages, UNCITRAL MLETR, the eFTI Regulation text on EUR-Lex, Turvo, Revenova, MercuryGate, MacroPoint
+//   ownership. Re-check vendor rows and the broker transparency rule before 1 March 2027.
+// - No statistics, prices, testimonials, client names or guarantees about Clickmasters. The worked example is
+//   labelled as an illustration. Monitoring after launch: "scope and terms are agreed per project". The client
+//   owns automations, accounts and documentation and pays platform and AI usage costs directly.
 //
-// Inline links use [anchor text](/path). The contextual internal links are listed in `internalLinks` below.
+// Keyword ownership: this page owns "AI logistics automation" and the freight office terms in
+// `aiLogisticsAutomationKeywords`. "AI data extraction software" belongs to the document intelligence child.
+//
+// Inline links use [anchor text](/path) and only work in rich fields: paragraphs, features.intro and
+// gettingStarted.intro. howItWorks/benefits/whyUs intros and every point or item description are plain text.
+// Every link used is listed in `internalLinks`. No links to noindex /solutions/*/for-* pages.
 
 import type { HubSeo } from '@/lib/hub-seo';
 import type { ProductPageContent } from '@/content/products/types';
@@ -29,7 +48,7 @@ export const aiLogisticsAutomationSeo: HubSeo = {
   path: AI_LOGISTICS_AUTOMATION_PATH,
   title: 'AI Logistics Automation for Freight & 3PL | Clickmasters',
   description:
-    'AI logistics automation for freight forwarders, 3PLs and carriers: documents, status updates, carrier emails and billing, with staff approving each step.',
+    'AI logistics automation for freight forwarders, brokers and 3PLs: documents, status updates, carrier emails and invoicing, with your team approving.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'Industry-Specific AI Automation', path: '/products/industry-specific-ai-automation' },
@@ -39,189 +58,279 @@ export const aiLogisticsAutomationSeo: HubSeo = {
 
 export const aiLogisticsAutomationKeywords = [
   'AI logistics automation',
-  'logistics workflow automation',
-  'freight document automation',
-  'shipment status update automation',
-  'carrier communication automation',
-  '3PL automation',
-  'proof of delivery processing',
-  'bill of lading data extraction',
-  'logistics customer service automation',
-  'dispatch admin automation',
-  'TMS integration',
+  'freight forwarder automation',
+  'freight broker automation',
   'AI for freight forwarders',
-  'logistics invoice automation',
-  'how can AI help a freight forwarder',
+  'logistics document automation',
+  'bill of lading data extraction',
+  'proof of delivery automation',
+  'rate confirmation automation',
+  'shipment status update automation',
+  'where is my shipment emails',
+  'carrier email automation',
+  'freight invoicing automation',
+  'TMS integration',
+  'logistics exception alerts',
   'how to automate shipment status emails',
-  'can AI read bills of lading and PODs',
-  'what logistics processes can be automated',
-  'automate where is my shipment enquiries',
-  'POD to invoice automation',
-  'logistics back-office automation without replacing the TMS',
 ];
 
-// The contextual internal links used in the copy below.
+// Contextual internal links used in the copy below (all indexable; checked 9 Dec 2026).
 export const internalLinks = [
-  { anchor: 'sector-specific AI automation', href: '/products/industry-specific-ai-automation', section: 'What Is AI Logistics Automation?' },
+  { anchor: 'industry-specific automation', href: '/products/industry-specific-ai-automation', section: 'What Is AI Logistics Automation?' },
+  { anchor: 'AI workflow automation software', href: '/products/ai-workflow-business-process-automation/ai-workflow-automation-software', section: 'Three Layers of Freight Office Software' },
+  { anchor: 'Zapier', href: '/platforms/zapier-automation-services', section: 'Three Layers of Freight Office Software' },
+  { anchor: 'Make', href: '/platforms/make-automation-services', section: 'Three Layers of Freight Office Software' },
+  { anchor: 'n8n', href: '/platforms/n8n-automation-services', section: 'Three Layers of Freight Office Software' },
+  { anchor: 'how n8n, Zapier and Make compare', href: '/blog/n8n-vs-zapier-vs-make', section: 'Three Layers of Freight Office Software' },
+  { anchor: 'document automation', href: '/solutions/document-automation', section: 'What We Automate Around Each Load' },
+  { anchor: 'invoice automation', href: '/solutions/invoice-automation', section: 'What We Automate Around Each Load' },
+  { anchor: 'reporting automation', href: '/solutions/reporting-automation', section: 'What We Automate Around Each Load' },
   { anchor: 'AI data extraction software', href: '/products/ai-document-data-intelligence/ai-data-extraction-software', section: 'Where AI Reads and People Decide' },
-  { anchor: 'logistics workflow automation', href: '/solutions/ai-workflow-automation/for-logistics', section: 'Practical Use Cases (spotlight)' },
-  { anchor: 'document automation for logistics teams', href: '/solutions/document-automation/for-logistics', section: 'Practical Use Cases (spotlight)' },
-  { anchor: 'AI voice agent set up for logistics calls', href: '/solutions/ai-voice-agents/for-logistics', section: 'Practical Use Cases (spotlight)' },
-  { anchor: 'customer support automation for logistics', href: '/solutions/customer-support-automation/for-logistics', section: 'Practical Use Cases (spotlight)' },
-  { anchor: 'invoice automation for freight and logistics', href: '/solutions/invoice-automation/for-logistics', section: 'Practical Use Cases (spotlight)' },
-  { anchor: 'custom automation software for older systems and portals', href: '/products/general-ai-automation/custom-ai-automation-software', section: 'Technologies and Integrations' },
+  { anchor: 'intelligent document processing', href: '/products/ai-document-data-intelligence/intelligent-document-processing', section: 'Where AI Reads and People Decide' },
+  { anchor: 'data and integration', href: '/services/data-and-integration', section: 'TMS Integration: What Each System Opens Up' },
+  { anchor: 'AI integration services', href: '/products/general-ai-automation/ai-integration-services', section: 'TMS Integration: What Each System Opens Up' },
+  { anchor: 'custom AI automation software', href: '/products/general-ai-automation/custom-ai-automation-software', section: 'TMS Integration: What Each System Opens Up' },
+  { anchor: 'robotic process automation', href: '/services/robotic-process-automation', section: 'TMS Integration: What Each System Opens Up' },
+  { anchor: 'AI OCR software', href: '/products/ai-document-data-intelligence/ai-ocr-software', section: 'Freight Documents: Bills of Lading, PODs and Rate Confirmations' },
+  { anchor: 'customer support automation', href: '/solutions/customer-support-automation', section: 'Shipment Status Updates and “Where Is My Shipment” Emails' },
+  { anchor: 'AI voice agents', href: '/services/ai-voice-agents', section: 'Shipment Status Updates and “Where Is My Shipment” Emails' },
+  { anchor: 'AI customer support', href: '/products/ai-customer-support', section: 'Shipment Status Updates and “Where Is My Shipment” Emails' },
+  { anchor: 'AI invoice processing software', href: '/products/ai-finance-accounting/ai-invoice-processing-software', section: 'Freight Fraud: What Automation Never Does' },
+  { anchor: 'AI process optimization', href: '/products/general-ai-automation/ai-process-optimization', section: 'How a Logistics Automation Project Runs' },
+  { anchor: 'free automation audit', href: '/free-automation-audit', section: 'How a Logistics Automation Project Runs' },
 ] as const;
 
 export const aiLogisticsAutomation: ProductPageContent = {
-  layout: { introTone: 'paper', featuresColumns: 3 },
+  layout: { introTone: 'paper', featuresColumns: 4 },
 
   hero: {
     badge: 'AI Logistics Automation',
-    heading: 'AI Logistics Automation for Freight Forwarders, 3PLs and Carriers',
-    accentWords: 4,
+    heading: 'AI Logistics Automation for the Freight Office Behind Every Load',
+    accentWords: 3,
     subheading:
-      'Freight moves by road, sea and air, but the office runs on email, PDFs and phone calls. AI logistics automation takes on that office work: reading bills of lading and proofs of delivery, sending shipment status updates, answering “where is my load” questions, logging carrier confirmations and preparing invoices, with a person approving every step that needs judgment.',
+      'Freight moves by road, sea and air, but the office still runs on email, PDFs and phone calls. Clickmasters builds AI logistics automation around the TMS you already have, so rate confirmations and proofs of delivery are read, status updates go out, carrier emails are logged and invoices are drafted, with your team approving every step that needs judgment.',
     primaryCta: { text: 'Book a Free Logistics Automation Audit', href: '/free-automation-audit' },
     secondaryCta: { text: 'See How It Works', href: '#how-it-works' },
-    image: '/images/aiworkflow.webp',
+    image: '/images/products/ai-logistics-automation/og.webp',
     imageAlt:
-      'Illustration of a multi-step automated workflow across connected business apps with AI steps, representing a freight office workflow from proof of delivery to invoice',
-    imageWidth: 2560,
-    imageHeight: 1350,
-    marquee: ['Bills of lading', 'Proofs of delivery', 'Shipment status updates', 'Carrier emails', 'Quote intake', 'Freight invoicing'],
+      'AI logistics automation by Clickmasters: one load moving from tender to rate confirmation, tracking, proof of delivery and invoice, with people approving rates, carriers, exceptions and billing',
+    imageWidth: 1200,
+    imageHeight: 630,
+    marquee: ['Load tenders', 'Rate confirmations', 'Carrier emails', 'Status updates', 'Proofs of delivery', 'Exception alerts', 'Freight invoicing'],
   },
 
   intro: {
     eyebrow: 'What It Is',
     heading: 'What Is AI Logistics Automation?',
     paragraphs: [
-      'AI logistics automation is the use of AI models and workflow automation to handle the repetitive office work behind freight: extracting data from shipping documents, updating systems, sending status messages, sorting customer and carrier emails and preparing billing. Rules handle the predictable steps, AI reads and drafts, and your team approves exceptions and decisions.',
-      'Clickmasters designs and builds these workflows inside the tools your team already uses. This page is part of our [sector-specific AI automation](/products/industry-specific-ai-automation) work. It focuses on the administrative and communication side of freight forwarding, third-party logistics and carrier operations.',
+      'AI logistics automation is the set of rules, workflows and AI steps that handle the office work around each shipment. It reads freight documents, logs carrier emails, updates the TMS, sends status messages, flags exceptions and drafts invoices. Rules handle the predictable steps. AI reads, sorts and drafts. Your team approves anything that involves money, carriers, customers or the law.',
+      'This page covers the software side for freight forwarders, freight brokers, third-party logistics providers and carriers: what your TMS and other tools already do, how they connect, what we build between them, and one load traced from tender to paid invoice. It is one of our pages on [industry-specific automation](/products/industry-specific-ai-automation), and it also covers the rules that change how freight automation should be built, from fraud to cargo claims.',
+      'We are an automation agency, not a TMS vendor. We do not sell a transport management system, and we do not replace the one you have. We build in your accounts, around the tools your coordinators already know, and hand over the result with full documentation. Freight forwarder automation and freight broker automation done this way take the retyping off people. They do not take decisions about rates, carriers or claims away from them.',
     ],
     problems: [
-      'Documents arrive in every format. BOLs, PODs, rate confirmations, packing lists and commercial invoices come in as PDFs, scans, phone photos and email bodies, and someone keys the details in by hand.',
-      'Status questions never stop. A coordinator looks each shipment up, then types an answer they have written many times before.',
-      'Carrier communication is scattered across inboxes, texts and calls, so updates are missed or logged late.',
-      'Billing waits on paperwork. An invoice cannot go out until the POD is received, matched to the load and checked against the agreed rate.',
-      'Exceptions surface late. A missed pickup or short delivery is often discovered when the customer complains.',
-      'Systems do not talk to each other. Quotes, loads and invoices live in different places, and dispatch admin turns into data entry.',
+      'Rate confirmations, bills of lading and PODs arrive as PDFs, scans and phone photos, and someone keys the details into the TMS by hand.',
+      'Customers email “where is my shipment?” all day, and a coordinator looks up each load and types the same answer again.',
+      'Carriers send updates by email, text and phone, so pickups, delays and changes are logged late or not at all.',
+      'Invoices wait for the POD, and the POD waits in someone’s inbox.',
+      'A missed pickup or a short delivery is found when the customer complains, not when it happens.',
+      'Fake carriers and spoofed emails look like normal work, and a busy office can approve the wrong one.',
     ],
   },
 
   explainer: {
-    eyebrow: 'Scope',
-    heading: 'What This Page Does Not Cover',
+    eyebrow: 'Your Stack',
+    heading: 'Three Layers of Freight Office Software, and Where the Gaps Are',
     paragraphs: [
-      'To be clear about scope: we do not build route optimization engines, fleet telematics, load-planning algorithms or warehouse robotics. If you already run those systems, an automation can read from or write to them where they offer an API.',
-      'The work described here is administrative and operational: documents, messages, data entry, reporting and follow-up.',
+      'Most freight offices run on three layers. The first is the system of record: a TMS for brokers and carriers, or a forwarding system for forwarders, holding loads, shipments, customers, carriers, rates and invoices. Many offices also have an accounting system beside it. The second layer is everything that talks to that record from outside: email inboxes, carrier and customer portals, EDI, visibility platforms, phones and the documents attached to all of them.',
+      'EDI is the oldest of these messages and still widely used. The X12 standards body defines a set of transactions for trucking. A 204 lets a shipper tender a full truckload shipment to a motor carrier. A 990 is the carrier’s response to that tender. A 214 gives the status of a shipment in dates, times, locations and identifying numbers. A 210 is the motor carrier’s freight invoice. Visibility platforms add another feed: project44, for example, pushes shipment updates by webhook as well as through its GET APIs, and FourKites says its Standard Webhooks is a licensed solution. Both only help if your account includes them.',
+      'The third layer is the connections between the first two. That is where most of the admin lives. A rate confirmation in the inbox does not update the load. A carrier’s “delivered” email does not request the POD. A POD does not trigger the invoice. People carry the details across by hand. This connecting layer is what we build, with [AI workflow automation software](/products/ai-workflow-business-process-automation/ai-workflow-automation-software) and platforms such as [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services) or [n8n](/platforms/n8n-automation-services). If you are choosing between them, here is [how n8n, Zapier and Make compare](/blog/n8n-vs-zapier-vs-make). n8n can be self-hosted, which some logistics companies prefer for customer and rate data.',
     ],
     points: [
-      { title: 'Not Route Optimization', description: 'We do not build routing engines or load-planning algorithms.' },
-      { title: 'Not Fleet Telematics', description: 'Vehicle tracking systems stay as they are; automations can read from them where an API exists.' },
-      { title: 'Not Warehouse Robotics', description: 'Physical warehouse automation is outside this service.' },
-      { title: 'What It Does Cover', description: 'Documents, messages, data entry, billing, reporting and follow-up in the freight office.' },
+      { title: 'Layer 1: The Record', description: 'TMS or forwarding system, plus accounting: loads, shipments, carriers, rates and invoices.' },
+      { title: 'Layer 2: The Messages', description: 'Email, portals, EDI 204, 990, 214 and 210, visibility feeds, phones and documents.' },
+      { title: 'Layer 3: The Connections', description: 'Workflows that carry details from messages into the record and back out to people.' },
+      { title: 'Use What You Pay For', description: 'Built-in TMS features and existing EDI are set up first; we build only what they cannot do.' },
+      { title: 'You Own the Result', description: 'Automations, accounts and documentation belong to your company.' },
     ],
   },
 
   features: {
-    eyebrow: 'Capabilities',
-    heading: 'Key Capabilities',
-    intro: 'These are the building blocks we combine for freight forwarders, 3PLs and carriers, chosen per project.',
+    eyebrow: 'What We Automate',
+    heading: 'What We Automate Around Each Load',
+    intro:
+      'Each area is a building block, scoped per company. Most offices start with documents or status updates, because that is where coordinators lose the most time. The paperwork side draws on our [document automation](/solutions/document-automation) work, billing on [invoice automation](/solutions/invoice-automation), and management summaries on [reporting automation](/solutions/reporting-automation). This is logistics document automation and office work. The freight decisions stay with your people.',
     items: [
-      { title: 'Freight Document Automation', description: 'Reading BOLs, PODs, rate confirmations, packing lists, arrival notices and commercial invoices.' },
-      { title: 'Inbox Triage', description: 'Sorting customer, carrier and internal emails and routing each to the right person or queue.' },
-      { title: 'Shipment Status Updates', description: 'Milestone messages by email or SMS, triggered by changes in your systems.' },
-      { title: 'Exception Alerts', description: 'A flag when a pickup is missed, a document is missing or data does not match.' },
-      { title: 'Reporting', description: 'Load, billing and exception data pulled into a regular summary for managers.' },
-      { title: 'Audit Trail', description: 'A record of what the automation did and who approved each step.' },
-      { title: 'Voice Handling', description: 'Routine status calls answered, with a hand-off to a person.' },
-      { title: 'Quote Intake', description: 'Lane, weight and dates collected and a quote drafted from your rate sheet for approval.' },
-      { title: 'Invoice Drafting', description: 'Invoices drafted from load data with PODs attached, ready for finance to approve.' },
+      { title: 'Load and Quote Intake', description: 'Quote requests and tenders from email or portals are read, the lane, dates and equipment captured, and a draft prepared for pricing.' },
+      { title: 'Rate Confirmation Automation', description: 'Carrier rate confirmations are read and checked against the load, and any difference in rate, dates or terms is flagged.' },
+      { title: 'Bill of Lading Data Extraction', description: 'References, parties, pieces, weights and notes are pulled from BOLs and matched to the shipment record.' },
+      { title: 'Carrier Email Automation', description: 'Carrier messages are sorted by load, pickups and delays logged, and changes sent to the dispatcher.' },
+      { title: 'Shipment Status Update Automation', description: 'Milestones from the TMS, EDI 214 or a visibility feed become customer updates from approved templates.' },
+      { title: 'Proof of Delivery Automation', description: 'PODs are requested, collected, read and matched to the load, with damage or shortage notes sent to a person.' },
+      { title: 'Freight Invoicing Automation', description: 'Invoices are drafted from the load, the agreed rate and approved extras, with the POD attached, for billing to approve.' },
+      { title: 'Logistics Exception Alerts', description: 'Missed pickups, late check-ins, missing documents and mismatched data are flagged to the right person.' },
     ],
   },
 
   howItWorks: {
     eyebrow: 'How It Works',
-    heading: 'An Example Workflow From POD to Invoice',
-    intro: 'Here is one workflow we might build for a freight forwarder or 3PL, scoped per project.',
+    heading: 'One Load, From Tender to Paid Invoice',
+    intro:
+      'This is how a single brokered truckload moves through connected AI logistics automation. The triggers, rules and approval points are mapped with your team and approved before anything is built.',
     steps: [
-      { title: 'The Document Arrives', description: 'A driver or carrier emails a proof of delivery or uploads a photo, and the automation picks up the file from the shared inbox or upload folder.' },
-      { title: 'AI Reads and Extracts the Details', description: 'An AI model pulls out the load or reference number, consignee, delivery date, signature and any notes such as damage or shortage.' },
-      { title: 'Rules Check the Data', description: 'The POD is matched to the open load record and compared with what was booked. Anything that does not match is flagged rather than guessed.' },
-      { title: 'A Coordinator Reviews Exceptions', description: 'Mismatches, missing signatures and damage notes go to a review queue in Slack, Microsoft Teams or email, with the document and extracted fields side by side.' },
-      { title: 'Systems Are Updated', description: 'Once approved, the load is marked delivered in your TMS or tracking sheet, where it offers an API, and the customer receives a confirmation from an approved template.' },
-      { title: 'The Invoice Is Drafted for Approval', description: 'The invoice is drafted from the load record and agreed rate, with the POD attached, and someone in finance approves it before it is sent.' },
+      { title: 'Tender or Quote Request', description: 'A tender or quote request arrives by email, portal or EDI 204. The lane, dates, equipment and references are captured, and a draft goes to the person who prices it.' },
+      { title: 'Carrier Assigned', description: 'Your team chooses and vets the carrier. The automation only prepares the details and records who approved the choice.' },
+      { title: 'Rate Confirmation', description: 'The rate confirmation is drafted from the load and sent for signature. The signed copy is read and checked against the load, and differences go to the dispatcher.' },
+      { title: 'Tracking and Updates', description: 'Status arrives by EDI 214, a visibility feed or carrier email. The TMS is updated and the customer gets an approved milestone message.' },
+      { title: 'Exceptions', description: 'A missed check-in, late pickup or changed appointment is flagged to the coordinator, who decides what to tell the customer and the carrier.' },
+      { title: 'Proof of Delivery', description: 'When the load is delivered, the POD is requested and read. A clean POD is matched to the load; a damage or shortage note goes to a person.' },
+      { title: 'Invoice and Carrier Pay', description: 'The customer invoice is drafted with the POD attached, and the carrier bill is matched to the rate confirmation. Billing approves both before anything is sent or paid.' },
     ],
   },
 
   benefits: {
     eyebrow: 'Benefits',
-    heading: 'Benefits for Logistics Operations',
-    intro: 'The office work around each shipment moves on its own, while your team handles the exceptions and the customers.',
+    heading: 'What Changes for Coordinators, Dispatch and Billing',
+    intro: 'The office work around each load moves on its own, so people spend their time on carriers, customers and exceptions.',
     items: [
-      { title: 'Less Retyping', description: 'Coordinators spend less time retyping and more time on exceptions and customers.' },
-      { title: 'Earlier Delay Updates', description: 'Customers hear about delays sooner, in a consistent and approved message.' },
-      { title: 'Invoices Move Sooner', description: 'Invoices move as soon as paperwork is complete, instead of waiting in a queue.' },
-      { title: 'Fewer Keying Errors', description: 'Data is extracted once and checked by rules, so keying errors drop.' },
+      { title: 'Typed Once', description: 'Load details captured at tender flow into the confirmation, the updates and the invoice.' },
+      { title: 'Fewer Status Calls', description: 'Customers get milestone updates before they have to ask.' },
+      { title: 'Exceptions Found Early', description: 'Missed check-ins and missing documents are flagged when they happen.' },
+      { title: 'Billing Waits Less', description: 'The POD is chased and matched as soon as the load delivers.' },
+      { title: 'A Clear Record', description: 'Every update, document and approval is logged against the load.' },
     ],
   },
 
   aiAutomation: {
-    eyebrow: 'Human in the Loop',
+    eyebrow: 'AI and People',
     heading: 'Where AI Reads and People Decide',
     paragraphs: [
-      'Rules handle the predictable steps and AI reads and drafts. An AI model can read a POD or bill of lading and pull out the reference number, consignee, delivery date, signature and notes. For a closer look at this step, see our [AI data extraction software](/products/ai-document-data-intelligence/ai-data-extraction-software) page.',
-      'Accuracy depends on the quality of the source document, so extracted data is checked against your records and unclear or mismatched documents go to a person. Decisions on rates, claims, rebooking, customs questions and customer-sensitive issues stay with your people.',
+      'AI is useful in a freight office where it reads, sorts and drafts. It can pull the load number, pickup and delivery dates, rate and terms out of a rate confirmation, read a POD photo, match a carrier email to the right load, and draft a status update or a quote for a person to check. Freight documents need some setup first. Microsoft’s Azure AI Document Intelligence has prebuilt models for invoices and receipts but none for bills of lading or proofs of delivery, so those need a custom extraction model, which Microsoft says can start from five examples of a document type. Google Document AI likewise offers an Invoice Parser and a Custom Extractor, but no freight document processor. Our pages on [AI data extraction software](/products/ai-document-data-intelligence/ai-data-extraction-software) and [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing) explain that step in more depth.',
+      'Accuracy depends on the document. Handwriting, stamps, folded paper and blurred phone photos all make extraction harder, and Microsoft notes that its custom neural model does not recognise values split across page boundaries. So every extracted field is checked against the load record, and a document that is unclear or does not match goes to a person with the image and the fields side by side. AI never sets a rate, chooses or approves a carrier, releases a load, decides a claim, or changes payment details. Those stay with your team.',
     ],
     aiDoes: [
-      'Reads documents and extracts references, dates and notes',
-      'Matches PODs to open loads',
-      'Sends milestone updates from approved templates',
-      'Sorts customer and carrier emails',
-      'Drafts quotes and invoices',
-      'Flags mismatches and missed pickups',
+      'Reads rate confirmations, BOLs and PODs',
+      'Matches documents and emails to the right load',
+      'Logs carrier updates in the TMS',
+      'Drafts status updates from approved templates',
+      'Drafts quotes and invoices for review',
+      'Flags missed check-ins and mismatched data',
     ],
     peopleDo: [
-      'Review mismatches and damage notes',
-      'Approve rates and quotes before sending',
-      'Decide on rebooking, claims and complaints',
-      'Approve invoices before anything goes out',
+      'Set rates and approve every quote',
+      'Choose, vet and approve every carrier',
+      'Decide on exceptions, rebooking and claims',
+      'Approve every invoice and carrier payment',
+      'Handle customs, dangerous goods and bank details',
     ],
   },
 
   spotlight: {
-    eyebrow: 'Use Cases',
-    heading: 'Practical Use Cases',
+    eyebrow: 'TMS Integration',
+    heading: 'TMS Integration: What Each System Opens Up',
     paragraphs: [
-      'Each of these is an example, scoped per project after discovery, not a packaged product. Freight forwarders can have arrival notices and commercial invoices read, shipment files prepared and milestone updates sent; our page on [logistics workflow automation](/solutions/ai-workflow-automation/for-logistics) shows how such multi-step processes are built.',
-      'For 3PL automation, the work often centers on receiving and shipping paperwork across many client accounts and producing activity summaries. Our [document automation for logistics teams](/solutions/document-automation/for-logistics) covers the paperwork side in more depth.',
-      'Carriers and trucking companies can process rate confirmations, capture POD data from driver uploads and keep dispatch notes current. Status calls from shippers can be answered by an [AI voice agent set up for logistics calls](/solutions/ai-voice-agents/for-logistics), which looks up the load and transfers anything unusual to a dispatcher.',
-      'Logistics customer service automation answers routine tracking enquiries across email and chat, so your team can focus on claims and complaints; see [customer support automation for logistics](/solutions/customer-support-automation/for-logistics). For billing, PODs are matched to loads, invoices drafted and missing paperwork chased, and our page on [invoice automation for freight and logistics](/solutions/invoice-automation/for-logistics) goes deeper on billing workflows.',
+      'TMS integration is where most freight automation succeeds or fails, so we read the vendor’s own documentation before we plan anything. Systems open up in very different ways. Oracle Transportation Management has a REST API that can view, create, update and delete business objects; it supports the OAuth 2 client credentials flow, and each user needs a role for each resource. McLeod lists its APIs on its Innovation Hub, each with its own “Request an API key” link. Rose Rocket issues OAuth 2.0 credentials through its developer portal, and Alvys users generate API credentials inside the app, on a page that needs an Admin or Partner Admin role.',
+      'Forwarding and brokerage systems vary in the same way. Magaya describes its Open API as a collection of web services covering bills, quotes, bookings, shipments, invoices, shipping events and document attachments. Descartes publishes an Aljex Live REST API covering a shipment’s whole life cycle, with sign-in through Descartes’ own SSO service. CargoWise lists its eAdaptor interfaces as part of its product modules. Ready-made connectors are rarer than many expect. Rose Rocket has a Zapier app that can start a workflow when a new order or quote is created. Microsoft’s Power Automate list has connectors for J.B. Hunt’s 360 platform and for Uber Freight, but the Uber Freight connector was built for Dynamics 365 Intelligent Order Management, and Microsoft says support outside it is limited.',
+      'So every connection is confirmed during discovery, against your system, your plan and your permissions. Where a system offers an API or integration, confirmed during discovery, we connect to it. Where it does not, there are fallbacks: the TMS’s own email notifications, scheduled exports, an EDI provider you already use, or, as a last resort, [robotic process automation](/services/robotic-process-automation) that works the screens like a person. If none is practical, we say so, and that step stays a clear task for a person. Our [data and integration](/services/data-and-integration) work, [AI integration services](/products/general-ai-automation/ai-integration-services) and [custom AI automation software](/products/general-ai-automation/custom-ai-automation-software) cover the connections in between.',
     ],
     points: [
-      { title: 'Freight Forwarders', description: 'Arrival notices and commercial invoices read, shipment files prepared, milestone updates sent.' },
-      { title: 'Third-Party Logistics Providers', description: 'Receiving and shipping paperwork across client accounts, plus activity summaries.' },
-      { title: 'Carriers and Trucking Companies', description: 'Rate confirmations processed, POD data captured and dispatch notes kept current.' },
-      { title: 'Customer Service Teams', description: 'Routine tracking enquiries answered so people can focus on claims and complaints.' },
-      { title: 'Billing and Accounts', description: 'PODs matched to loads, invoices drafted and missing paperwork chased.' },
+      { title: 'Read the Docs First', description: 'Each connection is planned from the vendor’s own API documentation and your plan level.' },
+      { title: 'Company-Held Access', description: 'API keys and accounts are set up under your company and documented at handover.' },
+      { title: 'Fallbacks Named', description: 'Email, exports, EDI or screen automation, chosen in that order.' },
+      { title: 'Honest About Limits', description: 'If a connection is not practical, the step stays with a person.' },
     ],
   },
 
   extras: [
     {
-      eyebrow: 'Approvals',
-      heading: 'Who Approves What',
-      accentWords: 3,
+      eyebrow: 'Documents',
+      heading: 'Freight Documents: Bills of Lading, PODs and Rate Confirmations',
+      accentWords: 4,
       paragraphs: [
-        'Every workflow sets out what the automation does and where a person steps in. The split below is an example; the real approval points are mapped with your team and approved before anything is built.',
+        'Most freight documents arrive as attachments. Rate confirmation automation reads the carrier’s signed copy and compares it with the load: rate, accessorials, pickup and delivery windows, equipment and payment terms. Bill of lading data extraction pulls references, shipper and consignee, pieces, weight and special instructions. Proof of delivery automation reads the delivery date, the receiver’s name and any exception notes, such as damage, shortage or refusal. In each case the record in your TMS stays the truth. The document is checked against it, not copied over it. For poor scans and photos, our page on [AI OCR software](/products/ai-document-data-intelligence/ai-ocr-software) covers the text recognition step.',
+        'Electronic bills of lading are a different matter. In the UK, the Electronic Trade Documents Act 2023 came into force on 20 September 2023. It says an electronic trade document has the same effect as the paper one, but only if a reliable system is used to tell it apart from copies, protect it from unauthorised change, and make sure only one person can control it at a time. A PDF copy of a bill of lading in an inbox does not meet that test. Ocean carriers are also moving to shared standards: DCSA released its final Bill of Lading 3.0 standard in February 2025, adding a digital signature to the electronic bill of lading. We do not build title registries for electronic bills of lading. Workflows read the data from them, or from paper copies, and leave transfer of title to the platform that holds it.',
+        'Europe is also changing how freight data reaches authorities. Under the eFTI Regulation, the European Commission says authorities in every member state will have to accept freight information shared electronically by operators through certified eFTI platforms, with the Regulation applying in full from 9 July 2027. Workflows we build keep the structured data from each shipment in one place, so it can be passed to a certified platform later without retyping.',
       ],
       points: [
-        { title: 'POD and Bill of Lading Intake', description: 'The automation reads, extracts and matches to the load. A coordinator reviews mismatches and damage notes.' },
-        { title: 'Shipment Status Updates', description: 'Milestone updates go out from approved templates. Unusual delays go to a person.' },
-        { title: '“Where Is My Shipment” Enquiries', description: 'The load is looked up and a reply drafted or sent. Customer service handles complaints and claims.' },
-        { title: 'Carrier Emails and Confirmations', description: 'Messages sorted, pickups and delays logged, changes flagged. The dispatcher decides on rebooking or reassignment.' },
-        { title: 'Quote Requests', description: 'Lane, weight and dates collected and a quote drafted. Pricing or sales approves the rate before sending.' },
-        { title: 'Freight Invoicing', description: 'Invoices drafted with PODs attached. Finance approves before anything goes out.' },
+        { title: 'The TMS Is the Truth', description: 'Documents are checked against the load record, not copied over it.' },
+        { title: 'Mismatches Go to People', description: 'Any difference in rate, dates or terms is flagged, never fixed silently.' },
+        { title: 'Copies Are Not Titles', description: 'A PDF bill of lading is data, not an electronic trade document.' },
+        { title: 'Structured From the Start', description: 'Shipment data is kept in one place, ready for eFTI platforms.' },
+      ],
+    },
+    {
+      eyebrow: 'Status Updates',
+      heading: 'Shipment Status Updates and “Where Is My Shipment” Emails',
+      accentWords: 5,
+      paragraphs: [
+        'How do you automate shipment status emails? Start with where status comes from. Some carriers send EDI 214 messages. Some loads are tracked through a visibility platform. Many carriers still just email or text. Ocean shipping has its own standard: DCSA Track & Trace sorts visibility into shipment, transport, equipment, IoT and reefer events. Version 3.0.0 was published on 30 September 2026, first for DCSA members and partners, with public release planned for the second half of 2027. The workflow reads whichever source each load has, updates the TMS, and turns each milestone into a short customer message from a template your team has approved.',
+        'Where is my shipment emails are the other half. The workflow reads the email, finds the load from the reference, PO or container number, and drafts or sends a reply from the latest status. It does not reply on its own when the load cannot be identified for certain, when the status is older than your set limit, when the customer is upset or mentions a claim, or when the account is one your team handles personally. Those go to a person with the draft ready. Our [customer support automation](/solutions/customer-support-automation) and [AI customer support](/products/ai-customer-support) pages cover help desk setups, and [AI voice agents](/services/ai-voice-agents) can answer routine status calls and transfer anything unusual to dispatch.',
+        'If customers can chat with an assistant, it says it is automated. Under Article 50 of the EU AI Act, providers of AI systems that talk directly with people must make sure those people are told they are dealing with an AI system, and that duty applies from 2 August 2026. We build the disclosure in for every company, wherever it operates.',
+      ],
+      points: [
+        { title: 'One Status Source per Load', description: 'EDI 214, a visibility feed or carrier email, recorded in the TMS.' },
+        { title: 'Approved Templates', description: 'Customer messages use wording your team has signed off.' },
+        { title: 'Clear Hold Rules', description: 'Unclear loads, old status, complaints and key accounts go to a person.' },
+        { title: 'Disclosed as Automated', description: 'Chat and voice assistants say they are not a person.' },
+      ],
+    },
+    {
+      eyebrow: 'Fraud',
+      heading: 'Freight Fraud: What Automation Never Does',
+      accentWords: 3,
+      paragraphs: [
+        'Freight is a target, and automation must not make fraud easier. In April 2026 the FBI warned that cyber-enabled cargo theft was surging, with estimated losses of nearly $725 million in the US and Canada in 2025. It described criminals who impersonate and spoof brokers by email, sending links for a carrier broker agreement, who break into the systems of brokers and carriers, who post fake loads from compromised carrier accounts, and who double-broker loads to drivers who may not know what is happening. The FBI advises multi-channel verification of shipment requests and pickups before a load is released. In the same month, FMCSA said it had seen a significant increase in presumed fraudulent activity, and that its new registration system, Motus, will require identity proofing and verification for all new applicants.',
+        'Payment fraud adds to this. The FBI’s Internet Crime Complaint Center recorded business email compromise losses of $3,046,598,558 in 2025, and said businesses reported losses of over $30 million to business email compromise scams involving AI. So our rules are fixed. Automation never approves a new carrier, never releases a load, never changes or confirms bank or remittance details, and never acts on a link in an unexpected email. New carrier setups, changed contact details and changed bank details go to a person, who checks them through a separate channel. For carrier bills and supplier invoices, [AI invoice processing software](/products/ai-finance-accounting/ai-invoice-processing-software) can read and match them, with the same rule that payment details are checked by a person.',
+      ],
+      points: [
+        { title: 'No Carrier Approval', description: 'Vetting and approving carriers stays with your team.' },
+        { title: 'No Load Release', description: 'Pickups are confirmed by a person through a second channel.' },
+        { title: 'No Bank Changes', description: 'Changed payment details are always checked by a person, never by a workflow.' },
+        { title: 'Suspicious Mail Flagged', description: 'Unexpected links, new domains and urgent payment requests go to a person.' },
+      ],
+    },
+    {
+      eyebrow: 'Rules',
+      heading: 'Rules That Change How Logistics Automation Is Built',
+      accentWords: 3,
+      paragraphs: [
+        'A few rules change the design of the workflows, not just the wording of messages. In the US, a property broker must keep a record of each transaction for three years, under 49 CFR 371.3, including the bill of lading or freight bill number, the compensation received and the freight charges paid to the carrier. In November 2024 FMCSA proposed that brokers keep these records electronically and provide them within 48 hours when a party to the transaction asks; when we checked the Federal Register on 9 December 2026, it was still a proposal. So workflows store each load’s documents and approvals against the load, where they can be found.',
+        'Cargo claims have their own clock. Under 49 U.S.C. 14706, a carrier may not allow less than nine months for filing a claim, or less than two years to sue after it disallows one in writing. Under 49 CFR Part 370, a carrier must acknowledge a claim in writing within 30 days, and pay, decline or make a firm settlement offer in writing within 120 days. Automation can log a claim, gather the POD, photos and rate confirmation, and remind people of these dates. People decide every claim.',
+        'Customs and dangerous goods stay with qualified people. Under 19 CFR 111.2, a licence is needed to transact customs business as a broker. US Importer Security Filings are due no later than 24 hours before cargo is laden aboard the vessel at the foreign port, and CBP warns that failing to comply can mean penalties, more inspections and delayed cargo. In the EU, all consignments entering by any means of transport from 1 June 2026 should have a valid entry summary declaration under ICS2. Automation can gather and check the data for these filings; licensed and authorised people file them. For dangerous goods, US rules require the shipper’s certification to be signed by a principal, officer, partner or employee of the shipper or its agent, and IATA says only people with appropriate dangerous goods training may sign the air Shipper’s Declaration. No workflow we build signs either.',
+      ],
+      points: [
+        { title: 'Records Kept per Load', description: 'Documents and approvals stored where broker records can be produced.' },
+        { title: 'Claim Dates Tracked', description: 'Reminders for the 30-day and 120-day steps; people decide.' },
+        { title: 'Customs Data, Not Filings', description: 'Data gathered and checked; licensed people file.' },
+        { title: 'No Signed Declarations', description: 'Dangerous goods declarations are signed by trained people only.' },
+      ],
+    },
+    {
+      eyebrow: 'Illustration',
+      heading: 'Example: A 25-Person Freight Broker on a Cloud TMS',
+      accentWords: 3,
+      paragraphs: [
+        'This is an illustration of a typical project, not a client result. A 25-person truckload broker uses a cloud TMS with a REST API, Microsoft 365 for email, and a separate accounting system. Tenders arrive by email and from two shipper portals. Rate confirmations go out as PDFs and come back signed by email. Carriers send updates by phone, text and email. Customers email for status all day, PODs sit in a shared inbox for days, and invoices go out a week or more after delivery.',
+        'The project would run in three stages. First, the shared inboxes are sorted: tenders, rate confirmations, carrier updates, PODs and customer questions each go to their own queue, matched to the load where the reference is clear. Second, signed rate confirmations are read and checked against the load, carrier updates are logged in the TMS through its API, and customers receive milestone updates from approved templates, with clear hold rules. Third, delivery triggers a POD request, the POD is read and matched, and an invoice draft with the POD attached goes to billing for approval. Carrier vetting, rates, load release and bank details stay with people throughout, with any change of bank details checked by phone on a number already on file.',
+      ],
+      points: [
+        { title: 'Stage 1: Inbox Sorting', description: 'Tenders, confirmations, updates, PODs and questions each in their own queue.' },
+        { title: 'Stage 2: Confirmations and Status', description: 'Checked confirmations, logged updates and approved customer messages.' },
+        { title: 'Stage 3: POD to Invoice', description: 'Delivery triggers the POD request, the match and an invoice draft.' },
+      ],
+    },
+    {
+      eyebrow: 'Not a Fit',
+      heading: 'When AI Logistics Automation Is Not the Right Fit',
+      accentWords: 3,
+      paragraphs: [
+        'Some requests we turn down, and it is better to say so up front. We do not build route optimisation, load planning, fleet telematics or warehouse robotics, though a workflow can read from those systems where they offer an API. We do not build tools that set rates on their own, accept or reject loads, choose carriers, release loads, decide claims, file customs entries or sign dangerous goods declarations. We do not build title systems for electronic bills of lading.',
+        'If your TMS already includes document capture, customer notifications or EDI that nobody has switched on, the better first step is to set those up, and the audit will tell you so. If you move a handful of loads a week, the time saved may not justify a build. And if the office has not yet agreed how a load should be handled, from tender to invoice, automating it only makes the confusion faster.',
+      ],
+      points: [
+        { title: 'No Routing or Robotics', description: 'Planning, telematics and warehouse machines stay outside this work.' },
+        { title: 'No Freight Decisions', description: 'Rates, carriers, load release and claims stay with people.' },
+        { title: 'No Filings or Signatures', description: 'Customs filings and dangerous goods declarations stay with qualified people.' },
+        { title: 'Built-In First', description: 'If your TMS can already do it, we set that up instead.' },
       ],
     },
   ],
@@ -230,12 +339,12 @@ export const aiLogisticsAutomation: ProductPageContent = {
     eyebrow: 'Who It Is For',
     heading: 'Who AI Logistics Automation Is For',
     items: [
-      { title: 'Freight Forwarders', description: 'Teams handling arrival notices, commercial invoices and shipment files across many moves.' },
-      { title: 'Third-Party Logistics Providers', description: 'Providers managing paperwork and reporting across many client accounts.' },
-      { title: 'Carriers and Trucking Companies', description: 'Offices processing rate confirmations, PODs and dispatch notes.' },
-      { title: 'Operations and Office Managers', description: 'Managers who want coordinators spending time on exceptions rather than data entry.' },
-      { title: 'Customer Service Teams', description: 'Teams fielding constant tracking enquiries by email, chat and phone.' },
-      { title: 'Billing and Accounts Teams', description: 'Finance staff waiting on PODs before invoices can go out.' },
+      { title: 'Freight Brokers', description: 'Brokerages handling tenders, rate confirmations, carrier updates and PODs across many loads.' },
+      { title: 'Freight Forwarders', description: 'Forwarders handling bookings, arrival notices, documents and customer updates across modes.' },
+      { title: 'Third-Party Logistics Providers', description: '3PLs managing paperwork, status and reporting across many client accounts.' },
+      { title: 'Carriers and Trucking Companies', description: 'Offices processing tenders, rate confirmations, PODs and freight invoices.' },
+      { title: 'Customer Service Teams', description: 'Teams answering tracking questions by email, chat and phone.' },
+      { title: 'Billing and Accounts Teams', description: 'Finance staff waiting on PODs and matching carrier bills.' },
     ],
   },
 
@@ -243,92 +352,118 @@ export const aiLogisticsAutomation: ProductPageContent = {
     eyebrow: 'Integrations',
     heading: 'Technologies and Integrations',
     paragraphs: [
-      'We build inside your existing tools and accounts. Your TMS, WMS, carrier portals and accounting system are connected only where the system offers an API or integration, confirmed during discovery.',
-      'TMS integration is often the hardest part, because many logistics businesses run older installations or customer portals with no usable API. In those cases we look at options such as [custom automation software for older systems and portals](/products/general-ai-automation/custom-ai-automation-software), and we tell you plainly if a connection is not practical.',
+      'We build on your existing stack. Your TMS or forwarding system, accounting system, visibility platform, carrier portals and EDI provider are connected where each system offers an API or integration, confirmed during discovery. Visibility platforms usually need the right licence or account set-up: project44 asks customers to contact their representative to finish webhook set-up, and FourKites licenses its Standard Webhooks. Where a system has no usable connection, the workflow hands that step to a person.',
+      'AI models read documents, sort emails and draft updates and quotes. Microsoft’s Azure AI Document Intelligence and Google Document AI are two of the services that can read freight documents once trained on your samples. Messages run through Outlook or Gmail, Twilio for SMS and calls, and Microsoft Teams or Slack for internal alerts.',
     ],
     groups: [
-      { label: 'Automation Platforms', items: ['Zapier', 'Make', 'n8n (self-hosted available)'] },
-      { label: 'AI Models', items: ['OpenAI GPT', 'Anthropic Claude', 'Google Gemini', 'Open-source models'] },
-      { label: 'Communication', items: ['Gmail', 'Outlook', 'Microsoft Teams', 'Slack', 'Twilio'] },
-      { label: 'Data and Cloud', items: ['Airtable', 'SQL databases', 'Cloud data platforms', 'AWS', 'Azure', 'GCP'] },
-      { label: 'ERPs and CRMs', items: ['SAP', 'NetSuite', 'Oracle', 'HubSpot', 'Salesforce', 'Zoho'] },
-      { label: 'Connection Methods', items: ['REST APIs', 'Webhooks', 'MCP connectors'] },
+      { label: 'TMS and Forwarding (Where an API Exists)', items: ['Oracle Transportation Management', 'McLeod', 'Rose Rocket', 'Alvys', 'Magaya', 'Descartes Aljex', 'CargoWise'] },
+      { label: 'Visibility and EDI', items: ['project44', 'FourKites', 'EDI 204, 990, 214, 210', 'DCSA Track & Trace'] },
+      { label: 'Document Reading', items: ['Azure AI Document Intelligence', 'Google Document AI', 'OpenAI GPT', 'Anthropic Claude'] },
+      { label: 'Automation Platforms', items: ['Zapier', 'Make', 'n8n', 'Power Automate'] },
+      { label: 'Communication', items: ['Outlook', 'Gmail', 'Twilio', 'Microsoft Teams', 'Slack'] },
+      { label: 'Connections', items: ['REST APIs', 'Webhooks', 'SFTP and exports', 'SQL databases'] },
     ],
   },
 
   whyUs: {
     eyebrow: 'Why Clickmasters',
     heading: 'Why Freight Offices Work With Clickmasters',
-    intro: 'We automate the office side of logistics inside your own systems, with people kept in charge of the decisions.',
+    intro: 'We automate the systems your office already uses, with people kept in charge of every freight decision.',
     items: [
-      { title: 'We Build in Your Tools', description: 'Automations run in your accounts, not on a platform you rent from us.' },
-      { title: 'You Own the Result', description: 'You own the automations, accounts and documentation, and you pay platform and AI usage costs directly.' },
-      { title: 'People Stay in Charge', description: 'Rates, claims, rebooking and customer-sensitive issues go to a person with context.' },
-      { title: 'We Start With an Audit', description: 'The free audit says which tasks to automate first, and which to leave alone.' },
+      { title: 'Built Around Your TMS', description: 'Your TMS stays the record; we build the connections it lacks.' },
+      { title: 'People Stay in Charge', description: 'Rates, carriers, load release, claims and payments are always decided by a person.' },
+      { title: 'Fraud Rules in the Design', description: 'No carrier approval, load release or bank change ever happens in a workflow.' },
+      { title: 'You Own the Result', description: 'You own the automations, accounts and documentation, and pay platform and AI costs directly.' },
     ],
   },
 
   gettingStarted: {
     eyebrow: 'Getting Started',
-    heading: 'How We Implement Logistics Automation',
-    intro: 'Our six-step process is adapted to how your freight office works. You approve the plan before anything is built.',
+    heading: 'How a Logistics Automation Project Runs',
+    intro:
+      'Every project follows our six published steps, and you approve the plan before we build. It starts with a [free automation audit](/free-automation-audit) of how loads, documents and messages move through your office today. Where a process has steps that add nothing, we suggest simplifying it first, which is the idea behind [AI process optimization](/products/general-ai-automation/ai-process-optimization).',
     steps: [
-      { title: 'Discovery', description: 'We look at your inboxes, document types, systems and who touches each step of a load.' },
-      { title: 'Strategy and Mapping', description: 'We map triggers, decision points, actions, integrations and approval points for the chosen workflow, such as POD intake or status updates.' },
-      { title: 'Development', description: 'We build the workflow, AI prompts and system connections in your accounts.' },
-      { title: 'Testing', description: 'We test with real samples of your documents and emails, including edge cases and failure scenarios such as poor scans, missing reference numbers and dropped connections.' },
-      { title: 'Deployment', description: 'The workflow goes live in your environment, and documentation and access are handed over to your team.' },
+      { title: 'Discovery', description: 'We follow a load from tender to invoice with your team, and confirm which systems offer an API on your plan.' },
+      { title: 'Strategy and Mapping', description: 'We map triggers, hold rules, approval points and the record of truth for each detail.' },
+      { title: 'Development', description: 'We build in your accounts, starting with one workflow, usually inbox sorting or status updates.' },
+      { title: 'Testing', description: 'We test with real samples: poor scans, missing references, wrong rates, unknown senders and failed connections.' },
+      { title: 'Deployment', description: 'The workflows go live in your environment, with documentation and access handed to your team.' },
       { title: 'Monitoring and Improvement', description: 'Monitoring and improvement after launch is part of our process; scope and terms are agreed per project.' },
     ],
-    note: 'Not sure which workflow to start with? The free audit reviews your document, email and billing workflows, with no obligation to proceed.',
+    note: 'The free audit looks at your current process and tools, with no obligation to proceed.',
   },
 
   cta: {
-    bandHeading: 'Not sure which workflow to start with?',
-    heading: 'Start With the Paperwork That Slows You Down',
+    bandHeading: 'Not sure which workflow to automate first?',
+    heading: 'Book a Free Logistics Automation Audit',
     description:
-      'Pick the workflow that takes the most coordinator time, and we will show you what automating it involves and where your team approves. The free audit tells you which workflows are worth automating first and which are not.',
-    primary: { text: 'Book a Free Logistics Automation Audit', href: '/free-automation-audit' },
+      'We look at how tenders, documents, carrier updates and invoices move through your office today, show you where work waits or gets retyped, and tell you what to automate first and what your TMS already does.',
+    primary: { text: 'Book a Free Automation Audit', href: '/free-automation-audit' },
     secondary: { text: 'Contact the Team', href: '/contact' },
   },
 
   faqHeading: 'AI Logistics Automation: Common Questions',
-  faqSideText: 'Wondering whether your TMS or document mix is a fit? Book a free audit and we will check with you.',
+  faqSideText: 'Not sure whether your TMS can connect, or whether it already does what you need? Book a free audit and we will check with you.',
   faqs: [
     {
-      question: 'How can AI help a freight forwarder?',
+      question: 'What is AI logistics automation?',
       answer:
-        'AI can take on the document and communication work around each shipment. It reads arrival notices, bills of lading and commercial invoices, updates shipment records, and drafts customer updates and quotes for your team to check. Decisions on rates, customs questions and exceptions stay with your people.',
+        'It is the set of rules, workflows and AI steps that handle the office work around each shipment: reading freight documents, logging carrier emails, updating the TMS, sending status updates, flagging exceptions and drafting invoices. People approve rates, carriers, exceptions and billing.',
+    },
+    {
+      question: 'How can AI help a freight forwarder or broker?',
+      answer:
+        'It takes on the reading and retyping. It reads rate confirmations, bills of lading and PODs, matches emails to loads, drafts quotes and status updates, and drafts invoices with the POD attached. Pricing, carrier choice, customs and claims stay with your team.',
     },
     {
       question: 'Can AI read bills of lading and proofs of delivery?',
       answer:
-        'Yes, AI models can extract reference numbers, parties, dates, signatures and notes from BOLs and PODs, including scans and photos. Accuracy depends on the quality of the source document, so the workflow checks extracted data against your records and sends unclear or mismatched documents to a person for review.',
+        'Yes, once it is set up for your documents. General services have prebuilt invoice models but not bill of lading or POD models, so a custom model is trained on your samples. Every extracted field is checked against the load, and unclear documents go to a person.',
     },
     {
       question: 'How do you automate shipment status emails?',
       answer:
-        'The workflow watches for milestone changes in your TMS, tracking sheet or carrier emails and sends a templated update to the customer. Your team approves the templates, and unusual delays or sensitive accounts can be routed to a person before anything is sent. Connections to your systems depend on available APIs, confirmed during discovery.',
+        'The workflow reads status from EDI 214 messages, a visibility platform or carrier emails, updates the TMS, and sends the customer a milestone message from an approved template. Unclear loads, old status, complaints and key accounts go to a person first.',
     },
     {
-      question: 'What logistics processes can be automated?',
+      question: 'Can “where is my shipment” emails be answered automatically?',
       answer:
-        'Good candidates are repetitive and follow rules: document intake, data entry, status updates, tracking enquiries, carrier confirmations, quote intake, invoice preparation and reporting. Work that needs judgment, such as pricing, claims and rebooking, keeps a person in the loop. The free audit helps you decide which processes to start with.',
-    },
-    {
-      question: 'Is this route optimization or warehouse software?',
-      answer:
-        'No. This service covers office and administrative workflows: documents, emails, calls, data entry, billing and reporting. We do not build route optimization engines, fleet telematics or warehouse robotics, although an automation can exchange data with those systems where they offer an API.',
+        'Routine ones can. The workflow finds the load from the reference in the email and replies with the latest status. If the load cannot be identified for certain, the status is out of date, or the customer is upset, it drafts a reply for a person instead.',
     },
     {
       question: 'Will it work with our TMS?',
       answer:
-        'It can, where your TMS offers an API or integration, which we confirm during discovery. If it does not, we look at alternatives such as working from exports, email notifications or a custom connector. We will tell you if a connection is not practical.',
+        'Where your TMS offers an API or integration, confirmed during discovery. Systems differ: some issue API keys on request, some need an admin role, and some have ready-made connectors. Where there is no API, we look at email notifications, exports, EDI or screen automation, and tell you if none is practical.',
     },
     {
-      question: 'Do we need to replace our existing software?',
+      question: 'What if our carriers only send updates by email?',
       answer:
-        'No. We build automations inside the tools and accounts you already use, such as your inboxes, TMS, spreadsheets and accounting system. You own the automations and documentation, and you pay platform and AI usage costs directly.',
+        'That is common. The workflow reads each carrier email, matches it to the load, logs the update in the TMS and flags anything unusual to the dispatcher. EDI and visibility feeds are used where carriers or your account already have them.',
+    },
+    {
+      question: 'Can automation help prevent freight fraud?',
+      answer:
+        'It can flag warning signs, such as new sender domains, changed contact or bank details and unexpected links, and send them to a person. It never approves carriers, releases loads or changes bank details. Those are checked by people through a second channel.',
+    },
+    {
+      question: 'Can AI file customs entries or ISF?',
+      answer:
+        'No. In the US a licence is needed to transact customs business as a broker, and ISF is filed by the importer or an authorised agent. Automation can gather and check the data from commercial invoices and packing lists; licensed and authorised people file.',
+    },
+    {
+      question: 'Do we need to replace our TMS?',
+      answer:
+        'No. We build around the TMS, inboxes and accounting system you already use, and set up features you already pay for before building anything new. You own the automations and documentation and pay platform and AI usage costs directly.',
+    },
+    {
+      question: 'Is this route optimisation or warehouse software?',
+      answer:
+        'No. This work covers office workflows: documents, emails, status updates, billing and reporting. We do not build route optimisation, load planning, telematics or warehouse robotics, although a workflow can read from those systems where they offer an API.',
+    },
+    {
+      question: 'Where should a small logistics company start?',
+      answer:
+        'Usually with the shared inbox: sorting tenders, confirmations, carrier updates, PODs and customer questions into queues matched to loads. It needs little integration and shows quickly where the rest of the work is. The free audit helps you choose.',
     },
   ],
 };

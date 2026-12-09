@@ -136,6 +136,7 @@ export const TOPICS: Record<string, Topic> = {
       `${P}/ai-document-data-intelligence/intelligent-document-processing`,
       `${P}/ai-document-data-intelligence/ai-data-extraction-software`,
       `${P}/ai-document-data-intelligence/ai-ocr-software`,
+      `${P}/ai-document-data-intelligence/ai-contract-analysis`,
     ],
     platforms: ['airtable', 'n8n'],
   },
@@ -161,6 +162,70 @@ export const TOPICS: Record<string, Topic> = {
 };
 
 
+
+// ─────────────────────────────────────────────────────────────
+// Product → solution hub: the one /solutions/<topic> page each product child links up to
+// ("The Service and Solution Behind It" cards, components/products/ProductPage.tsx).
+// Every entry is a product already listed in that topic's TOPICS[topic].products, so the link
+// runs both ways. Products with no matching solution topic are left out on purpose.
+// ─────────────────────────────────────────────────────────────
+const hub = (topic: string, products: string[]) => products.map((p) => [`${P}/${p}`, topic] as const);
+export const PRODUCT_SOLUTION_HUB: Record<string, string> = Object.fromEntries([
+  ...hub('ai-workflow-automation', [
+    'ai-workflow-business-process-automation/ai-workflow-automation-software',
+    'ai-workflow-business-process-automation/ai-task-automation',
+    'ai-workflow-business-process-automation/enterprise-workflow-automation',
+  ]),
+  ...hub('business-process-automation', [
+    'ai-workflow-business-process-automation/business-process-automation-software',
+    'ai-workflow-business-process-automation/intelligent-process-automation',
+    'general-ai-automation/ai-process-optimization',
+  ]),
+  ...hub('ai-agents', [
+    'ai-agents-platforms/ai-agent-development',
+    'ai-agents-platforms/autonomous-ai-agents',
+    'ai-agents-platforms/multi-agent-systems',
+    'ai-agents-platforms/enterprise-ai-agents',
+    'ai-agents-platforms/ai-agent-platform',
+  ]),
+  ...hub('ai-chatbots', [
+    'ai-customer-support/ai-chatbot-software',
+    'ai-customer-support/ai-virtual-assistant',
+    'ai-ecommerce-automation/ai-shopping-assistant',
+  ]),
+  ...hub('ai-voice-agents', ['ai-customer-support/ai-voice-agent']),
+  ...hub('customer-support-automation', [
+    'ai-customer-support/ai-customer-support-software',
+    'ai-customer-support/ai-customer-service-automation',
+  ]),
+  ...hub('appointment-booking-automation', ['ai-hr-recruitment/ai-interview-scheduling-software']),
+  ...hub('lead-generation-automation', [
+    'ai-sales-crm/ai-lead-generation-tools',
+    'ai-sales-crm/ai-lead-management-software',
+  ]),
+  ...hub('sales-automation', ['ai-sales-crm/ai-sales-automation-software', 'ai-sales-crm/ai-sales-assistant']),
+  ...hub('crm-automation', ['ai-sales-crm/ai-crm-software']),
+  ...hub('marketing-automation', [
+    'ai-marketing-automation/ai-marketing-automation-software',
+    'ai-marketing-automation/ai-email-automation',
+    'ai-marketing-automation/ai-campaign-management-software',
+    'ai-marketing-automation/ai-social-media-automation',
+    'ai-marketing-automation/ai-seo-automation-tools',
+  ]),
+  ...hub('document-automation', [
+    'ai-document-data-intelligence/ai-document-processing-software',
+    'ai-document-data-intelligence/intelligent-document-processing',
+    'ai-document-data-intelligence/ai-data-extraction-software',
+    'ai-document-data-intelligence/ai-ocr-software',
+    'ai-document-data-intelligence/ai-contract-analysis',
+  ]),
+  ...hub('invoice-automation', [
+    'ai-finance-accounting/ai-invoice-processing-software',
+    'ai-finance-accounting/ai-accounting-automation',
+    'ai-finance-accounting/ai-bookkeeping-software',
+  ]),
+  ...hub('reporting-automation', ['ai-finance-accounting/ai-financial-automation']),
+]);
 
 // ─────────────────────────────────────────────────────────────
 // Audience segments: /solutions/<type>/for-<segment>

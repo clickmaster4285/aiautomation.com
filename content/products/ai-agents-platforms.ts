@@ -2,27 +2,33 @@
 // Copy + SEO for /products/ai-agents-platforms (category parent).
 //
 // Accuracy rules for this page (keep them when editing):
-// - Primary keyword is "AI agents for business". Do NOT target "AI agent platform" as primary (the
-//   ai-agent-platform child owns it), nor "AI agent development" (owned by the ai-agent-development child).
-// - Only capabilities stated elsewhere on the site: custom agents built around the client’s workflow, tools,
-//   data and APIs; an agent understands a request, accesses information, chooses the next action within
-//   defined guardrails, completes multi-step tasks across connected systems and reports outcomes; human
-//   approval before important or sensitive actions; escalation with full context; narrow scope, action
-//   logging, monitoring and iteration after launch; RAG answers from the client’s documents with sources.
-// - Agents are explicitly NOT fully autonomous systems that run a business unsupervised. Multi-agent designs are
-//   NOT an established product: single well-scoped agents come first, coordinated agents are scoped per project.
-// - Systems named here are the ones named on the site: Salesforce, HubSpot, Zoho, SAP, NetSuite, Oracle,
-//   email, Slack, Microsoft Teams, helpdesks, cloud storage; REST APIs, webhooks, MCP connectors; models GPT
-//   (OpenAI), Claude, Gemini, open-source; frameworks LangChain, LlamaIndex, CrewAI, AutoGen; AWS, Azure, GCP.
-//   Connections are always phrased as "where APIs exist; confirmed in discovery".
-// - Industry applications are framed as general use or "scoped per project", not standard features.
-// - No statistics, percentages, time saved, prices, testimonials, case results, customer names,
-//   "leading/best" claims, certifications, compliance claims, uptime, guarantees or ongoing-support promises.
-// - Clickmasters is an agency that builds agents in the client’s environment — not a licensable agent platform.
+// - Category overview of AI agents for business: the three kinds of agent a business meets (personal agents
+//   staff use, agents built into licensed software, custom agents built on the business's own processes), when
+//   each fits, and how to keep every agent accounted for (an agent register). Introduces the five children and
+//   links to them, but does not target their primary keywords in headings.
+// - Message consistent with the workflow and finance parents: fixed workflows with AI steps usually beat agents
+//   for repeatable processes; agents suit open-ended tasks with a person reviewing the result.
+// - Capabilities stated are the ones on the site: agents built around the client's tools, data and APIs; read a
+//   request, gather information, choose the next allowed action, complete multi-step tasks and report; approval
+//   before important or sensitive actions; escalation with context; narrow scope, action logs, monitoring.
+// - Agents are NOT fully autonomous systems that run a business unsupervised. Multi-agent designs are scoped per
+//   project, after a single agent works.
+// - No statistics, prices, testimonials, certifications or guarantees about Clickmasters. Third-party facts
+//   (vendor agents and billing basis, analyst predictions, surveys, security statements) are dated and sourced in
+//   seo-content/products-ai-agents-platforms-seo/06. Vendor billing is stated as basis only, never price.
+// - Clickmasters is an agency that builds agents in the client's environment, not a licensable agent platform.
 //   The client pays platform and AI usage costs directly and owns the agents and documentation.
 //
-// Inline links use [anchor text](/path). This page contains EXACTLY FIVE contextual internal links,
-// one to each child page. There is no `related` grid on this page.
+// Keyword ownership (seo-content/products-ai-agents-platforms-seo/05): this page owns "AI agents for business",
+// "business AI agents", "AI agents and platforms", "types of AI agents for business", "built-in AI agents in
+// business software" and "AI agent register". The bare term "AI agents", examples and use cases belong to
+// /solutions/ai-agents; "AI agent development services" to /services/ai-agent-development; the children own
+// AI agent platform, AI agent development (process), autonomous AI agents, multi-agent systems and enterprise
+// AI agents (including "AI agent governance").
+//
+// Inline links use [anchor text](/path) and only work in rich fields: paragraphs, features.intro and
+// gettingStarted.intro. howItWorks/benefits/whyUs intros and every point or item description are plain
+// text. Every link used is listed in `internalLinks`.
 
 import type { HubSeo } from '@/lib/hub-seo';
 import type { ProductPageContent } from '@/content/products/types';
@@ -32,9 +38,9 @@ export const AI_AGENTS_PLATFORMS_PATH = '/products/ai-agents-platforms';
 export const aiAgentsPlatformsSeo: HubSeo = {
   name: 'AI Agents & Platforms',
   path: AI_AGENTS_PLATFORMS_PATH,
-  title: 'AI Agents for Business, Built in Your Tools | Clickmasters',
+  title: 'AI Agents for Business, Built and Governed | Clickmasters',
   description:
-    'AI agents for business that research, update records and handle multi-step tasks in your CRM, ERP and inbox, with guardrails, approvals and action logs.',
+    'AI agents for business: which jobs suit the agents your staff use, the ones in your software and custom agents, and how to keep every agent in check.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI Agents & Platforms', path: AI_AGENTS_PLATFORMS_PATH },
@@ -44,26 +50,38 @@ export const aiAgentsPlatformsSeo: HubSeo = {
 export const aiAgentsPlatformsKeywords = [
   'AI agents for business',
   'business AI agents',
-  'agentic AI solutions',
-  'AI agent automation',
   'AI agents and platforms',
-  'AI agents vs chatbots',
-  'AI agents for CRM and back-office work',
-  'AI agents with human approval',
-  'custom AI agents for small and mid-sized businesses',
-  'AI agent agency',
-  'hire a company to build AI agents',
+  'types of AI agents for business',
+  'built-in AI agents in business software',
+  'personal AI agents at work',
+  'AI agent register',
+  'keeping track of AI agents',
   'what can AI agents do for a business',
   'how do AI agents work',
 ];
 
-// The five contextual internal links used in the copy below (one per child page).
+// Contextual internal links used in the copy below (targets checked against content routes, 9 Dec 2026).
 export const internalLinks = [
-  { anchor: 'how an AI agent platform is put together', href: '/products/ai-agents-platforms/ai-agent-platform', section: 'What Are AI Agents for Business?' },
-  { anchor: 'how much autonomy an agent should really have', href: '/products/ai-agents-platforms/autonomous-ai-agents', section: 'Agents vs Chatbots vs Automated Workflows (explainer)' },
-  { anchor: 'multi-agent systems', href: '/products/ai-agents-platforms/multi-agent-systems', section: 'Match Your Agent Question to the Right Page (extras)' },
-  { anchor: 'enterprise AI agents with governance built in', href: '/products/ai-agents-platforms/enterprise-ai-agents', section: 'Systems Business AI Agents Connect To' },
-  { anchor: 'our AI agent development process', href: '/products/ai-agents-platforms/ai-agent-development', section: 'How We Put Your First AI Agent to Work' },
+  { anchor: 'AI agents', href: '/solutions/ai-agents', section: 'What Are AI Agents for Business?' },
+  { anchor: 'AI agent development services', href: '/services/ai-agent-development', section: 'What Are AI Agents for Business?' },
+  { anchor: 'AI agents and assistants', href: '/services/ai-agents-and-assistants', section: 'What Are AI Agents for Business?' },
+  { anchor: 'AI agents versus workflow automation', href: '/blog/ai-agents-vs-workflow-automation', section: 'Agent, Workflow or Both?' },
+  { anchor: 'AI workflow automation', href: '/solutions/ai-workflow-automation', section: 'Agent, Workflow or Both?' },
+  { anchor: 'AI knowledge assistants', href: '/services/ai-knowledge-assistants', section: 'What Business AI Agents Can Handle' },
+  { anchor: 'AI voice agents', href: '/services/ai-voice-agents', section: 'What Business AI Agents Can Handle' },
+  { anchor: 'how much autonomy an agent should have', href: '/products/ai-agents-platforms/autonomous-ai-agents', section: 'Where AI Agents Act and Where People Decide' },
+  { anchor: 'AI agent platform', href: '/products/ai-agents-platforms/ai-agent-platform', section: 'Three Kinds of AI Agent' },
+  { anchor: 'AI strategy and advisory', href: '/services/ai-strategy-advisory', section: 'Personal AI Agents Your Staff Already Use' },
+  { anchor: 'HubSpot', href: '/platforms/hubspot-automation-services', section: 'Agents Built Into the Software You License' },
+  { anchor: 'AI sales CRM', href: '/products/ai-sales-crm', section: 'Agents Built Into the Software You License' },
+  { anchor: 'AI customer support', href: '/products/ai-customer-support', section: 'Agents Built Into the Software You License' },
+  { anchor: 'our AI agent development process', href: '/products/ai-agents-platforms/ai-agent-development', section: 'When a Custom Agent Is Worth Building' },
+  { anchor: 'n8n', href: '/platforms/n8n-automation-services', section: 'When a Custom Agent Is Worth Building' },
+  { anchor: 'custom AI development', href: '/services/custom-ai-development', section: 'When a Custom Agent Is Worth Building' },
+  { anchor: 'enterprise AI agents', href: '/products/ai-agents-platforms/enterprise-ai-agents', section: 'Keep an Agent Register' },
+  { anchor: 'multi-agent systems', href: '/products/ai-agents-platforms/multi-agent-systems', section: 'Match Your Agent Question to the Right Page' },
+  { anchor: 'AI workflow and business process automation', href: '/products/ai-workflow-business-process-automation', section: 'When an AI Agent Is the Wrong Answer' },
+  { anchor: 'data and integration', href: '/services/data-and-integration', section: 'Systems Business AI Agents Connect To' },
 ] as const;
 
 export const aiAgentsPlatforms: ProductPageContent = {
@@ -71,50 +89,50 @@ export const aiAgentsPlatforms: ProductPageContent = {
 
   hero: {
     badge: 'AI Agents & Platforms',
-    heading: 'AI Agents for Business That Work Inside Your Existing Systems',
+    heading: 'AI Agents for Business, With Every Agent Accounted For',
     accentWords: 4,
     subheading:
-      'Clickmasters designs and builds AI agents around your workflow, your data and your tools. An agent reads the request, gathers what it needs from your CRM, inbox or ERP, takes the next sensible step within limits you set, and asks a person before anything important or sensitive happens.',
+      'Your business probably already has AI agents: the ones staff use in their own AI tools, and the ones your software vendors keep switching on. Clickmasters helps you decide which jobs each kind should do, builds custom agents where your own processes need them, and keeps every agent on a list with an owner, limits and a person approving anything that matters.',
     primaryCta: { text: 'Book a Free AI Agent Audit', href: '/free-automation-audit' },
     secondaryCta: { text: 'See How It Works', href: '#how-it-works' },
-    image: '/images/aiworkflow.webp',
+    image: '/images/products/ai-agents-platforms/og.webp',
     imageAlt:
-      'Illustration of a multi-step automated workflow across connected business apps with AI steps, representing AI agents working across a company’s systems',
-    imageWidth: 2560,
-    imageHeight: 1350,
-    marquee: ['Lead research', 'CRM updates', 'Support triage', 'Client onboarding', 'Back-office tasks', 'Exception handling'],
+      'AI agents for business by Clickmasters: personal, built-in and custom agents, each with an owner, limits and human approval',
+    imageWidth: 1200,
+    imageHeight: 630,
+    marquee: ['Personal AI agents', 'Built-in software agents', 'Custom agents', 'Agent register', 'Approvals and limits', 'Action logs'],
   },
 
   intro: {
     eyebrow: 'What It Is',
     heading: 'What Are AI Agents for Business?',
     paragraphs: [
-      'AI agents for business are software assistants that can carry a task through several steps on their own, inside limits you define. Ask one to qualify a new inbound lead and it can look the company up, check whether the contact already exists in your CRM, compare the details with your ideal customer profile, write a short summary and update the record. Where the next step matters, such as assigning the lead to a senior rep, it stops and asks.',
-      'What separates an agent from a script is that it can work with untidy inputs and choose between actions. A customer email might be a complaint, a billing question or a cancellation, written in any order and with half the details missing. An agent can read it, work out what is being asked, look up the order, and decide which of the actions you have allowed it to take fits best. A rule-based automation can only follow the path it was given.',
-      'This page is the overview of our AI agents and platforms range. It covers where agents help, how they work and where people stay in charge. If you want to understand the technical layers underneath, read about [how an AI agent platform is put together](/products/ai-agents-platforms/ai-agent-platform) before you choose tools.',
+      'AI agents for business are AI systems that carry a task through several steps inside limits you define. Ask one to qualify a new inbound lead and it can look the company up, check whether the contact already exists in your CRM, compare the details with your ideal customer profile, write a summary and update the record, stopping to ask before anything that matters, such as assigning the lead to a senior rep. Anthropic’s widely used definition separates the two ideas clearly: workflows are “orchestrated through predefined code paths”, while agents “dynamically direct their own processes and tool usage”. An agent chooses its next step; a workflow follows the one it was given.',
+      'Most businesses now meet agents in three forms. Staff use personal agents inside their own AI tools. Software vendors build agents into the CRM, help desk and office suite you already license. And some jobs need a custom agent built on your own processes and systems. This page is the overview of all three: what each kind is good for, what it costs to run in broad terms, and how to keep track of every agent once you have several. For examples of agents by department and industry, see our [AI agents](/solutions/ai-agents) page. If you already know you want one built, see our [AI agent development services](/services/ai-agent-development), part of our wider [AI agents and assistants](/services/ai-agents-and-assistants) work.',
+      'We are an automation agency, not an agent software vendor. We do not sell an agent platform or ask you to adopt one. We help you use the agents you already pay for sensibly, build custom agents in your own environment where they earn their place, and hand everything over with documentation.',
     ],
     problems: [
-      'Skilled staff spend hours researching leads, accounts or suppliers before they can act on them.',
-      'Support and operations inboxes need reading, investigating and routing before anyone can reply.',
-      'CRM and ERP records drift out of date because updating them is nobody’s main job.',
-      'Rule-based automations break the moment an email, document or request does not fit the template.',
-      'A chatbot was tried, but it could only answer questions and never actually finished a task.',
+      'Staff paste customer details into personal AI tools because nobody has said which tools are allowed.',
+      'A software vendor switched on agents, and the first sign was a credit meter on the invoice.',
+      'Nobody has a list of the agents in use, what each can read or what each can change.',
+      'An agent pilot impressed in a demo, but nobody owns it now that it runs every day.',
+      'Rule-based automations break the moment an email or request does not fit the template.',
     ],
   },
 
   explainer: {
     eyebrow: 'Know the Difference',
-    heading: 'Agents vs Chatbots vs Automated Workflows',
+    heading: 'Agent, Workflow or Both?',
     paragraphs: [
-      'The three terms are often used as if they mean the same thing, and that causes poor buying decisions. A chatbot holds a conversation and answers questions. An automated workflow follows fixed steps when a trigger fires: a form is submitted, so a record is created and an email goes out. An AI agent sits between the two. It understands a request in plain language like a chatbot, but it also takes actions in your systems like a workflow, and it can choose the order of those actions based on what it finds.',
-      'That flexibility is useful, but it is also why agents need firmer limits than either alternative. In practice, the agents we build combine all three ideas: fixed workflow steps for the predictable parts, an agent for the judgment-heavy middle, and a person at every point where a mistake would be costly. Before you decide on [how much autonomy an agent should really have](/products/ai-agents-platforms/autonomous-ai-agents), it helps to be clear which of the three your problem actually needs.',
+      'The first question is not which agent to buy but whether the job needs an agent at all. If the steps are the same every time, a fixed workflow is cheaper, faster and easier to test. If the steps are fixed but one of them involves reading an untidy email or document, a workflow with an AI step does the job: the AI reads and the rules decide. Our [AI workflow automation](/solutions/ai-workflow-automation) page covers those. An agent earns its place when the task is open-ended: the inputs are messy, there are several possible paths and the right next step depends on what it finds along the way.',
+      'In practice the best builds combine all three ideas: fixed steps for the predictable parts, an agent for the judgment-heavy middle, and a person at every point where a mistake would be costly. Our article on [AI agents versus workflow automation](/blog/ai-agents-vs-workflow-automation) goes through the difference in more detail. Most of the processes we automate end up as workflows with one or two AI steps, and that is a good outcome, not a compromise.',
     ],
     points: [
-      { title: 'Chatbot', description: 'Answers questions in a conversation. Useful for information, but it does not usually change anything in your systems.' },
-      { title: 'Automated Workflow', description: 'Runs the same steps every time a trigger fires. Reliable and cheap, but stuck when the input does not match the rule.' },
-      { title: 'AI Agent', description: 'Interprets the request, gathers information, picks the next allowed action and carries the task across several systems.' },
-      { title: 'Best Fit for an Agent', description: 'Tasks with messy inputs, several possible paths and a clear definition of what “done” looks like.' },
-      { title: 'Better Left to a Workflow', description: 'Tasks where the steps never change. Adding an agent there only adds cost and unpredictability.' },
+      { title: 'Fixed Workflow', description: 'The same steps every time a trigger fires. Reliable and cheap, but stuck when the input does not match the rule.' },
+      { title: 'Workflow With AI Steps', description: 'Fixed steps, with AI reading emails or documents into fields. The right answer for most repeatable processes.' },
+      { title: 'AI Agent', description: 'Interprets the request, gathers information and picks the next allowed action across several systems.' },
+      { title: 'Agent With Review', description: 'An agent prepares the work and a person approves the result. The usual shape for open-ended tasks.' },
+      { title: 'Rule of Thumb', description: 'Use the simplest option that does the job, and add autonomy only when the simpler one clearly falls short.' },
     ],
   },
 
@@ -122,13 +140,13 @@ export const aiAgentsPlatforms: ProductPageContent = {
     eyebrow: 'Capabilities',
     heading: 'What Business AI Agents Can Handle',
     intro:
-      'Each agent is built for one clearly scoped job and given only the tools and data that job requires. These are the capabilities we combine most often, chosen per agent rather than switched on by default.',
+      'Each agent is built for one clearly scoped job and given only the tools and data that job needs. These are the capabilities we combine most often, chosen per agent rather than switched on by default. Agents that answer staff questions from your documents are covered on our [AI knowledge assistants](/services/ai-knowledge-assistants) page, and agents that answer the phone on our [AI voice agents](/services/ai-voice-agents) page.',
     items: [
       { title: 'Request Understanding', description: 'Reads emails, tickets, chat messages and form notes written in ordinary language and works out what is being asked.' },
-      { title: 'Information Gathering', description: 'Looks up records in your CRM, ERP, helpdesk or database so it acts on current facts, not assumptions.' },
+      { title: 'Information Gathering', description: 'Looks up records in your CRM, ERP, help desk or database so it acts on current facts, not assumptions.' },
       { title: 'Answers From Your Documents', description: 'Searches your policies, manuals and past files and answers with a reference to the source it used.' },
       { title: 'Multi-Step Task Completion', description: 'Carries a task through several actions in sequence, such as checking, updating, drafting and notifying.' },
-      { title: 'Record Updates', description: 'Writes notes, statuses and fields back into connected systems so records stay current without manual entry.' },
+      { title: 'Record Updates', description: 'Writes notes, statuses and fields back into connected systems, but only the fields it is allowed to change.' },
       { title: 'Drafting for Review', description: 'Prepares replies, summaries and outreach drafts for a person to edit and send.' },
       { title: 'Approval Requests', description: 'Pauses before important or sensitive actions and sends the proposed step to the right person to approve.' },
       { title: 'Escalation With Context', description: 'Hands stuck cases to a person with what it tried, what it found and where it stopped.' },
@@ -152,7 +170,7 @@ export const aiAgentsPlatforms: ProductPageContent = {
   },
 
   benefits: {
-    eyebrow: 'Benefits',
+    eyebrow: 'What Changes',
     heading: 'What AI Agents Change for Your Team',
     intro:
       'The value of an agent is not that it replaces people. It is that the research, lookups and record-keeping around a decision are done before a person arrives to make it.',
@@ -161,8 +179,8 @@ export const aiAgentsPlatforms: ProductPageContent = {
       { title: 'Systems That Stay Current', description: 'Agents write their findings back into the CRM or ERP as part of the task, so records do not lag behind reality.' },
       { title: 'Fewer Dead Ends', description: 'Requests that do not fit a template are interpreted rather than dropped, so less work falls through the gaps.' },
       { title: 'Consistent Handling', description: 'Every request is checked against the same information and rules, whoever happens to be on shift.' },
-      { title: 'Clear Accountability', description: 'Action logs and approval records show exactly what the agent did and who signed off on what.' },
-      { title: 'Room to Grow', description: 'Higher volumes of routine requests are absorbed by the agent while your team focuses on the harder cases.' },
+      { title: 'Clear Accountability', description: 'Each agent has an owner, and action logs and approval records show what it did and who signed off.' },
+      { title: 'No Surprise Bills', description: 'Each agent has an expected monthly usage and a run limit, so costs are watched rather than discovered.' },
     ],
   },
 
@@ -170,8 +188,8 @@ export const aiAgentsPlatforms: ProductPageContent = {
     eyebrow: 'Guardrails and Oversight',
     heading: 'Where AI Agents Act and Where People Decide',
     paragraphs: [
-      'An AI agent is not a fully autonomous system that runs your business unsupervised, and we do not build it as one. Each agent has a narrow job, a short list of actions it may take and a clear rule for when to stop and ask. Reading, looking up and drafting are usually safe to leave with the agent. Changing money, contracts, customer commitments or anything hard to undo goes to a person first.',
-      'Those limits are set in discovery and written down before the build starts. After launch, every action is logged and the agent is monitored, so you can see where it hesitates, where it escalates and where its instructions need tightening. Iteration after launch is part of the plan, with its scope agreed in your quote.',
+      'An AI agent is not a fully autonomous system that runs your business unsupervised, and we do not build it as one. Each agent has a narrow job, a short list of actions it may take and a clear rule for when to stop and ask. Reading, looking up and drafting are usually safe to leave with the agent. Changing money, contracts, customer commitments or anything hard to undo goes to a person first. Deciding [how much autonomy an agent should have](/products/ai-agents-platforms/autonomous-ai-agents) is a choice made task by task, not once for the whole business.',
+      'Those limits are enforced by the systems the agent uses, not only by instructions to the model. OWASP’s 2025 guidance on what it calls excessive agency says the same thing: give an agent only the functions and permissions it needs, require a person to approve high-impact actions, and enforce authorization in the downstream systems rather than relying on the model to police itself. So an agent that may only draft replies gets an account that cannot send them. After launch, every action is logged and the agent is reviewed, so you can see where it hesitates, where it escalates and where its instructions need tightening.',
     ],
     aiDoes: [
       'Reads and interprets incoming requests',
@@ -182,43 +200,107 @@ export const aiAgentsPlatforms: ProductPageContent = {
       'Escalates unclear cases with full context',
     ],
     peopleDo: [
-      'Define the agent’s job, tools and limits',
+      'Define each agent’s job, tools and limits',
+      'Own each agent and review what it does',
       'Approve important or sensitive actions',
       'Handle escalations and exceptions',
-      'Review logs and decide what changes next',
+      'Decide which agents staff may use',
     ],
   },
 
   spotlight: {
-    eyebrow: 'Use Cases',
-    heading: 'Where AI Agents for Business Earn Their Place',
+    eyebrow: 'Know the Three Kinds',
+    heading: 'Three Types of AI Agents for Business, and Which Jobs Suit Each',
     paragraphs: [
-      'The best first agent sits on a task that is frequent, needs some reading or judgment, and currently eats into the time of someone skilled. Lead research and qualification is a common example. A sales development rep might spend the first part of each day looking up new sign-ups, checking company size and industry, and deciding who deserves a call. An agent can do that groundwork overnight and leave a ranked, annotated list in the CRM by morning.',
-      'Support triage is another. Instead of a person reading every ticket to work out what it is about, an agent investigates first: it reads the message, pulls up the customer’s orders and history, drafts a likely reply and routes the ticket to the right queue. The agent does the investigation; your support team keeps the conversation.',
+      'Personal agents live inside the AI tools individual staff use, such as ChatGPT, Claude, Gemini or Microsoft Copilot. They can browse, research, fill in forms and work through files on one person’s behalf, with that person watching. They are good for one-off, individual work: researching a market, preparing a meeting, tidying a spreadsheet. They are a poor fit for anything that runs every day for the business, because they belong to one person, depend on their login and leave no shared record.',
+      'Built-in agents come with software you already license: agents inside your CRM, help desk, office suite or accounting system, which vendors have been adding quickly since 2025. Built-in agents are quick to switch on and already have access to that vendor’s data, but they only see that one system and they are billed on the vendor’s meter. Custom agents are built on your own processes, across several systems, with the model, rules and limits you choose. They take longer to build and need an owner, but they can do work no single vendor’s agent can reach. Our [AI agent platform](/products/ai-agents-platforms/ai-agent-platform) page explains what a custom agent is built from.',
+      'Most businesses end up with all three. The useful decisions are which jobs go to which kind, what each agent may touch, and who owns it.',
     ],
     points: [
-      { title: 'Sales and Lead Research', description: 'Account research, lead qualification, CRM updates and outreach preparation for reps to review.' },
-      { title: 'Support Triage', description: 'Tickets read, investigated against order and account data, drafted and routed to the right person.' },
-      { title: 'Back-Office Work', description: 'Invoice processing, reconciliation checks and record updates, with exceptions sent to the finance team.' },
-      { title: 'Onboarding and Documents', description: 'Client onboarding steps and document-driven processes moved forward, with gaps chased and flagged.' },
+      { title: 'Personal Agents', description: 'One person’s AI tool working on their behalf, for individual, supervised, one-off tasks.' },
+      { title: 'Built-In Agents', description: 'Agents inside the CRM, help desk or suite you license, working on that vendor’s data and meter.' },
+      { title: 'Custom Agents', description: 'Agents built on your processes across several systems, with your rules, model and limits.' },
+      { title: 'The Order', description: 'Use built-in agents where one system holds the job, and build custom only where the work crosses systems.' },
     ],
   },
 
   extras: [
     {
-      eyebrow: 'Industry Applications',
-      heading: 'How Different Industries Use Business AI Agents',
+      eyebrow: 'Personal Agents',
+      heading: 'Personal AI Agents at Work: What Your Staff Already Use',
       accentWords: 3,
       paragraphs: [
-        'The underlying pattern is the same across sectors: read a request, gather facts, take a permitted step, involve a person where it counts. What changes is the data, the systems and where the line for human approval sits. A software company may let an agent update a trial account’s CRM fields freely, while a law firm will want every outgoing document reviewed by an attorney.',
-        'The examples below are general applications we see in each sector. Which of them suits your business, and with which systems, is scoped per project in discovery rather than offered as a ready-made package.',
+        'Whether or not you have an AI policy, your staff are probably already using AI. Microsoft and LinkedIn’s 2024 Work Trend Index, published in May 2024, found that 78 percent of AI users were bringing their own AI tools to work. Since then those tools have gained agent features. OpenAI launched ChatGPT agent in July 2025, which can browse, use files and complete tasks, and which asks for permission before actions of consequence. Browser agents that click through websites on a user’s behalf followed from several vendors.',
+        'The risk is not that these tools are bad. It is that an agent reading web pages and emails can be tricked by instructions hidden in them, a problem called prompt injection. OpenAI wrote in December 2025 that prompt injection, much like scams and social engineering on the web, is unlikely to ever be fully solved. The danger is greatest when one agent has access to private data, reads untrusted content and can send information out. So the controls are simple: approved tools only, on business accounts where your data is not used for training; a short list of which connections to email, drive and CRM staff may switch on; no client or personal data in personal accounts; and nothing sent, bought or deleted by an agent without the person checking first. If you need that written down as a policy, our [AI strategy and advisory](/services/ai-strategy-advisory) work covers it.',
       ],
       points: [
-        { title: 'SaaS Companies', description: 'Trial sign-up research, account health summaries for customer success and ticket triage against product usage data.' },
-        { title: 'Ecommerce', description: 'Order status questions investigated against the store and shipping data, with refunds and exceptions left to staff.' },
-        { title: 'Professional Services', description: 'Client onboarding packs chased and checked, and project records updated from emails and meeting notes.' },
-        { title: 'Finance and Accounting', description: 'Supplier queries answered from the accounting system and reconciliation exceptions prepared for review.' },
-        { title: 'Law Firms', description: 'Searching the firm’s own case files and precedents for a fee earner, with every legal decision kept with an attorney.' },
+        { title: 'Approved Tools', description: 'A named list of AI tools staff may use, on business accounts with training on your data switched off.' },
+        { title: 'Allowed Connections', description: 'Which email, drive, calendar and CRM connections may be switched on, and for whom.' },
+        { title: 'Data Rules', description: 'No client, employee or payment data in personal accounts or unapproved tools.' },
+        { title: 'Check Before It Acts', description: 'Agents may research and draft; sending, buying and deleting stay with the person.' },
+      ],
+    },
+    {
+      eyebrow: 'Built-In Agents',
+      heading: 'Agents Built Into the Software You License, as of December 2026',
+      accentWords: 4,
+      paragraphs: [
+        'The second kind arrives with your existing software, usually with its own meter. In [HubSpot](/platforms/hubspot-automation-services), all AI agents have used HubSpot Credits since 23 July 2026: the Customer Agent is charged per resolved conversation and the Prospecting Agent per lead it writes outreach for, and the Prospecting Agent can be set to send emails without review. HubSpot also lets you cap how many times each agent runs per month. Salesforce sells Agentforce per conversation, in Flex Credits per action or as per-user licences. Microsoft bills Copilot Studio agents in Copilot Credits; employee-facing use by a Microsoft 365 Copilot-licensed user, under that user’s own identity, is included, while autonomous runs are billed. Google licenses Gemini Enterprise mainly per user, with pay-as-you-go charges above pooled quotas. Help desks charge their own way, often per resolution.',
+        'Two things follow. First, a built-in agent is often the cheapest way to automate a job that lives inside one system, so check what you already license before building anything. Our [AI sales CRM](/products/ai-sales-crm) and [AI customer support](/products/ai-customer-support) pages cover the CRM and help desk agents in more depth. Second, every one of these needs the same care as a custom agent: someone decides which agents are switched on, what they may do without review, what the monthly limit is and who reads the results. We keep review on for anything that speaks to customers until the agent has earned more trust.',
+      ],
+      points: [
+        { title: 'HubSpot', description: 'Agents use HubSpot Credits since 23 July 2026; per resolved conversation or per lead; monthly run caps per agent.' },
+        { title: 'Salesforce', description: 'Agentforce per conversation, Flex Credits per action, or per-user licences.' },
+        { title: 'Microsoft', description: 'Copilot Studio agents in Copilot Credits; licensed users’ own employee-facing use included, autonomous runs billed.' },
+        { title: 'Google', description: 'Gemini Enterprise licensed mainly per user, with pay-as-you-go above pooled quotas.' },
+        { title: 'The Same Care', description: 'Owner, allowed actions, review setting and a monthly limit for every built-in agent you switch on.' },
+      ],
+    },
+    {
+      eyebrow: 'Custom Agents',
+      heading: 'When a Custom Agent Is Worth Building',
+      accentWords: 4,
+      paragraphs: [
+        'A custom agent is worth building when the job crosses systems no single vendor covers, when your rules are more specific than a built-in agent allows, when data must stay in your own environment, or when the volume makes a per-conversation or per-action meter more expensive than paying for model usage directly. A custom agent can be built on a workflow platform with agent features, such as [n8n](/platforms/n8n-automation-services), or in code with an agent framework on your own cloud account, which our [custom AI development](/services/custom-ai-development) work covers.',
+        'Two design choices keep a custom agent useful for years. The first is not to tie it to one model provider. Providers retire products on their own schedule: OpenAI shut down its Assistants API on 26 August 2026, so agents built on it had to be moved. We keep the model behind a layer that can be swapped, and keep a set of test cases to re-run after any change of model, prompt or tool. The second is to estimate the cost per completed task before building, since an agent may call the model many times for one task. The steps of a build, from discovery to launch, are set out in [our AI agent development process](/products/ai-agents-platforms/ai-agent-development).',
+      ],
+      points: [
+        { title: 'Crosses Systems', description: 'The task needs data or actions in several systems that no single vendor’s agent can reach.' },
+        { title: 'Your Rules', description: 'Approval points and limits more specific than a built-in agent’s settings allow.' },
+        { title: 'Your Environment', description: 'Data must stay in your own cloud account, region or servers.' },
+        { title: 'Swappable Model', description: 'The model can be changed without a rebuild, with test cases re-run after every change.' },
+        { title: 'Cost per Task', description: 'Model and platform usage per completed task estimated before building and tracked after.' },
+      ],
+    },
+    {
+      eyebrow: 'Agent Register',
+      heading: 'Keep an Agent Register: Every Agent, Its Owner and Its Limits',
+      accentWords: 4,
+      paragraphs: [
+        'Once a business has more than a handful of agents, of all three kinds, the main risk is not one agent going wrong. It is nobody knowing what is running. Keeping track of AI agents starts with a simple register, which solves most of that. For each agent it records the name, the kind, the job, the owner, what it can read, what it can change, what needs approval, what data leaves your systems, the monthly usage limit, the date of the last review and how to switch it off. For a small business a shared spreadsheet is enough. Large Microsoft customers now have a product for it: Microsoft Agent 365, generally available since 1 May 2026, is sold per user as a control plane to observe, govern and secure agents, including discovery of unregistered agents in preview.',
+        'The register is also where weak agents get retired. Many agent pilots look good in a demo and then quietly cost money with no one checking whether they still earn their place. An agent with an owner, a usage limit and a review date is much easier to judge honestly: if it is not doing its job, it is switched off. Larger organizations rolling agents out across departments need more than a list, with role-based access, staged rollout and sign-off from IT and security, which is the subject of our [enterprise AI agents](/products/ai-agents-platforms/enterprise-ai-agents) page.',
+      ],
+      points: [
+        { title: 'What and Who', description: 'Agent name, kind, job and the named person who owns it.' },
+        { title: 'What It Touches', description: 'Systems it can read, fields it can change and data that leaves your environment.' },
+        { title: 'Limits', description: 'Actions that need approval, the monthly usage limit and how to switch it off.' },
+        { title: 'Reviews', description: 'Date of the last review, what changed and whether the agent is still earning its place.' },
+      ],
+    },
+    {
+      eyebrow: 'Worked Example',
+      heading: 'Worked Example: An Insurance Broker Sorting Out Its Agents',
+      accentWords: 3,
+      paragraphs: [
+        'This is an illustration, not a client case. A 40-person commercial insurance broker runs Microsoft 365, a broker management system and HubSpot for new business. A quick survey shows that a dozen staff use personal AI tools, some with client policy documents pasted in. HubSpot’s agents are available but unused, and a director wants one AI agent to “handle renewals”.',
+        'The first step is a register and a policy. Staff get one approved AI tool on business accounts, client documents stay out of personal accounts, and nobody connects their mailbox to an agent without sign-off. Next, the built-in layer: HubSpot’s agents stay switched off for now, because new-business enquiries are low volume and handled well by a person. The renewal job is split. A fixed workflow runs the predictable part, listing policies due in 90 days and creating a task for each broker. A custom agent does the open-ended part: for each renewal it gathers the policy, the claims history and recent correspondence from the broker system and mailbox, and drafts a renewal summary with questions for the client. The broker reviews every summary, and nothing goes to an insurer or client without the broker sending it.',
+        'Each agent and workflow goes in the register with an owner, a usage limit and a monthly review. After the first quarter, the director has a short report: how many summaries the brokers accepted, how many they rewrote and what each cost to produce. That report, not the demo, decides whether the agent stays.',
+      ],
+      points: [
+        { title: 'Starting Point', description: 'Personal AI tools with client data, unused built-in agents and one vague request for an agent.' },
+        { title: 'Register and Policy', description: 'One approved tool, data rules and sign-off for any agent connected to a mailbox.' },
+        { title: 'Split the Job', description: 'A workflow for the fixed renewal steps; a custom agent for gathering and drafting.' },
+        { title: 'What Stays Human', description: 'Every renewal summary, every message to an insurer or client, and the decision to keep the agent.' },
       ],
     },
     {
@@ -226,12 +308,12 @@ export const aiAgentsPlatforms: ProductPageContent = {
       heading: 'Match Your Agent Question to the Right Page',
       accentWords: 3,
       paragraphs: [
-        'AI agents raise different questions depending on where you are. Some teams are still working out what an agent could do for them; others already have a use case and want to know what it will be built on, how it will be governed or who should build it. The five pages in this range are split by those questions.',
-        'Most businesses should start with one well-scoped agent before considering [multi-agent systems](/products/ai-agents-platforms/multi-agent-systems), where several specialized agents share a process. That design is worth it for some workflows, but it is scoped per project, and a single agent that works reliably is the right foundation either way.',
+        'AI agents raise different questions depending on where you are. Some teams are still working out what an agent could do for them; others already have a use case and want to know what it will be built on, how much it should do alone or how to govern many of them. The five pages in this range are split by those questions.',
+        'Most businesses should start with one well-scoped agent before considering [multi-agent systems](/products/ai-agents-platforms/multi-agent-systems), where several specialist agents share a process. That design is worth it for some processes, but it is scoped per project, and a single agent that works reliably is the right foundation either way.',
       ],
       points: [
         { title: '“What would we build it on?”', description: 'AI Agent Platform: the model, tools, retrieval, guardrails, monitoring and deployment that make up an agent stack.' },
-        { title: '“Who builds it, and how?”', description: 'AI Agent Development: our service from discovery and prototype through integration, testing and launch.' },
+        { title: '“How would the build run?”', description: 'AI Agent Development: the stages from discovery and prototype through integration, testing and launch.' },
         { title: '“How much should it do on its own?”', description: 'Autonomous AI Agents: levels of autonomy, guardrails and when an agent should stop and escalate.' },
         { title: '“One agent isn’t enough for this process”', description: 'Multi-Agent Systems: when coordinated specialist agents help, and when a single agent is the better answer.' },
         { title: '“We need this across departments”', description: 'Enterprise AI Agents: ownership, role-based access, approvals, logs and staged rollout in larger organizations.' },
@@ -242,12 +324,12 @@ export const aiAgentsPlatforms: ProductPageContent = {
       heading: 'When an AI Agent Is the Wrong Answer',
       accentWords: 3,
       paragraphs: [
-        'Not every problem needs an agent. If the steps are always the same, a standard automated workflow is cheaper, faster and easier to maintain. If the task needs real expertise or relationships, an agent may help with preparation but should not own the outcome. We would rather tell you that in an audit than build something more complex than the job requires.',
-        'Agents also depend on access. If the information an agent needs lives only in someone’s head, or in a system with no API or export, the first step may be getting that data into a usable place, not building the agent itself.',
+        'Not every problem needs an agent. If the steps are always the same, a standard workflow is cheaper, faster and easier to maintain, and our [AI workflow and business process automation](/products/ai-workflow-business-process-automation) range covers that kind of work. If the task needs real expertise or relationships, an agent may help with preparation but should not own the outcome. If a built-in agent in software you already pay for does the job, a custom build is wasted money. We would rather tell you that in an audit than build something more complex than the job requires.',
+        'Agents also depend on access. If the information an agent needs lives only in someone’s head, or in a system with no API or export, the first step is getting that data into a usable place. And we do not build agents that make decisions about people, money or legal matters without a person approving them, or agents that run unsupervised.',
       ],
       points: [
-        { title: 'Fixed, Predictable Steps', description: 'A rule-based workflow will do the job with less cost and less to go wrong.' },
-        { title: 'Rare Tasks', description: 'Something done a few times a year rarely justifies the design and testing an agent needs.' },
+        { title: 'Fixed, Predictable Steps', description: 'A rule-based workflow does the job with less cost and less to go wrong.' },
+        { title: 'Already Licensed', description: 'A built-in agent in software you pay for covers the job inside one system.' },
         { title: 'No Reachable Data', description: 'An agent cannot act on information it cannot access, so the data question comes first.' },
         { title: 'High-Stakes Judgment', description: 'Legal, financial or personnel decisions stay with qualified people, with the agent preparing the groundwork.' },
       ],
@@ -258,12 +340,12 @@ export const aiAgentsPlatforms: ProductPageContent = {
     eyebrow: 'Who It Is For',
     heading: 'Who Uses AI Agents for Business',
     items: [
-      { title: 'Business Owners', description: 'Owners who want routine research, follow-up and record-keeping handled without adding headcount for it.' },
+      { title: 'Business Owners', description: 'Owners who want routine research, follow-up and record-keeping handled, and want to know which AI tools staff are using.' },
       { title: 'Operations Managers', description: 'Managers whose teams lose time investigating requests before they can act on them.' },
-      { title: 'Sales and RevOps Leaders', description: 'Teams that want leads researched, qualified and logged in the CRM before reps pick them up.' },
-      { title: 'Support Leads', description: 'Support managers who want tickets investigated and routed so agents can focus on the reply.' },
+      { title: 'Sales and RevOps Leaders', description: 'Teams deciding between the CRM’s own agents and a custom agent for research and qualification.' },
+      { title: 'Support Leads', description: 'Support managers who want tickets investigated and routed so people can focus on the reply.' },
       { title: 'Finance and Back-Office Teams', description: 'Teams handling supplier queries, record updates and exceptions across accounting and ERP systems.' },
-      { title: 'IT and Digital Leaders', description: 'Decision-makers who want agents built inside their own environment, with access and logging they control.' },
+      { title: 'IT and Digital Leaders', description: 'Decision-makers who want an agent register, clear permissions and agents built inside their own environment.' },
     ],
   },
 
@@ -271,31 +353,31 @@ export const aiAgentsPlatforms: ProductPageContent = {
     eyebrow: 'Integrations',
     heading: 'Systems Business AI Agents Connect To',
     paragraphs: [
-      'An agent is only as useful as the systems it can reach. We connect agents to CRMs such as Salesforce, HubSpot and Zoho, ERPs such as SAP, NetSuite and Oracle, internal APIs and databases, email, Slack, Microsoft Teams, helpdesks and cloud storage, wherever an API exists. Connections run through REST APIs, webhooks and MCP connectors, and each agent is given only the access its job needs. What can be connected in your stack is confirmed in discovery.',
-      'The model is chosen per task and cost: GPT from OpenAI, Claude, Gemini or an open-source model. Agents are deployed in your environment on AWS, Azure or GCP with role-based access. For larger organizations rolling agents out across several teams, our page on [enterprise AI agents with governance built in](/products/ai-agents-platforms/enterprise-ai-agents) covers ownership, approvals and staged rollout.',
+      'An agent is only as useful as the systems it can reach. We connect agents to CRMs such as Salesforce, HubSpot and Zoho, ERPs such as SAP, NetSuite and Oracle, internal APIs and databases, email, Slack, Microsoft Teams, help desks and cloud storage, wherever an API exists. Connections run through REST APIs, webhooks and MCP connectors, and each agent gets only the access its job needs. What can be connected in your stack is confirmed in discovery.',
+      'The model is chosen per task and cost: GPT from OpenAI, Claude from Anthropic, Gemini from Google or an open-source model. Custom agents run in your own environment on AWS, Azure or GCP, or on a workflow platform you control. Where an agent needs clean data from several systems first, our [data and integration](/services/data-and-integration) work covers getting it there.',
     ],
     groups: [
       { label: 'CRMs', items: ['Salesforce', 'HubSpot', 'Zoho'] },
       { label: 'ERPs and Data', items: ['SAP', 'NetSuite', 'Oracle', 'Internal APIs', 'Databases'] },
-      { label: 'Communication', items: ['Email', 'Slack', 'Microsoft Teams', 'Helpdesks', 'Cloud storage'] },
-      { label: 'AI Models', items: ['OpenAI GPT', 'Claude', 'Gemini', 'Open-source models'] },
-      { label: 'Frameworks and Connectors', items: ['LangChain', 'LlamaIndex', 'CrewAI', 'AutoGen', 'REST APIs', 'Webhooks', 'MCP'] },
+      { label: 'Communication', items: ['Email', 'Slack', 'Microsoft Teams', 'Help desks', 'Cloud storage'] },
+      { label: 'AI Models', items: ['OpenAI GPT', 'Anthropic Claude', 'Google Gemini', 'Open-source models'] },
+      { label: 'Frameworks and Connectors', items: ['n8n', 'LangChain', 'LlamaIndex', 'CrewAI', 'AutoGen', 'MCP', 'REST APIs', 'Webhooks'] },
       { label: 'Cloud', items: ['AWS', 'Azure', 'GCP'] },
     ],
   },
 
   whyUs: {
     eyebrow: 'Why Clickmasters',
-    heading: 'Why Build Your AI Agents With Clickmasters',
+    heading: 'Why Work With Clickmasters on AI Agents',
     intro:
-      'Clickmasters is an AI automation agency, not an agent software vendor. We build each agent around your process and hand it over running in your environment.',
+      'Clickmasters is an AI automation agency, not an agent software vendor, so our advice follows the job, not a licence.',
     items: [
-      { title: 'Built Around Your Workflow', description: 'Every agent is designed for your tools, data and rules rather than adapted from a generic template.' },
-      { title: 'Narrow Scope First', description: 'We start with one clearly defined job, prove it works, then widen what the agent handles.' },
-      { title: 'Guardrails From Day One', description: 'Approval points, action limits and escalation rules are part of the design, not added after a mistake.' },
-      { title: 'Model-Agnostic', description: 'We pick the model that suits each task and its cost, and can change it later without starting over.' },
-      { title: 'Visible Behavior', description: 'Action logs and monitoring show what the agent did, so you are never guessing.' },
-      { title: 'You Own the Result', description: 'The agent, its configuration and documentation are yours, and you pay platform and AI usage costs directly.' },
+      { title: 'All Three Kinds', description: 'We look at personal, built-in and custom agents together, not only the ones we would build.' },
+      { title: 'What You License First', description: 'We check the agents your current software already includes before suggesting a custom build.' },
+      { title: 'Workflow Where It Fits', description: 'If a fixed workflow with an AI step does the job, that is what we recommend.' },
+      { title: 'Guardrails From Day One', description: 'Owners, permissions, approval points and usage limits are part of the design, not added after a mistake.' },
+      { title: 'Model-Agnostic', description: 'We pick the model that suits each task and its cost, and build so it can be changed later.' },
+      { title: 'You Own the Result', description: 'Agents, register, configuration and documentation are yours, and you pay platform and AI usage costs directly.' },
     ],
   },
 
@@ -303,84 +385,122 @@ export const aiAgentsPlatforms: ProductPageContent = {
     eyebrow: 'Getting Started',
     heading: 'How We Put Your First AI Agent to Work',
     intro:
-      'We begin with a single task that matters, prove it with a working prototype and only then build it out. For the full detail of each stage, see [our AI agent development process](/products/ai-agents-platforms/ai-agent-development).',
+      'We begin with what you already have, then pick one task that matters and prove it before building out. Each step has a gate: you approve the register and policy, the job description and the usage estimate before anything is built.',
     steps: [
-      { title: 'Free Audit', description: 'We look at where your team spends time reading, researching and updating, and pick a candidate task.' },
-      { title: 'Discovery', description: 'The task, systems, data, allowed actions and approval points are mapped and agreed in writing.' },
-      { title: 'Prototype', description: 'A working proof of concept runs on real examples so you can judge its output before full development.' },
-      { title: 'Build and Integrate', description: 'The agent is developed and connected to your systems with only the access it needs.' },
-      { title: 'Test and Launch', description: 'Normal, unusual and failure cases are tested before the agent goes live in your environment.' },
-      { title: 'Monitor and Improve', description: 'Logs and escalations are reviewed after launch and the agent is refined, within the scope of your quote.' },
+      { title: 'Free Audit', description: 'We list the AI tools and agents already in use or licensed, and where your team spends time reading, researching and updating.' },
+      { title: 'Register and Policy', description: 'Every agent goes on a register with an owner, and we agree which tools and connections staff may use.' },
+      { title: 'Choose the Kind', description: 'For the first task we decide: workflow, built-in agent or custom agent, with a usage estimate.' },
+      { title: 'Prototype', description: 'A working proof of concept runs on real past examples so you can judge its output before full build.' },
+      { title: 'Build and Launch', description: 'The agent is set up or built with only the access it needs, tested on normal, unusual and failure cases, then launched in stages.' },
+      { title: 'Review', description: 'Logs, escalations and usage are reviewed after launch, and the register is updated, within the scope of your quote.' },
     ],
-    note: 'Your written quote covers scope, platforms, deliverables, usage costs and timeline for each stage.',
+    note: 'Your written quote covers scope, platforms, deliverables, estimated usage costs and timeline for each stage.',
   },
 
   cta: {
-    bandHeading: 'Find the task your first agent should take on',
-    heading: 'Give Your Team an Agent That Does the Groundwork',
+    bandHeading: 'Find out which agents you already have',
+    heading: 'Put Every AI Agent to Work, and Keep Each One in Check',
     description:
-      'Book a free, no-obligation AI agent audit. We will look at the work your team repeats, tell you honestly whether an agent, a simple workflow or neither is the right fit, and show what a first agent could take on.',
+      'Book a free, no-obligation AI agent audit. We will list the agents your team and your software already use, tell you honestly whether a workflow, a built-in agent, a custom agent or nothing is the right fit for your first task, and show how to keep every agent accounted for.',
     primary: { text: 'Book a Free Audit', href: '/free-automation-audit' },
     secondary: { text: 'Contact the Team', href: '/contact' },
   },
 
+  related: {
+    eyebrow: 'AI Agents & Platforms',
+    heading: 'Five Ways Into AI Agents',
+    intro: 'Each page answers one question about agents, from what they are built on to how they run across an organization.',
+    items: [
+      {
+        title: 'AI Agent Platform',
+        description: 'The model, tools, retrieval, guardrails, monitoring and deployment that make up an agent stack.',
+        href: '/products/ai-agents-platforms/ai-agent-platform',
+      },
+      {
+        title: 'AI Agent Development',
+        description: 'How a build runs, from discovery and prototype through integration, testing and launch.',
+        href: '/products/ai-agents-platforms/ai-agent-development',
+      },
+      {
+        title: 'Autonomous AI Agents',
+        description: 'Levels of autonomy, guardrails, and when an agent should stop and hand over to a person.',
+        href: '/products/ai-agents-platforms/autonomous-ai-agents',
+      },
+      {
+        title: 'Multi-Agent Systems',
+        description: 'When coordinated specialist agents help a process, and when a single agent is the better answer.',
+        href: '/products/ai-agents-platforms/multi-agent-systems',
+      },
+      {
+        title: 'Enterprise AI Agents',
+        description: 'Ownership, role-based access, approvals, logs and staged rollout across departments.',
+        href: '/products/ai-agents-platforms/enterprise-ai-agents',
+      },
+    ],
+  },
+
   faqHeading: 'AI Agents for Business: Common Questions',
-  faqSideText: 'Not sure whether your problem needs an agent or a simpler workflow? Book a free audit and we will work it out with you.',
+  faqSideText: 'Not sure whether your problem needs an agent, a built-in feature or a simpler workflow? Book a free audit and we will work it out with you.',
   faqs: [
     {
       question: 'What are AI agents for business?',
       answer:
-        'They are AI assistants that can complete multi-step tasks inside your systems, not just answer questions. An agent reads a request, gathers information from tools such as your CRM or ERP, takes the next action it is allowed to take and reports what it did, asking a person before anything important or sensitive.',
+        'AI systems that complete multi-step tasks inside your systems, not just answer questions. An agent reads a request, gathers information from tools such as your CRM or ERP, takes the next action it is allowed to take and reports what it did, asking a person before anything important or sensitive.',
     },
     {
-      question: 'How is an AI agent different from a chatbot?',
+      question: 'What kinds of AI agents does a business use?',
       answer:
-        'A chatbot mainly holds a conversation and answers questions. An agent also acts: it can look up a record, update a field, draft a reply and route a case. Many agents have no chat window at all and work in the background on emails, tickets or records.',
+        'Three kinds: personal agents in the AI tools individual staff use, agents built into software you already license such as your CRM or help desk, and custom agents built on your own processes across several systems. Most businesses end up with some of each.',
     },
     {
-      question: 'What can AI agents do for a business?',
+      question: 'How is an AI agent different from a chatbot or a workflow?',
       answer:
-        'Common jobs include researching and qualifying leads, keeping CRM records current, triaging support tickets, preparing sales outreach, moving onboarding forward, handling document-driven steps and back-office work such as invoice processing, reconciliation checks and exception handling.',
-    },
-    {
-      question: 'Will an AI agent run without anyone supervising it?',
-      answer:
-        'No. Each agent works within a narrow scope and a defined set of actions, and pauses for human approval before important or sensitive steps. Every action is logged, and unclear cases are escalated to a person with full context.',
+        'A chatbot mainly answers questions. A workflow follows fixed steps when a trigger fires. An agent understands requests like a chatbot and acts in your systems like a workflow, but chooses its own next step from the actions it is allowed to take.',
     },
     {
       question: 'Do we need an agent, or would a normal automation do?',
       answer:
-        'If the steps are the same every time, a normal automated workflow is usually the better choice. Agents earn their cost when inputs are messy, there are several possible paths and some judgment is needed to choose between them. We will tell you which applies during the audit.',
+        'If the steps are the same every time, a workflow is usually better, with an AI step if something needs reading. Agents earn their cost when inputs are messy, there are several possible paths and some judgment is needed. We tell you which applies during the audit.',
+    },
+    {
+      question: 'Our CRM already includes AI agents. Do we need a custom one?',
+      answer:
+        'Often not. If the job lives inside that one system, its built-in agent is usually the quickest and cheapest option. A custom agent is worth it when the job crosses systems, needs rules the built-in agent cannot follow or must keep data in your own environment.',
+    },
+    {
+      question: 'Is it safe for staff to use personal AI agents?',
+      answer:
+        'It can be, with rules: approved tools on business accounts, a list of allowed connections to email and files, no client or personal data in personal accounts, and nothing sent, bought or deleted without the person checking. Agents that read web pages and emails can be misled by hidden instructions.',
+    },
+    {
+      question: 'What is an agent register?',
+      answer:
+        'A list of every agent in use, with its job, owner, what it can read and change, what needs approval, its usage limit, its last review and how to switch it off. A shared spreadsheet is enough for most small businesses.',
+    },
+    {
+      question: 'Will an AI agent run without anyone supervising it?',
+      answer:
+        'No. Each agent works within a narrow scope and a defined set of actions, and pauses for approval before important or sensitive steps. Permissions are enforced by the systems it uses, every action is logged, and unclear cases go to a person with full context.',
+    },
+    {
+      question: 'How are AI agents billed?',
+      answer:
+        'It depends on the kind. Built-in agents use the vendor’s meter, such as credits per action, per conversation or per resolution, or a per-seat plan. Custom agents are paid through model usage and the platform they run on. We estimate the cost per completed task before anything is built.',
     },
     {
       question: 'Which systems can an AI agent connect to?',
       answer:
-        'CRMs such as Salesforce, HubSpot and Zoho, ERPs such as SAP, NetSuite and Oracle, internal APIs and databases, email, Slack, Microsoft Teams, helpdesks and cloud storage, wherever an API exists. Connections in your specific stack are confirmed in discovery.',
-    },
-    {
-      question: 'Which AI models do your agents use?',
-      answer:
-        'We are model-agnostic. Depending on the task and its cost, an agent might use GPT from OpenAI, Claude, Gemini or an open-source model, and the model can be changed later if something better suited appears.',
-    },
-    {
-      question: 'Can an agent answer questions from our own documents?',
-      answer:
-        'Yes. Using retrieval-augmented generation, an agent can search your policies, manuals or files and answer with a reference to the source, so your team can check where each answer came from.',
+        'CRMs such as Salesforce, HubSpot and Zoho, ERPs such as SAP, NetSuite and Oracle, internal APIs and databases, email, Slack, Microsoft Teams, help desks and cloud storage, wherever an API exists. Connections in your stack are confirmed in discovery.',
     },
     {
       question: 'Is this an AI agent platform we subscribe to?',
       answer:
-        'No. Clickmasters is an agency. We build agents in your environment using the models, frameworks and cloud accounts that suit your project. You pay platform and AI usage costs directly, and you own the agents and their documentation.',
-    },
-    {
-      question: 'Is our data safe with AI agents for business?',
-      answer:
-        'Agents are deployed in your own environment with role-based access and only the permissions their task requires, and every action they take is logged. Specific security requirements are agreed with you during scoping.',
+        'No. Clickmasters is an agency. We set up the agents you already license and build custom agents in your environment. You pay platform and AI usage costs directly, and you own the agents, the register and the documentation.',
     },
     {
       question: 'How do we get started?',
       answer:
-        'Book a free audit. We review the work your team repeats, agree a first agent worth building and send a written quote covering scope, platforms, deliverables, usage costs and timeline.',
+        'Book a free audit. We list the AI tools and agents already in use or licensed, agree a first task and the right kind of solution for it, and send a written quote covering scope, platforms, deliverables, usage costs and timeline.',
     },
   ],
 };

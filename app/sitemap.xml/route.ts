@@ -1,4 +1,4 @@
-import { getStaticPages, getServices, getSolutions, getIndustries, getBlogPosts, getPlatforms } from '../sitemap_utils';
+import { getStaticPages, getServices, getSolutions, getProducts, getIndustries, getBlogPosts, getPlatforms } from '../sitemap_utils';
 
 const siteUrl = "https://clickmastersaiautomation.com";
 
@@ -12,6 +12,7 @@ export async function GET() {
   // Get all dynamic data
   const services = getServices();
   const solutions = getSolutions();
+  const products = getProducts();
   const industries = getIndustries();
   const blogs = getBlogPosts();
   const platforms = getPlatforms();
@@ -38,6 +39,14 @@ export async function GET() {
     sitemap += `
   <sitemap>
     <loc>${siteUrl}/sitemap_solutions.xml</loc>
+    <lastmod>${lastModified}</lastmod>
+  </sitemap>`;
+  }
+
+  if (products.length > 0) {
+    sitemap += `
+  <sitemap>
+    <loc>${siteUrl}/sitemap_products.xml</loc>
     <lastmod>${lastModified}</lastmod>
   </sitemap>`;
   }

@@ -19,6 +19,7 @@ export function getAllRoutes(): string[] {
     'sitemap_pages.xml',
     'sitemap_services.xml',
     'sitemap_solutions.xml',
+    'sitemap_products.xml',
     'sitemap_industries.xml',
     'sitemap_blogs.xml',
     'sitemap_platforms.xml',
@@ -122,13 +123,16 @@ export function getStaticPages(): string[] {
     '/case-studies/ai-receptionist-lead-response-automation',
   ];
   
-  const existingMainPages = mainPages.filter(route =>
+  // Product pages have their own sitemap (sitemap_products.xml, see getProducts).
+  return mainPages.filter(route =>
     allRoutes.includes(route) || route === '' || route.startsWith('/case-studies/')
   );
+}
 
-  // Product pages come from dynamic routes (app/products/[service]/[slug]),
-  // so they are listed from the single route registry instead of the folder scan.
-  return [...existingMainPages, ...LIVE_PRODUCT_PATH_LIST];
+// Get products: /products, the category pages and every child page. They come from dynamic routes
+// (app/products/[service] and [service]/[slug]), so they are listed from the route registry, not a folder scan.
+export function getProducts(): string[] {
+  return LIVE_PRODUCT_PATH_LIST;
 }
 
 // Get services

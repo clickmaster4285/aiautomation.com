@@ -1009,7 +1009,24 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
             </Link>
           </div>
 
-          <p className="mt-8 text-sm text-muted-foreground">{cta.related}</p>
+          {Array.isArray(cta.related) ? (
+            <p className="mt-8 text-sm text-muted-foreground">
+              {(cta.related as { label: string; href?: string }[]).map((r, i) => (
+                <span key={r.label}>
+                  {i > 0 && ' · '}
+                  {r.href ? (
+                    <Link href={r.href} className="underline underline-offset-4 hover:text-brand transition-colors">
+                      {r.label}
+                    </Link>
+                  ) : (
+                    r.label
+                  )}
+                </span>
+              ))}
+            </p>
+          ) : (
+            <p className="mt-8 text-sm text-muted-foreground">{cta.related}</p>
+          )}
 
           <div className="mt-16 overflow-hidden">
             <div className="display text-[8vw] text-ink/5 whitespace-nowrap flex">

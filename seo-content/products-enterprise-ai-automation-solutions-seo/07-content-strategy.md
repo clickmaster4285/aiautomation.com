@@ -1,0 +1,5 @@
+# 07 · Content strategy
+
+**Angle:** enterprise AI automation as a program you run: one front door, one scoring model, an approved roadmap, controls proven on each platform, AI in your own cloud, AI around the ERP that reads first and writes after approval, a security review prepared in advance, and pilots with exit criteria. The CoE is set up and handed over.
+
+**Structure:** intro → portfolio (intake, scoring, roadmap, lifecycle) → controls on every automation (8) → one request from intake to scale → where AI prepares and named people approve (NIST 600-1, AI Act Art 26) → center of excellence (Microsoft definition, Starter Kit status, hub and spokes) → platform controls (Zapier, Make, n8n, Power Platform, UiPath, workload identities) → private cloud AI (Azure, Bedrock, Vertex) → ERP AI (SAP, Oracle, NetSuite, Business Central) → security review (SOC 2, CAIQ, SIG, NIST, UK GDPR, DORA, SEC) → pilot to production (exit criteria, AI literacy) → illustration (2,000-person manufacturer) → not a fit → audience, integrations, why us, process, 12 FAQs.

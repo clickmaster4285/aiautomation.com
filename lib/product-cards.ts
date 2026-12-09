@@ -38,3 +38,18 @@ export async function serviceCardsForProduct(productPath: string): Promise<Relat
     })
     .slice(0, 2);
 }
+
+/**
+ * The solution hub a product belongs to (PRODUCT_SOLUTION_HUB in lib/link-graph.ts), as one card.
+ * Links a product child up to its /solutions topic page, which already links down to it.
+ * Server only. Empty when the product has no matching solution topic or the hub isn't live.
+ */
+export async function solutionCardsForProduct(productPath: string): Promise<RelatedCardItem[]> {
+  const { PRODUCT_SOLUTION_HUB, TOPICS } = await import('@/lib/link-graph');
+  const { SOLUTION_HUBS } = await import('@/content/Solutions/pages');
+  const topic = PRODUCT_SOLUTION_HUB[productPath];
+  const hub = topic ? (SOLUTION_HUBS[topic] as { metaDescription?: string } | undefined) : undefined;
+  if (!topic || !hub || !TOPICS[topic]) return [];
+  const description = hub.metaDescription?.match(/^.*?[.!?](?=\s|$)/)?.[0] ?? hub.metaDescription;
+  return [{ title: `${TOPICS[topic].title} Solutions`, description, href: `/solutions/${topic}` }];
+}

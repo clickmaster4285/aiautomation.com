@@ -1,0 +1,135 @@
+{
+ "AI Automation": {
+  "pillar": "/services/ai-automation",
+  "members": 12,
+  "memberToPillarMissing": [
+   "/products/general-ai-automation/ai-automation-tools-for-businesses",
+   "/products/general-ai-automation/ai-powered-business-software",
+   "/products/general-ai-automation/intelligent-business-automation",
+   "/products/general-ai-automation/ai-integration-services"
+  ],
+  "pillarToMemberMissing": [
+   "/products/general-ai-automation/ai-automation-tools-for-businesses",
+   "/products/general-ai-automation/ai-powered-business-software",
+   "/products/general-ai-automation/intelligent-business-automation"
+  ],
+  "notFound": []
+ },
+ "Business Process Automation": {
+  "pillar": "/services/business-process-automation",
+  "members": 6,
+  "memberToPillarMissing": [],
+  "pillarToMemberMissing": [
+   "/products/ai-workflow-business-process-automation"
+  ],
+  "notFound": []
+ },
+ "AI Agents": {
+  "pillar": "/services/ai-agent-development",
+  "members": 9,
+  "memberToPillarMissing": [],
+  "pillarToMemberMissing": [],
+  "notFound": []
+ },
+ "AI Chatbots": {
+  "pillar": "/services/ai-chatbots",
+  "members": 6,
+  "memberToPillarMissing": [],
+  "pillarToMemberMissing": [
+   "/solutions/ai-chatbots/with-salesforce",
+   "/solutions/ai-chatbots/with-zapier"
+  ],
+  "notFound": []
+ },
+ "AI Voice Agents": {
+  "pillar": "/services/ai-voice-agents",
+  "members": 4,
+  "memberToPillarMissing": [],
+  "pillarToMemberMissing": [],
+  "notFound": []
+ },
+ "Workflow Automation": {
+  "pillar": "/services/ai-workflow-automation",
+  "members": 13,
+  "memberToPillarMissing": [],
+  "pillarToMemberMissing": [
+   "/solutions/ai-workflow-automation/with-hubspot",
+   "/solutions/ai-workflow-automation/with-salesforce",
+   "/products/ai-workflow-business-process-automation"
+  ],
+  "notFound": []
+ },
+ "Customer Support Automation": {
+  "pillar": "/solutions/customer-support-automation",
+  "members": 6,
+  "memberToPillarMissing": [],
+  "pillarToMemberMissing": [],
+  "notFound": []
+ },
+ "Sales Automation": {
+  "pillar": "/solutions/sales-automation",
+  "members": 6,
+  "memberToPillarMissing": [],
+  "pillarToMemberMissing": [],
+  "notFound": []
+ },
+ "Marketing Automation": {
+  "pillar": "/solutions/marketing-automation",
+  "members": 9,
+  "memberToPillarMissing": [],
+  "pillarToMemberMissing": [],
+  "notFound": []
+ },
+ "Lead Generation Automation": {
+  "pillar": "/services/ai-lead-generation",
+  "members": 5,
+  "memberToPillarMissing": [],
+  "pillarToMemberMissing": [
+   "/solutions/lead-generation-automation/with-hubspot",
+   "/solutions/lead-generation-automation/with-salesforce"
+  ],
+  "notFound": []
+ },
+ "Finance Automation": {
+  "pillar": "/products/ai-finance-accounting",
+  "members": 9,
+  "memberToPillarMissing": [
+   "/solutions/reporting-automation",
+   "/services/ai-reporting-automation"
+  ],
+  "pillarToMemberMissing": [
+   "/services/ai-reporting-automation"
+  ],
+  "notFound": []
+ },
+ "HR Automation": {
+  "pillar": "/products/ai-hr-recruitment",
+  "members": 5,
+  "memberToPillarMissing": [],
+  "pillarToMemberMissing": [],
+  "notFound": []
+ },
+ "Document Automation": {
+  "pillar": "/solutions/document-automation",
+  "members": 9,
+  "memberToPillarMissing": [],
+  "pillarToMemberMissing": [],
+  "notFound": []
+ },
+ "ERP and CRM Automation": {
+  "pillar": "/solutions/crm-automation",
+  "members": 8,
+  "memberToPillarMissing": [],
+  "pillarToMemberMissing": [
+   "/platforms/airtable-automation-services"
+  ],
+  "notFound": []
+ },
+ "E-commerce Automation": {
+  "pillar": "/products/ai-ecommerce-automation",
+  "members": 6,
+  "memberToPillarMissing": [],
+  "pillarToMemberMissing": [],
+  "notFound": []
+ }
+}

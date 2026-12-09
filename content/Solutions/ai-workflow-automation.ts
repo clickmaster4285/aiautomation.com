@@ -288,7 +288,7 @@ const pillar: ServiceContent = {
           title: 'Power Automate',
           columns: [
             'The "Run a prompt" action in a flow, with "Start and wait for an approval" for human review',
-            'AI Builder credits reached end of life on 1 November 2026 and are being replaced by Copilot Credits; if neither is available, AI actions fail',
+            'AI Builder add-on and seeded credits reached end of life on 1 November 2026 (existing credits honoured to contract end) and are being replaced by Copilot Credits; if neither is available, AI actions fail',
             'Check which credits your Microsoft licence includes before relying on AI actions',
           ],
         },

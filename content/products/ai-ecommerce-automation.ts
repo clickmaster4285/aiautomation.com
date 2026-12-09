@@ -2,24 +2,35 @@
 // Copy + SEO for /products/ai-ecommerce-automation (category parent).
 //
 // Accuracy rules for this page (keep them when editing):
-// - Only e-commerce capabilities stated elsewhere on the site: AI support agents answering order, shipping,
-//   product and policy questions from store data (escalating complex cases); order processing, status updates
-//   and order exception handling; abandoned-cart sequences; lifecycle campaigns; review requests; return requests.
-//   Catalog drafting and stock admin are presented as AI drafting / workflow steps reviewed by a person.
-// - Store and stack named here are the ones named on the site: Shopify, WooCommerce, Gorgias, Zendesk, Klaviyo,
-//   Mailchimp, and "your fulfillment and inventory tools" (generic only). Build platforms: n8n, Make, Zapier,
-//   Airtable, HubSpot; AI layer OpenAI / Claude / Gemini; custom code, APIs, webhooks, RPA bots.
-// - NOT Clickmasters features (general industry context only, clearly framed): real-time stock sync, demand
-//   forecasting engines, WMS integrations, automatic replenishment or purchase orders, shipping carrier
-//   integrations, label buying, fulfillment automation, payment processing, a proprietary recommendation or
-//   personalization engine, behavioural tracking, voice shopping, payments or order changes inside chat.
-// - No statistics, percentages, prices, testimonials, customer names, guarantees, certifications or
-//   ongoing-support promises. AI does not replace store staff.
-// - Clickmasters designs and builds automation inside the client’s existing store and tools — it is not a
-//   standalone SaaS app. The client pays platform and AI usage costs directly and owns the workflows.
+// - Category overview of AI e-commerce automation as software: product data as the base of every store
+//   automation, the three layers (the store platform's own automation and AI, apps, custom workflows),
+//   AI shopping channels that read product data, keeping AI product copy accurate and lawful, and which
+//   child page fits. What a store should automate first by stage, seller law (FTC shipping rule, EU
+//   withdrawal button, GPSR, EAA, reviews) and the homewares example belong to /industries/ai-automation-for-ecommerce.
+// - Capabilities stated are the ones on the site: AI answers to order, delivery, product and policy
+//   questions from store data with hand-off; order checks, tagging, routing and exception queues; stock
+//   alerts at set thresholds, record mismatch checks and reorder reminders for approval; catalog drafting
+//   and attribute clean-up reviewed by a person; return intake against policy; genuine review requests;
+//   cart and lifecycle emails; scheduled store reports; product feed checks.
+// - NOT Clickmasters work: payments, refunds or order changes without a person, label buying, carrier or
+//   WMS integrations, real-time multi-channel stock sync, demand forecasting engines, automatic purchase
+//   orders, a proprietary recommendation engine, store design or replatforming, ad buying, writing or
+//   filtering reviews, legal advice. AI does not replace store staff.
+// - No statistics, prices, testimonials, certifications or guarantees about Clickmasters. Third-party facts
+//   (platform AI features, AI shopping channels, laws and dates) are dated and sourced in
+//   seo-content/products-ai-ecommerce-automation-seo/06. Vendor billing is stated as basis only, never price.
+// - Connections are phrased as "where they offer access; confirmed in the audit".
 //
-// Inline links use [anchor text](/path). This page contains EXACTLY FIVE contextual internal links.
-// The five child pages are linked from the `related` grid, separately from those five.
+// Keyword ownership (seo-content/products-ai-ecommerce-automation-seo/05): this page owns "AI e-commerce
+// automation", "ecommerce automation", "AI for online stores", "how to use AI in ecommerce", "what can be
+// automated in an online store", "Shopify automation", "ecommerce product data automation" and "product data
+// for AI shopping agents". The children own ecommerce automation software / tools, order processing,
+// inventory, product recommendations and the AI shopping assistant. "AI automation for ecommerce
+// (businesses)" belongs to the industry page.
+//
+// Inline links use [anchor text](/path) and only work in rich fields: paragraphs, features.intro and
+// gettingStarted.intro. howItWorks/benefits/whyUs intros and every point or item description are plain
+// text. Every link used is listed in `internalLinks`.
 
 import type { HubSeo } from '@/lib/hub-seo';
 import type { ProductPageContent } from '@/content/products/types';
@@ -31,7 +42,7 @@ export const aiEcommerceAutomationSeo: HubSeo = {
   path: AI_ECOMMERCE_AUTOMATION_PATH,
   title: 'AI E-commerce Automation for Online Stores | Clickmasters',
   description:
-    'AI e-commerce automation in your store and tools: catalog upkeep, order and stock admin, customer questions, returns and cart recovery, with human review.',
+    'AI e-commerce automation built on clean product data: what your store platform already does, where AI reads and drafts, and how AI shopping channels change it.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI E-commerce Automation', path: AI_ECOMMERCE_AUTOMATION_PATH },
@@ -42,24 +53,37 @@ export const aiEcommerceAutomationKeywords = [
   'AI e-commerce automation',
   'ecommerce automation',
   'AI for online stores',
-  'Shopify automation',
-  'WooCommerce automation',
-  'ecommerce workflow automation',
-  'automate online store operations',
-  'ecommerce catalog management automation',
-  'AI shopping assistant for ecommerce',
-  'ecommerce automation agency',
-  'what can be automated in an online store',
   'how to use AI in ecommerce',
+  'what can be automated in an online store',
+  'Shopify automation',
+  'ecommerce product data automation',
+  'product data for AI shopping agents',
+  'accurate AI product descriptions',
+  'ecommerce automation agency',
 ];
 
-// The five contextual internal links used in the copy below (all verified to resolve).
+// Contextual internal links used in the copy below (targets checked against a production build, 9 Dec 2026).
 export const internalLinks = [
-  { anchor: 'automation for e-commerce businesses', href: '/industries/ai-automation-for-ecommerce', section: 'What Is AI E-commerce Automation?' },
-  { anchor: 'AI workflow automation for e-commerce', href: '/solutions/ai-workflow-automation/for-ecommerce', section: 'Where Ecommerce Automation Fits in a Store (features)' },
-  { anchor: 'customer support automation for online stores', href: '/solutions/customer-support-automation/for-ecommerce', section: 'AI-Assisted Shopping and Store Operations' },
-  { anchor: 'marketing automation for e-commerce', href: '/solutions/marketing-automation/for-ecommerce', section: 'The Shopping Experience (spotlight)' },
-  { anchor: 'self-hosted n8n builds', href: '/platforms/n8n-automation-services', section: 'Store Platforms and Tools We Connect' },
+  { anchor: 'AI automation for e-commerce businesses', href: '/industries/ai-automation-for-ecommerce', section: 'What Is AI E-commerce Automation?' },
+  { anchor: 'AI workflow automation', href: '/solutions/ai-workflow-automation', section: 'What Is AI E-commerce Automation?' },
+  { anchor: 'AI ecommerce automation software', href: '/products/ai-ecommerce-automation/ai-ecommerce-automation-software', section: 'What We Automate in a Store' },
+  { anchor: 'AI order processing automation', href: '/products/ai-ecommerce-automation/ai-order-processing-automation', section: 'What We Automate in a Store' },
+  { anchor: 'AI shopping assistant', href: '/products/ai-ecommerce-automation/ai-shopping-assistant', section: 'Where AI Helps a Store and Where People Decide' },
+  { anchor: 'AI customer support', href: '/products/ai-customer-support', section: 'Where AI Helps a Store and Where People Decide' },
+  { anchor: 'AI inventory management software', href: '/products/ai-ecommerce-automation/ai-inventory-management-software', section: 'Product Data Is the Foundation' },
+  { anchor: 'Airtable', href: '/platforms/airtable-automation-services', section: 'Product Data Is the Foundation' },
+  { anchor: 'AI product recommendation software', href: '/products/ai-ecommerce-automation/ai-product-recommendation-software', section: 'Product Data Is the Foundation' },
+  { anchor: 'AI marketing automation', href: '/products/ai-marketing-automation', section: 'Three Layers of Store Automation' },
+  { anchor: 'n8n', href: '/platforms/n8n-automation-services', section: 'Three Layers of Store Automation' },
+  { anchor: 'Make', href: '/platforms/make-automation-services', section: 'Three Layers of Store Automation' },
+  { anchor: 'Zapier', href: '/platforms/zapier-automation-services', section: 'Three Layers of Store Automation' },
+  { anchor: 'n8n, Zapier and Make compared', href: '/blog/n8n-vs-zapier-vs-make', section: 'Three Layers of Store Automation' },
+  { anchor: 'AI agents', href: '/products/ai-agents-platforms', section: 'AI Shopping Channels' },
+  { anchor: 'AI document and data intelligence', href: '/products/ai-document-data-intelligence', section: 'Keeping AI Product Copy Accurate' },
+  { anchor: 'AI strategy and advisory', href: '/services/ai-strategy-advisory', section: 'Keeping AI Product Copy Accurate' },
+  { anchor: 'customer support automation', href: '/solutions/customer-support-automation', section: 'Worked Example' },
+  { anchor: 'reporting automation', href: '/solutions/reporting-automation', section: 'Worked Example' },
+  { anchor: 'data and integration', href: '/services/data-and-integration', section: 'Store Platforms and Tools We Connect' },
 ] as const;
 
 export const aiEcommerceAutomation: ProductPageContent = {
@@ -67,33 +91,34 @@ export const aiEcommerceAutomation: ProductPageContent = {
 
   hero: {
     badge: 'AI E-commerce Automation',
-    heading: 'AI E-commerce Automation That Runs Your Store Behind the Scenes',
-    accentWords: 3,
+    heading: 'AI E-commerce Automation Built on Clean Product Data',
+    accentWords: 4,
     subheading:
-      'Clickmasters builds automation inside the store platform, helpdesk, email tool and spreadsheets you already run. Routine work such as catalog upkeep, order admin, stock checks, customer questions and follow-up emails runs on its own, and your team reviews anything that affects money or customers.',
+      'Every store automation, and now every AI shopping channel, runs on your product and order data. Clickmasters gets that data right first, switches on what your store platform already does, adds AI where text needs reading or writing, and keeps refunds, published copy and customer exceptions with your team.',
     primaryCta: { text: 'Book a Free E-commerce Automation Audit', href: '/free-automation-audit' },
     secondaryCta: { text: 'See How It Works', href: '#how-it-works' },
-    image: '/images/business.jpg',
-    imageAlt: 'Person in a suit working with orange connected gears and automation nodes, representing AI e-commerce automation across store systems',
+    image: '/images/products/ai-ecommerce-automation/og.webp',
+    imageAlt:
+      'AI e-commerce automation by Clickmasters: clean product data feeding store workflows, customer answers and AI shopping channels, with people approving refunds and published copy',
     imageWidth: 1200,
-    imageHeight: 628,
-    marquee: ['Catalog upkeep', 'Order workflows', 'Stock admin', 'Customer questions', 'Returns and reviews', 'Cart recovery'],
+    imageHeight: 630,
+    marquee: ['Product data clean-up', 'Order workflows', 'Stock alerts', 'Customer answers', 'Returns and reviews', 'AI shopping channels'],
   },
 
   intro: {
     eyebrow: 'What It Is',
     heading: 'What Is AI E-commerce Automation?',
     paragraphs: [
-      'AI e-commerce automation is the use of workflows and AI models to run the repeatable work behind an online store. When an order is placed, a product is added, a return is requested or a customer asks a question, a workflow picks it up, checks it against your rules and moves it to the right place, whether that is the store, the helpdesk, the email platform or a shared spreadsheet.',
-      'Rules handle the predictable parts, such as tagging an order or sending a review request a set number of days after delivery. AI handles the parts that need reading or writing: understanding what a customer email is about, drafting a product description from a supplier’s spec sheet, or answering “does this jacket run small?” from your size guide. People stay in charge of refunds, exceptions and anything published under your brand.',
-      'This page is the overview of our e-commerce range. It explains the main areas a store can automate and points you to the solution page for each one. For the wider picture of how we work with online retailers, see our [automation for e-commerce businesses](/industries/ai-automation-for-ecommerce) page.',
+      'AI e-commerce automation is software doing the repeatable work behind an online store. When an order is placed, a product is added, a return is requested or a customer writes in, a workflow picks it up, checks it against your rules and moves it to the right place: the store, the help desk, the email platform, the stock sheet or a person’s queue. Fixed rules handle the exact parts, such as tagging a wholesale order or sending a review request a set number of days after delivery. AI handles the parts that need reading or writing, such as working out what a customer email is about, turning a supplier’s spec sheet into a draft product description or answering “does this run small?” from your size guide.',
+      'This page is the overview of that software side. It covers why product data comes first, the three layers of store automation and which to use first, how AI shopping channels such as ChatGPT and Google’s AI Mode now read your catalog, how to keep AI-written product copy accurate and lawful, and which of the five pages below fits your problem. If you want to know what a store at your stage should automate first and which seller rules apply, our page on [AI automation for e-commerce businesses](/industries/ai-automation-for-ecommerce) is written for that. For workflow examples outside retail, see [AI workflow automation](/solutions/ai-workflow-automation).',
+      'We are an automation agency, not a store app. We do not sell a platform or ask you to move stores. We build inside the store and tools you already pay for, and the workflows, accounts and documentation are yours.',
     ],
     problems: [
-      'New products take days to go live because descriptions, tags and attributes are written by hand.',
-      'Order exceptions, such as a missing address or an odd quantity, are spotted only when a customer complains.',
-      'Stock figures in the store and in the team’s spreadsheet tell different stories.',
+      'New products take days to go live because titles, descriptions and attributes are written by hand.',
+      'The same colour is “Navy”, “navy blue” and “NVY” across the catalog, so filters and feeds break.',
+      'Order exceptions are spotted only when a customer complains.',
       'The support inbox fills with “where is my order?” and sizing questions the store data could answer.',
-      'Review requests, cart reminders and return replies depend on someone remembering to send them.',
+      'Nobody has checked how the products look when an AI assistant describes them to a shopper.',
     ],
   },
 
@@ -101,32 +126,32 @@ export const aiEcommerceAutomation: ProductPageContent = {
     eyebrow: 'Running an Online Store',
     heading: 'Why Store Operations Get Harder as You Grow',
     paragraphs: [
-      'A small store can run on one person’s memory. They know which supplier is late, which product page is missing a size chart and which customer is waiting for a reply. As order volume and the catalog grow, that knowledge spreads across more people, more apps and more spreadsheets, and the gaps between them start to show.',
-      'Most of the strain is not in selling. It is in the admin around each sale: keeping product data tidy, making sure every order is complete, answering the same questions many times a day and following up after delivery. These jobs are repetitive enough to automate but varied enough that simple rules often fall short, which is where an AI step helps.',
+      'A small store runs on one person’s memory. They know which supplier is late, which product page is missing a size chart and which customer is waiting for a reply. As orders and the catalog grow, that knowledge spreads across more people, apps and spreadsheets, and the gaps between them start to show. Most of the strain is not in selling. It is in the admin around each sale: keeping product data tidy, checking every order is complete, answering the same questions many times a day and following up after delivery.',
+      'Since 2025 there is a new reason to care. Product data is no longer read only by shoppers on your own site. Search engines, marketplaces and AI assistants now read your titles, attributes, prices, stock and policies directly, and describe your products to shoppers you never meet. Gaps that a person on your site would work around, such as a missing material or an unclear returns policy, can now keep a product out of an answer altogether.',
     ],
     points: [
       { title: 'Catalog Sprawl', description: 'More products and variants mean more titles, descriptions, tags and attributes to keep consistent.' },
-      { title: 'Manual Order Checks', description: 'Someone scans new orders for problems, and busy days mean some slip through.' },
+      { title: 'Manual Order Checks', description: 'Someone scans new orders for problems, and on busy days some slip through.' },
       { title: 'Scattered Stock Data', description: 'Quantities live in the store, a spreadsheet and a supplier email, and nobody is sure which is current.' },
       { title: 'Repeat Questions', description: 'Support staff answer the same order, delivery and product questions again and again.' },
-      { title: 'Missed Follow-Ups', description: 'Cart reminders, review requests and return updates go out late or not at all.' },
+      { title: 'Machine Readers', description: 'AI assistants and feeds read your product data directly, so gaps cost visibility, not just clarity.' },
     ],
   },
 
   features: {
-    eyebrow: 'Store Workflows',
-    heading: 'Where Ecommerce Automation Fits in a Store',
+    eyebrow: 'What We Build',
+    heading: 'What We Automate in a Store',
     intro:
-      'Each workflow is built around your own store data, policies and team. Most stores start with two or three of these areas rather than all at once. Our [AI workflow automation for e-commerce](/solutions/ai-workflow-automation/for-ecommerce) page shows how individual store workflows are put together.',
+      'Each workflow is built around your own product data, policies and team, and most stores start with two or three areas. Day-to-day store workflows across catalog, messages, returns and reports are covered in depth on the [AI ecommerce automation software](/products/ai-ecommerce-automation/ai-ecommerce-automation-software) page, and order intake, checks and exception queues on the [AI order processing automation](/products/ai-ecommerce-automation/ai-order-processing-automation) page.',
     items: [
-      { title: 'Catalog Upkeep', description: 'Product descriptions drafted from supplier data for review, and titles, tags and attributes tidied to one format.' },
+      { title: 'Product Data Clean-Up', description: 'Titles, attributes and variants mapped to one standard, with gaps such as missing materials or sizes listed.' },
+      { title: 'Description Drafts', description: 'Product copy drafted from supplier data and your style rules, then reviewed before it is published.' },
       { title: 'Order Workflows', description: 'New orders checked, tagged and routed, with incomplete or unusual ones sent to a person.' },
-      { title: 'Stock Admin', description: 'Low-stock alerts at thresholds you set, mismatch checks between records and reorder reminders.' },
-      { title: 'Customer Questions', description: 'AI answers order, delivery, product and policy questions from store data and hands complex cases to staff.' },
-      { title: 'Return Requests', description: 'Requests captured, checked against your returns policy and queued for a person to approve.' },
-      { title: 'Review Requests', description: 'Customers asked for a review at the right point after delivery, through your email platform.' },
-      { title: 'Cart Recovery and Lifecycle Emails', description: 'Abandoned-cart sequences and post-purchase campaigns triggered by store events.' },
-      { title: 'Store Reporting', description: 'Sales, order and stock summaries assembled on a schedule, with an AI-written overview to check.' },
+      { title: 'Stock Alerts', description: 'Low-stock alerts at thresholds you set, record mismatch checks and reorder reminders for approval.' },
+      { title: 'Customer Answers', description: 'AI answers order, delivery, product and policy questions from store data and hands complex cases to staff.' },
+      { title: 'Returns Intake', description: 'Return requests captured, checked against your policy and queued for a person to approve.' },
+      { title: 'Reviews and Follow-Ups', description: 'Genuine review requests, cart reminders and post-purchase emails triggered by store events.' },
+      { title: 'Feed and Store Reports', description: 'Feed errors, sales, order and stock summaries assembled on a schedule, with an AI overview to check.' },
     ],
   },
 
@@ -134,128 +159,177 @@ export const aiEcommerceAutomation: ProductPageContent = {
     eyebrow: 'How It Works',
     heading: 'How a Store Workflow Runs From Event to Result',
     intro:
-      'Whether the trigger is an order, a new product or a customer message, store workflows follow the same basic pattern.',
+      'Whether the trigger is an order, a new product, a supplier file or a customer message, a well-built store workflow follows the same pattern.',
     steps: [
-      { title: 'Store Event', description: 'An order is placed, a product is created, a return form is submitted or a customer writes in.' },
+      { title: 'Store Event', description: 'An order is placed, a product is created, a supplier file lands, a return form is submitted or a customer writes in.' },
       { title: 'Collect the Context', description: 'The workflow pulls the order, product, customer or policy details it needs from your store and tools.' },
       { title: 'Check Against Your Rules', description: 'Missing details, unusual values and policy conditions are checked before anything else happens.' },
       { title: 'AI Where Needed', description: 'An AI step reads a message, classifies a request or drafts text when the input is not tidy enough for rules.' },
-      { title: 'Act or Ask', description: 'Routine items are updated, tagged or sent. Refunds, exceptions and uncertain cases wait for a person.' },
+      { title: 'Act or Ask', description: 'Routine items are updated, tagged or sent. Refunds, published copy, exceptions and uncertain cases wait for a person.' },
       { title: 'Log and Report', description: 'Each run is recorded, failures raise an alert, and results feed the reports your team already reads.' },
     ],
   },
 
   benefits: {
-    eyebrow: 'Benefits for Online Retailers',
+    eyebrow: 'What Changes',
     heading: 'What Changes for Store Owners and Their Teams',
     intro:
-      'The gains come from taking routine admin out of people’s day, so the team spends its time on products, suppliers and customers.',
+      'The gains come from taking routine admin out of people’s day and from product data that every channel can trust.',
     items: [
       { title: 'Products Live Sooner', description: 'Draft descriptions and clean attributes shorten the path from supplier file to published listing.' },
-      { title: 'Fewer Order Surprises', description: 'Problems are caught at the moment an order arrives, not when it is already late.' },
+      { title: 'Fewer Order Surprises', description: 'Problems are caught the moment an order arrives, not when it is already late.' },
       { title: 'Faster Customer Answers', description: 'Common questions are answered from store data at any hour, and staff handle the rest with context.' },
       { title: 'Follow-Ups That Happen', description: 'Cart reminders, review requests and return updates go out every time, on the schedule you chose.' },
-      { title: 'One View of the Store', description: 'Regular summaries show what sold, what is low and what is waiting, without manual exports.' },
-      { title: 'Growth Without More Admin', description: 'Higher order volume is absorbed by workflows rather than by extra copy-and-paste work.' },
+      { title: 'Data Every Channel Can Use', description: 'Consistent titles, attributes and policies serve your site, filters, feeds and AI shopping channels alike.' },
+      { title: 'Growth Without More Admin', description: 'Higher order volume and a bigger catalog are absorbed by workflows rather than extra copy-and-paste work.' },
     ],
   },
 
   aiAutomation: {
     eyebrow: 'AI in the Store',
-    heading: 'AI-Assisted Shopping and Store Operations',
+    heading: 'Where AI Helps a Store and Where People Decide',
     paragraphs: [
-      'AI is useful in a store wherever text needs reading or writing. It can tell a delivery query from a return request, pull the order number out of a rambling email, draft a product description that follows your house style or answer a material question from the product page. It should not decide on refunds, change prices or publish copy without someone checking it.',
-      'On the customer side, an AI agent can answer questions using your store and policy data and pass anything complex to a person with the conversation attached. Our page on [customer support automation for online stores](/solutions/customer-support-automation/for-ecommerce) covers how that hand-off is designed for support teams.',
+      'AI for online stores is useful wherever text needs reading or writing. It can tell a delivery query from a return request, pull the order number out of a rambling email, map a supplier’s “NVY/L” to your Navy, Large variant, or draft a product description in your house style. It should not decide on refunds, change prices or publish copy without someone checking it, and it should never invent a product fact the source data does not contain.',
+      'On the shopper side, an [AI shopping assistant](/products/ai-ecommerce-automation/ai-shopping-assistant) can answer product questions on your site and help shoppers narrow down options, and support questions about orders and returns are handled by the hand-off design described on our [AI customer support](/products/ai-customer-support) page. Both work only as well as the product and policy data behind them.',
+      'AI steps also cost money each time they run, billed by the model provider or inside the app that offers them. So we use AI only on the items that need it: a supplier file with messy values, an email a rule cannot classify, a draft a person will edit. Orders, tags and stock levels are handled by rules, every AI step has a usage limit, and before launch we estimate each workflow’s monthly runs on your actual volumes.',
     ],
     aiDoes: [
       'Classifies customer emails and chat messages by intent',
       'Answers order, delivery, product and policy questions from store data',
-      'Drafts product descriptions and tidies attributes for review',
-      'Extracts order and product details from emails and supplier files',
-      'Summarizes store activity for weekly reports',
-      'Flags messages and orders it is unsure about',
+      'Drafts product descriptions from supplier data for review',
+      'Maps messy supplier values to your standard attributes',
+      'Extracts order details from emails and wholesale purchase orders',
+      'Flags messages, orders and products it is unsure about',
     ],
     peopleDo: [
       'Approve refunds, replacements and goodwill gestures',
-      'Review product copy before it is published',
+      'Review product copy and claims before they are published',
+      'Set prices, promotions and stock thresholds',
       'Handle complaints and escalated conversations',
-      'Set thresholds, policies and the rules workflows follow',
+      'Decide which channels and AI assistants sell your products',
     ],
   },
 
   spotlight: {
-    eyebrow: 'The Shopping Experience',
-    heading: 'Product Discovery, Recommendations and Help While Customers Shop',
+    eyebrow: 'Product Data First',
+    heading: 'Product Data Is the Foundation of Every Store Automation',
     paragraphs: [
-      'Automation is not only for the back office. Shoppers who cannot find the right product, or cannot get a quick answer about sizing or delivery, often leave. A shopping assistant on the store can answer those questions from your catalog and policies, ask a few questions to narrow down options, and compare two products side by side.',
-      'Discovery also continues after the first order. A common approach is to suggest related products in post-purchase emails, built from your catalog data and your store platform’s own features rather than a separate engine. These sit naturally alongside the abandoned-cart and lifecycle flows described on our [marketing automation for e-commerce](/solutions/marketing-automation/for-ecommerce) page.',
+      'Almost every store workflow reads product data. A shopping assistant can answer a fit question only if the size guide exists. A low-stock alert helps only if the SKU is the same in the store and the stock sheet, which is the problem our [AI inventory management software](/products/ai-ecommerce-automation/ai-inventory-management-software) page deals with. A feed is rejected if the price or availability is missing. So before we automate anything that depends on it, we check the catalog: every product has a consistent title pattern, the attributes shoppers filter by, variants that match the stock records, the images and dimensions it needs, and the policies the channels ask for.',
+      'This is where AI saves the most time. A supplier sends a spreadsheet of 300 new products with terse names and mixed units. A workflow reads it, maps each colour, size and material to your standard values, drafts titles and descriptions from the facts in the file, and lists every row with a missing or conflicting value. Nothing is published until a person has checked it. Larger catalogs often keep this working data in a table such as [Airtable](/platforms/airtable-automation-services) before it goes to the store. Clean attributes also feed the related-product and cross-sell rules covered on our [AI product recommendation software](/products/ai-ecommerce-automation/ai-product-recommendation-software) page.',
     ],
     points: [
-      { title: 'Product Questions', description: 'A customer asks whether a backpack fits a 16-inch laptop, and the assistant answers from the product specs.' },
-      { title: 'Guided Finding', description: 'The assistant asks about use, budget and preferences, then suggests a short list from your catalog.' },
-      { title: 'Related Products', description: 'Complementary items are suggested on the store or in follow-up emails, using rules and catalog attributes.' },
-      { title: 'Clear Hand-Off', description: 'When a question goes beyond the assistant’s knowledge, a person takes over with the full conversation.' },
+      { title: 'One Attribute Standard', description: 'Colours, sizes, materials and units mapped to one set of values across the catalog.' },
+      { title: 'Gap Lists', description: 'Products missing images, dimensions, materials, care details or identifiers listed for someone to complete.' },
+      { title: 'Drafts From Facts', description: 'Titles and descriptions written only from the supplier data and your style rules, then reviewed.' },
+      { title: 'Variants That Match Stock', description: 'SKUs and variants checked against stock records so alerts and feeds stay accurate.' },
     ],
   },
 
   extras: [
     {
-      eyebrow: 'Choosing a Starting Point',
-      heading: 'Which E-commerce Automation Solution Fits Your Problem?',
-      accentWords: 3,
+      eyebrow: 'Three Layers',
+      heading: 'Three Layers of Store Automation, and Which to Use First',
+      accentWords: 4,
       paragraphs: [
-        'Our e-commerce range is split into five solutions, because the problems are different even when the tools overlap. A store struggling with incomplete orders needs something different from a store whose shoppers cannot find the right product. Start with the problem that costs your team the most time or the most lost sales.',
-        'The solutions also build on each other. The connections set up for order workflows can be reused for stock alerts, and the catalog clean-up done for a shopping assistant improves recommendations too.',
+        'Store automation comes in three layers, and the cheapest is usually the first. Layer one is your store platform itself. As of December 2026, Shopify Flow is included on the Basic, Grow, Advanced and Plus plans for tagging, routing and alerts inside Shopify, with its Send HTTP Request action from Grow upwards. Shopify’s Sidekick assistant is included with Shopify plans, with features and usage limits that vary by plan; Shopify’s Winter ’26 Edition, released on 10 December 2025, lets Sidekick build Shopify Flow automations from a description, edit emails in Shopify Messaging and adjust themes. WooCommerce stores get similar building blocks through its extensions and hooks.',
+        'Layer two is apps: the help desk, the email and SMS platform, reviews, returns, subscriptions and inventory tools, each billed on its own basis, such as Klaviyo by active profiles or Gorgias by billable tickets, with its AI Agent charged per conversation it resolves without a person. Our [AI marketing automation](/products/ai-marketing-automation) page covers the AI inside email platforms. Layer three is custom workflows between all of them, built on [n8n](/platforms/n8n-automation-services), [Make](/platforms/make-automation-services) or [Zapier](/platforms/zapier-automation-services). This is where AI reads supplier files and customer emails, where data moves between store, help desk, stock sheet and accounts, and where your own rules apply. Our article with [n8n, Zapier and Make compared](/blog/n8n-vs-zapier-vs-make) covers how those three differ. We work in that order: use what the platform already does, add an app for a named problem, then build workflows for the gaps.',
       ],
       points: [
-        { title: 'The Admin Is Everywhere', description: 'AI ecommerce automation software covers the day-to-day store workflows across catalog, orders, customer messages, returns, reviews and reports.' },
-        { title: 'Orders Need Checking and Routing', description: 'AI order processing automation handles order intake, validation, classification, exception queues and customer status updates.' },
-        { title: 'Stock Records Do Not Agree', description: 'AI inventory management software keeps stock information consistent, sends low-stock alerts and drafts reorder reminders for approval.' },
-        { title: 'Shoppers Need Better Suggestions', description: 'AI product recommendation software designs related-product and cross-sell workflows from your catalog data and store features.' },
-        { title: 'Shoppers Need Answers', description: 'An AI shopping assistant answers product and policy questions on the store and hands off to your team when needed.' },
+        { title: 'Layer 1: The Platform', description: 'Shopify Flow, Sidekick and built-in rules, or WooCommerce extensions, set up before anything is added.' },
+        { title: 'Layer 2: Apps', description: 'Help desk, email, reviews, returns and inventory apps, added when they solve a specific problem.' },
+        { title: 'Layer 3: Workflows', description: 'Custom flows between tools, with AI reading steps, your rules and checks before anything changes.' },
+        { title: 'The Order', description: 'Use what you own, add an app for a named problem, then build workflows for the gaps.' },
       ],
     },
     {
-      eyebrow: 'Catalog Management',
-      heading: 'Keeping Product Data Consistent as the Catalog Grows',
-      accentWords: 3,
+      eyebrow: 'AI Shopping Channels',
+      heading: 'AI Shopping Channels Now Read Your Catalog, as of December 2026',
+      accentWords: 4,
       paragraphs: [
-        'Product data is the raw material for almost every other store workflow. A shopping assistant can only answer a sizing question if the size guide exists. A low-stock alert only helps if the SKU is the same in the store and the spreadsheet. Messy catalogs make every automation less reliable.',
-        'AI is well suited to the slow parts of catalog work. Take a supplier who sends a spreadsheet of 60 new products with terse, inconsistent names. A workflow can draft titles and descriptions in your house style, map colours and sizes to your standard values and flag rows with missing details, then put the drafts in front of a person before anything appears on the store.',
+        'AI assistants have become a sales channel. OpenAI launched Instant Checkout in ChatGPT on 29 September 2025, built on the Agentic Commerce Protocol it developed with Stripe. In March 2026 OpenAI said it would let merchants use their own checkout while it focused on product discovery. Shopify launched Agentic Storefronts in December 2025: its help centre now lists ChatGPT, AI Mode in Google Search and the Gemini app, Microsoft Copilot and Meta as channels, active by default for eligible stores and managed under Sales channels in the Shopify admin. For ChatGPT, Shopify says a store must sell to customers in the United States, though it can be based elsewhere, and must have its terms of service, privacy policy and refund policy completed. For Google AI Mode and Gemini, the store must sell to customers in the United States, Canada or Australia and have a linked Google Merchant Center account. Google announced its Universal Commerce Protocol on 11 January 2026: it lets AI agents complete checkout in AI Mode for select participating merchants, US retailers at launch and now also Canada and Australia, and the retailer remains the merchant of record.',
+        'For most stores the practical point is not the protocol. It is that AI shopping agents describe your products from the product data and policies you publish, so missing attributes, vague titles and incomplete policies now cost visibility. We check what each channel can see, fix the product data, make sure policies are complete and consistent, and decide with you which channels to stay in. Orders from these channels come through your normal store checkout or order flow, so the same order workflows, refund approvals and support hand-offs apply. Agents that act for shoppers are part of the wider shift covered on our [AI agents](/products/ai-agents-platforms) pages. This area is moving fast, and we re-check each channel’s rules before relying on them.',
       ],
       points: [
-        { title: 'Description Drafts', description: 'Written from supplier specs and your style rules, then reviewed and edited by your team.' },
-        { title: 'Attribute Clean-Up', description: 'Values such as “Navy”, “navy blue” and “NVY” mapped to one standard option.' },
-        { title: 'Gap Checks', description: 'Products missing images, dimensions, materials or care details listed for someone to complete.' },
-        { title: 'Tag and Category Suggestions', description: 'Categories and tags proposed from product details, so collections and filters stay accurate.' },
+        { title: 'ChatGPT', description: 'Product discovery in chat; since March 2026 merchants can use their own checkout.' },
+        { title: 'Shopify Agentic Storefronts', description: 'Since December 2025; ChatGPT, Google AI Mode and Gemini, Copilot and Meta for eligible stores.' },
+        { title: 'Google', description: 'Universal Commerce Protocol checkout in AI Mode for select merchants in the US, Canada and Australia.' },
+        { title: 'What to Fix', description: 'Complete attributes, clear titles, accurate stock and prices, and complete store policies.' },
+        { title: 'Your Choice', description: 'Which channels sell your products is a business decision we help you make, not a default.' },
       ],
     },
     {
-      eyebrow: 'Clear Boundaries',
-      heading: 'What Stays With Your Store and Existing Tools',
-      accentWords: 3,
+      eyebrow: 'Accurate, Lawful Copy',
+      heading: 'Keeping AI Product Descriptions Accurate and Lawful',
+      accentWords: 4,
       paragraphs: [
-        'Good automation is honest about what it does not do. Payments are processed by your store platform and payment provider. Shipping labels, carrier bookings and picking stay with your fulfillment and inventory tools. We build workflows around those systems, passing information to and from them where they offer access, rather than replacing them.',
-        'Some capabilities that retailers ask about, such as demand forecasting or live stock syncing across many channels, are usually handled by dedicated inventory or warehouse software. Where your data and tools support it, we can scope the workflows that sit around them during the audit, and we will say clearly when a dedicated tool is the better choice.',
+        'AI writes fluent product copy, and fluent is not the same as true. A model asked to describe a jacket may add “waterproof” because jackets often are, or “sustainable” because it sounds good. In the US, the FTC expects objective claims in advertising to be backed by evidence. In the EU, the Directive on empowering consumers for the green transition has applied since 27 September 2026: generic environmental claims such as “eco-friendly”, “green” or “sustainable” are banned unless the trader can show recognised excellent environmental performance, and sustainability labels must come from a certification scheme or a public authority. EU online listings must also carry the product safety information required under the General Product Safety Regulation, which our e-commerce industry page covers.',
+        'So our copy workflows draft only from the facts in the supplier data and your product records, never from what the model thinks is likely. Words that make a claim, such as waterproof, organic, hypoallergenic, recycled or any environmental term, are checked against a list you control and flagged for a person if the source does not support them. Every draft is reviewed before it is published, and the source file is kept with the product. The same reading and checking techniques are used beyond retail in our [AI document and data intelligence](/products/ai-document-data-intelligence) range. If your team needs a written policy on AI-written content, our [AI strategy and advisory](/services/ai-strategy-advisory) work covers it. None of this is legal advice.',
       ],
       points: [
-        { title: 'Payments', description: 'Stay with your store platform and payment provider. Workflows never take or move payments.' },
-        { title: 'Shipping and Fulfillment', description: 'Stay in your existing fulfillment tools. Workflows can share order details and status updates where access allows.' },
-        { title: 'Refunds and Order Changes', description: 'Are approved by a person. Automation prepares the request, it does not make the decision.' },
-        { title: 'Published Content', description: 'Product copy and customer-facing messages are reviewed before they go live, at least until your team trusts the drafts.' },
+        { title: 'Facts From the Source', description: 'Drafts use only the supplier data and your records, with the source file kept alongside.' },
+        { title: 'Claim Word Checks', description: 'Waterproof, organic, recycled and environmental terms flagged unless the source supports them.' },
+        { title: 'EU Green Claims', description: 'Generic environmental claims banned without proof since 27 September 2026.' },
+        { title: 'Human Review', description: 'Every draft is checked by a person before it is published under your brand.' },
+      ],
+    },
+    {
+      eyebrow: 'Worked Example',
+      heading: 'Worked Example: An Outdoor Clothing Brand With a Messy Catalog',
+      accentWords: 4,
+      paragraphs: [
+        'This is an illustration, not a client case. A 20-person outdoor clothing brand sells on Shopify to the US and the EU, with a small wholesale side. It carries about 1,400 variants from six suppliers, each sending new ranges as spreadsheets with its own codes. The support team of two answers fit and fabric questions all day, product launches slip by a week while someone writes descriptions, and nobody has looked at how the products appear in ChatGPT or Google’s AI Mode.',
+        'Layer one comes first: Shopify Flow tags wholesale orders and alerts the team to orders with missing addresses, and the returns policy is rewritten so it is complete and consistent. Then a workflow takes each supplier file, maps codes, colours, sizes and fabrics to the brand’s standards, drafts titles and descriptions from the facts in the file, flags any claim word such as “waterproof” that the spec sheet does not support and any environmental wording, and puts the drafts in a review table for the product lead. Size guides and fabric details are completed for every product, which lets the shopping assistant and the [customer support automation](/solutions/customer-support-automation) answer fit questions from data rather than guesses. The team then checks which AI channels the store appears in and fixes the gaps they show.',
+        'A weekly summary built with [reporting automation](/solutions/reporting-automation) lists products with missing data, feed errors, open returns and low stock. Refunds, prices, published copy and the choice of sales channels stay with the team.',
+      ],
+      points: [
+        { title: 'Starting Point', description: 'Six supplier formats, slow launches, repeated fit questions and no view of AI channels.' },
+        { title: 'Layer by Layer', description: 'Shopify Flow and policies first, then one supplier-file workflow and a weekly data report.' },
+        { title: 'Where AI Fits', description: 'Mapping supplier values, drafting copy from facts and answering fit questions from data.' },
+        { title: 'What Stays Human', description: 'Published copy and claims, refunds, prices and which channels sell the products.' },
+      ],
+    },
+    {
+      eyebrow: 'Which Page Fits',
+      heading: 'Match Your Store Problem to the Right Page',
+      accentWords: 3,
+      paragraphs: [
+        'The five pages in this range are split by problem, because the problems are different even when the tools overlap. A store struggling with incomplete orders needs something different from one whose shoppers cannot find the right product. Start with the problem that costs your team the most time or the most lost sales.',
+        'The pages build on each other. The product data clean-up done for a shopping assistant improves recommendations, and the connections set up for order workflows are reused for stock alerts.',
+      ],
+      points: [
+        { title: '“The admin is everywhere”', description: 'AI Ecommerce Automation Software: daily store workflows across catalog, messages, returns, reviews and reports.' },
+        { title: '“Orders need checking and routing”', description: 'AI Order Processing Automation: intake from store, email and forms, checks, exception queues and status updates.' },
+        { title: '“Stock records do not agree”', description: 'AI Inventory Management Software: consistent stock records, low-stock alerts and reorder reminders for approval.' },
+        { title: '“Shoppers need better suggestions”', description: 'AI Product Recommendation Software: related-product and cross-sell rules from your catalog data.' },
+        { title: '“Shoppers need answers”', description: 'AI Shopping Assistant: product and policy questions answered on the store, with hand-off to your team.' },
+      ],
+    },
+    {
+      eyebrow: 'Not a Fit',
+      heading: 'When E-commerce Automation Is Not the Right Project',
+      accentWords: 4,
+      paragraphs: [
+        'Some situations need something else first. If you need a new store, theme or a move to another platform, that comes first, and we do not design or migrate stores. If you need a warehouse system, real-time stock sync across many channels or demand forecasting, dedicated software does those jobs better; we connect to it and automate the messages and alerts around it. If the job is one rule your platform already offers, a Shopify Flow template or your help desk’s own rules may be all you need.',
+        'We also do not process payments, buy shipping labels, buy ads, write or filter reviews, or let AI approve refunds, disputes or fraud decisions on its own. Where the audit turns up a need for any of these, we say so and suggest the right kind of help.',
+      ],
+      points: [
+        { title: 'New Store or Replatforming', description: 'Store design and migration come first and are not our work.' },
+        { title: 'Warehouse and Forecasting', description: 'Dedicated inventory, warehouse and planning tools do these jobs; we automate around them.' },
+        { title: 'One Built-In Rule', description: 'If a platform template does the job, use it; no custom build needed.' },
+        { title: 'Outside Our Scope', description: 'Payments, labels, ad buying, writing or filtering reviews, and unapproved refund decisions.' },
       ],
     },
   ],
 
   audience: {
-    eyebrow: 'Use Cases',
-    heading: 'Online Retailers We Build Ecommerce Automation For',
+    eyebrow: 'Who It Helps',
+    heading: 'Online Retailers We Build E-commerce Automation For',
     items: [
       { title: 'Shopify Brands', description: 'Direct-to-consumer stores that want catalog, order and customer workflows built around their Shopify setup.' },
-      { title: 'WooCommerce Stores', description: 'Sellers on WooCommerce who need their store connected to the helpdesk, email platform and spreadsheets.' },
-      { title: 'Growing Catalogs', description: 'Stores adding products every week and struggling to keep descriptions and attributes consistent.' },
+      { title: 'WooCommerce Stores', description: 'Sellers on WooCommerce who need the store connected to the help desk, email platform and spreadsheets.' },
+      { title: 'Growing Catalogs', description: 'Stores adding products every week from several suppliers and struggling to keep data consistent.' },
       { title: 'Small Store Teams', description: 'Owners and lean teams who handle orders, stock and support themselves and need the admin off their plate.' },
-      { title: 'Support-Heavy Stores', description: 'Teams on Gorgias or Zendesk answering the same order and product questions many times a day.' },
+      { title: 'Support-Heavy Stores', description: 'Teams answering the same order, fit and product questions many times a day.' },
       { title: 'Wholesale and Mixed Sellers', description: 'Businesses taking both online and B2B orders that need each kind routed and handled properly.' },
     ],
   },
@@ -264,16 +338,16 @@ export const aiEcommerceAutomation: ProductPageContent = {
     eyebrow: 'Integrations',
     heading: 'Store Platforms and Tools We Connect',
     paragraphs: [
-      'We work with the store, helpdesk and email tools you already use, connecting them through native connectors, APIs or webhooks where they offer access. Workflows run on platforms such as Make, Zapier or n8n; for higher order volumes or data you want kept in your own environment, we often recommend [self-hosted n8n builds](/platforms/n8n-automation-services).',
-      'The AI steps use models such as OpenAI, Claude or Gemini inside the workflow. Your fulfillment and inventory tools can usually be connected too, depending on what access they provide. Exactly what can be connected in your stack is confirmed in the audit.',
+      'We work with the store, help desk and email tools you already use, connecting them through native connectors, APIs or webhooks where they offer access: Shopify and WooCommerce, help desks such as Gorgias and Zendesk, email platforms such as Klaviyo and Mailchimp, and your fulfilment and inventory tools where they allow it. Exactly what can be connected on your plans is confirmed in the audit rather than promised up front.',
+      'Workflows run on platforms such as n8n, Make or Zapier, with self-hosted n8n an option where you want order and customer data kept in your own environment. The AI steps use models from OpenAI, Anthropic or Google under limits. Where store data needs to flow into a data warehouse or accounting system at volume, our [data and integration](/services/data-and-integration) work covers it.',
     ],
     groups: [
       { label: 'Store Platforms', items: ['Shopify', 'WooCommerce'] },
-      { label: 'Helpdesks', items: ['Gorgias', 'Zendesk'] },
+      { label: 'Help Desks', items: ['Gorgias', 'Zendesk'] },
       { label: 'Email Platforms', items: ['Klaviyo', 'Mailchimp'] },
-      { label: 'Automation Platforms', items: ['n8n', 'Make', 'Zapier', 'Airtable'] },
-      { label: 'AI Models', items: ['OpenAI', 'Claude', 'Gemini'] },
-      { label: 'Other', items: ['Fulfillment and inventory tools', 'Spreadsheets', 'APIs', 'Webhooks'] },
+      { label: 'Automation Platforms', items: ['Shopify Flow', 'n8n', 'Make', 'Zapier', 'Airtable'] },
+      { label: 'AI Models', items: ['OpenAI', 'Anthropic Claude', 'Google Gemini'] },
+      { label: 'Other', items: ['Fulfilment and inventory tools', 'Spreadsheets', 'APIs', 'Webhooks'] },
     ],
   },
 
@@ -281,14 +355,14 @@ export const aiEcommerceAutomation: ProductPageContent = {
     eyebrow: 'Why Clickmasters',
     heading: 'Why Build Your E-commerce Automation With Clickmasters',
     intro:
-      'Clickmasters is an AI automation agency. We learn how your store actually runs, then build workflows inside the platforms you already pay for.',
+      'Clickmasters is an AI automation agency, not a store app. We learn how your store actually runs, then build inside the platforms you already pay for.',
     items: [
-      { title: 'Store Operations First', description: 'We map how orders, products, stock and messages move through your team before choosing any tool.' },
-      { title: 'Your Platforms, Your Accounts', description: 'Workflows run in accounts you own, and you pay platform and AI usage costs directly.' },
-      { title: 'Honest About Limits', description: 'If a store app or your platform’s built-in feature already solves the problem, we will tell you.' },
-      { title: 'People Approve What Matters', description: 'Refunds, exceptions and published content wait for a person, not just the AI’s judgment.' },
+      { title: 'Data Before Automation', description: 'We check and fix the product data that every workflow and channel depends on.' },
+      { title: 'What You Own First', description: 'If your store platform or an app you already pay for solves the problem, we tell you.' },
+      { title: 'Claims Checked', description: 'AI copy is drafted from source facts, claim words are flagged and a person reviews every draft.' },
+      { title: 'People Approve What Matters', description: 'Refunds, exceptions, prices and published content wait for a person.' },
       { title: 'Tested on Real Orders', description: 'Workflows are tested with realistic orders, products and messages, including the awkward ones.' },
-      { title: 'Documented Handover', description: 'You receive the workflows and the documentation behind them, ready for your team to own.' },
+      { title: 'Yours to Keep', description: 'Workflows run in your accounts, you pay usage directly, and documentation is handed over.' },
     ],
   },
 
@@ -296,36 +370,36 @@ export const aiEcommerceAutomation: ProductPageContent = {
     eyebrow: 'Getting Started',
     heading: 'How We Automate Your First Store Workflow',
     intro:
-      'We start with the store workflow that costs your team the most time or causes the most customer friction, prove it works, then expand. You approve the plan before anything is built.',
+      'We start with the store workflow that costs your team the most time or the most lost sales, prove it with your own products and orders, then expand. Each step has a gate: you approve the plan, the data standards and the usage estimate before anything is built.',
     steps: [
-      { title: 'Free Audit', description: 'We review your store, tools and team routines and agree where automation would help first.' },
-      { title: 'Workflow Plan', description: 'Triggers, store data, rules, approvals and exceptions are written down and agreed.' },
-      { title: 'Build', description: 'Workflows are built in your accounts and connected to your store, helpdesk and email tools.' },
-      { title: 'Test With Store Data', description: 'Every path is run with sample orders, products and messages before customers see anything.' },
+      { title: 'Free Audit', description: 'We review your store, apps, product data and team routines, and what your platform can already do.' },
+      { title: 'Workflow Plan', description: 'Triggers, data standards, rules, approvals and exceptions are written down and agreed.' },
+      { title: 'Build', description: 'Platform features are set up, then workflows are built in your accounts and connected to your tools.' },
+      { title: 'Test With Store Data', description: 'Every path runs with real past orders, products and messages before customers see anything.' },
       { title: 'Supervised Launch', description: 'The workflow goes live with your team reviewing early runs and approving drafts.' },
       { title: 'Handover', description: 'You receive the workflows, access and documentation, and we agree what to automate next.' },
     ],
-    note: 'Your written quote covers scope, platforms, deliverables, usage costs and timeline for each stage.',
+    note: 'Your written quote covers scope, platforms, deliverables, estimated usage costs and timeline for each stage.',
   },
 
   cta: {
     bandHeading: 'Find the store workflow worth automating first',
     heading: 'Spend Less Time Running the Store and More Time Growing It',
     description:
-      'Book a free, no-obligation e-commerce automation audit. We will look at how products, orders and customer messages move through your store today, show where automation would help most, and tell you plainly what is not worth automating yet.',
+      'Book a free, no-obligation e-commerce automation audit. We will look at your product data and how orders and customer messages move through your store today, show where automation would help most, and tell you plainly what is not worth automating yet.',
     primary: { text: 'Book a Free Audit', href: '/free-automation-audit' },
     secondary: { text: 'Contact the Team', href: '/contact' },
   },
 
   related: {
-    eyebrow: 'E-commerce Automation Solutions',
+    eyebrow: 'E-commerce Automation',
     heading: 'Five Ways to Automate Your Online Store',
     intro:
-      'Choose the solution that matches the problem in front of you, from day-to-day store admin to helping shoppers find the right product.',
+      'Choose the page that matches the problem in front of you, from day-to-day store admin to helping shoppers find the right product.',
     items: [
       {
         title: 'AI Ecommerce Automation Software',
-        description: 'The operations layer for daily store workflows across catalog, orders, customer messages, returns, reviews and reports.',
+        description: 'Daily store workflows across catalog, orders, customer messages, returns, reviews and reports.',
         href: '/products/ai-ecommerce-automation/ai-ecommerce-automation-software',
       },
       {
@@ -357,52 +431,62 @@ export const aiEcommerceAutomation: ProductPageContent = {
     {
       question: 'What is AI e-commerce automation?',
       answer:
-        'It is the use of workflows and AI models to run the repeatable work behind an online store, such as catalog upkeep, order checks, stock alerts, customer questions and follow-up emails. Clickmasters builds it inside the store and tools you already use, with people approving anything that affects money or customers.',
+        'It is the use of workflows and AI to run the repeatable work behind an online store, such as product data clean-up, description drafts, order checks, stock alerts, customer answers and follow-up emails. Rules handle the exact steps, AI reads and drafts, and people approve anything that affects money, customers or published copy.',
     },
     {
       question: 'What can be automated in an online store?',
       answer:
-        'Common candidates are product description drafts and attribute clean-up, order tagging and exception handling, low-stock alerts, answers to order and product questions, return request intake, review requests, abandoned-cart sequences, lifecycle emails and regular store reports.',
+        'Common candidates are product data clean-up and description drafts, order tagging and exception handling, low-stock alerts, answers to order and product questions, return intake, genuine review requests, cart reminders, post-purchase emails and regular store and feed reports.',
     },
     {
-      question: 'Is this a software product we subscribe to?',
+      question: 'How should a store start using AI?',
       answer:
-        'No. Clickmasters is an agency. We design and build workflows on platforms you own, such as your store, helpdesk, email tool and an automation platform like Make or n8n. You pay platform and AI usage costs directly and keep the workflows after handover.',
+        'Start with product data, because every workflow and AI channel reads it. Then set up what your store platform already does, such as Shopify Flow, and add AI where text needs reading or writing, with a person reviewing the output.',
     },
     {
-      question: 'Does ecommerce automation work with Shopify and WooCommerce?',
+      question: 'Does it work with Shopify and WooCommerce?',
       answer:
-        'Yes, both are platforms we connect to, alongside helpdesks such as Gorgias and Zendesk and email platforms such as Klaviyo and Mailchimp. What can be connected in your specific setup, including fulfillment and inventory tools, is confirmed during the audit.',
+        'Yes. Both are platforms we connect to, along with help desks such as Gorgias and Zendesk and email platforms such as Klaviyo and Mailchimp. What can be connected on your plans, including fulfilment and inventory tools, is confirmed during the audit.',
     },
     {
-      question: 'Will AI make decisions about refunds or orders on its own?',
+      question: 'Do we still need custom automation if Shopify has Flow and Sidekick?',
       answer:
-        'No. AI can read requests, check them against your policy and prepare the case, but refunds, replacements, order changes and other money decisions are approved by a person on your team.',
+        'Sometimes not. Flow and Sidekick work well inside Shopify. Custom workflows are needed when data arrives elsewhere, such as supplier spreadsheets or customer emails, or when it must move between the store, help desk, stock sheet and accounts.',
+    },
+    {
+      question: 'How do AI shopping assistants like ChatGPT find our products?',
+      answer:
+        'They read structured product data and store policies, either from feeds or through platform programmes such as Shopify’s Agentic Storefronts. Complete attributes, clear titles, accurate prices and stock and complete policies make your products easier for them to describe.',
     },
     {
       question: 'Can AI write our product descriptions?',
       answer:
-        'AI can draft descriptions from supplier data and your style guidelines, and tidy titles and attributes to a consistent format. Your team reviews and edits the drafts before they are published, so the copy stays accurate and on-brand.',
+        'AI can draft them from supplier data and your style rules, and tidy titles and attributes. Drafts use only facts in the source, claim words are flagged, and your team reviews every draft before it is published.',
     },
     {
-      question: 'Do you handle payments, shipping or fulfillment?',
+      question: 'Can AI describe our products as eco-friendly or sustainable?',
       answer:
-        'Those stay with your store platform, payment provider and fulfillment tools. Our workflows work around them, for example by sharing order details or sending status updates where those systems offer access, but they do not process payments or buy shipping labels.',
+        'Not unless you can prove it. In the EU, generic environmental claims have been banned without proof since 27 September 2026. Our copy workflows flag environmental terms for a person to check against your evidence.',
     },
     {
-      question: 'Can you automate inventory forecasting?',
+      question: 'Will AI make decisions about refunds or orders on its own?',
       answer:
-        'Our inventory work focuses on keeping stock information consistent, alerting at thresholds you set and drafting reorder reminders for approval. Forecasting is usually the job of dedicated planning tools; where your sales history supports it, we can discuss related workflows during the audit.',
+        'No. AI can read a request, check it against your policy and prepare the case, but refunds, replacements, order changes and other money decisions are approved by a person on your team.',
+    },
+    {
+      question: 'Do you handle payments, shipping or fulfilment?',
+      answer:
+        'No. Those stay with your store platform, payment provider and fulfilment tools. Our workflows share order details and status updates with them where access allows, but they do not take payments or buy labels.',
     },
     {
       question: 'Will automation replace our store team?',
       answer:
-        'No. It takes repetitive admin off their plate so they can spend time on suppliers, products and customers. People still handle exceptions, complaints, approvals and decisions about the business.',
+        'No. It takes repetitive admin off their plate so they can spend time on products, suppliers and customers. People still handle exceptions, complaints, approvals and decisions about the business.',
     },
     {
       question: 'How do we get started?',
       answer:
-        'Book a free audit. We review your store and tools, agree the first workflow to automate and send a written quote covering scope, platforms, deliverables, usage costs and timeline.',
+        'Book a free audit. We review your store, apps and product data, agree the first workflow to automate and send a written quote covering scope, platforms, deliverables, usage costs and timeline.',
     },
   ],
 };

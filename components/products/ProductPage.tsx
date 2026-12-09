@@ -23,6 +23,7 @@ import { RelatedCards, type RelatedCardItem } from '@/components/seo/RelatedCard
 import type { HubSeo } from '@/lib/hub-seo';
 import type { ProductPageContent } from '@/content/products/types';
 import type { RelatedProducts } from '@/content/products';
+import type { ProductSource } from '@/content/products/sources';
 import { isNoindexHref } from '@/lib/solution-indexing';
 
 
@@ -80,23 +81,31 @@ export default function ProductPage({
   seo,
   relatedProducts,
   relatedServices,
+  sources,
 }: {
   content: ProductPageContent;
   seo: HubSeo;
   /** Three related product pages, shown as cards just before the final CTA. */
   relatedProducts?: RelatedProducts;
-  /** Service pages that deliver this product (links the product up to its service). */
+  /** Service pages that deliver this product, then its solution hub (links the product up the hierarchy). */
   relatedServices?: RelatedCardItem[];
+  /** Primary sources for the page's facts (content/products/sources.ts). */
+  sources?: ProductSource[];
 }) {
   const AUDIT = c.hero.primaryCta.href;
   // H1 = homepage pattern: display text + italic brand tail.
   const heroTitle = splitHeading(c.hero.heading, c.hero.accentWords ?? 4);
-  const crumbsSeo = seo;
+  // Trail follows the URL: Home / Products / <category> [/ <product>]. Page files list only Home and
+  // their own levels, so the /products hub level is added here for both the visible trail and the schema.
+  const crumbsSeo =
+    seo.crumbs.some((cr) => cr.path === '/products') || !seo.crumbs.some((cr) => cr.path.startsWith('/products/'))
+      ? seo
+      : { ...seo, crumbs: [seo.crumbs[0], { name: 'Products', path: '/products' }, ...seo.crumbs.slice(1)] };
 
   return (
     // Root layout renders the single <main>; this page uses a <div> like the homepage.
     <div className="bg-paper text-ink">
-      <HubJsonLd hub={seo} faqs={c.faqs} />
+      <HubJsonLd hub={crumbsSeo} faqs={c.faqs} />
 
       {/* ── HERO + MARQUEE ───────────────────────────── */}
       <div className="flex flex-col min-h-[calc(100svh-4rem)]">
@@ -563,6 +572,36 @@ export default function ProductPage({
         }}
       />
 
+      {/* ── SOURCES (primary sources behind the page's facts, content/products/sources.ts) ─ */}
+      {sources && sources.length > 0 && (
+        <section aria-labelledby="sources-heading" className="bg-paper pb-16 md:pb-24">
+          <div className="mx-auto max-w-[84vw] px-6">
+            <div className="border-t border-border pt-10 md:pt-12 max-w-4xl">
+              <div className="eyebrow text-brand mb-3">References</div>
+              <h2 id="sources-heading" className="display text-2xl md:text-3xl mb-3">Sources</h2>
+              <p className="text-sm text-muted-foreground mb-6">
+                The primary sources behind the facts on this page, last checked 9 December 2026.
+              </p>
+              <ol className="space-y-3 list-decimal pl-5 text-sm text-muted-foreground">
+                {sources.map((s) => (
+                  <li key={s.href}>
+                    <a
+                      href={s.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-ink underline decoration-brand underline-offset-4 hover:text-brand transition-colors"
+                    >
+                      {s.label}
+                    </a>
+                    <span>, {s.publisher}</span>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* ── RELATED PRODUCTS (3 cards, internal links, right before the final CTA) ─ */}
       {relatedProducts && relatedProducts.items.length > 0 && (
         <RelatedCards
@@ -574,14 +613,23 @@ export default function ProductPage({
       )}
 
       {/* ── SERVICE BEHIND THE PRODUCT (links up the hierarchy to /services) ─ */}
-      {relatedServices && relatedServices.length > 0 && (
-        <RelatedCards
-          eyebrow="Service"
-          heading="The Service Behind It"
-          intro="We design, build and maintain this as part of these services."
-          items={relatedServices}
-        />
-      )}
+      {relatedServices && relatedServices.length > 0 && (() => {
+        // Cards are services (/services/*) and, when the product has one, its solution hub (/solutions/*).
+        const hasService = relatedServices.some((r) => r.href.startsWith('/services/'));
+        const hasSolution = relatedServices.some((r) => r.href.startsWith('/solutions/'));
+        const intro = [
+          hasService && 'We design, build and maintain this as part of these services.',
+          hasSolution && 'The solution page covers the wider workflow it belongs to.',
+        ].filter(Boolean).join(' ');
+        return (
+          <RelatedCards
+            eyebrow={hasService && hasSolution ? 'Service and solution' : hasSolution ? 'Solution' : 'Service'}
+            heading={hasService && hasSolution ? 'The Service and Solution Behind It' : hasSolution ? 'The Solution Behind It' : 'The Service Behind It'}
+            intro={intro}
+            items={relatedServices}
+          />
+        );
+      })()}
 
       {/* ── FINAL CTA (homepage CTA, without the mascots) ─ */}
       <CTA
