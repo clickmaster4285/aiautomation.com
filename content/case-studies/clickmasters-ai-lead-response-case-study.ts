@@ -551,7 +551,13 @@ challenge: {
       label: "Talk to the team",
       href: "/contact"
     },
-    related: "AI voice agents · AI lead generation · AI chatbots · AI voice agents for construction and trades"
+    // Services this project used. Items without href stay plain text (no indexable page for them).
+    related: [
+      { label: "AI voice agents", href: "/services/ai-voice-agents" },
+      { label: "AI lead generation", href: "/services/ai-lead-generation" },
+      { label: "AI chatbots", href: "/services/ai-chatbots" },
+      { label: "AI voice agents for construction and trades" }
+    ]
   },
 
 

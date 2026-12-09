@@ -1,0 +1,41 @@
+{
+ "crawled": 150,
+ "ok200": 150,
+ "indexable": 150,
+ "noindex": 0,
+ "sitemap": 150,
+ "sitemapNot200": [],
+ "sitemapNoindex": [],
+ "indexableNotInSitemap": [],
+ "canonicalMismatch": [],
+ "internalLinkInstances": {
+  "all": 22193,
+  "inMain": 4193,
+  "contextual": 2148
+ },
+ "internalLinkInstancesIndexableSources": 22193,
+ "uniqueInternalEdges": 10537,
+ "orphans": [],
+ "noBodyInbound": [
+  "/privacy-policy",
+  "/terms-conditions"
+ ],
+ "noContextualInbound": [
+  "/contact",
+  "/privacy-policy",
+  "/terms-conditions",
+  "/case-studies",
+  "/products",
+  "/solutions/ai-chatbots/with-salesforce",
+  "/blog"
+ ],
+ "maxDepth": 2,
+ "deepPages": [],
+ "broken": [],
+ "redirects": [],
+ "trailingSlash": 0,
+ "nofollowInternal": [],
+ "absoluteInternal": 0,
+ "indexableLinkingToNoindex": 0,
+ "externalUnique": 59
+}

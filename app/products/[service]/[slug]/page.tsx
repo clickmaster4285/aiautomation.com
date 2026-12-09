@@ -8,7 +8,7 @@ import ProductPage from '@/components/products/ProductPage';
 import { productMetadata } from '@/lib/product-metadata';
 import { getChildPage, childParams } from '@/content/products/registry';
 import { getRelatedProducts } from '@/content/products';
-import { serviceCardsForProduct } from '@/lib/product-cards';
+import { serviceCardsForProduct, solutionCardsForProduct } from '@/lib/product-cards';
 
 type Props = { params: Promise<{ service: string; slug: string }> };
 
@@ -29,12 +29,15 @@ export default async function ChildProductPage({ params }: Props) {
   const { service, slug } = await params;
   const page = getChildPage(service, slug);
   if (!page) notFound();
+  const path = `/products/${service}/${slug}`;
+  // Up the hierarchy: the service that sells this product, then the solution topic it belongs to.
+  const behind = [...(await serviceCardsForProduct(path)), ...(await solutionCardsForProduct(path))];
   return (
     <ProductPage
       content={page.content}
       seo={page.seo}
       relatedProducts={getRelatedProducts(service, slug)}
-      relatedServices={await serviceCardsForProduct(`/products/${service}/${slug}`)}
+      relatedServices={behind}
     />
   );
 }

@@ -189,6 +189,8 @@ export const SERVICE_PRODUCT_LINKS: Record<string, string[]> = {
     `${PR}/general-ai-automation/custom-ai-automation-software`,
     `${PR}/ai-workflow-business-process-automation/business-process-automation-software`,
     `${PR}/general-ai-automation/ai-process-optimization`,
+    `${PR}/general-ai-automation/ai-automation-solutions`,
+    `${PR}/general-ai-automation/enterprise-ai-automation-solutions`,
   ],
   "ai-workflow-automation": [
     `${PR}/ai-workflow-business-process-automation/ai-workflow-automation-software`,
