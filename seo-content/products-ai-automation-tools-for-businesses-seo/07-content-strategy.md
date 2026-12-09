@@ -1,0 +1,5 @@
+# 07 · Content strategy
+
+**Angle:** sort AI automation tools by type, not by vendor rank. Six types (AI inside your apps, no-code platforms, agent builders, RPA, model APIs, custom code), eight selection checks, an example stack with a human approval step, and the checks most lists skip: data and training terms, admin controls by plan, MCP, self-hosting, product change, rules. Written by an agency that resells no platform.
+
+**Structure:** intro (definition, Eurostat 2025, how to read "best" lists, scope links) → types of tools → how to choose (eight checks) → example tech stack → benefits → human-in-the-loop (NIST confabulation, OWASP LLM01 and LLM06) → comparison by tool type → data and training terms (OpenAI, Anthropic, Gemini API, Zapier, GDPR Art 28 and transfers) → admin controls (Zapier, Make, Power Platform) → MCP (Anthropic, Zapier, Make, n8n, Microsoft) → self-hosting (n8n, licence) → RPA vs iPaaS (UiPath, desktop flows) → tools change fast (Zapier Agents, OpenAI Agent Builder, HubSpot, Microsoft renames) → rules (AI Act Art 50, Art 4, Omnibus dates, FTC) → when to go custom → audience, integrations, why us, process, 12 FAQs.
