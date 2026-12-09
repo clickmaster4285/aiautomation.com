@@ -9,6 +9,7 @@ import { productMetadata } from '@/lib/product-metadata';
 import { getChildPage, childParams } from '@/content/products/registry';
 import { getRelatedProducts } from '@/content/products';
 import { serviceCardsForProduct, solutionCardsForProduct } from '@/lib/product-cards';
+import { PRODUCT_SOURCES } from '@/content/products/sources';
 
 type Props = { params: Promise<{ service: string; slug: string }> };
 
@@ -38,6 +39,7 @@ export default async function ChildProductPage({ params }: Props) {
       seo={page.seo}
       relatedProducts={getRelatedProducts(service, slug)}
       relatedServices={behind}
+      sources={PRODUCT_SOURCES[path]}
     />
   );
 }
