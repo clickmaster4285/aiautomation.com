@@ -1,26 +1,33 @@
 // content/products/ai-ecommerce-automation/ai-product-recommendation-software.ts
 // Copy + SEO for /products/ai-ecommerce-automation/ai-product-recommendation-software.
+// Rewritten 10 December 2026. Package: seo-content/products-ai-product-recommendation-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
-// - Educational + practical page about how relevant products get surfaced across the store, email and an
-//   assistant, and the approaches behind it. Conversational product guidance belongs to the AI Shopping
-//   Assistant sibling; catalog / stock record cleanup to AI Inventory Management Software.
-// - Clickmasters does NOT sell its own recommendation engine. It designs recommendation workflows using the
-//   client’s catalog and order data, the store platform’s own features or apps, AI models, and email /
-//   assistant channels, scoped in the audit. Say this explicitly.
-// - OUT of scope, never claim: a proprietary recommendation engine, a behavioural tracking system, real-time
-//   personalization, voice shopping. Approaches such as "bought together" and similarity are described as
-//   general methods ("a common approach is…", "where your order history supports it…").
-// - Verified e-commerce capabilities used here: lifecycle campaigns, abandoned-cart sequences, review
-//   requests, AI assistants answering product questions from store data. Stack names from site sources:
-//   Shopify, WooCommerce, Klaviyo, Mailchimp, Gorgias, Zendesk. Connections: "where they offer access;
-//   confirmed in the audit".
-// - No statistics, conversion or revenue uplift claims, percentages, prices, testimonials, customer names,
-//   guarantees, certifications or ongoing-support promises. People approve rules and customer-facing copy.
-// - Clickmasters builds on platforms the client owns; the client pays platform and AI usage costs directly
-//   and owns the workflows and documentation after handover.
+// - Primary keyword is "AI product recommendation software", covered for SMALL online stores: built-in store
+//   recommendations vs apps vs email-platform feeds, related vs complementary products, how recommenders choose
+//   (collaborative vs content-based), cold start and data minimums, merchandising rules, placement, email
+//   recommendations, honest measurement (attribution windows, holdouts), consent and privacy, cost bases, and a
+//   worked example. Do NOT target terms owned elsewhere: AI e-commerce automation and shopping channels (parent);
+//   AI shopping assistant and chat-based product finding (sibling); stock records and forecasting
+//   (ai-inventory-management-software); tool choice across the store (ai-ecommerce-automation-software).
+// - Clickmasters does NOT sell a recommendation engine. It helps stores choose and configure the platform’s own
+//   features, apps and email-platform feeds, prepares the product data they use, writes the rules, and sets up
+//   measurement. OUT of scope, never claim: a proprietary engine, behavioural tracking, real-time
+//   personalisation, personalised pricing, voice shopping.
+// - No statistics, uplift claims, prices, testimonials, guarantees or certifications. Third-party prices left
+//   out (billing bases only, described generally).
+// - Third-party facts (Shopify Search & Discovery and product recommendations API, report; WooCommerce linked
+//   products; Klaviyo product feeds, onsite block, Customer Agent, attribution; Mailchimp purchase history
+//   recommendations; Algolia Recommend models, minimums and rules; Rebuy rules, attribution and A/B tests;
+//   Nosto filters; Also Bought listing; LimeSpot delisted; GA4 ecommerce events) and rules (PECR reg 6 and
+//   Sch A1 from 5 Feb 2026; ePrivacy Directive Art 5(3); Consumer Rights Directive Art 6(1)(ea); DSA Arts 3(i),
+//   19 and 27; UK GDPR Art 21) were opened on 10 December 2026 and are listed in the package’s 06 file and
+//   content/products/sources.ts.
+//   Not used: Wiser (status unknown), Shopify training time or minimum orders (not published), Rebuy’s p-value
+//   wording (wrong), any UK rule on personalised pricing (none found), every statistic in the search results.
 //
-// Inline links use [anchor text](/path). This page contains EXACTLY FIVE contextual internal links.
+// Inline links use [anchor text](/path) and only work in rich fields: paragraphs, features.intro and
+// gettingStarted.intro. Every link used is listed in `internalLinks`. No links to noindex /solutions/*/for-* pages.
 
 import type { HubSeo } from '@/lib/hub-seo';
 import type { ProductPageContent } from '@/content/products/types';
@@ -31,9 +38,9 @@ export const AI_PRODUCT_RECOMMENDATION_SOFTWARE_PATH =
 export const aiProductRecommendationSoftwareSeo: HubSeo = {
   name: 'AI Product Recommendation Software',
   path: AI_PRODUCT_RECOMMENDATION_SOFTWARE_PATH,
-  title: 'AI Product Recommendation Software | Clickmasters',
+  title: 'AI Product Recommendation Software for Stores | Clickmasters',
   description:
-    'AI product recommendation software explained: related, bought-together and similar items, plus email and assistant suggestions built from your catalog.',
+    'AI product recommendation software for small stores: built-in vs apps vs email, cold start, merchandising rules, placement, honest measurement and consent.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI E-commerce Automation', path: '/products/ai-ecommerce-automation' },
@@ -45,24 +52,44 @@ export const aiProductRecommendationSoftwareKeywords = [
   'AI product recommendation software',
   'product recommendation engine',
   'ecommerce product recommendations',
-  'related products and cross-sell',
-  'frequently bought together recommendations',
-  'similar product recommendations',
-  'post-purchase recommendation emails',
-  'upsell and cross-sell automation',
+  'personalized product recommendations',
   'Shopify product recommendations',
-  'product recommendation setup services',
-  'how do product recommendations work',
-  'what data do product recommendations need',
+  'related vs complementary products',
+  'frequently bought together recommendations',
+  'cross-sell and upsell recommendations',
+  'email product recommendations',
+  'recommendation engine cold start',
+  'rule-based vs AI product recommendations',
+  'product recommendation rules',
+  'where to place product recommendations',
+  'A/B testing product recommendations',
+  'collaborative filtering vs content-based filtering',
+  'product recommendations for small stores',
+  'product recommendations GDPR consent',
 ];
 
-// The five contextual internal links used in the copy below.
+// Contextual internal links used in the copy below (all indexable; checked 10 Dec 2026).
 export const internalLinks = [
-  { anchor: 'AI e-commerce automation range', href: '/products/ai-ecommerce-automation', section: 'What Is AI Product Recommendation Software?' },
-  { anchor: 'tidy product attributes and catalog records', href: '/products/ai-ecommerce-automation/ai-inventory-management-software', section: 'The Data Recommendations Depend On (spotlight)' },
-  { anchor: 'AI email automation', href: '/products/ai-marketing-automation/ai-email-automation', section: 'Recommendations in Post-Purchase Emails (extras)' },
-  { anchor: 'marketing automation for e-commerce brands', href: '/solutions/marketing-automation/for-ecommerce', section: 'Recommendations in Post-Purchase Emails (extras)' },
-  { anchor: 'AI shopping assistant', href: '/products/ai-ecommerce-automation/ai-shopping-assistant', section: 'Recommendations vs a Shopping Assistant (extras)' },
+  { anchor: 'AI e-commerce automation', href: '/products/ai-ecommerce-automation', section: 'What Is AI Product Recommendation Software?' },
+  { anchor: 'AI shopping assistant', href: '/products/ai-ecommerce-automation/ai-shopping-assistant', section: 'What Is AI Product Recommendation Software?' },
+  { anchor: 'AI ecommerce automation software', href: '/products/ai-ecommerce-automation/ai-ecommerce-automation-software', section: 'What Is AI Product Recommendation Software?' },
+  { anchor: 'data and integration', href: '/services/data-and-integration', section: 'What Good Product Recommendation Software Does' },
+  { anchor: 'AI inventory management software', href: '/products/ai-ecommerce-automation/ai-inventory-management-software', section: 'Product Recommendation Rules: What Never Gets Shown' },
+  { anchor: 'AI email automation', href: '/products/ai-marketing-automation/ai-email-automation', section: 'Email Product Recommendations' },
+  { anchor: 'marketing automation', href: '/solutions/marketing-automation', section: 'Email Product Recommendations' },
+  { anchor: 'AI marketing automation', href: '/products/ai-marketing-automation', section: 'Email Product Recommendations' },
+  { anchor: 'reporting automation', href: '/solutions/reporting-automation', section: 'A/B Testing Product Recommendations Honestly' },
+  { anchor: 'AI automation for e-commerce businesses', href: '/industries/ai-automation-for-ecommerce', section: 'Product Recommendations, GDPR Consent and Privacy' },
+  { anchor: 'AI order processing automation', href: '/products/ai-ecommerce-automation/ai-order-processing-automation', section: 'Example: A Bike Parts Shop With 400 Products' },
+  { anchor: 'AI marketing automation software', href: '/products/ai-marketing-automation/ai-marketing-automation-software', section: 'Example: A Bike Parts Shop With 400 Products' },
+  { anchor: 'Zapier', href: '/platforms/zapier-automation-services', section: 'Tools Product Recommendations Connect' },
+  { anchor: 'Make', href: '/platforms/make-automation-services', section: 'Tools Product Recommendations Connect' },
+  { anchor: 'n8n', href: '/platforms/n8n-automation-services', section: 'Tools Product Recommendations Connect' },
+  { anchor: 'Airtable', href: '/platforms/airtable-automation-services', section: 'Tools Product Recommendations Connect' },
+  { anchor: 'AI integration services', href: '/products/general-ai-automation/ai-integration-services', section: 'Tools Product Recommendations Connect' },
+  { anchor: 'AI workflow automation', href: '/solutions/ai-workflow-automation', section: 'Tools Product Recommendations Connect' },
+  { anchor: 'AI strategy advisory', href: '/services/ai-strategy-advisory', section: 'How We Set Up Your Recommendations' },
+  { anchor: 'free automation audit', href: '/free-automation-audit', section: 'How We Set Up Your Recommendations' },
 ] as const;
 
 export const aiProductRecommendationSoftware: ProductPageContent = {
@@ -70,293 +97,427 @@ export const aiProductRecommendationSoftware: ProductPageContent = {
 
   hero: {
     badge: 'AI Product Recommendation Software',
-    heading: 'AI Product Recommendation Software for the Right Next Product',
-    accentWords: 3,
+    heading: 'AI Product Recommendation Software That Shows the Right Next Product',
+    accentWords: 4,
     subheading:
-      'We design recommendation workflows around your own catalog and order data: related items on product pages, sensible add-ons in the cart, follow-up suggestions in post-purchase emails and answers from an on-site assistant. Built with your store’s own features, the apps you already use and AI models, not a black box we rent you.',
-    primaryCta: { text: 'Book a Free Recommendation Audit', href: '/free-automation-audit' },
-    secondaryCta: { text: 'See How It Works', href: '#how-it-works' },
-    image: '/images/customer.png',
-    imageAlt: 'Friendly chatbot robot emerging from a phone with chat bubbles, representing product suggestions offered to online shoppers',
-    imageWidth: 561,
-    imageHeight: 444,
-    marquee: ['Related products', 'Bought together', 'Similar items', 'Complete the set', 'Post-purchase emails', 'Assistant suggestions'],
+      'AI product recommendation software picks the products shown under “You might also like”, “Pair it with” and “Recommended for you”, on your store and in your emails. For a small store, the built-in tools are often enough, and the rules you set matter more than the algorithm. This page covers the options, how they choose, cold start, merchandising rules, placement, email, measuring honestly and consent.',
+    primaryCta: { text: 'Book a Free Recommendations Audit', href: '/free-automation-audit' },
+    secondaryCta: { text: 'See the Set-Up Steps', href: '#how-it-works' },
+    image: '/images/products/ai-product-recommendation-software/og.webp',
+    imageAlt:
+      'AI product recommendation software explained by Clickmasters: related and complementary products, cold start, merchandising rules, placement, email feeds, measurement and consent',
+    imageWidth: 1200,
+    imageHeight: 630,
+    marquee: ['Related and complementary', 'Rules you control', 'Cold-start fallbacks', 'Email feeds', 'Holdout tests', 'Consent-aware'],
   },
 
   intro: {
-    eyebrow: 'Product Discovery',
+    eyebrow: 'The Basics',
     heading: 'What Is AI Product Recommendation Software?',
     paragraphs: [
-      'AI product recommendation software decides which other products to show a shopper alongside the one they are looking at, the one in their basket or the one they bought last month. Done well, it answers the question the customer was about to ask: what goes with this, what is the alternative, and what will I need next. Done badly, it fills a product page with random bestsellers that have nothing to do with the item on screen.',
-      'There is no single recommendation method. Some suggestions come from simple rules a merchandiser sets, some from patterns in past orders, some from comparing product attributes, and some from an AI model that reads product descriptions and a customer’s question. Most stores get the best results by combining a few of these, each placed where it makes sense.',
-      'We should be clear about what we offer. Clickmasters does not sell its own recommendation engine. As part of our [AI e-commerce automation range](/products/ai-ecommerce-automation), we design and build the recommendation workflows around your catalog, using your store platform’s own features or apps, AI models and your email and assistant channels. What fits your store is scoped in the audit.',
+      'AI product recommendation software chooses which products to show a shopper next: similar items on a product page, add-ons in the cart, items bought together, and products picked for each customer in an email. A product recommendation engine does this from data: what sells together, what people view, and what products have in common in their descriptions, tags and collections. The “AI” part is usually a statistical model trained on your store’s orders and browsing; the rest is rules that you, the merchant, set.',
+      'Ecommerce product recommendations come from three places in a small store. The store platform itself, such as Shopify’s Search & Discovery app or WooCommerce’s linked products. A dedicated app that adds widgets, rules and testing. And the email platform, such as Klaviyo or Mailchimp, which fills product blocks in emails. Most stores already have the first and third, and should use them well before buying the second.',
+      'Recommendations shown without a conversation are this page’s subject. A chat helper that asks questions and suggests products is covered on [AI shopping assistant](/products/ai-ecommerce-automation/ai-shopping-assistant); choosing tools across the whole store is on [AI ecommerce automation software](/products/ai-ecommerce-automation/ai-ecommerce-automation-software), and the wider picture on [AI e-commerce automation](/products/ai-ecommerce-automation). Clickmasters does not sell a recommendation engine. We help you choose and configure the tools you have or need, prepare the product data they read, write the rules and measure the result.',
     ],
     problems: [
-      '“You may also like” blocks show the same few bestsellers on every product page.',
-      'Shoppers leave because they cannot work out which accessory or refill fits what they own.',
-      'Post-purchase emails promote products unrelated to what the customer just bought.',
-      'Related products are set by hand for a handful of items and never updated.',
-      'Product data is too inconsistent for any tool to compare items sensibly.',
+      'The same few best sellers appear under every product.',
+      'Out-of-stock, discontinued or wrong-size items get recommended.',
+      'Nobody has set complementary products, so only lookalikes show.',
+      'Emails suggest the product the customer bought last week.',
+      'The app reports large “recommendation revenue”, and nobody knows what it means.',
     ],
   },
 
   explainer: {
-    eyebrow: 'The Approaches',
-    heading: 'How Product Recommendations Work',
+    eyebrow: 'How It Chooses',
+    heading: 'How a Product Recommendation Engine Chooses',
     paragraphs: [
-      'Recommendation methods differ mainly in what they learn from. Some only need your catalog. Others need a reasonable amount of order history before they say anything useful. Choosing the right one depends on how many products you sell, how often people buy, and how much your products have in common.',
-      'The approaches below are the common ones across e-commerce. They are not exclusive: a store might use rules for its hero products, order patterns for consumables and AI similarity for a long tail of items nobody has had time to merchandise.',
+      'There are two main methods, and most tools blend them. Collaborative filtering vs content-based filtering is the core distinction. Collaborative filtering looks at behaviour: people who bought or viewed this also bought or viewed that. Content-based filtering looks at the products themselves: shared categories, tags, attributes, descriptions or even images. Algolia’s Recommend product says plainly that it uses both, and its “Looking similar” model works from product images alone, without any shopper events.',
+      'Shopify describes its own automatic recommendations the same way. They are based on products commonly purchased together, products with a similar description, and products in related collections. Purchase history needs previous sales; description matching is only available to stores with an English storefront; related collections are used when the other two are not available. WooCommerce’s related products are simpler still: they are generated from the categories or tags a product shares with others. Behaviour needs volume; content needs good product data. A small store usually has more of the second than the first.',
     ],
     points: [
-      { title: 'Rule-Based Related Products', description: 'A person decides what goes with what, such as “show the matching case with every phone model”. Predictable and easy to explain, but slow to maintain across a large catalog.' },
-      { title: 'Bought Together', description: 'A common approach is to look at which products appear in the same orders. Where your order history supports it, this surfaces pairings people actually buy, such as a lens and its filter.' },
-      { title: 'Attribute-Based Similarity', description: 'Products are compared on category, material, size, style or compatibility. Useful for suggesting alternatives when an item is unsuitable or out of stock, and it works without order history.' },
-      { title: 'AI Description Matching', description: 'An AI model reads product titles and descriptions to find items that are genuinely similar or complementary, even when the attributes are filled in unevenly.' },
-      { title: 'Conversational Suggestions', description: 'An assistant asks a shopper what they need and suggests products from the catalog that match the answers, explaining why each one fits.' },
-      { title: 'Email Follow-Ups', description: 'Suggestions sent after a purchase, based on what was bought and the products that usually come next, such as a refill or a care kit.' },
+      { title: 'Bought Together', description: 'Behaviour: items that appear in the same orders.' },
+      { title: 'Viewed Together', description: 'Behaviour: items people browse in the same visit.' },
+      { title: 'Similar Products', description: 'Content: shared tags, attributes, descriptions or images.' },
+      { title: 'Popular Products', description: 'Best sellers or trending items, the usual fallback.' },
     ],
   },
 
   features: {
-    eyebrow: 'What We Build',
-    heading: 'Recommendation Workflows We Design and Build',
+    eyebrow: 'What It Does',
+    heading: 'What Good Product Recommendation Software Does',
     intro:
-      'Every store needs a different mix. These are the pieces we combine, using your platform’s own recommendation features or apps where they already do the job well and adding workflows and AI where they do not.',
+      'Use this list to judge the tools you already have before trialling an app. Most of these depend on clean, consistent product data: tags, attributes, collections and images. Bringing catalog data into that shape is covered by our [data and integration](/services/data-and-integration) work.',
     items: [
-      { title: 'Related Product Rules', description: 'Rules for which products appear together, set with your merchandising team and applied consistently across the catalog.' },
-      { title: 'Bought-Together Analysis', description: 'A periodic review of order history to find common pairings, presented to a person before anything goes live.' },
-      { title: 'Similar-Item Matching', description: 'AI-assisted matching of products by attributes and descriptions, to suggest alternatives and fill gaps in related lists.' },
-      { title: 'Compatibility Lists', description: 'Which accessories, parts or refills fit which products, built from your product data and checked by your team.' },
-      { title: 'Cart Add-On Suggestions', description: 'Small, relevant extras shown at basket stage using your store’s features or apps, based on what is already in the cart.' },
-      { title: 'Post-Purchase Email Picks', description: 'Follow-up products chosen for each order and placed into lifecycle emails in Klaviyo or Mailchimp.' },
-      { title: 'Assistant Suggestions', description: 'Product suggestions given in conversation by an on-site assistant, drawn from the same catalog and rules.' },
-      { title: 'Exclusion Rules', description: 'Products that should never be suggested, such as discontinued items, samples or items that conflict with each other.' },
-      { title: 'Recommendation Review Sheet', description: 'A spreadsheet or Airtable view where your team can see, approve and override suggested pairings.' },
+      { title: 'Related Products', description: 'Alternatives to the item viewed, for shoppers still deciding.' },
+      { title: 'Complementary Products', description: 'Add-ons that go with the item, chosen or learned.' },
+      { title: 'Cart Cross-Sells', description: 'Suggestions based on what is already in the cart.' },
+      { title: 'Manual Picks', description: 'Your own choices, shown alone or ahead of automatic ones.' },
+      { title: 'Exclusions', description: 'Products, tags or collections that are never recommended.' },
+      { title: 'Stock Awareness', description: 'Sold-out items left out, or shown only where you allow.' },
+      { title: 'Fallbacks', description: 'Best sellers or collections when data is thin.' },
+      { title: 'Email Feeds', description: 'Per-customer product blocks in campaigns and flows.' },
+      { title: 'Purchase Exclusions', description: 'Items the customer already bought kept out of emails.' },
+      { title: 'Placement Control', description: 'Different logic on the product page, cart and email.' },
+      { title: 'Testing', description: 'A control and one or two variants, compared fairly.' },
+      { title: 'Reporting', description: 'Clicks, add-to-carts and orders, with the window stated.' },
     ],
   },
 
   howItWorks: {
-    eyebrow: 'How It Works',
-    heading: 'Building Recommendations for One Product Range, Step by Step',
+    eyebrow: 'Set-Up Steps',
+    heading: 'How to Set Up Product Recommendations',
     intro:
-      'Here is a worked example: an online store selling coffee equipment wants better suggestions for its range of grinders, from product page to the follow-up email.',
+      'The order matters: data and rules first, placement second, measurement from day one. These are the steps we follow.',
     steps: [
-      { title: 'Review the Catalog', description: 'We check the grinder listings and their accessories for missing attributes, such as burr type, capacity and compatible parts.' },
-      { title: 'Agree the Rules', description: 'Your team sets the non-negotiables: every grinder shows its replacement burrs and cleaning tablets, and never a competitor’s spare part.' },
-      { title: 'Read the Order History', description: 'Past orders show which beans, scales and storage tins tend to be bought with each grinder, where there is enough history to say.' },
-      { title: 'Match Similar Items', description: 'An AI step compares descriptions to suggest alternative grinders at nearby prices for when a model is unavailable.' },
-      { title: 'Review and Publish', description: 'The proposed pairings appear in a review sheet. Once approved, they are applied through your store’s related-products feature or app.' },
-      { title: 'Follow Up by Email', description: 'Two weeks after purchase, the lifecycle email suggests the matching cleaning tablets rather than a generic bestseller.' },
+      { title: '1. Audit What You Have', description: 'Which recommendation sections the theme, apps and emails already show.' },
+      { title: '2. Fix Product Data', description: 'Consistent tags, attributes, collections and images.' },
+      { title: '3. Set Complementary Picks', description: 'Hand-pick add-ons for the products that sell most.' },
+      { title: '4. Write the Rules', description: 'Exclusions, stock thresholds, margin floors and caps.' },
+      { title: '5. Place Them', description: 'Related on product pages, add-ons in the cart, picks in email.' },
+      { title: '6. Measure Fairly', description: 'Events tracked, a holdout or test where traffic allows.' },
+      { title: '7. Review Monthly', description: 'Check what is shown, retire stale picks, update rules.' },
     ],
   },
 
   benefits: {
-    eyebrow: 'Benefits',
-    heading: 'Why Better Product Suggestions Matter',
+    eyebrow: 'What Changes',
+    heading: 'What Changes With Well-Run Recommendations',
     intro:
-      'Good recommendations are a service to the shopper first. When they help people find what they need, they also tend to help the store.',
+      'Personalized product recommendations are worth having when they are relevant, in stock and measured honestly. These are the changes to look for.',
     items: [
-      { title: 'Easier Discovery', description: 'Shoppers find accessories, alternatives and refills without searching the whole catalog.' },
-      { title: 'More Relevant Cross-Sell', description: 'Add-ons make sense for the product in question, which is the difference between helpful and pushy.' },
-      { title: 'Fewer Wrong Purchases', description: 'Compatibility lists help customers buy the part that actually fits.' },
-      { title: 'Every Product Covered', description: 'Long-tail items get sensible suggestions, not only the products someone had time to set by hand.' },
-      { title: 'Consistent Across Channels', description: 'The product page, emails and assistant draw on the same rules, so suggestions agree with each other.' },
-      { title: 'Your Team Stays in Control', description: 'Merchandisers approve pairings and exclusions rather than handing them to an opaque tool.' },
+      { title: 'Relevant Add-Ons', description: 'Shoppers see what goes with the item, not just lookalikes.' },
+      { title: 'No Dead Ends', description: 'Sold-out and discontinued items stop appearing.' },
+      { title: 'Variety', description: 'Fewer repeats of the same best sellers on every page.' },
+      { title: 'Better Emails', description: 'Product blocks that skip what the customer already owns.' },
+      { title: 'Margin in View', description: 'Rules that favour products you can afford to promote.' },
+      { title: 'Numbers You Trust', description: 'Results read against a control, not only attributed revenue.' },
     ],
   },
 
   aiAutomation: {
-    eyebrow: 'Rules Plus AI',
-    heading: 'Where AI Fits in Product Recommendations',
+    eyebrow: 'Rules or AI',
+    heading: 'Rule-Based vs AI Product Recommendations',
     paragraphs: [
-      'Plenty of good recommendations need no AI at all. If a camera always needs a specific battery, a rule says so and is right every time. Rules are also the safest way to encode things the data cannot know, such as a supplier agreement or a product you would rather not promote.',
-      'AI helps where the catalog is large or messy. A model can read thousands of product descriptions and propose which items are similar or complementary, fill in missing attributes for a person to confirm, or explain in plain words why a suggestion fits. It works from your own product data and rules, and its proposals go to your team before they reach customers.',
+      'The question of rule-based vs AI product recommendations is less either/or than it sounds. Rules are what you decide: these chargers go with this phone, never show gift cards, hide anything under five in stock. AI is what the software learns from data: shoppers who bought this kettle often bought this descaler. Every serious tool combines them. Rebuy describes its data sources as the rules engine behind every widget, each rule following an IF, THEN RETURN structure; Algolia lets you pin, hide, boost and bury items on top of its models; Nosto has inclusion and exclusion filters and global exclusions.',
+      'For a small store the balance usually tips towards rules at first. Manual complementary picks for your top products, plus automatic related products, beat a model that has too few orders to learn from. As orders build up, let the model take more of the work, while the rules keep it away from mistakes. Shopify’s automatic recommendations cannot be edited, but you can add your own, show only yours, or show yours ahead of the automatic ones, and you can hide automatic results product by product.',
     ],
     aiDoes: [
-      'Reads product descriptions to find similar items',
-      'Proposes complementary products for review',
-      'Suggests missing attributes for a person to confirm',
-      'Groups products by use, style or compatibility',
-      'Writes short reasons a product is suggested',
-      'Flags pairings that conflict with your rules',
+      'Finds products often bought or viewed together',
+      'Matches similar products by attributes and descriptions',
+      'Ranks best sellers and trending items',
+      'Picks per-customer products for email blocks',
+      'Retrains as new orders and views arrive',
+      'Falls back to popular items when data is thin',
     ],
     peopleDo: [
-      'Set the rules and exclusions',
-      'Approve proposed pairings before launch',
-      'Decide which channels show suggestions',
-      'Review results and adjust the mix',
+      'Choose complementary products for key items',
+      'Write exclusions, stock and margin rules',
+      'Decide where each type of suggestion appears',
+      'Check that recommendations make sense',
+      'Read results against a fair comparison',
     ],
   },
 
   spotlight: {
-    eyebrow: 'Data Quality',
-    heading: 'The Data Recommendations Depend On',
+    eyebrow: 'Cold Start',
+    heading: 'Recommendation Engine Cold Start: When You Have Little Data',
     paragraphs: [
-      'Every recommendation method is only as good as the product data behind it. If half your jackets have no material listed, and sizes are written three different ways, a tool cannot tell which items are alike. If your store has only a few hundred orders, patterns in them will be thin. We look at this honestly in the audit, because it decides which approaches are realistic.',
-      'Often the most useful first step is not recommendations at all, but cleaning up the catalog so that products can be compared. Workflows that [tidy product attributes and catalog records](/products/ai-ecommerce-automation/ai-inventory-management-software) make every later recommendation more reliable, and they help search and filters on your store too.',
+      'Recommendation engine cold start is the problem of new products, new visitors and new stores: there is no behaviour to learn from yet. Vendors publish what their models need, and the numbers are worth reading before buying. Algolia’s “Frequently bought together” model needs at least 1,000 conversion events containing two or more items, its “Related items” model 10,000 click and conversion events, and “Trending items” 250 conversion events, looking back over 30 days and extending to 90 when that is not enough. Mailchimp shows purchase history recommendations only if the store sold at least 10 products to at least 50 customers, with 500 orders in the last year, and it can take up to 7 days after connecting a store. Klaviyo says its AI recommendation model typically takes 2 days to a week to train.',
+      'So product recommendations for small stores lean on what does not need volume. Content-based similarity from good tags and attributes; collections; manual complementary picks; best sellers as a fallback; and new arrivals placed on purpose rather than waiting for a model to notice them. Shopify does not publish a minimum, saying only that the purchase history strategy needs previous sales; when it has none, it uses descriptions, then related collections. Klaviyo falls back to the secondary recommender you choose, such as best-selling or most viewed products. Pick the fallback deliberately, because for a small store it may be what most shoppers see.',
     ],
     points: [
-      { title: 'Consistent Attributes', description: 'Category, size, material, colour and compatibility recorded the same way across products.' },
-      { title: 'Useful Descriptions', description: 'Product text that says what the item is for, so an AI model has something real to compare.' },
-      { title: 'Enough Order History', description: 'Bought-together patterns need a reasonable volume of orders. Where that is missing, other methods are used instead.' },
-      { title: 'Clear Exclusions', description: 'A maintained list of products that should not be suggested, kept alongside the catalog.' },
+      { title: 'Read the Minimums', description: 'Vendors publish the events or orders their models need.' },
+      { title: 'Content First', description: 'Good tags and attributes work from day one.' },
+      { title: 'Choose the Fallback', description: 'Best sellers, most viewed or a collection, on purpose.' },
+      { title: 'Place New Products', description: 'New arrivals need a slot, not a wait for data.' },
     ],
   },
 
   extras: [
     {
-      eyebrow: 'After the Sale',
-      heading: 'Recommendations in Post-Purchase Emails',
-      accentWords: 3,
+      eyebrow: 'Shopify and WooCommerce',
+      heading: 'Shopify Product Recommendations: Related vs Complementary Products',
+      accentWords: 4,
       paragraphs: [
-        'The customer who has just bought from you is often the one most likely to need something else soon: the refill, the matching piece, the care product. A post-purchase email that suggests the right item at the right time is far more useful than a weekly newsletter of whatever is on promotion.',
-        'We build these suggestions into the lifecycle emails you send from Klaviyo or Mailchimp, using the product pairings agreed for your store. The email side of the work is covered in more depth on our [AI email automation](/products/ai-marketing-automation/ai-email-automation) page, and the wider campaign picture for stores in [marketing automation for e-commerce brands](/solutions/marketing-automation/for-ecommerce).',
+        'Shopify product recommendations come in two intents, and the difference between related vs complementary products decides where each belongs. Related products are similar to the one viewed, potential substitutes for a “You might also like” section. Complementary products are often bought in addition to it, add-ons for a “Pair it with” section. Only related recommendations are generated automatically; complementary ones must be set up by hand in the Shopify Search & Discovery app, up to 10 per product. You can also pick up to 10 related products yourself, and bulk-edit these settings with metafields. Your theme must include the related and complementary sections, and you add them to product pages.',
+        'Shopify applies its own eligibility rules. A recommended product cannot be sold out, though related products can still show if “continue selling when out of stock” is on, while complementary products must have inventory above zero, and it cannot already be in the visitor’s cart. Automatic recommendations change frequently. On WooCommerce, you choose upsells and cross-sells for each product in the Linked Products tab: upsells are alternatives shown instead of the item viewed, typically higher priced; cross-sells are complementary products shown based on the cart. Related products are generated from shared categories and tags and cannot be chosen directly, so the way to influence them is to tidy your categories and tags. WooCommerce also notes that the order you select products in does not guarantee the display order.',
       ],
       points: [
-        { title: 'Timed to the Product', description: 'Suggestions are sent when they are likely to be useful, such as when a consumable is running low.' },
-        { title: 'Based on the Order', description: 'Each email draws on what the customer bought, not a generic list.' },
-        { title: 'Within Your Brand Voice', description: 'Copy and layout are approved by your team before any email is switched on.' },
-        { title: 'Combined With Review Requests', description: 'Suggestions can sit alongside an existing review request or care-tips email rather than adding another send.' },
+        { title: 'Related = Substitutes', description: 'Similar items for shoppers still choosing.' },
+        { title: 'Complementary = Add-Ons', description: 'Set by hand on Shopify, up to 10 per product.' },
+        { title: 'Theme Sections Needed', description: 'Shopify themes must include the sections.' },
+        { title: 'WooCommerce Linked Products', description: 'Upsells and cross-sells by hand; related from tags.' },
       ],
     },
     {
-      eyebrow: 'Where This Fits',
-      heading: 'Recommendations vs a Shopping Assistant',
-      accentWords: 3,
+      eyebrow: 'Apps',
+      heading: 'When a Recommendation App Is Worth It',
+      accentWords: 4,
       paragraphs: [
-        'Recommendations and assistants are often confused. Recommendation workflows decide which products are surfaced and where: on the product page, in the cart, in emails and inside conversations. They work quietly in the background, whether or not the shopper asks anything.',
-        'An [AI shopping assistant](/products/ai-ecommerce-automation/ai-shopping-assistant) is a conversation. It answers questions about sizing, materials, delivery and returns, and can guide a shopper to a choice by asking what they need. When it suggests products, it can draw on the same rules described here, so the store and the assistant agree.',
+        'Apps add what the built-in tools lack: more placements (cart drawer, checkout, post-purchase, thank-you page), richer rules, frequently bought together recommendations shown as bundles, and built-in testing. Rebuy’s listing describes AI-powered recommendations and search across cart, checkout, post-purchase upsells and A/B testing. Nosto describes total control over product rankings. Also Bought, by Code Black Belt, analyses sales history and offers automatic, manual, last-seen and collection-based recommendation types. Algolia offers Recommend alongside its search.',
+        'Check an app’s status before committing. LimeSpot, long a familiar name, is not currently available on the Shopify App Store, according to its listing there, although its own site still shows a Shopify rating. Ask any vendor how cross-sell and upsell recommendations are chosen, what data they need, how rules and exclusions work, how attribution is counted, and what happens to your theme when you uninstall. If the honest answer is that your order volume is below what its models need, the built-in tools plus good rules are the better choice for now.',
       ],
       points: [
-        { title: 'Recommendations', description: 'Which products appear alongside others across the store, cart, emails and assistant.' },
-        { title: 'Shopping Assistant', description: 'A chat that answers product and policy questions and helps a shopper decide.' },
-        { title: 'Shared Foundations', description: 'Both depend on clean catalog data and the same agreed pairings and exclusions.' },
-        { title: 'Not Included', description: 'Behaviour tracking systems, real-time personalization engines and a proprietary recommendation engine are not part of what we build.' },
+        { title: 'More Placements', description: 'Cart, checkout, post-purchase and thank-you pages.' },
+        { title: 'Richer Rules', description: 'Conditions, exclusions and fallbacks per widget.' },
+        { title: 'Built-In Testing', description: 'Control and variants, if your traffic supports them.' },
+        { title: 'Check Status', description: 'Listed, maintained and clean to uninstall.' },
+      ],
+    },
+    {
+      eyebrow: 'Merchandising Rules',
+      heading: 'Product Recommendation Rules: What Never Gets Shown',
+      accentWords: 4,
+      paragraphs: [
+        'Good product recommendation rules are mostly about what must never appear. Sold-out and discontinued items; gift cards, samples and spare parts sold only for repairs; products the shopper already has in the cart or has just bought; items with high return rates; and anything that is not compatible with the product being viewed. Then come the positive rules: a margin floor so low-margin items are not pushed, caps so one brand or category does not fill every slot, and seasonal overrides for promotions.',
+        'Stock rules depend on stock records you can trust. A product with three units left recommended across the whole store can sell out in hours and leave shoppers with an error at checkout. Accurate stock counts, low-stock thresholds and slow-mover lists come from [AI inventory management software](/products/ai-ecommerce-automation/ai-inventory-management-software), and slow movers are a good candidate for a deliberate slot rather than a blanket boost. Write the rules down, give them an owner, and review them each month or before each sale.',
+      ],
+      points: [
+        { title: 'Exclude', description: 'Sold out, discontinued, gift cards, samples, already bought.' },
+        { title: 'Compatible Only', description: 'Add-ons that fit the model or size viewed.' },
+        { title: 'Margin Floor', description: 'Do not push products you lose money on.' },
+        { title: 'Owner and Review', description: 'Rules written down and checked monthly.' },
+      ],
+    },
+    {
+      eyebrow: 'Placement',
+      heading: 'Where to Place Product Recommendations',
+      accentWords: 4,
+      paragraphs: [
+        'Where to place product recommendations depends on what the shopper is doing. On a product page, a shopper is still deciding, so related products help, and complementary products help once they are close to buying. In the cart, the item is chosen, so add-ons and accessories fit, not alternatives that reopen the decision. After purchase, on the thank-you page or in the confirmation email, consumables and accessories for what was just bought make sense. On the home page and in collections, best sellers and new arrivals do more than personal picks for a first-time visitor.',
+        'Use different logic for each placement, and fewer slots rather than more: two clear sections with four products each are easier to judge than six carousels. Shopify’s complementary block lets you choose to show between 1 and 10 products. Check every placement on a phone, where a carousel below the fold may never be seen.',
+      ],
+      points: [
+        { title: 'Product Page', description: 'Related while deciding, complementary near the buy button.' },
+        { title: 'Cart', description: 'Add-ons and accessories, not alternatives.' },
+        { title: 'After Purchase', description: 'Consumables and accessories for what was bought.' },
+        { title: 'Home and Collections', description: 'Best sellers and new arrivals for new visitors.' },
+      ],
+    },
+    {
+      eyebrow: 'Email',
+      heading: 'Email Product Recommendations',
+      accentWords: 3,
+      paragraphs: [
+        'Email product recommendations have one advantage over on-site ones: the email platform already knows each customer’s orders. In Klaviyo, product feeds use your catalog and customer behaviour, such as viewed or purchased products, and you can include or exclude products by category, price, stock level and engagement. Recently viewed and added-to-cart feeds look at the last 90 days; best sellers can be ranked over 90 days or, with more weight on recent purchases, 3 days, which is what Klaviyo used to call “trending”. Its “Products a customer may also like” option uses collaborative filtering. Items without images and items the recipient has already bought do not appear, and viewed-product recommendations need Viewed Product tracking set up.',
+        'Mailchimp’s purchase history recommendations rank up to 10 products for each subscribed contact but cannot be customised or filtered, so check what they show; its best sellers block shows the 15 most popular products from the last 30 days, leaving out out-of-stock items and items without images. Keep email and on-site suggestions consistent, so the email does not push what the product page has stopped showing. Building email flows around these blocks is covered on [AI email automation](/products/ai-marketing-automation/ai-email-automation), and the wider picture on [AI marketing automation](/products/ai-marketing-automation) and [marketing automation](/solutions/marketing-automation).',
+      ],
+      points: [
+        { title: 'Feeds With Filters', description: 'Category, price, stock and engagement filters in Klaviyo.' },
+        { title: 'Skip What They Own', description: 'Already-purchased items left out.' },
+        { title: 'Tracking First', description: 'Viewed-product events must be set up.' },
+        { title: 'Consistent With Site', description: 'Email and store show the same rules.' },
+      ],
+    },
+    {
+      eyebrow: 'Measuring',
+      heading: 'A/B Testing Product Recommendations Honestly',
+      accentWords: 4,
+      paragraphs: [
+        'Every tool counts its own success, and they count differently. Shopify’s “Product recommendation conversions over time” report counts sessions in which a product was bought after being added to the cart following a click on a recommendation in that session, and it needs product URLs in the format the API specifies. Rebuy sets a cookie for a 24-hour attribution window after a click; an item added to the cart in that window keeps its attribution even if the purchase happens two days later. Klaviyo uses last-touch attribution with a default of 5 days for email clicks and opens. The same sale can be credited to several tools, and a shopper who clicks a recommendation may have bought the product anyway.',
+        'A/B testing product recommendations is the fair way to judge them: a control without the widget, or with a simple best-seller list, against the version you want to test. Rebuy lets you test a control against at most two variations, recommends at least one to two weeks, and warns that low-traffic sites may struggle to reach significance; the winner is then used for all traffic automatically. With small traffic, test one change at a time, run longer, and judge on order value and margin, not on clicks. GA4 can record the events you need, such as view_item_list, view_item, add_to_cart and purchase, but these ecommerce events must be set up; they are not sent automatically. A short monthly summary can be built with [reporting automation](/solutions/reporting-automation).',
+      ],
+      points: [
+        { title: 'Know the Window', description: 'Session, 24 hours or 5 days, depending on the tool.' },
+        { title: 'Use a Control', description: 'No widget or a simple best-seller list.' },
+        { title: 'One Change at a Time', description: 'Small traffic needs longer, simpler tests.' },
+        { title: 'Margin Over Clicks', description: 'Judge on order value and margin.' },
+      ],
+    },
+    {
+      eyebrow: 'Privacy',
+      heading: 'Product Recommendations, GDPR Consent and Privacy',
+      accentWords: 6,
+      paragraphs: [
+        'Personal recommendations based on browsing usually rely on cookies or similar storage on the shopper’s device. In the EU, the ePrivacy Directive allows that storage only with consent, after clear and comprehensive information, unless it is strictly necessary for a service the user asked for. In the UK, since 5 February 2026, PECR says storage or access needs consent unless an exception in Schedule A1 applies: strictly necessary storage, which includes keeping a record of selections a visitor makes on a website, and two newer exceptions, for statistics used to improve the service and for adapting the website’s appearance or functionality to the visitor’s preferences, each with clear information and a simple, free way to object. Whether a given recommendation set-up fits an exception is a question for your adviser. The practical design is the same everywhere: product recommendations GDPR consent handled through your cookie banner, with non-personal recommendations, such as related products and best sellers, for visitors who decline.',
+        'Email recommendations from purchase history are profiling for direct marketing. Under the UK GDPR, people can object at any time to processing for direct marketing, including related profiling, and the processing must then stop. In the EU, if a price is ever personalised on the basis of automated decision-making, the Consumer Rights Directive requires traders to tell consumers before they are bound; we do not set up personalised pricing. The DSA’s duty to explain recommender systems applies to online platforms, such as marketplaces, and Article 19 exempts micro and small platforms from that section; a single-seller shop is generally not an online platform in the DSA’s sense. Seller obligations by country are covered on [AI automation for e-commerce businesses](/industries/ai-automation-for-ecommerce).',
+      ],
+      points: [
+        { title: 'Consent-Aware Fallback', description: 'Non-personal suggestions when visitors decline.' },
+        { title: 'UK Exceptions Since 2026', description: 'Strictly necessary, statistics, appearance; check with an adviser.' },
+        { title: 'Honour Objections', description: 'Marketing profiling stops when a customer objects.' },
+        { title: 'No Personalised Prices', description: 'EU law requires disclosure; we do not set them up.' },
+      ],
+    },
+    {
+      eyebrow: 'Cost',
+      heading: 'What Product Recommendations Cost',
+      accentWords: 3,
+      paragraphs: [
+        'Cost depends on where the recommendations come from. Built-in store features are part of the platform or its own apps; check that your plan and theme support them. Email-platform recommendations come with the email plan you already pay for. Dedicated apps bill in different ways, so check what the bill is based on, such as a flat plan, order volume or revenue, and how it grows as the store does.',
+        'The larger cost is usually time: setting complementary picks, cleaning tags and attributes, writing rules, and checking results each month. That is the work we do, and it is quoted in writing after the audit. We do not quote third-party prices on this page, because they change; check each vendor’s current pricing before choosing.',
+      ],
+      points: [
+        { title: 'Built-In', description: 'Comes with the platform; may need theme support.' },
+        { title: 'Email Platform', description: 'Part of the email plan you already have.' },
+        { title: 'Apps', description: 'Check the billing basis and how it scales.' },
+        { title: 'Time', description: 'Data, rules and reviews are the larger cost.' },
+      ],
+    },
+    {
+      eyebrow: 'Worked Example',
+      heading: 'Example: A Bike Parts Shop With 400 Products',
+      accentWords: 6,
+      paragraphs: [
+        'An illustration, not a client case. A UK online bike parts shop on Shopify sells about 400 products: tyres, inner tubes, chains, brake pads, tools and lights. Its product pages show automatic related products, which often suggest a road tyre under a mountain bike tyre and inner tubes in the wrong valve type. Its emails recommend best sellers to everyone. Order volume is modest, well below what the larger recommendation models say they need.',
+        'Tags are cleaned first: wheel size, tyre width, valve type and bike type on every relevant product. Complementary products are set by hand for the top 50 products, with matching inner tubes under each tyre and the right pads under each brake. Rules exclude workshop-only parts and anything with fewer than three in stock. In Klaviyo, a post-purchase flow suggests consumables for what was bought, with items already purchased excluded, and a shopper who objects to marketing is removed from it. Where the email platform supports split tests, a share of recipients gets the best-seller block instead, as a control, so the team can see whether the personal block does better. Order checks around these sales are covered on [AI order processing automation](/products/ai-ecommerce-automation/ai-order-processing-automation), and choosing the email tools themselves on [AI marketing automation software](/products/ai-marketing-automation/ai-marketing-automation-software).',
+      ],
+      points: [
+        { title: 'Starting Point', description: 'Wrong-fit related items; best sellers to everyone.' },
+        { title: 'Data First', description: 'Wheel size, width, valve and bike type on every product.' },
+        { title: 'Hand-Picked Add-Ons', description: 'Complementary picks for the top 50 products.' },
+        { title: 'Holdout in Email', description: 'A best-seller control group to compare against.' },
+      ],
+    },
+    {
+      eyebrow: 'Not a Fit',
+      heading: 'When Product Recommendations Will Not Help',
+      accentWords: 4,
+      paragraphs: [
+        'Recommendations help when a store has a range to explore and products that go together. They help less for a store with a handful of products, where every product page can simply link to the others, and for one-off purchases with no natural add-ons. They do harm when product data is too thin to tell compatible from incompatible items, or when nobody checks what is being shown.',
+        'They also do not replace good navigation, search or product pages. We do not provide a recommendation engine of our own, behavioural tracking, real-time personalisation or personalised pricing, and we do not give legal advice. We help you use the platform, app and email tools that fit your store, prepare the data they need, write the rules and measure honestly.',
+      ],
+      points: [
+        { title: 'Tiny Range', description: 'A few products can simply link to each other.' },
+        { title: 'No Add-Ons', description: 'One-off purchases with nothing to pair.' },
+        { title: 'Thin Data', description: 'Compatibility cannot be judged from vague listings.' },
+        { title: 'Outside Our Scope', description: 'Our own engine, tracking, personalised pricing, legal advice.' },
       ],
     },
   ],
 
   audience: {
     eyebrow: 'Who It Is For',
-    heading: 'Who AI Product Recommendation Software Suits',
+    heading: 'Who Product Recommendation Software Is For',
     items: [
-      { title: 'Stores With Accessories and Add-Ons', description: 'Retailers whose products naturally need a second item, such as parts, cases, refills or care kits.' },
-      { title: 'Large or Growing Catalogs', description: 'Shops with more products than anyone can merchandise by hand.' },
-      { title: 'Repeat-Purchase Brands', description: 'Businesses selling consumables, where the right follow-up email is useful to the customer.' },
-      { title: 'Technical Product Sellers', description: 'Stores where compatibility matters and the wrong suggestion causes a return.' },
-      { title: 'Merchandising Teams', description: 'People who want control over pairings without updating every product page manually.' },
-      { title: 'Stores Unhappy With an App', description: 'Teams whose current recommendation app shows irrelevant products and want to understand why.' },
+      { title: 'Stores With Add-Ons', description: 'Products with accessories, refills or parts that fit.' },
+      { title: 'Shopify Stores', description: 'Stores ready to use Search & Discovery fully before buying an app.' },
+      { title: 'WooCommerce Stores', description: 'Stores whose related products depend on tidy tags.' },
+      { title: 'Email-Led Stores', description: 'Shops whose repeat sales come through email.' },
+      { title: 'Growing Catalogs', description: 'Ranges too large for shoppers to browse fully.' },
+      { title: 'Stores Selling to the UK and EU', description: 'Shops that need consent-aware recommendations.' },
     ],
   },
 
   integrations: {
     eyebrow: 'Integrations',
-    heading: 'Channels and Tools Recommendations Can Reach',
+    heading: 'Tools Product Recommendations Connect',
     paragraphs: [
-      'Recommendation workflows read from your store platform, such as Shopify or WooCommerce, and write back through its own related-products features or the apps you already use. Suggestions can also be passed to email tools such as Klaviyo or Mailchimp and to an assistant on your site. We connect to each where it offers access.',
-      'Models such as OpenAI, Claude or Gemini handle the description-reading and similarity steps, run on platforms such as n8n, Make or Zapier, with review sheets in Airtable or a spreadsheet. What can be connected in your stack is confirmed during the audit.',
+      'The recommendations themselves live in your store, app or email platform. Our work is around them: tags and attributes cleaned in bulk, complementary picks kept in a sheet the team can edit, stock and margin data feeding the rules, and monthly reports. We connect these with tools such as [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services) and [n8n](/platforms/n8n-automation-services), with [Airtable](/platforms/airtable-automation-services) for rule lists, and the patterns we use are described on [AI workflow automation](/solutions/ai-workflow-automation).',
+      'Wider connections to stock, orders and other systems are covered by [AI integration services](/products/general-ai-automation/ai-integration-services). What can be connected in your set-up is confirmed during the audit.',
     ],
     groups: [
-      { label: 'Store Platforms', items: ['Shopify', 'WooCommerce'] },
+      { label: 'Stores', items: ['Shopify', 'Shopify Search & Discovery', 'WooCommerce'] },
+      { label: 'Recommendation Apps', items: ['Rebuy', 'Nosto', 'Also Bought', 'Algolia Recommend'] },
       { label: 'Email', items: ['Klaviyo', 'Mailchimp'] },
-      { label: 'Review and Data', items: ['Airtable', 'Spreadsheets'] },
-      { label: 'Automation Platforms', items: ['n8n', 'Make', 'Zapier'] },
-      { label: 'AI Models', items: ['OpenAI', 'Claude', 'Gemini'] },
+      { label: 'Measurement', items: ['Google Analytics 4', 'Shopify reports'] },
+      { label: 'Workflow', items: ['Zapier', 'Make', 'n8n', 'Airtable', 'Google Sheets'] },
     ],
   },
 
   whyUs: {
     eyebrow: 'Why Clickmasters',
-    heading: 'Why Plan Your Product Recommendations With Clickmasters',
+    heading: 'Why Set Up Your Recommendations With Clickmasters',
     intro:
-      'Clickmasters is an AI automation agency. We design recommendation workflows around tools you already own, explain how each suggestion is made and hand everything over documented.',
+      'Clickmasters is an AI automation agency. We do not sell a recommendation engine, so we start with the tools your store already has and recommend an app only when they fall short.',
     items: [
-      { title: 'No Engine to Lock You In', description: 'We build with your platform’s features, your apps and your data, not a proprietary system you have to keep renting.' },
-      { title: 'Honest About Data', description: 'We tell you when your catalog or order history is not ready for a method, and what to fix first.' },
-      { title: 'Explainable Suggestions', description: 'Every pairing comes from a rule, a pattern or a reviewed AI proposal you can trace.' },
-      { title: 'Use What Already Works', description: 'If your store’s built-in features do the job, we say so rather than building around them.' },
-      { title: 'People Approve First', description: 'Pairings, exclusions and email copy are reviewed by your team before customers see them.' },
-      { title: 'You Own It', description: 'The workflows, rules and documentation belong to you after handover.' },
+      { title: 'Built-In First', description: 'We use your platform and email tools fully before adding apps.' },
+      { title: 'Data Before AI', description: 'Tags, attributes and images are fixed before launch.' },
+      { title: 'Rules Written Down', description: 'Exclusions, stock and margin rules agreed with you.' },
+      { title: 'Honest Measurement', description: 'Controls and stated windows, not just attributed revenue.' },
+      { title: 'Consent-Aware', description: 'Non-personal fallbacks for visitors who decline.' },
+      { title: 'You Own Everything', description: 'Accounts and set-up are in your name. You pay software costs directly.' },
     ],
   },
 
   gettingStarted: {
     eyebrow: 'Getting Started',
-    heading: 'How We Plan Your Recommendations',
+    heading: 'How We Set Up Your Recommendations',
     intro:
-      'We start by looking at what your store shows customers today and the product data behind it. You approve the approach before anything changes on the store.',
+      'We start with what your store shows today and your order history. It begins with a [free automation audit](/free-automation-audit). If you want a wider plan for AI across the business first, our [AI strategy advisory](/services/ai-strategy-advisory) is the place to start.',
     steps: [
-      { title: 'Free Audit', description: 'We review your current suggestions, catalog data, order volume and the channels you use.' },
-      { title: 'Choose Approaches', description: 'We agree which methods suit which parts of the catalog, and which channels to start with.' },
-      { title: 'Prepare the Data', description: 'Missing or inconsistent attributes are fixed or flagged so products can be compared.' },
-      { title: 'Build and Propose', description: 'Workflows generate proposed pairings and exclusions in a review sheet for your team.' },
-      { title: 'Approve and Publish', description: 'Approved suggestions go live on the store, in emails or in the assistant, one channel at a time.' },
-      { title: 'Handover', description: 'You receive the workflows, rules and a guide to reviewing and updating suggestions.' },
+      { title: 'Free Audit', description: 'We review your recommendation sections, product data and emails.' },
+      { title: 'Data Fixes', description: 'Tags, attributes and collections made consistent.' },
+      { title: 'Tool Choice', description: 'Built-in, app or email platform, with reasons written down.' },
+      { title: 'Rules and Picks', description: 'Exclusions, complementary picks and fallbacks set.' },
+      { title: 'Measurement', description: 'Events, a control and a monthly report in place.' },
+      { title: 'Handover', description: 'You get the rules, the picks sheet and a review routine.' },
     ],
-    note: 'Your written quote covers scope, platforms, deliverables, usage costs and timeline for each recommendation channel.',
+    note: 'Your written quote covers scope, tools, deliverables, software costs and timeline. Software subscriptions are billed to you by each vendor.',
   },
 
   cta: {
-    bandHeading: 'See what your store recommends today',
-    heading: 'Show Shoppers the Product They Were Looking For',
+    bandHeading: 'Find out what your store recommends, and whether it should',
+    heading: 'Show Shoppers the Right Next Product',
     description:
-      'Book a free, no-obligation recommendation audit. We will review your current suggestions and product data, and tell you which approaches are realistic for your store.',
+      'Book a free, no-obligation recommendations audit. We will look at what your store and emails recommend today, and show what to fix first.',
     primary: { text: 'Book a Free Audit', href: '/free-automation-audit' },
     secondary: { text: 'Contact the Team', href: '/contact' },
   },
 
   faqHeading: 'AI Product Recommendation Software: Common Questions',
-  faqSideText: 'Not sure why your store suggests the products it does? Book a free audit and we will look at it together.',
+  faqSideText: 'Not sure your recommendations are working? Bring your store and email platform to a free audit.',
   faqs: [
     {
       question: 'What is AI product recommendation software?',
       answer:
-        'It is the set of rules, data and AI steps that decide which products to show a shopper alongside the one they are viewing, buying or have bought. It can draw on merchandising rules, order patterns, product similarity and AI-read descriptions.',
+        'Software that chooses which products to show a shopper next, on product pages, in the cart and in emails, using order and browsing data, product attributes and rules you set.',
     },
     {
-      question: 'Do you sell your own recommendation engine?',
+      question: 'Does Shopify have built-in product recommendations?',
       answer:
-        'No. We design recommendation workflows around your catalog and order data, using your store platform’s own features or apps, AI models and your email and assistant channels. The right mix is scoped in the audit.',
+        'Yes. Shopify generates related products automatically, and the Search & Discovery app lets you set up to 10 complementary and 10 related products per product. Your theme must include the recommendation sections.',
     },
     {
-      question: 'How do product recommendations work?',
+      question: 'What is the difference between related and complementary products?',
       answer:
-        'Common methods include related products set by rules, items frequently bought together in past orders, products similar in their attributes, and AI comparison of product descriptions. Most stores combine several, each used where it fits.',
+        'Related products are similar alternatives to the item viewed. Complementary products are add-ons often bought with it. On Shopify, only related products are generated automatically.',
     },
     {
-      question: 'What data do we need for good recommendations?',
+      question: 'How does WooCommerce choose related products?',
       answer:
-        'Consistent product attributes and useful descriptions matter most. Bought-together patterns also need a reasonable volume of order history. If either is missing, we start by improving the data or use methods that do not depend on it.',
+        'From the categories and tags a product shares with others. You cannot pick them directly. Upsells and cross-sells are chosen by hand in the Linked Products tab.',
     },
     {
-      question: 'Do you track shopper behaviour or personalize in real time?',
+      question: 'How much data does a recommendation engine need?',
       answer:
-        'No. We do not build behaviour tracking systems or real-time personalization engines. Our workflows use your catalog, your order data and the rules your team sets.',
+        'It varies by vendor. Mailchimp needs at least 500 orders in the last year, among other conditions. Algolia publishes minimums per model, from 250 to 10,000 events. Content-based methods need good product data instead.',
     },
     {
-      question: 'Can recommendations go into our emails?',
+      question: 'Should I use rules or AI?',
       answer:
-        'Yes. Suggested products can be added to post-purchase and lifecycle emails sent from tools such as Klaviyo or Mailchimp, using the pairings agreed for your store.',
+        'Both. For a small store, start with hand-picked complementary products and clear exclusions, use automatic related products alongside, and let the model take more of the work as orders build up.',
     },
     {
-      question: 'How is this different from an AI shopping assistant?',
+      question: 'Where should recommendations appear?',
       answer:
-        'Recommendations decide which products are surfaced across the store, cart, emails and assistant. A shopping assistant is a conversation that answers questions and helps a shopper choose. The assistant can use the same recommendation rules.',
+        'Related products on product pages, add-ons in the cart, consumables after purchase, and best sellers or new arrivals for new visitors. Fewer, clearer sections work better than many carousels.',
     },
     {
-      question: 'Will this work with our Shopify or WooCommerce store?',
+      question: 'Can I recommend products in emails?',
       answer:
-        'Both are platforms we connect to. How suggestions are shown depends on your theme, built-in features and apps, which we review during the audit.',
+        'Yes. Klaviyo and Mailchimp both fill email product blocks per customer. Klaviyo lets you filter by category, price, stock and engagement; Mailchimp’s purchase history block cannot be filtered.',
     },
     {
-      question: 'Can our team control which products are suggested?',
+      question: 'Is “recommendation revenue” real revenue?',
       answer:
-        'Yes. Your team sets the rules and exclusions and approves proposed pairings in a review sheet before they go live, and can override them later.',
+        'It is revenue the tool links to a click within its attribution window. Some of those shoppers would have bought anyway, and several tools may claim the same sale. A test against a control is the fair measure.',
     },
     {
-      question: 'How do we get started?',
+      question: 'Do personal recommendations need cookie consent?',
       answer:
-        'Book a free audit. We review your catalog, order data and current suggestions, recommend the approaches that fit and send a written quote covering scope, platforms, deliverables, usage costs and timeline.',
+        'Often. In the EU, device storage needs consent unless strictly necessary. The UK has added exceptions since February 2026. Check with your adviser, and show non-personal suggestions to visitors who decline.',
+    },
+    {
+      question: 'Do I need a recommendation app?',
+      answer:
+        'Not always. Many small stores do well with the platform’s built-in tools, good rules and email blocks. An app is worth it for more placements, richer rules and testing, if your volume supports it.',
+    },
+    {
+      question: 'Do you sell recommendation software?',
+      answer:
+        'No. We help you choose and configure the tools that fit, prepare the product data they use, write the rules and measure the results.',
     },
   ],
 };

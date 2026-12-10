@@ -1,0 +1,3 @@
+# 04 · Audience and search intent
+
+Commercial investigation ("AI ecommerce automation software", "best ecommerce automation tools", "Shopify Flow vs Zapier") plus how-to ("how to automate ecommerce operations", "Shopify Flow examples", "abandoned cart automation"). Readers: Shopify and WooCommerce store owners with growing app stacks; small teams taking over from a founder; stores trying Sidekick, Composer or AI agents. They need to know which tool should own each job, what goes wrong (duplicates, missed events, overlapping apps), what access apps get, the consent and review rules that apply, how to test and monitor, and how costs grow. The search results are listicles of tools; none answers these.

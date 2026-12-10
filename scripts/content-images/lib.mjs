@@ -10,7 +10,7 @@ export const C = {
   ink: '#1C1A1A',
   paper: '#FFFFFF',
   secondary: '#F4F4F4',
-  muted: '#6F6C6C',
+  muted: '#4D4A4A', // darker than the site's muted text: diagrams are shown at ~0.6x, so light grey went faint
   border: '#E2E2E2',
   ok: '#1F7A4D',
   okSoft: '#E7F4ED',
@@ -116,7 +116,6 @@ export function frame({ w = 1920, h, kicker, title, subtitle = '', body, footer 
     svg: (inner) =>
       `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${DEFS}` +
       rect(0, 0, w, h, { fill: C.paper, stroke: 'none', r: 0 }) +
-      `<rect x="0" y="0" width="${w}" height="10" fill="${C.brand}"/>` +
       head +
       inner +
       `<line x1="${pad}" y1="${h - 70}" x2="${w - pad}" y2="${h - 70}" stroke="${C.border}" stroke-width="2"/>` +

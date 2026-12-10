@@ -682,3 +682,37 @@ code, pre {
 .float-particle {
   animation: float-particle 15s ease-in-out infinite;
 }
+
+/* ----------------------------------
+   PRODUCT PAGES (components/products/ProductPage.tsx, ~70 pages).
+   One width, one spacing scale, one heading size, top-aligned key-point panels.
+   Named once here so the long class lists are not repeated in every page's HTML and RSC payload.
+-----------------------------------*/
+@layer components {
+  .pp-wrap { @apply mx-auto w-full max-w-7xl px-6 lg:px-8; }
+  .pp-section { @apply py-20 md:py-28; }
+  .pp-h2 { @apply display max-w-4xl text-balance text-3xl leading-[1.12] sm:text-4xl lg:text-[2.875rem]; }
+  .pp-lead { @apply mt-5 max-w-3xl text-base leading-relaxed text-muted-foreground md:text-lg; }
+  .pp-head { @apply mb-12 md:mb-14; }
+  .pp-split { @apply grid items-start gap-12 lg:grid-cols-12 lg:gap-16; }
+  .pp-main { @apply lg:col-span-7; }
+  .pp-side { @apply lg:sticky lg:top-28 lg:col-span-5; }
+  .pp-prose { @apply max-w-[68ch] space-y-5 text-base leading-[1.75] text-muted-foreground md:text-[1.0625rem]; }
+  .pp-panel { @apply border border-border bg-paper p-6 md:p-8; }
+  .pp-panel-dark { @apply border border-white/15 bg-white/[0.03] p-6 md:p-8; }
+  .pp-panel-title { @apply eyebrow mb-2 text-xs text-muted-foreground; }
+  .pp-point { @apply grid grid-cols-[2rem_1fr] gap-x-3 py-4; }
+  .pp-num { @apply eyebrow pt-1 text-xs text-brand tabular-nums; }
+  .pp-point-title { @apply display text-lg leading-snug; }
+  .pp-point-text { @apply mt-1 text-sm leading-relaxed text-muted-foreground; }
+  .pp-grid { @apply grid gap-5 sm:grid-cols-2 lg:grid-cols-3; }
+  .pp-card { @apply flex h-full flex-col border border-border bg-paper p-6 transition-colors duration-300 hover:border-brand md:p-7; }
+  .pp-card-title { @apply display mt-4 text-xl leading-snug; }
+  .pp-card-text { @apply mt-2 text-sm leading-relaxed text-muted-foreground; }
+  .pp-steps { @apply grid gap-x-16 lg:grid-cols-2; }
+  .pp-step { @apply grid grid-cols-[3rem_1fr] gap-x-4 border-t border-border py-6; }
+  .pp-step-dark { @apply grid grid-cols-[3rem_1fr] gap-x-4 border-t border-white/15 py-6; }
+  .pp-step-num { @apply flex size-10 items-center justify-center border border-brand text-sm font-medium text-brand tabular-nums; }
+  .pp-btn { @apply inline-flex items-center justify-center gap-2 bg-ink px-6 py-3.5 text-sm text-white transition-colors hover:bg-brand md:text-base; }
+  .pp-btn-ghost { @apply inline-flex items-center justify-center border border-ink px-6 py-3.5 text-sm font-medium text-ink transition-colors hover:bg-ink hover:text-white md:text-base; }
+}

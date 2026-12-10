@@ -45,7 +45,7 @@ import { solutionBreadcrumbs, TOPICS, SEGMENTS, PLATFORMS } from '@/lib/link-gra
 import { RelatedCards } from '@/components/seo/RelatedCards';
 import { SOLUTION_DETAILS } from '@/content/Solutions/pages';
 import { canonicalUrl } from '@/lib/canonical';
-import { isIndexableSolutionPath } from '@/lib/solution-indexing';
+import { isIndexableSolutionPath, isNoindexHref } from '@/lib/solution-indexing';
 import { withSocialDefaults } from '@/lib/seo';
 import { productCards } from '@/lib/product-cards';
 import type { SolutionBlock, SolutionPageContent } from '@/content/type';
@@ -192,7 +192,24 @@ export function ChildPages({ url }: { url: string }) {
     return { title: name ?? child, href: `/solutions/${key}` };
   };
   const keys = Object.keys(SOLUTION_DETAILS).filter((k) => k.startsWith(`${topic}/`));
-  const industries = keys.filter((k) => k.split('/')[1].startsWith('for-')).map(card);
+  // The for-<industry> pages are noindex (lib/solution-indexing.ts), so their cards would render as plain
+  // text. Instead, a card links to the industry's /industries guide (SEGMENTS[...].industries[0]) when it
+  // has one and no earlier card already links there (Retail and E-commerce share one guide; the grid drops
+  // duplicate links). Re-indexed for-* pages keep their own link. Industries with nowhere to link are left
+  // out, so every card in the grid navigates.
+  const usedIndustryPages = new Set<string>();
+  const industryCard = (key: string) => {
+    const c = card(key);
+    if (!isNoindexHref(c.href)) return c;
+    const page = SEGMENTS[key.split('/')[1].slice(4)]?.industries[0];
+    if (!page || usedIndustryPages.has(page)) return null;
+    usedIndustryPages.add(page);
+    return { ...c, href: `/industries/${page}` };
+  };
+  const industries = keys
+    .filter((k) => k.split('/')[1].startsWith('for-'))
+    .map(industryCard)
+    .filter((c): c is { title: string; href: string } => c !== null);
   const platforms = keys.filter((k) => k.split('/')[1].startsWith('with-')).map(card);
   const name = TOPICS[topic]?.title ?? 'Automation';
   return (

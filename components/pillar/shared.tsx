@@ -60,7 +60,12 @@ export function SectionHeader({
           stacked ? 'reveal mb-10' : 'reveal mb-10 flex flex-col gap-5 md:mb-14 md:grid md:grid-cols-12 md:items-end md:gap-10'
         }
       >
-        <h2 className="display text-[2.1rem] leading-[1.08] sm:text-4xl md:col-span-7 lg:text-5xl">
+        {/* Without a subheading beside it the heading takes the full row, so it doesn't break early. */}
+        <h2
+          className={`display text-balance text-[2.1rem] leading-[1.08] sm:text-4xl lg:text-5xl ${
+            section.subheading && !stacked ? 'md:col-span-7' : 'md:col-span-12 max-w-4xl'
+          }`}
+        >
           {head}
           {head && ' '}
           <span className="display-italic text-brand">{tail}</span>

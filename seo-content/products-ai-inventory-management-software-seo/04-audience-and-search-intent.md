@@ -1,0 +1,3 @@
+# 04 · Audience and search intent
+
+Commercial investigation ("AI inventory management software", "Stocky alternative", "inventory forecasting software") plus how-to ("reorder point formula", "safety stock formula", "prevent overselling"). Readers: small Shopify and WooCommerce stores, former Stocky users, multichannel sellers, seasonal stores, stores with many suppliers or bundles. They need to know whether native tools are enough, what any AI tool needs to be useful, the maths behind reorder suggestions, how to stop overselling, how to count, and the accounting basics. The ranking pages are self-ranked listicles full of enterprise tools.
