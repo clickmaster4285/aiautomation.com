@@ -1,6 +1,6 @@
 // components/pillar/PillarProse.tsx
 // Text section in the homepage / industry layout. Each content string becomes a block:
-//   first paragraph            → editorial split: large lead on the left, the rest of the block on the right
+//   first paragraph            → lead (slightly larger, ink), with the rest of the block stacked under it
 //   other paragraphs           → reading column from the left edge
 //   a lone line ending in ":"  → full-width intro line for the list that follows
 //   "• **Term:** text" lines   → bordered card grid (term as the card title), as on the industry pages
@@ -52,7 +52,7 @@ function cardGrid(n: number) {
 export default function PillarProse({ section, marker, tone }: { section: Section; marker: string; tone: Tone }) {
   const t = toneText(tone);
   const link = linkCls(t.dark);
-  // Consecutive paragraph blocks are merged, so the lead on the left has its follow-on text on the right.
+  // Consecutive paragraph blocks are merged, so the lead's follow-on text sits directly under it.
   // A lone "Intro:" line stays separate because it introduces the list after it.
   const isIntro = (b: Block) => b.kind === 'p' && b.lines.length === 1 && /:$/.test(b.lines[0]) && b.lines[0].length < 120;
   const blocks = toBlocks(section.content).reduce<Block[]>((acc, b) => {
@@ -65,7 +65,8 @@ export default function PillarProse({ section, marker, tone }: { section: Sectio
   const body = `text-base leading-relaxed md:text-[17px] ${t.body}`;
   // Paragraphs and checklists after the lead start at the left edge: in a right-hand column they left
   // half the section empty, especially after a full-width card grid.
-  const column = 'max-w-4xl';
+  // Full content width (the contents bar already limits the column from lg).
+  const column = 'max-w-none';
 
   return (
     <>
@@ -85,14 +86,14 @@ export default function PillarProse({ section, marker, tone }: { section: Sectio
             if (i === leadBlock) {
               const [lead, ...rest] = b.lines;
               return (
-                <div key={i} className={`reveal grid gap-6 2xl:grid-cols-12 2xl:gap-10 ${rest.length ? '' : '2xl:[&>p]:col-span-8'}`}>
+                <div key={i} className="reveal space-y-5">
                   <p
-                    className={`text-lg font-medium leading-relaxed md:text-xl md:leading-[1.6] 2xl:col-span-5 ${t.dark ? 'text-white' : 'text-ink'}`}
+                    className={`text-base font-medium leading-relaxed md:text-lg md:leading-[1.65] ${t.dark ? 'text-white' : 'text-ink'}`}
                   >
                     <RichText text={lead} linkClassName={link} />
                   </p>
                   {rest.length > 0 && (
-                    <div className={`max-w-3xl space-y-5 2xl:col-span-7 ${body}`}>
+                    <div className={`space-y-5 ${body}`}>
                       {rest.map((line, j) => (
                         <p key={j}>
                           <RichText text={line} linkClassName={link} />

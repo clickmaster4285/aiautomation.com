@@ -1,31 +1,30 @@
 // components/products/ProductPage.tsx
 'use client';
 
-// Shared product-page layout, styled with the homepage ("/") design system.
-// Each product page passes its own content object (see content/products/*.ts).
+// Shared product-page layout. Each product page passes its own content object (see content/products/*.ts).
 // Inline [anchor](/path) markers in the copy are rendered as internal links.
+//
+// Layout system (classes in app/globals.css, "PRODUCT PAGES"):
+// - one content width (.pp-wrap), one section rhythm (.pp-section), one heading size (.pp-h2);
+// - every section gets the next number in order, including optional explainer and extras;
+// - light sections alternate paper / soft grey; black is kept for the call-to-action blocks;
+// - long-form sections put the prose on the left and a top-aligned "Key points" panel on the right.
 
-import { Fragment } from 'react';
+import { Fragment, type ReactNode } from 'react';
 import Link from 'next/link';
 import { m as motion } from 'framer-motion';
 
 import Marquee from '@/components/landingPage/Marquee';
-import CtaBand from '@/components/landingPage/CtaBand';
-import Process from '@/components/landingPage/Process';
-import Benefits from '@/components/landingPage/Benefits';
-import WhyChooseUs from '@/components/landingPage/WhyChooseUs';
-import FAQ from '@/components/landingPage/FAQ';
 import CTA from '@/components/landingPage/CTA';
-import { Dot, SectionLabel, splitHeading } from '@/components/landingPage/Shared';
+import { SectionLabel, splitHeading } from '@/components/landingPage/Shared';
 import { HubJsonLd } from '@/components/seo/HubJsonLd';
 import ProductLeadForm from '@/components/products/ProductLeadForm';
-import { RelatedCards, type RelatedCardItem } from '@/components/seo/RelatedCards';
+import { type RelatedCardItem } from '@/components/seo/RelatedCards';
 import type { HubSeo } from '@/lib/hub-seo';
 import type { ProductPageContent } from '@/content/products/types';
 import type { RelatedProducts } from '@/content/products';
 import type { ProductSource } from '@/content/products/sources';
 import { isNoindexHref } from '@/lib/solution-indexing';
-
 
 // ─── Helpers ───────────────────────────────────────────
 
@@ -55,24 +54,248 @@ function RichText({ text, dark = false }: { text: string; dark?: boolean }) {
   );
 }
 
-/** Homepage heading pattern: display text + italic brand-coloured tail. */
-function Heading({ text, tailWords = 2, className = '' }: { text: string; tailWords?: number; className?: string }) {
-  const { head, tail } = splitHeading(text, tailWords);
+type Tone = 'paper' | 'secondary' | 'ink';
+const TONE: Record<Tone, string> = {
+  paper: 'bg-paper text-ink',
+  secondary: 'bg-secondary text-ink',
+  ink: 'bg-ink text-white',
+};
+
+const fadeUp = (i = 0) => ({
+  initial: { opacity: 0, y: 16 },
+  whileInView: { opacity: 1, y: 0 },
+  viewport: { once: true },
+  transition: { delay: Math.min(i, 6) * 0.04 },
+});
+
+/** Section shell: background tone, shared width and vertical rhythm. */
+function Section({ tone, id, children }: { tone: Tone; id?: string; children: ReactNode }) {
   return (
-    <h2 className={`display ${className}`}>
-      {head}{' '}
-      <br className="hidden md:block" />
-      <span className="display-italic text-brand">{tail}</span>
-    </h2>
+    <section id={id} className={`pp-section ${TONE[tone]} ${id ? 'scroll-mt-24' : ''}`}>
+      <div className="pp-wrap">{children}</div>
+    </section>
   );
 }
 
-const fadeUp = (i = 0) => ({
-  initial: { opacity: 0, y: 20 },
-  whileInView: { opacity: 1, y: 0 },
-  viewport: { once: true },
-  transition: { delay: i * 0.05 },
-});
+/** Label row with the section number, then the heading (accent words inline) and an optional lead. */
+function SectionHead({
+  label,
+  marker,
+  heading,
+  accentWords = 2,
+  lead,
+  dark = false,
+}: {
+  label: string;
+  marker?: string;
+  heading: string;
+  accentWords?: number;
+  lead?: string;
+  dark?: boolean;
+}) {
+  const { head, tail } = splitHeading(heading, accentWords);
+  return (
+    <div className="pp-head">
+      <SectionLabel label={label} marker={marker} dark={dark} />
+      <h2 className="pp-h2">
+        {head}
+        {head && ' '}
+        <span className="display-italic text-brand">{tail}</span>
+      </h2>
+      {lead && (
+        <p className={dark ? 'pp-lead text-white/70' : 'pp-lead'}>
+          <RichText text={lead} dark={dark} />
+        </p>
+      )}
+    </div>
+  );
+}
+
+/** Paragraphs of rich text. */
+function Prose({ paragraphs, dark = false }: { paragraphs: string[]; dark?: boolean }) {
+  return (
+    <div className={dark ? 'pp-prose text-white/75' : 'pp-prose'}>
+      {paragraphs.map((p, i) => (
+        <p key={i}>
+          <RichText text={p} dark={dark} />
+        </p>
+      ))}
+    </div>
+  );
+}
+
+/** Top-aligned "Key points" panel beside long-form copy. */
+function PointsPanel({
+  title,
+  points,
+  dark = false,
+}: {
+  title: string;
+  points: { title: string; description?: string }[];
+  dark?: boolean;
+}) {
+  return (
+    <aside className={`pp-side ${dark ? 'pp-panel-dark' : 'pp-panel'}`}>
+      <h3 className={dark ? 'pp-panel-title text-white/60' : 'pp-panel-title'}>{title}</h3>
+      <ol className={`divide-y ${dark ? 'divide-white/10' : 'divide-border'}`}>
+        {points.map((pt, i) => (
+          <motion.li key={pt.title} {...fadeUp(i)} className="pp-point">
+            <span className="pp-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+            <div>
+              <p className="pp-point-title">{pt.title}</p>
+              {pt.description && (
+                <p className={dark ? 'pp-point-text text-white/60' : 'pp-point-text'}>{pt.description}</p>
+              )}
+            </div>
+          </motion.li>
+        ))}
+      </ol>
+    </aside>
+  );
+}
+
+/** Desktop column count that leaves no single card alone in the last row. */
+function gridCols(count: number) {
+  if (count === 2 || count === 4) return 'grid gap-5 sm:grid-cols-2';
+  if (count % 3 === 0) return 'grid gap-5 sm:grid-cols-2 lg:grid-cols-3';
+  if (count % 4 === 0) return 'grid gap-5 sm:grid-cols-2 lg:grid-cols-4';
+  if (count === 5) return 'grid gap-5 sm:grid-cols-2 lg:grid-cols-5';
+  return 'grid gap-5 sm:grid-cols-2 lg:grid-cols-3';
+}
+
+/** Numbered card grid (features, benefits, audience, why us). */
+function CardGrid({ items, numbered = true }: { items: { title: string; description: string }[]; numbered?: boolean }) {
+  return (
+    <div className={gridCols(items.length)}>
+      {items.map((it, i) => (
+        <motion.div key={it.title} {...fadeUp(i)} className="pp-card">
+          {numbered ? (
+            <span className="pp-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+          ) : (
+            <span className="block size-2 rounded-full bg-brand" aria-hidden="true" />
+          )}
+          <h3 className="pp-card-title">{it.title}</h3>
+          <p className="pp-card-text">{it.description}</p>
+        </motion.div>
+      ))}
+    </div>
+  );
+}
+
+/** Numbered steps: two balanced columns at full width, one column beside a side panel. */
+function Steps({
+  steps,
+  dark = false,
+  single = false,
+}: {
+  steps: { title: string; description: string }[];
+  dark?: boolean;
+  single?: boolean;
+}) {
+  // Content titles sometimes start with "1. "; the number is shown in the badge instead.
+  const clean = (t: string) => t.replace(/^\d+\.\s*/, '');
+  return (
+    <ol className={single ? 'grid' : 'pp-steps'}>
+      {steps.map((s, i) => (
+        <motion.li key={s.title} {...fadeUp(i)} className={dark ? 'pp-step-dark' : 'pp-step'}>
+          <span className="pp-step-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+          <div>
+            <h3 className="display text-xl leading-snug">{clean(s.title)}</h3>
+            <p className={`mt-1.5 text-sm leading-relaxed ${dark ? 'text-white/60' : 'text-muted-foreground'}`}>
+              {s.description}
+            </p>
+          </div>
+        </motion.li>
+      ))}
+    </ol>
+  );
+}
+
+/** Related-page cards in the product-page style. Links to noindex pages are named, not linked. */
+function Related({
+  tone,
+  eyebrow,
+  heading,
+  intro,
+  items,
+}: {
+  tone: Tone;
+  eyebrow: string;
+  heading: string;
+  intro?: string;
+  items: RelatedCardItem[];
+}) {
+  const unique = items.filter((it, i) => it.href && items.findIndex((x) => x.href === it.href) === i);
+  if (unique.length === 0) return null;
+  return (
+    <Section tone={tone}>
+      <SectionHead label={eyebrow} heading={heading} lead={intro} />
+      <div className={gridCols(unique.length)}>
+        {unique.map((r, i) => (
+          <motion.div key={r.href} {...fadeUp(i)}>
+            {isNoindexHref(r.href) ? (
+              <div className="pp-card">
+                <h3 className="pp-card-title mt-0">{r.title}</h3>
+                {r.description && <p className="pp-card-text">{r.description}</p>}
+              </div>
+            ) : (
+              <Link href={r.href} className="related-link pp-card group">
+                <h3 className="pp-card-title mt-0 transition-colors group-hover:text-brand">{r.title}</h3>
+                {r.description && <p className="pp-card-text">{r.description}</p>}
+                <span className="eyebrow mt-auto pt-5 text-xs text-muted-foreground group-hover:text-brand">
+                  Explore <span aria-hidden="true">→</span>
+                </span>
+              </Link>
+            )}
+          </motion.div>
+        ))}
+      </div>
+    </Section>
+  );
+}
+
+/** FAQ: every answer is in the HTML; native <details> toggles it, so it reads without JavaScript. */
+function Faq({
+  tone,
+  heading,
+  items,
+  sideText,
+  auditHref,
+}: {
+  tone: Tone;
+  heading: string;
+  items: { question: string; answer: string }[];
+  sideText?: string;
+  auditHref: string;
+}) {
+  return (
+    <section id="faq" className={`pp-section scroll-mt-24 ${TONE[tone]}`}>
+      <div className="pp-wrap pp-split">
+        <div className="lg:sticky lg:top-28 lg:col-span-4">
+          <SectionHead label="FAQ" heading={heading} lead={sideText} />
+          <Link href={auditHref} data-cta-position="faq" className="pp-btn -mt-4">
+            Book a Free Audit <span aria-hidden="true">›</span>
+          </Link>
+        </div>
+        <div className="space-y-3 lg:col-span-8">
+          {items.map((faq, idx) => (
+            <details key={faq.question} open={idx === 0} className="faq-item group">
+              <summary className="faq-summary">
+                <h3 className="faq-question">{faq.question}</h3>
+                <span aria-hidden="true" className="faq-toggle">
+                  <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" /></svg>
+                </span>
+              </summary>
+              <div className="faq-answer">
+                <p>{faq.answer}</p>
+              </div>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
 
 // ─── Page ──────────────────────────────────────────────
 
@@ -93,7 +316,6 @@ export default function ProductPage({
   sources?: ProductSource[];
 }) {
   const AUDIT = c.hero.primaryCta.href;
-  // H1 = homepage pattern: display text + italic brand tail.
   const heroTitle = splitHeading(c.hero.heading, c.hero.accentWords ?? 4);
   // Trail follows the URL: Home / Products / <category> [/ <product>]. Page files list only Home and
   // their own levels, so the /products hub level is added here for both the visible trail and the schema.
@@ -102,457 +324,294 @@ export default function ProductPage({
       ? seo
       : { ...seo, crumbs: [seo.crumbs[0], { name: 'Products', path: '/products' }, ...seo.crumbs.slice(1)] };
 
+  // Sections are numbered in the order they appear, and light sections alternate paper / soft grey.
+  let n = 0;
+  const num = () => String(++n).padStart(2, '0');
+  let light = 0;
+  const tone = (): Tone => (light++ % 2 === 0 ? 'secondary' : 'paper');
+  // After the dark Getting started block the closing sections alternate on their own.
+  const flip = (t: Tone): Tone => (t === 'paper' ? 'secondary' : 'paper');
+  const faqTone: Tone = c.related ? 'secondary' : 'paper';
+  const relatedProductsTone = flip(faqTone);
+  const relatedServicesTone = relatedProducts?.items.length ? flip(relatedProductsTone) : flip(faqTone);
+
   return (
     // Root layout renders the single <main>; this page uses a <div> like the homepage.
     <div className="bg-paper text-ink">
       <HubJsonLd hub={crumbsSeo} faqs={c.faqs} />
 
-      {/* ── HERO + MARQUEE ───────────────────────────── */}
-      <div className="flex flex-col min-h-[calc(100svh-4rem)]">
-        <section className="relative pt-6 pb-12 md:py-10 flex-1 md:flex md:items-center overflow-hidden bg-paper isolate">
-          <div className="mx-auto max-w-[84vw] w-full px-6 relative z-10">
-            {/* Breadcrumb */}
-            <nav aria-label="Breadcrumb" className="mb-6 md:mb-8">
-              <ol className="flex items-center gap-2 eyebrow text-xs text-muted-foreground">
-                {crumbsSeo.crumbs.map((cr, i) => {
-                  const last = i === crumbsSeo.crumbs.length - 1;
-                  return (
-                    <li key={cr.path} className="flex items-center gap-2">
-                      {last ? (
-                        <span aria-current="page" className="text-ink">{cr.name}</span>
-                      ) : (
-                        <>
-                          <Link href={cr.path} className="hover:text-brand transition-colors">{cr.name}</Link>
-                          <span aria-hidden="true">/</span>
-                        </>
-                      )}
-                    </li>
-                  );
-                })}
-              </ol>
-            </nav>
+      {/* ── HERO ─────────────────────────────────────── */}
+      <section className="bg-paper pt-8 pb-16 md:pt-10 md:pb-20">
+        <div className="pp-wrap">
+          <nav aria-label="Breadcrumb" className="mb-8 md:mb-10">
+            <ol className="flex flex-wrap items-center gap-2 eyebrow text-xs text-muted-foreground">
+              {crumbsSeo.crumbs.map((cr, i) => {
+                const last = i === crumbsSeo.crumbs.length - 1;
+                return (
+                  <li key={cr.path} className="flex items-center gap-2">
+                    {last ? (
+                      <span aria-current="page" className="text-ink">{cr.name}</span>
+                    ) : (
+                      <>
+                        <Link href={cr.path} className="hover:text-brand transition-colors">{cr.name}</Link>
+                        <span aria-hidden="true">/</span>
+                      </>
+                    )}
+                  </li>
+                );
+              })}
+            </ol>
+          </nav>
 
-            <div className="relative grid md:grid-cols-[1.15fr_1fr] gap-10 lg:gap-16 items-center">
-              <div className="relative z-10">
-                <motion.span
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  className="eyebrow text-brand border border-brand inline-block px-3 py-1 mb-5 md:mb-7 text-xs md:text-sm"
-                >
-                  {c.hero.badge}
-                </motion.span>
+          <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-16">
+            <div className="lg:col-span-7">
+              <motion.span
+                initial={{ opacity: 0, y: 12 }}
+                animate={{ opacity: 1, y: 0 }}
+                className="eyebrow inline-block border border-brand px-3 py-1 text-xs text-brand"
+              >
+                {c.hero.badge}
+              </motion.span>
 
-                <motion.h1
-                  initial={{ y: 30 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
-                  className="display text-[9vw] sm:text-6xl md:text-[4.2vw] xl:text-[4.4vw] leading-[1.05]"
-                >
-                  {heroTitle.head}{' '}
-                  <span className="display-italic font-normal text-brand">{heroTitle.tail}</span>
-                </motion.h1>
+              <motion.h1
+                initial={{ y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+                className="display mt-6 text-balance text-4xl leading-[1.08] sm:text-5xl lg:text-[3.5rem]"
+              >
+                {heroTitle.head}
+                {heroTitle.head && ' '}
+                <span className="display-italic font-normal text-brand">{heroTitle.tail}</span>
+              </motion.h1>
 
-                <motion.p
-                  initial={{ y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.3 }}
-                  className="mt-5 md:mt-7 text-base md:text-xl text-muted-foreground max-w-2xl leading-relaxed"
-                >
-                  {c.hero.subheading}
-                </motion.p>
-
-                <motion.div
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.45 }}
-                  className="mt-6 md:mt-9 flex flex-col sm:flex-row gap-3 md:gap-4"
-                >
-                  <Link
-                    href={c.hero.primaryCta.href}
-                    data-cta-position="hero"
-                    className="bg-ink text-white text-sm md:text-base px-5 py-3 md:px-7 md:py-4 hover:bg-brand transition-colors inline-flex items-center justify-center gap-2"
-                  >
-                    {c.hero.primaryCta.text} <span aria-hidden="true">›</span>
-                  </Link>
-                  <a
-                    href={c.hero.secondaryCta.href}
-                    className="border border-ink text-ink text-sm md:text-base px-5 py-3 md:px-7 md:py-4 font-medium hover:bg-ink hover:text-white transition-colors text-center"
-                  >
-                    {c.hero.secondaryCta.text}
-                  </a>
-                </motion.div>
-              </div>
+              <motion.p
+                initial={{ y: 16 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.2 }}
+                className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg"
+              >
+                {c.hero.subheading}
+              </motion.p>
 
               <motion.div
-                initial={{ opacity: 0, scale: 0.96 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ delay: 0.2, duration: 0.8 }}
-                className="flex md:justify-end mt-4 md:mt-0"
+                initial={{ opacity: 0, y: 16 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.3 }}
+                className="mt-8 flex flex-col gap-3 sm:flex-row"
               >
-                <ProductLeadForm product={seo.name} variant="hero" id="get-started" />
+                <Link href={c.hero.primaryCta.href} data-cta-position="hero" className="pp-btn">
+                  {c.hero.primaryCta.text} <span aria-hidden="true">›</span>
+                </Link>
+                <a href={c.hero.secondaryCta.href} className="pp-btn-ghost">
+                  {c.hero.secondaryCta.text}
+                </a>
               </motion.div>
             </div>
-          </div>
 
-          <Dot className="absolute top-[30%] left-[55%]" />
-          <Dot className="absolute top-[45%] left-[3%]" />
-          <Dot className="absolute top-[78%] left-[40%]" />
-        </section>
-
-        <Marquee
-          items={c.hero.marquee}
-        />
-      </div>
-
-      {/* ── 01 WHAT IT IS ────────────────────────────── */}
-      <section className={`${c.layout?.introTone === 'secondary' ? 'bg-secondary' : 'bg-paper'} py-16 md:py-24`}>
-        <div className="mx-auto max-w-[84vw] px-6">
-          <SectionLabel label={c.intro.eyebrow} marker="01" />
-          <div className="grid md:grid-cols-2 gap-10 md:gap-16">
-            <div>
-              <Heading text={c.intro.heading} className="text-4xl sm:text-5xl md:text-6xl mb-8" />
-              <div className="space-y-5 text-base md:text-lg text-muted-foreground leading-relaxed">
-                {c.intro.paragraphs.map((p, i) => (
-                  <p key={i}>
-                    <RichText text={p} />
-                  </p>
-                ))}
-              </div>
-            </div>
-
-            <div className="md:pt-4">
-              <h3 className="eyebrow text-muted-foreground mb-4">Problems it solves</h3>
-              <ul className="divide-y divide-border border-t border-border">
-                {c.intro.problems.map((t, i) => (
-                  <motion.li key={t} {...fadeUp(i)} className="flex items-start gap-5 py-5 group">
-                    <span className="text-brand text-xl leading-none mt-1" aria-hidden="true">—</span>
-                    <span className="display text-xl md:text-2xl group-hover:translate-x-2 transition-transform">{t}</span>
-                  </motion.li>
-                ))}
-              </ul>
-
-            </div>
+            <motion.div
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.15, duration: 0.6 }}
+              className="lg:col-span-5 lg:pt-2"
+            >
+              <ProductLeadForm product={seo.name} variant="hero" id="get-started" />
+            </motion.div>
           </div>
         </div>
       </section>
+
+      <Marquee items={c.hero.marquee} />
+
+      {/* ── WHAT IT IS ───────────────────────────────── */}
+      <Section tone={tone()}>
+        <SectionHead label={c.intro.eyebrow} marker={num()} heading={c.intro.heading} />
+        <div className="pp-split">
+          <div className="pp-main">
+            <Prose paragraphs={c.intro.paragraphs} />
+          </div>
+          <PointsPanel title="Problems it solves" points={c.intro.problems.map((t) => ({ title: t }))} />
+        </div>
+      </Section>
 
       {/* ── EXPLAINER (optional) ─────────────────────── */}
       {c.explainer && (
-        <section className="bg-ink text-white py-16 md:py-24">
-          <div className="mx-auto max-w-[84vw] px-6">
-            <SectionLabel label={c.explainer.eyebrow} dark />
-            <div className="grid md:grid-cols-2 gap-10 md:gap-16">
-              <div>
-                <Heading text={c.explainer.heading} className="text-4xl sm:text-5xl md:text-6xl mb-8" />
-                <div className="space-y-5 text-white/70 leading-relaxed">
-                  {c.explainer.paragraphs.map((p, i) => (
-                    <p key={i}>
-                      <RichText text={p} dark />
-                    </p>
-                  ))}
-                </div>
-              </div>
-              <ul className="divide-y divide-white/10 border-t border-white/10 md:self-end">
-                {c.explainer.points.map((pt, i) => (
-                  <motion.li key={pt.title} {...fadeUp(i)} className="py-6 group">
-                    <h3 className="display text-2xl md:text-3xl group-hover:text-brand md:group-hover:translate-x-2 transition-all">
-                      {pt.title}
-                    </h3>
-                    <p className="text-white/50 text-sm leading-relaxed mt-1 max-w-xl">{pt.description}</p>
-                  </motion.li>
-                ))}
-              </ul>
+        <Section tone={tone()}>
+          <SectionHead label={c.explainer.eyebrow} marker={num()} heading={c.explainer.heading} />
+          <div className="pp-split">
+            <div className="pp-main">
+              <Prose paragraphs={c.explainer.paragraphs} />
             </div>
+            <PointsPanel title="Key points" points={c.explainer.points} />
           </div>
-        </section>
+        </Section>
       )}
 
-      {/* ── 02 CORE FEATURES ─────────────────────────── */}
-      <section className={`bg-paper ${c.explainer ? "py-16 md:py-24" : "pb-16 md:pb-24"}`}>
-        <div className="mx-auto max-w-[84vw] px-6">
-          <SectionLabel label={c.features.eyebrow} marker="02" />
-          <div className="flex flex-col md:grid md:grid-cols-2 gap-6 md:gap-8 mb-8 md:mb-12">
-            <Heading text={c.features.heading} className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl" />
-            <p className="text-base md:text-lg text-muted-foreground md:text-right md:self-end">
-              <RichText text={c.features.intro} />
-            </p>
-          </div>
+      {/* ── FEATURES ─────────────────────────────────── */}
+      <Section tone={tone()}>
+        <SectionHead label={c.features.eyebrow} marker={num()} heading={c.features.heading} lead={c.features.intro} />
+        <CardGrid items={c.features.items} />
+      </Section>
 
-          <div className="relative">
-            <Dot className="hidden md:block absolute -top-2 -right-2 z-10" />
-            <Dot className="hidden md:block absolute -bottom-2 -left-2 z-10" />
-            <div
-              className={`grid grid-cols-1 sm:grid-cols-2 ${
-                c.layout?.featuresColumns === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-4'
-              } gap-px bg-border border border-border`}
-            >
-              {c.features.items.map((f, i) => (
-                <motion.div
-                  key={f.title}
-                  {...fadeUp(i)}
-                  className="bg-paper p-6 md:p-8 group hover:bg-ink hover:text-white transition-colors duration-500"
-                >
-                  <div className="eyebrow text-brand tabular-nums pb-4" aria-hidden="true">
-                    {String(i + 1).padStart(2, '0')}
-                  </div>
-                  <h3 className="display text-xl md:text-2xl mb-3">{f.title}</h3>
-                  <p className="text-sm text-muted-foreground group-hover:text-white/70 leading-relaxed">{f.description}</p>
-                </motion.div>
-              ))}
-            </div>
+      {/* ── MID-PAGE CTA BAND ────────────────────────── */}
+      <section className="bg-ink py-14 text-white md:py-16">
+        <div className="pp-wrap flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
+          <div className="max-w-3xl">
+            <h2 className="display text-2xl leading-tight sm:text-3xl lg:text-4xl">{c.cta.bandHeading}</h2>
+            <p className="mt-3 text-sm leading-relaxed text-white/65 md:text-base">{c.cta.description}</p>
           </div>
+          <Link
+            href={AUDIT}
+            data-cta-position="mid-page"
+            className="inline-flex shrink-0 items-center justify-center gap-2 bg-brand px-7 py-4 text-sm text-white transition-colors hover:bg-white hover:text-ink"
+          >
+            Book a Free Audit <span aria-hidden="true">›</span>
+          </Link>
         </div>
       </section>
 
-      <CtaBand
-        data={{
-          heading: c.cta.bandHeading,
-          subheading: c.cta.description,
-          cta: { text: 'Book a Free Audit', link: AUDIT },
-        }}
-        ctaPosition="mid-page"
-      />
-
-      {/* ── 03 HOW IT WORKS (homepage Process section) ─ */}
-      <div id="how-it-works" className="scroll-mt-24">
-        <Process
-          marker="03"
-          data={{
-            label: c.howItWorks.eyebrow,
-            heading: c.howItWorks.heading,
-            subheading: c.howItWorks.intro,
-            steps: c.howItWorks.steps.map((s, i) => ({
-              number: String(i + 1).padStart(2, '0'),
-              title: s.title,
-              description: s.description,
-            })),
-          }}
+      {/* ── HOW IT WORKS ─────────────────────────────── */}
+      <Section tone={tone()} id="how-it-works">
+        <SectionHead
+          label={c.howItWorks.eyebrow}
+          marker={num()}
+          heading={c.howItWorks.heading}
+          lead={c.howItWorks.intro}
         />
-      </div>
+        <Steps steps={c.howItWorks.steps} />
+      </Section>
 
-      {/* ── 04 BENEFITS (homepage Benefits section) ──── */}
-      <Benefits
-        marker="04"
-        data={{
-          label: c.benefits.eyebrow,
-          heading: c.benefits.heading,
-          subheading: c.benefits.intro,
-          items: c.benefits.items,
-        }}
-      />
+      {/* ── BENEFITS ─────────────────────────────────── */}
+      <Section tone={tone()}>
+        <SectionHead label={c.benefits.eyebrow} marker={num()} heading={c.benefits.heading} lead={c.benefits.intro} />
+        <CardGrid items={c.benefits.items} />
+      </Section>
 
-      {/* ── 05 AI-POWERED SALES AUTOMATION ───────────── */}
-      <section className="bg-secondary py-16 md:py-24">
-        <div className="mx-auto max-w-[84vw] px-6">
-          <SectionLabel label={c.aiAutomation.eyebrow} marker="05" />
-          <div className="grid md:grid-cols-2 gap-6 md:gap-12 mb-10 md:mb-14">
-            <Heading text={c.aiAutomation.heading} tailWords={4} className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl" />
-            <div className="space-y-4 text-sm md:text-base text-muted-foreground leading-relaxed md:self-end">
-              {c.aiAutomation.paragraphs.map((p, i) => (
-                <p key={i}>
-                  <RichText text={p} />
-                </p>
-              ))}
-            </div>
+      {/* ── AI AND PEOPLE ────────────────────────────── */}
+      <Section tone={tone()}>
+        <SectionHead label={c.aiAutomation.eyebrow} marker={num()} heading={c.aiAutomation.heading} accentWords={3} />
+        <div className="pp-split">
+          <div className="pp-main">
+            <Prose paragraphs={c.aiAutomation.paragraphs} />
           </div>
-
-          <div className="grid md:grid-cols-2 gap-4 md:gap-6">
+          <div className="pp-side grid gap-5">
             {[
-              { title: 'What the AI handles', items: c.aiAutomation.aiDoes, dark: true },
-              { title: 'What your team keeps', items: c.aiAutomation.peopleDo, dark: false },
-            ].map((col, ci) => (
-              <motion.div
-                key={col.title}
-                {...fadeUp(ci)}
-                className={`p-6 md:p-10 border ${col.dark ? 'bg-ink text-white border-ink' : 'bg-paper border-border'}`}
-              >
-                <div className="eyebrow text-brand tabular-nums mb-4" aria-hidden="true">
-                  {ci === 0 ? 'AI' : 'People'}
-                </div>
-                <h3 className="display text-2xl md:text-3xl mb-6">{col.title}</h3>
-                <ul className={`divide-y ${col.dark ? 'divide-white/10' : 'divide-border'}`}>
+              { title: 'What the AI handles', tag: 'AI', items: c.aiAutomation.aiDoes, dark: true },
+              { title: 'What your team keeps', tag: 'People', items: c.aiAutomation.peopleDo, dark: false },
+            ].map((col) => (
+              <div key={col.title} className={col.dark ? 'border border-ink bg-ink p-6 text-white md:p-8' : 'pp-panel'}>
+                <p className="eyebrow text-xs text-brand">{col.tag}</p>
+                <h3 className="display mt-2 text-xl">{col.title}</h3>
+                <ul className={`mt-4 divide-y ${col.dark ? 'divide-white/10' : 'divide-border'}`}>
                   {col.items.map((item) => (
                     <li
                       key={item}
-                      className={`flex items-start gap-4 py-3 text-sm md:text-base ${col.dark ? 'text-white/80' : 'text-muted-foreground'}`}
+                      className={`flex gap-3 py-2.5 text-sm ${col.dark ? 'text-white/80' : 'text-muted-foreground'}`}
                     >
                       <span className="text-brand" aria-hidden="true">—</span>
                       <span>{item}</span>
                     </li>
                   ))}
                 </ul>
-              </motion.div>
+              </div>
             ))}
           </div>
         </div>
-      </section>
+      </Section>
 
-      {/* ── 06 SPOTLIGHT (product-specific deep dive) ── */}
-      <section className="bg-ink text-white py-16 md:py-24 relative overflow-hidden">
-        <div className="mx-auto max-w-[84vw] px-6">
-          <SectionLabel label={c.spotlight.eyebrow} marker="06" dark />
-          <div className="grid md:grid-cols-2 gap-10 md:gap-16">
-            <div>
-              <Heading text={c.spotlight.heading} tailWords={3} className="text-4xl sm:text-5xl md:text-6xl mb-8" />
-              <div className="space-y-5 text-white/70 leading-relaxed">
-                {c.spotlight.paragraphs.map((p, i) => (
-                  <p key={i}>
-                    <RichText text={p} dark />
-                  </p>
+      {/* ── SPOTLIGHT ────────────────────────────────── */}
+      <Section tone={tone()}>
+        <SectionHead label={c.spotlight.eyebrow} marker={num()} heading={c.spotlight.heading} accentWords={3} />
+        <div className="pp-split">
+          <div className="pp-main">
+            <Prose paragraphs={c.spotlight.paragraphs} />
+          </div>
+          <PointsPanel title="Key points" points={c.spotlight.points} />
+        </div>
+      </Section>
+
+      {/* ── DEEP DIVES (optional) ────────────────────── */}
+      {c.extras?.map((x) => (
+        <Section key={x.heading} tone={tone()}>
+          <SectionHead label={x.eyebrow} marker={num()} heading={x.heading} accentWords={x.accentWords ?? 2} />
+          <div className="pp-split">
+            <div className="pp-main">
+              <Prose paragraphs={x.paragraphs} />
+            </div>
+            <PointsPanel title="Key points" points={x.points} />
+          </div>
+        </Section>
+      ))}
+
+      {/* ── WHO IT'S FOR ─────────────────────────────── */}
+      <Section tone={tone()} id="who-its-for">
+        <SectionHead label={c.audience.eyebrow} marker={num()} heading={c.audience.heading} />
+        <CardGrid items={c.audience.items} numbered={false} />
+      </Section>
+
+      {/* ── INTEGRATIONS ─────────────────────────────── */}
+      <Section tone={tone()}>
+        <SectionHead label={c.integrations.eyebrow} marker={num()} heading={c.integrations.heading} />
+        <div className="mb-12">
+          <Prose paragraphs={c.integrations.paragraphs} />
+        </div>
+        <div className={gridCols(c.integrations.groups.length)}>
+          {c.integrations.groups.map((g, i) => (
+            <motion.div key={g.label} {...fadeUp(i)} className="pp-card">
+              <span className="pp-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+              <h3 className="pp-card-title">{g.label}</h3>
+              <ul className="mt-4 space-y-2">
+                {g.items.map((item) => (
+                  <li key={item} className="flex items-center gap-3 text-sm text-muted-foreground">
+                    <span className="size-1.5 shrink-0 rounded-full bg-brand" aria-hidden="true" />
+                    {item}
+                  </li>
                 ))}
-              </div>
-            </div>
-            <ul className="divide-y divide-white/10 border-t border-white/10 md:self-end">
-              {c.spotlight.points.map((pt, i) => (
-                <motion.li key={pt.title} {...fadeUp(i)} className="py-6 group">
-                  <h3 className="display text-2xl md:text-3xl group-hover:text-brand md:group-hover:translate-x-2 transition-all">
-                    {pt.title}
-                  </h3>
-                  <p className="text-white/50 text-sm leading-relaxed mt-1 max-w-xl">{pt.description}</p>
-                </motion.li>
-              ))}
-            </ul>
-          </div>
+              </ul>
+            </motion.div>
+          ))}
         </div>
-      </section>
+      </Section>
 
-      {/* ── EXTRA DEEP DIVES (optional, alternate light / dark) ── */}
-      {c.extras?.map((x, xi) => {
-        const dark = xi % 2 === 1;
-        return (
-          <section key={x.heading} className={`py-16 md:py-24 ${dark ? 'bg-ink text-white' : 'bg-paper'}`}>
-            <div className="mx-auto max-w-[84vw] px-6">
-              <SectionLabel label={x.eyebrow} dark={dark} />
-              <div className="grid md:grid-cols-2 gap-10 md:gap-16">
-                <div>
-                  <Heading text={x.heading} tailWords={x.accentWords ?? 2} className="text-4xl sm:text-5xl md:text-6xl mb-8" />
-                  <div className={`space-y-5 leading-relaxed ${dark ? 'text-white/70' : 'text-muted-foreground'}`}>
-                    {x.paragraphs.map((p, i) => (
-                      <p key={i}>
-                        <RichText text={p} dark={dark} />
-                      </p>
-                    ))}
-                  </div>
-                </div>
-                <ul className={`divide-y border-t md:self-end ${dark ? 'divide-white/10 border-white/10' : 'divide-border border-border'}`}>
-                  {x.points.map((pt, i) => (
-                    <motion.li key={pt.title} {...fadeUp(i)} className="py-6 group">
-                      <h3 className="display text-2xl md:text-3xl group-hover:text-brand md:group-hover:translate-x-2 transition-all">
-                        {pt.title}
-                      </h3>
-                      <p className={`text-sm leading-relaxed mt-1 max-w-xl ${dark ? 'text-white/50' : 'text-muted-foreground'}`}>
-                        {pt.description}
-                      </p>
-                    </motion.li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-          </section>
-        );
-      })}
+      {/* ── WHY CLICKMASTERS ─────────────────────────── */}
+      <Section tone={tone()}>
+        <SectionHead label={c.whyUs.eyebrow} marker={num()} heading={c.whyUs.heading} lead={c.whyUs.intro} />
+        <CardGrid items={c.whyUs.items} numbered={false} />
+      </Section>
 
-      {/* ── 07 WHO IT'S FOR (homepage WhyChooseUs grid) ─ */}
-      <WhyChooseUs
-        id="who-its-for"
-        marker="07"
-        data={{
-          label: c.audience.eyebrow,
-          heading: c.audience.heading,
-          items: c.audience.items,
-        }}
-      />
-
-      {/* ── 08 INTEGRATIONS ──────────────────────────── */}
-      <section className="bg-secondary py-16 md:py-24">
-        <div className="mx-auto max-w-[84vw] px-6">
-          <SectionLabel label={c.integrations.eyebrow} marker="08" />
-          <div className="flex flex-col md:grid md:grid-cols-2 gap-6 md:gap-8 mb-8 md:mb-12">
-            <Heading text={c.integrations.heading} className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl" />
-            <div className="space-y-4 text-sm md:text-base text-muted-foreground leading-relaxed md:self-end">
-              {c.integrations.paragraphs.map((p, i) => (
-                <p key={i}>
-                  <RichText text={p} />
-                </p>
-              ))}
-            </div>
+      {/* ── GETTING STARTED (dark) ───────────────────── */}
+      <Section tone="ink">
+        <SectionHead
+          label={c.gettingStarted.eyebrow}
+          marker={num()}
+          heading={c.gettingStarted.heading}
+          accentWords={3}
+          lead={c.gettingStarted.intro}
+          dark
+        />
+        <div className="pp-split">
+          <div className="pp-main">
+            <Steps steps={c.gettingStarted.steps} dark single />
           </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
-            {c.integrations.groups.map((g, i) => (
-              <motion.div
-                key={g.label}
-                {...fadeUp(i)}
-                className="bg-paper border border-border p-6 md:p-8 hover:border-brand transition-colors"
-              >
-                <div className="eyebrow text-brand tabular-nums mb-4" aria-hidden="true">
-                  {String(i + 1).padStart(2, '0')}
-                </div>
-                <h3 className="display text-xl md:text-2xl mb-4">{g.label}</h3>
-                <ul className="space-y-2">
-                  {g.items.map((item) => (
-                    <li key={item} className="flex items-center gap-3 text-sm text-muted-foreground">
-                      <span className="size-1.5 rounded-full bg-brand flex-shrink-0" aria-hidden="true" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </motion.div>
-            ))}
-          </div>
+          <aside className="pp-side pp-panel-dark">
+            <h3 className="pp-panel-title text-white/60">Before you start</h3>
+            <p className="border-l-2 border-brand pl-4 text-sm leading-relaxed text-white/80 md:text-base">
+              {c.gettingStarted.note}
+            </p>
+            <Link
+              href={AUDIT}
+              data-cta-position="getting-started"
+              className="mt-6 inline-flex items-center gap-2 bg-brand px-6 py-3.5 text-sm text-white transition-colors hover:bg-white hover:text-ink"
+            >
+              Book a Free Audit <span aria-hidden="true">›</span>
+            </Link>
+          </aside>
         </div>
-      </section>
+      </Section>
 
-      {/* ── 09 WHY CLICKMASTERS (homepage WhyChooseUs) ─ */}
-      <WhyChooseUs
-        marker="09"
-        data={{
-          label: c.whyUs.eyebrow,
-          heading: c.whyUs.heading,
-          subheading: c.whyUs.intro,
-          items: c.whyUs.items,
-        }}
-      />
-
-      {/* ── 10 GETTING STARTED ───────────────────────── */}
-      <section className="bg-ink text-white py-16 md:py-24">
-        <div className="mx-auto max-w-[84vw] px-6">
-          <SectionLabel label={c.gettingStarted.eyebrow} marker="10" dark />
-          <div className="flex flex-col md:grid md:grid-cols-[1fr_2fr] gap-8 md:gap-12">
-            <div>
-              <Heading text={c.gettingStarted.heading} tailWords={3} className="text-4xl sm:text-5xl md:text-6xl" />
-              <p className="text-white/60 text-sm sm:text-base mt-4 max-w-md leading-relaxed">
-                <RichText text={c.gettingStarted.intro} dark />
-              </p>
-              <p className="mt-8 border-l-2 border-brand pl-5 text-white/80 text-sm md:text-base leading-relaxed max-w-md">
-                {c.gettingStarted.note}
-              </p>
-            </div>
-
-            <ol className="divide-y divide-white/10 border-t border-white/10">
-              {c.gettingStarted.steps.map((s, i) => (
-                <motion.li
-                  key={s.title}
-                  initial={{ opacity: 0, x: 30 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: i * 0.08 }}
-                  className="py-6 md:py-8 group"
-                >
-                  <h3 className="display text-xl sm:text-2xl md:text-3xl group-hover:text-brand md:group-hover:translate-x-2 transition-all">
-                    {String(i + 1).padStart(2, '0')}. {s.title}
-                  </h3>
-                  <p className="text-white/50 text-xs md:text-sm leading-relaxed mt-1 max-w-xl">{s.description}</p>
-                </motion.li>
-              ))}
-            </ol>
-          </div>
-        </div>
-      </section>
-
-      {/* ── RELATED PRODUCTS (optional, topic-cluster links) ─ */}
+      {/* ── RELATED (optional, topic-cluster links) ──── */}
       {c.related && (
-        <RelatedCards
+        <Related
+          tone="paper"
           eyebrow={c.related.eyebrow}
           heading={c.related.heading}
           intro={c.related.intro}
@@ -560,31 +619,22 @@ export default function ProductPage({
         />
       )}
 
-      {/* ── FAQ (homepage FAQ: <details>, answers always in HTML) ─ */}
-      <FAQ
-        showMascot={false}
-        ctaPosition="faq"
-        data={{
-          heading: c.faqHeading,
-          items: c.faqs,
-          sideText: c.faqSideText,
-          sideLink: { text: 'Book a Free Audit', link: AUDIT },
-        }}
-      />
+      {/* ── FAQ (<details>, answers always in HTML) ──── */}
+      <Faq tone={faqTone} heading={c.faqHeading} items={c.faqs} sideText={c.faqSideText} auditHref={AUDIT} />
 
-      {/* ── SOURCES (primary sources behind the page's facts, content/products/sources.ts) ─ */}
+      {/* ── SOURCES (content/products/sources.ts), same background as the FAQ ─ */}
       {sources && sources.length > 0 && (
-        <section aria-labelledby="sources-heading" className="bg-paper pb-16 md:pb-24">
-          <div className="mx-auto max-w-[84vw] px-6">
-            <div className="border-t border-border pt-10 md:pt-12 max-w-4xl">
-              <div className="eyebrow text-brand mb-3">References</div>
-              <h2 id="sources-heading" className="display text-2xl md:text-3xl mb-3">Sources</h2>
-              <p className="text-sm text-muted-foreground mb-6">
-                The primary sources behind the facts on this page, last checked 9 December 2026.
+        <section aria-labelledby="sources-heading" className={`pb-20 md:pb-24 ${TONE[faqTone]}`}>
+          <div className="pp-wrap">
+            <div className="border-t border-border pt-10 md:pt-12">
+              <p className="eyebrow mb-3 text-xs text-brand">References</p>
+              <h2 id="sources-heading" className="display mb-3 text-2xl md:text-3xl">Sources</h2>
+              <p className="mb-8 max-w-2xl text-sm text-muted-foreground">
+                The primary sources behind the facts on this page.
               </p>
-              <ol className="space-y-3 list-decimal pl-5 text-sm text-muted-foreground">
+              <ol className="grid list-decimal gap-x-12 gap-y-3 pl-5 text-sm text-muted-foreground md:grid-cols-2">
                 {sources.map((s) => (
-                  <li key={s.href}>
+                  <li key={s.href} className="pl-1">
                     <a
                       href={s.href}
                       target="_blank"
@@ -602,17 +652,17 @@ export default function ProductPage({
         </section>
       )}
 
-      {/* ── RELATED PRODUCTS (3 cards, internal links, right before the final CTA) ─ */}
+      {/* ── RELATED PRODUCTS (3 cards, internal links) ─ */}
       {relatedProducts && relatedProducts.items.length > 0 && (
-        <RelatedCards
+        <Related
+          tone={relatedProductsTone}
           eyebrow={relatedProducts.eyebrow}
           heading={relatedProducts.heading}
           items={relatedProducts.items}
-          tone="secondary"
         />
       )}
 
-      {/* ── SERVICE BEHIND THE PRODUCT (links up the hierarchy to /services) ─ */}
+      {/* ── SERVICE BEHIND THE PRODUCT (links up to /services) ─ */}
       {relatedServices && relatedServices.length > 0 && (() => {
         // Cards are services (/services/*) and, when the product has one, its solution hub (/solutions/*).
         const hasService = relatedServices.some((r) => r.href.startsWith('/services/'));
@@ -622,7 +672,8 @@ export default function ProductPage({
           hasSolution && 'The solution page covers the wider workflow it belongs to.',
         ].filter(Boolean).join(' ');
         return (
-          <RelatedCards
+          <Related
+            tone={relatedServicesTone}
             eyebrow={hasService && hasSolution ? 'Service and solution' : hasSolution ? 'Solution' : 'Service'}
             heading={hasService && hasSolution ? 'The Service and Solution Behind It' : hasSolution ? 'The Solution Behind It' : 'The Service Behind It'}
             intro={intro}
@@ -631,7 +682,7 @@ export default function ProductPage({
         );
       })()}
 
-      {/* ── FINAL CTA (homepage CTA, without the mascots) ─ */}
+      {/* ── FINAL CTA ────────────────────────────────── */}
       <CTA
         showMascots={false}
         ctaPosition="footer"
