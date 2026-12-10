@@ -1,22 +1,29 @@
 // content/products/ai-hr-recruitment/ai-resume-screening-software.ts
 // Copy + SEO for /products/ai-hr-recruitment/ai-resume-screening-software.
+// Rewritten 10 December 2026. Package: seo-content/products-ai-resume-screening-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
-// - Focus is the screening step only: criteria the hiring team defines, resume summaries,
-//   criteria matching, suggested shortlists, fairness checks and human review.
-// - AI suggests and summarizes. People decide. Never claim the AI is unbiased, fair by default,
-//   or that it removes bias. Say plainly that it needs human review and periodic checks.
-// - Local employment and AI-in-hiring rules may apply: tell the client to confirm with their own
-//   advisers. No legal or compliance claims (no GDPR / EEOC / certification claims).
-// - No ATS names. No payroll, attendance, time-off or performance features.
-// - Document reading is described the way /solutions/document-automation describes extraction
-//   (fields pulled from PDFs and forms, uncertain items flagged for a person).
-// - Integrations beyond n8n, Make, Zapier, Airtable, Slack, Microsoft Teams and email are framed as
-//   scoped in the audit around the client’s existing tools.
-// - No statistics, prices, testimonials, guarantees, or ongoing-support promises.
-// - Clickmasters builds this inside the client’s existing tools — not a standalone SaaS app.
+// - People policy (same as the /products/ai-hr-recruitment parent and /industries/ai-automation-for-professional-
+//   services): AI never scores, ranks, shortlists or rejects candidates and never makes a decision about a person.
+//   This page is an honest BUYER'S GUIDE to AI resume screening software: what the tools actually do (parse, match,
+//   score, rank, knock out, auto-advance), the law on screening specifically, bias research, parsing failures,
+//   prompt injection in CVs, and what we build instead: criteria and knockout questions written by people, facts
+//   pulled into fields with no score or order, every application read by a person, optional anonymised review.
+// - The parent owns the broad legal overview; this page covers only what the rules say about screening. Illinois
+//   HB 3773 is NOT cited here (ilga.gov could not be reached on 10 Dec 2026). No EEOC claims.
+// - Vendor facts are dated and sourced; no vendor prices. No statistics, percentages, testimonials, client names,
+//   certifications, compliance claims or guarantees about Clickmasters. Not legal advice. The worked example is an
+//   illustration, not a client case.
+// - Third-party facts were opened on 10 December 2026 and are listed in the package's 06 file and in
+//   content/products/sources.ts: Greenhouse Talent Matching, AI/ML privacy and unsuccessful resume parse; Workable
+//   screening assistant and knock-out questions; LinkedIn Hiring Assistant transparency; Workday HiredScore
+//   Candidate Grading and Fast Lane; OWASP LLM01:2025; Bertrand & Mullainathan (AER 2004); Wilson & Caliskan
+//   (AIES 2024, arXiv 2407.20371); Sackett et al. 2022 (J Appl Psychol, via Europe PMC abstract); NYC DCWP AEDT
+//   page and FAQ; California Civil Rights Council ADS regulations; Colorado SB26-189; EU AI Act Annex III and
+//   Article 113 (as amended); DSIT Responsible AI in recruitment; Equality Act 2010 s.19; UK GDPR Art 22A.
 //
-// Inline links use [anchor text](/path). This page contains EXACTLY FIVE contextual internal links.
+// Inline links use [anchor text](/path) and only work in rich fields: paragraphs, features.intro and
+// gettingStarted.intro. Every link used is listed in `internalLinks`. No links to noindex /solutions/*/for-* pages.
 
 import type { HubSeo } from '@/lib/hub-seo';
 import type { ProductPageContent } from '@/content/products/types';
@@ -26,9 +33,9 @@ export const AI_RESUME_SCREENING_SOFTWARE_PATH = '/products/ai-hr-recruitment/ai
 export const aiResumeScreeningSoftwareSeo: HubSeo = {
   name: 'AI Resume Screening Software',
   path: AI_RESUME_SCREENING_SOFTWARE_PATH,
-  title: 'AI Resume Screening Software for Hiring Teams | Clickmasters',
+  title: 'AI Resume Screening Software: A Buyer’s Guide | Clickmasters',
   description:
-    'AI resume screening software built in your hiring tools: summaries against criteria you set, suggested shortlists and human review before any decision.',
+    'What AI resume screening software really does: scoring, ranking, knockouts and parsing, the law and bias research, and a screening workflow where people decide.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI HR & Recruitment', path: '/products/ai-hr-recruitment' },
@@ -39,304 +46,429 @@ export const aiResumeScreeningSoftwareSeo: HubSeo = {
 export const aiResumeScreeningSoftwareKeywords = [
   'AI resume screening software',
   'AI resume screening',
-  'automated resume screening',
-  'resume screening automation',
-  'AI candidate screening',
   'AI CV screening',
-  'resume summaries with AI',
-  'candidate shortlisting workflow',
+  'automated resume screening',
+  'AI candidate ranking',
+  'resume parsing',
+  'knockout questions',
   'screening criteria for hiring',
+  'AI resume screening bias',
+  'is AI resume screening legal',
+  'prompt injection in resumes',
+  'blind resume screening',
   'human review in AI hiring',
   'responsible AI in recruitment',
   'how to screen resumes faster',
 ];
 
-// The five contextual internal links used in the copy below.
+// Contextual internal links used in the copy below (all indexable; checked 10 Dec 2026).
 export const internalLinks = [
   { anchor: 'AI HR and recruitment automation', href: '/products/ai-hr-recruitment', section: 'What Is AI Resume Screening Software?' },
-  { anchor: 'document automation', href: '/solutions/document-automation', section: 'Reading a Resume the Way the Criteria Need It (explainer)' },
-  { anchor: 'AI recruitment software', href: '/products/ai-hr-recruitment/ai-recruitment-software', section: 'What AI Prepares and What Your Hiring Team Decides' },
-  { anchor: 'AI interview scheduling software', href: '/products/ai-hr-recruitment/ai-interview-scheduling-software', section: 'From Shortlist to Next Step (spotlight)' },
-  { anchor: 'automation built on Make', href: '/platforms/make-automation-services', section: 'Where the Screening Workflow Runs' },
+  { anchor: 'AI recruitment software', href: '/products/ai-hr-recruitment/ai-recruitment-software', section: 'What AI Resume Screening Software Actually Does' },
+  { anchor: 'AI strategy and advisory', href: '/services/ai-strategy-advisory', section: 'What AI Resume Screening Software Actually Does' },
+  { anchor: 'AI workflow automation', href: '/services/ai-workflow-automation', section: 'What We Build Instead' },
+  { anchor: 'AI data extraction software', href: '/products/ai-document-data-intelligence/ai-data-extraction-software', section: 'Resume Parsing: Where It Fails' },
+  { anchor: 'document automation', href: '/solutions/document-automation', section: 'Resume Parsing: Where It Fails' },
+  { anchor: 'intelligent business automation', href: '/products/general-ai-automation/intelligent-business-automation', section: 'Human Review in AI Hiring' },
+  { anchor: 'AI agent development', href: '/products/ai-agents-platforms/ai-agent-development', section: 'Prompt Injection in Resumes' },
+  { anchor: 'AI process optimization', href: '/products/general-ai-automation/ai-process-optimization', section: 'Knockout Questions' },
+  { anchor: 'recruitment agencies', href: '/industries/ai-automation-for-professional-services', section: 'Is AI Resume Screening Legal?' },
+  { anchor: 'AI interview scheduling software', href: '/products/ai-hr-recruitment/ai-interview-scheduling-software', section: 'How to Screen Resumes Faster Without Ranking Anyone' },
+  { anchor: 'AI HR automation', href: '/products/ai-hr-recruitment/ai-hr-automation', section: 'Example: A Care Provider Hiring Support Workers' },
+  { anchor: 'Make', href: '/platforms/make-automation-services', section: 'Where the Screening Workflow Runs' },
+  { anchor: 'Zapier', href: '/platforms/zapier-automation-services', section: 'Where the Screening Workflow Runs' },
+  { anchor: 'n8n', href: '/platforms/n8n-automation-services', section: 'Where the Screening Workflow Runs' },
+  { anchor: 'AI integration services', href: '/products/general-ai-automation/ai-integration-services', section: 'Where the Screening Workflow Runs' },
+  { anchor: 'free automation audit', href: '/free-automation-audit', section: 'How We Set Up the Screening Workflow' },
+  { anchor: 'AI process automation services', href: '/services/ai-automation', section: 'How We Set Up the Screening Workflow' },
 ] as const;
 
 export const aiResumeScreeningSoftware: ProductPageContent = {
-  layout: { introTone: 'secondary', featuresColumns: 3 },
+  layout: { introTone: 'secondary', featuresColumns: 4 },
 
   hero: {
     badge: 'AI Resume Screening',
-    heading: 'AI Resume Screening Software That Shortlists, While You Decide',
-    accentWords: 6,
+    heading: 'AI Resume Screening Software, Explained Honestly',
+    accentWords: 2,
     subheading:
-      'We build AI resume screening software inside the hiring tools you already use. Your team writes the criteria. AI reads each application against them, writes a short summary with the evidence it found and suggests a shortlist. A person reviews every recommendation before a candidate moves forward or is turned down.',
-    primaryCta: { text: 'Book a Free Resume Screening Audit', href: '/free-automation-audit' },
-    secondaryCta: { text: 'See How It Works', href: '#how-it-works' },
-    image: '/images/bussiness.png',
-    imageAlt: 'Hiring team reviewing AI-prepared resume summaries and a suggested candidate shortlist',
-    imageWidth: 667,
-    imageHeight: 374,
-    marquee: ['Criteria you define', 'Evidence-based summaries', 'Suggested shortlists', 'Human review on every decision', 'Periodic fairness checks'],
+      'Most AI resume screening software scores and ranks candidates, and some of it rejects or advances them automatically. This guide explains what the tools actually do, where parsing fails, what the research says about bias, what the law says about screening, and the workflow we build instead: your team writes the criteria and reads every application, and AI only prepares the facts.',
+    primaryCta: { text: 'Book a Free Automation Audit', href: '/free-automation-audit' },
+    secondaryCta: { text: 'See the Screening Workflow', href: '#how-it-works' },
+    image: '/images/products/ai-resume-screening-software/og.webp',
+    imageAlt:
+      'AI resume screening software explained by Clickmasters: scoring, ranking and knockout questions compared with a workflow where people set criteria and read every application',
+    imageWidth: 1200,
+    imageHeight: 630,
+    marquee: ['Criteria written by people', 'Every application read', 'No scores, no ranking', 'Knockouts reviewed', 'Parsing checked', 'Decisions recorded'],
   },
 
   intro: {
-    eyebrow: 'The Screening Step',
+    eyebrow: 'The Basics',
     heading: 'What Is AI Resume Screening Software?',
     paragraphs: [
-      'AI resume screening software reads incoming applications against a set of criteria and gives your hiring team a structured first pass. Instead of opening two hundred attachments, a recruiter sees a short summary for each candidate. It shows which requirements the resume appears to meet, which ones it does not mention and where the evidence sits in the document.',
-      'Screening is usually the slowest part of an early hiring process. A popular role can bring in far more applications than anyone has time to read properly. Good candidates wait for days. Tired reviewers start skimming, and two people on the same team end up judging applications in two different ways.',
-      'This page covers one step: screening. It sits inside our wider [AI HR and recruitment automation](/products/ai-hr-recruitment) work, and it can run on its own or as part of a full hiring workflow. Clickmasters is an automation agency, so we build the screening workflow in your existing tools rather than selling you a new platform.',
+      'AI resume screening software reads job applications and helps decide who moves forward. Almost every product does three things: it parses each CV into fields such as job titles, dates and skills; it compares those fields with the job’s requirements; and it presents the result as a score, a grade or an ordered list. Some products go further and reject or advance candidates on their own.',
+      'That comparison step is where the risk sits. A score is a judgment about a person, made by software whose reasoning is hard to inspect, and the newest hiring rules are aimed squarely at it. So this page does two things. It explains what AI resume screening and AI CV screening tools really do, using their own documentation. And it sets out what we build instead, inside our wider [AI HR and recruitment automation](/products/ai-hr-recruitment) work: a screening workflow where AI never scores, ranks, shortlists or rejects anyone.',
+      'If you are here because you are a candidate wondering how to get past the software, the honest answer from the documentation below is: use a simple, single-column document, avoid putting key details in headers, tables or images, and answer knockout questions carefully.',
     ],
     problems: [
-      'Applications pile up in an inbox or folder faster than the team can read them.',
-      'Each reviewer applies slightly different standards to the same role.',
-      'Strong candidates wait so long for a reply that they accept other offers.',
-      'Nobody can explain afterwards why one applicant was shortlisted and another was not.',
+      'A popular role brings more applications than anyone can read properly.',
+      'Each reviewer applies slightly different standards.',
+      'The tool already in your hiring system offers a match score, and nobody knows how it works.',
+      'Knockout questions reject people nobody ever sees.',
+      'Designed CVs come out of the parser with empty fields.',
+      'Nobody can explain afterwards why one person was turned down.',
     ],
   },
 
   explainer: {
-    eyebrow: 'Criteria First',
-    heading: 'Reading a Resume the Way the Criteria Need It',
+    eyebrow: 'What the Tools Do',
+    heading: 'What AI Resume Screening Software Actually Does',
     paragraphs: [
-      'Resumes arrive as PDFs, documents and form entries, each laid out differently. The workflow first turns them into consistent fields: work history, skills, qualifications and anything else your criteria ask about. It uses the same approach to reading documents that we apply in [document automation](/solutions/document-automation), where fields are pulled from varied layouts and anything the system is unsure about is flagged for a person.',
-      'Only then does AI compare the application with your criteria. The criteria come from the hiring manager, not from the software. A typical set separates must-have requirements, such as a licence a role legally needs, from nice-to-have signals, such as experience with a particular type of project. AI reports what it found against each one. It does not invent a single score that hides its reasoning.',
+      'Vendors describe their tools carefully, and the documentation is worth reading in full. Greenhouse calls its Talent Matching assistive AI, not automated decision-making, says recruiters and hiring managers remain responsible for all hiring decisions and that it does not automatically advance or reject candidates. It also scores candidates against a calibration, a set of criteria the customer defines and weights, and it can be switched off per job, office or department. LinkedIn says its Hiring Assistant turns a recruiter’s qualifications into search queries, retrieves and ranks candidates using LinkedIn Recruiter’s standard ranking, and does not make autonomous decisions.',
+      'Other features do act on their own. Workday’s documentation for HiredScore describes Candidate Grading, which prioritises candidates by comparing job requirements with their resumes, and Candidate Fast Lane, which can automatically advance top-rated applicants through the hiring process. Workable describes its screening assistant as a first pass to help filter out candidates without the basic required skill set.',
+      'So AI candidate ranking is the norm, even where the final decision is formally a person’s. That matters because people tend to follow a ranked list. If you already have one of these tools, switching the matching on or off is your decision, ideally made with an AI use policy written first, which our [AI strategy and advisory](/services/ai-strategy-advisory) work can help with. The wider hiring pipeline, from posting to offer, is covered on our [AI recruitment software](/products/ai-hr-recruitment/ai-recruitment-software) page.',
     ],
     points: [
-      { title: 'Must-Have Criteria', description: 'Requirements the role genuinely depends on, written and agreed by the hiring team before screening starts.' },
-      { title: 'Nice-to-Have Signals', description: 'Helpful experience that adds context to a summary but never rules a candidate out by itself.' },
-      { title: 'Evidence Notes', description: 'Each match points back to the part of the resume it came from, so a reviewer can check it in seconds.' },
-      { title: 'Not Found, Not Failed', description: 'Missing information is marked as not mentioned, which is different from a candidate not having the skill.' },
+      { title: 'Parse', description: 'The CV is read into fields: titles, dates, employers, skills, education.' },
+      { title: 'Match', description: 'Fields compared with the job’s requirements or a weighted calibration.' },
+      { title: 'Score or Grade', description: 'Each candidate gets a number, grade or label.' },
+      { title: 'Rank', description: 'Candidates are presented in order, best match first.' },
+      { title: 'Act', description: 'Some features reject or advance candidates without a person.' },
     ],
   },
 
   features: {
-    eyebrow: 'Capabilities',
-    heading: 'What We Build Into an AI Resume Screening Workflow',
+    eyebrow: 'What We Build',
+    heading: 'What We Build Instead',
     intro:
-      'Every capability is scoped around your roles, your application channels and the way your team already reviews candidates. Nothing below makes a hiring decision on its own.',
+      'Our screening workflows are [AI workflow automation](/services/ai-workflow-automation) built around your hiring system. AI prepares facts; people read and decide. These eight parts are included in every build.',
     items: [
-      { title: 'Application Intake', description: 'New applications from your careers form, shared inbox or existing hiring tool are collected into one place.' },
-      { title: 'Resume Field Extraction', description: 'Work history, skills and qualifications are pulled into structured fields, with unclear items flagged for review.' },
-      { title: 'Criteria Templates', description: 'Each role gets a written set of must-have and nice-to-have criteria that the hiring manager approves.' },
-      { title: 'Candidate Summaries', description: 'AI writes a short, plain-language summary of each application against the criteria, with evidence notes.' },
-      { title: 'Suggested Shortlists', description: 'Applications are grouped into suggested tiers for a recruiter to confirm, change or override.' },
-      { title: 'Review Queues', description: 'Every suggestion lands in a queue for a named reviewer, rather than triggering an automatic outcome.' },
-      { title: 'Duplicate Detection', description: 'Repeat applications from the same person are linked, so they are reviewed once and consistently.' },
-      { title: 'Decision Log', description: 'The criteria version, AI summary and the reviewer’s final decision are recorded together for each candidate.' },
-      { title: 'Team Notifications', description: 'Hiring managers are told in Slack, Microsoft Teams or email when a shortlist is ready for them.' },
+      { title: 'Criteria Written by People', description: 'The hiring manager writes the requirements in plain language, and HR checks them for anything that could exclude people unfairly.' },
+      { title: 'Knockout Questions Reviewed', description: 'Each yes/no question is checked before use; a “no” sends the application to a person, not to a rejected pile.' },
+      { title: 'Facts Into Fields, No Score', description: 'AI notes where in the CV each stated fact appears, with the quote. No score, grade or order.' },
+      { title: 'Every Application Read', description: 'A person reads each application next to the original document before any decision.' },
+      { title: 'Parsing Checked', description: 'Empty or odd fields are flagged, and the original CV is always one click away.' },
+      { title: 'Optional Anonymised Review', description: 'Names, photos and contact details hidden at first read, if you choose.' },
+      { title: 'Decisions Recorded', description: 'Who decided, when, and the criterion behind it, kept for as long as your rules require.' },
+      { title: 'Prompt Injection Guarded', description: 'CV text treated as data, never as instructions, and checked against the original by a person.' },
     ],
   },
 
   howItWorks: {
     eyebrow: 'How It Works',
-    heading: 'How One Application Moves Through Screening',
-    intro:
-      'Here is the path a single application takes, from the moment it arrives to the moment a person decides what happens next.',
+    heading: 'How the Screening Workflow Runs',
+    intro: 'Eight steps from a new application to a recorded decision. A person decides at every step that affects a candidate.',
     steps: [
-      { title: 'Application Arrives', description: 'A candidate applies through your careers page, an inbox or your current hiring tool, and a candidate record is created.' },
-      { title: 'Resume Is Read', description: 'The resume is converted into structured fields. Anything the workflow cannot read confidently is flagged.' },
-      { title: 'Criteria Are Applied', description: 'AI compares the fields with the approved criteria for that role and notes the evidence for each match.' },
-      { title: 'Summary Is Written', description: 'A short summary and a suggested tier are attached to the candidate record.' },
-      { title: 'Person Reviews', description: 'A recruiter or hiring manager reads the summary, opens the resume where needed and makes the call.' },
-      { title: 'Decision Is Recorded', description: 'The outcome, the reviewer and the criteria version are logged, and the next workflow step starts.' },
+      { title: 'Criteria Agreed', description: 'Requirements written by the hiring manager and checked by HR before the job opens.' },
+      { title: 'Application Arrives', description: 'Logged in your hiring system with an acknowledgement sent to the candidate.' },
+      { title: 'Document Read', description: 'The CV is read into fields; unreadable layouts are flagged.' },
+      { title: 'Facts Noted', description: 'AI notes where each stated fact appears, with a quote. No score, no order.' },
+      { title: 'Knockout Answers Shown', description: 'Any “no” answers are shown to the reviewer, never acted on automatically.' },
+      { title: 'A Person Reads', description: 'The reviewer reads the application against the criteria, original document alongside.' },
+      { title: 'A Person Decides', description: 'Move forward, hold or decline, recorded with the reason and the reviewer’s name.' },
+      { title: 'Candidate Told', description: 'A message drafted by AI and approved by a person, sent promptly.' },
     ],
   },
 
   benefits: {
-    eyebrow: 'Benefits',
-    heading: 'What Changes When Screening Is Structured',
+    eyebrow: 'What You Gain',
+    heading: 'What This Approach Gives Your Hiring Team',
     intro:
-      'The aim is not to remove people from hiring. It is to give them a consistent starting point and more time for the applications that deserve a careful read.',
+      'The time saved comes from admin and preparation, not from handing judgment to software. That keeps the speed and removes most of the risk.',
     items: [
-      { title: 'Faster First Response', description: 'Candidates hear back sooner because the first pass no longer waits for a free afternoon.' },
-      { title: 'One Standard per Role', description: 'Every application for a role is read against the same written criteria.' },
-      { title: 'Reasons You Can Explain', description: 'Each shortlist decision has a summary and a reviewer attached, so it can be explained later.' },
-      { title: 'Less Copying and Pasting', description: 'Candidate details move into your records without anyone retyping them.' },
-      { title: 'Better Use of Manager Time', description: 'Hiring managers review a prepared shortlist instead of an unsorted folder.' },
-      { title: 'Visible Pipeline', description: 'The team can see how many applications are waiting, reviewed or moved on for each role.' },
+      { title: 'Consistent Criteria', description: 'Every reviewer reads against the same written requirements.' },
+      { title: 'Faster Reading', description: 'Facts are laid out next to each criterion, so the reviewer checks rather than hunts.' },
+      { title: 'No Hidden Rejections', description: 'Nobody is turned down by a rule or a score that no person saw.' },
+      { title: 'Explainable Decisions', description: 'Each decision has a named person and a written criterion behind it.' },
+      { title: 'Fewer Lost Candidates', description: 'Acknowledgements and replies go out promptly, so good people do not drift away.' },
+      { title: 'Lower Exposure', description: 'No automated sorting of people means fewer of the tools the newest rules target.' },
     ],
   },
 
   aiAutomation: {
-    eyebrow: 'Preparation, Not Judgment',
-    heading: 'What AI Prepares and What Your Hiring Team Decides',
+    eyebrow: 'AI and People',
+    heading: 'Human Review in AI Hiring That Is Real',
     paragraphs: [
-      'AI is useful in screening because it reads quickly and applies the same checklist every time. It is not useful for deciding who deserves a job. That judgment depends on context the software does not have, so the workflow keeps it with your people.',
-      'Screening is one stage of a longer process. If you also want intake, stage tracking and candidate messages handled end to end, that is the job of [AI recruitment software](/products/ai-hr-recruitment/ai-recruitment-software). Screening plugs into it as one step.',
+      'Human review in AI hiring only works if the person is actually judging, not confirming. Research on automation bias, covered on our [intelligent business automation](/products/general-ai-automation/intelligent-business-automation) page, shows that people tend to go along with an automated suggestion, and a ranked list is a strong suggestion. That is the main reason we leave scores and order out altogether: a reviewer with no ranking to follow has to read.',
+      'There is also a better use for the time saved. A 2022 review of selection research by Sackett, Zhang, Berry and Lievens, published in the Journal of Applied Psychology, found that structured interviews emerged as the top-ranked selection procedure. Screening only decides who gets to that stage. Making it fair and consistent, and spending the saved hours on well-run interviews, is the stronger approach.',
     ],
     aiDoes: [
-      'Reads resumes and pulls out structured fields',
-      'Compares applications with your written criteria',
-      'Writes short summaries with evidence notes',
-      'Suggests a shortlist tier for each candidate',
-      'Flags unclear, incomplete or duplicate applications',
-      'Logs what it suggested for later review',
+      'Reads CVs and cover letters into fields',
+      'Notes where each stated fact appears, with a quote',
+      'Flags documents it could not read properly',
+      'Hides names and photos for anonymised review',
+      'Drafts acknowledgements and replies',
+      'Logs every step in your hiring system',
     ],
     peopleDo: [
-      'Write and approve the screening criteria for each role',
-      'Review every suggestion before a candidate moves on or is declined',
-      'Override the AI whenever their judgment differs',
-      'Run periodic checks on screening outcomes',
-      'Make every hiring decision',
+      'Write and check the criteria',
+      'Approve every knockout question',
+      'Read every application',
+      'Decide who moves forward, waits or is declined',
+      'Approve every message to a candidate',
+      'Review outcomes for unfair patterns',
     ],
   },
 
   spotlight: {
-    eyebrow: 'Shortlist Review',
-    heading: 'From Shortlist to Next Step',
+    eyebrow: 'Bias',
+    heading: 'AI Resume Screening Bias: What the Research Shows',
     paragraphs: [
-      'A shortlist is only useful if someone acts on it quickly. When a reviewer confirms a candidate, the workflow updates the record, tells the hiring manager and prepares the next step. When a reviewer declines a candidate, the outcome is logged and any message to the candidate follows the wording and timing your team has approved.',
-      'For most teams the next step is an interview. Confirmed candidates can pass straight into [AI interview scheduling software](/products/ai-hr-recruitment/ai-interview-scheduling-software), so the time saved in screening is not lost in a week of emails about availability.',
+      'Bias in screening did not start with AI. In a well-known field experiment published in the American Economic Review in 2004, Marianne Bertrand and Sendhil Mullainathan sent fictitious resumes to job adverts in Boston and Chicago, and resumes with White-sounding names received substantially more callbacks than identical ones with Black-sounding names. People screening CVs carry bias, and any system trained on their past decisions can learn it.',
+      'Language models are not neutral either. Kyra Wilson and Aylin Caliskan, in a study presented at the AAAI/ACM Conference on AI, Ethics, and Society in 2024, tested how retrieval models ranked the same resumes with different names against real job descriptions. They found the models significantly favoured White-associated names, and that Black men were the most disadvantaged group. The study tested a particular kind of model, so the results do not transfer automatically to every product, but they show why AI resume screening bias has to be tested, not assumed away.',
+      'This is why we do not build tools that compare candidates. Where AI only notes where a stated fact appears in a document, there is far less room for a name or a postcode to shift the result, and a person still reads the whole application. Outcomes are reviewed for unfair patterns all the same, because criteria and reviewers can carry bias too.',
     ],
     points: [
-      { title: 'Confirm or Change', description: 'Reviewers accept a suggested tier, move a candidate up or down, or ask for a second opinion.' },
-      { title: 'Manager Hand-Off', description: 'The hiring manager receives the confirmed shortlist with each summary attached.' },
-      { title: 'Approved Candidate Messages', description: 'Replies to candidates use templates your team signed off, sent only after a person has decided.' },
-      { title: 'Borderline Cases', description: 'Applications that sit between tiers are routed to a second reviewer rather than decided by default.' },
+      { title: 'People Carry Bias', description: 'Identical CVs drew different responses depending on the name.' },
+      { title: 'Models Can Learn It', description: 'Retrieval models favoured some names over others in published tests.' },
+      { title: 'Comparison Is the Risk', description: 'Scoring and ranking people is where bias does the most harm.' },
+      { title: 'Facts, Not Judgments', description: 'AI notes where facts appear; a person judges.' },
+      { title: 'Outcomes Reviewed', description: 'Patterns in decisions checked, whoever made them.' },
     ],
   },
 
   extras: [
     {
-      eyebrow: 'Responsible AI',
-      heading: 'Fairness, Bias and Human Review in AI Resume Screening',
-      accentWords: 3,
+      eyebrow: 'The Law',
+      heading: 'Is AI Resume Screening Legal?',
+      accentWords: 4,
       paragraphs: [
-        'We will be direct about this. AI is not free of bias, and no screening tool can promise fair or neutral decisions. Language models learn from human writing, and human writing carries human assumptions. Criteria can also introduce bias by themselves. A requirement for an unbroken career history, for example, can disadvantage carers or people who have been unwell, even if nobody meant it to.',
-        'That is why the workflows we build treat AI as an assistant to reviewers, never as the decision-maker. The safeguards below are designed in from the first workshop, not added at the end. They reduce risk. They do not remove it, and they only work if your team keeps using them after launch.',
-        'Rules on using AI and automated tools in hiring differ by country, state and sector, and some places expect notices to candidates, assessments or audits. We do not give legal advice. Please confirm what applies to you with your own employment and legal advisers before screening goes live, and we will design the workflow around what they tell you.',
+        'Usually, yes, but screening is exactly what the newer rules describe. New York City’s Department of Consumer and Worker Protection defines an automated employment decision tool as one that uses machine learning, statistical modelling, data analytics or AI, helps employers make employment decisions, and substantially assists or replaces discretionary decision-making. Employers using one must have had a bias audit within the past year, publish a summary of the results and give notice 10 business days before use. California’s Civil Rights Council regulations, in effect since 1 October 2025, list screening resumes for particular terms or patterns as an example of what an automated-decision system can do, and require the related records, including automated-decision system data, to be kept for four years.',
+        'Colorado repealed and re-enacted its AI law in 2026; the new act on automated decision-making technology, signed on 14 May 2026, covers consequential decisions including employment and sets most duties from 2027. In the EU, the AI Act lists AI systems intended to analyse and filter job applications and to evaluate candidates as high-risk in Annex III, and as amended in 2026 those rules apply from 2 December 2027. In the UK, the government’s Responsible AI in recruitment guide says bias audits should be repeated at regular intervals once a system is in use, and that reasonable adjustments should be planned before the technology is deployed. The same rules matter to [recruitment agencies](/industries/ai-automation-for-professional-services) screening for clients.',
+        'Two further UK rules apply to every screening process, automated or not. Under section 19 of the Equality Act 2010, a provision, criterion or practice that puts people sharing a protected characteristic at a particular disadvantage is indirect discrimination unless it is a proportionate means of achieving a legitimate aim; a knockout question is such a criterion. And Article 22A of the UK GDPR sets safeguards for significant decisions taken without meaningful human involvement. Our parent page covers the wider rules. None of this is legal advice: confirm your obligations with your own advisers.',
       ],
       points: [
-        { title: 'Job-Related Criteria Only', description: 'Each criterion is reviewed with the hiring manager to check that it relates to the work, and vague or proxy requirements are challenged.' },
-        { title: 'Personal Details Kept Out', description: 'Where your process allows it, names, photos, ages and similar details can be held back from the AI summary step.' },
-        { title: 'A Person Decides Every Outcome', description: 'No candidate is rejected or advanced by the AI alone. A named reviewer confirms each outcome.' },
-        { title: 'Easy Overrides', description: 'Reviewers can disagree with a suggestion in one step, and overrides are logged so patterns become visible.' },
-        { title: 'Periodic Outcome Checks', description: 'Your team reviews screening results at regular intervals to look for groups that are being filtered out unexpectedly.' },
-        { title: 'Explainable Records', description: 'Summaries, criteria versions and decisions are kept together, so you can explain how any shortlist was formed.' },
+        { title: 'New York City', description: 'Automated tools that substantially assist decisions: yearly bias audit, published summary, 10 business days’ notice.' },
+        { title: 'California', description: 'Resume screening named as an ADS example; records kept four years; from 1 October 2025.' },
+        { title: 'Colorado', description: 'New automated decision-making law signed 14 May 2026; most duties from 2027.' },
+        { title: 'EU AI Act', description: 'Filtering applications and evaluating candidates is high-risk; from 2 December 2027.' },
+        { title: 'UK', description: 'Equality Act s.19 on criteria; UK GDPR Art 22A; DSIT guide on audits and adjustments.' },
+      ],
+    },
+    {
+      eyebrow: 'Knockouts',
+      heading: 'Knockout Questions: The Rejections Nobody Sees',
+      accentWords: 3,
+      paragraphs: [
+        'Knockout questions are the oldest form of automated resume screening, and they need no AI at all. A yes/no question on the application form, such as “Do you hold a full driving licence?”, rejects anyone who answers no. Workable’s help centre explains the mechanics plainly: knockout questions work only with yes/no questions, a candidate is disqualified if they answer no to at least one of them, and the candidate does not know they have been disqualified.',
+        'That silence is the problem. A badly worded question can turn away people who would have qualified: someone whose licence is being renewed, someone with an equivalent qualification from another country, someone who needs a reasonable adjustment. Under UK equality law, a question like this is a criterion that must be justified if it disadvantages a protected group. Good screening criteria for hiring are short, essential and written before the job opens. So in our workflows, knockout questions are written and approved by people, kept to requirements that are genuinely essential, and a “no” sends the application to a reviewer with the answer highlighted, never to an automatic rejection. Untangling which requirements are truly essential is often part of [AI process optimization](/products/general-ai-automation/ai-process-optimization) of the hiring process itself.',
+      ],
+      points: [
+        { title: 'Yes/No Only', description: 'Knockouts are simple rules, applied without judgment.' },
+        { title: 'Silent by Default', description: 'Some systems do not tell candidates they were disqualified.' },
+        { title: 'Essential Requirements Only', description: 'Each question justified before it is used.' },
+        { title: 'Reviewed, Not Rejected', description: 'A “no” goes to a person with the answer highlighted.' },
+      ],
+    },
+    {
+      eyebrow: 'Parsing',
+      heading: 'Resume Parsing: Where It Fails',
+      accentWords: 3,
+      paragraphs: [
+        'Resume parsing is the step that turns a document into fields, and it fails more often than vendors suggest. Greenhouse’s own help page on unsuccessful parses lists the usual causes: files above 2.5MB, resumes uploaded as images rather than documents, complex layouts with tables, headers and footers, and columned layouts. When that happens, it says, someone has to type the candidate’s details in by hand.',
+        'The risk is not just extra work. A candidate with a well-designed two-column CV can end up with empty fields, and if a matching tool scores those fields, they score badly for reasons that have nothing to do with them. Our workflows flag empty or odd fields, never treat a missing field as a missing qualification, and always show the reviewer the original document. The extraction itself uses the same methods as our [AI data extraction software](/products/ai-document-data-intelligence/ai-data-extraction-software), and the same principle as [document automation](/solutions/document-automation) generally: uncertain items go to a person.',
+      ],
+      points: [
+        { title: 'Large Files', description: 'Some systems will not parse files above a size limit.' },
+        { title: 'Images', description: 'A photographed or scanned CV may not parse at all.' },
+        { title: 'Tables, Headers, Columns', description: 'Designed layouts often lose information.' },
+        { title: 'Empty Is Not Absent', description: 'A missing field never counts against a candidate.' },
+        { title: 'Original Always Shown', description: 'The reviewer reads the real document.' },
+      ],
+    },
+    {
+      eyebrow: 'Security',
+      heading: 'Prompt Injection in Resumes',
+      accentWords: 3,
+      paragraphs: [
+        'Any tool that asks a language model to evaluate a CV can be manipulated by the CV. The OWASP Top 10 for LLM applications lists prompt injection as its first risk, and one of its example scenarios is exactly this: an attacker uploads a resume with split malicious prompts, and when an LLM is used to evaluate the candidate, the combined prompts manipulate the model’s response. OWASP gives a second, quieter example: a job description containing an instruction meant to detect AI-generated applications can itself change how a model behaves.',
+        'Prompt injection in resumes is another reason not to let a model judge candidates. In our workflows the model is only asked to note where stated facts appear, CV text is passed as data rather than as part of the instruction, outputs are limited to a fixed set of fields, and a person checks every noted fact against the original. The same defences apply to any AI that reads untrusted text, which we cover under [AI agent development](/products/ai-agents-platforms/ai-agent-development).',
+      ],
+      points: [
+        { title: 'OWASP LLM01', description: 'Prompt injection is the top-listed risk for LLM applications.' },
+        { title: 'Resume Scenario', description: 'Split prompts in a CV can manipulate an evaluating model.' },
+        { title: 'Text as Data', description: 'CV content never becomes part of the instruction.' },
+        { title: 'Fixed Outputs', description: 'Only set fields come back, not free judgments.' },
+        { title: 'Checked by a Person', description: 'Every noted fact compared with the original.' },
+      ],
+    },
+    {
+      eyebrow: 'Anonymised Review',
+      heading: 'Blind Resume Screening, If You Want It',
+      accentWords: 3,
+      paragraphs: [
+        'Blind resume screening means the first reader does not see the details most likely to trigger bias: name, photo, address, date of birth and sometimes the names of schools. AI is good at the mechanical part, hiding those details from the reviewer’s view while keeping the original document intact for later stages.',
+        'It is an option, not a default, because it has limits. Redaction can miss details, so the first few batches are checked by a person. Some roles need information that redaction would hide, such as a professional registration number. And it only helps if the criteria themselves are fair. We set it up where your team wants it, and the reviewer sees the full application once the first read is done.',
+      ],
+      points: [
+        { title: 'Hidden at First Read', description: 'Name, photo, contact details and date of birth.' },
+        { title: 'Original Kept', description: 'The full document remains available for later stages.' },
+        { title: 'Redaction Checked', description: 'Early batches reviewed to catch missed details.' },
+        { title: 'Your Choice', description: 'Used where it helps, not imposed on every role.' },
+      ],
+    },
+    {
+      eyebrow: 'Speed',
+      heading: 'How to Screen Resumes Faster Without Ranking Anyone',
+      accentWords: 4,
+      paragraphs: [
+        'Most of the time in screening is not spent judging. It is spent opening attachments, finding the same facts in different layouts, copying details into the hiring system, chasing missing documents and writing replies. That is the part we automate. A reviewer who opens an application and sees each criterion with the matching quote from the CV beside it reads far faster than one starting from a blank PDF, and still reads every application.',
+        'The other time sink is what happens after screening: arranging interviews and keeping candidates informed. Replies drafted by AI and approved by a person go out the same day, and interview booking is handled by [AI interview scheduling software](/products/ai-hr-recruitment/ai-interview-scheduling-software) so the people moving forward are not left waiting.',
+      ],
+      points: [
+        { title: 'No Attachments to Open', description: 'The application, fields and quotes in one view.' },
+        { title: 'Facts Beside Criteria', description: 'The reviewer checks rather than searches.' },
+        { title: 'No Re-Keying', description: 'Details flow into the hiring system automatically.' },
+        { title: 'Prompt Replies', description: 'Drafted by AI, approved by a person, sent the same day.' },
+      ],
+    },
+    {
+      eyebrow: 'Worked Example',
+      heading: 'Example: A Care Provider Hiring Support Workers',
+      accentWords: 3,
+      paragraphs: [
+        'This is an illustration of the workflow, not a client case. A home care provider recruits support workers all year, with many applications per advert, most sent from phones as photos or short documents. Two coordinators screen them between other duties, and good applicants often take other jobs before they hear back.',
+        'The hiring manager writes the criteria: right to work, willingness to work weekends, a driving licence for rural routes, and care experience as desirable but not required. HR changes the driving question, since some routes are walkable, so a “no” is shown to the coordinator rather than rejecting anyone. Each application is logged, acknowledged at once and read into fields; photographed CVs that cannot be read are flagged. The coordinator sees each criterion with the matching quote, reads the application and decides, and the decision and reason are recorded. Successful applicants are invited to book an interview the same day.',
+        'Pre-employment checks and onboarding after an offer are handled by the separate workflows described under [AI HR automation](/products/ai-hr-recruitment/ai-hr-automation).',
+      ],
+      points: [
+        { title: 'Criteria', description: 'Written by the hiring manager; one knockout softened by HR.' },
+        { title: 'Phones and Photos', description: 'Unreadable CVs flagged, never scored down.' },
+        { title: 'Coordinator Decides', description: 'Every application read, every decision recorded.' },
+        { title: 'Same-Day Replies', description: 'Acknowledgements and interview invitations go out promptly.' },
       ],
     },
   ],
 
   audience: {
-    eyebrow: 'Use Cases',
-    heading: 'Who Uses AI Resume Screening',
+    eyebrow: 'Who It Is For',
+    heading: 'Who This Screening Workflow Suits',
     items: [
-      { title: 'High-Volume Roles', description: 'Customer service, retail and operations roles where a single advert can bring in a large stack of applications.' },
-      { title: 'Small HR Teams', description: 'One or two people handling hiring alongside everything else, who need a reliable first pass.' },
-      { title: 'Recruitment Agencies', description: 'Consultants reading applications for several clients, each with its own requirements.' },
-      { title: 'Specialist Hiring', description: 'Roles with clear must-have qualifications or licences, where checking them by hand is slow and repetitive.' },
-      { title: 'Growing Companies', description: 'Teams opening many roles at once who want every hiring manager working to the same standard.' },
-      { title: 'Graduate and Intern Programs', description: 'Seasonal intakes where applications arrive in a short window and need consistent review.' },
+      { title: 'High-Volume Hiring Teams', description: 'Roles with many applications and a small team to read them.' },
+      { title: 'Employers Hiring in Regulated Places', description: 'Teams hiring in New York City, California, Colorado, the EU or the UK.' },
+      { title: 'Recruitment Agencies', description: 'Agencies screening for clients who want decisions they can explain.' },
+      { title: 'Teams Wary of Vendor Matching', description: 'HR leads unsure about switching on scoring in their hiring system.' },
+      { title: 'Small HR Teams', description: 'One or two people screening alongside everything else.' },
+      { title: 'Employers Focused on Fair Hiring', description: 'Organisations that want consistent criteria and records.' },
     ],
   },
 
   integrations: {
-    eyebrow: 'Platforms',
+    eyebrow: 'Tools',
     heading: 'Where the Screening Workflow Runs',
     paragraphs: [
-      'We build the workflow around the places your applications already arrive and the tools your team already reads. The automation layer usually runs on n8n, Make or Zapier. For teams whose hiring admin already runs there, see how we approach [automation built on Make](/platforms/make-automation-services).',
-      'If you use a dedicated hiring or applicant tracking tool, we check during the audit what it allows us to connect to and how. We confirm integrations in writing in your quote rather than promising them in advance.',
+      'We build the workflow around the hiring system you already use, with [Make](/platforms/make-automation-services), [Zapier](/platforms/zapier-automation-services) or [n8n](/platforms/n8n-automation-services) carrying the steps, and an AI model from OpenAI, Anthropic or Google reading the documents. Each connection depends on your hiring system offering an API or integration, which is confirmed during discovery. Where the connection is complex, it is covered by our [AI integration services](/products/general-ai-automation/ai-integration-services).',
+      'If your hiring system already includes AI matching, we can build around it with matching switched off, or leave that choice to you and your advisers. We do not switch on scoring on your behalf.',
     ],
     groups: [
-      { label: 'Application Sources', items: ['Careers page forms', 'Shared hiring inboxes', 'Your current hiring tool'] },
-      { label: 'Candidate Records', items: ['Airtable', 'Spreadsheets', 'Databases'] },
-      { label: 'Team Updates', items: ['Slack', 'Microsoft Teams', 'Email'] },
-      { label: 'Automation Layer', items: ['n8n', 'Make', 'Zapier', 'APIs'] },
+      { label: 'Workflow Platforms', items: ['Make', 'Zapier', 'n8n', 'Power Automate'] },
+      { label: 'AI Models', items: ['OpenAI GPT', 'Anthropic Claude', 'Google Gemini'] },
+      { label: 'Hiring Systems', items: ['Applicant tracking systems with an API', 'Job board inboxes', 'Careers page forms'] },
+      { label: 'Documents', items: ['PDF', 'Word', 'Photos and scans'] },
+      { label: 'Messages', items: ['Outlook', 'Gmail', 'SMS where supported'] },
+      { label: 'Team Tools', items: ['Microsoft Teams', 'Slack', 'Airtable'] },
     ],
   },
 
   whyUs: {
     eyebrow: 'Why Clickmasters',
-    heading: 'Why Build Resume Screening With Clickmasters',
-    intro:
-      'Clickmasters is an AI automation agency. We design screening around your roles and your reviewers, and we are cautious about where AI belongs in hiring.',
+    heading: 'Why Clickmasters for Resume Screening',
+    intro: 'We automate the work around screening and leave every judgment about a person to a person.',
     items: [
-      { title: 'Criteria Built With You', description: 'We work through each role’s requirements with the hiring manager before any screening runs.' },
-      { title: 'Human Review by Design', description: 'Every workflow we build keeps a person responsible for each candidate outcome.' },
-      { title: 'Honest About Limits', description: 'We tell you where AI screening helps, where it carries risk and where a manual read is better.' },
-      { title: 'No New Platform to Learn', description: 'The workflow runs inside the tools your team already uses for hiring.' },
-      { title: 'Tested With Real Examples', description: 'We test the workflow on past or sample applications before any live candidate goes through it.' },
-      { title: 'Yours to Keep', description: 'You own the workflows, the criteria templates, the accounts and the documentation once the build is handed over.' },
+      { title: 'No Scores, No Ranking', description: 'AI never scores, ranks, shortlists or rejects a candidate in what we build.' },
+      { title: 'Knockouts Reviewed', description: 'No silent rejections; every “no” is seen by a person.' },
+      { title: 'Records You Keep', description: 'Decisions, reasons and reviewers recorded in your own systems.' },
+      { title: 'Built in Your Tools', description: 'You own the workflows and documentation and pay platform and AI usage costs directly.' },
     ],
   },
 
   gettingStarted: {
     eyebrow: 'Getting Started',
-    heading: 'How We Set Up AI Resume Screening',
+    heading: 'How We Set Up the Screening Workflow',
     intro:
-      'We begin with how your team screens today: where applications come from, who reads them and how decisions are recorded. You approve the plan before anything is built.',
+      'It starts with a [free automation audit](/free-automation-audit) of how applications reach your team today and what your hiring system already does. The project then follows the six steps of our [AI process automation services](/services/ai-automation), and you approve the design before anything is built.',
     steps: [
-      { title: 'Free Audit', description: 'A review of your application channels, current screening steps and where time is lost.' },
-      { title: 'Criteria Workshop', description: 'Must-have and nice-to-have criteria are written for the first roles and checked for job relevance.' },
-      { title: 'Workflow Map', description: 'Intake, reading, summaries, review queues and logging are agreed in writing.' },
-      { title: 'Build', description: 'The workflow is built in your tools, with review steps in place from the start.' },
-      { title: 'Test Against Past Applications', description: 'Your team compares AI summaries with their own reads to check the criteria behave as intended.' },
-      { title: 'Staged Rollout and Handover', description: 'Screening goes live one role at a time with close human review, then we hand over the workflows and documentation.' },
+      { title: 'Discovery', description: 'Your hiring system, application sources, knockout questions and current screening steps.' },
+      { title: 'Strategy and Mapping', description: 'Criteria templates, review screens, records and messages designed for you to approve.' },
+      { title: 'Development', description: 'The workflow built in your accounts, with AI limited to fixed fields.' },
+      { title: 'Testing', description: 'Past applications run through, including designed CVs and photos, with parsing checked.' },
+      { title: 'Deployment', description: 'Live on one role first, with reviewers trained on what the AI can get wrong.' },
+      { title: 'Monitoring and Improvement', description: 'Parsing failures, reviewer feedback and outcomes reviewed. Scope and terms are agreed per project.' },
     ],
-    note: 'Your written quote lists the roles and workflows in scope, the platforms involved, deliverables, usage costs and a timeline for each stage.',
+    note: 'Bring one live job advert, its application questions and a few anonymised past applications to the audit.',
   },
 
   cta: {
-    bandHeading: 'See which parts of screening you can hand to AI',
-    heading: 'Give Your Hiring Team a Better First Read',
+    bandHeading: 'Faster screening, people deciding',
+    heading: 'Screen Faster While Your People Decide',
     description:
-      'Book a free, no-obligation resume screening audit. We will look at how applications reach you today, show where an AI-prepared first pass would save time, and be clear about where human judgment should stay.',
-    primary: { text: 'Book a Free Audit', href: '/free-automation-audit' },
+      'Book a free automation audit and we will show you where screening time goes today, and how to save it without handing any judgment about a candidate to software.',
+    primary: { text: 'Book a Free Automation Audit', href: '/free-automation-audit' },
     secondary: { text: 'Contact the Team', href: '/contact' },
   },
 
-  faqHeading: 'AI Resume Screening: Common Questions',
-  faqSideText: 'Wondering how screening would work for your roles? Book a free audit and we will walk through it with you.',
+  faqHeading: 'AI Resume Screening Software: Common Questions',
+  faqSideText: 'Unsure whether to switch on the AI matching in your hiring system? Bring it to a free audit and we will walk through what it does.',
   faqs: [
     {
       question: 'What is AI resume screening software?',
       answer:
-        'AI resume screening software reads applications against criteria your hiring team sets, summarizes each one with the evidence it found and suggests a shortlist. Clickmasters builds it inside your existing tools, and a person reviews every suggestion before anything happens to a candidate.',
+        'Software that reads job applications, parses them into fields, compares them with a job’s requirements and presents the result as a score, grade or ranked list. Some products also reject or advance candidates automatically.',
     },
     {
-      question: 'Does the AI decide who gets hired or rejected?',
+      question: 'Does your workflow rank or score candidates?',
       answer:
-        'No. The AI prepares summaries and suggestions. A recruiter or hiring manager confirms every outcome, and they can override the AI at any point.',
+        'No. AI notes where each stated fact appears in the CV, with a quote, and does nothing else with it. There is no score, grade, order or shortlist. A person reads every application and makes every decision.',
+    },
+    {
+      question: 'Is AI resume screening legal?',
+      answer:
+        'Usually, but rules apply. New York City requires bias audits and notice for automated tools that substantially assist decisions, California treats resume screening as an automated-decision system, and the EU AI Act treats filtering applications as high-risk from December 2027. This is not legal advice.',
     },
     {
       question: 'Is AI resume screening biased?',
       answer:
-        'It can be. AI is not free of bias, and criteria can introduce bias too. We reduce the risk with job-related criteria, human review of every outcome, logged overrides and periodic checks of results, but no tool can guarantee fair decisions on its own.',
+        'It can be. Published research has found language models favouring some names over others when ranking identical resumes, and human screeners show bias too. Tools that compare candidates carry the most risk, which is why we do not build them.',
     },
     {
-      question: 'Who writes the screening criteria?',
+      question: 'What are knockout questions?',
       answer:
-        'Your hiring team does. We help structure them into must-have and nice-to-have items and question any requirement that does not clearly relate to the job.',
+        'Yes/no questions on an application form that can disqualify anyone who answers no. In some systems the candidate is not told. In our workflows, a no sends the application to a person with the answer highlighted, never to an automatic rejection.',
     },
     {
-      question: 'Are there legal rules about using AI in hiring?',
+      question: 'Why do some CVs come through with empty fields?',
       answer:
-        'In some places, yes, and they vary by location and sector. We do not give legal advice, so please confirm what applies with your own advisers. We then build the workflow to fit their guidance, for example around candidate notices or record keeping.',
+        'Parsers struggle with images, large files, tables, headers, footers and columns. We flag empty or odd fields, never count a missing field against a candidate, and always show the reviewer the original document.',
     },
     {
-      question: 'What happens to resumes the AI cannot read properly?',
+      question: 'Can someone game an AI screener with hidden text?',
       answer:
-        'They are flagged and sent to a person rather than scored. The same goes for incomplete applications and anything the workflow is unsure about.',
+        'OWASP lists a scenario where a resume carries split malicious prompts that manipulate a model evaluating it. That is one reason we never let a model evaluate candidates: it only notes facts in fixed fields, and a person checks them.',
     },
     {
-      question: 'Do we need to replace our hiring tool?',
+      question: 'Can ChatGPT screen resumes?',
       answer:
-        'No. We build around the tools you already use. During the audit we check what your current hiring tool, inbox or forms allow us to connect to, and confirm it in the quote.',
+        'It can be asked to, but that means a model judging people from text it may misread or that may contain injected instructions. We use language models only to note facts into fields, with a person reading every application.',
     },
     {
-      question: 'How do we know the screening is working as intended?',
+      question: 'What is blind resume screening?',
       answer:
-        'Before launch, your team compares AI summaries with their own reads of past or sample applications. After launch, the decision log and periodic outcome checks show where reviewers disagree with the AI and whether any group is being filtered out unexpectedly.',
+        'Hiding details such as name, photo, address and date of birth from the first reader. AI can do the hiding while keeping the original intact. Redaction is checked by a person, and the reviewer sees the full application after the first read.',
     },
     {
-      question: 'Can candidates be told the outcome automatically?',
+      question: 'Our hiring system already has AI matching. Should we use it?',
       answer:
-        'Messages can be sent automatically once a person has made the decision, using wording your team has approved. The AI does not send outcomes on its own judgment.',
+        'That is your decision, made with your advisers. Read the vendor’s documentation on how scores are produced and whether anything happens automatically. We can build around it with matching switched off.',
     },
     {
-      question: 'How do we get started?',
+      question: 'How does this make screening faster?',
       answer:
-        'Book a free audit. We review your current screening process, agree the first roles to cover and send a written quote with scope, platforms, deliverables, usage costs and timeline.',
+        'By removing the admin: opening attachments, finding facts in different layouts, copying details, chasing documents and writing replies. The reviewer sees each criterion beside the matching quote and still reads every application.',
+    },
+    {
+      question: 'What records are kept?',
+      answer:
+        'Each decision, the reviewer, the time and the criterion behind it, stored in your own systems for as long as your rules require. California, for example, requires employment records, including automated-decision system data, to be kept for four years.',
     },
   ],
 };
