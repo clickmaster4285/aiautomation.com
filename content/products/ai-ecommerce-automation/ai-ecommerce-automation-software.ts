@@ -1,23 +1,33 @@
 // content/products/ai-ecommerce-automation/ai-ecommerce-automation-software.ts
 // Copy + SEO for /products/ai-ecommerce-automation/ai-ecommerce-automation-software.
+// Rewritten 10 December 2026. Package: seo-content/products-ai-ecommerce-automation-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
-// - Focus is the operations layer: the day-to-day store workflows across catalog (descriptions drafted for
-//   review, attribute tidy-up), order admin, light inventory admin, customer comms, return requests, review
-//   requests, cart recovery and store reporting, plus connecting the store to helpdesk, email and spreadsheets.
-//   Deep order intake/validation belongs to AI Order Processing Automation; stock records and reorder reminders
-//   to AI Inventory Management Software; recommendations and the on-store assistant to their own siblings.
-// - Verified e-commerce capabilities only: AI support agents answering from store data with escalation; order
-//   processing, status updates and exception handling; abandoned-cart sequences; lifecycle campaigns; review
-//   requests; return requests. Stack named: Shopify, WooCommerce, Gorgias, Zendesk, Klaviyo, Mailchimp,
-//   "your fulfillment and inventory tools" (generic). Build platforms: n8n, Make, Zapier, Airtable; AI layer
-//   OpenAI / Claude / Gemini; custom code, APIs, webhooks.
-// - NOT Clickmasters features: real-time stock sync, forecasting engines, WMS integrations, auto-replenishment,
-//   shipping carrier integrations, label buying, fulfillment automation, payment processing.
-// - No statistics, percentages, prices, testimonials, customer names, guarantees or ongoing-support promises.
-// - Clickmasters builds workflows on platforms the client owns — it is not a standalone SaaS app.
+// - Primary keyword is "AI ecommerce automation software", covered as CHOOSING AND RUNNING the tools a store
+//   already has: which tool for which job (store platform, app automations, workflow platforms, custom code),
+//   Shopify Flow vs Zapier/Make/n8n, AI inside those tools (Sidekick, Flow Generate text, Klaviyo Composer and
+//   Customer Agent, Gorgias AI Agent, WooCommerce AI), duplicate and missed events, app permissions and customer
+//   data, consent and review rules for cart, review and returns automations, testing, monitoring, costs,
+//   overlapping automations and uninstalling. Do NOT target terms owned elsewhere: AI e-commerce automation,
+//   ecommerce automation, Shopify automation, the three layers overview and AI shopping channels (parent); AI
+//   automation for ecommerce (industry); order intake and fraud review (ai-order-processing-automation); stock
+//   and reordering (ai-inventory-management-software); recommendations and the on-site assistant (siblings).
+// - Clickmasters builds workflows on platforms the client owns; it is not a SaaS app. It does not provide
+//   payments, carriers, labels, fulfilment, WMS, real-time stock sync or legal advice. No statistics about
+//   Clickmasters, prices, durations, testimonials, guarantees or certifications. Third-party prices left out.
+// - Third-party facts (Shopify Flow plans, HTTP action, run logs, test mode, manual retry, Generate text;
+//   Sidekick approval and usage limit; Shopify webhooks, rate limits, access scopes, protected customer data,
+//   compliance webhooks, dev stores; WooCommerce webhooks, Action Scheduler, WooCommerce AI; BigCommerce
+//   webhooks; Klaviyo flows, Composer, Customer Agent; Gorgias rules and AI Agent actions; Zapier trigger
+//   types and polling intervals; Make Shopify triggers; n8n Shopify scopes) and rules (PECR reg 22 and the
+//   DUAA 2025 fines, CAN-SPAM 15 USC 7704 and 16 CFR 316.3, TCPA 47 CFR 64.1200 as amended 25 Nov 2026,
+//   FTC 16 CFR 465, GDPR Art 28, Consumer Contracts Regulations 2013 regs 29, 30 and 34) were opened on
+//   10 December 2026 and are listed in the package's 06 file and content/products/sources.ts.
+//   Not used: every statistic and price in the search results, the "Flow is Plus only" claim (out of date),
+//   Zapier/Make/n8n billing units, theme-code leftovers as a vendor fact, EU AI Act Art 50 timing.
 //
-// Inline links use [anchor text](/path). This page contains EXACTLY FIVE contextual internal links.
+// Inline links use [anchor text](/path) and only work in rich fields: paragraphs, features.intro and
+// gettingStarted.intro. Every link used is listed in `internalLinks`. No links to noindex /solutions/*/for-* pages.
 
 import type { HubSeo } from '@/lib/hub-seo';
 import type { ProductPageContent } from '@/content/products/types';
@@ -28,9 +38,9 @@ export const AI_ECOMMERCE_AUTOMATION_SOFTWARE_PATH =
 export const aiEcommerceAutomationSoftwareSeo: HubSeo = {
   name: 'AI Ecommerce Automation Software',
   path: AI_ECOMMERCE_AUTOMATION_SOFTWARE_PATH,
-  title: 'AI Ecommerce Automation Software for Stores | Clickmasters',
+  title: 'AI Ecommerce Automation Software Guide | Clickmasters',
   description:
-    'AI ecommerce automation software for store work: product copy drafts, order admin, returns, reviews and cart recovery, linked to your helpdesk and email.',
+    'AI ecommerce automation software compared: Shopify Flow, Sidekick, app automations, Zapier, Make and n8n, plus duplicate events, permissions, tests and costs.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI E-commerce Automation', path: '/products/ai-ecommerce-automation' },
@@ -41,25 +51,44 @@ export const aiEcommerceAutomationSoftwareSeo: HubSeo = {
 export const aiEcommerceAutomationSoftwareKeywords = [
   'AI ecommerce automation software',
   'ecommerce automation software',
-  'e-commerce automation tools',
-  'online store operations automation',
+  'ecommerce automation tools',
+  'best ecommerce automation tools',
   'Shopify workflow automation',
-  'AI product description generator for ecommerce',
-  'ecommerce returns automation',
-  'automated review requests',
-  'abandoned cart automation',
-  'connect Shopify to helpdesk and spreadsheets',
-  'ecommerce automation services',
+  'Shopify Flow examples',
+  'Shopify Flow vs Zapier',
   'how to automate ecommerce operations',
+  'abandoned cart automation',
+  'automated review requests',
+  'ecommerce returns automation',
+  'Shopify webhook duplicates',
+  'Shopify app permissions',
+  'testing Shopify Flow workflows',
+  'ecommerce automation cost',
+  'remove Shopify app leftovers',
 ];
 
-// The five contextual internal links used in the copy below.
+// Contextual internal links used in the copy below (all indexable; checked 10 Dec 2026).
 export const internalLinks = [
-  { anchor: 'AI e-commerce automation overview', href: '/products/ai-ecommerce-automation', section: 'What Is AI Ecommerce Automation Software?' },
-  { anchor: 'business process automation for e-commerce', href: '/solutions/business-process-automation/for-ecommerce', section: 'The Operations Layer Between Your Store and Your Tools (explainer)' },
-  { anchor: 'AI order processing automation', href: '/products/ai-ecommerce-automation/ai-order-processing-automation', section: 'Where This Fits Among Our E-commerce Solutions (extras)' },
-  { anchor: 'AI inventory management software', href: '/products/ai-ecommerce-automation/ai-inventory-management-software', section: 'Where This Fits Among Our E-commerce Solutions (extras)' },
-  { anchor: 'Make automation services', href: '/platforms/make-automation-services', section: 'Connecting Your Store to Everything Else' },
+  { anchor: 'AI e-commerce automation', href: '/products/ai-ecommerce-automation', section: 'What Is AI Ecommerce Automation Software?' },
+  { anchor: 'AI order processing automation', href: '/products/ai-ecommerce-automation/ai-order-processing-automation', section: 'What Is AI Ecommerce Automation Software?' },
+  { anchor: 'AI inventory management software', href: '/products/ai-ecommerce-automation/ai-inventory-management-software', section: 'What Is AI Ecommerce Automation Software?' },
+  { anchor: 'AI product recommendation software', href: '/products/ai-ecommerce-automation/ai-product-recommendation-software', section: 'What Is AI Ecommerce Automation Software?' },
+  { anchor: 'AI shopping assistant', href: '/products/ai-ecommerce-automation/ai-shopping-assistant', section: 'What Is AI Ecommerce Automation Software?' },
+  { anchor: 'n8n, Zapier and Make compared', href: '/blog/n8n-vs-zapier-vs-make', section: 'Shopify Flow vs Zapier, Make and n8n' },
+  { anchor: 'Zapier', href: '/platforms/zapier-automation-services', section: 'Shopify Flow vs Zapier, Make and n8n' },
+  { anchor: 'Make', href: '/platforms/make-automation-services', section: 'Shopify Flow vs Zapier, Make and n8n' },
+  { anchor: 'n8n', href: '/platforms/n8n-automation-services', section: 'Shopify Flow vs Zapier, Make and n8n' },
+  { anchor: 'AI customer service automation', href: '/products/ai-customer-support/ai-customer-service-automation', section: 'What to Check in Any Ecommerce Automation Tool' },
+  { anchor: 'AI email automation', href: '/products/ai-marketing-automation/ai-email-automation', section: 'Cart, Review and Returns Automations: The Rules' },
+  { anchor: 'AI automation for e-commerce businesses', href: '/industries/ai-automation-for-ecommerce', section: 'Cart, Review and Returns Automations: The Rules' },
+  { anchor: 'data and integration', href: '/services/data-and-integration', section: 'Shopify App Permissions and Customer Data' },
+  { anchor: 'reporting automation', href: '/solutions/reporting-automation', section: 'Testing and Monitoring Your Store Automations' },
+  { anchor: 'AI workflow automation', href: '/solutions/ai-workflow-automation', section: 'Example: A Candle Shop With Two Cart Emails' },
+  { anchor: 'customer support automation', href: '/solutions/customer-support-automation', section: 'Example: A Candle Shop With Two Cart Emails' },
+  { anchor: 'Airtable', href: '/platforms/airtable-automation-services', section: 'Store Tools a Workflow Connects' },
+  { anchor: 'AI integration services', href: '/products/general-ai-automation/ai-integration-services', section: 'Store Tools a Workflow Connects' },
+  { anchor: 'AI strategy advisory', href: '/services/ai-strategy-advisory', section: 'How We Set Up Your Store Automations' },
+  { anchor: 'free automation audit', href: '/free-automation-audit', section: 'How We Set Up Your Store Automations' },
 ] as const;
 
 export const aiEcommerceAutomationSoftware: ProductPageContent = {
@@ -67,294 +96,412 @@ export const aiEcommerceAutomationSoftware: ProductPageContent = {
 
   hero: {
     badge: 'AI Ecommerce Automation Software',
-    heading: 'AI Ecommerce Automation Software for Daily Store Workflows',
+    heading: 'AI Ecommerce Automation Software That Runs Without Surprises',
     accentWords: 3,
     subheading:
-      'We build the operations layer behind your online store: workflows that draft product copy, tidy attributes, tag orders, log return requests, ask for reviews, recover carts and report on the week. They run inside your store, helpdesk, email platform and spreadsheets, and your team approves anything customer-facing.',
-    primaryCta: { text: 'Book a Free Store Operations Audit', href: '/free-automation-audit' },
-    secondaryCta: { text: 'See How It Works', href: '#how-it-works' },
-    image: '/images/business.jpg',
-    imageAlt: 'Person in a suit connecting orange gears and automation nodes, representing ecommerce automation software linking a store to its everyday tools',
+      'Most stores already own more automation than they use: Shopify Flow or WooCommerce hooks, the automations inside their email, help desk and review apps, and a Zapier, Make or n8n account. This page explains which tool suits which job, where AI now sits inside them, and the parts no listicle covers: duplicate events, app permissions, consent, testing, monitoring, costs and removing what you no longer use.',
+    primaryCta: { text: 'Book a Free Store Automation Audit', href: '/free-automation-audit' },
+    secondaryCta: { text: 'See the Set-Up Steps', href: '#how-it-works' },
+    image: '/images/products/ai-ecommerce-automation-software/og.webp',
+    imageAlt:
+      'AI ecommerce automation software explained by Clickmasters: Shopify Flow, app automations, Zapier, Make and n8n, duplicate events, permissions, testing and costs',
     imageWidth: 1200,
-    imageHeight: 628,
-    marquee: ['Product copy drafts', 'Attribute tidy-up', 'Order tagging', 'Return requests', 'Review requests', 'Weekly store reports'],
+    imageHeight: 630,
+    marquee: ['Shopify Flow', 'Sidekick', 'App automations', 'Zapier, Make, n8n', 'Duplicate events handled', 'Least-privilege access', 'Tested before live'],
   },
 
   intro: {
-    eyebrow: 'The Operations Layer',
+    eyebrow: 'The Basics',
     heading: 'What Is AI Ecommerce Automation Software?',
     paragraphs: [
-      'AI ecommerce automation software is the set of workflows that handles a store’s routine operations between the storefront and the rest of the business. It listens for store events, such as a new order, a new product or a customer message, and carries out the follow-on work: updating records, notifying the right person, drafting text and sending the email that should go out next.',
-      'Most stores already have the pieces. Shopify or WooCommerce holds the products and orders, Gorgias or Zendesk holds the conversations, Klaviyo or Mailchimp sends the emails, and a spreadsheet fills every gap. What is usually missing is the glue between them, so staff copy details across by hand. This software layer is that glue, with AI added to the steps that involve reading or writing.',
-      'This page covers the broad, everyday workflows a store runs. For the full range, including order processing, inventory, recommendations and the shopping assistant, see the [AI e-commerce automation overview](/products/ai-ecommerce-automation).',
+      'AI ecommerce automation software is any tool that carries out store work on its own when something happens: an order is placed, a cart is abandoned, a review arrives, a return is requested, stock runs low. In practice it is not one product. It is Shopify Flow or WooCommerce’s hooks inside the store, the automations built into apps such as Klaviyo and Gorgias, a workflow platform such as Zapier, Make or n8n that joins them, and sometimes custom code. AI now sits inside most of these, drafting text, sorting messages and building workflows from a description.',
+      'Most guides to the best ecommerce automation tools are lists of products. The harder questions are which tool should own each job, what happens when an event arrives twice or not at all, how much access each app gets to customer data, and who notices when a workflow quietly stops. That is what this page covers. The wider picture, including AI shopping channels and product data, is on [AI e-commerce automation](/products/ai-ecommerce-automation).',
+      'Specific jobs have their own pages: checking and routing orders on [AI order processing automation](/products/ai-ecommerce-automation/ai-order-processing-automation), stock and reordering on [AI inventory management software](/products/ai-ecommerce-automation/ai-inventory-management-software), recommendations on [AI product recommendation software](/products/ai-ecommerce-automation/ai-product-recommendation-software) and the on-site assistant on [AI shopping assistant](/products/ai-ecommerce-automation/ai-shopping-assistant). Clickmasters does not sell a store app. We set up and connect the tools you already pay for, and build what they cannot do.',
     ],
     problems: [
-      'Staff copy order details from the store into the helpdesk and a spreadsheet several times a day.',
-      'Supplier product data arrives in a different format every time and has to be rewritten before upload.',
-      'Return requests come in by email with no order number and no photos.',
-      'Review requests and cart reminders are set up once and never adjusted again.',
-      'Monday starts with someone exporting reports from three different tools.',
+      'Two apps send an abandoned cart email for the same cart, and customers get both.',
+      'A Zap or scenario stopped weeks ago and nobody noticed until a customer complained.',
+      'Apps installed for a trial still hold access to every order and customer record.',
+      'Nobody knows which tool owns which job, or who built the workflow that tags orders.',
+      'AI-written emails and product text go live without anyone reading them first.',
     ],
   },
 
   explainer: {
-    eyebrow: 'How Store Tools Connect',
-    heading: 'The Operations Layer Between Your Store and Your Tools',
+    eyebrow: 'Which Tool',
+    heading: 'Which Tool Should Own Each Store Job',
     paragraphs: [
-      'Think of your store platform as the record of what was sold and your other tools as the places where work happens. The operations layer moves information between them at the right moment. When an order is tagged as a gift, the packing note reaches the team. When a customer writes in, the helpdesk ticket already shows their last order.',
-      'Each connection is small, but together they form the processes that run the store. When several of those connections need to work as one end-to-end process across teams, the approach described on our [business process automation for e-commerce](/solutions/business-process-automation/for-ecommerce) page applies.',
+      'Every store job can usually be done in more than one place, and the right place is the one closest to the data with the least moving parts. Shopify describes Flow as “an ecommerce automation platform” that works by “creating workflows using triggers, conditions, and actions”, and it is a free app on the Basic, Grow, Advanced and Plus plans. Jobs that start and end inside Shopify, such as tagging orders, holding fulfilment, alerting staff or hiding sold-out products, belong there. WooCommerce stores have the same idea through webhooks, scheduled actions and plugins.',
+      'Jobs that belong to one app should stay in that app. Abandoned cart emails live in the email platform, because it holds the consent and the unsubscribe; ticket rules live in the help desk. A workflow platform earns its place when a job crosses tools that do not talk to each other, such as a return request that must reach the help desk, a spreadsheet and the accounts. Custom code is for the few jobs where volume, logic or data rules make the platforms awkward. Choosing this way is most of how to automate ecommerce operations without building a tangle.',
     ],
     points: [
-      { title: 'Store Platform', description: 'Shopify or WooCommerce: products, variants, orders, customers and tags.' },
-      { title: 'Helpdesk', description: 'Gorgias or Zendesk: customer conversations, enriched with order details pulled from the store.' },
-      { title: 'Email Platform', description: 'Klaviyo or Mailchimp: cart recovery, post-purchase and review request emails triggered by store events.' },
-      { title: 'Spreadsheets and Airtable', description: 'Shared working lists for product drafts, returns, exceptions and weekly figures.' },
-      { title: 'Team Notifications', description: 'Alerts to the right person or channel when something needs a human decision.' },
-      { title: 'Fulfillment and Inventory Tools', description: 'Order and status information passed to and from them, where they offer access.' },
+      { title: 'Inside the Store', description: 'Shopify Flow or WooCommerce hooks for jobs that start and end in the store.' },
+      { title: 'Inside the App', description: 'Email, help desk, review and returns apps run their own automations.' },
+      { title: 'Between Tools', description: 'Zapier, Make or n8n when a job crosses tools that do not connect.' },
+      { title: 'Custom Code', description: 'Only where volume, logic or data rules outgrow the platforms.' },
     ],
   },
 
   features: {
-    eyebrow: 'Capabilities',
-    heading: 'What Our Ecommerce Automation Software Handles',
+    eyebrow: 'Checklist',
+    heading: 'What to Check in Any Ecommerce Automation Tool',
     intro:
-      'Each workflow is built around your store, your policies and the way your team works. These are the store operations we automate most often, used in whatever combination fits.',
+      'Use these checks in demos and free trials of any ecommerce automation software, and on the tools you already have. They matter more than the length of the integration list. AI agents that answer customers are a separate choice, covered on [AI customer service automation](/products/ai-customer-support/ai-customer-service-automation).',
     items: [
-      { title: 'Product Copy Drafts', description: 'Titles and descriptions drafted from supplier specs in your house style, queued for review before publishing.' },
-      { title: 'Attribute and Tag Tidy-Up', description: 'Colours, sizes, materials and tags mapped to your standard values, with gaps listed for someone to fill.' },
-      { title: 'Order Tagging and Alerts', description: 'Orders tagged by type, such as gift, wholesale or rush, and the right person told about the ones that need attention.' },
-      { title: 'Stock Admin Alerts', description: 'A simple heads-up when a product drops below a level you set, sent to the person who manages stock.' },
-      { title: 'Helpdesk Context', description: 'Customer tickets matched to their orders, so the agent sees what was bought and when it shipped.' },
-      { title: 'Return Request Intake', description: 'Requests collected through a form, checked against your returns window and logged for approval.' },
-      { title: 'Review Requests', description: 'Review emails sent a set time after delivery, skipping customers who have an open complaint.' },
-      { title: 'Cart Recovery and Post-Purchase Emails', description: 'Abandoned-cart sequences and lifecycle emails triggered from store events through your email platform.' },
-      { title: 'Store Reporting', description: 'Weekly sales, order and returns figures gathered into one report, with a short AI summary to check.' },
+      { title: 'Trigger Type', description: 'Instant triggers react to events as they happen; polling triggers check on a timer and can lag.' },
+      { title: 'Conditions', description: 'Filters on tags, totals, countries or products, so the action runs only when it should.' },
+      { title: 'Run History', description: 'A log of each run, what it did and why it failed, kept long enough to investigate.' },
+      { title: 'Retries', description: 'What happens when a step fails: retry, stop, or alert someone.' },
+      { title: 'Duplicate Handling', description: 'A way to recognise the same event arriving twice and act only once.' },
+      { title: 'Test Mode', description: 'A safe way to run a workflow without changing live orders, products or customers.' },
+      { title: 'Access Requested', description: 'Which store data the tool asks for, and whether it needs write access at all.' },
+      { title: 'Rate and Usage Limits', description: 'How many calls or runs are allowed, and what happens on a busy sales day.' },
+      { title: 'AI Review Step', description: 'Whether AI-written text or AI-built workflows wait for a person to approve them.' },
+      { title: 'Ownership', description: 'Whose login owns the account and workflows, and whether you can export them.' },
+      { title: 'Cost Unit', description: 'What counts as a billable unit, and how it grows with orders and polling.' },
+      { title: 'Clean Removal', description: 'What the tool leaves behind, and what it deletes, when you uninstall it.' },
     ],
   },
 
   howItWorks: {
-    eyebrow: 'How It Works',
-    heading: 'Worked Example: A Return Request From Email to Decision',
+    eyebrow: 'Set-Up Steps',
+    heading: 'How to Automate Ecommerce Operations Without Breaking the Store',
     intro:
-      'A customer emails to say the boots they ordered are a size too small and asks how to send them back. Here is how the workflow handles it.',
+      'This is the order we follow when we set up or tidy a store’s automations. The first two steps often remove more problems than any new tool.',
     steps: [
-      { title: 'Message Arrives', description: 'The email lands in the support inbox and a helpdesk ticket is created as usual.' },
-      { title: 'AI Reads It', description: 'An AI step recognises a return request, picks out the reason and looks for an order number or the customer’s email address.' },
-      { title: 'Order Matched', description: 'The workflow finds the order in the store and checks the purchase date against your returns window.' },
-      { title: 'Case Prepared', description: 'The ticket is tagged, the order details are attached and a reply is drafted with your returns instructions.' },
-      { title: 'Person Decides', description: 'A team member checks the draft, approves the return in your usual returns process and sends the reply.' },
-      { title: 'Logged', description: 'The return is added to the returns sheet with its reason, so the weekly report shows which products come back and why.' },
+      { title: '1. List What Already Runs', description: 'Every Flow workflow, app automation, Zap, scenario and script, with its trigger and owner.' },
+      { title: '2. Remove the Overlaps', description: 'One owner per job: one cart flow, one review request, one order tagger.' },
+      { title: '3. Pick the Place', description: 'Store, app, workflow platform or code, using the rule of fewest moving parts.' },
+      { title: '4. Build Paused', description: 'Build in a dev store or with the workflow turned off, using test events.' },
+      { title: '5. Test With Real Cases', description: 'Run normal orders, odd orders, duplicates and failures through it before going live.' },
+      { title: '6. Watch the First Runs', description: 'Check the run history daily for the first week and fix what it shows.' },
+      { title: '7. Monitor Weekly', description: 'Error alerts to a named person, and a short weekly look at runs and failures.' },
     ],
   },
 
   benefits: {
-    eyebrow: 'Benefits',
-    heading: 'What Store Teams Get Back From Automated Operations',
+    eyebrow: 'What Changes',
+    heading: 'What Changes When Store Automations Are Set Up Properly',
     intro:
-      'The value is not one big saving. It is dozens of small hand-offs that no longer need a person to remember them.',
+      'Well-run ecommerce automation tools take repetitive admin off the team. Badly run ones create a second job: working out what the automations did.',
     items: [
-      { title: 'Less Retyping Between Tools', description: 'Order and customer details move from the store to the helpdesk and spreadsheets on their own.' },
-      { title: 'Cleaner Product Pages', description: 'Consistent titles, attributes and descriptions make the catalog easier to browse and to filter.' },
-      { title: 'Returns With Context', description: 'Each request reaches your team with the order, the reason and a draft reply attached.' },
-      { title: 'Emails on Schedule', description: 'Cart reminders and review requests go out at the right moment and respect open complaints.' },
-      { title: 'A Weekly Picture', description: 'One report replaces the Monday ritual of exporting from several tools.' },
-      { title: 'Easier Hand-Offs', description: 'Workflows are documented, so a new team member can see how the store runs.' },
+      { title: 'One Owner per Job', description: 'Customers get one cart email and one review request, not two.' },
+      { title: 'Failures Seen Early', description: 'A stopped workflow raises an alert the same day, not after a complaint.' },
+      { title: 'Less Access to Lose', description: 'Apps hold only the data they need, and old apps hold none.' },
+      { title: 'Safer AI Output', description: 'AI-written text and AI-built workflows are read before they go live.' },
+      { title: 'Predictable Costs', description: 'You know which unit you pay for and how it grows with orders.' },
+      { title: 'Documented Workflows', description: 'Anyone can see what runs, why, and who to ask when it changes.' },
     ],
   },
 
   aiAutomation: {
-    eyebrow: 'Rules Plus AI',
-    heading: 'Where AI Helps in Day-to-Day Ecommerce Operations',
+    eyebrow: 'AI and People',
+    heading: 'Where AI Sits Inside Ecommerce Automation Software',
     paragraphs: [
-      'Most store workflows need no AI at all. Tagging an order over a certain value, or sending a review request seven days after delivery, is a rule. AI is useful where the input is written by a person: a customer email, a supplier’s spec sheet, a free-text return reason, or a week of figures that someone needs summarized in plain English.',
-      'The AI output is always a step in the workflow, not the final word. A draft product description waits in a review list, a classified ticket can be re-tagged by an agent, and a return request still needs a person to approve it. Over time, as your team sees the drafts are reliable, you decide which steps can need less checking.',
+      'AI is now built into most store tools, and nearly all of it is designed to wait for approval. Shopify’s Sidekick can build Shopify Flow workflows from a description; Shopify’s wording is “You review the workflow and turn it on”, and it says Sidekick “can’t change your live store without your approval”. Klaviyo says its AI marketing agent, Composer, does not send or publish without your sign-off. WooCommerce AI shows supported changes for review, but WooCommerce also warns that it may save draft products or coupons immediately and that undo cannot reverse every action. Gorgias’s AI Agent can cancel an order or change a shipping address, but only after checking the order is unfulfilled.',
+      'Two details are easy to miss. Sidekick has a daily usage limit per store, shared by everyone on the team, and when it is reached some AI features, including product descriptions, stop until the limit resets. And Shopify Flow’s Generate text action still calls OpenAI’s legacy completions API, with gpt-3.5-turbo-instruct as the default model, so text it writes inside a workflow should be treated as a draft. Shopify’s own advice applies to all of it: AI outputs can contain errors, so review anything a tool creates or changes.',
     ],
     aiDoes: [
-      'Drafts product titles and descriptions from supplier data',
-      'Maps messy attribute values to your standard options',
-      'Classifies customer emails as returns, delivery or product questions',
-      'Extracts order numbers and reasons from free-text messages',
-      'Writes a short summary of the week’s store figures',
-      'Flags messages and products it cannot handle confidently',
+      'Builds a first draft of a workflow from a description',
+      'Writes product text and email drafts for review',
+      'Sorts support messages and suggests replies',
+      'Summarises run failures and store reports',
+      'Answers simple order questions within set rules',
+      'Flags orders and messages for a person to check',
     ],
     peopleDo: [
-      'Review and publish product copy',
-      'Approve returns, refunds and exceptions',
-      'Reply to complaints and sensitive conversations',
-      'Decide the rules, timings and thresholds workflows follow',
+      'Decide which tool owns each job',
+      'Approve workflows before they are turned on',
+      'Read AI-written text before it is published or sent',
+      'Handle refunds, cancellations and exceptions',
+      'Review failures and fix the cause',
     ],
   },
 
   spotlight: {
-    eyebrow: 'Catalog Workflows',
-    heading: 'From Supplier Spreadsheet to Store-Ready Product Drafts',
+    eyebrow: 'Flow vs Platforms',
+    heading: 'Shopify Flow vs Zapier, Make and n8n',
     paragraphs: [
-      'Catalog work is where many stores lose the most time. A supplier sends a spreadsheet of new lines with codes, short names and a few specs. Someone rewrites each title, writes a description, picks the right category, fixes the colour names and checks which products have no images. Until that is done, the products are not on sale.',
-      'An automated catalog workflow takes the spreadsheet, drafts a title and description for each row in your house style, maps attributes to your standard values and marks anything missing. The drafts go into a review sheet where your team edits and approves them. Approved rows can then be added to the store as draft products, where your platform allows, ready for a final check before they go live.',
+      'Shopify Flow vs Zapier is the comparison most store owners search, and the honest answer is that they do different jobs. Flow runs inside Shopify, reacts to store events, and costs nothing extra on the plans that include it. It can tag orders, hold fulfilment orders, send internal emails and call outside services through its Send HTTP Request action on the Grow, Advanced and Plus plans, with connectors for apps such as Slack and Google Sheets. It cannot do much with tools that have no Flow connector. [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services) and [n8n](/platforms/n8n-automation-services) can reach almost any tool, at the cost of another account, another bill and another place where things can break.',
+      'Zapier uses two kinds of trigger: instant ones, where the app sends the event by webhook, and polling ones, where Zapier checks for new data on a timer, every 15 minutes on its free plan, 2 minutes on Professional and 1 minute on Team and Enterprise. Make’s Shopify app offers Watch products, Watch orders and Watch events triggers, some of them instant. n8n has a Shopify trigger node and asks for the order and product scopes it needs. Our article with [n8n, Zapier and Make compared](/blog/n8n-vs-zapier-vs-make) covers how the three platforms differ. For most stores the answer is Flow first, then a platform for the jobs Flow cannot reach.',
     ],
     points: [
-      { title: 'House Style Rules', description: 'Tone, length, banned phrases and required details are written down once and applied to every draft.' },
-      { title: 'Standard Attributes', description: 'Colour, size and material values match the options your filters and collections expect.' },
-      { title: 'Missing-Detail Flags', description: 'Rows without images, dimensions or care instructions are listed rather than published incomplete.' },
-      { title: 'Review Before Publishing', description: 'Nothing reaches the storefront until a person has approved it.' },
+      { title: 'Use Flow When', description: 'The job starts and ends in Shopify: tags, holds, alerts, hiding products.' },
+      { title: 'Use a Platform When', description: 'The job crosses tools with no Flow connector, such as accounts or a returns sheet.' },
+      { title: 'Use the App When', description: 'The app holds the data and the rules, such as consent in an email platform.' },
+      { title: 'Watch Polling Delays', description: 'A polling trigger can lag by minutes; choose instant triggers for urgent jobs.' },
     ],
   },
 
   extras: [
     {
-      eyebrow: 'Where This Fits',
-      heading: 'Where This Fits Among Our E-commerce Solutions',
+      eyebrow: 'Flow Examples',
+      heading: 'Shopify Flow Examples Worth Starting With',
       accentWords: 3,
       paragraphs: [
-        'This page covers the general operations layer: many lighter workflows across the store. Some areas need a deeper, dedicated build. If your main problem is getting every order checked, classified and routed correctly, including B2B orders that arrive as emailed purchase orders, look at [AI order processing automation](/products/ai-ecommerce-automation/ai-order-processing-automation).',
-        'If stock records disagree between the store and your spreadsheets, or reordering depends on someone noticing a shelf is empty, [AI inventory management software](/products/ai-ecommerce-automation/ai-inventory-management-software) goes further than the simple alerts described here. Recommendations and the on-store shopping assistant also have their own pages in the range.',
+        'Shopify workflow automation pays off fastest on small, frequent jobs that staff do by hand and sometimes forget. Shopify lists the kinds of action Flow can take: add order tags, remove customer tags, hold fulfilment orders, send emails and send HTTP requests to outside services. Combined with a trigger and a condition, these cover a surprising amount of store admin.',
+        'Good first Shopify Flow examples are ones where a mistake is cheap and easy to see. Tag orders that contain a pre-order product so the team packs them separately. Hold fulfilment on orders above a value you set, or to an address in a country you rarely ship to, until a person looks. Email the team when a product’s stock drops below a level. Post a Slack message when an order above a set value arrives, so someone checks it the same day. Save the jobs that move money, such as automatic cancellations and refunds, for later, and keep a person in the loop when you get there.',
       ],
       points: [
-        { title: 'Ecommerce Automation Software', description: 'Many everyday store workflows: catalog drafts, order tags, returns, reviews, cart emails, reports and tool connections.' },
-        { title: 'Order Processing Automation', description: 'A deeper build for order intake, validation, classification, routing, exception queues and status updates.' },
-        { title: 'Inventory Management Software', description: 'Stock records kept consistent, threshold alerts, visibility reports and reorder reminders drafted for approval.' },
-        { title: 'Recommendations and Shopping Assistant', description: 'Customer-facing work: helping shoppers find products and get answers while they browse.' },
+        { title: 'Tag Special Orders', description: 'Pre-orders, gift orders or fragile items tagged for the packing team.' },
+        { title: 'Hold for a Look', description: 'High-value or unusual orders held until a person releases them.' },
+        { title: 'Alert on Low Stock', description: 'An email or Slack message when a product drops below your level.' },
+        { title: 'Flag Big Orders', description: 'A Slack message when an order above a set value arrives.' },
       ],
     },
     {
-      eyebrow: 'Choosing a First Workflow',
-      heading: 'Which Store Workflow to Automate First',
-      accentWords: 3,
+      eyebrow: 'Reliability',
+      heading: 'Shopify Webhook Duplicates and Missed Events',
+      accentWords: 4,
       paragraphs: [
-        'The best first workflow is the one your team complains about most and that follows the same steps every time. In many stores that is either catalog uploads or the shuffle of order details into the helpdesk. Starting small proves the approach and creates connections the next workflow can reuse.',
-        'We look at volume, how often mistakes happen, and how much of the work is pure copying. A workflow that runs fifty times a day with no judgment involved is usually a better start than a complex one that runs twice a month.',
+        'Most store automation starts with a webhook: the store sends a message when something happens. Store platforms are clear that these messages are not perfect. Shopify says an app “might receive the same webhook more than once, for example after a network timeout or a retry”, and recommends using the X-Shopify-Webhook-Id header to detect and skip duplicates. It retries failed deliveries eight times over four hours, then removes the subscription. It does not guarantee the order of events, so a product update can arrive before the product’s creation. And it says plainly that webhook delivery is not always guaranteed, recommending reconciliation jobs that fetch data from Shopify regularly.',
+        'Other platforms say the same. BigCommerce warns that duplicate webhook callbacks may occasionally occur and deactivates a subscription after 90 days of inactivity. WooCommerce disables a webhook after more than five consecutive delivery failures, and its scheduled actions run on WP-Cron by default, which depends on site traffic. In practice, Shopify webhook duplicates are why a customer can get two thank-you emails, and missed events are why one order never reaches the spreadsheet. Every workflow we build records the event ID it has processed, ignores repeats, and runs a daily check that compares the store with the systems it feeds.',
       ],
       points: [
-        { title: 'Frequent and Repetitive', description: 'Tasks done many times a week, in the same way each time.' },
-        { title: 'Copying Between Tools', description: 'Anything where a person reads one screen and types into another.' },
-        { title: 'Customer-Visible Delays', description: 'Slow replies, late review requests or returns stuck in an inbox.' },
-        { title: 'Clear Owner', description: 'A person who will review the first runs and decide on changes.' },
+        { title: 'Act Once per Event', description: 'Record each event ID and skip any that arrive again.' },
+        { title: 'Expect Odd Order', description: 'Do not assume a create arrives before its update.' },
+        { title: 'Reconcile Daily', description: 'Compare store records with the systems they feed, and fix gaps.' },
+        { title: 'Watch for Removal', description: 'Repeated failures can remove or disable a webhook without much warning.' },
+      ],
+    },
+    {
+      eyebrow: 'Permissions',
+      heading: 'Shopify App Permissions and Customer Data',
+      accentWords: 4,
+      paragraphs: [
+        'Every app and connection you add asks for access to store data, and that access stays until it is removed. Shopify’s guidance to app developers is to “request only the data your app needs to function”, and notes that any scope that writes a resource also grants read access to it. By default, the order scopes cover only orders from the last 60 days. Apps that use protected customer data must meet Shopify’s requirements, including processing only the minimum personal data, applying retention periods and encrypting data, and apps using names, addresses, phone numbers or emails must also limit staff access and keep an access log.',
+        'For the store, the practical checks on Shopify app permissions are simple: read what each app asks for before installing, prefer read-only access where the job allows it, and remove apps you no longer use. Shopify says Sidekick uses your staff permissions, so give each staff account only what the person needs. If your customers are in the UK or EU, an app that processes their personal data for you is a processor, and GDPR requires a contract with it and your authorisation before it uses sub-processors; ask each vendor for its data processing agreement. Moving customer data between tools safely is part of our [data and integration](/services/data-and-integration) work.',
+      ],
+      points: [
+        { title: 'Read the Scopes', description: 'Check what data an app asks for before you install it.' },
+        { title: 'Read-Only Where Possible', description: 'Write access only for apps that must change store data.' },
+        { title: 'Staff Access by Role', description: 'Staff accounts and AI tools see only what each role needs.' },
+        { title: 'Processor Terms', description: 'A data processing agreement with each app that handles customer data.' },
+      ],
+    },
+    {
+      eyebrow: 'Rules',
+      heading: 'Cart, Review and Returns Automations: The Rules',
+      accentWords: 5,
+      paragraphs: [
+        'The three automations stores add first, abandoned cart automation, automated review requests and ecommerce returns automation, each carry rules. In the UK, marketing emails need consent unless the soft opt-in applies: you got the address during a sale or negotiation, you are marketing your own similar products, and the person had a simple way to refuse when the address was collected and in every message. Since 5 February 2026, fines for breaking these rules can reach £17.5 million or 4% of worldwide turnover, whichever is higher. In the US, CAN-SPAM requires a working opt-out honoured within 10 business days and a physical postal address in commercial emails; messages that only confirm an order or deliver what was bought are treated as transactional. Marketing texts sent by automated systems need prior express written consent, and since 25 November 2026 senders may name exclusive opt-out methods, such as replying STOP, if they disclose them clearly.',
+        'For reviews, the FTC’s rule bans incentives tied to a positive or negative review, and bans implying that displayed reviews are all or most of them while hiding reviews because of their rating. For returns, UK consumers buying goods online can cancel within 14 days of receiving them, and refunds are due within 14 days of the goods coming back or proof of sending. A returns workflow should track those dates. Cart and review emails belong in your email platform, which holds the consent records; see [AI email automation](/products/ai-marketing-automation/ai-email-automation). The seller rules by country are covered on [AI automation for e-commerce businesses](/industries/ai-automation-for-ecommerce). None of this is legal advice.',
+      ],
+      points: [
+        { title: 'Cart Emails Need Consent', description: 'Or a valid soft opt-in in the UK; a working unsubscribe everywhere.' },
+        { title: 'Texts Need Written Consent', description: 'For automated marketing texts in the US, with clear opt-out words.' },
+        { title: 'Ask Everyone for Reviews', description: 'No incentives tied to sentiment, and no hiding low ratings.' },
+        { title: 'Track Return Dates', description: '14 days to cancel after delivery and 14 days to refund in the UK.' },
+      ],
+    },
+    {
+      eyebrow: 'Testing',
+      heading: 'Testing and Monitoring Your Store Automations',
+      accentWords: 3,
+      paragraphs: [
+        'Testing Shopify Flow workflows is easier than most store owners think. Shopify says a workflow test “doesn’t take actions such as sending notifications, updating orders or products, or making any changes to your live store data”. For anything that calls other tools, a Shopify dev store gives a testing environment “without affecting any live store”, though it cannot process real transactions. WooCommerce suggests using a test store when learning WooCommerce AI. Test the odd cases, not just the normal order: a duplicate event, a missing field, a cancelled order, a failed step.',
+        'After go-live, the run history is the first place to look. Shopify Flow keeps each workflow run for 14 days and lets you retry a failed run with its original data. WooCommerce logs the events that trigger webhooks, and Gorgias keeps a log of each AI Agent action with its result and errors. Fourteen days is short, so we send failures to a named person as they happen and keep a longer record of important runs. A weekly summary of runs, failures and fixes can be built with our [reporting automation](/solutions/reporting-automation) work.',
+      ],
+      points: [
+        { title: 'Test Without Touching Live', description: 'Flow test mode and dev stores, never real customers.' },
+        { title: 'Test the Odd Cases', description: 'Duplicates, missing fields, cancellations and failed steps.' },
+        { title: 'Alerts to a Person', description: 'Failures go to someone by name, the same day.' },
+        { title: 'Keep a Longer Record', description: 'Run logs expire; keep your own log of important runs.' },
+      ],
+    },
+    {
+      eyebrow: 'Costs',
+      heading: 'Ecommerce Automation Cost: What Grows With Orders',
+      accentWords: 4,
+      paragraphs: [
+        'Ecommerce automation cost is rarely the subscription alone. Each tool counts something different, such as runs, tasks, operations, contacts, conversations or orders, and each count grows in its own way as the store grows. A workflow that polls for new orders every minute uses capacity even on quiet days; one that fires on each order grows with sales. Shopify Flow adds no charge on the plans that include it, but its usage limits follow your plan’s API limits. Shopify’s Admin API limits are based on query cost, with a higher restore rate on Advanced and Plus, and a single query capped at 1,000 points whatever the plan.',
+        'Before adding a tool, work out its cost at today’s volume and at three times today’s volume, and include the time someone spends looking after it. Moving a job from a paid platform into Flow or into the app that already owns the data often saves more than switching vendors. Prices change often, so we compare them on the day with your actual volumes rather than publishing them here.',
+      ],
+      points: [
+        { title: 'Know the Unit', description: 'Runs, tasks, operations, contacts or orders: each grows differently.' },
+        { title: 'Polling Costs Too', description: 'Timer-based checks use capacity even when nothing has changed.' },
+        { title: 'Price at Three Times', description: 'Cost each tool at current volume and at three times current volume.' },
+        { title: 'Count the Upkeep', description: 'Someone has to watch, fix and update each workflow.' },
+      ],
+    },
+    {
+      eyebrow: 'Clean-Up',
+      heading: 'Overlapping Automations and Removing Shopify App Leftovers',
+      accentWords: 4,
+      paragraphs: [
+        'Stores add apps faster than they remove them, and apps often arrive with automations switched on. The result is two tools doing the same job: the store’s abandoned checkout email and the email platform’s cart flow both firing, two review apps asking for the same review, or a Flow workflow and a Zap both tagging the same orders. The fix is a single list of every automation, its trigger and its owner, with one owner per job.',
+        'Removing an app needs the same care. Apps on the Shopify App Store must subscribe to compliance webhooks; 48 hours after a store uninstalls an app, Shopify sends a shop/redact request, and the app must delete the store’s data within 30 days. To remove Shopify app leftovers on your side, check theme files and app embeds for code the app added, turn off any Flow workflows, Zaps or scenarios that used it, remove its tags and metafields if nothing else uses them, and ask the vendor to confirm deletion of customer data they hold.',
+      ],
+      points: [
+        { title: 'One Owner per Job', description: 'A single list of automations, triggers and owners.' },
+        { title: 'Check New Apps', description: 'Turn off default automations that duplicate what you already run.' },
+        { title: 'Uninstall Fully', description: 'Theme code, workflows, tags and metafields left by the app.' },
+        { title: 'Confirm Data Deletion', description: 'Ask the vendor to confirm customer data has been deleted.' },
+      ],
+    },
+    {
+      eyebrow: 'Worked Example',
+      heading: 'Example: A Candle Shop With Two Cart Emails',
+      accentWords: 4,
+      paragraphs: [
+        'An illustration, not a client case. A UK candle shop on Shopify’s Grow plan sells to the UK and the US, with two people running the store. Over three years it has installed an email platform, a review app, a returns app, a help desk and a Zapier account. Customers complain about getting two abandoned cart emails. A Zap that copies orders to the wholesale spreadsheet stopped two months ago when a column was renamed. Nine apps are installed; four are no longer used.',
+        'The clean-up takes a week. The store’s own abandoned checkout email is turned off, so only the email platform sends cart emails, from consented contacts. The four unused apps are removed, with their theme code and Flow workflows. The order copy moves from a polling Zap to a Flow workflow that tags wholesale orders and sends them on by HTTP request, with each order ID recorded so repeats are ignored, and a daily check against the sheet. Failures email the owner. Returns requests reach the help desk with the 14-day dates already worked out. Where the same thinking spreads across the business, it becomes [AI workflow automation](/solutions/ai-workflow-automation); the help desk side is covered by [customer support automation](/solutions/customer-support-automation).',
+      ],
+      points: [
+        { title: 'Starting Point', description: 'Two cart emails, a broken Zap, nine apps and no list of what runs.' },
+        { title: 'One Owner per Job', description: 'Cart emails in the email platform only, from consented contacts.' },
+        { title: 'Moved Into Flow', description: 'Wholesale order copy with duplicate checks and a daily reconcile.' },
+        { title: 'What Stays Human', description: 'Refunds, exceptions, approving AI text and the weekly failure review.' },
+      ],
+    },
+    {
+      eyebrow: 'Not a Fit',
+      heading: 'When More Ecommerce Automation Is Not the Answer',
+      accentWords: 4,
+      paragraphs: [
+        'Automation helps when a job happens often, follows clear rules and costs time or mistakes when done by hand. It helps less when orders are few and varied, when the process changes every month, or when nobody will look at the run history. In those cases a checklist and a shared inbox can be the better tool.',
+        'It also does not replace the systems that move goods and money. We do not provide payments, shipping carriers, labels, fulfilment, warehouse systems or real-time stock sync, and we do not give legal advice. We set up and connect the store tools you already use, and build workflows for the jobs they leave.',
+      ],
+      points: [
+        { title: 'Few, Varied Orders', description: 'Rules are hard to write when every order is different.' },
+        { title: 'No One Watching', description: 'An unmonitored workflow fails quietly. Plan the owner first.' },
+        { title: 'A Process Still Changing', description: 'Settle the process by hand before you automate it.' },
+        { title: 'Outside Our Scope', description: 'Payments, carriers, labels, fulfilment, warehouses and legal advice.' },
       ],
     },
   ],
 
   audience: {
-    eyebrow: 'Use Cases',
-    heading: 'Stores That Use Ecommerce Automation Software',
+    eyebrow: 'Who It Is For',
+    heading: 'Who This Ecommerce Automation Guide Is For',
     items: [
-      { title: 'Fast-Growing Shopify Stores', description: 'Brands whose order volume has outgrown the manual routines that worked in their first year.' },
-      { title: 'WooCommerce Sellers', description: 'Stores on WooCommerce that need orders and customers connected to their helpdesk and email tools.' },
-      { title: 'Frequent Product Launches', description: 'Retailers adding new lines every week who need catalog drafts and attribute clean-up.' },
-      { title: 'Lean Operations Teams', description: 'One or two people covering products, orders and support between them.' },
-      { title: 'Stores With High Return Rates', description: 'Apparel and footwear sellers who want return requests captured cleanly and tracked by reason.' },
-      { title: 'Owners Who Want a Weekly View', description: 'Founders who want one plain-English summary of the week instead of several dashboards.' },
+      { title: 'Shopify Store Owners', description: 'Stores on Basic, Grow, Advanced or Plus that want Flow used properly.' },
+      { title: 'WooCommerce Stores', description: 'Stores whose webhooks, scheduled actions and plugins need a reliability check.' },
+      { title: 'Stores With App Sprawl', description: 'Teams with more apps than they can name, and overlapping automations.' },
+      { title: 'Growing Teams', description: 'Stores moving from founder-run to a small team that needs clear ownership.' },
+      { title: 'Multi-Tool Operations', description: 'Stores whose orders, returns and reviews cross several tools and a spreadsheet.' },
+      { title: 'Stores Adding AI', description: 'Owners trying Sidekick, Composer or AI agents who want review steps in place.' },
     ],
   },
 
   integrations: {
     eyebrow: 'Integrations',
-    heading: 'Connecting Your Store to Everything Else',
+    heading: 'Store Tools a Workflow Connects',
     paragraphs: [
-      'We connect your store to the helpdesk, email platform, spreadsheets and team chat you already use, through native connectors, APIs or webhooks where those tools offer access. Many store workflows involve several branches, such as different paths for gift, wholesale and international orders, which is where the visual scenario design on our [Make automation services](/platforms/make-automation-services) page is a good fit.',
-      'AI steps use models such as OpenAI, Claude or Gemini. Your fulfillment and inventory tools can often be included for passing order and status information. What can be connected in your setup is confirmed during the audit.',
+      'We work with the store platform and apps you already have, and add a workflow platform only where a job crosses tools that do not connect. Workflows are built in Shopify Flow, Zapier, Make or n8n, sometimes with [Airtable](/platforms/airtable-automation-services) as a review list or record of runs, using each tool’s API and webhooks where it offers them.',
+      'Connecting the store to accounts, warehouses or older systems is covered by our [AI integration services](/products/general-ai-automation/ai-integration-services). What can be connected in your set-up, and with what access, is confirmed during the audit.',
     ],
     groups: [
-      { label: 'Store Platforms', items: ['Shopify', 'WooCommerce'] },
-      { label: 'Helpdesks', items: ['Gorgias', 'Zendesk'] },
-      { label: 'Email Platforms', items: ['Klaviyo', 'Mailchimp'] },
-      { label: 'Workflow Platforms', items: ['Make', 'Zapier', 'n8n', 'Airtable'] },
-      { label: 'AI Models', items: ['OpenAI', 'Claude', 'Gemini'] },
-      { label: 'Connections', items: ['Spreadsheets', 'APIs', 'Webhooks', 'Custom code'] },
+      { label: 'Store Platforms', items: ['Shopify', 'WooCommerce', 'BigCommerce'] },
+      { label: 'Built-In Automation', items: ['Shopify Flow', 'Sidekick', 'WooCommerce AI', 'Action Scheduler'] },
+      { label: 'Email and SMS', items: ['Klaviyo', 'Mailchimp', 'Omnisend'] },
+      { label: 'Help Desk', items: ['Gorgias', 'Zendesk'] },
+      { label: 'Workflow', items: ['Zapier', 'Make', 'n8n', 'Airtable', 'Google Sheets', 'Slack'] },
     ],
   },
 
   whyUs: {
     eyebrow: 'Why Clickmasters',
-    heading: 'Why Build Your Store Workflows With Clickmasters',
+    heading: 'Why Set Up Your Store Automations With Clickmasters',
     intro:
-      'Clickmasters is an AI automation agency. We build store workflows in the platforms you own and hand them over with the documentation to run them.',
+      'Clickmasters is an AI automation agency. We do not sell a store app, so we can recommend the tool you already own and build only what it cannot do.',
     items: [
-      { title: 'We Learn Your Store First', description: 'We sit with the people who process orders and upload products before designing anything.' },
-      { title: 'Built Around Your Stack', description: 'We work with your store, helpdesk and email tools rather than asking you to switch.' },
-      { title: 'Apps Before Custom Builds', description: 'If an existing store app does the job well, we will recommend it instead of building one.' },
-      { title: 'Review Steps Included', description: 'Customer-facing drafts and money decisions have a human approval step from day one.' },
-      { title: 'Failure Alerts', description: 'If a connection breaks or a step fails, the workflow owner hears about it with the details attached.' },
-      { title: 'You Keep Everything', description: 'Workflows, accounts and documentation belong to you, and you pay usage costs directly.' },
+      { title: 'Store First', description: 'Flow and the apps you pay for are used before anything new is added.' },
+      { title: 'Duplicates Handled', description: 'Every workflow records the events it has processed and ignores repeats.' },
+      { title: 'Least Access', description: 'Connections ask for the smallest access the job needs.' },
+      { title: 'Tested Before Live', description: 'Odd cases and failures are tested, not just the normal order.' },
+      { title: 'Failures Reach a Person', description: 'Each workflow has a named owner and an alert route.' },
+      { title: 'You Own Everything', description: 'Accounts and workflows are in your name. You pay software costs directly.' },
     ],
   },
 
   gettingStarted: {
     eyebrow: 'Getting Started',
-    heading: 'How We Set Up Your First Store Workflows',
+    heading: 'How We Set Up Your Store Automations',
     intro:
-      'We begin with one or two workflows that remove the most copying and chasing from your team’s week. You approve the design before anything is built.',
+      'We start with a list of what already runs in your store. It begins with a [free automation audit](/free-automation-audit). If you want a wider plan for AI across the business first, our [AI strategy advisory](/services/ai-strategy-advisory) covers that.',
     steps: [
-      { title: 'Free Audit', description: 'We walk through a normal week in your store and list the repeated manual steps.' },
-      { title: 'Pick the First Workflows', description: 'We agree which workflows to build first and what a good result looks like.' },
-      { title: 'Design', description: 'Triggers, data, rules, AI steps and approval points are written down for you to sign off.' },
-      { title: 'Build and Connect', description: 'Workflows are built in your accounts and linked to the store and your other tools.' },
-      { title: 'Test and Launch', description: 'We run real-looking orders, products and messages through each path, then go live with your team watching.' },
-      { title: 'Handover', description: 'You receive the workflows, access and documentation, plus a list of sensible next candidates.' },
+      { title: 'Free Audit', description: 'We list your apps, workflows, Zaps and scenarios, with triggers, owners and access.' },
+      { title: 'Clean-Up Plan', description: 'Overlaps, unused apps and broken workflows are agreed for fixing or removal.' },
+      { title: 'Placement', description: 'Each job is placed in the store, an app, a platform or code.' },
+      { title: 'Build and Test', description: 'Workflows are built paused and tested with normal and odd cases.' },
+      { title: 'First Weeks Together', description: 'We watch the run history with you and adjust from what it shows.' },
+      { title: 'Handover', description: 'You get the automation list, alert routes and documented workflows.' },
     ],
-    note: 'Your written quote covers scope, platforms, deliverables, usage costs and timeline for each workflow.',
+    note: 'Your written quote covers scope, tools, deliverables, software costs and timeline. Software subscriptions are billed to you by each vendor.',
   },
 
   cta: {
-    bandHeading: 'Take the copying out of running your store',
-    heading: 'Let the Store Handle Its Own Admin',
+    bandHeading: 'Find out what your store’s automations are really doing',
+    heading: 'Run Your Store Automations Without the Surprises',
     description:
-      'Book a free, no-obligation store operations audit. We will look at how products, orders, returns and messages move between your tools, show which workflows would help most, and say plainly where automation is not worth it.',
+      'Book a free, no-obligation store automation audit. We will list what runs today, show the overlaps and gaps, and set out which tool should own each job.',
     primary: { text: 'Book a Free Audit', href: '/free-automation-audit' },
     secondary: { text: 'Contact the Team', href: '/contact' },
   },
 
   faqHeading: 'AI Ecommerce Automation Software: Common Questions',
-  faqSideText: 'Wondering which part of your store admin could run on its own? Book a free audit and we will map it with you.',
+  faqSideText: 'Not sure what your store’s automations are doing? Bring a list of your apps to a free audit and we will go through it with you.',
   faqs: [
     {
-      question: 'What is AI ecommerce automation software?',
+      question: 'What is the best ecommerce automation software?',
       answer:
-        'It is the layer of workflows that runs a store’s routine operations between the store platform and tools such as the helpdesk, email platform and spreadsheets, with AI handling steps like drafting product copy or reading customer emails. Clickmasters builds it on platforms you own.',
+        'Usually the automation already in your store platform, plus the automations inside the apps you use, with a workflow platform only for jobs that cross tools. The best choice is the one with the fewest moving parts for each job.',
     },
     {
-      question: 'How is this different from the apps in the Shopify App Store?',
+      question: 'Is Shopify Flow free?',
       answer:
-        'Store apps usually solve one task inside the store. Our workflows connect the store to your other tools and follow your own rules, such as skipping a review request when a ticket is open. Where an existing app already does the job, we will recommend it.',
+        'Shopify describes Flow as a free app on the Basic, Grow, Advanced and Plus plans. Its Send HTTP Request action, which calls outside services, is available on Grow, Advanced and Plus.',
     },
     {
-      question: 'Can AI write product descriptions for our store?',
+      question: 'Should I use Shopify Flow or Zapier?',
       answer:
-        'AI can draft titles and descriptions from supplier data and your style rules, and tidy attributes to consistent values. The drafts go into a review list, and a person edits and approves them before anything is published.',
+        'Use Flow for jobs that start and end inside Shopify, such as tags, holds and alerts. Use Zapier, Make or n8n when the job has to reach tools Flow cannot connect to. Many stores use both, with one owner per job.',
     },
     {
-      question: 'Does it work with WooCommerce as well as Shopify?',
+      question: 'Can AI build my store automations?',
       answer:
-        'Yes. We connect to both, along with helpdesks such as Gorgias and Zendesk and email platforms such as Klaviyo and Mailchimp. The specific connections available in your setup are confirmed during the audit.',
+        'It can draft them. Shopify’s Sidekick can build a Flow workflow from a description, and you review it and turn it on. Test it like any other workflow before it runs on live orders.',
     },
     {
-      question: 'Will the workflows approve returns or issue refunds automatically?',
+      question: 'Why did a customer get the same email twice?',
       answer:
-        'No. The workflow can capture the request, match it to the order, check your returns window and draft a reply. A person on your team approves the return and handles any refund in your usual process.',
+        'Usually two tools own the same job, such as the store and the email platform both sending cart emails, or a webhook arrived twice and the workflow acted on both. One owner per job and duplicate checks fix it.',
     },
     {
-      question: 'Can you automate abandoned-cart and review request emails?',
+      question: 'How do I test a workflow without affecting customers?',
       answer:
-        'Yes. Cart recovery sequences, post-purchase emails and review requests can be triggered from store events through your email platform, with conditions such as pausing a review request while a customer has an open complaint.',
+        'Use Shopify Flow’s test mode, which makes no changes to live store data, or a dev store for workflows that call other tools. Test duplicates, missing fields and failures, not just a normal order.',
     },
     {
-      question: 'Does this include shipping or fulfillment automation?',
+      question: 'What access should an app have to my store?',
       answer:
-        'No. Shipping, labels and fulfillment stay in your existing tools. Workflows can pass order details and status updates to and from them where those tools offer access.',
+        'Only what it needs. Check the access an app asks for before installing, prefer read-only where the job allows, and remove apps you no longer use. Shopify asks developers to request only the data their app needs.',
     },
     {
-      question: 'Should we use this or order processing automation?',
+      question: 'Do abandoned cart emails need consent?',
       answer:
-        'If you want many lighter workflows across the store, start here. If your main problem is checking, classifying and routing every order correctly, the order processing solution is a deeper build for that one area.',
+        'In the UK they are marketing, so they need consent or a valid soft opt-in, with a simple way to refuse in every message. In the US, CAN-SPAM requires a working opt-out and a postal address. Send them from your email platform, which keeps the consent records.',
     },
     {
-      question: 'Is this a subscription product?',
+      question: 'Can I offer a discount for reviews?',
       answer:
-        'No. We design and build the workflows on platforms in your own accounts. You pay the platform and AI usage costs directly and own the workflows and documentation after handover.',
+        'Under the FTC’s rule you cannot tie an incentive to a positive or negative review, and you cannot hide low-rated reviews while implying all reviews are shown. Ask every customer the same way.',
     },
     {
-      question: 'How do we get started?',
+      question: 'How much does ecommerce automation cost?',
       answer:
-        'Book a free audit. We review a normal week in your store, agree the first workflows and send a written quote covering scope, platforms, deliverables, usage costs and timeline.',
+        'It depends on what each tool counts, such as runs, tasks, contacts or orders, and how that grows with your volume. Cost each tool at today’s volume and three times it, and include the time to look after it.',
+    },
+    {
+      question: 'What should I do when I uninstall an app?',
+      answer:
+        'Turn off any workflows that used it, check the theme for code it added, remove its tags and metafields if nothing else uses them, and ask the vendor to confirm it has deleted your customers’ data.',
+    },
+    {
+      question: 'Do you sell an ecommerce automation app?',
+      answer:
+        'No. We set up and connect the store platform, apps and workflow tools you already use, and build workflows for the jobs they cannot do. Accounts and workflows stay in your name.',
     },
   ],
 };

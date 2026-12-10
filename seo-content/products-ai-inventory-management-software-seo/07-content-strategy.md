@@ -1,0 +1,5 @@
+# 07 · Content strategy
+
+**Angle:** choosing and running AI inventory tools in a small online store, data first: store native vs app, forecasting limits, the maths, overselling, reordering, counting, slow stock and accounting.
+
+**Structure:** intro (can AI manage inventory; sibling map) → Shopify native vs app (five states, POs, transfers, counts, reports on On hand since 1 Oct 2026; WooCommerce settings) → 12 features → 7-step set-up → benefits → AI forecasting: needs and failures (Sidekick, Cin7 ForesightAI, Brightpearl/Inventory Planner, Katana, Prediko, inFlow; stockouts, new products, promotions, back-testing) → spotlight: reorder point and safety stock worked through → extras: overselling; Stocky; purchase orders and lead times; stocktakes and cycle counts; dead stock; inventory accounting (US 471(c) $32M, 1.471-2, Form 970, Schedule C; UK BIM, cash basis, FRS 102, CA 2006 s.386); worked example (UK gift shop on Shopify and eBay); not worth it → audience → integrations → why us → getting started → 12 FAQs.
