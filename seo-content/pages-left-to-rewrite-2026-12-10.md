@@ -8,12 +8,12 @@ Scores are from the 9 December 2026 audit ([content-status-2026-12-09.md](conten
 
 | Group | Pages left | Score range |
 |---|---|---|
-| Product pages | 23 (15 done 10 Dec) | 78–88 |
+| Product pages | 17 (15 done 10 Dec, 6 done 11 Dec) | 78–88 |
 | Platform solution pages (with-*) | 21 | 82–93 |
 | Blog posts | 2 | 88–98 |
-| **Total to rewrite** | **46** | |
+| **Total to rewrite** | **40** | |
 
-Already done: all 11 product category pages and 31 product pages (now 97–100), plus the service, solution, platform and industry pages.
+Already done: all 11 product category pages and 37 product pages (now 97–100), plus the service, solution, platform and industry pages.
 
 ## 1. Product pages (38)
 
@@ -36,15 +36,15 @@ Every one of these also lacks a page-specific Open Graph image and has fewer tha
 | 13 | 82 | ~~ai-marketing-automation-software~~ | [https://clickmastersaiautomation.com/products/ai-marketing-automation/ai-marketing-automation-software](https://clickmastersaiautomation.com/products/ai-marketing-automation/ai-marketing-automation-software) | 2490 | **Done 10 Dec 2026: rewritten, now 100** |
 | 14 | 82 | ~~ai-email-automation~~ | [https://clickmastersaiautomation.com/products/ai-marketing-automation/ai-email-automation](https://clickmastersaiautomation.com/products/ai-marketing-automation/ai-email-automation) | 2554 | **Done 10 Dec 2026: rewritten, now 100** |
 | 15 | 82 | ~~ai-social-media-automation~~ | [https://clickmastersaiautomation.com/products/ai-marketing-automation/ai-social-media-automation](https://clickmastersaiautomation.com/products/ai-marketing-automation/ai-social-media-automation) | 2618 | **Done 10 Dec 2026: rewritten, now 100** |
-| 16 | 82 | ai-campaign-management-software | [https://clickmastersaiautomation.com/products/ai-marketing-automation/ai-campaign-management-software](https://clickmastersaiautomation.com/products/ai-marketing-automation/ai-campaign-management-software) | 2637 | under 3,500 words; OG image; under 15 internal links; secondary keywords |
-| 17 | 82 | ai-recruitment-software | [https://clickmastersaiautomation.com/products/ai-hr-recruitment/ai-recruitment-software](https://clickmastersaiautomation.com/products/ai-hr-recruitment/ai-recruitment-software) | 2725 | under 3,500 words; OG image; under 15 internal links; secondary keywords |
-| 18 | 82 | business-process-automation-software | [https://clickmastersaiautomation.com/products/ai-workflow-business-process-automation/business-process-automation-software](https://clickmastersaiautomation.com/products/ai-workflow-business-process-automation/business-process-automation-software) | 2728 | under 3,500 words; OG image; under 15 internal links; secondary keywords |
-| 19 | 82 | ai-task-automation | [https://clickmastersaiautomation.com/products/ai-workflow-business-process-automation/ai-task-automation](https://clickmastersaiautomation.com/products/ai-workflow-business-process-automation/ai-task-automation) | 2753 | under 3,500 words; OG image; under 15 internal links; secondary keywords |
-| 20 | 82 | enterprise-workflow-automation | [https://clickmastersaiautomation.com/products/ai-workflow-business-process-automation/enterprise-workflow-automation](https://clickmastersaiautomation.com/products/ai-workflow-business-process-automation/enterprise-workflow-automation) | 2659 | under 3,500 words; OG image; under 15 internal links; secondary keywords |
+| 16 | 82 | ~~ai-campaign-management-software~~ | [https://clickmastersaiautomation.com/products/ai-marketing-automation/ai-campaign-management-software](https://clickmastersaiautomation.com/products/ai-marketing-automation/ai-campaign-management-software) | 2637 | **Done 11 Dec 2026: rewritten, now 100** |
+| 17 | 82 | ~~ai-recruitment-software~~ | [https://clickmastersaiautomation.com/products/ai-hr-recruitment/ai-recruitment-software](https://clickmastersaiautomation.com/products/ai-hr-recruitment/ai-recruitment-software) | 2725 | **Done 11 Dec 2026: rewritten, now 100** |
+| 18 | 82 | ~~business-process-automation-software~~ | [https://clickmastersaiautomation.com/products/ai-workflow-business-process-automation/business-process-automation-software](https://clickmastersaiautomation.com/products/ai-workflow-business-process-automation/business-process-automation-software) | 2728 | **Done 11 Dec 2026: rewritten, now 100** |
+| 19 | 82 | ~~ai-task-automation~~ | [https://clickmastersaiautomation.com/products/ai-workflow-business-process-automation/ai-task-automation](https://clickmastersaiautomation.com/products/ai-workflow-business-process-automation/ai-task-automation) | 2753 | **Done 11 Dec 2026: rewritten, now 100** |
+| 20 | 82 | ~~enterprise-workflow-automation~~ | [https://clickmastersaiautomation.com/products/ai-workflow-business-process-automation/enterprise-workflow-automation](https://clickmastersaiautomation.com/products/ai-workflow-business-process-automation/enterprise-workflow-automation) | 2659 | **Done 11 Dec 2026: rewritten, now 100** |
 | 21 | 82 | ai-invoice-processing-software | [https://clickmastersaiautomation.com/products/ai-finance-accounting/ai-invoice-processing-software](https://clickmastersaiautomation.com/products/ai-finance-accounting/ai-invoice-processing-software) | 3395 | under 3,500 words; OG image; under 15 internal links; secondary keywords |
 | 22 | 82 | ai-expense-management-software | [https://clickmastersaiautomation.com/products/ai-finance-accounting/ai-expense-management-software](https://clickmastersaiautomation.com/products/ai-finance-accounting/ai-expense-management-software) | 3334 | under 3,500 words; OG image; under 15 internal links; secondary keywords |
 | 23 | 82 | ai-financial-automation | [https://clickmastersaiautomation.com/products/ai-finance-accounting/ai-financial-automation](https://clickmastersaiautomation.com/products/ai-finance-accounting/ai-financial-automation) | 3375 | under 3,500 words; OG image; under 15 internal links; secondary keywords |
-| 24 | 82 | ai-data-extraction-software | [https://clickmastersaiautomation.com/products/ai-document-data-intelligence/ai-data-extraction-software](https://clickmastersaiautomation.com/products/ai-document-data-intelligence/ai-data-extraction-software) | 3599 | title length; OG image; under 15 internal links; secondary keywords |
+| 24 | 82 | ~~ai-data-extraction-software~~ | [https://clickmastersaiautomation.com/products/ai-document-data-intelligence/ai-data-extraction-software](https://clickmastersaiautomation.com/products/ai-document-data-intelligence/ai-data-extraction-software) | 3599 | **Done 11 Dec 2026: rewritten from an SEO brief, now 100** |
 | 25 | 82 | enterprise-ai-agents | [https://clickmastersaiautomation.com/products/ai-agents-platforms/enterprise-ai-agents](https://clickmastersaiautomation.com/products/ai-agents-platforms/enterprise-ai-agents) | 3338 | under 3,500 words; OG image; under 15 internal links; secondary keywords |
 | 26 | 87 | ai-sales-automation-software | [https://clickmastersaiautomation.com/products/ai-sales-crm/ai-sales-automation-software](https://clickmastersaiautomation.com/products/ai-sales-crm/ai-sales-automation-software) | 2336 | under 3,500 words; OG image; under 15 internal links |
 | 27 | 87 | ai-crm-software | [https://clickmastersaiautomation.com/products/ai-sales-crm/ai-crm-software](https://clickmastersaiautomation.com/products/ai-sales-crm/ai-crm-software) | 2580 | under 3,500 words; OG image; under 15 internal links |

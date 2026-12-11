@@ -536,9 +536,40 @@ export default function ProductPage({
           <div className="pp-split">
             <div className="pp-main">
               <Prose paragraphs={x.paragraphs} />
+              {x.code && (
+                <figure className="pp-code">
+                  <figcaption className="pp-panel-title">{x.code.caption}</figcaption>
+                  <pre tabIndex={0} aria-label={x.code.caption}>
+                    <code className={`language-${x.code.language}`}>{x.code.content}</code>
+                  </pre>
+                </figure>
+              )}
             </div>
             <PointsPanel title="Key points" points={x.points} />
           </div>
+          {x.table && (
+            <div className="pp-table-wrap" tabIndex={0} role="region" aria-label={x.table.caption}>
+              <table className="pp-table">
+                <caption>{x.table.caption}</caption>
+                <thead>
+                  <tr>
+                    {x.table.columns.map((col) => (
+                      <th key={col} scope="col">{col}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {x.table.rows.map((row) => (
+                    <tr key={row[0]}>
+                      {row.map((cell, ci) =>
+                        ci === 0 ? <th key={ci} scope="row">{cell}</th> : <td key={ci}>{cell}</td>,
+                      )}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
         </Section>
       ))}
 

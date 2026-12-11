@@ -714,5 +714,14 @@ code, pre {
   .pp-step-dark { @apply grid grid-cols-[3rem_1fr] gap-x-4 border-t border-white/15 py-6; }
   .pp-step-num { @apply flex size-10 items-center justify-center border border-brand text-sm font-medium text-brand tabular-nums; }
   .pp-btn { @apply inline-flex items-center justify-center gap-2 bg-ink px-6 py-3.5 text-sm text-white transition-colors hover:bg-brand md:text-base; }
+  .pp-code { @apply mt-8 max-w-[68ch]; }
+  .pp-code pre { @apply overflow-x-auto border border-border bg-ink p-5 text-[0.8125rem] leading-relaxed text-white/90 md:p-6; }
+  .pp-table-wrap { @apply mt-12 overflow-x-auto border border-border bg-paper; }
+  .pp-table { @apply w-full min-w-[40rem] border-collapse text-left text-sm leading-relaxed; }
+  .pp-table caption { @apply eyebrow px-5 pt-5 pb-3 text-left text-xs text-muted-foreground; }
+  .pp-table th, .pp-table td { @apply border-t border-border px-5 py-3 align-top; }
+  .pp-table thead th { @apply display text-base font-normal text-ink; }
+  .pp-table tbody th { @apply font-medium text-ink; }
+  .pp-table td { @apply text-muted-foreground; }
   .pp-btn-ghost { @apply inline-flex items-center justify-center border border-ink px-6 py-3.5 text-sm font-medium text-ink transition-colors hover:bg-ink hover:text-white md:text-base; }
 }
