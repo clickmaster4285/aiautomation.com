@@ -77,6 +77,8 @@ export const roboticProcessAutomation: ServiceContent = {
         'Typical work for a bot:',
         '• Copying information between business applications that do not talk to each other.\n• Processing structured forms with the same fields every time.\n• Downloading files from portals and filing them in the right folders.\n• Updating CRM records from another system.\n• Entering invoices, orders or timesheets into an ERP.\n• Producing scheduled reports from systems that only show them on screen.\n• Routine onboarding steps, such as creating accounts in several systems.\n• Comparing records between two systems and listing the differences.',
         'RPA works best when the rules are predictable and the inputs are stable: the same screens, the same fields and clear rules for what counts as an exception. It is a poor fit when the process changes from case to case, when inputs are free text or varied documents, or when the systems already have reliable APIs that can be connected directly. In those cases a bot breaks more often and costs more to keep running than the alternatives below.',
+        'Combining RPA with AI, so that an AI step reads emails and documents and a bot enters the result into a system with no API, is often called intelligent automation. Our [intelligent process automation](/products/ai-workflow-business-process-automation/intelligent-process-automation) page covers that combination in depth.',
+        'RPA is common in regulated, system-heavy industries. Insurers use bots for claims and policy administration in older core systems, banks for account checks and reconciliations, and healthcare providers for eligibility and claim-status checks in payer portals. See [AI automation for healthcare](/industries/ai-automation-for-healthcare) and [AI automation for finance and accounting](/industries/ai-automation-for-finance-accounting).',
       ],
       figure: fig(
         'bot-anatomy',
@@ -517,7 +519,7 @@ export const roboticProcessAutomation: ServiceContent = {
         '• **Bot identities and role-based access.** Each bot gets its own account with only the access its task needs, never a person\'s login. That keeps its actions separate in audit logs. UiPath calls these robot accounts, and Microsoft recommends dedicated credentials for unattended runs.\n• **Secure credential storage.** Logins are kept in a vault and fetched at run time. Power Automate supports Azure Key Vault and CyberArk, and UiPath Orchestrator supports stores including Azure Key Vault, CyberArk, HashiCorp Vault and AWS Secrets Manager.\n• **Audit logs.** Every item, action and exception is logged with time and outcome, so you can see what each bot did.\n• **Human approval checkpoints.** Payments, approvals, changes to bank details and anything a customer will read wait for a person.\n• **Monitoring and alerts.** Failed runs, rising exception counts and stopped bots raise alerts to a named owner.\n• **Testing before production.** No bot reaches production without passing real past cases in a test environment.\n• **Change management.** Bot changes are tested and released like any software change, with a record of what changed.\n• **Backup and recovery.** Bot definitions are versioned, and the run guide covers what the team does by hand if a bot is down.\n• **Data retention.** Screenshots and logs are kept only as long as agreed, especially where they contain personal data.',
         'Two things bots should not do:',
         '• **Break a site\'s terms.** Some platforms prohibit automated access. LinkedIn\'s User Agreement, for example, forbids using "bots or other unauthorized automated methods to access the Services". We check each portal\'s terms before building and do not automate access that is prohibited.\n• **Take instructions from documents.** Where AI reads emails or documents before a bot enters the data, hidden text can try to steer it. OWASP ranks prompt injection first in its 2026 Top 10 for LLM applications. The AI step only extracts values, which are checked against your records, and it cannot trigger actions on its own.',
-        'Bots often handle personal data. Under GDPR Article 5(1)(c), processing should be limited to what is necessary, and Article 32 requires security appropriate to the risk. Separate bot accounts with limited access and logged actions support both. No platform or bot is secure or compliant by default: compliance depends on your setup and is confirmed for your project. We do not provide legal advice.',
+        'Bots often handle personal data. Under GDPR Article 5(1)(c), processing should be limited to what is necessary, and Article 32 requires security appropriate to the risk. Separate bot accounts with limited access and logged actions support both. The same applies to sector rules such as HIPAA for US health data, SOX controls over financial reporting and PCI DSS for card data: bot accounts, credential vaults and audit logs can support those controls, but they do not make a process compliant on their own. No platform or bot is secure or compliant by default: compliance depends on your setup and is confirmed for your project. We do not provide legal advice.',
       ],
     },
 
@@ -644,7 +646,7 @@ export const roboticProcessAutomation: ServiceContent = {
         {
           title: 'Single bot pilot',
           columns: [
-            'One task automated end to end, tested on real cases and run under supervision before it runs alone.',
+            'A proof of concept: one task automated end to end, tested on real cases and run under supervision before it runs alone.',
             'Teams new to RPA who want proof before scaling.',
           ],
         },
@@ -710,7 +712,7 @@ export const roboticProcessAutomation: ServiceContent = {
         {
           title: 'Work with Clickmasters',
           columns: [
-            'Feasibility first, production set-up, exceptions to people, monitoring and maintenance, in accounts you own.',
+            'An RPA development company that checks feasibility first, then builds for production: exceptions to people, monitoring and maintenance, in accounts you own.',
             'Costs more up front than a quick script. Needs time from the person who does the task today.',
           ],
         },
@@ -747,6 +749,11 @@ export const roboticProcessAutomation: ServiceContent = {
           title: 'How is RPA different from AI automation?',
           description:
             'RPA follows fixed rules on structured inputs. AI automation handles unstructured inputs such as emails and documents and makes probabilistic judgements that need checks. They work well together: AI reads and classifies, a bot or integration enters the data, and a person approves anything that matters.',
+        },
+        {
+          title: 'Do we need to replace our existing RPA bots to add AI?',
+          description:
+            'Usually not. AI can be added around a bot that already works: an AI step reads the emails or documents, its output is checked, and the existing bot enters the result as it does today. A bot only needs rebuilding if it is fragile, undocumented or built on a platform you are leaving. We review the existing bots first and tell you which to keep, which to fix and which to replace.',
         },
         {
           title: 'What is the difference between attended and unattended RPA?',

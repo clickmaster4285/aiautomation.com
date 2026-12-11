@@ -56,7 +56,7 @@ export const aiWorkflowAutomation: ServiceContent = {
       tone: 'ink',
       heading: 'AI Workflow Automation Services at a Glance',
       content: [
-        '• **What we do:** map one process, then build the workflow that runs it across your tools, with AI steps only where a rule cannot do the job.\n• **Typical workflows:** inbox triage and routing, enquiry to quote, document intake, approvals, record updates between apps, and scheduled summaries.\n• **Where it runs:** on [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services), [n8n](/platforms/n8n-automation-services), inside your CRM, or in code, in accounts you own.\n• **Who decides:** your team approves anything that commits money, changes a customer record in a way that matters, or goes out under your name.\n• **Where it fits:** one part of our [AI process automation services](/services/ai-automation). Start with a [free automation audit](/free-automation-audit).',
+        '• **What we do:** as an AI automation agency, we map one process, then build the workflow that runs it across your tools, with AI steps only where a rule cannot do the job. A small business can start with a single workflow; larger teams usually plan several.\n• **Typical workflows:** inbox triage and routing, enquiry to quote, document intake, approvals, record updates between apps, and scheduled summaries.\n• **Where it runs:** on [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services), [n8n](/platforms/n8n-automation-services), inside your CRM, or in code, in accounts you own.\n• **Who decides:** your team approves anything that commits money, changes a customer record in a way that matters, or goes out under your name.\n• **Where it fits:** one part of our [AI process automation services](/services/ai-automation). Start with a [free automation audit](/free-automation-audit).',
       ],
     },
 
@@ -142,8 +142,70 @@ export const aiWorkflowAutomation: ServiceContent = {
       heading: 'Example: An Enquiry-to-Quote Workflow, Step by Step',
       content: [
         'Take a commercial cleaning company that receives quote requests through its website form and by email. Today an office manager reads each one, looks up whether the site is in the service area, types it into the CRM, works out a rough price and emails the owner for approval. Requests that arrive on Friday afternoon wait until Monday.',
-        '1. **Trigger:** a form submission or a new email in the quotes inbox starts the workflow.\n2. **AI step:** a model reads the request and returns structured fields: site type, approximate size, cleaning frequency, postcode and any special requirements. If a field is missing, it says so rather than guessing.\n3. **Checks:** the postcode is checked against the service-area list, and the fields against the values the CRM accepts. Anything that fails goes to the office manager with the problem highlighted.\n4. **CRM:** the contact and deal are created or updated, with the original message attached, so nobody retypes it.\n5. **Quote draft:** your pricing rules, not the model, calculate the price range. The AI drafts a covering email in your tone.\n6. **Approval:** the owner gets the draft and the details in one message, and approves, edits or rejects it. Nothing goes to the customer without that step.\n7. **Follow-up and log:** once the quote is sent, a reminder task is set for the follow-up, and the run is logged with every value it used.',
-        'The same pattern, read, check, act, approve, log, applies to most workflows we build. Industry pages show other versions, for example in [real estate](/industries/ai-automation-for-real-estate), [healthcare](/industries/ai-automation-for-healthcare) and [e-commerce](/industries/ai-automation-for-ecommerce).',
+        '1. **Trigger:** a form submission or a new email in the quotes inbox starts the workflow.\n2. **AI step:** a model, for example from OpenAI, Anthropic or Google, chosen for the task, reads the request and returns structured fields: site type, approximate size, cleaning frequency, postcode and any special requirements. If a field is missing, it says so rather than guessing.\n3. **Checks:** the postcode is checked against the service-area list, and the fields against the values the CRM accepts. Anything that fails goes to the office manager with the problem highlighted.\n4. **CRM:** the contact and deal are created or updated, with the original message attached, so nobody retypes it.\n5. **Quote draft:** your pricing rules, not the model, calculate the price range. The AI drafts a covering email in your tone.\n6. **Approval:** the owner gets the draft and the details in one message, and approves, edits or rejects it. Nothing goes to the customer without that step.\n7. **Follow-up and log:** once the quote is sent, a reminder task is set for the follow-up, and the run is logged with every value it used.',
+        'The same pattern, read, check, act, approve, log, applies to most workflows we build. The next section shows how it looks in different industries.',
+      ],
+    },
+
+    // ========== BY INDUSTRY ==========
+    {
+      type: 'grid',
+      eyebrow: 'By industry',
+      tone: 'secondary',
+      heading: 'AI Workflow Automation by Industry',
+      subheading:
+        'The pattern stays the same; the inputs, rules and approval points change. These are typical starting points, scoped to your process in the audit.',
+      columns: ['Industry', 'Typical workflows', 'Learn more'],
+      items: [
+        {
+          title: 'Finance and accounting',
+          columns: [
+            'Invoice and receipt intake prepared for review, client document chasing, and month-end reminders and checklists.',
+            '[AI automation for finance and accounting](/industries/ai-automation-for-finance-accounting)',
+          ],
+        },
+        {
+          title: 'Real estate',
+          columns: [
+            'Enquiry triage, lead routing to the right agent, viewing bookings and follow-up reminders.',
+            '[AI automation for real estate](/industries/ai-automation-for-real-estate)',
+          ],
+        },
+        {
+          title: 'Healthcare',
+          columns: [
+            'Appointment requests, reminders and form intake, with each step given only the patient data it needs.',
+            '[AI automation for healthcare](/industries/ai-automation-for-healthcare)',
+          ],
+        },
+        {
+          title: 'Law firms',
+          columns: [
+            'New enquiry intake, document requests to clients and matter updates, with lawyers approving anything that is advice.',
+            '[AI automation for law firms](/industries/ai-automation-for-law-firms)',
+          ],
+        },
+        {
+          title: 'E-commerce',
+          columns: [
+            'Support inbox triage, order exceptions, returns and product listing updates across the store and its apps.',
+            '[AI automation for e-commerce](/industries/ai-automation-for-ecommerce)',
+          ],
+        },
+        {
+          title: 'SaaS',
+          columns: [
+            'Trial and onboarding hand-offs, support ticket routing, and keeping the CRM and billing system in step.',
+            '[AI automation for SaaS](/industries/ai-automation-for-saas)',
+          ],
+        },
+        {
+          title: 'Professional services',
+          columns: [
+            'Proposal and onboarding paperwork, timesheet reminders and scheduled client reports.',
+            '[AI automation for professional services](/industries/ai-automation-for-professional-services)',
+          ],
+        },
       ],
     },
 
@@ -240,6 +302,7 @@ export const aiWorkflowAutomation: ServiceContent = {
       heading: 'Is This Workflow Worth Automating? Five Questions',
       content: [
         'Not every workflow should be automated, and the ones that should are not always the most annoying ones. We ask these questions about each candidate in the audit, in this order. A workflow that fails the first two is better written down and simplified than automated.',
+        'To estimate what a workflow costs you today, we multiply how often it runs by how long each run takes, then add the time spent fixing errors and chasing missed items. That figure is an estimate, not a promise. Before we build, we record your baseline, such as volume, handling time and error rate, so the result after launch is measured against your own numbers rather than an industry average.',
         'For a broader comparison of fixed workflows and AI agents that decide their own steps, see [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation). For platform trade-offs in more depth, see [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).',
       ],
       figure: fig(
@@ -326,7 +389,7 @@ export const aiWorkflowAutomation: ServiceContent = {
       heading: 'Reliability, Security and AI Risk in Automated Workflows',
       content: [
         'An automated workflow acts on your behalf many times a day, often when nobody is watching. Most problems come from four places, and each has a design answer:',
-        '• **Retries that create duplicates.** Platforms retry failed runs for you. Zapier\'s Autoreplay retries an errored run up to five times over roughly ten and a half hours, and Make automatically retries runs that hit rate limits, connection errors or timeouts up to eight times. That is helpful, but a retried "create" step can create a second invoice or a second contact. We match records by ID before creating anything, so a retry updates rather than duplicates.\n• **AI output that looks right but is not.** OpenAI\'s Structured Outputs (August 2024) and Anthropic\'s structured outputs (generally available since 4 February 2026) make a model return data in the exact shape a workflow expects. The shape being right does not make the values right, so we still check them against allowed values and existing records, and send anything uncertain to a person.\n• **Instructions hidden in the text the AI reads.** The OWASP Top 10 for LLM Applications 2026, published in August 2026, lists prompt injection first, excessive agency third and improper output handling tenth. An email that an AI step reads can contain instructions, so AI steps in our workflows read and draft but cannot send, pay, delete or change permissions on their own, and their output is never run as code or used unchecked.\n• **Access and data spread across tools.** Every connection holds credentials to one of your apps. We give each one the narrowest access it needs, keep credentials in your accounts, and send an AI model only the fields a task needs. Each tool in a workflow that handles personal data should be covered by your data protection agreements, and we confirm which apply during discovery.',
+        '• **Retries that create duplicates.** Platforms retry failed runs for you. Zapier\'s Autoreplay retries an errored run up to five times over roughly ten and a half hours, and Make automatically retries runs that hit rate limits, connection errors or timeouts up to eight times. That is helpful, but a retried "create" step can create a second invoice or a second contact. We match records by ID before creating anything, so a retry updates rather than duplicates.\n• **AI output that looks right but is not.** OpenAI\'s Structured Outputs (August 2024) and Anthropic\'s structured outputs (generally available since 4 February 2026) make a model return data in the exact shape a workflow expects. The shape being right does not make the values right, so we still check them against allowed values and existing records, and send anything uncertain to a person.\n• **Instructions hidden in the text the AI reads.** The OWASP Top 10 for LLM Applications 2026, published in August 2026, lists prompt injection first, excessive agency third and improper output handling tenth. An email that an AI step reads can contain instructions, so AI steps in our workflows read and draft but cannot send, pay, delete or change permissions on their own, and their output is never run as code or used unchecked.\n• **Access and data spread across tools.** Every connection holds credentials to one of your apps. We give each one the narrowest access it needs, keep credentials in your accounts, and send an AI model only the fields a task needs, masking or removing personal details where the task does not need them. Each tool in a workflow that handles personal data should be covered by your data protection agreements, and we confirm which apply during discovery.',
         'Cost is a risk too. AI steps and platform usage are charged per use, so a loop or a sudden rise in volume shows up on the invoice. We set usage alerts and, where the platform allows, limits on AI steps per run.',
         'Platform details above are correct as of December 2026 and change often, so check them again before you rely on them. Formal compliance, such as GDPR or HIPAA, is a shared responsibility that depends on your setup and is confirmed for your project. We do not provide legal advice.',
       ],
@@ -430,7 +493,7 @@ export const aiWorkflowAutomation: ServiceContent = {
         {
           title: 'Fix and take over',
           columns: [
-            'A review of workflows you or someone else already built, with failures, duplicates and missing alerts fixed and documented',
+            'A review of workflows you or someone else already built, with failures, duplicates and missing alerts fixed and documented, or moved to a better-suited platform, for example from Zapier to Make or n8n',
             'Businesses with automations nobody fully understands any more',
           ],
         },
@@ -482,7 +545,7 @@ export const aiWorkflowAutomation: ServiceContent = {
         {
           title: 'Work with Clickmasters',
           columns: [
-            'Process mapping, build, testing, monitoring and documentation from one team. Platform-neutral. Built and documented in accounts you own',
+            'A done-for-you service: process mapping, build, testing, monitoring and documentation from one team, rather than a consultant who only advises. Platform-neutral. Built and documented in accounts you own',
             'Costs more up front than doing it yourself. Needs time from the people who run the process. Not worth it for rare or unstable workflows',
           ],
         },
@@ -524,6 +587,11 @@ export const aiWorkflowAutomation: ServiceContent = {
           title: 'Do you use Zapier, Make or n8n?',
           description:
             'All three, plus CRM-native workflows and custom code. We choose per workflow, based on your apps, the complexity of the logic, expected volume, running cost and where your data is allowed to go. n8n can be self-hosted when data must stay on your infrastructure. If you already use a platform and it fits, we build on it rather than moving you.',
+        },
+        {
+          title: 'Do you work with businesses in the US, UK and Pakistan?',
+          description:
+            'Yes. We work remotely with businesses in the United States, the United Kingdom and Pakistan, and build in your own accounts, so it does not matter where your team sits. Data protection rules, such as the UK GDPR or US state privacy laws, depend on your setup and the data involved, and the requirements are confirmed for your project. We do not provide legal advice.',
         },
         {
           title: 'Can you fix automations someone else built?',

@@ -18,3 +18,6 @@ Page: /industries/ai-automation-for-finance-accounting. First rewritten on 8 Dec
 | 11-page-content.md | Full page text (generated from the content file) |
 
 To regenerate the diagrams, run `node scripts/content-images/generate.mjs finance-accounting-industry`, then sync the `fig()` heights in `content/Industries/finance-accounting.ts`.
+
+
+**11 Dec 2026, research-based update:** fresh SERP and competitor analysis (8 queries, 7 competitors) in 02. Added: capacity framing (5 of 7 competitors), AP software vs our builds (one sentence), and 3 FAQs answered by method only (AI reading accuracy, AI training on client data, implementation time), so 19 FAQs in total. Not added, needs the owner: proof, timelines, support terms, price bands, tax-software builds. Score 100.

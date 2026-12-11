@@ -55,7 +55,7 @@ Accounting firm automation looks much the same whether the firm is a CPA firm, a
 • **Taking on a client.** An enquiry arrives. Someone checks the scope, collects identity documents, runs due diligence, drafts an engagement letter, chases the signature, sets up the portal and client record, and schedules the recurring jobs and deadlines. Each step touches a different system and most of the details are typed more than once.
 • **Doing the work.** Documents are requested and chased, often several times. Transactions are coded and accounts reconciled. Work goes to a reviewer, comes back with notes, and goes out for client approval and signature. Then the job is filed, invoiced and closed, while the client emails to ask where things are.
 
-Most of those steps repeat for every client and follow rules the firm already uses. The waiting between them is where the hours go and where clients notice. The judgements, such as whether a client is acceptable, how a transaction should be treated or whether a return is ready, are where automation should stop.
+Most of those steps repeat for every client and follow rules the firm already uses. The waiting between them is where the hours go and where clients notice. The judgements, such as whether a client is acceptable, how a transaction should be treated or whether a return is ready, are where automation should stop. Taking the chasing and retyping off your staff frees their time for review and advisory work. How much time depends on your volumes, so the audit estimates it from your own figures rather than promising a number.
 
 ![Where work piles up in an accounting firm. Taking on a client: the enquiry is logged once with its scope noted; identity and anti-money-laundering documents are collected and a person decides; the engagement letter is drafted and e-signed; the client portal, folders and client record are set up; and recurring jobs and deadlines are scheduled. Doing the work: documents are requested and chased; coding and reconciliation matches are drafted; a reviewer works from a queue with the context attached; the client approves and the firm files; and invoices and client queries are routed. Advice, judgements, sign-off and anything that moves money stay with people.](/images/industries/ai-automation-for-finance-accounting/firm-workload-1920.webp)
 
@@ -144,7 +144,7 @@ The workflows below cover both corporate finance teams and small business financ
 • **Posting after approval.** Only approved invoices are posted to the accounting system as bills, with the original document attached.
 • **Never automated.** Approving an invoice on a person’s behalf, releasing a payment, and changing supplier bank details. A bank detail change always goes to a person, who confirms it by phone on a number already on file.
 
-The invoice side is covered in depth by our [AI invoice processing software](/products/ai-finance-accounting/ai-invoice-processing-software) page and the [invoice automation](/solutions/invoice-automation) solution.
+The invoice side is covered in depth by our [AI invoice processing software](/products/ai-finance-accounting/ai-invoice-processing-software) page and the [invoice automation](/solutions/invoice-automation) solution. This is different from buying a separate AP software product or outsourcing payables to a service provider: we build the workflow around the accounting system and approval rules you already have, and your team keeps every approval.
 
 **Accounts receivable.** Receivables work is mostly follow-up:
 
@@ -428,6 +428,18 @@ It can be built securely: role-based, least-privilege access, credentials owned 
 ### Does Section 7216 affect automation?
 
 It can. Preparers generally need the taxpayer’s knowing and voluntary consent, in the form set by Revenue Procedure 2013-14, to use or disclose return information for other purposes, and consent before disclosure to a preparer outside the US. Your counsel confirms whether a new tool needs consent.
+
+### How accurate is AI at reading invoices and financial documents?
+
+It depends on the documents: clean digital invoices read more reliably than scans, photos or unusual layouts. So we do not quote a single accuracy figure. Every extracted value is checked before it is used: totals must add up, the supplier must match your records, and the invoice must not be a duplicate. Anything that fails a check or that the model is unsure about goes to a person. In testing we run your own documents through the workflow and measure how often reviewers have to correct it.
+
+### Is our clients' financial data used to train AI models?
+
+It depends on the AI provider, the plan and the settings, and the terms for consumer chat apps and business API plans often differ. During discovery we check the current terms of each AI provider in the workflow, choose a plan and settings where your data is not used for training, and record that in the documentation. Only the fields a task needs are sent to the model.
+
+### How long does finance automation implementation take?
+
+It depends on how many processes and approval paths are involved, which systems need connecting, how quickly access is granted and whether AI steps are needed. Firms with a busy season usually build before it starts rather than during it. The timeline is set in your proposal after discovery, and workflows are switched on in stages, with closer human checks at first.
 
 ### How much does finance automation implementation cost?
 

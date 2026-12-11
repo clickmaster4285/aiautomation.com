@@ -69,7 +69,7 @@ Most store automation does not need AI. We use the simplest tool that does the j
 | API and webhook integrations | Moving data between systems exactly, as soon as something happens. | A new order creates a sales record in the accounting tool. | Reading free text or deciding what a message means. |
 | Rule-based workflow automation | Multi-step processes with clear conditions and approvals. | A return inside the window and under a value limit is approved; others go to a person. | Messages and documents that vary every time. |
 | AI-powered workflow automation | Reading messages, classifying tickets and drafting replies or listings. | AI reads an email, finds the order and drafts a reply for the agent. | Anything a rule or API can do more cheaply and reliably. |
-| AI agents and chat | Conversations that look up orders and policies within set permissions. | A chat assistant answers "where is my order?" from live data and hands off when unsure. | Refunds, fraud, pricing or supplier decisions on its own. |
+| AI agents and chat | Conversations that look up orders and policies within set permissions. Unlike a scripted chatbot that follows fixed menus, an AI agent can understand free text, look things up and take limited actions. | A chat assistant answers "where is my order?" from live data and hands off when unsure. | Refunds, fraud, pricing or supplier decisions on its own. |
 
 ## How E-commerce Automation Connects Your Store and Tools
 
@@ -102,7 +102,7 @@ Six common workflows, step by step. Illustrations of typical builds, not client 
 
 | Workflow | Trigger and data | Steps and systems | Exceptions and who approves | What changes for the team |
 |---|---|---|---|---|
-| Order status ("where is my order?") | A customer message; order and tracking data from the store and carrier. | The message is matched to the order, the live status and tracking link are pulled, and a reply is sent or drafted in the help desk. | Stuck parcels, delivered-but-not-received claims and repeat complaints go to an agent with the history. | Agents stop looking up routine orders by hand. |
+| Order status ("where is my order?", or WISMO) | A customer message; order and tracking data from the store and carrier. | The message is matched to the order, the live status and tracking link are pulled, and a reply is sent or drafted in the help desk. | Stuck parcels, delivered-but-not-received claims and repeat complaints go to an agent with the history. | Agents stop looking up routine orders by hand. |
 | Delivery-delay notices | A daily check of orders past their promised ship date or held for stock. | Late orders are listed, a notice with the new date and a cancel option is sent, and replies are logged against the order. | Cancellations go to the team to approve the refund. | Late orders are found by a rule rather than by a complaint. |
 | Automated returns management | A return request from a form or portal; the order and your return policy. | The request is checked against the window and exclusions, approved by rule or routed, then tracked until the item is checked in. | High-value items, repeat returners and anything outside policy go to a person, who releases the refund. | No returns waiting in a shared inbox. |
 | Support ticket routing | Each new ticket in the help desk. | AI reads the message and suggests a category and priority; rules route it to the right queue and attach the order. | Low-confidence categories and upset customers go to a person first. | Tickets reach the right person without manual sorting. |
@@ -216,7 +216,7 @@ The team still handles the hard conversations. What changes is that the routine 
 
 *Eyebrow: Our process*
 
-Every project follows the same six phases. Each one ends with a gate you sign off before the next begins, and nothing goes live in your store without your approval. How long it takes depends on the number of processes and tools and the state of your data, so the timeline is agreed in the proposal. We avoid switching on new automations during your peak trading weeks.
+Every project follows the same six phases. Each one ends with a gate you sign off before the next begins, and nothing goes live in your store without your approval. How long it takes depends on the number of processes and tools and the state of your data, so the timeline is agreed in the proposal. We avoid switching on new automations during your peak trading weeks. Before launch we agree how success will be measured, such as first-response time, the share of questions resolved without a person, refund handling time and error rate, and record your current figures so the results are compared with your own baseline.
 
 ![Six phases of an e-commerce automation project with the gate after each: discovery reviews tickets, orders, returns and tools to find where work piles up (gate: first process agreed); design sets data sources, rules, messages, approvals and costs (gate: you approve the design and wording); build works in your store and tools in test mode (gate: runs on test orders); testing uses past orders, edge cases and failures (gate: your team signs off); launch switches on one process at a time, outside peak weeks (gate: named owner and alerts on); and monitoring tracks errors, hand-offs and complaints.](/images/industries/ai-automation-for-ecommerce/process-phases-1920.webp)
 
@@ -306,6 +306,10 @@ It depends on the state of your data, how many processes and channels are involv
 ### How long does implementation take?
 
 It depends on the number of processes and tools, and how clean your order and product data is. A single delay-notice rule is much quicker than returns across several channels. The timeline is agreed in the proposal, and new automations are launched outside your peak weeks.
+
+### How do you measure whether e-commerce automation is working?
+
+We agree the measures before launch and record your current figures, so results are compared with your own store rather than an industry average. Typical measures are first-response time, the share of order and returns questions resolved without a person, how often customers ask again, refund handling time, errors and hand-offs. We review them after launch and adjust rules, wording and hand-off points.
 
 ### How is customer data protected?
 

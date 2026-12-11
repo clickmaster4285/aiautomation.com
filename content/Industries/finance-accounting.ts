@@ -163,7 +163,7 @@ export const financeAccounting: ServiceContent = {
       content: [
         'Accounting firm automation looks much the same whether the firm is a CPA firm, a bookkeeping firm or a tax practice, because the work is recurring and deadline-driven. The same client comes back every month, quarter or year, and every job follows a pattern the firm already knows. That makes most of the admin around it predictable, which is what automation needs. The work sits in two halves:',
         '• **Taking on a client.** An enquiry arrives. Someone checks the scope, collects identity documents, runs due diligence, drafts an engagement letter, chases the signature, sets up the portal and client record, and schedules the recurring jobs and deadlines. Each step touches a different system and most of the details are typed more than once.\n• **Doing the work.** Documents are requested and chased, often several times. Transactions are coded and accounts reconciled. Work goes to a reviewer, comes back with notes, and goes out for client approval and signature. Then the job is filed, invoiced and closed, while the client emails to ask where things are.',
-        'Most of those steps repeat for every client and follow rules the firm already uses. The waiting between them is where the hours go and where clients notice. The judgements, such as whether a client is acceptable, how a transaction should be treated or whether a return is ready, are where automation should stop.',
+        'Most of those steps repeat for every client and follow rules the firm already uses. The waiting between them is where the hours go and where clients notice. The judgements, such as whether a client is acceptable, how a transaction should be treated or whether a return is ready, are where automation should stop. Taking the chasing and retyping off your staff frees their time for review and advisory work. How much time depends on your volumes, so the audit estimates it from your own figures rather than promising a number.',
       ],
       figure: fig(
         'firm-workload',
@@ -280,7 +280,7 @@ export const financeAccounting: ServiceContent = {
       content: [
         '**Accounts payable.** Most of the time in payables goes on getting a supplier invoice from an inbox into the ledger, correctly and once:',
         '• **Intake and extraction.** Invoices arriving by email, supplier portal or upload are picked up in one place, and the invoice number, supplier, dates, amounts, tax, line items and any purchase order reference are extracted.\n• **Supplier and duplicate checks.** The supplier is matched to your vendor records, and an invoice number the same supplier has sent before is stopped before it is entered twice.\n• **Matching.** Where purchase orders are used, the invoice is compared with the order, and with the goods receipt for three-way matching where your system records receipts. Differences beyond your tolerances go to an exception queue with the reason shown.\n• **Approval routing.** Invoices are routed to the budget holder or approver your rules name, by amount, department or entity, with reminders and escalation when they wait.\n• **Posting after approval.** Only approved invoices are posted to the accounting system as bills, with the original document attached.\n• **Never automated.** Approving an invoice on a person’s behalf, releasing a payment, and changing supplier bank details. A bank detail change always goes to a person, who confirms it by phone on a number already on file.',
-        'The invoice side is covered in depth by our [AI invoice processing software](/products/ai-finance-accounting/ai-invoice-processing-software) page and the [invoice automation](/solutions/invoice-automation) solution.',
+        'The invoice side is covered in depth by our [AI invoice processing software](/products/ai-finance-accounting/ai-invoice-processing-software) page and the [invoice automation](/solutions/invoice-automation) solution. This is different from buying a separate AP software product or outsourcing payables to a service provider: we build the workflow around the accounting system and approval rules you already have, and your team keeps every approval.',
         '**Accounts receivable.** Receivables work is mostly follow-up:',
         '• **Invoices from approved records.** Customer invoices are generated from approved orders, contracts or time records, not typed again.\n• **Reminders and tracking.** Payment reminders go out on an agreed schedule, outstanding invoices are tracked by customer and age, and payment status updates when money is matched.\n• **Queries and escalation.** Customer questions about invoices are routed to the right person, and overdue accounts are escalated to the credit controller or account owner at agreed points.\n• **Reporting.** Receivables are reported by customer, age and owner from the ledger, not from a spreadsheet.\n• **Never automated.** Credit limits, payment plans, write-offs and any change to where customers pay. Automation does not make credit decisions.',
         'Receivables and the connections between your CRM and accounting system are covered on [AI financial automation](/products/ai-finance-accounting/ai-financial-automation).',
@@ -638,6 +638,21 @@ export const financeAccounting: ServiceContent = {
           title: 'Does Section 7216 affect automation?',
           description:
             'It can. Preparers generally need the taxpayer’s knowing and voluntary consent, in the form set by Revenue Procedure 2013-14, to use or disclose return information for other purposes, and consent before disclosure to a preparer outside the US. Your counsel confirms whether a new tool needs consent.',
+        },
+        {
+          title: 'How accurate is AI at reading invoices and financial documents?',
+          description:
+            'It depends on the documents: clean digital invoices read more reliably than scans, photos or unusual layouts. So we do not quote a single accuracy figure. Every extracted value is checked before it is used: totals must add up, the supplier must match your records, and the invoice must not be a duplicate. Anything that fails a check or that the model is unsure about goes to a person. In testing we run your own documents through the workflow and measure how often reviewers have to correct it.',
+        },
+        {
+          title: 'Is our clients\' financial data used to train AI models?',
+          description:
+            'It depends on the AI provider, the plan and the settings, and the terms for consumer chat apps and business API plans often differ. During discovery we check the current terms of each AI provider in the workflow, choose a plan and settings where your data is not used for training, and record that in the documentation. Only the fields a task needs are sent to the model.',
+        },
+        {
+          title: 'How long does finance automation implementation take?',
+          description:
+            'It depends on how many processes and approval paths are involved, which systems need connecting, how quickly access is granted and whether AI steps are needed. Firms with a busy season usually build before it starts rather than during it. The timeline is set in your proposal after discovery, and workflows are switched on in stages, with closer human checks at first.',
         },
         {
           title: 'How much does finance automation implementation cost?',

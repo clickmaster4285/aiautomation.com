@@ -34,3 +34,14 @@
 4. Re-verify platform billing facts in January 2027 (file 06).
 
 **11 Dec 2026 re-audit:** the brief's duplicate sections and statistics came from the pre-5 Dec page and are not live. This pass: ownership wording made precise, AI agents distinction added, platform facts re-verified (Zapier "Professional", Make built-in AI credits, n8n licence wording, OWASP "August 2026"), GDPR citations removed as unverifiable, keywords field trimmed. Score 92 → 97. See 01 and 06.
+
+**11 Dec 2026, research-based update:** fresh competitor analysis (8 queries, 8 agency pages) and keyword discovery (24 searches) are appended to 02 and 03. Added:
+- an "AI Workflow Automation by Industry" grid with 7 industries linking to the industry pages
+- an audit estimate and baseline paragraph
+- named AI providers
+- masking of personal data before AI steps
+- platform migration under "Fix and take over"
+- "AI automation agency", "small business", "done-for-you" and "consultant", each once
+- a markets FAQ (13 FAQs in total)
+
+Not added, needs the owner: proof (testimonials, case studies), timeline ranges, a running-cost estimate offer, NDA, and support terms after launch. Score is 97 (URL slug ceiling).

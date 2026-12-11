@@ -27,3 +27,8 @@ Long tail answered in sections and FAQs: what financial processes can AI automat
 - financial process automation, automated financial reporting, accounts receivable automation → /products/ai-finance-accounting/ai-financial-automation
 - invoice automation → /solutions/invoice-automation
 - bookkeeping software → /products/ai-finance-accounting/ai-bookkeeping-software
+
+
+## Keyword discovery re-run, 11 Dec 2026
+
+See the 11 Dec section at the end of 02-competitor-research.md (one combined research file: observed terms, clusters by page type, recommended terms). No search volumes.

@@ -48,6 +48,10 @@ Typical work for a bot:
 
 RPA works best when the rules are predictable and the inputs are stable: the same screens, the same fields and clear rules for what counts as an exception. It is a poor fit when the process changes from case to case, when inputs are free text or varied documents, or when the systems already have reliable APIs that can be connected directly. In those cases a bot breaks more often and costs more to keep running than the alternatives below.
 
+Combining RPA with AI, so that an AI step reads emails and documents and a bot enters the result into a system with no API, is often called intelligent automation. Our [intelligent process automation](/products/ai-workflow-business-process-automation/intelligent-process-automation) page covers that combination in depth.
+
+RPA is common in regulated, system-heavy industries. Insurers use bots for claims and policy administration in older core systems, banks for account checks and reconciliations, and healthcare providers for eligibility and claim-status checks in payer portals. See [AI automation for healthcare](/industries/ai-automation-for-healthcare) and [AI automation for finance and accounting](/industries/ai-automation-for-finance-accounting).
+
 ![Anatomy of a production RPA bot: work arrives in a queue, the bot signs in with credentials from a vault, reads the screen and finds the record, enters or updates values, checks the result on screen, sends anything it cannot complete to a named person with a screenshot, and logs every item, with alerts when a run fails.](/images/services/robotic-process-automation/bot-anatomy-1920.webp)
 
 *What separates a production bot from a demo: credentials in a vault, a check after every step, and exceptions sent to people.*
@@ -237,7 +241,7 @@ Two things bots should not do:
 • **Break a site's terms.** Some platforms prohibit automated access. LinkedIn's User Agreement, for example, forbids using "bots or other unauthorized automated methods to access the Services". We check each portal's terms before building and do not automate access that is prohibited.
 • **Take instructions from documents.** Where AI reads emails or documents before a bot enters the data, hidden text can try to steer it. OWASP ranks prompt injection first in its 2026 Top 10 for LLM applications. The AI step only extracts values, which are checked against your records, and it cannot trigger actions on its own.
 
-Bots often handle personal data. Under GDPR Article 5(1)(c), processing should be limited to what is necessary, and Article 32 requires security appropriate to the risk. Separate bot accounts with limited access and logged actions support both. No platform or bot is secure or compliant by default: compliance depends on your setup and is confirmed for your project. We do not provide legal advice.
+Bots often handle personal data. Under GDPR Article 5(1)(c), processing should be limited to what is necessary, and Article 32 requires security appropriate to the risk. Separate bot accounts with limited access and logged actions support both. The same applies to sector rules such as HIPAA for US health data, SOX controls over financial reporting and PCI DSS for card data: bot accounts, credential vaults and audit logs can support those controls, but they do not make a process compliant on their own. No platform or bot is secure or compliant by default: compliance depends on your setup and is confirmed for your project. We do not provide legal advice.
 
 ## Why a Good Bot Stops Instead of Guessing
 
@@ -332,7 +336,7 @@ Every engagement starts with the free consultation. Scope and terms are agreed p
 | Engagement | What you get | Best for |
 |---|---|---|
 | Free RPA consultation | A review of your repetitive screen work, with a plain answer on bot, integration or leave it. | Teams that want an outside view before spending anything. |
-| Single bot pilot | One task automated end to end, tested on real cases and run under supervision before it runs alone. | Teams new to RPA who want proof before scaling. |
+| Single bot pilot | A proof of concept: one task automated end to end, tested on real cases and run under supervision before it runs alone. | Teams new to RPA who want proof before scaling. |
 | Managed RPA services | Bots built, hosted or managed, monitored and fixed for you under an agreed service level and a monthly plan. | Businesses without in-house RPA developers. |
 | Rescue and take over | Existing bots reviewed, stabilised and documented, then run by us or handed back. | Bots that break often or never reached production. |
 | Advisory only | Task assessment, platform choice and a design your own team can build. See [AI strategy and advisory](/services/ai-strategy-advisory). | Companies with internal developers. |
@@ -359,7 +363,7 @@ Three common routes to working bots, compared on the points buyers ask about mos
 |---|---|---|
 | Build bots in-house | Lowest cash cost if you already hold licences. Your team knows the screens and exceptions. | Bots often run on one person's laptop with their login. When that person is away or the screen changes, the work stops. |
 | Hire a freelance RPA developer | Quick to start for a single, well-defined bot. | Monitoring, credentials and fixes after a screen change are often outside the engagement. |
-| Work with Clickmasters | Feasibility first, production set-up, exceptions to people, monitoring and maintenance, in accounts you own. | Costs more up front than a quick script. Needs time from the person who does the task today. |
+| Work with Clickmasters | An RPA development company that checks feasibility first, then builds for production: exceptions to people, monitoring and maintenance, in accounts you own. | Costs more up front than a quick script. Needs time from the person who does the task today. |
 
 ## Related Services and Guides
 
@@ -385,6 +389,10 @@ Rule-based screen work with stable inputs: copying data between systems, invoice
 ### How is RPA different from AI automation?
 
 RPA follows fixed rules on structured inputs. AI automation handles unstructured inputs such as emails and documents and makes probabilistic judgements that need checks. They work well together: AI reads and classifies, a bot or integration enters the data, and a person approves anything that matters.
+
+### Do we need to replace our existing RPA bots to add AI?
+
+Usually not. AI can be added around a bot that already works: an AI step reads the emails or documents, its output is checked, and the existing bot enters the result as it does today. A bot only needs rebuilding if it is fragile, undocumented or built on a platform you are leaving. We review the existing bots first and tell you which to keep, which to fix and which to replace.
 
 ### What is the difference between attended and unattended RPA?
 

@@ -182,7 +182,7 @@ export const ecommerce: ServiceContent = {
         {
           title: 'AI agents and chat',
           columns: [
-            'Conversations that look up orders and policies within set permissions.',
+            'Conversations that look up orders and policies within set permissions. Unlike a scripted chatbot that follows fixed menus, an AI agent can understand free text, look things up and take limited actions.',
             'A chat assistant answers "where is my order?" from live data and hands off when unsure.',
             'Refunds, fraud, pricing or supplier decisions on its own.',
           ],
@@ -217,7 +217,7 @@ export const ecommerce: ServiceContent = {
       columns: ['Workflow', 'Trigger and data', 'Steps and systems', 'Exceptions and who approves', 'What changes for the team'],
       items: [
         {
-          title: 'Order status ("where is my order?")',
+          title: 'Order status ("where is my order?", or WISMO)',
           columns: [
             'A customer message; order and tracking data from the store and carrier.',
             'The message is matched to the order, the live status and tracking link are pulled, and a reply is sent or drafted in the help desk.',
@@ -485,7 +485,7 @@ export const ecommerce: ServiceContent = {
       tone: 'paper',
       heading: 'How We Automate an Online Store: Six Phases, Each With a Gate',
       content: [
-        'Every project follows the same six phases. Each one ends with a gate you sign off before the next begins, and nothing goes live in your store without your approval. How long it takes depends on the number of processes and tools and the state of your data, so the timeline is agreed in the proposal. We avoid switching on new automations during your peak trading weeks.',
+        'Every project follows the same six phases. Each one ends with a gate you sign off before the next begins, and nothing goes live in your store without your approval. How long it takes depends on the number of processes and tools and the state of your data, so the timeline is agreed in the proposal. We avoid switching on new automations during your peak trading weeks. Before launch we agree how success will be measured, such as first-response time, the share of questions resolved without a person, refund handling time and error rate, and record your current figures so the results are compared with your own baseline.',
       ],
       figure: fig(
         'process-phases',
@@ -601,6 +601,11 @@ export const ecommerce: ServiceContent = {
           title: 'How long does implementation take?',
           description:
             'It depends on the number of processes and tools, and how clean your order and product data is. A single delay-notice rule is much quicker than returns across several channels. The timeline is agreed in the proposal, and new automations are launched outside your peak weeks.',
+        },
+        {
+          title: 'How do you measure whether e-commerce automation is working?',
+          description:
+            'We agree the measures before launch and record your current figures, so results are compared with your own store rather than an industry average. Typical measures are first-response time, the share of order and returns questions resolved without a person, how often customers ask again, refund handling time, errors and hand-offs. We review them after launch and adjust rules, wording and hand-off points.',
         },
         {
           title: 'How is customer data protected?',
