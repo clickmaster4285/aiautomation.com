@@ -1,0 +1,7 @@
+# 07 · Content strategy
+
+**Angle:** a vendor-neutral, technically specific page about the data: which fields from which documents, checked how and delivered where, with Clickmasters as the builder of custom workflows (not a SaaS vendor). SERP gaps used: no competitor shows JSON output, names validation checks, compares template/LLM/document AI neutrally, or explains delivery into ERP/CRM.
+
+**Structure:** hero → what it is (buy vs build) → document to data model (structured/semi/unstructured) → capabilities → PO walkthrough → benefits → AI plus rules (OpenAI and Google caveats) → spotlight: spreadsheet data extraction → extras: document types table (7 types: source, fields, validation, destination, review), PO extraction into the ERP, worked example JSON, why values are never trusted automatically (8 checks, Azure and Google confidence, A2I maintenance mode), PDF extraction (digital vs scanned, n8n no OCR, model PDF input, tables), invoices and bank statements, contracts/shipping/forms, extraction vs OCR vs processing, template vs AI (table), LLM vs document AI (table, renames, data terms), security (OWASP LLM01, no compliance claims), industries (8, 5 linked), fit → audience → integrations (native/API/webhook/custom/RPA, verified connector coverage) → why us → getting started → CTA (what the audit delivers) → 15 FAQs.
+
+**Tone:** plain English, short paragraphs, vendor-neutral, every third-party fact sourced, no statistics or prices.

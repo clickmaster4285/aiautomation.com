@@ -30,3 +30,13 @@
 | Six-step delivery | similar to the site's six phases | **Aligned** with the six phases and gates |
 
 The hero image `/images/robotic.png` is no longer used by this page. The file was not deleted.
+
+## 11 Dec 2026 re-audit (before the revision)
+
+Brief reported GSC 8 impressions, 0 clicks. Inspected the content file, the pillar components, the local build and the live page.
+
+- **Live page = the 5 Dec rewrite.** No case studies or testimonials exist on the live page or in the code; the brief's "duplicate case studies and testimonials" describe the pre-5 Dec page.
+- **Apparent duplication** in a text extraction is the marquee strip (four copies, three `aria-hidden`) and the shared table component (desktop table plus mobile cards). Both are intended; neither was changed.
+- **Title** "Robotic Process Automation (RPA) Services" split the primary phrase (scorer: primary keyword not in title).
+- **Gaps against the brief:** no section listing the five services; no department use cases with human-review points; comparison limited to API/RPA/AI; attended vs unattended only in a paragraph; no Blue Prism or Robocorp status; no platform-type guidance; process lacked "what you provide" and deliverables; governance missing audit logs, approval checkpoints, backup, retention and change management; no return formula; CTA did not say what to prepare.
+- **Score:** 87/100 (`seo-score-svc.mjs`): fails on title phrase, URL slug and secondary keyword coverage (4/9).

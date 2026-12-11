@@ -1,38 +1,50 @@
 # 06 · Fact check and evidence
 
-Every factual claim on the page, with its source. Checked on 8 December 2026 using official or primary sources only. Confidence: High = stated directly by the official source.
+Re-verified 11 December 2026 on primary sources (nothing carried over from the 8 Dec check). Sources marked "linked" are linked from the page.
 
-| # | Claim on the page | Source | Confidence |
-|---|---|---|---|
-| 1 | The FTC Mail, Internet, or Telephone Order Merchandise Rule covers most goods ordered online; sellers need a reasonable basis to ship within the stated time, or 30 days if none is stated | FTC, Business Guide to the Mail, Internet, or Telephone Order Merchandise Rule (ftc.gov) | High |
-| 2 | If they cannot ship on time, sellers must notify before the time passes, give a revised date or say none is known, and offer cancellation with a prompt refund; otherwise cancel and refund | Same guide | High |
-| 3 | EU Consumer Rights Directive: 14-day right of withdrawal for most distance contracts | Directive 2011/83/EU; European Commission consumer rights page | High |
-| 4 | Since 19 June 2026, online traders must offer a withdrawal function labelled "withdraw from contract here" or equivalent, with a confirmation step and acknowledgement on a durable medium | Directive (EU) 2023/2673, new Article 11a (EUR-Lex); European Commission consumer rights directive page | High |
-| 5 | The UK has its own 14-day cancellation rules | Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013 | High |
-| 6 | EU GPSR has applied since 13 December 2024; online offers must show manufacturer name and contact, EU responsible person where relevant, product identifiers, a picture, and warnings or safety information where needed | Regulation (EU) 2023/988, Art. 19; Commission guidelines and FAQ (EUR-Lex, Safety Gate) | High |
-| 7 | European Accessibility Act applies to e-commerce services from 28 June 2025; micro-enterprises providing services are exempt | Directive (EU) 2019/882; Commission EAA Q&A | High (national details vary) |
-| 8 | FTC rule on consumer reviews and testimonials took effect 21 October 2024; bans fake reviews, conditioned review buying and review suppression | FTC press release (Aug 2024) and Q&A (ftc.gov) | High |
-| 9 | UK: fake reviews and concealed incentivised reviews became banned practices under the DMCC Act on 6 April 2025; publishers must take reasonable and proportionate steps to prevent and remove them | CMA208 Fake reviews guidance (gov.uk), CMA blog | High |
-| 10 | Baymard: average documented cart abandonment about 70% (70.22%), an unweighted average of 50 studies from 2006 to 2025; many shoppers were just browsing | Baymard Institute, cart abandonment rate list (baymard.com) | High (figure is an average of third-party studies; page says so) |
-| 11 | Since February 2024, Gmail and Yahoo require bulk senders to authenticate, offer one-click unsubscribe and keep spam complaints low | Google Email sender guidelines; Yahoo Sender Hub (used and checked on the marketing automation hub) | High |
-| 12 | Klaviyo prices paid plans by active profiles | Klaviyo help centre, "How Klaviyo billing works" | High (which profiles count has changed; page states basis only) |
-| 13 | Gorgias counts a billable ticket when a message is sent from the help desk; AI Agent interactions are billed as well | Gorgias docs, "How you're billed for using Gorgias"; Gorgias pricing | High |
-| 14 | Shopify Flow is free on Basic, Grow, Advanced and Plus; Send HTTP Request needs Grow or above | Shopify Help Center, Shopify Flow | High |
-| 15 | Shopify Scripts stopped running on 30 June 2026; custom apps using Shopify Functions need Plus, other plans use public apps | Shopify developer changelog; Shopify Help Center (transitioning to Functions); shopify.dev migration guide | High |
-| 16 | PCI DSS v4 requirements for payment page script management and change detection (6.4.3, 11.6.1) took effect 31 March 2025 | PCI Security Standards Council blog and information supplement | High |
+## Laws and rules
 
-## Left out or stated generally
+| Claim on the page | Source | Status |
+|---|---|---|
+| FTC Mail, Internet, or Telephone Order Merchandise Rule: reasonable basis to ship; 30 days if no time stated; delay notice with revised date or none known; option to cancel; refunds generally within seven working days after cancellation; exclusions include seeds and plants, C.O.D. orders and services | ftc.gov Business Guide to the rule (linked) | Confirmed; refund timing and exclusions **added** |
+| EU 14-day right of withdrawal from distance contracts | Consumer Rights Directive Art 9 (consolidated text, Publications Office) | Confirmed |
+| EU withdrawal function since 19 June 2026: label "withdraw from contract here" or equally clear; continuously available during the period; confirmation step "confirm withdrawal"; acknowledgement on a durable medium with its content, date and time | CRD Art 11a (inserted by Directive (EU) 2023/2673), consolidated text; Commission CRD page (linked) | Confirmed; **corrected** (confirmation label, acknowledgement content) |
+| UK cancellation period ends 14 days after the goods arrive; refunds generally within 14 days of getting the goods back or proof of return; no UK withdrawal-button rule | Consumer Contracts Regulations 2013 regs 29, 30, 34 (linked) | Confirmed; **corrected** wording |
+| GPSR applies from 13 December 2024; Article 19 online-offer information | Regulation (EU) 2023/988 (linked) | Confirmed |
+| European Accessibility Act applies to e-commerce services from 28 June 2025; micro-enterprise exemption for services | Your Europe accessibility page (linked) | Confirmed |
+| EU rules on environmental claims, durability and repair information entered into application on 27 September 2026 | Commission CRD page (Directive (EU) 2024/825) | **New** |
+| FTC consumer reviews and testimonials rule effective 21 October 2024; bans fake reviews, sentiment-conditioned incentives, review suppression | FTC rule Q&A page (linked); FTC warning letters press release 22 Dec 2025 | Confirmed |
+| UK fake and hidden incentivised reviews banned from 6 April 2025 | DMCC Act 2024 Schedule 20 (linked); CMA fake reviews guidance (4 Apr 2025) | Confirmed |
+| CAN-SPAM opt-outs honoured within 10 business days | FTC CAN-SPAM compliance guide (linked) | Confirmed |
+| UK PECR reg 22 consent for marketing email to individuals; soft opt-in for existing customers | legislation.gov.uk (linked) | Confirmed. DUAA 2025 changes in force 5 Feb 2026 (charity soft opt-in, enforcement) noted, not stated on page |
+| Gmail/Yahoo bulk sender rules since February 2024; Gmail enforcement stepped up November 2025 | support.google.com/mail/answer/81126 (linked); senders.yahooinc.com | Confirmed; **updated** |
+| PCI DSS v4 payment-page script requirements effective 31 March 2025; SAQ A merchants with an embedded payment form must confirm protection against script attacks; redirect merchants need not | PCI SSC FAQ on SAQ A eligibility for scripts (linked); PCI SSC blog | Confirmed; **refined** |
+| Baymard: 70.22% average from 50 studies published 2006–2025 | baymard.com cart abandonment list, updated 28 Oct 2026 (linked) | **Updated** (was about 70%) |
+| EU GDPR for EU customers; UK GDPR for UK customers | legislation.gov.uk | Confirmed |
 
-- **All prices** (Gorgias per-ticket and AI rates, Klaviyo plan prices, Shopify plan prices): billing basis only.
-- **Adoption statistics** from vendor pages (for example "84% of ecommerce businesses") and Shopify's small-business AI figures.
-- **FTC click-to-cancel rule:** vacated by the Eighth Circuit on 8 July 2025 and back in rulemaking; not relevant enough to a store page and unsettled, so left out.
-- **Per-violation penalty amounts** under the FTC rules: adjusted yearly, left out.
-- **WISMO share of tickets:** no primary source, so the page says "most" in general terms and the audit measures it per store.
-- **Return rates and return-fraud figures:** industry estimates vary; left out.
-- **Shopify forum claim** about legacy Thank You page removal dates: not confirmed officially; left out.
+## Platforms
 
-## Re-check
+| Claim on the page | Source | Status |
+|---|---|---|
+| Shopify Flow on Basic, Grow, Advanced and Plus; Send HTTP request on Grow and above | help.shopify.com Shopify Flow | Confirmed |
+| Shopify Messaging, formerly Shopify Email; abandoned checkout and cart automations; uses Flow for full functionality | help.shopify.com | **New** (renamed) |
+| Shopify Scripts retired 30 June 2026; custom apps with Functions need Plus; public apps on all plans | help.shopify.com; shopify.dev | Confirmed |
+| Shopify Admin API rate limits by calculated query cost, higher on higher plans | shopify.dev | Confirmed |
+| WooCommerce webhooks for order events and REST API | woocommerce.com docs | Confirmed (exact topic names not stated) |
+| BigCommerce webhooks for order events and APIs; developer docs moved to docs.bigcommerce.com | BigCommerce developer docs | Confirmed; **changed** (docs site) |
+| Gorgias: ticket fee plus a fee when AI Agent resolves a ticket | gorgias.com pricing and docs | **Updated** |
+| Zendesk AI agents billed per automated resolution | support.zendesk.com | Confirmed |
+| Klaviyo email priced by active profiles | klaviyo.com | Confirmed |
+| Zapier bills by task, Make by credits (since August 2025), n8n by execution; Shopify and WooCommerce connectors in all three; Zapier's Shopify app needs Professional or higher; its WooCommerce connection needs a paid WooCommerce extension | zapier.com, make.com, n8n.io | Confirmed; Make **changed** |
 
-- EU withdrawal function implementation guidance by member state (2027).
-- Shopify Flow plan features and Functions rules (January 2027).
-- Gorgias and Klaviyo billing definitions (January 2027).
+## Removed or not stated (unverified)
+
+- UK PECR fine levels after the Data (Use and Access) Act.
+- The EU member-state transposition deadline for the withdrawal function.
+- Exact Shopify and WooCommerce webhook topic names beyond order events.
+- Shopify Flow "Run code" plan limits.
+- The Shopify Agentic plan and Autopilot (verified, but not needed on this page).
+
+## Not used
+
+Statistics about Clickmasters, prices, client names, testimonials, case results, partner status or certifications. Competitor statistics recorded in file 02.

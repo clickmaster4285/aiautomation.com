@@ -39,3 +39,11 @@ No paid keyword tool was available in this session; terms come from the SERP, re
 | AI shopping assistant | /products/ai-ecommerce-automation/ai-shopping-assistant |
 | customer support automation, help desk automation | /solutions/customer-support-automation |
 | marketing automation | /solutions/marketing-automation |
+
+## 11 Dec 2026 revision
+
+No volumes, difficulty or rankings were collected or invented. Web search tool results (not Google) show platform vendors holding the head and how-to terms, app vendors holding support and returns terms, and service intent only on "ecommerce automation services" and "Shopify automation services" (mostly freelance marketplaces).
+
+Keyword string now: ai automation for ecommerce; ai automation for ecommerce businesses; ecommerce automation services; ai automation for online stores; ecommerce workflow automation; ecommerce operations automation; ecommerce business automation; automated returns management; woocommerce automation.
+
+Dropped from the string: ecommerce back office automation, online retail automation, automation for online retailers (never covered naturally). Not targeted: Shopify automation (services) (product hub), ecommerce customer support/service automation (/solutions/customer-support-automation), order processing automation (product child).

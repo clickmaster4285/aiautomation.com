@@ -32,3 +32,19 @@ The full page text is in file 11 and the live source is `content/Industries/ecom
 - "shipping label generation" and "fulfillment workflows" as things we build (conflict with the product hub's scope)
 - Generic hero image `/images/ecommerce-hero.png` (file not deleted)
 - Nine icons outside the allowed set
+
+## 11 Dec 2026 revision
+
+| Field | Value | Length |
+|---|---|---|
+| Title | AI Automation for E-commerce Businesses \| Clickmasters (unchanged; the brief's suggestion matched) | 54 |
+| Meta | AI automation for e-commerce: orders, customer support, returns, product listings and follow-ups automated in your store and tools, with people in charge. | 154 |
+| H1 | AI Automation for E-commerce: Automate Orders, Support and Store Operations | |
+
+The brief's meta suggestion did not contain the primary keyword, so it was adapted.
+
+[CONFIRM] for Clickmasters:
+1. "We design, build, connect and maintain" automation for online stores, including support after launch.
+2. BigCommerce stores are in scope (named in the tools table and the hero lists Shopify and WooCommerce).
+3. Ticket classification and AI-drafted replies in Gorgias or Zendesk as a service.
+4. The audit deliverables listed in the CTA: workflow review, integration options, data readiness, approval and exception points, priorities and initial cost considerations.

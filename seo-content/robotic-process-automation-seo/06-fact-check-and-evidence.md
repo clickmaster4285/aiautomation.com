@@ -1,33 +1,45 @@
-# 06 — Fact check and evidence
+# 06 · Fact check and evidence
 
-All facts were checked on 5 Dec 2026 against primary sources. Only high-confidence items are on the page.
+Re-verified 11 December 2026 on primary pages (nothing carried over from the 5 Dec check). Research notes with verbatim quotes are kept outside the repo.
 
-## Used on the page
+## Platforms
 
-| Claim on page | Source | Date | Confidence |
-|---|---|---|---|
-| Power Automate Premium $15/user/month paid yearly (attended RPA); Process $150/bot/month (unattended); Hosted Process $215/bot/month; one bot runs one unattended flow at a time | microsoft.com/power-platform/products/power-automate/pricing | checked 5 Dec 2026 | High (US list prices) |
-| Desktop flows built and run by hand at no extra cost on Windows 10/11; cloud, scheduled and unattended runs are paid | learn.microsoft.com …/desktop-flows/getting-started-freeorg; …/requirements | 8 May 2025; 24 Mar 2026 | High. The page avoids an unqualified "free" |
-| Unattended runs need a machine with all users signed out; Power Automate locks the screen while running | learn.microsoft.com …/run-unattended-desktop-flows | 31 Aug 2026 | High |
-| UiPath plans: Community (free), Basic from $25/month, Standard and Enterprise on request; Basic "changing"; positioned as agentic automation | uipath.com/pricing | checked 5 Dec 2026 | High (prices may change) |
-| Automation Anywhere markets an "Agentic Process Automation" platform; no published price | automationanywhere.com | checked 5 Dec 2026 | High. The $750/month figure is from a 2020 press release and is **not** used |
-| EY 2016: "seen as many as 30 to 50% of initial RPA projects fail… This isn't a reflection of the technology" | EY, Get ready for robots (2016), eyfinancialservicesthoughtgallery.ie PDF | 2016 | High that the quote exists. The page presents it as EY's observation, not a statistic |
-| Credentials in a vault (Azure Key Vault, CyberArk / UiPath Orchestrator credential assets) | learn.microsoft.com …/desktop-flow-coding-guidelines/secure-your-data; docs.uipath.com …/get-robot-credential | 29 Aug 2026 | High |
-| Power Automate fallback selectors; UiPath Object Repository centralises UI elements | learn.microsoft.com …/desktop-flows/ui-elements; docs.uipath.com …/about-object-repository | 14 May 2026; v2026.10 | High |
-| Microsoft agent for virtual desktops: native element access on Windows RDP, RemoteApp and Citrix; other platforms not supported | learn.microsoft.com …/desktop-flows/virtual-desktops | 31 Aug 2026 | High |
-| LinkedIn User Agreement forbids "bots or other unauthorized automated methods to access the Services" | linkedin.com/legal/user-agreement §8.2 | effective 3 Nov 2025 | High |
-| OWASP Top 10 for LLM Applications 2026: LLM01 Prompt Injection | genai.owasp.org/llm-top-10 | Aug 2026 | High |
-| GDPR Art. 5(1)(c) data minimisation; Art. 32 security of processing | GDPR | 2016 | High |
+| Claim on the page | Source | Status |
+|---|---|---|
+| Power Automate Premium $15 per user per month, paid yearly; includes attended desktop flows | microsoft.com Power Automate pricing (viewed 11 Dec 2026); Learn "Types of Power Automate licenses" (22 Sep 2026) | Confirmed |
+| Process plan $150 per bot per month; Hosted Process $215 per bot per month, paid yearly; a bot runs one unattended desktop flow at a time | Same | Confirmed |
+| Building and running desktop flows locally (attended) needs no paid licence; cloud triggers, sharing and unattended need paid licences | Learn licence types (Free licence), licensing FAQ (1 Dec 2026), Power Automate for desktop prerequisites | Confirmed |
+| Unattended runs need a machine with all users signed out; the screen stays locked | Learn "Run unattended desktop flows" (1 Sep 2026) | Confirmed |
+| Azure Key Vault and CyberArk credentials for desktop flows | Microsoft Learn | Confirmed |
+| Fallback selectors tried in a defined order | Microsoft Learn | Confirmed |
+| Agent for virtual desktops: RDP, RemoteApp, Citrix; other platforms not supported | Microsoft Learn | Confirmed |
+| UiPath Community free; Basic from $25 per month; Standard and Enterprise through sales; "Basic is evolving", "An updated plan offering is coming soon"; positioned as agentic automation | uipath.com/pricing (viewed 11 Dec 2026) | Confirmed; **changed** (Basic plan flag) |
+| UiPath attended and unattended automation definitions; Orchestrator credential stores (Azure Key Vault, CyberArk, HashiCorp Vault, AWS Secrets Manager and others); Object Repository | docs.uipath.com | Confirmed |
+| Automation Anywhere: agentic process automation positioning; no published price; licensing in Automation Credits | automationanywhere.com home; docs.automationanywhere.com licences | Confirmed; **changed** (positioning) |
+| SS&C Blue Prism: backed by SS&C; Enterprise and Cloud (managed SaaS); several deployment options; no published price; Next Generation now WorkHQ | blueprism.com home, products, FAQ; documentation.blueprism.com "Next Generation to WorkHQ changes" (15 Oct 2026) | Confirmed; **changed** (WorkHQ). Rename date not stated (snippet only) |
+| Robocorp acquired by Sema4.ai (early 2024); robocorp.com redirects to sema4.ai; open-source RPA Framework remains on GitHub | sema4.ai blog 22 Apr 2024; HTTP 301; github.com/robocorp/rpaframework | Confirmed; **changed** (new row) |
 
-## Checked but not used
+## Rules, risk and governance
 
-| Item | Why not |
-|---|---|
-| SS&C completed the Blue Prism acquisition on 16 Mar 2022 | Accurate, but Blue Prism is not in the platform table |
-| UiPath agentic platform launch (30 Apr 2025), Maestro | Not needed beyond "markets itself around agentic automation" |
-| Gartner RPA market forecast (Aug 2022), and agentic AI "over 40% cancelled by 2027" (Jun 2025) | Gartner pages returned 403, so these are low confidence |
-| UiPath Citrix extension wording | The page returned 404 and the wording is from a search snippet. The page relies on the Microsoft source |
+| Claim on the page | Source | Status |
+|---|---|---|
+| RPA works through application user interfaces, similar to a human user | Microsoft Learn; UiPath docs | Confirmed |
+| EY: "seen as many as 30 to 50% of initial RPA projects fail" … "isn't a reflection of the technology" | EY "Get ready for robots" (© 2016 EYGM), hosted on EY Ireland's thought-gallery site | Confirmed (not found on ey.com) |
+| LinkedIn User Agreement forbids "bots or other unauthorized automated methods to access the Services" | linkedin.com/legal/user-agreement, s.8.2, effective 3 Nov 2025 | Confirmed |
+| OWASP 2026 Top 10 for LLM Applications ranks prompt injection first | genai.owasp.org (2026 edition, Aug 2026) | Confirmed |
+| GDPR Art 5(1)(c) data minimisation; Art 32 security of processing | legislation.gov.uk | Confirmed |
+| UiPath robot accounts; Microsoft dedicated credentials for unattended runs | docs.uipath.com; Microsoft Learn | Confirmed |
+| UiPath does not retry business exceptions by default | docs.uipath.com (queues and exceptions) | Confirmed |
 
-## Re-check
+## Not stated (unverified or conflicting)
 
-Re-check in **March 2027**: Power Automate and UiPath prices (UiPath Basic is "changing"), and Automation Anywhere pricing.
+- Power Automate trial length (30 days on the pricing page, 90 on Learn).
+- Current Automation Anywhere attended/unattended Bot Runner licence terms (legacy docs, snippet only).
+- "Least privilege" as a vendor quote (neither vendor's docs used the phrase; the page states it as our practice).
+- A default retention period for desktop flow run history.
+- A primary-source standard definition of RPA (IEEE 2755 page has none public; Gartner blocked).
+- The date of Blue Prism's WorkHQ rename.
+
+## Not used
+
+Any statistics about Clickmasters, prices for Clickmasters, client names, results, testimonials, certifications or partner status. Competitor statistics from file 02.

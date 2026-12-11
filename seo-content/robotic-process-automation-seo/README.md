@@ -1,41 +1,41 @@
 # Robotic Process Automation service page: /services/robotic-process-automation
 
-**Status:** rewritten and verified on the local dev server, 5 Dec 2026. Not committed or deployed. Fourth of the 11 service-page rewrites.
+**Status:** rewritten 5 Dec 2026 (committed and live). Revised 11 Dec 2026 from a 20-phase SEO brief; the revision is verified on a local production build and is not committed or deployed.
 
-| | |
-|---|---|
-| URL | `/services/robotic-process-automation` (AI Services menu → AI Automation) |
-| Title | Robotic Process Automation (RPA) Services \| Clickmasters (56 chars; was 68) |
-| Meta | 154 chars (was 184) |
-| H1 | Robotic Process Automation Services for Systems With No API |
-| Primary keyword | robotic process automation services / RPA services (volume not available) |
-| Size | 3,803 body words; 13 FAQs; 4 diagrams plus OG |
-| Links | 50 in-copy links to 25 destinations (was 0); 74 internal hrefs, all 200 |
-| SEO score | 48 → 89 (self-assessed). Competitors: 78, 75, 70 |
+| | 5 Dec version | 11 Dec revision |
+|---|---|---|
+| Title | Robotic Process Automation (RPA) Services \| Clickmasters | Robotic Process Automation Services (RPA) \| Clickmasters (56) |
+| Meta | 154 chars | 158 chars, primary keyword first |
+| H1 | …for Systems With No API | Robotic Process Automation Services for Business Workflows |
+| Visible words (scorer) | 6,407 | 9,367 |
+| FAQs | 13 | 15 |
+| Unique internal links in copy | 25 | 27 |
+| Scripted SEO score (`seo-score-svc.mjs`) | 87/100 | 97/100 (the remaining 3 points need "services" in the URL, which must not change) |
 
-## What changed
+GSC at the time of the brief: 8 impressions, 0 clicks.
 
-- **Removed as unapproved:**
-  - five testimonials attributed to named people;
-  - three case studies;
-  - "USA-based support";
-  - keyword stuffing such as "robotic RPA services" (full list in file 01).
-- **Kept and rewritten:** RPA as a service, production readiness, contact-centre use, and taking over stalled bots.
-- **Added:**
-  - "RPA is the last option" positioning, with an API/RPA/AI decision table;
-  - a platforms table with dated prices;
-  - five questions to decide whether RPA fits;
-  - a sourced security section (credential vaults, selectors, Citrix, unattended machines, terms of service, prompt injection, GDPR);
-  - an "AI agents vs RPA" FAQ.
+## What the 11 Dec revision changed
 
-## Code touched
+- Title keeps the exact phrase "robotic process automation services"; H1 and intro broadened from "systems with no API" to business workflows, while still recommending integrations where APIs exist.
+- **Added:** the five services (consulting, development, implementation, integration, managed RPA); a department use-case table with what goes to a person; a five-way comparison (RPA, API, AI workflow automation, document processing, AI agents); attended vs unattended table; Blue Prism and open-source/coded rows in the platform table; a platform-type and selection section; an eight-stage implementation table (what we do, what you provide, deliverable); a governance list; a "why a good bot stops" reliability section; cost drivers and a return formula based on the client's own figures; a "what to bring" CTA.
+- **Changed:** "RPA as a service" folded into "managed RPA services"; CTA text "Book a Free RPA Consultation" (same /free-automation-audit destination); 15 FAQs following the brief's list.
+- **Facts re-verified** on vendor and primary pages (file 06). Two wordings corrected (Blue Prism WorkHQ rename date unverified; Automation Anywhere licensing via Automation Credits).
 
-- `content/services/robotic-process-automation.ts` (rewritten; CRLF and BOM kept)
-- `scripts/content-images/pages/robotic-process-automation.mjs` (new)
-- `public/images/services/robotic-process-automation/*` (new)
+## Duplicate content (brief, Phase 13)
+
+There are no case studies or testimonials on the page or in the live site; the five testimonials and three case studies were removed on 5 Dec as unverified. The repetition seen in a text extraction comes from two components, both working as intended and left unchanged:
+
+- `components/landingPage/Marquee.tsx`: the scrolling strip renders its list four times for a seamless loop; three copies are `aria-hidden`.
+- `components/pillar/PillarTable.tsx`: every table renders as a desktop `<table>` and as mobile cards, switched by CSS (`hidden md:block` / `md:hidden`). It is shared by every pillar page, so changing it was out of scope.
+
+## Code touched (11 Dec)
+
+- `content/services/robotic-process-automation.ts` (BOM and LF kept)
+- `scripts/content-images/pages/robotic-process-automation.mjs` (OG text and one heading)
+- `public/images/services/robotic-process-automation/og.webp` (regenerated; diagrams unchanged)
 
 ## Next steps
 
-1. Approve the [CONFIRM] items in file 08, especially the RPA-as-a-service terms and the platforms the team uses.
-2. Decide on published prices.
-3. Re-check platform prices in March 2027 (file 06).
+1. Approve the [CONFIRM] items in file 08.
+2. Deploy, then request indexing in Search Console. No ranking or traffic change is claimed.
+3. Re-check platform prices and plan names in March 2027 (file 06).

@@ -75,6 +75,10 @@ export interface ProductPageContent {
     /** rich */
     paragraphs: string[];
     points: TitledText[];
+    /** Optional comparison table, shown full width under the section. Plain text cells. */
+    table?: { caption: string; columns: string[]; rows: string[][] };
+    /** Optional code sample (e.g. example JSON output), shown under the paragraphs. Plain text. */
+    code?: { caption: string; language: string; content: string };
   }[];
   audience: { eyebrow: string; heading: string; items: TitledText[] };
   integrations: {

@@ -300,10 +300,10 @@ export const NAV_MENUS: NavMenu[] = [
       {
         heading: 'Company',
         links: [
-          { label: 'About ClickMasters', href: '/about', description: 'Who we are and why we build', icon: Info },
+          { label: 'About Clickmasters', href: '/about', description: 'Who we are and why we build', icon: Info },
           { label: 'Our Approach', href: '/about#our-approach', description: 'Build, be honest, hand it over', icon: Compass },
           { label: 'Our Development Process', href: '/#process', description: 'From audit to production', icon: ListOrdered },
-          { label: 'Why Choose ClickMasters', href: '/about#why-clickmasters', description: 'Closing the gap to production', icon: Award },
+          { label: 'Why Choose Clickmasters', href: '/about#why-clickmasters', description: 'Closing the gap to production', icon: Award },
           { label: 'Contact Us', href: '/contact', description: 'Talk to the team', icon: Send },
         ],
       },

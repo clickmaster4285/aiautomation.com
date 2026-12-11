@@ -1,269 +1,444 @@
 # 11 · Page content: /industries/ai-automation-for-finance-accounting
 
-Generated from `content/Industries/finance-accounting.ts`. Do not edit by hand.
+Generated from `content/Industries/finance-accounting.ts` on 11 December 2026. Do not edit by hand.
 
-**Title:** AI Automation for Accounting Firms | Clickmasters  
-**Meta:** AI automation for accounting firms: where work waits in a practice, what to automate first, and the data security and consent rules that shape it.
+**Title:** AI Automation for Finance and Accounting | Clickmasters  
+**Meta:** AI automation for finance and accounting, for in-house finance teams and accounting firms: what to automate first, what stays with people, the rules that apply.  
+**Keywords:** ai automation for finance and accounting, ai automation for accounting firms, ai automation for finance teams, finance department automation, accounting firm automation, accounting practice automation, cpa firm automation, bookkeeping firm automation, tax practice automation, ai for accountants, accounting workflow automation, financial workflow automation, automated accounting workflows
 
-# AI Automation for Accounting Firms: What to Automate First and What Stays With Accountants
+# AI Automation for Finance and Accounting Teams
 
-An accounting practice loses most of its hours between steps: waiting for documents, re-typing client details, chasing signatures and queuing for review. We help firms find where work waits, automate the repeatable steps in the tools they already run, and keep advice, judgements, sign-off and anything that moves money with qualified people.
+AI automation for finance and accounting takes the repeatable work off two kinds of team: in-house finance departments handling payables, receivables, reconciliations and the close, and accounting firms onboarding clients, chasing documents and queuing work for review. We build it in the accounting, ERP and practice management tools you already run. AI reads and drafts, rules check, workflows route, and approvals, payments, advice and sign-off stay with qualified people.
 
-- **ONBOARD:** Intake, ID checks and engagement letters moving
-- **PREPARE:** Documents chased, coding and matches drafted
-- **THE LINE:** No advice, sign-off or payments automated
+- **FINANCE TEAMS:** Payables, reconciliations and the close prepared
+- **ACCOUNTING FIRMS:** Onboarding, documents and review queues moving
+- **THE LINE:** No payments, advice or sign-off automated
 - **START:** Free audit before anything is built
 
-## AI Automation for Accounting Firms at a Glance
+[Book a Free Automation Audit](/free-automation-audit)
+[See AI Finance and Accounting](/products/ai-finance-accounting)
 
-- **What it covers:** the repeatable work around each client and each job: intake, identity and anti-money-laundering checks, engagement letters, document requests, suggested coding and reconciliation matches, review queues, deadlines, client status updates and billing.
-- **Who it suits:** bookkeeping, tax, accounting and audit practices, and outsourced finance teams, where staff chase the same documents and re-type the same details for every client.
-- **What it never does:** give tax or accounting advice, decide whether a client passes due diligence, sign off accounts or returns, file with a tax authority, or send, approve or redirect a payment.
-- **What shapes it:** client confidentiality, the FTC Safeguards Rule and written information security plans for US tax preparers, the consent rules on using tax return information, IRS e-signature rules, UK money laundering rules, Making Tax Digital and GDPR.
-- **How it starts:** a free audit of where work waits in your firm, which systems hold the truth about each client and which steps need a qualified person.
+## AI Automation for Finance and Accounting at a Glance
 
+*Eyebrow: At a glance*
+
+AI automation for finance and accounting means using AI, rules and integrations together on the routine work of a finance function. AI reads documents and drafts; rules check numbers, matches and policies; integrations move approved data between systems; and authorised people make every financial decision. Clickmasters is an automation agency, not an accounting software vendor. We design and build these workflows in the tools you already use, and you own them.
+
+• **What it covers for finance teams:** supplier invoice intake and matching, approval routing, receivables follow-up, bank reconciliation preparation, expenses, month-end close coordination, reporting and budget monitoring.
+• **What it covers for accounting firms:** intake, identity and anti-money-laundering checks, engagement letters, document requests, suggested coding and reconciliation matches, review queues, deadlines, client status updates and billing.
+• **What it never does:** approve or send a payment, change bank details, make a credit decision, give tax or accounting advice, decide whether a client passes due diligence, sign off accounts, returns or the close, or file with a tax authority.
+• **What shapes it:** internal controls and segregation of duties, client confidentiality, the FTC Safeguards Rule for US tax preparers, consent rules on tax return information, IRS e-signature rules, UK money laundering rules, Making Tax Digital and GDPR.
+• **How it starts:** a free audit of where work waits, which systems hold the truth and which steps need a qualified person.
+
+## Finance Department and Accounting Firm Automation Compared
+
+*Eyebrow: Who it is for*
+
+Accounting practices and in-house finance teams automate different things. The sections below are labelled for each audience; this table shows where each one usually starts.
+
+| Business type | Where the time goes | Automate first | Typical systems | Keep with a person |
+|---|---|---|---|---|
+| Accounting and bookkeeping firms | Chasing receipts and statements, coding and month-end for many small clients. | Onboarding, monthly document requests, suggested coding for review, a missing-items view per client. | Practice management, client portal, QuickBooks Online or Xero, document capture. | Coding judgements, client acceptance and what to tell the client. |
+| Tax practices | Organisers, document chasing and status questions in a few busy months. | Intake and organisers through the portal, reminders, status updates, e-signature requests. | Practice management and portal, tax software, e-signature. | Tax positions, advice, review and the decision to file. |
+| Audit and assurance firms | Request lists, evidence collection and following up on outstanding items. | Request lists tracked by item, evidence filed to the right place, reminders. | Audit software, client portal, document storage. | Audit judgements, sampling decisions, evidence evaluation and the opinion. |
+| Outsourced finance and CFO services | Client month-end close, management reporting and approvals across many entities. | Close checklists, approval routing, reporting packs from live data. | Client ledgers or ERPs, practice management, reporting tools. | Commentary, advice, payment approvals and anything that moves money. |
+| Payroll bureaus | Collecting changes from clients every pay period and answering employee queries. | Change forms and cut-off reminders, change logs, routine query routing. | Payroll software, client portal, email. | Pay calculation sign-off, corrections and payments. |
+| Corporate finance departments | Supplier invoices, approvals, reconciliations, the close and reporting across entities. | Invoice intake and matching, approval routing, reconciliation preparation, close checklists. | An ERP such as NetSuite, banking portals, expense tools, BI and reporting. | Approvals, payments, journals, the close sign-off and financial conclusions. |
+| Small business finance teams | One or two people doing bills, invoicing, expenses and month-end around other jobs. | Bill capture, customer payment reminders, bank rules, a simple month-end checklist. | QuickBooks Online or Xero, bank feeds, email and shared storage. | Paying suppliers, credit decisions and anything unusual. |
 
 ## Where Work Piles Up in an Accounting Firm
 
-Accounting work is recurring and deadline-driven. The same client comes back every month, quarter or year, and every job follows a pattern the firm already knows. That makes most of the admin around it predictable, which is what automation needs. The work sits in two halves:
+*Eyebrow: Accounting firms: the work*
 
-- **Taking on a client.** An enquiry arrives. Someone checks the scope, collects identity documents, runs due diligence, drafts an engagement letter, chases the signature, sets up the portal and client record, and schedules the recurring jobs and deadlines. Each step touches a different system and most of the details are typed more than once.
-- **Doing the work.** Documents are requested and chased, often several times. Transactions are coded and accounts reconciled. Work goes to a reviewer, comes back with notes, and goes out for client approval and signature. Then the job is filed, invoiced and closed, while the client emails to ask where things are.
+Accounting firm automation looks much the same whether the firm is a CPA firm, a bookkeeping firm or a tax practice, because the work is recurring and deadline-driven. The same client comes back every month, quarter or year, and every job follows a pattern the firm already knows. That makes most of the admin around it predictable, which is what automation needs. The work sits in two halves:
+
+• **Taking on a client.** An enquiry arrives. Someone checks the scope, collects identity documents, runs due diligence, drafts an engagement letter, chases the signature, sets up the portal and client record, and schedules the recurring jobs and deadlines. Each step touches a different system and most of the details are typed more than once.
+• **Doing the work.** Documents are requested and chased, often several times. Transactions are coded and accounts reconciled. Work goes to a reviewer, comes back with notes, and goes out for client approval and signature. Then the job is filed, invoiced and closed, while the client emails to ask where things are.
 
 Most of those steps repeat for every client and follow rules the firm already uses. The waiting between them is where the hours go and where clients notice. The judgements, such as whether a client is acceptable, how a transaction should be treated or whether a return is ready, are where automation should stop.
 
-
 ![Where work piles up in an accounting firm. Taking on a client: the enquiry is logged once with its scope noted; identity and anti-money-laundering documents are collected and a person decides; the engagement letter is drafted and e-signed; the client portal, folders and client record are set up; and recurring jobs and deadlines are scheduled. Doing the work: documents are requested and chased; coding and reconciliation matches are drafted; a reviewer works from a queue with the context attached; the client approves and the firm files; and invoices and client queries are routed. Advice, judgements, sign-off and anything that moves money stay with people.](/images/industries/ai-automation-for-finance-accounting/firm-workload-1920.webp)
+
+*The two halves of a client relationship. Automation helps most where the same step repeats for every client.*
 
 ## What We Automate for Accounting Firms
 
+*Eyebrow: Accounting firms: what we automate*
+
 Starting points, not packages. Each one is scoped to your services, practice management, portal and accounting tools during the audit.
 
-- **Client Onboarding** (/solutions/document-automation): One intake form feeding the client record, identity documents collected for review, engagement letters drafted from your templates and sent for e-signature.
-- **Document Requests** (/solutions/business-process-automation): Requests from a standard list for each service, sent through your portal, with reminders and a clear view of what is still missing.
-- **Coding and Reconciliation Prep** (/products/ai-finance-accounting/ai-accounting-automation): Suggested transaction coding and reconciliation matches prepared for a reviewer, with unclear items flagged rather than guessed.
-- **Review Queues and Deadlines** (/solutions/ai-workflow-automation): Recurring jobs, due dates and review queues kept in your practice management tool, with checklists and notes attached to each job.
-- **Client Status and Queries** (/solutions/customer-support-automation): Status updates from the job record, routine questions answered from approved content, and anything else routed to the right person.
-- **Firm Reporting** (/solutions/reporting-automation): Work in progress, capacity, lock-up and job status reported from the systems of record, without a spreadsheet rebuilt every month.
+### Client Onboarding
 
-## Accounting Firm Automation Examples by Firm Type
+One intake form feeding the client record, identity documents collected for review, engagement letters drafted from your templates and sent for e-signature. [Link](/solutions/document-automation)
 
-What to automate depends on the services you sell and how your year runs. These are the patterns we see most often.
+### Document Requests
 
-| Firm type | Where the time goes | Automate first | Keep with a person |
-|---|---|---|---|
-| Bookkeeping practice | Chasing receipts and statements, coding, month-end for many small clients | Monthly document requests, suggested coding for review, a missing-items view per client | Coding judgements, unusual items and what to tell the client |
-| Tax practice | Organisers, document chasing and status questions in a few busy months | Intake and organisers through the portal, reminders, status updates, e-signature requests | Tax positions, advice, review and the decision to file |
-| General practice (small to mid-size) | A mix of compliance work, with deadlines tracked by hand | Recurring jobs and deadlines, onboarding, engagement letters, review queues | Client acceptance, scope changes and every sign-off |
-| Audit and assurance | Request lists, evidence collection and following up on outstanding items | Request lists sent and tracked by item, evidence filed to the right place, reminders | Audit judgements, sampling decisions, evidence evaluation and the opinion |
-| Outsourced finance and CFO services | Client month-end close, management reporting, approvals across many entities | Close checklists, approval routing, reporting packs from live data | Commentary, advice, payment approvals and anything that moves money |
-| Payroll bureau | Collecting changes from clients every pay period, queries from employees | Change forms and cut-off reminders, change logs, routine query routing | Pay calculations sign-off, corrections and anything involving payments |
-| In-house finance team | Supplier invoices, expenses, reconciliations and reporting | See our finance automation products, which cover the finance function directly | Approvals, payments, judgements and the close sign-off |
+Requests from a standard list for each service, sent through your portal, with reminders and a clear view of what is still missing. [Link](/solutions/business-process-automation)
 
-## What Automation Should Never Decide in an Accounting Firm
+### Coding and Reconciliation Prep
 
-Accounting automation goes wrong when it drifts from preparing work to making professional judgements or moving money. The line is worth writing into every project:
+Suggested transaction coding and reconciliation matches prepared for a reviewer, with unclear items flagged rather than guessed. [Link](/products/ai-finance-accounting/ai-accounting-automation)
 
-- **Advice and treatment.** Automation can suggest a category from past coding and flag an unusual item. How a transaction is treated, what a client should do and what goes in a return are decided by a qualified person.
-- **Client acceptance.** Automation can collect identity documents, run checks your tools support and assemble the file. Whether the firm takes on the client, and whether due diligence is complete, is a person's decision.
-- **Sign-off and filing.** Automation can move a job to review, attach the checklist and request the client's signature. Approving accounts, signing a return and submitting to a tax authority stay with the firm's authorised people.
-- **Payments and bank details.** Automation never sends, approves or redirects a payment. A request to change bank details, from a client or a supplier, always goes to a person to verify by phone on a number already on file.
-- **Posting to the books.** Suggested coding and journals wait for a reviewer. Nothing posts to a client's ledger without an agreed rule and an approval.
+### Review Queues and Deadlines
 
-Everything else, from logging an enquiry to reminding a client that their bank statements are still missing, is fair game. Most of the hours are there.
+Recurring jobs, due dates and review queues kept in your practice management tool, with checklists and notes attached to each job. [Link](/solutions/ai-workflow-automation)
 
+### Client Status and Queries
 
-## What to Automate First: Start Where Work Waits
+Status updates from the job record, routine questions answered from approved content, and anything else routed to the right person. [Link](/solutions/customer-support-automation)
 
-The best first project is the step your team repeats most, with clear rules, data you already hold and no judgement inside it. In an accounting firm that is almost always a wait: for a document, a signature or a reviewer. Six signals point to it. Score your firm against all six; where several land on the same process, start there.
+### Firm Reporting
 
-For tax practices the answer is often intake and document requests, because volume arrives in a few months and the same questions repeat. For bookkeeping practices it is usually monthly document collection and suggested coding. For general practices it is often deadlines and recurring jobs, because they are still tracked in a spreadsheet. If the process behind the step is not agreed, such as every manager using a different checklist, we agree one first. Automating an inconsistent process just makes the inconsistency faster.
-
-
-![Six signals for choosing what to automate first in an accounting firm. Staff emailing clients for the same missing items suggests portal requests from a standard list with reminders. New client details typed into several systems suggest one intake form feeding the client record. Uncategorised transactions piling up at month end suggest suggested coding approved by a reviewer. Deadlines tracked by hand in a spreadsheet suggest recurring jobs and reminders in your tools. Work waiting for a reviewer with no context suggests a review queue with checklists and notes. Daily emails asking where a return is suggest status updates from the job record.](/images/industries/ai-automation-for-finance-accounting/first-automation-1920.webp)
+Work in progress, capacity, lock-up and job status reported from the systems of record, without a spreadsheet rebuilt every month. [Link](/solutions/reporting-automation)
 
 ## Client Onboarding, Due Diligence and Engagement Letters
 
+*Eyebrow: Accounting firms: onboarding*
+
 Onboarding is usually the first place a firm feels the difference, because it happens for every new client and touches every system:
 
-- **One intake.** A single form captures the client's details, entities, services and key dates, and creates the client record in your practice management tool. Nothing is typed twice.
-- **Due diligence.** In the UK, accountancy service providers must carry out customer due diligence under the Money Laundering Regulations 2017 and are supervised for it. Automation can request identity documents, run the checks your verification tool supports, record the results and assemble the risk assessment for a person to complete. The decision stays with the firm.
-- **Companies House identity checks.** Identity verification for UK company directors and people with significant control became a legal requirement from 18 November 2025. Accountants can register as Authorised Corporate Service Providers to verify clients' identities for Companies House. Where a firm offers that service, automation can track who still needs verifying and send the reminders.
-- **Engagement letters.** Letters are drafted from your approved templates, with the services, fees and scope taken from the intake, then sent for e-signature. A manager reviews any letter that departs from the template before it goes out.
-- **Set-up.** Once the letter is signed, the portal, folders, recurring jobs and deadlines are created, and the first document request goes out.
+• **One intake.** A single form captures the client’s details, entities, services and key dates, and creates the client record in your practice management tool. Nothing is typed twice.
+• **Due diligence.** In the UK, external accountants and tax advisers are covered by the Money Laundering Regulations 2017, must apply customer due diligence when they establish a business relationship, and are supervised by their professional body or HMRC. The regulations were amended again in 2026, so firms check current guidance from their supervisor. Automation can request identity documents, run the checks your verification tool supports, record the results and assemble the risk assessment for a person to complete. The decision stays with the firm.
+• **Companies House identity checks.** Identity verification for UK company directors and people with significant control became a legal requirement on 18 November 2025, and the 12-month transition period for existing officers has now ended. An Authorised Corporate Service Provider, registered with Companies House and an anti-money-laundering supervisor, can verify identities on a client’s behalf. Where a firm offers that service, automation can track who still needs verifying and send the reminders.
+• **Engagement letters.** Letters are drafted from your approved templates, with the services, fees and scope taken from the intake, then sent for e-signature. A manager reviews any letter that departs from the template before it goes out.
+• **Set-up.** Once the letter is signed, the portal, folders, recurring jobs and deadlines are created, and the first document request goes out.
 
-In the US, accountants are not generally covered by the Bank Secrecy Act's due diligence rules, and FinCEN's March 2025 interim final rule removed beneficial ownership reporting for US companies, leaving it for certain foreign companies. Firms still verify identities for their own risk management and for IRS e-signature, covered below.
-
+In the US, FinCEN removed beneficial ownership reporting for US companies and US persons in an interim final rule in March 2025 and made that permanent in a final rule announced in August 2026, leaving the requirement for certain foreign companies. Firms still verify identities for their own risk management and for IRS e-signature, covered below.
 
 ## Document Chasing, Suggested Coding and Review Queues
 
+*Eyebrow: Accounting firms: preparation*
+
 Once a client is on board, most of the waiting is for documents and for review. This is where AI helps most, and where it needs the firmest limits:
 
-- **Standard request lists.** Each service has an agreed list of what the client must provide. Requests go out through your portal from that list, reminders follow on a schedule, and the job shows what is still missing. Clients are never chased for something they were never asked for.
-- **Reading documents.** AI can read statements, invoices and receipts, extract the fields your team needs, and file each document to the right client and period. Anything it cannot read clearly goes to a person. Our [document automation](/solutions/document-automation) and [AI bookkeeping software](/products/ai-finance-accounting/ai-bookkeeping-software) pages cover this in more depth.
-- **Suggested coding.** Suggestions come from the client's past coding and your rules, with the reason shown. They wait for a reviewer, and items with no clear match are flagged rather than guessed. Posting rules, such as accepting suggestions above an agreed confidence for a trusted supplier, are agreed per client and spot-checked.
-- **Reconciliation preparation.** Matches between bank lines, invoices and payments are proposed, including partial and combined payments, with exceptions in a queue. A person clears the exceptions and signs off the reconciliation.
-- **Review queues.** Work arrives at the reviewer with the checklist, the open items, the prior period and the preparer's notes attached. Review notes go back to the preparer as tasks, not emails.
+• **Standard request lists.** Each service has an agreed list of what the client must provide. Requests go out through your portal from that list, reminders follow on a schedule, and the job shows what is still missing. Clients are never chased for something they were never asked for.
+• **Reading documents.** AI can read statements, invoices and receipts, extract the fields your team needs, and file each document to the right client and period. Anything it cannot read clearly goes to a person. Our [document automation](/solutions/document-automation), [AI data extraction software](/products/ai-document-data-intelligence/ai-data-extraction-software) and [AI bookkeeping software](/products/ai-finance-accounting/ai-bookkeeping-software) pages cover this in more depth.
+• **Suggested coding.** Suggestions come from the client’s past coding and your rules, with the reason shown. They wait for a reviewer, and items with no clear match are flagged rather than guessed. Posting rules, such as accepting suggestions above an agreed confidence for a trusted supplier, are agreed per client and spot-checked.
+• **Reconciliation preparation.** Matches between bank lines, invoices and payments are proposed, including partial and combined payments, with exceptions in a queue. A person clears the exceptions and signs off the reconciliation.
+• **Review queues.** Work arrives at the reviewer with the checklist, the open items, the prior period and the preparer’s notes attached. Review notes go back to the preparer as tasks, not emails.
 
-Automation does not make the books error-free. It removes typing and waiting so the people who check the work spend their time checking it.
+Automated accounting workflows do not make the books error-free. They remove typing and waiting so the people who check the work spend their time checking it.
 
+## AI Automation for Finance Departments: Where It Helps
 
-## Client Data, Security Plans and Consent: The Rules That Shape the Build
+*Eyebrow: Finance teams: the work*
 
-Accounting firms hold some of the most sensitive data their clients have. Every automation adds a place that data goes, so the rules come first. What we design around, as of December 2026:
+An in-house finance department has a different shape from a firm. Money flows through it, so the work is governed by internal controls: approval limits, segregation of duties between whoever sets up a supplier, approves an invoice and releases a payment, and a close that has to be signed off. Finance department automation works inside those controls rather than around them. It prepares, checks and routes the work, and the controls decide who approves.
 
-- **US: the FTC Safeguards Rule.** Firms that prepare tax returns are financial institutions under the Safeguards Rule and must keep a written information security plan. The IRS publishes guidance in Publication 4557 and a plan template in Publication 5708. Since 13 May 2024, a breach involving unencrypted information of 500 or more people must be reported to the FTC within 30 days of discovery. Every tool an automation uses has to fit inside that plan.
-- **US: consent to use tax return information.** Under Section 7216 of the Internal Revenue Code and its regulations, preparers generally need the taxpayer's consent, in the form set by Revenue Procedure 2013-14, to use or disclose return information for purposes other than preparing the return, with extra conditions for disclosure outside the US. Before return data is sent to a new tool, especially one outside the US, the firm confirms whether consent is needed.
-- **US: IRS e-signature.** For remote electronic signatures on Forms 8879 and 8878, IRS Publication 1345 requires identity verification and records such as the signer's IP address. E-signature tools used for this must support those requirements.
-- **UK and EU: GDPR.** Client data is personal data. Each tool needs a lawful basis, a processing contract and a clear retention period, and only the fields a step needs are sent to it.
-- **AI tools.** Client data only goes to AI services under business terms that do not use it for training, with data retention settings checked, and only where the firm's security plan and professional body guidance allow it.
+The workflows below cover both corporate finance teams and small business finance teams. Each is an overview of what automation does and where a person decides; the dedicated [AI finance and accounting](/products/ai-finance-accounting) product pages go deeper on the software and the controls for each one.
 
-Your firm's compliance lead or counsel confirms how these rules apply to you. We build to that decision and document which data goes where.
+![Where automation helps an in-house finance team. Money out and in: supplier invoices are read, the supplier matched and duplicates checked; purchase order and receipt are compared; approval is routed to the budget holder, a person; the bill is posted after approval; and customer invoices, reminders and escalations are handled. Close and report: bank lines are matched and unclear ones queued for a person; receipts are read and policy checked; the close checklist assigns owners and reminders; report packs are built and variances flagged; and finance reviews and signs off. Nothing approves, pays or changes bank details on its own.](/images/industries/ai-automation-for-finance-accounting/finance-team-workflows-1920.webp)
 
+*Two halves of an in-house finance team’s month. Rules and AI prepare the work; people approve it.*
 
-## Deadlines, Making Tax Digital and Payment Fraud
+## Accounts Payable and Accounts Receivable Workflows
 
-Three things shape the calendar and the risk around an accounting firm's automation:
+*Eyebrow: Finance teams: payables and receivables*
 
-- **Deadlines.** Recurring jobs and due dates are created from each client's services and year end, kept in your practice management tool and escalated when a job is at risk. Automation reminds and escalates; it does not calculate statutory deadlines on its own. Due dates come from your tools and rules, and a person checks unusual cases.
-- **Making Tax Digital for Income Tax (UK).** Sole traders and landlords with qualifying income over £50,000 have had to keep digital records and send quarterly updates from 6 April 2026. The threshold falls to £30,000 from April 2027 and £20,000 from April 2028. That moves many clients from one return a year to quarterly work, which makes digital record collection and quarterly reminders worth automating. Submissions still go through MTD-compatible software, reviewed by the firm.
-- **Payment fraud.** The FBI's Internet Crime Complaint Center recorded about $2.77 billion in business email compromise losses in 2024. Accounting firms see these attacks from both sides: fake supplier bank changes for clients, and fake requests to the firm itself. Automation is set up so a changed bank detail always triggers a person's phone check, and no workflow can pay anyone.
+**Accounts payable.** Most of the time in payables goes on getting a supplier invoice from an inbox into the ledger, correctly and once:
 
-For larger clients, internal controls requirements such as the UK Corporate Governance Code's Provision 29 and SOX section 404 in the US also shape how approvals and audit trails are built. Our [business process automation](/solutions/business-process-automation) page covers those controls.
+• **Intake and extraction.** Invoices arriving by email, supplier portal or upload are picked up in one place, and the invoice number, supplier, dates, amounts, tax, line items and any purchase order reference are extracted.
+• **Supplier and duplicate checks.** The supplier is matched to your vendor records, and an invoice number the same supplier has sent before is stopped before it is entered twice.
+• **Matching.** Where purchase orders are used, the invoice is compared with the order, and with the goods receipt for three-way matching where your system records receipts. Differences beyond your tolerances go to an exception queue with the reason shown.
+• **Approval routing.** Invoices are routed to the budget holder or approver your rules name, by amount, department or entity, with reminders and escalation when they wait.
+• **Posting after approval.** Only approved invoices are posted to the accounting system as bills, with the original document attached.
+• **Never automated.** Approving an invoice on a person’s behalf, releasing a payment, and changing supplier bank details. A bank detail change always goes to a person, who confirms it by phone on a number already on file.
 
+The invoice side is covered in depth by our [AI invoice processing software](/products/ai-finance-accounting/ai-invoice-processing-software) page and the [invoice automation](/solutions/invoice-automation) solution.
 
-## Accounting Firm Automation Tools: What Each Is Good For
+**Accounts receivable.** Receivables work is mostly follow-up:
 
-We build on the tools you already run. Connections depend on what each system offers, confirmed during discovery. Billing bases as published by each vendor in December 2026.
+• **Invoices from approved records.** Customer invoices are generated from approved orders, contracts or time records, not typed again.
+• **Reminders and tracking.** Payment reminders go out on an agreed schedule, outstanding invoices are tracked by customer and age, and payment status updates when money is matched.
+• **Queries and escalation.** Customer questions about invoices are routed to the right person, and overdue accounts are escalated to the credit controller or account owner at agreed points.
+• **Reporting.** Receivables are reported by customer, age and owner from the ledger, not from a spreadsheet.
+• **Never automated.** Credit limits, payment plans, write-offs and any change to where customers pay. Automation does not make credit decisions.
 
-| Tool | Good for | Watch out for |
-|---|---|---|
-| Practice management (Karbon, Canopy, TaxDome) | Client records, recurring jobs, deadlines, portals, e-signature and review workflows | Priced per user or per client depending on vendor and plan; check what is included before adding tools |
-| Accounting ledgers (QuickBooks Online, Xero, NetSuite) | Client books, coding, reconciliations and reports | API access has limits; Intuit's App Partner Program meters some QuickBooks Online API calls above a free allowance |
-| Document capture (Dext, Hubdoc) | Receipts, bills and statements read and published to the ledger | Overlaps with portal uploads; decide one route in for each document type |
-| Identity and AML checks | Identity documents, verification results and risk records for due diligence | Your supervisor's rules decide what counts; the decision stays with a person |
-| Document storage and e-signature | Engagement letters, signed returns and the client file | IRS e-signature rules for Forms 8879 and 8878 need identity verification and audit records |
-| Zapier, Make and n8n | Joining tools that have no direct connection, alerts and internal workflows | Each is another place client data passes through; check it against your security plan |
+Receivables and the connections between your CRM and accounting system are covered on [AI financial automation](/products/ai-finance-accounting/ai-financial-automation).
 
-## Example: A 15-Person Firm Getting Ready for Tax Season
+## Bank Reconciliation and Expense Workflows
+
+*Eyebrow: Finance teams: reconciliation and expenses*
+
+**Bank reconciliation preparation.** Reconciliation is matching, and most of it follows rules:
+
+• **Ingestion and normalisation.** Bank transactions arrive through the ledger’s bank feed or a statement file, and descriptions, dates and amounts are normalised so they can be compared.
+• **Matching.** Bank lines are matched to invoices, bills and payments in the ledger, including partial payments and one payment covering several invoices. Duplicates are flagged.
+• **Suggested categories.** Lines with no matching record get a suggested category from your history and rules, with the reason shown.
+• **Unmatched queue and sign-off.** Anything uncertain goes to an unmatched queue for a person. The reconciliation is reviewed and signed off by someone with the authority to do it.
+
+Matching, journals and the close are covered on our [AI accounting automation](/products/ai-finance-accounting/ai-accounting-automation) page.
+
+**Expense processing.** Expenses are high in volume and low in value, which makes them tedious rather than difficult:
+
+• **Receipt collection.** Receipts are captured from a phone, an email address or a card feed, and missing receipts are chased automatically.
+• **Reading and suggesting.** Receipt details are read and a category is suggested from your chart of accounts.
+• **Policy checks.** Claims are checked against the rules in your own written expense policy, and breaches are flagged for the approver rather than rejected silently. We do not invent tax or reimbursement rules; your policy and your advisers set them.
+• **Approval and sync.** Claims are routed to the right approver and, once approved, synchronised to the accounting system.
+
+Expense tools and their AI features are compared on [AI expense management software](/products/ai-finance-accounting/ai-expense-management-software).
+
+## Month-End Close, Reporting and Budget Monitoring
+
+*Eyebrow: Finance teams: close and reporting*
+
+The close and the reports that follow are where coordination costs the most time. Automation is good at coordination; the accounting decisions inside the close are not its job.
+
+• **Close coordination.** A close checklist gives each task an owner and a deadline. It sends reminders and flags missing data, such as an unreconciled account or a late accrual schedule. It also collects supporting documents and shows close status in one place.
+• **Journal preparation.** Recurring journals and accrual schedules can be prepared from agreed templates and data. They wait in a reviewer queue, and nothing posts without approval.
+• **Financial reporting.** Data is gathered from the ledger and other systems. Reports and dashboards refresh on a schedule. Variances against budget or last year are found, and unusual movements raise an alert. AI can draft commentary on the variances as a starting point for the finance team.
+• **Budget monitoring.** Budget against actual is tracked by department. Spending reports go to budget holders. Alerts fire when a line runs over, and unusual spending is flagged for review.
+• **Multi-entity operations.** Transactions are collected for each entity. Currencies are converted to the reporting currency at the rates you set. Intercompany balances are lined up for reconciliation, and the consolidation pack is prepared for the team that owns it.
+
+Drafted commentary and suggested variance explanations are drafts, not conclusions. Financial conclusions, management decisions, consolidation adjustments and accounting judgements stay with qualified people. Reporting automation in general is covered by our [reporting automation](/solutions/reporting-automation) solution and [AI reporting automation](/services/ai-reporting-automation) service.
+
+## What Automation Should Never Decide in Finance and Accounting
+
+*Eyebrow: The line*
+
+Finance and accounting automation goes wrong when it drifts from preparing work to making professional judgements or moving money. The line is worth writing into every project, whether the client is a firm or a finance department:
+
+• **Advice and treatment.** Automation can suggest a category from past coding and flag an unusual item. How a transaction is treated, what a client should do and what goes in a return are decided by a qualified person.
+• **Client acceptance.** Automation can collect identity documents, run checks your tools support and assemble the file. Whether the firm takes on the client, and whether due diligence is complete, is a person’s decision.
+• **Approvals and sign-off.** Automation can route an invoice to its approver, move a job to review and prepare the close checklist. Approving invoices, accounts, returns and the close, and submitting to a tax authority, stay with authorised people.
+• **Payments and bank details.** Automation never sends, approves or redirects a payment. A request to change bank details, from a client, customer or supplier, always goes to a person to verify by phone on a number already on file.
+• **Posting to the books.** Suggested coding and journals wait for a reviewer. Nothing posts to a ledger without an agreed rule and an approval.
+• **Credit and conclusions.** Credit limits, write-offs, variance explanations and what the numbers mean for the business are decided by people. AI drafts are labelled as drafts.
+
+Everything else, from logging an enquiry to reminding a budget holder that an invoice is waiting, is fair game. Most of the hours are there.
+
+## What to Automate First: Start Where Work Waits
+
+*Eyebrow: Choosing where to start*
+
+The best first project is the step your team repeats most, with clear rules, data you already hold and no judgement inside it. In an accounting firm that is almost always a wait: for a document, a signature or a reviewer. Six signals point to it. Score your firm against all six; where several land on the same process, start there.
+
+For tax practices the answer is often intake and document requests, because volume arrives in a few months and the same questions repeat. For bookkeeping practices it is usually monthly document collection and suggested coding. For general practices it is often deadlines and recurring jobs, because they are still tracked in a spreadsheet.
+
+For in-house finance teams the first project is usually supplier invoice intake and approval routing, because invoices arrive every day and approvals are where they stall. Small teams often start with customer payment reminders instead. In every case, if the process behind the step is not agreed, such as every approver using different limits, we agree one first. Automating an inconsistent process just makes the inconsistency faster.
+
+![Six signals for choosing what to automate first in an accounting firm. Staff emailing clients for the same missing items suggests portal requests from a standard list with reminders. New client details typed into several systems suggest one intake form feeding the client record. Uncategorised transactions piling up at month end suggest suggested coding approved by a reviewer. Deadlines tracked by hand in a spreadsheet suggest recurring jobs and reminders in your tools. Work waiting for a reviewer with no context suggests a review queue with checklists and notes. Daily emails asking where a return is suggest status updates from the job record.](/images/industries/ai-automation-for-finance-accounting/first-automation-1920.webp)
+
+## Security, Access and the Data Rules That Shape the Build
+
+*Eyebrow: Security and data rules*
+
+Finance teams and accounting firms hold some of the most sensitive data a business has. Every automation adds a place that data goes, so the controls come first:
+
+• **Access.** Each workflow and each person gets the least access the job needs, by role. A workflow that reads invoices cannot approve them, and one that prepares journals cannot post them.
+• **Credentials.** API keys and connection tokens sit in the workflow platform’s credential store or your secrets manager, owned by your organisation, never in a person’s private account or pasted into a workflow step.
+• **Storage and encryption.** Documents stay in your storage, encrypted in transit and at rest as your systems provide, with retention periods agreed in writing and deletion where they end.
+• **Audit logs.** Every extraction, approval, correction and posting is logged with who did it and when.
+• **AI processing.** Client and company data only goes to AI services under business terms that do not use it for training, with retention settings checked, and only where your security plan and contracts allow it.
+
+The rules we design around, re-checked on primary sources in December 2026:
+
+• **US: the FTC Safeguards Rule.** Tax preparation firms are financial institutions under the Safeguards Rule and must keep a written information security plan. The IRS publishes guidance in Publication 4557 and a plan template in Publication 5708. Since 13 May 2024, a security breach involving the unencrypted information of at least 500 consumers must be reported to the FTC as soon as possible and no later than 30 days after discovery. Every tool an automation uses has to fit inside that plan.
+• **US: consent to use tax return information.** Under Section 7216 of the Internal Revenue Code and Revenue Procedure 2013-14, preparers generally need the taxpayer’s knowing and voluntary consent to use or disclose return information for other purposes, opt-out consent is not allowed, and consent is required before disclosure to a preparer outside the US. Before return data goes to a new tool, the firm confirms whether consent is needed.
+• **US: IRS e-signature.** For remote electronic signatures on Forms 8879 and 8878, IRS Publication 1345 (revised October 2026) requires identity verification in line with NIST SP 800-63-4 and records such as the taxpayer’s IP address and the identity verification result. E-signature tools used for this must support those requirements.
+• **UK and EU: GDPR.** Client and employee data is personal data. Each tool that processes it on your behalf needs a processing contract under Article 28, a lawful basis and a clear retention period, and only the fields a step needs are sent to it.
+
+Your compliance lead or counsel confirms how these rules apply to you. We build to that decision and document which data goes where. We do not give legal, tax or audit advice, and automation does not make anyone compliant on its own.
+
+## Deadlines, Making Tax Digital, Internal Controls and Payment Fraud
+
+*Eyebrow: Deadlines, controls and fraud*
+
+Four things shape the calendar and the risk around finance and accounting automation:
+
+• **Deadlines.** Recurring jobs and due dates are created from each client’s services and year end, or from your close calendar, and escalated when work is at risk. Automation reminds and escalates; it does not calculate statutory deadlines on its own. Due dates come from your tools and rules, and a person checks unusual cases.
+• **Making Tax Digital for Income Tax (UK).** Sole traders and landlords with qualifying income over £50,000 in the 2024 to 2025 tax year had to start keeping digital records and sending quarterly updates from 6 April 2026. Those over £30,000 in 2025 to 2026 follow from 6 April 2027, and those over £20,000 in 2026 to 2027 from 6 April 2028. That moves many clients from one return a year to quarterly work, which makes digital record collection and quarterly reminders worth automating. Submissions still go through MTD-compatible software, reviewed by the firm.
+• **Internal controls.** In the US, section 404 of the Sarbanes-Oxley Act requires public companies to include management’s assessment of internal control over financial reporting in the annual report. In the UK, Provision 29 of the 2024 Corporate Governance Code applies to financial years beginning on or after 1 January 2026, on a comply-or-explain basis. Where these apply, approvals, segregation of duties and audit trails in each workflow are designed with your controls owner. Our [business process automation](/solutions/business-process-automation) page covers approval and audit-trail design.
+• **Payment fraud.** The FBI’s Internet Crime Complaint Center recorded about $3.05 billion in business email compromise losses in 2025, up from about $2.77 billion in 2024. Finance teams and accounting firms see these attacks from both sides: fake supplier bank changes and fake requests from a senior manager or client. Automation is set up so a changed bank detail always triggers a person’s phone check, and no workflow can pay anyone.
+
+## Finance and Accounting Automation Tools: How Each One Connects
+
+*Eyebrow: Tools and integrations*
+
+We build on the tools you already run. A native connector is a ready-made app in a workflow platform; an API connection is built against the system’s own interface; a webhook lets the system notify a workflow when something changes. Every connection needs credentials, permissions and testing, and is confirmed during discovery. Facts as published by each vendor in December 2026.
+
+| Tool | Good for | How it connects | Watch out for |
+|---|---|---|---|
+| QuickBooks Online | Small business and client books, bills, invoices, reconciliations. | Official API with OAuth 2.0 and webhooks; apps on Zapier and Make and a built-in n8n node. | Under Intuit’s App Partner Program, some API calls (its CorePlus category) are metered against a monthly allowance, and blocked or charged above it depending on tier. |
+| Xero | Small business and client books, bills, invoices, bank transactions. | Official API with OAuth 2.0; webhooks for contacts, invoices, credit notes and payments; apps on Zapier and Make; n8n node covers contacts and invoices only. | Per-organisation call limits per minute and per day; some endpoints, such as journals, need a higher API tier and Xero’s approval. |
+| Oracle NetSuite | Corporate finance: multi-entity ledgers, purchasing, approvals, consolidation. | SuiteTalk REST web services with OAuth 2.0 for new integrations; apps on Zapier and Make; no built-in n8n node. | No native webhooks, so change events need SuiteScript; concurrency is shared across the account; new token-based integrations end from release 2027.1. |
+| Karbon | Accounting firm work management, client records, email and deadlines. | Public API with token and access-key authentication, webhooks, and a Zapier app. | Documented request limit per minute; no Make app or built-in n8n node, so other routes use its API. |
+| Canopy | Tax and accounting practice management, client portal, documents. | REST API with API keys on its Plus and Premium plans, and a Zapier app. | Its legacy external API is due to retire in 2027; check which API a build uses. |
+| TaxDome | Tax practice portal, organisers, e-signature and pipelines. | A Zapier app; other routes are confirmed in discovery. | We do not assume a public API; scope depends on what TaxDome offers your account. |
+| Dext and Hubdoc | Receipts, bills and statements read and published to the ledger. | Dext has apps on Zapier and Make; Hubdoc is Xero’s own tool and publishes into Xero. | Neither documents a public API we can build on; decide one route in for each document type. |
+| Zapier, Make and n8n | Joining tools, alerts, approvals and internal workflows. | Native apps where they exist, HTTP requests to APIs where they do not, and webhooks; n8n can be self-hosted. | Each is another place financial data passes through; check it against your security plan and data contracts. |
+| AI services (OpenAI, Claude, Gemini) | Reading documents, suggesting categories, drafting commentary and replies. | Called from the workflow through each provider’s API. | Use business plans whose terms exclude training on your data; outputs are checked by rules and people. |
+| ERPs, databases, BI, storage and email | Reporting, data warehouses, document storage, inbox intake. | Each system’s own API or database connection, or custom code where none exists; RPA only as a last resort. | Custom integrations need an owner and documentation; our [data and integration](/services/data-and-integration) service covers larger builds. |
+
+## Worked Examples: Supplier Invoices and Bank Reconciliation
+
+*Eyebrow: Finance teams: worked examples*
+
+Two illustrations, not client cases, showing the trigger, data, steps, connections, output and human checkpoints in a typical build.
+
+**Example 1: supplier invoice processing in a 60-person distributor on Xero.**
+• **Trigger:** a supplier invoice arrives as a PDF in the accounts payable inbox, or through a supplier portal download.
+• **Data and extraction:** the invoice number, supplier, dates, currency, subtotal, tax, total, line items and purchase order number are extracted.
+• **Supplier and duplicate checks:** the supplier is matched to its Xero contact and the invoice number is checked against bills already entered for that supplier.
+• **Matching and validation:** the invoice is compared with the purchase order held in the purchasing tool; totals are recalculated and differences above the agreed tolerance are flagged.
+• **Approval routing:** the bill goes to the budget holder named for that cost centre, in the tool they already use, with a reminder after two working days.
+• **Posting:** once approved, the bill is created in Xero through its API with the PDF attached.
+• **Exceptions:** unmatched suppliers, possible duplicates and price differences go to an exception queue with the reason shown.
+• **Human checkpoints:** the approver approves; the finance team clears exceptions; payment runs stay in the existing banking process.
+
+**Example 2: bank reconciliation preparation in a three-entity services group on NetSuite.**
+• **Trigger:** each morning’s bank statement lines for the three entities.
+• **Normalisation:** dates, descriptions and amounts are normalised and each line is tagged to its entity and currency.
+• **Matching:** lines are matched to open invoices and bills, including partial payments and combined remittances, using remittance emails where they exist.
+• **Suggested categories and confidence:** unmatched lines get a suggested category from past treatment, with the reason and a confidence level; low-confidence suggestions are not pre-filled.
+• **Unmatched queue:** everything uncertain lands in one queue per entity, oldest first.
+• **Review and sign-off:** an accountant clears the queue, and the reconciliation is reviewed and signed off by the financial controller before the period closes.
+• **Output:** a reconciliation status per account and entity that feeds the close checklist.
+
+In both examples the automation removes the typing and the chasing. People still approve, clear exceptions and sign off.
+
+## Example: A 15-Person Firm Onboarding Clients Before Tax Season
+
+*Eyebrow: Accounting firms: worked example*
 
 An illustration, not a client case. A 15-person firm does bookkeeping for small businesses all year and individual and business returns in the spring. New clients are onboarded by email. Organisers go out as PDFs, documents arrive by email, portal and post, and a manager tracks what is missing in a spreadsheet. Reviewers learn a return is ready when someone tells them, and the front desk spends much of the season answering "where is my return?".
 
-- **Audit.** The firm had four different document checklists for the same service and no single list of open jobs.
-- **Agree the process.** One request list per service, one route in for documents (the portal) and one place for job status (the practice management tool).
-- **Onboarding.** An intake form creates the client record, sends the engagement letter for e-signature from the firm's template and, once signed, opens the portal and the year's jobs.
-- **Documents.** Requests go out from the agreed lists in the new year, with reminders on a schedule and a missing-items view for each client. Uploaded documents are read and filed to the right client and year, and unclear ones go to a person.
-- **Review.** When everything on the list has arrived, the job moves to preparation, then to the reviewer's queue with the checklist and prior year attached.
-- **Status.** Clients see where their return is in the portal and get a message when it is ready to sign. E-signature follows IRS identity rules.
-- **Data check.** Before launch, every tool is added to the firm's written information security plan, and the firm's counsel confirms the Section 7216 position for each one.
-- **Launch.** Onboarding and document requests go live before the season starts. Nothing new is switched on in the busiest weeks.
+• **Audit.** The firm had four different document checklists for the same service and no single list of open jobs.
+• **Agree the process.** One request list per service, one route in for documents (the portal) and one place for job status (the practice management tool).
+• **Enquiry and intake.** A website enquiry creates a lead; once the scope is agreed, an intake form captures the client’s details, entities and services.
+• **Documents and identity.** Identity documents are requested through the portal and checked with the firm’s verification tool; a manager reviews the result and decides.
+• **Engagement letter and e-signature.** The letter is drafted from the firm’s template with the agreed scope and fees, reviewed if it departs from the template, and sent for e-signature.
+• **Client record and recurring jobs.** Once signed, the client record, portal, folders and the year’s recurring jobs and deadlines are created.
+• **Documents for the return.** Requests go out from the agreed lists in the new year, with reminders and a missing-items view for each client. Uploaded documents are read and filed to the right client and year, and unclear ones go to a person.
+• **Review and status.** When everything on the list has arrived, the job moves to preparation, then to the reviewer’s queue with the checklist and prior year attached. Clients see where their return is in the portal and get a message when it is ready to sign, with e-signature following IRS identity rules.
+• **Data check and launch.** Before launch, every tool is added to the firm’s written information security plan and the firm’s counsel confirms the Section 7216 position for each one. Onboarding and document requests go live before the season starts. Nothing new is switched on in the busiest weeks.
 
 Preparers still prepare, reviewers still review and partners still sign. What changes is that nobody keeps a spreadsheet of missing documents and the front desk stops answering the same question all spring.
 
+## How We Automate Finance and Accounting Work: Six Phases, Each With a Gate
 
-## How We Automate an Accounting Practice: Six Phases, Each With a Gate
+*Eyebrow: Our process*
 
-Every project follows the same six phases. Each one ends with a gate you sign off before the next begins. Nothing contacts a real client or touches a real ledger until the data rules, wording and review steps are agreed, and timelines are set in the proposal.
+Every project follows the same six phases. Each one ends with a gate you sign off before the next begins. Nothing contacts a real client or customer, or touches a real ledger, until the data rules, wording and review steps are agreed, and timelines are set in the proposal.
 
+The diagram shows an accounting firm project. For an in-house finance team the gates are the same, with the financial controller or finance director approving the design, builds tested in a sandbox or test company, and launch on one entity or one process outside the close.
 
 ![Six phases of an accounting firm automation project with the gate after each: discovery maps services, the client journey, systems, data rules and review points (gate: first process agreed); design sets data flow, request lists, message wording, approvals and access (gate: a partner approves); build works in your accounts with test clients and test companies (gate: runs on test cases); testing uses real past jobs, exceptions, missing documents and failures (gate: team leads sign off); launch starts with one service or client group outside peak season (gate: named owner and alerts on); and monitoring tracks errors, waiting times, reviewer changes and running costs.](/images/industries/ai-automation-for-finance-accounting/process-phases-1920.webp)
 
 ## Three Automation Mistakes Accounting Firms Make
 
-Most problems we see in accounting firm automation come from three habits. Each is easy to avoid at the start and expensive to fix in the middle of a busy season.
+*Eyebrow: Accounting firms: common mistakes*
 
+Most problems we see in accounting firm automation come from three habits. Each is easy to avoid at the start and expensive to fix in the middle of a busy season. Finance teams make the same mistakes with approval limits and supplier data.
 
 ![Three common accounting firm automation mistakes: automating a messy document request list, so clients get reminders for things they do not have and learn to ignore them, avoided by agreeing a standard list per service first; letting suggested coding post without review, so errors reach the books, the accounts and the return, avoided by holding suggestions for a reviewer with agreed posting rules and spot checks; and sending client data to any tool, so tools hold data the firm's security plan and client consents never covered, avoided by checking every tool against the security plan, consents and contracts first.](/images/industries/ai-automation-for-finance-accounting/failure-modes-1920.webp)
 
-## What Accounting Firm Automation Costs
+## What Finance and Accounting Automation Costs
 
-We do not publish fixed prices, because one firm needs a single onboarding flow and another needs onboarding, document collection, review queues and reporting connected across several teams. Every proposal ties the fee to concrete deliverables: the audit, the design, the build, testing, launch and any support after launch.
+*Eyebrow: Cost*
+
+We do not publish fixed prices, because one client needs a single invoice approval flow and another needs onboarding, document collection, review queues and reporting connected across several teams. Every proposal ties the fee to concrete deliverables: the audit, the design, the build, testing, launch and any support after launch.
 
 What moves the cost:
 
-- **Systems.** A practice management tool and ledgers with good APIs are simpler than desktop software, shared drives and email.
-- **Services and variation.** How many services, request lists and checklists need agreeing, and how much they differ between teams.
-- **Data rules.** Security plan updates, consent checks and where data may be stored add design work, especially across countries.
-- **AI steps.** Document reading, suggested coding and drafted replies add review steps, testing and model costs.
-- **Support after launch.** Monitoring and changes as rules, thresholds and tools change.
+• **Systems.** Ledgers, ERPs and practice management tools with good APIs are simpler than desktop software, shared drives and email.
+• **Processes and variation.** How many services, approval paths, entities and checklists need agreeing, and how much they differ between teams.
+• **Controls and data rules.** Segregation of duties, security plan updates, consent checks and where data may be stored add design work, especially across countries.
+• **AI steps.** Document reading, suggested coding and drafted commentary add review steps, testing and model costs.
+• **Support after launch.** Monitoring and changes as rules, thresholds and tools change.
 
 Running costs depend on your tools: practice management seats or client counts, ledger and API usage, document capture plans, AI usage and workflow tool usage. We estimate running costs as part of the design. The simplest way to find out is the [free automation audit](/free-automation-audit).
 
-
 ## When We Are Not the Right Fit
+
+*Eyebrow: Not a fit*
 
 We would rather say no early than take on work we are not the best choice for. We are probably not the right fit if:
 
-- **You want tax, accounting or audit work done.** We automate the work around your service; we do not prepare returns, keep books, give advice or audit.
-- **You need a practice management or ledger system chosen or migrated.** We automate around the systems you run. Moving clients between platforms is specialist work.
-- **You want automation to pay suppliers or move client money.** Payments stay in your existing approved process. We automate the preparation and approval steps around them.
-- **You want filing or sign-off automated.** Submissions to tax authorities and sign-off stay with the firm's authorised people.
-- **You need a full data platform.** Building and running a data warehouse is a larger project; our [data and integration services](/services/data-and-integration) cover that separately.
+• **You want tax, accounting or audit work done.** We automate the work around your service or your finance function; we do not prepare returns, keep books, give advice or audit.
+• **You need a ledger, ERP or practice management system chosen or migrated.** We automate around the systems you run. Moving to a new platform is specialist work.
+• **You want automation to pay suppliers or move money.** Payments stay in your existing approved process. We automate the preparation and approval steps around them.
+• **You want filing, approvals or sign-off automated.** Submissions to tax authorities, invoice approvals and the close sign-off stay with authorised people.
+• **You need a full data platform.** Building and running a data warehouse is a larger project; our [data and integration services](/services/data-and-integration) cover that separately.
 
+## Related Finance and Accounting Products, Solutions and Services
 
-## Related Accounting and Finance Products, Solutions and Services
+*Eyebrow: Related*
 
-- **Finance automation products:** [AI finance and accounting](/products/ai-finance-accounting), [AI accounting automation](/products/ai-finance-accounting/ai-accounting-automation), [AI bookkeeping software](/products/ai-finance-accounting/ai-bookkeeping-software), [AI invoice processing software](/products/ai-finance-accounting/ai-invoice-processing-software), [AI expense management software](/products/ai-finance-accounting/ai-expense-management-software) and [AI financial automation](/products/ai-finance-accounting/ai-financial-automation).
-- **Solutions:** [invoice automation](/solutions/invoice-automation), [document automation](/solutions/document-automation), [reporting automation](/solutions/reporting-automation), [CRM automation](/solutions/crm-automation) and [appointment booking automation](/solutions/appointment-booking-automation).
-- **Platforms:** [Zapier automation services](/platforms/zapier-automation-services), [Make automation services](/platforms/make-automation-services) and [n8n automation services](/platforms/n8n-automation-services) for self-hosted options.
-- **Other industries:** [AI automation for professional services](/industries/ai-automation-for-professional-services) and [AI automation for law firms](/industries/ai-automation-for-law-firms).
-- **Planning:** [AI strategy and advisory](/services/ai-strategy-advisory) for AI policy and governance, and [AI knowledge assistants](/services/ai-knowledge-assistants) for internal answers from your own procedures.
+• **Finance automation products:** [AI finance and accounting](/products/ai-finance-accounting), [AI accounting automation](/products/ai-finance-accounting/ai-accounting-automation), [AI bookkeeping software](/products/ai-finance-accounting/ai-bookkeeping-software), [AI invoice processing software](/products/ai-finance-accounting/ai-invoice-processing-software), [AI expense management software](/products/ai-finance-accounting/ai-expense-management-software) and [AI financial automation](/products/ai-finance-accounting/ai-financial-automation).
+• **Solutions:** [invoice automation](/solutions/invoice-automation), [document automation](/solutions/document-automation), [reporting automation](/solutions/reporting-automation), [business process automation](/solutions/business-process-automation) and [AI workflow automation](/solutions/ai-workflow-automation).
+• **Services:** [AI workflow automation](/services/ai-workflow-automation) for building the workflows, [AI reporting automation](/services/ai-reporting-automation), [AI strategy and advisory](/services/ai-strategy-advisory) for AI policy and governance, and [AI knowledge assistants](/services/ai-knowledge-assistants) for internal answers from your own procedures.
+• **Platforms:** [Zapier automation services](/platforms/zapier-automation-services), [Make automation services](/platforms/make-automation-services) and [n8n automation services](/platforms/n8n-automation-services) for self-hosted options.
+• **Other industries:** [AI automation for professional services](/industries/ai-automation-for-professional-services) and [AI automation for law firms](/industries/ai-automation-for-law-firms).
 
+## AI Automation for Finance and Accounting FAQs
 
-## AI Automation for Accounting Firms FAQs
+### What is AI automation for finance and accounting?
 
-### What is AI automation for accounting firms?
+It is the use of AI, rules and integrations on the routine work of finance teams and accounting firms. AI reads documents and drafts; rules check numbers, matches and policies; integrations move approved data between systems; and authorised people approve, advise and sign off. Clickmasters builds it in the tools you already run.
 
-It is the use of rules and AI to handle the repeatable work around each client and job: intake, identity checks, engagement letters, document requests, suggested coding and reconciliation matches, review queues, deadlines, status updates and billing. Rules do the exact work, AI reads and drafts, and qualified people give advice, make judgements and sign off.
+### What financial processes can AI automate?
+
+The preparation and coordination around them: supplier invoice intake and matching, approval routing, customer payment reminders, bank reconciliation matching, expense receipts and policy checks, close checklists, report refreshes and variance flags. For accounting firms: onboarding, document requests, suggested coding, review queues and client updates.
+
+### What is the difference between accounting automation and finance automation?
+
+Accounting automation usually means work on the books: coding, reconciliation, journals and the close. Finance automation is wider and includes payables, receivables, expenses, budgets and reporting. Accounting firms add a third layer: the client work around both, such as onboarding, document collection and review queues.
+
+### Can AI automate accounts payable?
+
+Much of it. Invoices can be collected, read, matched to suppliers and purchase orders, checked for duplicates and routed for approval, then posted once approved. Approving invoices, releasing payments and changing supplier bank details stay with people.
+
+### Can AI automate bank reconciliation?
+
+It can prepare it. Bank lines are matched to invoices, bills and payments, including partial payments, and unmatched lines get suggested categories. Uncertain matches go to a queue for a person, and someone with authority reviews and signs off the reconciliation.
+
+### Can AI automate month-end close?
+
+It can coordinate it: close checklists, owners, deadlines, reminders, missing-data alerts, supporting documents and recurring journals prepared for review. The accounting decisions inside the close, and the sign-off, stay with qualified people.
+
+### Can AI generate financial reports?
+
+It can gather the data, refresh reports and dashboards on a schedule, flag variances and draft commentary. Drafted commentary is a starting point; conclusions about what the numbers mean, and decisions based on them, stay with the finance team and management.
+
+### Can it integrate with QuickBooks and Xero?
+
+Yes, both have official APIs with OAuth 2.0 and webhooks, and apps on workflow platforms such as Zapier and Make. Each has usage limits and some restricted features, so the exact connection is confirmed during discovery.
+
+### Can automation work with our existing ERP?
+
+Usually, where the ERP offers an API or a connector. NetSuite, for example, has REST web services but no native webhooks, so change events need custom scripting. Systems without an API can sometimes be reached with RPA, which we treat as a last resort.
 
 ### What should an accounting firm automate first?
 
 Usually the step where work waits most: for documents, signatures or a reviewer. For tax practices that is often intake and document requests. For bookkeeping practices it is monthly document collection and suggested coding. For general practices it is often recurring jobs and deadlines still tracked in a spreadsheet.
 
+### Can accounting firms automate client onboarding?
+
+Most of it: one intake form, identity document requests, engagement letters drafted from your templates and sent for e-signature, and the client record, portal and recurring jobs created once the letter is signed. Whether due diligence is complete and whether to take on the client stay with the firm.
+
 ### Will AI replace accountants?
 
-No. Automation removes typing, chasing and waiting. Treatment of transactions, advice, review, client acceptance and sign-off stay with qualified people, and the firm remains responsible for the work. In practice it moves staff time from admin to the checking and advice clients pay for.
+No. Automation removes typing, chasing and waiting. Treatment of transactions, advice, review, approvals, client acceptance and sign-off stay with qualified people, who remain responsible for the work. In practice it moves staff time from admin to checking and advice.
 
-### Can AI code transactions for our clients?
+### Is AI automation secure for financial data?
 
-It can suggest coding from the client's history and your rules, show the reason and flag items with no clear match. Suggestions wait for a reviewer before posting. Some firms agree rules to accept suggestions for trusted, repeating items, with spot checks. It does not make the books error-free.
-
-### Do US tax preparers need a written information security plan?
-
-Yes. Firms that prepare tax returns are covered by the FTC Safeguards Rule and must keep a written information security plan. The IRS publishes guidance in Publication 4557 and a template in Publication 5708. Since 13 May 2024, breaches involving unencrypted data of 500 or more people must be reported to the FTC within 30 days of discovery.
+It can be built securely: role-based, least-privilege access, credentials owned by your organisation, agreed retention, audit logs and AI services on business terms that exclude training on your data. US tax preparers must also keep a written information security plan under the FTC Safeguards Rule.
 
 ### Does Section 7216 affect automation?
 
-It can. Preparers generally need the taxpayer's consent, in the form set by Revenue Procedure 2013-14, to use or disclose return information for purposes other than preparing the return, with extra conditions for disclosure outside the US. Before return data goes to a new tool, your counsel confirms whether consent is needed.
+It can. Preparers generally need the taxpayer’s knowing and voluntary consent, in the form set by Revenue Procedure 2013-14, to use or disclose return information for other purposes, and consent before disclosure to a preparer outside the US. Your counsel confirms whether a new tool needs consent.
 
-### Can clients e-sign returns through an automated flow?
+### How much does finance automation implementation cost?
 
-Yes, if the e-signature tool meets IRS rules. For remote signatures on Forms 8879 and 8878, IRS Publication 1345 requires identity verification and records such as the signer's IP address. Automation sends the signature request when the return is approved and files the signed form; the firm still decides when a return is ready.
+It depends on your systems, how many processes and approval paths need agreeing, controls and data rules, any AI steps and the support you want after launch. We do not publish fixed prices; the free automation audit ends with a scoped proposal if there is a fit. You pay your own software, API and AI usage costs directly.
 
-### How does Making Tax Digital change the workload?
+### Do you give tax, accounting or audit advice?
 
-From 6 April 2026, UK sole traders and landlords with qualifying income over £50,000 must keep digital records and send quarterly updates. The threshold falls to £30,000 from April 2027 and £20,000 from April 2028. That turns yearly work into quarterly work, so digital record collection and quarterly reminders become worth automating.
+No. We automate the work around your services or your finance function in your own tools. Tax positions, accounting treatment, audit judgements and advice stay with you and your advisers. Where rules such as data security or consent apply, your compliance lead or counsel confirms the position and we build to it.
 
-### Can you automate client due diligence?
+## Find Where Work Waits in Your Finance Function
 
-Partly. Automation can request identity documents, run the checks your verification tool supports, record results and assemble the risk assessment. Whether due diligence is complete and whether the firm takes on the client stays with a person, under the rules of your supervisor.
-
-### Which tools do you work with?
-
-Usually the ones you already run: practice management tools such as Karbon, Canopy and TaxDome, ledgers such as QuickBooks Online, Xero and NetSuite, document capture such as Dext and Hubdoc, your e-signature and storage tools, and Zapier, Make or n8n to join tools without a direct connection. Connections depend on what each system offers, confirmed during discovery.
-
-### How much does accounting firm automation cost?
-
-It depends on your systems, how many services and checklists need agreeing, data rules, any AI steps and the support you want after launch. We do not publish fixed prices; the free automation audit ends with a scoped proposal if there is a fit. You pay your own software, API and AI usage costs directly.
-
-### Do you give tax or accounting advice?
-
-No. We automate the work around your services in your own tools. Tax positions, accounting treatment, audit judgements and advice to clients stay with your firm. Where rules such as data security or consent apply, your compliance lead or counsel confirms the position and we build to it.
-
-
-## Find Where Work Waits in Your Firm
-
-Book a free automation audit. We look at onboarding, document collection, preparation, review and client queries, then tell you what to automate first, what to agree before automating, which data rules to check and what it will cost to run. There is no obligation to go further.
+Book a free automation audit. We review your current finance or practice workflows, identify the repetitive steps, recommend what to automate first, assess your software and integrations, flag the security and approval points, and outline the workflow and what a first phase would involve. There is no obligation to go further.
 
 [Book a Free Automation Audit](/free-automation-audit)
-

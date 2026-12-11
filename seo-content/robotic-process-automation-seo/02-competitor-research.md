@@ -62,3 +62,11 @@ Checked 5 Dec 2026. Rankings come from the search tool's result order, which app
 4. **RPA vs AI agents:** an FAQ only, not targeted.
 
 **Not taken:** published prices. That decision is yours (file 08).
+
+## 11 Dec 2026 refresh
+
+Web search tool, not a live Google results page; no volumes or rankings. Ten queries (primary plus the brief's nine secondaries). Large consultancies (HCLTech, CGI, Protiviti, RSM, Infosys) dominate "robotic process automation services"; dev shops dominate development, consulting, implementation and custom queries; "RPA integration services" returns vendor docs; "company" and "enterprise" queries return lists and directories.
+
+Eight service pages analysed (Protiviti, RSM, Innowise, N-iX, Trinetix, Radixweb, Accelirate, Centric). None publishes prices; case studies are vague or off-topic; five of eight give no clear RPA definition; only one explains attended vs unattended; none compares RPA, API and AI properly. Their statistics are unsourced or dated and were not reused.
+
+Gaps the revision fills: an honest RPA vs API vs AI vs IDP vs agents comparison, cost drivers and a return formula, licensing facts, bot maintenance, concrete security practice, task selection criteria, department use cases, small-business fit and a clearly labelled example.

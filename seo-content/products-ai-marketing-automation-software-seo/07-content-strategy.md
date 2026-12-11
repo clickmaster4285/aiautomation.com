@@ -1,0 +1,7 @@
+# 07 · Content strategy
+
+**Angle:** a vendor-neutral buyer’s and operator’s guide: what differs underneath the demos (data minimums, sync, billing basis, permissions, exit) from each vendor’s documentation.
+
+**Structure:** intro → how to choose (situation first; five comparison points) → what we do → shortlist to live → benefits → AI and people (Klaviyo Marketing Agent reviewed and launched by you, Salesforce Marketing Cloud Next agents, HubSpot agentic workflows on Pro/Enterprise) → spotlight: AI features (Mailchimp Write with AI beta and regions, Zoho Zia, Marketo AI renamed Coworker, Marketo MCP, ActiveCampaign Active Intelligence all plans, Klaviyo predictive minimums, HubSpot Credits pause) → extras: CRM sync (HubSpot ~15 min and inclusion segment, Account Engagement paused connector and ~2 min, Marketo 5-minute cycle and sync-user access, Dynamics batches); billing by contacts (Mailchimp, Klaviyo, HubSpot marketing contacts, Zoho limits); permissions (HubSpot AI tab, Klaviyo custom roles); migration (HubSpot import limits on activities, Marketo access_token after 31 Aug 2026); export (GDPR Art 20); contracts and consent (Art 28(3), 7(3), 21, PECR reg 22, CPPA opt-out signals, AI Act Art 50, FTC no AI exemption); operations (HubSpot 300/1,000 workflows) → worked example → audience → tools → why us → getting started → 12 FAQs.
+
+**Tone:** plain English, short paragraphs, vendor-neutral, every third-party fact sourced, no statistics or prices.

@@ -1,23 +1,31 @@
 // content/products/general-ai-automation/end-to-end-ai-automation.ts
 // Copy + SEO for /products/general-ai-automation/end-to-end-ai-automation.
+// Rewritten 10 December 2026. Package: seo-content/products-end-to-end-ai-automation-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
-// - Owns the primary keyword "end-to-end AI automation": the delivery model in which one team carries a project
-//   from the free audit through the published six-step process (discovery, strategy and mapping, development,
-//   testing, deployment, monitoring and improvement), with a client decision gate at each stage. This page is about
-//   how work is delivered, not what gets built; do not target company-level AI strategy (AI Strategy & Advisory)
-//   or process optimization (AI Process Optimization sibling).
-// - No SLAs, uptime figures, guarantees, timelines or ongoing-support promises. Monitoring and improvement after
-//   launch is part of the process; scope and terms are agreed per project. Project length depends on scope and is
-//   planned in discovery; never state durations.
-// - Integrations are conditional: where the system offers an API or integration, confirmed during discovery.
-//   Builds are scoped per project.
-// - No statistics, percentages, prices, testimonials, case results, customer names, "leading/best" claims,
-//   certifications or compliance claims.
-// - The client approves the plan before anything is built, owns the automations, accounts and documentation, and
-//   pays platform and AI usage costs directly.
+// - Primary keyword is "end-to-end AI automation", treated as a DELIVERY MODEL: who does what at each stage, building
+//   in the client's own accounts, test environments and versions, monitoring and failure alerts, launch and rollback,
+//   handover, upkeep after launch, AI literacy and leaving us. Do NOT target what gets built (custom AI automation
+//   software), process redesign (AI process optimization), governed programs and pilots at scale (enterprise AI
+//   automation solutions) or the rules/AI/people split (intelligent business automation).
+// - Clickmasters' published six steps: Discovery, Strategy and Mapping, Development, Testing, Deployment, Monitoring
+//   and Improvement. No SLAs, response times, uptime figures, durations, prices or guarantees. Scope and terms of
+//   support after launch are agreed per project.
+// - No statistics, percentages, testimonials, client names, certifications or compliance claims. Not legal advice.
+//   The worked example is an illustration, not a client case.
+// - Third-party facts were opened on 10 December 2026 and are listed in the package's 06 file and in
+//   content/products/sources.ts: Zapier asset ownership on member removal, Classic Zap version history by plan,
+//   error notifications and autoreplay; Make organization roles, invitations, scenario versions (60 days) and error
+//   handlers (Skip, Retry, Resume, Commit, Rollback; "Break"/"Ignore" were renamed) and error emails; n8n projects
+//   and roles, user deletion transfer, moving workflows, Git-based environments, workflow history, error workflows;
+//   Power Automate co-owners, service principal owners, failure notifications, flow checker; Power Platform ALM test
+//   environments and solutions; OpenAI evaluation best practices and the Evals dashboard shutdown (30 Nov 2026);
+//   Anthropic success criteria and evaluations; EU AI Act Article 4 as amended (AI Act Service Desk).
+//   Not used: Zapier plan scope for member transfer, the autoreplay attempt count, Make moves between teams, any
+//   OpenAI quote about model upgrades, the amending regulation's number.
 //
-// Inline links use [anchor text](/path). This page contains EXACTLY EIGHT contextual internal links.
+// Inline links use [anchor text](/path) and only work in rich fields: paragraphs, features.intro and
+// gettingStarted.intro. Every link used is listed in `internalLinks`. No links to noindex /solutions/*/for-* pages.
 
 import type { HubSeo } from '@/lib/hub-seo';
 import type { ProductPageContent } from '@/content/products/types';
@@ -27,9 +35,9 @@ export const END_TO_END_AI_AUTOMATION_PATH = '/products/general-ai-automation/en
 export const endToEndAiAutomationSeo: HubSeo = {
   name: 'End-to-End AI Automation',
   path: END_TO_END_AI_AUTOMATION_PATH,
-  title: 'End-to-End AI Automation, Audit to Launch | Clickmasters',
+  title: 'End-to-End AI Automation Delivery | Clickmasters',
   description:
-    'End-to-end AI automation from one team: discovery, mapping, build, testing and launch in your accounts, with your sign-off at each stage.',
+    'End-to-end AI automation from one team, built in your own accounts: who does what at each stage, testing, alerts, launch and rollback, handover and upkeep.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'General AI Automation', path: '/products/general-ai-automation' },
@@ -40,200 +48,320 @@ export const endToEndAiAutomationSeo: HubSeo = {
 export const endToEndAiAutomationKeywords = [
   'end-to-end AI automation',
   'end-to-end automation services',
-  'full-cycle AI automation',
   'AI automation implementation partner',
-  'AI automation from strategy to deployment',
   'done-for-you AI automation',
-  'turnkey AI automation',
   'AI automation project lifecycle',
-  'AI automation agency process',
-  'single-vendor automation delivery',
+  'AI automation delivery process',
+  'client-owned automation accounts',
+  'test environment for automation',
+  'automation version control',
+  'automation monitoring and alerts',
+  'automation rollback plan',
+  'AI evaluation before launch',
   'automation handover and documentation',
-  'what end-to-end AI automation includes',
-  'one team for AI automation strategy, build and launch',
-  'AI automation project steps and decision gates',
-  'what the client does during an automation project',
-  'handover of automation documentation and access',
+  'AI literacy training',
+  'automation maintenance and support',
 ];
 
-// The eight contextual internal links used in the copy below.
+// Contextual internal links used in the copy below (all indexable; checked 10 Dec 2026).
 export const internalLinks = [
-  { anchor: 'the main ways to apply AI automation', href: '/products/general-ai-automation', section: 'What End-to-End Means in Practice (intro)' },
-  { anchor: 'Clickmasters', href: '/', section: 'What End-to-End Means in Practice (intro)' },
-  { anchor: 'company-level AI strategy and roadmaps', href: '/services/ai-strategy-advisory', section: 'Why Split Delivery Breaks at the Handoffs (explainer)' },
-  { anchor: 'workflow automation that connects your tools', href: '/services/ai-workflow-automation', section: 'What We Build End to End (features)' },
-  { anchor: 'AI agents that carry out multi-step tasks', href: '/services/ai-agent-development', section: 'What We Build End to End (features)' },
-  { anchor: 'process optimization work', href: '/products/general-ai-automation/ai-process-optimization', section: 'What You Do and What You Get at Each Step (extras)' },
-  { anchor: 'custom automation software', href: '/products/general-ai-automation/custom-ai-automation-software', section: 'What You Do and What You Get at Each Step (extras)' },
-  { anchor: 'who we are and how we work', href: '/about', section: 'How an End-to-End Project Starts (getting started)' },
+  { anchor: 'AI automation for business', href: '/products/general-ai-automation', section: 'What Is End-to-End AI Automation?' },
+  { anchor: 'AI process automation services', href: '/services/ai-automation', section: 'What Is End-to-End AI Automation?' },
+  { anchor: 'AI strategy and advisory', href: '/services/ai-strategy-advisory', section: 'Who Does What at Each Stage' },
+  { anchor: 'AI process optimization', href: '/products/general-ai-automation/ai-process-optimization', section: 'Who Does What at Each Stage' },
+  { anchor: 'AI workflow automation', href: '/services/ai-workflow-automation', section: 'What Every Delivery Includes' },
+  { anchor: 'AI agent development services', href: '/services/ai-agent-development', section: 'What Every Delivery Includes' },
+  { anchor: 'Zapier', href: '/platforms/zapier-automation-services', section: 'Client-Owned Automation Accounts' },
+  { anchor: 'Make', href: '/platforms/make-automation-services', section: 'Client-Owned Automation Accounts' },
+  { anchor: 'n8n', href: '/platforms/n8n-automation-services', section: 'Client-Owned Automation Accounts' },
+  { anchor: 'enterprise AI automation', href: '/products/general-ai-automation/enterprise-ai-automation-solutions', section: 'A Test Environment for Automation, and Versions' },
+  { anchor: 'intelligent business automation', href: '/products/general-ai-automation/intelligent-business-automation', section: 'Automation Monitoring and Alerts' },
+  { anchor: 'AI agents versus workflow automation', href: '/blog/ai-agents-vs-workflow-automation', section: 'AI Evaluation Before Launch' },
+  { anchor: 'AI integration services', href: '/products/general-ai-automation/ai-integration-services', section: 'Tools and Systems We Deliver In' },
+  { anchor: 'data and integration services', href: '/services/data-and-integration', section: 'Tools and Systems We Deliver In' },
+  { anchor: 'robotic process automation', href: '/services/robotic-process-automation', section: 'Tools and Systems We Deliver In' },
+  { anchor: 'AI workflow and business process automation', href: '/products/ai-workflow-business-process-automation', section: 'Example: A Letting Agency’s Repair Requests' },
+  { anchor: 'custom AI automation software', href: '/products/general-ai-automation/custom-ai-automation-software', section: 'When End-to-End Is Not the Right Model' },
+  { anchor: 'free automation audit', href: '/free-automation-audit', section: 'How an End-to-End Project Starts' },
+  { anchor: 'who we are and how we work', href: '/about', section: 'How an End-to-End Project Starts' },
 ] as const;
 
 export const endToEndAiAutomation: ProductPageContent = {
-  layout: { introTone: 'secondary', featuresColumns: 3 },
+  layout: { introTone: 'secondary', featuresColumns: 4 },
 
   hero: {
     badge: 'End-to-End AI Automation',
-    heading: 'End-to-End AI Automation: One Team From Audit to Launch and Beyond',
-    accentWords: 3,
+    heading: 'End-to-End AI Automation, Built in Your Accounts and Handed Over',
+    accentWords: 5,
     subheading:
-      'Getting an automation live usually involves more people than expected. Clickmasters delivers end-to-end AI automation: one team carries the work from the first audit to a live, documented system in your accounts, and you approve each stage before the next one starts.',
+      'End-to-end AI automation means one team carries a project from the first audit to a monitored, documented system that runs in accounts you own. This page sets out who does what at each stage, how builds are tested and versioned, how failures reach a person, how launch and rollback work, what you receive at handover and what upkeep looks like.',
     primaryCta: { text: 'Book a Free Automation Audit', href: '/free-automation-audit' },
-    secondaryCta: { text: 'See How It Works', href: '#how-it-works' },
-    image: '/images/business.jpg',
+    secondaryCta: { text: 'See the Delivery Stages', href: '#how-it-works' },
+    image: '/images/products/end-to-end-ai-automation/og.webp',
     imageAlt:
-      'Business illustration representing one team carrying an AI automation project from audit and planning through to launch',
+      'End-to-end AI automation delivery explained by Clickmasters: stages from audit to handover, built in client-owned accounts with testing, alerts and rollback',
     imageWidth: 1200,
-    imageHeight: 628,
-    marquee: ['Free automation audit', 'Discovery', 'Strategy and mapping', 'Development', 'Testing', 'Deployment', 'Monitoring and improvement'],
+    imageHeight: 630,
+    marquee: ['One team, every stage', 'Built in your accounts', 'Tested before launch', 'Failures reach a person', 'A rollback plan', 'Handover you can use'],
   },
 
   intro: {
-    eyebrow: 'What End-to-End Means',
-    heading: 'What End-to-End Means in Practice',
+    eyebrow: 'The Basics',
+    heading: 'What Is End-to-End AI Automation?',
     paragraphs: [
-      'End-to-end AI automation is a delivery model in which one team handles every stage of an automation project: auditing processes, mapping the workflow, building it, testing it, deploying it into your systems and improving it after launch. The client approves the plan before building starts and receives documentation and access at handover.',
-      'This page is about how the work is delivered, not what gets built. For the kinds of automation themselves, see [the main ways to apply AI automation](/products/general-ai-automation). [Clickmasters](/) is an AI automation agency, so the same team that maps your process is the one that builds and launches it.',
+      'End-to-end AI automation is a delivery model. One team takes a project through every stage: understanding the process, designing the automation, building it, testing it, putting it live, and looking after it once it runs. The same people who heard how your team works are the people who build it and answer for it when something fails. Nothing is lost between a strategist, a builder and whoever is left to maintain it.',
+      'The phrase is used loosely. Some providers mean they will build everything inside their own platform and rent it back to you. Others mean a consultancy that hands a design to a subcontractor. We use it in a narrower sense: our end-to-end automation services cover every stage, but the result lives in accounts you own, with documentation good enough that someone else could take it over. A done-for-you AI automation project should leave you more in control, not less.',
+      'This page is about how the work is delivered. For the kinds of automation themselves, see [AI automation for business](/products/general-ai-automation). For the six published steps every project follows, see our [AI process automation services](/services/ai-automation). What follows is the detail behind those steps: responsibilities, accounts, testing, monitoring, launch, handover and upkeep.',
     ],
     problems: [
-      'Someone decides what to automate, someone else designs it, and a third party builds it.',
-      'The builder has to guess the rules, exceptions and approval points.',
-      'When a workflow fails, every party says it is someone else’s problem.',
-      'Nobody has documentation for the whole system.',
-      'Edge cases surface in production instead of in testing.',
+      'A strategy is written by one firm and built by another, and the rules get lost in between.',
+      'Automations run in a freelancer’s account that nobody else can open.',
+      'Changes are made straight in the live workflow, with no way back.',
+      'Failures go to an inbox nobody reads, so customers notice first.',
+      'There is no written record of what the automation does or why.',
+      'When the original builder leaves, nobody can safely change anything.',
     ],
   },
 
   explainer: {
-    eyebrow: 'The Handoff Problem',
-    heading: 'Why Split Delivery Breaks at the Handoffs',
+    eyebrow: 'Responsibilities',
+    heading: 'Who Does What at Each Stage',
     paragraphs: [
-      'A common setup looks like this: a consultancy writes a strategy, a freelancer builds some workflows, and internal IT is asked to maintain them. Each party may do good work. The trouble is in between.',
-      'Strategy on its own still has a place. If you need [company-level AI strategy and roadmaps](/services/ai-strategy-advisory) before choosing any project, that is a separate engagement. End-to-end delivery is for when you know you want something built and running.',
+      'An AI automation implementation partner should be able to say, for every stage, what they do, what you do and what decision ends it. Vague answers here are the cause of most stalled projects: the builder waits for sample data, the client waits for a design, and the people who will use the automation hear about it at launch.',
+      'Your side is smaller than you might expect, but it cannot be skipped. You name one owner for the process, someone who can answer questions and make decisions. You give access to the systems involved, ideally through accounts created for the purpose. You provide a set of real past cases, including the awkward ones. You test the build with the people who will use it. And you approve each stage before the next one starts.',
+      'Our side is the rest of the AI automation delivery process: interviewing the people who do the work, mapping it, designing the automation, building, testing, launching, documenting and monitoring. If the question is which processes to automate across the whole company, that is earlier work under [AI strategy and advisory](/services/ai-strategy-advisory). If the process itself is tangled, it is redesigned first, which we cover under [AI process optimization](/products/general-ai-automation/ai-process-optimization).',
     ],
     points: [
-      { title: 'Intent Gets Lost', description: 'The strategy says “automate lead follow-up”. The builder has to guess the rules, exceptions and approval points.' },
-      { title: 'Nobody Owns the Gaps', description: 'When a workflow fails because a CRM field changed, the builder says it is an IT issue and IT says it is the builder’s code.' },
-      { title: 'Documentation Is Thin', description: 'Each party documents its own piece, if at all, and nobody has the whole picture.' },
-      { title: 'Testing Is Rushed', description: 'Edge cases surface in production because the people who knew about them were not in the room when it was built.' },
+      { title: 'Discovery', description: 'We interview and observe. You provide the process owner, access and real past cases. Ends with an agreed scope.' },
+      { title: 'Strategy and Mapping', description: 'We design the steps, checks and approvals. You review the plan. Ends with your written approval.' },
+      { title: 'Development', description: 'We build in your accounts. You answer questions as they come up. Ends with a build ready to test.' },
+      { title: 'Testing', description: 'We run past cases and failure scenarios. Your team tries it. Ends with your sign-off to launch.' },
+      { title: 'Deployment', description: 'We switch it on with a rollback plan. You tell the team. Ends with the handover pack.' },
+      { title: 'Monitoring and Improvement', description: 'We watch alerts and results. You report what feels wrong. Scope and terms are agreed per project.' },
     ],
   },
 
   features: {
-    eyebrow: 'What We Build',
-    heading: 'What We Build End to End',
+    eyebrow: 'What Is Included',
+    heading: 'What Every Delivery Includes',
     intro:
-      'The same delivery model applies whatever the build: [workflow automation that connects your tools](/services/ai-workflow-automation), moving data between systems without manual handoffs, or [AI agents that carry out multi-step tasks](/services/ai-agent-development), such as qualifying a lead or processing a request, and pass exceptions to your team. Each build is scoped per project.',
+      'Whether the build is [AI workflow automation](/services/ai-workflow-automation) across a few tools or an agent built through our [AI agent development services](/services/ai-agent-development), the same eight things are part of the delivery.',
     items: [
-      { title: 'Workflow Automation', description: 'Data moved between your systems without manual handoffs.' },
-      { title: 'AI Agents', description: 'Multi-step tasks such as qualifying a lead or processing a request, with exceptions passed to your team.' },
-      { title: 'Chatbots and Voice Agents', description: 'Conversational front ends for enquiries, scoped per project.' },
-      { title: 'Reporting Automation', description: 'Reports and dashboards assembled from your systems, scoped per project.' },
-      { title: 'Document and Invoice Processing', description: 'Information pulled from documents and invoices and checked before it is used, scoped per project.' },
-      { title: 'System Integrations', description: 'Connections between the tools you already use, where an API or integration exists.' },
+      { title: 'A Written Plan You Approve', description: 'Triggers, steps, checks, approvals and exceptions, agreed before anything is built.' },
+      { title: 'Your Accounts, Not Ours', description: 'Workflows, connections and AI keys created in accounts your business owns.' },
+      { title: 'A Place to Test', description: 'A separate test setup or copy, so changes are never tried out on live work.' },
+      { title: 'Versions You Can Return To', description: 'Saved, named versions and a record of what changed and why.' },
+      { title: 'Alerts That Reach a Person', description: 'Failures sent to a named owner and a backup, not only to the builder.' },
+      { title: 'A Rollback Plan', description: 'How to switch the automation off and return to the manual process, written down and tested.' },
+      { title: 'A Handover Pack', description: 'Diagrams, settings, credentials list, runbook and test cases, in your files.' },
+      { title: 'Training for the People Involved', description: 'Users and approvers taught what the automation does and what the AI can get wrong.' },
     ],
   },
 
   howItWorks: {
     eyebrow: 'How It Works',
-    heading: 'The Six Steps, in Detail',
-    intro:
-      'Every project starts with a free audit and then follows the same six steps. Each one ends with a decision that sits with you.',
+    heading: 'The AI Automation Project Lifecycle, Stage by Stage',
+    intro: 'Eight stages from the first conversation to the system running in your hands. Each one ends with something you can see.',
     steps: [
-      { title: 'Before Step One: Free Audit', description: 'We review your current processes and tools, then tell you which tasks are worth automating first and which are not. There is no obligation.' },
-      { title: 'Discovery', description: 'We learn how the chosen process actually runs, not how it is described in the handbook: talking to the people who do the work, looking at real examples and checking which systems are involved and what access they offer.' },
-      { title: 'Strategy and Mapping', description: 'We design the automation on paper first. The map shows triggers, decision points, actions, integrations and approval points: exactly where a person signs off and what happens to exceptions.' },
-      { title: 'Development', description: 'We build the workflow in your accounts on the agreed platforms, write the AI instructions and set up error handling, logging and escalation paths.' },
-      { title: 'Testing', description: 'We test with realistic examples, including edge cases and failure scenarios: missing data, unexpected replies, system errors and requests the AI should not handle alone. Your team tries it too.' },
-      { title: 'Deployment', description: 'The automation goes into your live environment. Documentation and access are handed over: how it works, where it runs, which accounts it uses and what to do when something needs attention.' },
-      { title: 'Monitoring and Improvement', description: 'Once live, real usage shows where instructions, thresholds or rules need adjusting. Scope and terms are agreed per project.' },
+      { title: 'Free Audit', description: 'One process looked at with you, and an honest view of whether it is worth automating.' },
+      { title: 'Discovery', description: 'Interviews, real cases, the systems involved and who decides what.' },
+      { title: 'Strategy and Mapping', description: 'The design written down: steps, checks, approvals, exceptions and the log.' },
+      { title: 'Development', description: 'Built in your accounts, in a test setup, with versions saved as it grows.' },
+      { title: 'Testing', description: 'Past cases, failure scenarios and your team’s own tries, with results recorded.' },
+      { title: 'Deployment', description: 'Switched on with alerts, a rollback plan and the team told what to expect.' },
+      { title: 'Handover', description: 'Documentation, credentials list, runbook and training delivered and walked through.' },
+      { title: 'Monitoring and Improvement', description: 'Alerts, exceptions and AI output watched; changes made in test first.' },
     ],
   },
 
   benefits: {
-    eyebrow: 'Benefits',
-    heading: 'What You Get From One Accountable Team',
-    intro: 'When one team holds the whole line, the gaps between strategy, design and build disappear.',
+    eyebrow: 'What You Gain',
+    heading: 'What One Team From Audit to Upkeep Gives You',
+    intro:
+      'The gain is not speed for its own sake. It is fewer gaps: fewer rules lost in a handoff, fewer surprises at launch and fewer systems nobody understands.',
     items: [
-      { title: 'No Translation Losses', description: 'Nothing is lost between strategy, design and build.' },
-      { title: 'One Place to Ask Questions', description: 'From the first audit to after launch.' },
-      { title: 'Whole-System Documentation', description: 'Documentation that covers the whole system, not fragments.' },
-      { title: 'Clear Decision Points', description: 'You are never surprised by what gets built.' },
-      { title: 'Ownership at the End', description: 'Everything is in your accounts.' },
+      { title: 'One Point of Accountability', description: 'The team that designed it is the team that fixes it.' },
+      { title: 'Nothing Lost in Handoffs', description: 'The exceptions heard in discovery are the ones built and tested.' },
+      { title: 'Ownership From Day One', description: 'Everything lives in your accounts, so you are never locked out.' },
+      { title: 'Safer Changes', description: 'Tested away from live work, with a saved version to return to.' },
+      { title: 'Problems Found Early', description: 'Alerts go to people who can act, before customers notice.' },
+      { title: 'Freedom to Move On', description: 'Documentation good enough for your team or another provider to take over.' },
     ],
   },
 
   aiAutomation: {
-    eyebrow: 'Human in the Loop',
-    heading: 'What the Automation Does and What Your People Do',
+    eyebrow: 'Testing the AI',
+    heading: 'AI Evaluation Before Launch',
     paragraphs: [
-      'End to end does not mean hands off. A person approves wherever a decision needs judgment, and exceptions go to a person with context. Where those approval points sit is decided by you during strategy and mapping, before anything is built.',
-      'In the sales enquiry example on this page, AI reads, classifies and drafts, while replies to existing customers and anything mentioning pricing wait for a rep to approve.',
+      'Ordinary workflow steps either work or they do not, and a handful of test runs shows which. The AI steps are different: a model can handle nine emails well and misread the tenth. So AI evaluation before launch is a stage of its own. Anthropic’s guidance on evaluations says that building a successful LLM-based application starts with clearly defining success criteria and then designing evaluations to measure performance against them, and that evaluations should mirror the real-world task distribution, edge cases included.',
+      'In practice we build a test set from your own past cases, agree with you what a correct result looks like for each, and run the AI step against it. The results are recorded per case, so everyone can see where it fails and whether a failure matters. OpenAI’s evaluation best practices suggest continuous evaluation, running evals on every change. We follow that: the same test set is run again whenever the instructions, the model or the input changes. OpenAI shut down its own Evals dashboard on 30 November 2026, which is a good reminder to keep test sets in your files rather than in any one vendor’s tool. Our article on [AI agents versus workflow automation](/blog/ai-agents-vs-workflow-automation) explains why the more freedom an AI step has, the larger this test set needs to be.',
     ],
     aiDoes: [
-      'Captures each enquiry from form, email and phone messages',
-      'Reads and classifies the enquiry',
-      'Creates or updates the CRM record',
-      'Drafts a first reply',
-      'Routes qualified leads to the right rep',
+      'Reads and classifies incoming requests',
+      'Pulls fields out of emails and documents',
+      'Drafts replies, notes and summaries',
+      'Suggests a route or next step',
+      'Flags cases that look unusual',
+      'Is re-tested on every change',
     ],
     peopleDo: [
-      'Decide where approval points sit',
-      'Approve replies to existing customers and pricing mentions',
-      'Handle exceptions passed on with context',
-      'Approve the plan, testing and go-live',
+      'Decide what a correct result looks like',
+      'Approve the test results before launch',
+      'Take decisions with consequences',
+      'Report outputs that feel wrong',
+      'Approve changes to instructions or models',
+      'Own the process and its rules',
     ],
   },
 
   spotlight: {
-    eyebrow: 'Worked Example',
-    heading: 'Example: One Workflow From Audit to Live',
+    eyebrow: 'Ownership',
+    heading: 'Client-Owned Automation Accounts',
     paragraphs: [
-      'Say the audit shows that inbound sales enquiries wait too long for a first reply. Discovery reveals enquiries arrive through a web form, email and phone messages, and that reps copy details into the CRM by hand.',
-      'Mapping defines the flow: capture each enquiry, have AI read it and classify it, create or update the CRM record, draft a first reply, and route qualified leads to the right rep. The approval point is agreed: replies to existing customers and anything mentioning pricing wait for a rep to approve.',
+      'The single most important delivery decision is whose account the automation lives in. We build in client-owned automation accounts, so you hold the subscription, the workflows and the connections, and we are invited in as users. Each platform handles this differently, and the details matter when someone leaves.',
+      'In [Zapier](/platforms/zapier-automation-services), when an account admin removes a member, ownership of that person’s Zaps and folders transfers to a new owner the admin chooses. Zapier’s help centre also warns that the new owner must check they have access to every app connection a Zap uses, because connections are not shared automatically. In [Make](/platforms/make-automation-services), the Owner is the only role that can transfer ownership of an organization or delete it, and only owners and admins can invite people, which is why the owner should always be someone in your business.',
+      'In [n8n](/platforms/n8n-automation-services), workflows and credentials are grouped into projects, and the built-in project roles are Admin, Editor and Viewer, though team projects are not available on the Community editions. When a user is deleted in the n8n interface, their workflows, credentials and data tables can be transferred to another user or project; n8n’s documentation notes that deleting a user through the API removes their data permanently unless a transfer target is given. In Power Automate, Microsoft says a flow shared with co-owners keeps running if an owner remains, though actions using a departed person’s connections might fail. A flow can also be owned by a service principal, which Microsoft notes is not tied to a user who could leave the organization; the flow has to be in a solution for this.',
+      'So every build uses accounts and connections that belong to your business, with at least two people of yours able to sign in as owner or admin. We are removed at the end of the engagement, or kept with whatever access you choose.',
     ],
     points: [
-      { title: 'Development', description: 'The workflow is built in your CRM and automation platform.' },
-      { title: 'Testing', description: 'Past enquiries are run through it, including spam, duplicates and incomplete forms.' },
-      { title: 'Deployment', description: 'Documentation and access are handed over.' },
-      { title: 'Monitoring', description: 'Real usage shows which enquiry types still need instructions adjusted.' },
+      { title: 'Zapier', description: 'Removed members’ Zaps move to an owner you choose; connections must be checked.' },
+      { title: 'Make', description: 'Only the Owner can transfer or delete the organization; keep that role in-house.' },
+      { title: 'n8n', description: 'Projects with Admin, Editor and Viewer roles; transfer work before deleting a user.' },
+      { title: 'Power Automate', description: 'Co-owners keep flows running; a service principal owner does not leave.' },
+      { title: 'Two Owners of Yours', description: 'At least two people in your business with full access.' },
+      { title: 'Our Access, Your Choice', description: 'Removed at the end, or kept at the level you decide.' },
     ],
   },
 
   extras: [
     {
-      eyebrow: 'Your Role',
-      heading: 'What You Do and What You Get at Each Step',
+      eyebrow: 'Testing and Versions',
+      heading: 'A Test Environment for Automation, and Versions',
       accentWords: 4,
       paragraphs: [
-        'Each step shows what happens, what you do and what you receive. During mapping, if the process has unnecessary steps, we flag them, and in some cases it is worth doing focused [process optimization work](/products/general-ai-automation/ai-process-optimization) before building anything.',
-        'Most builds use platforms such as n8n, Make or Zapier. Where a platform cannot handle the logic or a system needs a bespoke connector, we write [custom automation software](/products/general-ai-automation/custom-ai-automation-software) components instead.',
+        'Changes to a live automation should never be tried out on live work. Microsoft’s guidance for Power Platform recommends keeping at least one test environment separate from development and production, and says any healthy practice should include using a test environment before deploying anything to production. In Power Platform, solutions are the mechanism for moving flows between those environments. Larger organisations take this further, which we cover under [enterprise AI automation](/products/general-ai-automation/enterprise-ai-automation-solutions); smaller ones still need a safe place to test.',
+        'What that place looks like depends on the platform and plan. n8n supports environments through Git-based source control, on its Enterprise Cloud plan and its Business and Enterprise self-hosted plans. On other plans, and in Zapier and Make, a test environment for automation usually means a copy of the workflow pointed at test data, a sandbox account in the connected system, or a test inbox.',
+        'Automation version control is the other half. Zapier keeps version history for Classic Zaps by plan: none on Free, one month on Professional, six months on Team and one year on Enterprise. Make stores each saved version of a scenario for 60 days, and keeps the latest version until a newer one is saved; it notes that a restored version is not saved automatically. n8n keeps workflow versions from the last 24 hours for all users, longer on paid plans, and never prunes named versions automatically. Because these windows differ, we also export each released version to your own files with a short note of what changed.',
       ],
       points: [
-        { title: 'Free Audit', description: 'You do: a conversation about how work flows today. You get: a short list of candidates and an honest view of what to leave alone.' },
-        { title: 'Discovery', description: 'You do: give us time with the people who run the process and access to example data or screens. You get: a clear picture of the current process, the systems it touches, which integrations look possible and where the tricky cases are.' },
-        { title: 'Strategy and Mapping', description: 'You do: review the map, challenge it and decide where approvals sit. You get: a documented plan with scope, tools, integrations and the split between automated steps and human steps.' },
-        { title: 'Development', description: 'You do: answer questions as they come up and provide any account access the build needs. You get: a working automation in a test setup, matching the approved plan.' },
-        { title: 'Testing', description: 'You do: run real-world examples through it and tell us what looks wrong. You get: a tested automation and a record of what was tested and what was fixed.' },
-        { title: 'Deployment', description: 'You do: brief the team who will work alongside it. You get: a live system you own, with the automations, accounts and documentation in your name. You pay platform and AI usage costs directly.' },
-        { title: 'Monitoring and Improvement', description: 'You do: flag anything that does not behave as expected and share feedback from the team. You get: adjustments based on real cases, within the agreed scope.' },
+        { title: 'Test Away From Live Work', description: 'A separate environment, a copy on test data or a sandbox account.' },
+        { title: 'Named Releases', description: 'Each version that goes live is named and described.' },
+        { title: 'Exports in Your Files', description: 'Released versions saved outside the platform, so history limits do not matter.' },
+        { title: 'Change Notes', description: 'What changed, why and who approved it.' },
+        { title: 'Re-Test Before Release', description: 'The same test cases run again on every change.' },
       ],
     },
     {
-      eyebrow: 'Decision Gates',
-      heading: 'The Decision Gates at a Glance',
-      accentWords: 2,
+      eyebrow: 'Monitoring',
+      heading: 'Automation Monitoring and Alerts',
+      accentWords: 4,
       paragraphs: [
-        'Every stage ends with a decision that is yours. Approving the plan before anything is built is the most important decision point in the project.',
-        'If you want to see where your first project would start, a free automation audit is the first gate, and it carries no obligation.',
+        'Every platform can tell someone when a run fails. The question is who that someone is. By default Zapier emails the account for each error as it happens, but it does not send those emails when an error handler runs, so a handled error is silent unless the handler itself reports it. Make emails by default when an error stops a scenario and when it disables a scenario because of repeated errors. In n8n, a separate error workflow starting with an Error Trigger node can be set for each workflow, and one error workflow can serve many. Power Automate sends failure alert emails to a flow’s owners and co-owners, and Microsoft notes that they are never sent to environment or tenant admins and that per-run failure alerts are not on for every flow by default.',
+        'So automation monitoring and alerts are designed, not assumed. Each workflow has a named owner in your business and a backup. Failures go to a shared channel they watch, with the run link and the input that failed. Handled errors are counted too, because a rising number of handled errors is often the first sign that something upstream has changed.',
+        'Platforms also offer recovery tools. Make’s error handlers let a scenario skip a failed item, retry, carry on with a substitute value, or stop and either commit or roll back what was done; Make has renamed two of them, so older guides calling them Break and Ignore are out of date. Zapier’s autoreplay re-runs errored Classic Zap runs on paid plans. We use these carefully: retrying an action that sends an email or creates an invoice can do it twice. The AI side is watched as well, through sampled outputs and the exception queues described under [intelligent business automation](/products/general-ai-automation/intelligent-business-automation).',
       ],
       points: [
-        { title: 'Free Audit', description: 'Whether to go further.' },
-        { title: 'Discovery', description: 'Whether we have the process right.' },
-        { title: 'Strategy and Mapping', description: 'Approve the plan before building.' },
-        { title: 'Development', description: 'Agree any scope changes.' },
-        { title: 'Testing', description: 'Confirm it is ready for live use.' },
-        { title: 'Deployment', description: 'Sign off go-live.' },
-        { title: 'Monitoring and Improvement', description: 'Extend, adjust or move to the next process.' },
+        { title: 'Named Owner and Backup', description: 'In your business, for every workflow.' },
+        { title: 'A Watched Channel', description: 'Failures posted where people look, with the run link and input.' },
+        { title: 'Handled Errors Counted', description: 'A rise is an early warning of an upstream change.' },
+        { title: 'Retries With Care', description: 'Never on steps that would send or charge twice.' },
+        { title: 'AI Output Sampled', description: 'Correct-looking runs checked, not only failed ones.' },
+      ],
+    },
+    {
+      eyebrow: 'Launch',
+      heading: 'Going Live With an Automation Rollback Plan',
+      accentWords: 5,
+      paragraphs: [
+        'Launch day is planned like any other change to how a team works. Before anything is switched on, there is a written automation rollback plan: how to turn the automation off, how work returns to the manual process, who decides to do it, and how cases caught halfway are found and finished. The plan is tested in the test setup, not just written.',
+        'Where possible we launch narrowly. One request type, one team or one mailbox goes first, while everything else stays manual. For the first period, people review every AI output before it takes effect, and the review drops only when the results justify it. If something goes wrong, the previous version is restored or the automation is paused, and the cases in between are handled by hand using the log.',
+        'The people affected are told before launch: what will change for them, what to do when the automation gets something wrong, and who to tell. Most of the trust an automation earns, or loses, is earned in its first weeks.',
+      ],
+      points: [
+        { title: 'Off Switch Documented', description: 'How to stop it and who can decide to.' },
+        { title: 'Manual Process Kept', description: 'The old way still works while the new one proves itself.' },
+        { title: 'Half-Done Cases Found', description: 'The log shows which cases need finishing by hand.' },
+        { title: 'Narrow First', description: 'One request type, team or mailbox before the rest.' },
+        { title: 'Team Told Beforehand', description: 'What changes, what to do when it is wrong, who to tell.' },
+      ],
+    },
+    {
+      eyebrow: 'Handover',
+      heading: 'Automation Handover and Documentation',
+      accentWords: 4,
+      paragraphs: [
+        'Automation handover and documentation is the part most often skipped, and the part that decides whether you can ever change provider. Our handover pack is written for someone who was not in the project: a new operations manager, your own IT team or another agency.',
+        'It contains a plain-language description of what the automation does and does not do; a diagram of each workflow; every setting that matters, including AI instructions and the model used; a list of every account and connection, who owns it and where the credentials are held (never the credentials themselves in the document); the runbook for common failures; the rollback plan; and the test cases with their expected results. The pack lives in your own files, and we walk through it with the people who will own the automation.',
+      ],
+      points: [
+        { title: 'What It Does and Does Not Do', description: 'In plain language, for anyone in the business.' },
+        { title: 'Diagrams and Settings', description: 'Every workflow, AI instruction and model choice.' },
+        { title: 'Accounts and Connections', description: 'Who owns each one and where credentials are held.' },
+        { title: 'Runbook and Rollback', description: 'What to do when it fails, and how to switch it off.' },
+        { title: 'Test Cases', description: 'Inputs and expected results, to re-run after any change.' },
+      ],
+    },
+    {
+      eyebrow: 'After Launch',
+      heading: 'Automation Maintenance and Support After Launch',
+      accentWords: 5,
+      paragraphs: [
+        'Automations change even when nobody touches them. A connected app changes a field, an API is retired, a platform renames a feature, or an AI provider updates a model so the same instruction gives a slightly different answer. Automation maintenance and support is how those changes are caught before they cause harm.',
+        'Monitoring and improvement is the sixth step of our process, and the scope and terms are agreed per project. Typically it covers watching alerts and exception queues, re-running the AI test set when a model or instruction changes, applying platform changes in the test setup first, reviewing sampled outputs, and suggesting improvements as real cases show where the design is too strict or too loose. Every change follows the same route as the original build: tested away from live work, approved, released as a named version and noted in the handover pack.',
+        'Some clients take this over themselves once the automation is stable, which the handover pack is designed for. Others keep us involved. Either is fine; the choice should be yours, and it should be easy to change.',
+      ],
+      points: [
+        { title: 'Upstream Changes Caught', description: 'App fields, retired APIs and renamed platform features.' },
+        { title: 'Model Updates Re-Tested', description: 'The AI test set run again before the change goes live.' },
+        { title: 'Same Route for Every Change', description: 'Test, approve, release a named version, update the pack.' },
+        { title: 'Your Choice of Who Runs It', description: 'Your team, us, or a mix, and easy to change.' },
+      ],
+    },
+    {
+      eyebrow: 'People',
+      heading: 'AI Literacy Training for the People Who Use It',
+      accentWords: 3,
+      paragraphs: [
+        'An automation is only as safe as the people around it. The approver who clicks through AI output without reading it, and the user who assumes the AI is always right, are the two most common causes of trouble we see in design reviews. So AI literacy training is part of the handover, sized to the role: users learn what the automation does and what to do when it is wrong; approvers learn what the AI is likely to get wrong and what to check; owners learn how to read the alerts, the log and the test results.',
+        'In the EU this is also a legal duty. Article 4 of the AI Act, as amended in 2026, requires providers and deployers of AI systems to take measures to support the development of AI literacy of their staff and others operating AI systems on their behalf, taking into account their knowledge and experience and the context the systems are used in. The amended text says this does not require guaranteeing any specific level of AI literacy for any individual. This is general information, not legal advice.',
+      ],
+      points: [
+        { title: 'Users', description: 'What the automation does and what to do when it is wrong.' },
+        { title: 'Approvers', description: 'What the AI tends to get wrong and what to check.' },
+        { title: 'Owners', description: 'Reading alerts, logs and test results.' },
+        { title: 'EU AI Act Article 4', description: 'As amended: take measures to support AI literacy, suited to role and context.' },
+      ],
+    },
+    {
+      eyebrow: 'Worked Example',
+      heading: 'Example: A Letting Agency’s Repair Requests',
+      accentWords: 3,
+      paragraphs: [
+        'This is an illustration of how a delivery would run, not a client case. A letting agency managing a few hundred homes receives repair requests from tenants by email and web form. Staff read each one, work out the trade and urgency, log a job in the property management system and ask a contractor for a slot. Urgent leaks get lost among routine requests.',
+        'In discovery, we sit with the two people who handle requests and collect a few months of past ones. In mapping, we agree the design: AI reads each request and suggests the trade and urgency, a rule checks the property and tenancy, an urgent request goes straight to a named person, and routine jobs are logged automatically with a drafted contractor request that a person approves. The agency approves the plan. Development happens in the agency’s own automation account and a test copy of its job log. Testing runs the past requests through, and the AI’s urgency calls are compared with what staff decided at the time.',
+        'Launch starts with one office. For the first weeks staff approve every logged job, and urgent misses are reviewed daily. The handover pack, the rollback plan and a short training session go to the office manager, who becomes the owner, with a colleague as backup. Choosing the right tools for a process like this is covered on our page on [AI workflow and business process automation](/products/ai-workflow-business-process-automation).',
+      ],
+      points: [
+        { title: 'Discovery', description: 'Two staff interviewed; months of past requests collected.' },
+        { title: 'Design', description: 'AI suggests trade and urgency; rules check; people approve.' },
+        { title: 'Testing', description: 'AI urgency calls compared with what staff decided.' },
+        { title: 'Launch', description: 'One office first, every job approved at the start.' },
+        { title: 'Handover', description: 'Office manager as owner, a colleague as backup.' },
+      ],
+    },
+    {
+      eyebrow: 'Not a Fit',
+      heading: 'When End-to-End Is Not the Right Model',
+      accentWords: 4,
+      paragraphs: [
+        'If you have a capable in-house team and only need a design reviewed, or one difficult integration built, paying for every stage makes little sense. If the need is a piece of software rather than a workflow, our page on [custom AI automation software](/products/general-ai-automation/custom-ai-automation-software) covers that. And if nobody in your business can own the automation after launch, the first step is finding that person, because an automation with no owner will eventually fail without anyone noticing.',
+        'We will also say no if the request is to build in an account we control and rent it back, or to launch without testing on real cases. Both make the project faster at the start and much harder later.',
+      ],
+      points: [
+        { title: 'Strong In-House Team', description: 'A design review or one build may be all you need.' },
+        { title: 'Software, Not a Workflow', description: 'A custom application may fit better.' },
+        { title: 'No Owner After Launch', description: 'Find the owner first.' },
+        { title: 'Our Account, or No Testing', description: 'We decline both.' },
       ],
     },
   ],
@@ -242,41 +370,41 @@ export const endToEndAiAutomation: ProductPageContent = {
     eyebrow: 'Who It Is For',
     heading: 'Who End-to-End AI Automation Suits',
     items: [
-      { title: 'Teams Ready to Build', description: 'Businesses that know they want something built and running, not only a strategy document.' },
-      { title: 'Teams Burned by Split Delivery', description: 'Companies whose strategy, build and maintenance were spread across separate parties and lost in the handoffs.' },
-      { title: 'Teams With Partial Work Done', description: 'Businesses with an existing strategy, process map or automations that need to be reviewed and extended.' },
-      { title: 'Sales and Support Teams', description: 'Teams whose enquiries, follow-ups or requests wait on manual copying between systems.' },
-      { title: 'Operations Leaders', description: 'Managers who want one accountable team and clear decision points at every stage.' },
-      { title: 'Owners Who Want to Own the Result', description: 'Businesses that want the automations, accounts and documentation in their own name.' },
+      { title: 'Teams Without Automation Staff', description: 'Businesses with no in-house builder who still want to own what is built.' },
+      { title: 'Owners Burned by Handoffs', description: 'Teams whose earlier projects stalled between a strategist and a builder.' },
+      { title: 'Operations Leads', description: 'People responsible for a process who want one team to answer to.' },
+      { title: 'Growing Businesses', description: 'Firms adding automations who need them documented and maintainable.' },
+      { title: 'Teams Inheriting Automations', description: 'Businesses with workflows built by someone who has left.' },
+      { title: 'Firms With EU Staff or Customers', description: 'Teams that want training and records in place from the start.' },
     ],
   },
 
   integrations: {
-    eyebrow: 'Tools We Deliver On',
-    heading: 'Tools We Deliver On',
+    eyebrow: 'Tools',
+    heading: 'Tools and Systems We Deliver In',
     paragraphs: [
-      'We build on the platforms you use or the ones that suit the job, where the system offers an API or integration, confirmed during discovery: Zapier, Make and n8n (which can be self-hosted); CRMs such as HubSpot, Salesforce, Zoho, Pipedrive and GoHighLevel; AI models from OpenAI, Anthropic Claude, Google Gemini and open-source providers.',
-      'Support tools such as Zendesk, Intercom and Freshdesk and communication tools including Slack, Microsoft Teams, Gmail, Outlook and Twilio are connected the same way. Connections use REST APIs, webhooks and MCP connectors.',
+      'We deliver in the platforms you already pay for where they can do the job: Zapier, Make, n8n or Power Automate for workflows, with AI models from OpenAI, Anthropic or Google, and your CRM, help desk, finance system and email as the systems of record. Each connection depends on the system offering an API or integration, which is confirmed during discovery.',
+      'Where the AI needs to reach company data or several systems at once, the connection work is covered on our [AI integration services](/products/general-ai-automation/ai-integration-services) page, and deeper data work under [data and integration services](/services/data-and-integration). Older systems without an API can sometimes be reached with [robotic process automation](/services/robotic-process-automation), decided case by case.',
     ],
     groups: [
-      { label: 'Automation Platforms', items: ['Zapier', 'Make', 'n8n'] },
-      { label: 'CRMs', items: ['HubSpot', 'Salesforce', 'Zoho', 'Pipedrive', 'GoHighLevel'] },
-      { label: 'AI Models', items: ['OpenAI GPT', 'Anthropic Claude', 'Google Gemini', 'Open-source models'] },
-      { label: 'Support', items: ['Zendesk', 'Intercom', 'Freshdesk'] },
-      { label: 'Communication', items: ['Slack', 'Microsoft Teams', 'Gmail', 'Outlook', 'Twilio'] },
-      { label: 'Connection Methods', items: ['REST APIs', 'Webhooks', 'MCP connectors'] },
+      { label: 'Workflow Platforms', items: ['Zapier', 'Make', 'n8n', 'Power Automate'] },
+      { label: 'AI Models', items: ['OpenAI GPT', 'Anthropic Claude', 'Google Gemini'] },
+      { label: 'Version and Release', items: ['Git', 'Power Platform solutions', 'Exported workflow files'] },
+      { label: 'Alerts', items: ['Microsoft Teams', 'Slack', 'Email'] },
+      { label: 'Documentation', items: ['SharePoint', 'Google Drive', 'Notion', 'Confluence'] },
+      { label: 'Systems of Record', items: ['CRMs', 'Help desks', 'Finance systems', 'Databases'] },
     ],
   },
 
   whyUs: {
     eyebrow: 'Why Clickmasters',
     heading: 'Why Clickmasters for End-to-End AI Automation',
-    intro: 'The people who map your process are the ones who build, test and launch it.',
+    intro: 'We carry the whole project, and we build it so you never depend on us to keep it running.',
     items: [
-      { title: 'One Team Across Every Step', description: 'The people who mapped your process are the ones who build it.' },
-      { title: 'Human in the Loop', description: 'A person approves wherever a decision needs judgment, and exceptions go to a person with context.' },
-      { title: 'Your Accounts, Your System', description: 'You own the automations, accounts and documentation.' },
-      { title: 'A Free Audit to Start', description: 'With no obligation to proceed.' },
+      { title: 'Your Accounts From Day One', description: 'You own the workflows, connections and documentation, and pay platform and AI usage costs directly.' },
+      { title: 'Tested on Your Cases', description: 'The AI is evaluated on your past cases before launch and again after every change.' },
+      { title: 'Failures Reach Your People', description: 'Alerts go to named owners in your business, not only to us.' },
+      { title: 'Easy to Leave', description: 'A handover pack written so another team could take over.' },
     ],
   },
 
@@ -284,64 +412,89 @@ export const endToEndAiAutomation: ProductPageContent = {
     eyebrow: 'Getting Started',
     heading: 'How an End-to-End Project Starts',
     intro:
-      'Every end-to-end project starts the same way: a clear look at how your work runs today and which tasks are worth automating first. Then it follows our published six steps. You can read more about [who we are and how we work](/about).',
+      'Every project starts with a [free automation audit](/free-automation-audit) of one process, with no obligation to continue. It then follows our published six steps, and you approve each one before the next begins. You can read more about [who we are and how we work](/about).',
     steps: [
-      { title: 'Discovery', description: 'We learn how the process actually runs, which systems it touches and where the tricky cases are.' },
-      { title: 'Strategy and Mapping', description: 'Triggers, decision points, actions, integrations and approval points are mapped. You approve the plan before anything is built.' },
-      { title: 'Development', description: 'The workflow, AI instructions, error handling, logging and escalation paths are built in your accounts.' },
-      { title: 'Testing', description: 'Realistic examples, edge cases and failure scenarios are run through it, and your team tries it too.' },
-      { title: 'Deployment', description: 'It goes live in your environment, with documentation and access handed over.' },
-      { title: 'Monitoring and Improvement', description: 'Monitoring and improvement after launch is part of our process; scope and terms are agreed per project.' },
+      { title: 'Discovery', description: 'How the process really runs, the systems involved, real past cases and who decides what.' },
+      { title: 'Strategy and Mapping', description: 'The design written down for you to approve before anything is built.' },
+      { title: 'Development', description: 'Built in your accounts, in a test setup, with versions saved.' },
+      { title: 'Testing', description: 'Past cases, failure scenarios and your team’s tries, with results recorded.' },
+      { title: 'Deployment', description: 'Switched on narrowly, with alerts, a rollback plan, handover and training.' },
+      { title: 'Monitoring and Improvement', description: 'Alerts, exceptions and AI output watched; changes tested first. Scope and terms are agreed per project.' },
     ],
-    note: 'Each step ends with a decision, and approving the plan is a separate decision from building it. The free audit carries no obligation.',
+    note: 'Bring the name of the person who will own the process. Without an owner, no automation stays healthy for long.',
   },
 
   cta: {
-    bandHeading: 'Start with the audit',
-    heading: 'Start With the Audit',
+    bandHeading: 'One team, your accounts',
+    heading: 'One Team From Audit to Handover, in Your Accounts',
     description:
-      'Every end-to-end project starts with a clear look at how your work runs today. Book a free automation audit and we will tell you where your first project should begin.',
+      'Book a free automation audit and we will look at one process with you and explain how we would carry it from design to a documented, monitored system you own.',
     primary: { text: 'Book a Free Automation Audit', href: '/free-automation-audit' },
     secondary: { text: 'Contact the Team', href: '/contact' },
   },
 
   faqHeading: 'End-to-End AI Automation: Common Questions',
-  faqSideText: 'Want to see where your first project would start? Book a free automation audit, with no obligation to proceed.',
+  faqSideText: 'Want to see how your first project would run? Book a free automation audit, with no obligation to proceed.',
   faqs: [
     {
-      question: 'What does end-to-end AI automation include?',
+      question: 'What is end-to-end AI automation?',
       answer:
-        'It includes every stage from the audit to a live system: discovery, strategy and mapping, development, testing, deployment, and monitoring and improvement. One team handles all of them. You approve the plan before building starts and receive documentation and access at handover.',
+        'It is a delivery model where one team handles every stage of an automation project: discovery, design, build, testing, launch, handover and upkeep. In our version, everything is built in accounts you own and documented so someone else could take it over.',
     },
     {
-      question: 'How long does an AI automation project take?',
+      question: 'What do we have to do during the project?',
       answer:
-        'It depends on the scope, the number of systems involved and how many approval points and exceptions the process has. We map this during discovery and give you a realistic plan before anything is built. A single focused workflow is usually quicker than a process that spans several departments.',
+        'Name one owner for the process, give access to the systems involved, provide real past cases including awkward ones, test the build with the people who will use it, and approve each stage before the next begins.',
     },
     {
-      question: 'What do we need to provide during the project?',
+      question: 'Whose account does the automation run in?',
       answer:
-        'Time with the people who run the process, example data and access to the systems involved. You also make the decisions at each gate, most importantly approving the plan before development. We handle the design, build and testing work.',
+        'Yours. Workflows, connections and AI keys are created in accounts your business owns, with at least two of your people able to sign in as owner or admin. We are invited in as users and removed at the end, or kept at the level you choose.',
     },
     {
-      question: 'What happens after launch?',
+      question: 'How do you test before going live?',
       answer:
-        'Monitoring and improvement after launch is part of our process; scope and terms are agreed per project. Real usage shows where rules or AI instructions need adjusting. You can also decide to extend the automation or move to the next process.',
+        'Workflow steps are tested in a separate setup or a copy pointed at test data. AI steps are evaluated against a set of your past cases, with what counts as correct agreed with you. Results are recorded per case and you sign off before launch.',
     },
     {
-      question: 'Do we own the automation at the end?',
+      question: 'What happens when an automation fails?',
       answer:
-        'Yes. The automations, accounts and documentation are yours, and you pay platform and AI usage costs directly. Access is handed over at deployment.',
+        'The failure goes to a named owner in your business and a backup, in a channel they watch, with the run link and the input. Handled errors are counted too. Retries are used only where repeating a step cannot send or charge something twice.',
     },
     {
-      question: 'Can we stop after the plan?',
+      question: 'Can we undo a change if something goes wrong?',
       answer:
-        'Yes. Each step ends with a decision, and approving the plan is a separate decision from building it. The free audit carries no obligation either.',
+        'Yes. Every release is a named version, exported to your own files, and there is a written rollback plan for switching the automation off and returning to the manual process. Platform version history varies by plan, so we do not rely on it alone.',
     },
     {
-      question: 'What if we already have part of the work done?',
+      question: 'What is in the handover pack?',
       answer:
-        'We start from where you are. If you already have a strategy, a process map or existing automations, discovery reviews them and the plan builds on what works. We will point out anything that needs changing before it is extended.',
+        'A plain description of what the automation does and does not do, workflow diagrams, settings and AI instructions, a list of accounts and connections with their owners, a runbook, the rollback plan and the test cases. Credentials are never written into it.',
+    },
+    {
+      question: 'Do you support the automation after launch?',
+      answer:
+        'Monitoring and improvement is the sixth step of our process, and scope and terms are agreed per project. It usually covers alerts, exception queues, re-testing the AI when a model changes and applying platform changes in test first.',
+    },
+    {
+      question: 'What happens when an AI model is updated?',
+      answer:
+        'The same instruction can give slightly different answers after an update, so the AI test set is run again before the change reaches live work. If results drop, the instruction is adjusted or the previous model is kept where the provider allows it.',
+    },
+    {
+      question: 'Do our staff need training?',
+      answer:
+        'Yes, sized to the role. Users learn what to do when the automation is wrong, approvers learn what the AI tends to get wrong, and owners learn to read alerts and logs. In the EU, Article 4 of the AI Act also asks for measures supporting AI literacy.',
+    },
+    {
+      question: 'How long does an end-to-end project take?',
+      answer:
+        'It depends on the process, the systems involved and how quickly past cases and access can be provided. The plan agreed in discovery sets out the stages and what each one needs from you.',
+    },
+    {
+      question: 'Can we move to another provider later?',
+      answer:
+        'Yes. Because everything runs in your accounts and the handover pack is written for someone who was not in the project, your own team or another provider can take over without starting again.',
     },
   ],
 };

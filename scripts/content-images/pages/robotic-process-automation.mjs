@@ -142,8 +142,8 @@ const og = {
   svg: () => {
     const p = pill(70, 70, 'CLICKMASTERS AI AUTOMATION', { size: 18 });
     const title = textBlock(70, 210, 'Robotic Process Automation Services', 1060, { size: 64, weight: 700, family: SERIF });
-    const sub = textBlock(70, 210 + title.height + 20, 'Software bots for systems with no API, built, run and monitored, with secure logins and exceptions to people.', 1000, { size: 28, fill: C.muted });
-    const chips = ['Legacy systems', 'Portals', 'Unattended', 'RPA as a service'];
+    const sub = textBlock(70, 210 + title.height + 20, 'Software bots for repetitive business workflows: consulting, development, integration and managed RPA, with exceptions to people.', 1000, { size: 28, fill: C.muted });
+    const chips = ['Consulting', 'Development', 'Integration', 'Managed RPA'];
     let cx = 70;
     let chipSvg = '';
     for (const c of chips) {
@@ -162,7 +162,7 @@ const og = {
 };
 
 const H2 = {
-  anatomy: 'What Robotic Process Automation Services Include',
+  anatomy: 'What Robotic Process Automation Is and What It Can Do',
   decision: 'Is RPA the Right Tool for This Task? Five Questions',
   process: 'Our RPA Implementation Process: Six Phases, Each With a Gate',
   failures: 'Three Common RPA Mistakes and How to Avoid Them',

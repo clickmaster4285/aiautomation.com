@@ -1,13 +1,16 @@
 # 04 · Audience and search intent
 
-| Segment | What they want | Where the page answers |
-|---|---|---|
-| Partners and managers at small to mid-size practices | Where to start, what it costs, what stays with them | At a glance, What to automate first, Cost, FAQs |
-| Tax practices | Intake, organisers, document chasing, e-signature | By firm type, Worked example, Data and confidentiality |
-| Bookkeeping practices | Monthly document collection, coding | Documents and preparation |
-| UK practices | Due diligence, Companies House ID, MTD | Onboarding, Deadlines and changes |
-| Audit firms | Request lists and evidence tracking | By firm type |
-| Compliance leads | Data security plans, consents, AI terms | Data and confidentiality |
-| In-house finance teams | Finance function automation | Routed to /products/ai-finance-accounting |
+The page now serves two audiences under one URL. Section eyebrows are prefixed "Finance teams:" or "Accounting firms:" so each reader can use the contents bar to skip to their half.
 
-Intent is commercial-informational: readers compare approaches before booking help.
+| Segment | What they want to know | Where the page answers |
+|---|---|---|
+| Corporate finance departments (controller, finance director, AP lead) | Which processes can be automated, inside approval limits and segregation of duties; ERP fit | Finance teams sections (overview, AP/AR, reconciliation/expenses, close/reporting/budgets/multi-entity), NetSuite row, examples 1–2, security, internal controls |
+| Small business finance teams (one or two people) | Where to start with QuickBooks Online or Xero, what stays manual | Comparison row, "What to Automate First", QBO/Xero rows, FAQs |
+| Accounting and bookkeeping firms | Onboarding, document chasing, coding, review queues | Accounting firms sections, example 3, mistakes |
+| Tax practices | Intake, organisers, e-signature, Section 7216, WISP | Comparison row, onboarding, security and data rules, FAQs |
+| Audit and assurance firms | Request lists and evidence tracking, without automating judgement | Comparison row, "The line" |
+| Outsourced finance and CFO services | Close and reporting across client entities | Comparison row, close and reporting section |
+| Payroll bureaus | Change collection and cut-off reminders | Comparison row |
+| UK firms | MLR due diligence, Companies House identity checks, MTD | Onboarding section, deadlines section |
+
+Intent: commercial investigation. Readers are judging whether an agency can build this safely. The page answers with scope, limits, rules, examples and a free audit, not a product pitch.

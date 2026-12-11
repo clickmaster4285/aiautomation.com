@@ -1,21 +1,26 @@
 // content/products/ai-workflow-business-process-automation/business-process-automation-software.ts
 // Copy + SEO for /products/ai-workflow-business-process-automation/business-process-automation-software.
+// Rewritten 11 December 2026. Package: seo-content/products-business-process-automation-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
-// - Focus: whole business processes end to end (client onboarding, invoice approval, order processing,
-//   employee onboarding), standardization, visibility (dashboards, status, audit trails), department examples
-//   and process improvement. Workflow-engine mechanics belong on the ai-workflow-automation-software sibling.
-// - Process examples come from content/services/business-process-automation.ts and
-//   content/Solutions/business-process-automation.ts. Do not add order-to-cash, procure-to-pay or other named
-//   frameworks that the sources do not use.
-// - HR example is limited to employee onboarding steps (new-hire account creation, system updates), as the RPA
-//   page describes. No payroll, attendance, time-off or performance tracking.
-// - Systems named here are named in the source files (CRMs, SAP / NetSuite / Oracle, QuickBooks, Xero, Zendesk,
-//   Shopify, Airtable, Slack, n8n, Make, Zapier). What can be connected is confirmed in the audit.
-// - No statistics, prices, testimonials, certifications, compliance claims, guarantees or ongoing-support promises.
-// - Clickmasters builds this inside the client’s existing systems — not a standalone SaaS app.
+// - Focus is what process-level BPA software does that app-connector tools do not: process models, human task
+//   inboxes and forms, long-running cases, timers and SLA escalation, versioning of running cases, case
+//   management, process reporting and audit trails, plus the rules that make processes long-running. Owned
+//   elsewhere: the parent owns "six kinds of automation software", choosing per process and platform billing;
+//   ai-workflow-automation-software owns multi-step workflow mechanics; ai-process-optimization owns mapping
+//   and removing steps; intelligent-business-automation owns the rules/AI/people design method and approvals per
+//   platform; enterprise-workflow-automation owns governance at scale; the hubs own bare "business process
+//   automation".
+// - Vendor facts are dated and sourced (Microsoft, Camunda, Pega Academy, Appian, ServiceNow, Zapier, Make, n8n).
+//   NOT stated (unverified on 11 Dec 2026): BPMN or DMN version numbers and OMG/ISO details, which definition
+//   Power Automate uses for in-flight runs, Nintex and Kissflow features, Pega Blueprint speed claims, the UK
+//   late-payment reforms as law (they are stated as planned only). No prices, no statistics.
+// - No testimonials, client names or guarantees. Not legal advice. The worked example is an illustration.
+// - Third-party facts were opened on 11 December 2026 and are listed in the package's 06 file and in
+//   content/products/sources.ts.
 //
-// Inline links use [anchor text](/path). This page contains EXACTLY FIVE contextual internal links.
+// Inline links use [anchor text](/path) and only work in rich fields: paragraphs, features.intro and
+// gettingStarted.intro. Every link used is listed in `internalLinks`. No links to noindex /solutions/*/for-* pages.
 
 import type { HubSeo } from '@/lib/hub-seo';
 import type { ProductPageContent } from '@/content/products/types';
@@ -26,9 +31,9 @@ export const BUSINESS_PROCESS_AUTOMATION_SOFTWARE_PATH =
 export const businessProcessAutomationSoftwareSeo: HubSeo = {
   name: 'Business Process Automation Software',
   path: BUSINESS_PROCESS_AUTOMATION_SOFTWARE_PATH,
-  title: 'Business Process Automation Software | Clickmasters',
+  title: 'Business Process Automation Software Guide | Clickmasters',
   description:
-    'Business process automation software built into your systems: whole processes run end to end, steps stay standard, and you see where every case stands.',
+    'Business process automation software for processes that run for days: human tasks, deadlines and escalation, running versions, case records and audit trails.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI Workflow & Business Process Automation', path: '/products/ai-workflow-business-process-automation' },
@@ -40,301 +45,466 @@ export const businessProcessAutomationSoftwareKeywords = [
   'business process automation software',
   'BPA software',
   'end-to-end process automation',
-  'business process automation examples',
-  'process standardization',
+  'process orchestration',
+  'BPM vs workflow automation',
+  'case management software',
+  'long-running processes',
+  'SLA escalation',
   'approval process automation',
+  'process versioning',
+  'process audit trail',
   'client onboarding automation',
   'invoice approval automation',
   'employee onboarding automation',
-  'process visibility dashboards',
-  'cross-department automation',
   'how to automate a business process',
 ];
 
-// The five contextual internal links used in the copy below.
+// Contextual internal links used in the copy below (all indexable; checked 11 Dec 2026).
 export const internalLinks = [
   { anchor: 'AI workflow and business process automation', href: '/products/ai-workflow-business-process-automation', section: 'What Is Business Process Automation Software?' },
-  { anchor: 'intelligent process automation', href: '/products/ai-workflow-business-process-automation/intelligent-process-automation', section: 'Where AI Fits Inside Business Process Automation' },
-  { anchor: 'invoice automation', href: '/solutions/invoice-automation', section: 'Invoice Approval, From Inbox to Approved (spotlight)' },
-  { anchor: 'AI workflow automation software', href: '/products/ai-workflow-business-process-automation/ai-workflow-automation-software', section: 'Standardize, Measure, Then Improve the Process (extras)' },
-  { anchor: 'robotic process automation', href: '/services/robotic-process-automation', section: 'Systems We Connect Across a Process' },
+  { anchor: 'business process automation', href: '/solutions/business-process-automation', section: 'What Is Business Process Automation Software?' },
+  { anchor: 'AI workflow automation software', href: '/products/ai-workflow-business-process-automation/ai-workflow-automation-software', section: 'BPM vs Workflow Automation: Where the Line Falls' },
+  { anchor: 'AI task automation', href: '/products/ai-workflow-business-process-automation/ai-task-automation', section: 'BPM vs Workflow Automation: Where the Line Falls' },
+  { anchor: 'AI workflow automation', href: '/services/ai-workflow-automation', section: 'What We Build' },
+  { anchor: 'intelligent business automation', href: '/products/general-ai-automation/intelligent-business-automation', section: 'Where AI Fits in a Long-Running Process' },
+  { anchor: 'intelligent process automation', href: '/products/ai-workflow-business-process-automation/intelligent-process-automation', section: 'Where AI Fits in a Long-Running Process' },
+  { anchor: 'AI process optimization', href: '/products/general-ai-automation/ai-process-optimization', section: 'Modelling the Process Before Building It' },
+  { anchor: 'AI invoice processing software', href: '/products/ai-finance-accounting/ai-invoice-processing-software', section: 'Invoice Approval Automation From Receipt to Payment' },
+  { anchor: 'invoice automation', href: '/solutions/invoice-automation', section: 'Invoice Approval Automation From Receipt to Payment' },
+  { anchor: 'AI employee management software', href: '/products/ai-hr-recruitment/ai-employee-management-software', section: 'Employee Onboarding Automation Against Legal Deadlines' },
+  { anchor: 'enterprise workflow automation', href: '/products/ai-workflow-business-process-automation/enterprise-workflow-automation', section: 'A Process Audit Trail That Stands Up' },
+  { anchor: 'robotic process automation', href: '/services/robotic-process-automation', section: 'Where Business Process Automation Runs' },
+  { anchor: 'n8n', href: '/platforms/n8n-automation-services', section: 'Where Business Process Automation Runs' },
+  { anchor: 'Make', href: '/platforms/make-automation-services', section: 'Where Business Process Automation Runs' },
+  { anchor: 'Zapier', href: '/platforms/zapier-automation-services', section: 'Where Business Process Automation Runs' },
+  { anchor: 'AI automation for finance and accounting', href: '/industries/ai-automation-for-finance-accounting', section: 'Example: An Accountancy Firm’s Client Onboarding' },
+  { anchor: 'free automation audit', href: '/free-automation-audit', section: 'How We Set It Up' },
+  { anchor: 'AI process automation services', href: '/services/ai-automation', section: 'How We Set It Up' },
 ] as const;
 
 export const businessProcessAutomationSoftware: ProductPageContent = {
-  layout: { introTone: 'secondary', featuresColumns: 4 },
+  layout: { introTone: 'paper', featuresColumns: 4 },
 
   hero: {
     badge: 'Business Process Automation Software',
-    heading: 'Business Process Automation Software That Runs the Whole Process',
-    accentWords: 3,
+    heading: 'Business Process Automation Software for Processes That Take Days, Not Seconds',
+    accentWords: 4,
     subheading:
-      'We build business process automation software inside the systems you already run. Each process follows one agreed path from the first request to the final record. People approve the steps that need judgment, and a live view shows where every case stands.',
-    primaryCta: { text: 'Book a Free Process Automation Audit', href: '/free-automation-audit' },
+      'Onboarding a client, approving an invoice and starting a new employee all take days or weeks, involve several people and must leave a record. Connector tools move data between apps in seconds; they struggle with work that waits. This guide explains what process-level software adds, when you need it and how we choose.',
+    primaryCta: { text: 'Book a Free Automation Audit', href: '/free-automation-audit' },
     secondaryCta: { text: 'See How It Works', href: '#how-it-works' },
-    image: '/images/aiworkflow.webp',
-    imageAlt: 'Connected business systems illustrating business process automation software running a process end to end',
-    imageWidth: 2560,
-    imageHeight: 1350,
-    marquee: ['End-to-end processes', 'Standard steps', 'Approval routing', 'Exception handling', 'Process dashboards', 'Audit trails'],
+    image: '/images/products/business-process-automation-software/og.webp',
+    imageAlt:
+      'Business process automation software explained by Clickmasters: human tasks, deadlines and escalation, running versions, case records and audit trails for long-running processes',
+    imageWidth: 1200,
+    imageHeight: 630,
+    marquee: ['Processes that wait', 'Human task inboxes', 'Deadlines and escalation', 'Safe versioning', 'One case record', 'Audit trail'],
   },
 
   intro: {
-    eyebrow: 'Whole Processes, Not Single Steps',
+    eyebrow: 'The Basics',
     heading: 'What Is Business Process Automation Software?',
     paragraphs: [
-      'Business process automation software takes a complete business process, such as onboarding a client or approving an invoice, and runs it as one connected system. It moves data between your tools, sends each request to the right person and records what happened at every stage. Your team still makes the calls that need judgment.',
-      'Most processes cross several teams. A signed client agreement touches sales, operations and finance, and each team keeps its own records. When those hand-offs run on email and spreadsheets, cases stall between departments and nobody owns the full picture. Automating the process as a whole closes the gaps between steps, not just the steps themselves.',
-      'This page is part of our [AI workflow and business process automation](/products/ai-workflow-business-process-automation) range. It covers the process level: mapping, standardizing and monitoring work from start to finish.',
+      'Business process automation software runs a whole process from start to finish: a request comes in, work passes between people and systems over days or weeks, deadlines are watched, and the outcome is recorded. Think of onboarding a new client, from enquiry and identity checks through engagement letter and first invoice, or approving a supplier invoice, from receipt through coding, approval and payment. Each instance of the process is a case with its own record, status and history.',
+      'What separates BPA software from an app connector is how it handles waiting and people. A process might pause for a week while a manager approves, chase someone who has not acted, escalate when a deadline passes, and still need to know exactly where every case stands. It may need to change while hundreds of cases are part-way through. And at the end, someone may ask to see who decided what, and when. Those needs decide which kind of software fits.',
+      'This page is one part of our [AI workflow and business process automation](/products/ai-workflow-business-process-automation) work, which also compares the wider kinds of automation software. Our [business process automation](/solutions/business-process-automation) work covers redesigning and running processes as a service.',
     ],
     problems: [
-      'The same process runs differently depending on who handles it.',
-      'Requests wait in inboxes because nobody knows whose turn it is.',
-      'Data is retyped between the CRM, accounting and project tools.',
-      'Managers cannot see where a case is stuck without chasing people.',
-      'Unusual cases break the process, and nobody notices until a customer does.',
+      'Nobody can say where a given case is right now.',
+      'Approvals sit in someone’s inbox for a week.',
+      'Deadlines are missed because nothing watches them.',
+      'Automations break when a process waits too long.',
+      'Changing the process breaks cases already running.',
+      'Auditors ask for evidence that takes days to gather.',
+    ],
+  },
+
+  explainer: {
+    eyebrow: 'The Line',
+    heading: 'BPM vs Workflow Automation: Where the Line Falls',
+    paragraphs: [
+      'Workflow automation tools such as Zapier, Make and n8n are built for flows that start, run and finish quickly, and their limits show it. A Make scenario stops if it runs for more than 45 minutes, or 10 minutes on the Free plan, and its Sleep module pauses for at most five minutes, with Make suggesting two scenarios for longer waits. A Zapier Delay can hold a task for up to 30 days, and Zapier warns that changing a Classic Zap during a delay means that run will not continue. A Power Automate cloud flow run lasts at most 30 days, including pending approvals, after which pending steps time out. These are sensible limits for workflows. They are hard limits for processes.',
+      'Business process management (BPM) and process orchestration software is built for the long case. Camunda models processes with user tasks for work done by people, timers for waits and deadlines, and keeps each running case on the version of the process it started with. Pega and Appian organise work as cases with stages and service levels. ServiceNow describes its Playbooks as representations of cross-enterprise business processes. The question in BPM vs workflow automation is not which is better, but how long cases live and how many people touch them. Multi-step flows are covered on our [AI workflow automation software](/products/ai-workflow-business-process-automation/ai-workflow-automation-software) page and single jobs on our [AI task automation](/products/ai-workflow-business-process-automation/ai-task-automation) page.',
+    ],
+    points: [
+      { title: 'Minutes', description: 'Connector tools: quick flows between apps.' },
+      { title: 'Days to Weeks', description: 'BPA software: cases that wait for people.' },
+      { title: 'People Involved', description: 'Task inboxes, forms and reassignment.' },
+      { title: 'Deadlines', description: 'Timers, reminders and escalation.' },
+      { title: 'Evidence', description: 'Who did what, and when.' },
     ],
   },
 
   features: {
-    eyebrow: 'Capabilities',
-    heading: 'What Our Business Process Automation Software Covers',
+    eyebrow: 'What We Build',
+    heading: 'What We Build',
     intro:
-      'Each capability is configured around a process map your team signs off. Nothing is switched on until the steps, owners and rules are agreed in writing.',
+      'We build processes in the platform that fits how long they run and who is involved, and connect the systems around them with [AI workflow automation](/services/ai-workflow-automation). Every process has a named owner, a status for each case and a record of each decision.',
     items: [
-      { title: 'Process Mapping', description: 'Every trigger, step, hand-off and decision point is written down before anything is built.' },
-      { title: 'Cross-System Data Flow', description: 'Records move between CRM, ERP, accounting and project tools without anyone retyping them.' },
-      { title: 'Approval Routing', description: 'Requests reach the right approver under your rules, with reminders and escalation when they stall.' },
-      { title: 'Standard Steps', description: 'Each case follows the same agreed sequence, whoever starts it and whenever it arrives.' },
-      { title: 'Exception Paths', description: 'Missing data and unusual cases go to a named person with the full context attached.' },
-      { title: 'Document Handling', description: 'Data from invoices, forms and contracts is extracted, checked against your rules and passed on.' },
-      { title: 'Audit Trails', description: 'Actions and decisions are logged, so you can see who approved what and when.' },
-      { title: 'Process Dashboards', description: 'Live views show the status of each case and the stages where work tends to slow down.' },
+      { title: 'Process Models', description: 'Steps, owners and paths agreed and drawn.' },
+      { title: 'Case Records', description: 'One record per request, with status.' },
+      { title: 'Task Inboxes', description: 'People see what is waiting for them.' },
+      { title: 'Forms', description: 'Structured input at each human step.' },
+      { title: 'Deadlines', description: 'Reminders and escalation when time runs out.' },
+      { title: 'Approvals', description: 'Sequential or parallel, with delegation.' },
+      { title: 'Versioning', description: 'Changes without breaking open cases.' },
+      { title: 'Process Reports', description: 'Cycle times, backlogs and bottlenecks.' },
     ],
   },
 
   howItWorks: {
     eyebrow: 'How It Works',
-    heading: 'How an Automated Business Process Runs',
-    intro:
-      'Client onboarding makes a good example. The shape is the same for invoice approvals, order handling or a new hire’s first week.',
+    heading: 'One Case, From Request to Closed',
+    intro: 'A new client signs up with a professional services firm. This is the path the onboarding case follows in a typical set-up.',
     steps: [
-      { title: 'Trigger', description: 'A signed agreement recorded in the CRM starts the process for that client.' },
-      { title: 'Capture & Check', description: 'Client details are pulled from the agreement and checked for missing or conflicting fields.' },
-      { title: 'Create Records', description: 'The project is set up in your project tool and the first invoice is prepared in accounting.' },
-      { title: 'Route Approvals', description: 'Anything outside your rules, such as non-standard terms, goes to a named approver first.' },
-      { title: 'Notify & Hand Off', description: 'Operations, finance and the account owner learn what is theirs to do, and the client receives the welcome emails.' },
-      { title: 'Track & Close', description: 'The dashboard shows the case moving through each stage, and the log records every action taken.' },
+      { title: 'Case Opened', description: 'The enquiry creates a case with an ID.' },
+      { title: 'Checks Requested', description: 'Identity documents asked for by form.' },
+      { title: 'Waiting Watched', description: 'Reminders if documents do not arrive.' },
+      { title: 'Review Task', description: 'A person reviews the checks in their inbox.' },
+      { title: 'Approval', description: 'A partner approves taking on the client.' },
+      { title: 'Letter Sent', description: 'Engagement letter generated and signed.' },
+      { title: 'Systems Set Up', description: 'Client created in billing and practice tools.' },
+      { title: 'Case Closed', description: 'History kept as the audit trail.' },
     ],
   },
 
   benefits: {
-    eyebrow: 'Benefits',
-    heading: 'What Changes When the Whole Process Is Automated',
-    intro:
-      'The biggest gains come from the joins between teams. That is where most delays and errors start.',
+    eyebrow: 'What You Gain',
+    heading: 'What End-to-End Process Automation Gives You',
+    intro: 'End-to-end process automation turns a process people chase by memory into one the software watches for them.',
     items: [
-      { title: 'Fewer Hand-Off Delays', description: 'Work moves to the next team as soon as the previous step is complete.' },
-      { title: 'Consistent Outcomes', description: 'Every case follows the same rules, so results do not depend on who is on shift.' },
-      { title: 'Less Rework', description: 'Data entered once flows to each system that needs it, which removes copy-paste mistakes.' },
-      { title: 'Clear Ownership', description: 'Each step has a named owner, and the system shows who is holding a case right now.' },
-      { title: 'Easier Reviews', description: 'Logged decisions make internal checks and month-end reviews quicker to run.' },
-      { title: 'Room to Grow', description: 'Busier periods are absorbed by the process instead of extra manual effort.' },
+      { title: 'Every Case Visible', description: 'Status and owner at a glance.' },
+      { title: 'Fewer Stalled Approvals', description: 'Reminders and escalation built in.' },
+      { title: 'Deadlines Met', description: 'Timers watch what people forget.' },
+      { title: 'Consistent Steps', description: 'Same process for every case.' },
+      { title: 'Safe Changes', description: 'Open cases unaffected by updates.' },
+      { title: 'Ready Evidence', description: 'History kept for every decision.' },
     ],
   },
 
   aiAutomation: {
-    eyebrow: 'Rules, AI and People',
-    heading: 'Where AI Fits Inside Business Process Automation',
+    eyebrow: 'AI and People',
+    heading: 'Where AI Fits in a Long-Running Process',
     paragraphs: [
-      'Most of a business process is rules. If the amount is under a limit, approve it. If a field is empty, ask for it. Rules are predictable and cheap to run, so we use them wherever they work. AI is added only at the steps where inputs vary, such as reading a supplier email, classifying a document or drafting a status update.',
-      'When a step needs real judgment rather than pattern matching, the design moves toward [intelligent process automation](/products/ai-workflow-business-process-automation/intelligent-process-automation), where AI suggests and a person confirms. In both cases, decisions with financial, contractual or customer impact stay with your team.',
+      'AI is arriving inside process platforms. Camunda describes AI agents running within its processes and states that decision-making and execution are intentionally split: the model chooses a path from the allowed options, while the process engine enforces the boundaries. Appian lets an AI agent run from any process model. Microsoft, by contrast, retired Copilot in the Power Automate designer on 30 November 2026 and now points makers to a plugin in an approved AI assistant instead, a reminder that AI features in these tools change quickly.',
+      'In a long-running process, AI is most useful at the edges of human steps: reading an incoming document into a form, summarising a case for the person who must decide, drafting a letter, or suggesting which queue a request belongs in. The decision itself, and anything with legal or financial weight, stays with a named person whose action is recorded. How we decide which steps run alone is set out on our [intelligent business automation](/products/general-ai-automation/intelligent-business-automation) page, and processes that combine AI reading with bots are covered on our [intelligent process automation](/products/ai-workflow-business-process-automation/intelligent-process-automation) page.',
     ],
     aiDoes: [
-      'Reads and classifies incoming documents and emails',
-      'Extracts the fields the next step needs',
-      'Suggests which approval path applies',
-      'Drafts status updates for each case',
-      'Flags cases that do not match the usual pattern',
-      'Summarizes process data for managers',
+      'Reads documents into case forms',
+      'Summarises a case for the decider',
+      'Drafts letters and notifications',
+      'Suggests the right queue or category',
+      'Flags missing information',
+      'Summarises process reports',
     ],
     peopleDo: [
-      'Agree the process map and business rules',
-      'Approve payments, contracts and exceptions',
-      'Resolve the cases the system flags for review',
-      'Decide what to change when the data shows a bottleneck',
+      'Own each process and its changes',
+      'Make approvals and decisions',
+      'Handle exceptions and escalations',
+      'Sign letters and agreements',
+      'Review cases flagged as unusual',
+      'Decide when to change the process',
     ],
   },
 
   spotlight: {
-    eyebrow: 'Process Example',
-    heading: 'Invoice Approval, From Inbox to Approved',
+    eyebrow: 'Deadlines',
+    heading: 'Long-Running Processes and SLA Escalation',
     paragraphs: [
-      'Invoice approval is a fair test of process automation because it crosses finance, budget owners and your accounting system. Done by hand, invoices are keyed in, matched against purchase orders by eye and forwarded for sign-off by email. Duplicates can slip through, and approvals wait for days in someone’s inbox.',
-      'Once automated, each invoice is captured when it arrives. Its data is extracted, matched to the purchase order and routed to the approver your rules name. Mismatches go to a person with both documents attached. Our [invoice automation](/solutions/invoice-automation) solution covers the finance detail in more depth.',
+      'Long-running processes need something watching the clock. In BPA software this is built in. Pega’s service levels set goals, deadlines and a passed-deadline interval for each piece of work, and can notify the person assigned, or reassign the work to another person or queue, when a goal or deadline is missed. Appian sets a case’s due date as a number of days after submission, optionally counting business days only. Camunda uses timer events in the process model, written as dates, durations or repeating cycles, and a timer on a task can notify someone without stopping the work.',
+      'Connector tools can imitate this, but with care. Power Automate’s 30-day limit on a run includes approvals still waiting, so Microsoft’s documented answer for longer approvals is to store them in Dataverse and use two flows, one to send the request and one to act on the response. We design SLA escalation in three steps: a reminder to the assignee, an alert to their manager, then reassignment. Each step’s timing is agreed with the process owner, and each escalation is recorded on the case.',
     ],
     points: [
-      { title: 'Capture', description: 'Invoices arriving by email or upload start the process without anyone logging them.' },
-      { title: 'Match', description: 'Extracted fields are checked against the purchase order and the supplier record.' },
-      { title: 'Route', description: 'Approval goes to the right budget owner, with a reminder if it stalls.' },
-      { title: 'Record', description: 'Approved invoices are posted to accounting, and each decision is kept in the log.' },
+      { title: 'Goal', description: 'When work should be done.' },
+      { title: 'Deadline', description: 'When it must be done.' },
+      { title: 'Escalation', description: 'Reminder, manager, reassignment.' },
+      { title: 'Business Days', description: 'Weekends and holidays excluded.' },
+      { title: 'Recorded', description: 'Every escalation on the case.' },
     ],
   },
 
   extras: [
     {
-      eyebrow: 'By Department',
-      heading: 'Business Process Automation Examples by Department',
-      accentWords: 2,
+      eyebrow: 'Modelling',
+      heading: 'Modelling the Process Before Building It',
+      accentWords: 3,
       paragraphs: [
-        'Every department has a few processes that take more time than they should. They are rarely the interesting ones. They are the high-volume, step-heavy routines everyone assumes must be done by hand.',
-        'Processes that cross departments usually pay back the most, because that is where hand-offs pile up. The examples below are typical starting points, and the audit confirms which ones fit your setup.',
+        'Every process we build starts as a drawing that the people who do the work agree with. Process platforms such as Camunda use BPMN, a standard notation for business processes, in which tasks, decisions, waits and messages each have their own symbol. The same drawing then becomes the running process, so what the team agreed and what the software does stay the same. Simpler tools do not run the drawing directly, but we still draw it, because a process nobody has drawn usually has three versions in three people’s heads.',
+        'The drawing records who does each step, what information they need, what happens when the answer is no, and how long each step may take. Where the process itself needs redesigning, removing steps and waits before anything is automated, the method on our [AI process optimization](/products/general-ai-automation/ai-process-optimization) page comes first.',
       ],
       points: [
-        { title: 'Finance', description: 'Invoice matching, purchase order approvals and expense reconciliation, with exceptions sent to a reviewer.' },
-        { title: 'Operations', description: 'Order processing, fulfillment hand-offs, purchase requisitions and supplier communications.' },
-        { title: 'HR', description: 'Employee onboarding steps such as new-hire account creation and updates across internal systems.' },
-        { title: 'Sales', description: 'Lead intake, qualification and assignment, then a clean hand-off to operations and finance when a deal closes.' },
-        { title: 'Customer Support', description: 'Ticket routing and escalation based on request type, priority and account.' },
-        { title: 'Professional Services', description: 'Client onboarding, contract approvals and recurring internal reports.' },
+        { title: 'Agreed Drawing', description: 'Signed off by the people who do it.' },
+        { title: 'Owners per Step', description: 'Who acts, and with what.' },
+        { title: 'The No Path', description: 'What happens when it fails.' },
+        { title: 'Time per Step', description: 'Basis for deadlines.' },
       ],
     },
     {
-      eyebrow: 'Visibility and Improvement',
-      heading: 'Standardize, Measure, Then Improve the Process',
+      eyebrow: 'Cases',
+      heading: 'Case Management Software and Human Task Inboxes',
       accentWords: 3,
       paragraphs: [
-        'Automating a messy process only makes the mess faster. That is why mapping comes first. Writing every step down tends to reveal duplicate approvals, steps nobody needs and decisions without a clear owner. Those get fixed on paper before anything is built.',
-        'Once a process runs through one system, it produces data you did not have before: how many cases are open, where they wait and how often exceptions occur. That data shapes the next round of changes. A process is built from individual workflows, and our page on [AI workflow automation software](/products/ai-workflow-business-process-automation/ai-workflow-automation-software) explains how each of those runs step by step.',
+        'Case management software organises work around the thing being processed: a client, an invoice, a claim, a new hire. Pega describes stages as the top-level organisation of a case, each made of processes whose steps are either user actions or automated actions. Appian groups case types into categories, each holding its own data, tasks and automations, and routes cases by round robin, workload balance or a shared queue. ServiceNow’s Playbooks group activities into stages across a cross-enterprise process.',
+        'For the people involved, the visible part is the task inbox. Camunda’s user tasks can be assigned to a person or a group, carry due dates and follow-up dates, and usually include a form, shown in its Tasklist or in your own application. A good inbox shows each person what is waiting for them, why, and by when, with the case history one click away. That is what replaces the email chain.',
       ],
       points: [
-        { title: 'One Agreed Path', description: 'A documented standard replaces the private versions each person used to follow.' },
-        { title: 'Status at a Glance', description: 'Managers see open cases and their current stage without asking around.' },
-        { title: 'Bottleneck Spotting', description: 'Dashboards show which stages hold work up, so fixes target the real problem.' },
-        { title: 'Room to Adjust', description: 'Rules and steps can be changed as the business changes, without starting over.' },
+        { title: 'One Case Record', description: 'Data, tasks and history together.' },
+        { title: 'Stages', description: 'Where the case is in its life.' },
+        { title: 'Task Inbox', description: 'What each person must do next.' },
+        { title: 'Routing', description: 'Round robin, workload or queue.' },
+      ],
+    },
+    {
+      eyebrow: 'Approvals',
+      heading: 'Approval Process Automation That Does Not Stall',
+      accentWords: 3,
+      paragraphs: [
+        'Approval process automation is the most common reason a process outgrows a simple workflow. Power Automate supports sequential approvals, where one approver signs off before the next, and parallel approvals, where several people approve independently, and approvers can respond from email, the approvals centre or the mobile app. Zapier’s Human in the Loop step, on Professional plans and above, pauses a Zap for one or more reviewers to approve, decline or change data, with a timeout that either skips ahead or ends the run. n8n can send a message and wait for an approval in Slack or email.',
+        'The hard parts are not the buttons. They are what happens when the approver is on holiday, when the amount changes after approval, and when no one answers. We set a delegate for every approver, send changed requests back for fresh approval, escalate unanswered requests on a timer, and record every decision with its time and approver. The design method behind approvals per platform is on our intelligent business automation page.',
+      ],
+      points: [
+        { title: 'Sequential or Parallel', description: 'Chosen per decision.' },
+        { title: 'Delegates', description: 'Holidays do not stop work.' },
+        { title: 'Changed, Re-Approved', description: 'No stale sign-offs.' },
+        { title: 'Recorded', description: 'Approver, decision and time.' },
+      ],
+    },
+    {
+      eyebrow: 'Versions',
+      heading: 'Process Versioning Without Breaking Open Cases',
+      accentWords: 2,
+      paragraphs: [
+        'Processes change: a new check is added, an approval limit moves, a step is removed. When cases take weeks, there are always cases part-way through. Process versioning decides what happens to them. Camunda keeps running instances on the version they started with by default, runs several versions in parallel, and offers process instance migration to move running cases to a new version, with limits, such as needing a mapping for every active step. Zapier’s newer Next Gen Zaps keep a run that has already started on its original version, so publishing does not interrupt work in progress.',
+        'Older and simpler tools are less forgiving. With Classic Zaps, a run waiting in a delay will not continue if the Zap is changed. We plan every change: which cases finish on the old version, which move, and how the team is told. For processes with many open cases, that planning is one of the strongest reasons to use a platform built for it.',
+      ],
+      points: [
+        { title: 'Old Cases Finish', description: 'On the version they started.' },
+        { title: 'Planned Migration', description: 'Where cases must move.' },
+        { title: 'Parallel Versions', description: 'Old and new side by side.' },
+        { title: 'Team Told', description: 'Before changes go live.' },
+      ],
+    },
+    {
+      eyebrow: 'Example Process',
+      heading: 'Client Onboarding Automation With Checks Built In',
+      accentWords: 3,
+      paragraphs: [
+        'Client onboarding automation shows why some processes are regulated by nature. In the UK, businesses covered by the Money Laundering Regulations must identify a customer unless the customer is already known and verified, assess the purpose and intended nature of the relationship, and conduct ongoing monitoring. In the US, covered financial institutions must have written procedures to identify and verify the beneficial owners of legal entity customers. These are not steps a connector can skip when a document is late.',
+        'So onboarding runs as a case: documents requested by form, reminders when they do not arrive, a review task for a trained person, an approval before the relationship starts, and a date for the next review once it does. The case record holds every document, decision and date, which is what a supervisor asks to see. This is not legal advice.',
+      ],
+      points: [
+        { title: 'Identity First', description: 'Before the relationship starts.' },
+        { title: 'Reminders', description: 'When documents are late.' },
+        { title: 'Reviewed by People', description: 'Trained staff decide.' },
+        { title: 'Next Review Set', description: 'Ongoing monitoring dated.' },
+      ],
+    },
+    {
+      eyebrow: 'Example Process',
+      heading: 'Invoice Approval Automation From Receipt to Payment',
+      accentWords: 3,
+      paragraphs: [
+        'Invoice approval automation runs against payment rules. In the UK, statutory interest on late commercial payments runs from the day after the agreed payment date, or after 30 days where none was agreed. Since 1 January 2026, large companies must report their payment practices in their directors’ report, including average days to pay and the share of invoices paid late. The government has also said it intends to cap maximum payment terms at 60 days, starting no earlier than 2027, as soon as Parliamentary time allows. In the EU, contract payment periods between businesses may not exceed 60 calendar days unless expressly agreed and not grossly unfair to the supplier.',
+        'Approval delays are the most common reason invoices are paid late, which is why the deadline belongs inside the process. Each invoice case carries its due date, escalates before it, and records when it was approved and paid. Reading invoices into the case is covered on our [AI invoice processing software](/products/ai-finance-accounting/ai-invoice-processing-software) page, and the wider build is part of our [invoice automation](/solutions/invoice-automation) work.',
+      ],
+      points: [
+        { title: 'Due Date on the Case', description: 'Watched from receipt.' },
+        { title: 'Escalation Before Due', description: 'Not after.' },
+        { title: 'Dates Recorded', description: 'Approved and paid.' },
+        { title: 'Reporting Ready', description: 'Payment practice data kept.' },
+      ],
+    },
+    {
+      eyebrow: 'Example Process',
+      heading: 'Employee Onboarding Automation Against Legal Deadlines',
+      accentWords: 3,
+      paragraphs: [
+        'Employee onboarding automation has fixed legal dates. In the UK, a worker must receive a written statement of the main terms of their employment no later than their first day. In the US, the employer must complete Section 2 of Form I-9 within three business days of the first day of work for pay. Around those dates sit equipment, accounts, training and payroll set-up, each owned by a different team.',
+        'So onboarding runs as a case that starts with the signed offer and finishes after the first weeks, with tasks for HR, IT, the manager and payroll, each with a deadline tied to the start date. Late tasks escalate before the employee arrives, not after. The employee record and account steps are covered on our [AI employee management software](/products/ai-hr-recruitment/ai-employee-management-software) page.',
+      ],
+      points: [
+        { title: 'Day One Statement', description: 'UK terms before work starts.' },
+        { title: 'I-9 in Three Days', description: 'US Section 2 deadline.' },
+        { title: 'Teams Coordinated', description: 'HR, IT, manager and payroll.' },
+        { title: 'Escalated Early', description: 'Before the start date.' },
+      ],
+    },
+    {
+      eyebrow: 'Evidence',
+      heading: 'A Process Audit Trail That Stands Up',
+      accentWords: 4,
+      paragraphs: [
+        'A process audit trail records who did what to each case and when: who submitted it, who approved it, what changed, which deadline was missed and who was told. For US listed companies, approvals such as invoice sign-off are internal controls over financial reporting, which management must report on and cannot call effective if a material weakness exists. The audit trail is how the process shows the control worked.',
+        'Platform run histories are not enough on their own: Power Automate keeps run history for 30 days, for example. We write the key events of each case to a record the business owns and keeps for as long as its policy requires, separate from the platform’s own logs. Wider controls across many processes, such as who may change a process and how changes are approved, are covered on our [enterprise workflow automation](/products/ai-workflow-business-process-automation/enterprise-workflow-automation) page.',
+      ],
+      points: [
+        { title: 'Who and When', description: 'Every action on every case.' },
+        { title: 'Owned Record', description: 'Not just platform history.' },
+        { title: 'Kept to Policy', description: 'As long as required.' },
+        { title: 'Control Evidence', description: 'Ready for auditors.' },
+      ],
+    },
+    {
+      eyebrow: 'Choosing',
+      heading: 'How We Choose BPA Software for a Process',
+      accentWords: 3,
+      paragraphs: [
+        'We choose BPA software by the process, not the brochure. Short processes with one or two human steps usually run well in a connector tool or Power Automate, with approvals stored where the 30-day limit cannot cut them off. Processes with many people, long waits, strict deadlines and many open cases point to a process platform such as Camunda, or to the case management already inside a system you own, such as ServiceNow. Platforms also change: Camunda 7’s Community Edition reached end of life in October 2025, which matters for anyone still running it.',
+        'Four questions settle most choices: how long does a case live, how many people touch it, what happens to open cases when the process changes, and what evidence must be kept. We also look at who will maintain the process after we hand it over, because a powerful platform nobody in-house can change is its own risk.',
+      ],
+      points: [
+        { title: 'Case Length', description: 'Minutes, days or weeks.' },
+        { title: 'People Involved', description: 'One approver or many teams.' },
+        { title: 'Change Handling', description: 'What open cases need.' },
+        { title: 'Who Maintains It', description: 'After handover.' },
+      ],
+    },
+    {
+      eyebrow: 'Worked Example',
+      heading: 'Example: An Accountancy Firm’s Client Onboarding',
+      accentWords: 4,
+      paragraphs: [
+        'This is an illustration, not a client case. A 70-person accountancy firm onboards new clients through email, a shared spreadsheet and a Zap that creates the client in its practice software. Identity documents arrive late, partners approve by replying to emails, and the Zap sometimes runs before checks are finished. When the firm’s supervisor asks for evidence of checks on a sample of clients, it takes two people a week to gather.',
+        'Onboarding is rebuilt as a case in a process tool connected to the practice software. The enquiry opens a case, documents are requested by form with reminders, a trained person reviews the checks in a task inbox, and a partner approves in the same place. Only after approval is the engagement letter generated and the client created in the practice and billing systems. Each step has a deadline, late steps escalate to the onboarding manager, and every document and decision stays on the case. A planned change to the checks is introduced as a new version, with open cases finishing on the old one. More on firms like this is on our [AI automation for finance and accounting](/industries/ai-automation-for-finance-accounting) page.',
+      ],
+      points: [
+        { title: 'Case, Not Spreadsheet', description: 'One record per client.' },
+        { title: 'Checks Before Setup', description: 'Approval gates the systems.' },
+        { title: 'Escalation', description: 'Late steps chased automatically.' },
+        { title: 'Evidence on File', description: 'Ready when asked.' },
       ],
     },
   ],
 
   audience: {
-    eyebrow: 'Who It’s For',
-    heading: 'Teams That Get the Most From Process Automation',
+    eyebrow: 'Who It Is For',
+    heading: 'Who Business Process Automation Software Suits',
     items: [
-      { title: 'Operations Leaders', description: 'Owners of processes that span several teams and have no single view of progress.' },
-      { title: 'Finance Teams', description: 'Teams handling invoices, approvals and reconciliations that pile up at month end.' },
-      { title: 'Growing Service Businesses', description: 'Firms where client onboarding still depends on one experienced person remembering every step.' },
-      { title: 'Multi-Location Businesses', description: 'Companies that need the same process to run the same way at every site.' },
-      { title: 'HR and People Teams', description: 'Teams setting up accounts and system access for new starters by hand.' },
-      { title: 'Businesses on Older Systems', description: 'Teams whose key software has limited connections and still needs to be part of the process.' },
+      { title: 'Operations Leaders', description: 'Processes that cross several teams.' },
+      { title: 'Finance Teams', description: 'Approvals with deadlines and evidence.' },
+      { title: 'Professional Services', description: 'Client onboarding with checks.' },
+      { title: 'HR Teams', description: 'Onboarding tied to legal dates.' },
+      { title: 'Regulated Businesses', description: 'Processes that must leave a record.' },
+      { title: 'Growing Companies', description: 'Outgrowing email and spreadsheets.' },
     ],
   },
 
   integrations: {
-    eyebrow: 'Systems',
-    heading: 'Systems We Connect Across a Process',
+    eyebrow: 'Tools',
+    heading: 'Where Business Process Automation Runs',
     paragraphs: [
-      'Business process automation only works if it reaches every system the process touches. We connect CRMs, ERPs, accounting, project management, help desks and cloud storage through their APIs. The automation layer is built in n8n, Make, Zapier or custom code, depending on volume and complexity.',
-      'Some older systems have no usable API. In those cases, [robotic process automation](/services/robotic-process-automation) bots can carry out the screen-level steps a person would. What each of your systems allows is confirmed during the audit, not promised in advance.',
+      'We build in the platform that fits the process: Power Automate in Microsoft businesses, Camunda for long-running processes with many people, case management already inside tools such as ServiceNow, Pega or Appian where you own them, and [n8n](/platforms/n8n-automation-services), [Make](/platforms/make-automation-services) or [Zapier](/platforms/zapier-automation-services) for shorter processes and the connections around a process platform. Older systems without an API are reached through [robotic process automation](/services/robotic-process-automation).',
+      'Each connection depends on the systems involved offering an API or integration, which is confirmed during discovery, along with who will maintain the process afterwards.',
     ],
     groups: [
-      { label: 'CRMs', items: ['HubSpot', 'Salesforce', 'Zoho CRM', 'GoHighLevel'] },
-      { label: 'ERP & Accounting', items: ['SAP', 'NetSuite', 'Oracle', 'QuickBooks', 'Xero'] },
-      { label: 'Operations & Support', items: ['Airtable', 'Zendesk', 'Shopify', 'Slack'] },
-      { label: 'Automation Layer', items: ['n8n', 'Make', 'Zapier', 'APIs', 'RPA bots'] },
+      { label: 'Process Platforms', items: ['Camunda', 'Power Automate', 'ServiceNow', 'Pega', 'Appian'] },
+      { label: 'Connector Tools', items: ['n8n', 'Make', 'Zapier'] },
+      { label: 'Business Systems', items: ['CRMs', 'ERPs', 'Accounting software', 'HR systems'] },
+      { label: 'Documents', items: ['E-signature', 'Document storage', 'Forms'] },
+      { label: 'Desktop', items: ['RPA for systems without APIs'] },
+      { label: 'AI Models', items: ['OpenAI GPT', 'Anthropic Claude', 'Google Gemini'] },
     ],
   },
 
   whyUs: {
     eyebrow: 'Why Clickmasters',
-    heading: 'Why Build Your Process Automation With Clickmasters',
-    intro:
-      'Clickmasters is an AI automation agency. We design and build process automation inside your existing systems, then hand it over to you.',
+    heading: 'Why Clickmasters for Business Process Automation',
+    intro: 'We build processes that the people doing the work recognise, the software watches and auditors can follow.',
     items: [
-      { title: 'Process First, Tools Second', description: 'We map how the work really happens before choosing any platform.' },
-      { title: 'Designed for Exceptions', description: 'Real cases are messy, so every process has a defined path for the ones that do not fit.' },
-      { title: 'Honest Scope', description: 'We tell you which steps are worth automating and which should stay manual.' },
-      { title: 'No New Platform to Learn', description: 'Your team keeps working in the tools it already knows.' },
-      { title: 'Tested on Real Cases', description: 'Each process is checked against real scenarios, including the awkward ones, before launch.' },
-      { title: 'Yours to Keep', description: 'Workflows, accounts and documentation belong to you at handover.' },
+      { title: 'Process First', description: 'Drawn and agreed before building.' },
+      { title: 'Right-Sized Platform', description: 'Chosen by how cases behave.' },
+      { title: 'Deadlines Built In', description: 'Escalation on every human step.' },
+      { title: 'Yours to Keep', description: 'Models and records in your accounts.' },
     ],
   },
 
   gettingStarted: {
     eyebrow: 'Getting Started',
-    heading: 'How We Set Up Business Process Automation Software',
+    heading: 'How We Set It Up',
     intro:
-      'We start with one process that costs your team the most time. You approve the map and the plan before anything is built.',
+      'It starts with a [free automation audit](/free-automation-audit) of one process, traced through a few real cases from request to close. The project then follows the six steps of our [AI process automation services](/services/ai-automation), and the process owner approves the model, deadlines and approvals before anything goes live.',
     steps: [
-      { title: 'Free Audit', description: 'We review your current processes and pick the one with the clearest return.' },
-      { title: 'Process Map', description: 'Steps, owners, rules, approvals and exception paths are agreed in writing.' },
-      { title: 'Build', description: 'The automation is built inside your systems against the approved map.' },
-      { title: 'Test', description: 'Real scenarios, including exceptions, are run before any live case enters.' },
-      { title: 'Staged Rollout', description: 'The process goes live in stages, with your team watching the first cases.' },
-      { title: 'Handover', description: 'You receive the documentation, and every workflow and account stays in your name.' },
+      { title: 'Discovery', description: 'Real cases traced, owners and rules listed.' },
+      { title: 'Strategy and Mapping', description: 'Process drawn, platform chosen.' },
+      { title: 'Development', description: 'Cases, tasks, forms and deadlines built.' },
+      { title: 'Testing', description: 'Test cases through every path, including no.' },
+      { title: 'Deployment', description: 'New cases first, old ones finish as they were.' },
+      { title: 'Monitoring and Improvement', description: 'Cycle times and backlogs reviewed. Scope and terms are agreed per project.' },
     ],
-    note: 'Your written quote lists the processes in scope, the platforms involved, deliverables, usage costs and a timeline for each stage.',
+    note: 'Bring a description of the process and two or three recent cases, including one that went wrong.',
   },
 
   cta: {
-    bandHeading: 'Find the process that costs you the most',
-    heading: 'Run Your Busiest Process From Start to Finish',
+    bandHeading: 'Processes that run themselves',
+    heading: 'Run Your Longest Process From Request to Record',
     description:
-      'Book a free, no-obligation process automation audit. We will map one of your core processes, show where hand-offs and retyping cost the most time, and be clear about what should stay manual.',
-    primary: { text: 'Book a Free Audit', href: '/free-automation-audit' },
+      'Book a free automation audit. We will trace one process through real cases and show where it waits, where it breaks and what kind of software it needs.',
+    primary: { text: 'Book a Free Automation Audit', href: '/free-automation-audit' },
     secondary: { text: 'Contact the Team', href: '/contact' },
   },
 
   faqHeading: 'Business Process Automation Software: Common Questions',
-  faqSideText: 'Not sure which process to automate first? Book a free audit and we will map it with you.',
+  faqSideText: 'Not sure whether your process needs a process platform? Bring two recent cases to a free audit.',
   faqs: [
     {
       question: 'What is business process automation software?',
       answer:
-        'Business process automation software runs a complete business process, such as client onboarding or invoice approval, across the tools and teams involved. Clickmasters builds it inside your existing systems, with people approving the steps that need judgment.',
+        'Software that runs a whole process as cases, from request to completion, with tasks for people, deadlines, approvals and a record of every decision.',
     },
     {
-      question: 'How is business process automation different from workflow automation?',
+      question: 'What is the difference between BPA and workflow automation?',
       answer:
-        'The terms overlap. A workflow is usually one chain of steps between a trigger and a result. Business process automation covers the whole outcome, which often links several workflows across departments and systems.',
+        'Workflow tools move data between apps quickly. BPA software handles cases that wait for people over days or weeks, with deadlines, versions and audit trails.',
     },
     {
-      question: 'Which business processes can be automated?',
+      question: 'Can Zapier or Make run a business process?',
       answer:
-        'Common examples are client and customer onboarding, employee onboarding, invoice and purchase order approvals, order processing, support ticket routing, document processing and recurring reports.',
+        'Short ones, yes. Their limits on run time and waiting, such as Make’s 45-minute run limit, make long processes with many people harder to run safely.',
     },
     {
-      question: 'Do we need to buy a new platform?',
+      question: 'What about Power Automate?',
       answer:
-        'No. We build inside the CRM, accounting, ERP and project tools you already use, connected through n8n, Make, Zapier or custom code. Any usage costs are listed in your written quote.',
+        'It handles approvals well, but a run lasts at most 30 days including pending approvals. Longer approvals need to be stored in Dataverse with a second flow.',
     },
     {
-      question: 'Can it connect departments that use different systems?',
+      question: 'What happens to open cases when we change the process?',
       answer:
-        'Yes, where the systems have integrations or APIs. For older software without one, RPA bots can handle the screen-level steps. The audit confirms what is possible for each system.',
+        'It depends on the platform. Camunda keeps them on their original version by default; some simpler tools stop runs that were waiting. We plan every change.',
     },
     {
-      question: 'What happens when a case does not fit the rules?',
+      question: 'How do you stop approvals stalling?',
       answer:
-        'It follows an exception path. The case is flagged to a named person with the context attached, instead of failing silently or being pushed through.',
+        'Delegates for every approver, reminders, escalation to a manager on a timer, and fresh approval whenever the request changes.',
     },
     {
-      question: 'How do we see where a process is stuck?',
+      question: 'Does AI make the decisions in the process?',
       answer:
-        'Process dashboards show open cases, their current stage and where work tends to wait. The audit trail shows who did what and when for each case.',
+        'No. AI reads documents, summarises cases and drafts letters. Approvals and decisions stay with named people, and their actions are recorded.',
     },
     {
-      question: 'Will process automation replace our staff?',
+      question: 'What is case management software?',
       answer:
-        'It replaces the repetitive parts of the work, such as retyping, chasing and forwarding. Approvals, exceptions and decisions that need judgment stay with your team.',
+        'Software that organises work around the thing being processed, such as a client or an invoice, with stages, tasks, data and history in one record.',
     },
     {
-      question: 'How long does it take to automate a process?',
+      question: 'How do we automate a business process?',
       answer:
-        'It depends on the number of steps, systems and approval rules involved. Your written quote sets out a timeline for each stage, and we usually start with a single process.',
+        'Trace real cases, draw and agree the process, choose a platform by how long cases live, then build tasks, deadlines and approvals and test every path.',
     },
     {
-      question: 'How do we get started?',
+      question: 'Do we need BPMN?',
       answer:
-        'Book a free audit. We review your processes, agree the first one to automate and send a written quote covering scope, platforms, deliverables, usage costs and timeline.',
+        'Not to start. A clear drawing everyone agrees with matters more. Platforms such as Camunda run BPMN models directly, which keeps the drawing and the software the same.',
+    },
+    {
+      question: 'Is the platform’s run history a good enough audit trail?',
+      answer:
+        'Rarely. Histories are often kept for a limited time. We write each case’s key events to a record the business keeps for as long as its policy requires.',
+    },
+    {
+      question: 'Which business process should we automate first?',
+      answer:
+        'One that runs often, frustrates people, has clear owners and leaves a cost when it stalls, such as approvals with payment deadlines.',
     },
   ],
 };

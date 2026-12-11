@@ -33,6 +33,9 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  // Optional separate build folder (e.g. NEXT_DIST_DIR=.next/score) so a scoring build can run while
+  // `next dev` uses .next. Unset, Next uses the default .next.
+  ...(process.env.NEXT_DIST_DIR ? { distDir: process.env.NEXT_DIST_DIR } : {}),
   // Preferred URLs have no trailing slash. /path/ 308s to /path.
   // Canonical tags must use the non-slash form (see lib/canonical.ts).
   trailingSlash: false,

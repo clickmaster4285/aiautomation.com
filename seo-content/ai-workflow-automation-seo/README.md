@@ -32,3 +32,5 @@
 2. Decide on the head-term overlap with `/solutions/ai-workflow-automation` (file 05).
 3. Add inbound links (file 09).
 4. Re-verify platform billing facts in January 2027 (file 06).
+
+**11 Dec 2026 re-audit:** the brief's duplicate sections and statistics came from the pre-5 Dec page and are not live. This pass: ownership wording made precise, AI agents distinction added, platform facts re-verified (Zapier "Professional", Make built-in AI credits, n8n licence wording, OWASP "August 2026"), GDPR citations removed as unverifiable, keywords field trimmed. Score 92 → 97. See 01 and 06.

@@ -24,3 +24,12 @@ Page: /industries/ai-automation-for-ecommerce (`content/Industries/ecommerce.ts`
 ## Score
 
 **35 / 100** on the rubric in file 02.
+
+## 11 Dec 2026 re-audit (before the revision)
+
+- Score 95/100; only failure: secondary keyword coverage (4/7). about 19 navigable sections (as the brief says), 12 FAQs (the brief said 11), CRLF.
+- **Positioning:** the hero described the problem but not the service; it did not say Clickmasters designs, builds, connects and maintains the automations, or which platforms are connected.
+- **Repetition:** the features grid, the store-stage table and five topic sections each described order questions, delays and returns; several FAQs repeated whole sections.
+- **Missing:** an AI vs rules distinction, how connections work (webhooks, APIs, retries, logging), workflow examples with trigger, data, exceptions and approval, the data needed per store stage.
+- **Facts to correct:** EU withdrawal confirmation label and acknowledgement content, UK cancellation period wording, Baymard figure, PCI SAQ A nuance; Shopify Email renamed Shopify Messaging; Make billing now credits; Gorgias AI fee.
+- No testimonials, case studies, statistics about Clickmasters or partner claims were present; the homewares example was already labelled as an illustration.

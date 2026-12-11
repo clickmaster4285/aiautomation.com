@@ -1,21 +1,24 @@
 // content/products/ai-hr-recruitment/ai-interview-scheduling-software.ts
 // Copy + SEO for /products/ai-hr-recruitment/ai-interview-scheduling-software.
+// Rewritten 10 December 2026. Package: seo-content/products-ai-interview-scheduling-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
-// - Focus is interview coordination only: availability, time options, booking, confirmations,
-//   rescheduling, panel coordination, interviewer briefs and hand-offs. Not screening, not onboarding.
-// - Do NOT name calendar or video platforms. The site’s appointment booking page
-//   (/solutions/appointment-booking-automation) names none. It does describe availability checks,
-//   confirmation and reminder sequences, self-service rescheduling, calendar and CRM sync and intake
-//   at booking for CUSTOMER bookings. For interviews these are framed as workflow patterns we scope
-//   in the audit around the client’s calendar tools — never as built-in product features.
-// - No ATS names. No payroll, attendance, time-off or performance features.
-// - Integrations beyond n8n, Make, Zapier, Airtable, Slack, Microsoft Teams and email are framed as
-//   scoped in the audit.
-// - No statistics, prices, testimonials, guarantees, or ongoing-support promises.
-// - Clickmasters builds this inside the client’s existing tools — not a standalone SaaS app.
+// - Focus is interview LOGISTICS only: availability, self-scheduling, panels, time zones, video links, reminders,
+//   rescheduling, adjustments, interviewer briefs and feedback chasing. Not screening, not onboarding.
+// - People policy (same as the /products/ai-hr-recruitment parent): scheduling never decides who is interviewed or
+//   who moves forward. A person moves the candidate to the interview stage; AI only reads replies, drafts messages
+//   and summaries a person approves. No scoring, ranking or rejecting anyone.
+// - Vendor facts are dated and sourced (Greenhouse, Ashby, Workable, Calendly, Microsoft Graph, Microsoft Bookings,
+//   Outlook Scheduling Poll, Google Calendar API and appointment schedules, IANA tz). No vendor prices.
+// - NOT verified, so NOT stated: TCPA or PECR rules on text messages, California recording-consent law, ICO
+//   retention periods (sources blocked on 10 Dec 2026). The page only says text-message rules differ by country.
+// - No statistics, percentages, no-show figures, time saved, testimonials, client names, certifications,
+//   compliance claims or guarantees about Clickmasters. Not legal advice. The worked example is an illustration.
+// - Third-party facts were opened on 10 December 2026 and are listed in the package's 06 file and in
+//   content/products/sources.ts.
 //
-// Inline links use [anchor text](/path). This page contains EXACTLY FIVE contextual internal links.
+// Inline links use [anchor text](/path) and only work in rich fields: paragraphs, features.intro and
+// gettingStarted.intro. Every link used is listed in `internalLinks`. No links to noindex /solutions/*/for-* pages.
 
 import type { HubSeo } from '@/lib/hub-seo';
 import type { ProductPageContent } from '@/content/products/types';
@@ -25,9 +28,9 @@ export const AI_INTERVIEW_SCHEDULING_SOFTWARE_PATH = '/products/ai-hr-recruitmen
 export const aiInterviewSchedulingSoftwareSeo: HubSeo = {
   name: 'AI Interview Scheduling Software',
   path: AI_INTERVIEW_SCHEDULING_SOFTWARE_PATH,
-  title: 'AI Interview Scheduling Software for Teams | Clickmasters',
+  title: 'AI Interview Scheduling Software Guide | Clickmasters',
   description:
-    'AI interview scheduling software built around your calendars: candidates get time options, panels stay coordinated and changes are handled in one workflow.',
+    'AI interview scheduling software explained: self-scheduling, panels, time zones, reminders and adjustments, what your ATS already does, and what to build.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI HR & Recruitment', path: '/products/ai-hr-recruitment' },
@@ -39,24 +42,40 @@ export const aiInterviewSchedulingSoftwareKeywords = [
   'AI interview scheduling software',
   'interview scheduling automation',
   'automated interview scheduling',
-  'AI interview scheduling',
-  'interview coordination workflow',
-  'panel interview scheduling',
   'candidate self-scheduling',
-  'interview rescheduling workflow',
-  'recruiting coordination automation',
-  'interviewer availability',
-  'interview confirmation messages',
+  'panel interview scheduling',
+  'interview scheduling across time zones',
+  'interview rescheduling',
+  'interview reminders',
+  'reduce interview no-shows',
+  'interview scheduling software vs ATS',
+  'recruiting coordinator automation',
+  'reasonable adjustments at interview',
+  'interview feedback reminders',
+  'can AI schedule interviews',
   'how to schedule interviews faster',
 ];
 
-// The five contextual internal links used in the copy below.
+// Contextual internal links used in the copy below (all indexable; checked 10 Dec 2026).
 export const internalLinks = [
-  { anchor: 'AI HR and recruitment', href: '/products/ai-hr-recruitment', section: 'What Is AI Interview Scheduling Software?' },
-  { anchor: 'appointment booking automation', href: '/solutions/appointment-booking-automation', section: 'Core Pieces of an Interview Scheduling Workflow' },
-  { anchor: 'AI resume screening software', href: '/products/ai-hr-recruitment/ai-resume-screening-software', section: 'What the Workflow Handles and What Recruiters Keep' },
-  { anchor: 'AI HR automation', href: '/products/ai-hr-recruitment/ai-hr-automation', section: 'After the Final Interview (extras)' },
-  { anchor: 'Zapier automation services', href: '/platforms/zapier-automation-services', section: 'Tools the Scheduling Workflow Connects' },
+  { anchor: 'AI HR and recruitment automation', href: '/products/ai-hr-recruitment', section: 'What Is AI Interview Scheduling Software?' },
+  { anchor: 'AI resume screening software', href: '/products/ai-hr-recruitment/ai-resume-screening-software', section: 'What Is AI Interview Scheduling Software?' },
+  { anchor: 'AI recruitment software', href: '/products/ai-hr-recruitment/ai-recruitment-software', section: 'Can AI Schedule Interviews?' },
+  { anchor: 'AI workflow automation', href: '/services/ai-workflow-automation', section: 'What We Build Around Your Calendars' },
+  { anchor: 'appointment booking automation', href: '/solutions/appointment-booking-automation', section: 'What We Build Around Your Calendars' },
+  { anchor: 'intelligent business automation', href: '/products/general-ai-automation/intelligent-business-automation', section: 'What the Workflow Does and What Recruiters Keep' },
+  { anchor: 'AI process optimization', href: '/products/general-ai-automation/ai-process-optimization', section: 'Interview Scheduling Software vs ATS' },
+  { anchor: 'AI integration services', href: '/products/general-ai-automation/ai-integration-services', section: 'Calendar Booking Tools and Their Limits' },
+  { anchor: 'AI chatbots', href: '/services/ai-chatbots', section: 'Candidate Self-Scheduling' },
+  { anchor: 'AI employee management software', href: '/products/ai-hr-recruitment/ai-employee-management-software', section: 'Privacy, Calendars and the Rules' },
+  { anchor: 'recruitment agencies', href: '/industries/ai-automation-for-professional-services', section: 'Privacy, Calendars and the Rules' },
+  { anchor: 'AI HR automation', href: '/products/ai-hr-recruitment/ai-hr-automation', section: 'After the Interview: Feedback and the Next Round' },
+  { anchor: 'AI strategy and advisory', href: '/services/ai-strategy-advisory', section: 'Example: An Engineering Consultancy Hiring Across Two Time Zones' },
+  { anchor: 'Make', href: '/platforms/make-automation-services', section: 'Where the Scheduling Workflow Runs' },
+  { anchor: 'Zapier', href: '/platforms/zapier-automation-services', section: 'Where the Scheduling Workflow Runs' },
+  { anchor: 'n8n', href: '/platforms/n8n-automation-services', section: 'Where the Scheduling Workflow Runs' },
+  { anchor: 'free automation audit', href: '/free-automation-audit', section: 'How We Set Up Interview Scheduling' },
+  { anchor: 'AI process automation services', href: '/services/ai-automation', section: 'How We Set Up Interview Scheduling' },
 ] as const;
 
 export const aiInterviewSchedulingSoftware: ProductPageContent = {
@@ -64,259 +83,414 @@ export const aiInterviewSchedulingSoftware: ProductPageContent = {
 
   hero: {
     badge: 'AI Interview Scheduling',
-    heading: 'AI Interview Scheduling Software That Ends the Back-and-Forth Emails',
+    heading: 'AI Interview Scheduling Software, Without Another App to Run',
     accentWords: 4,
     subheading:
-      'We build AI interview scheduling software as a workflow inside the tools your team already uses. Once a candidate is cleared for interview, the workflow gathers interviewer availability, offers the candidate suitable times, records the booking and keeps everyone informed when plans change.',
-    primaryCta: { text: 'Book a Free Interview Scheduling Audit', href: '/free-automation-audit' },
+      'Your hiring system and calendar probably already schedule simple interviews. This guide explains what they do, where they stop (panels, time zones, reschedules, adjustments, feedback), and the workflow we build around them so candidates get times quickly and recruiters stop trading emails. People still decide who is interviewed.',
+    primaryCta: { text: 'Book a Free Automation Audit', href: '/free-automation-audit' },
     secondaryCta: { text: 'See How It Works', href: '#how-it-works' },
-    image: '/images/bussiness.png',
-    imageAlt: 'Recruiter coordinating candidate interview times with a hiring panel through an automated scheduling workflow',
-    imageWidth: 667,
-    imageHeight: 374,
-    marquee: ['Interviewer availability', 'Candidate time options', 'Panel coordination', 'Rescheduling handled', 'Interviewer briefs'],
+    image: '/images/products/ai-interview-scheduling-software/og.webp',
+    imageAlt:
+      'AI interview scheduling software explained by Clickmasters: self-scheduling, panel interviews, time zones and reminders built around an existing hiring system and calendar',
+    imageWidth: 1200,
+    imageHeight: 630,
+    marquee: ['Candidate self-scheduling', 'Panels that line up', 'Time zones handled', 'Reschedules in one step', 'Adjustments asked for', 'Feedback chased'],
   },
 
   intro: {
-    eyebrow: 'Interview Coordination',
+    eyebrow: 'The Basics',
     heading: 'What Is AI Interview Scheduling Software?',
     paragraphs: [
-      'AI interview scheduling software coordinates the work between a candidate being shortlisted and an interview actually taking place. It finds times when the right interviewers are free, offers them to the candidate, books the slot and tells everyone involved. When something changes, it starts the same process again without a recruiter rewriting the whole email thread.',
-      'Scheduling looks like a small task until you count the messages. One interview with three panel members can take a dozen emails to arrange. Multiply that by every candidate on every open role and coordination quietly becomes a full-time job. Meanwhile the candidate waits, and a slow reply can cost you someone you wanted to hire.',
-      'This page focuses on interview coordination only. It is one part of our [AI HR and recruitment](/products/ai-hr-recruitment) work. Clickmasters is an automation agency, so we scope and build the scheduling workflow around your calendars and hiring tools instead of handing you another app to log in to.',
+      'AI interview scheduling software arranges interviews between candidates and interviewers. It reads when interviewers are free, offers the candidate suitable times, books the slot in everyone’s calendar with a video link, sends reminders, and starts again when someone needs to move. The goal is simple: no long email threads, and no candidate waiting days for a time after being told they are through.',
+      'Most of that is not AI at all. It is calendar rules: who must attend, which hours count, how much notice is needed, how long between meetings. AI helps at the edges, mainly by reading free-text replies such as “any day but Tuesday, after three” and by drafting messages and interviewer briefs that a person approves. So interview scheduling automation is mostly about getting the rules right and connecting the right systems.',
+      'Scheduling starts after a person has decided to interview someone. That decision belongs to your team, as set out in our wider [AI HR and recruitment automation](/products/ai-hr-recruitment) work, and the step before it is covered on our [AI resume screening software](/products/ai-hr-recruitment/ai-resume-screening-software) page. This page covers the logistics only.',
     ],
     problems: [
-      'Recruiters spend hours each week trading emails about availability.',
-      'Panel interviews stall because one interviewer never replies.',
-      'Candidates wait days for a time slot after being told they are through.',
-      'Last-minute changes leave interviewers without the right details or the latest time.',
+      'A panel interview takes a dozen emails to arrange.',
+      'Candidates wait days for a time after being moved forward.',
+      'One interviewer never replies, so nothing gets booked.',
+      'Times go out in the wrong time zone.',
+      'A reschedule leaves an old invitation in someone’s calendar.',
+      'Interview feedback arrives late, or not at all.',
+    ],
+  },
+
+  explainer: {
+    eyebrow: 'How It Works',
+    heading: 'Can AI Schedule Interviews?',
+    paragraphs: [
+      'Yes, for the parts that follow rules, and the documentation shows that most of what is sold as AI scheduling is automated scheduling. Greenhouse’s help centre, for example, describes automated scheduling that automatically searches the calendar for the best time slots based on the candidate’s availability, with suggestions inside a window that starts tomorrow and extends 30 days out, and says the calendar must first be connected before it can generate suggestions. That is a search over free and busy time, not judgment.',
+      'There are three common ways automated interview scheduling works. The candidate gets a self-schedule link and picks a time from open slots. Or the candidate is sent an availability request and marks when they are free, and a coordinator or the system picks a time that suits the panel. Or the system suggests times to the coordinator, who sends them. Language models add a fourth, conversational route: reading a candidate’s reply in their own words and turning it into a time request, which is useful but should never book anything the rules would not.',
+      'Scheduling is one stage of the hiring pipeline. The pipeline as a whole, from job posting to offer, is covered on our [AI recruitment software](/products/ai-hr-recruitment/ai-recruitment-software) page.',
+    ],
+    points: [
+      { title: 'Self-Schedule Link', description: 'The candidate picks one time from open slots.' },
+      { title: 'Availability Request', description: 'The candidate marks free time; a time is chosen to suit the panel.' },
+      { title: 'Suggested Times', description: 'The system proposes slots to the coordinator, who sends them.' },
+      { title: 'Conversational', description: 'AI reads a written reply and turns it into a request the rules check.' },
+      { title: 'Rules Underneath', description: 'Working hours, notice, buffers and who must attend.' },
     ],
   },
 
   features: {
-    eyebrow: 'Workflow Pieces',
-    heading: 'Core Pieces of an Interview Scheduling Workflow',
+    eyebrow: 'What We Build',
+    heading: 'What We Build Around Your Calendars',
     intro:
-      'None of these are switched on by default. We scope each one in the audit, around the calendar tools and hiring process you already have. For customer bookings we build similar patterns, such as availability checks, confirmations and calendar records, in our [appointment booking automation](/solutions/appointment-booking-automation) work.',
+      'Our scheduling workflows are [AI workflow automation](/services/ai-workflow-automation) connected to your hiring system and calendars. They use the same patterns as our [appointment booking automation](/solutions/appointment-booking-automation) for customers, adapted to panels and hiring rules. Each part is scoped in the audit.',
     items: [
-      { title: 'Interview Triggers', description: 'A candidate moving to the interview stage starts the scheduling workflow automatically.' },
-      { title: 'Availability Gathering', description: 'Interviewer free time is read from the calendar tool your team already uses, where it allows it.' },
-      { title: 'Candidate Time Options', description: 'The candidate receives a short list of suitable times and picks the one that works.' },
-      { title: 'Panel Coordination', description: 'Times are only offered when every required interviewer for that round is free.' },
-      { title: 'Booking Records', description: 'The confirmed interview is added to calendars and to the candidate record together.' },
-      { title: 'Confirmation Messages', description: 'Candidates and interviewers receive the time, format and any instructions you approve.' },
-      { title: 'Rescheduling Paths', description: 'When either side needs to move, the workflow offers new times and updates every record.' },
-      { title: 'Interviewer Briefs', description: 'Each interviewer gets the candidate summary and the questions for their round before the interview.' },
+      { title: 'Stage Trigger', description: 'Scheduling starts only when a person moves the candidate to an interview stage.' },
+      { title: 'Panel Rules', description: 'Who must attend each round, who is optional, and how interviews are shared out.' },
+      { title: 'Time Options', description: 'Slots that fit working hours, notice, buffers and the candidate’s time zone.' },
+      { title: 'One Booking, Every Record', description: 'Calendar invitations, video link and the candidate record updated together.' },
+      { title: 'Adjustments Asked For', description: 'Every booking message asks whether the candidate needs anything, routed to a person.' },
+      { title: 'Reminders', description: 'Email reminders by default; text messages only where the candidate opts in.' },
+      { title: 'Reschedules and Cancellations', description: 'Old invitations removed, new times offered, everyone told.' },
+      { title: 'Briefs and Feedback', description: 'Interviewers get a brief before and a feedback request after.' },
     ],
   },
 
   howItWorks: {
     eyebrow: 'How It Works',
     heading: 'How One Interview Gets Scheduled',
-    intro:
-      'This is the path for a single first-round interview with a small panel. Your own rules decide the details at each step.',
+    intro: 'Eight steps from a decision to interview to feedback in the hiring system. Every message template is approved by your team.',
     steps: [
-      { title: 'Candidate Cleared', description: 'A reviewer moves the candidate to the interview stage, and the scheduling workflow starts.' },
-      { title: 'Panel Identified', description: 'The workflow looks up which interviewers are needed for that role and round.' },
-      { title: 'Availability Checked', description: 'Free time is gathered for each panel member, within the working hours and buffers you set.' },
-      { title: 'Options Sent', description: 'The candidate receives a few suitable times in a message your team has approved.' },
-      { title: 'Interview Booked', description: 'The chosen time is recorded in calendars and the candidate record, and confirmations go out.' },
-      { title: 'Briefs and Follow-Through', description: 'Interviewers receive their brief, and any reschedule or no reply is routed to the right person.' },
+      { title: 'Candidate Moved', description: 'A recruiter or hiring manager moves the candidate to the interview stage.' },
+      { title: 'Panel Looked Up', description: 'The workflow finds the interviewers needed for that role and round.' },
+      { title: 'Availability Read', description: 'Free and busy time only, within working hours and the notice you set.' },
+      { title: 'Times Offered', description: 'The candidate sees options in their own time zone, plus a question about adjustments.' },
+      { title: 'Interview Booked', description: 'Invitations, video link and candidate record created together.' },
+      { title: 'Reminders Sent', description: 'Candidate and interviewers reminded; replies asking to move start a reschedule.' },
+      { title: 'Brief Delivered', description: 'Each interviewer receives the role, the round and their questions.' },
+      { title: 'Feedback Chased', description: 'Interviewers are asked for notes after the interview, and the hiring manager is told when all are in.' },
     ],
   },
 
   benefits: {
-    eyebrow: 'Benefits',
-    heading: 'Why Teams Automate Interview Coordination',
+    eyebrow: 'What You Gain',
+    heading: 'How to Schedule Interviews Faster Without Losing Control',
     intro:
-      'The gains come from removing waiting and retyping, not from changing how you interview.',
+      'The time saved comes from removing waiting and retyping. Nothing about who you interview, or how, changes.',
     items: [
-      { title: 'Faster Time to Interview', description: 'Candidates get time options soon after being shortlisted, not when a recruiter finds a gap.' },
-      { title: 'Fewer Email Threads', description: 'Availability, booking and changes are handled in one workflow instead of long chains of replies.' },
-      { title: 'Prepared Interviewers', description: 'Every panel member arrives with the same candidate information and the right questions.' },
-      { title: 'A Better Candidate Experience', description: 'Clear, prompt messages show candidates that your process is organised.' },
-      { title: 'Accurate Records', description: 'Calendars and candidate records agree, so nobody has to check which time is real.' },
-      { title: 'Recruiter Time Back', description: 'Coordinators spend their time on candidates and hiring managers rather than diaries.' },
+      { title: 'Faster Time to Interview', description: 'Candidates get times soon after being moved forward, not when a coordinator finds a gap.' },
+      { title: 'Fewer Email Threads', description: 'Availability, booking and changes run through one workflow.' },
+      { title: 'Panels That Line Up', description: 'Times are offered only when every required interviewer is free.' },
+      { title: 'Records That Agree', description: 'Calendars and the hiring system show the same time and the same people.' },
+      { title: 'Prepared Interviewers', description: 'Everyone on the panel arrives with the same brief.' },
+      { title: 'Feedback on Time', description: 'Notes reach the hiring manager while the interview is still fresh.' },
     ],
   },
 
   aiAutomation: {
-    eyebrow: 'Workflow and People',
-    heading: 'What the Workflow Handles and What Recruiters Keep',
+    eyebrow: 'AI and People',
+    heading: 'What the Workflow Does and What Recruiters Keep',
     paragraphs: [
-      'Most of interview scheduling is rules: who needs to be there, when they are free and what everyone should be told. Automation handles those rules reliably. AI helps with the parts that involve language, such as reading a candidate’s reply asking for a different day or drafting a brief from the candidate’s screening notes.',
-      'Scheduling works best when the step before it is organised. If shortlists are prepared by [AI resume screening software](/products/ai-hr-recruitment/ai-resume-screening-software), confirmed candidates can move straight into scheduling with their summary attached.',
+      'Recruiting coordinator automation works best when the rules are clear and the exceptions go to a person. Rules decide which times are offered and who must attend. AI reads candidate replies written in plain language, drafts messages and briefs, and summarises what changed when a schedule moves. A person handles anything sensitive or unclear: an adjustment request, a candidate who cannot make any offered time, an interviewer who keeps cancelling. The same split, rules first, AI where language is involved and people for judgment, is described on our [intelligent business automation](/products/general-ai-automation/intelligent-business-automation) page.',
+      'The workflow never decides who is interviewed, who moves to the next round or who is turned down, and it does not score candidates on their replies. If a candidate is slow to respond, a coordinator is told; nobody is dropped automatically.',
     ],
     aiDoes: [
-      'Starts scheduling when a candidate reaches the interview stage',
-      'Finds times when the required interviewers are free',
-      'Offers time options to the candidate',
-      'Reads replies that ask for changes and routes them',
-      'Drafts interviewer briefs from screening notes',
+      'Reads replies asking for different times',
+      'Turns them into requests the rules can check',
+      'Drafts confirmations, reminders and briefs',
+      'Summarises what changed in a reschedule',
       'Keeps calendars and candidate records in step',
+      'Reminds interviewers to send feedback',
     ],
     peopleDo: [
-      'Decide who interviews for each role and round',
-      'Approve every message template candidates receive',
-      'Handle sensitive requests, such as accessibility needs',
-      'Step in when a schedule cannot be resolved automatically',
-      'Run the interviews and make the hiring decisions',
+      'Decide who is interviewed and by whom',
+      'Approve every message template',
+      'Handle every adjustment request',
+      'Resolve times the workflow cannot fit',
+      'Run the interviews',
+      'Decide who moves forward',
     ],
   },
 
   spotlight: {
-    eyebrow: 'Panels and Changes',
-    heading: 'Panel Interviews and Rescheduling Without the Chaos',
+    eyebrow: 'Panels',
+    heading: 'Panel Interview Scheduling That Actually Lines Up',
     paragraphs: [
-      'Single interviews are easy to book. Panels are where manual scheduling breaks. Three interviewers, each with their own commitments, have to line up with a candidate who may also be working a full-time job. The workflow only offers times when everyone required is free, and it can hold back or escalate when a key interviewer has no availability in the window you set.',
-      'Changes are the other weak point. When an interviewer drops out or a candidate asks to move, the workflow treats it as a new scheduling request. It offers fresh times, updates every calendar entry and record, and tells each person what changed. If no suitable time can be found, it hands the situation to a recruiter instead of looping on its own.',
+      'Panel interview scheduling is where manual coordination breaks and where tools differ most. Workable’s help centre says that with several interviewers, if there is no common availability then the self-schedule link cannot be sent. Ashby documents direct booking links only when the interview has a single interview event, and offers multi-interviewer automatic scheduling as an add-on. Calendly’s Collective event type means invitees can only book when all selected hosts are available.',
+      'If you build with Microsoft’s own calendar tools, one default matters. Microsoft Graph’s findMeetingTimes, which suggests meeting times from attendee availability, assumes a minimum attendee percentage of 50% unless told otherwise, and returns each suggestion with a confidence value based on attendees’ free and busy status. Left at the default, it can suggest a time when half the panel is busy. Our workflows mark every required interviewer as required and never offer a time unless all of them are free.',
+      'Panels also need fairness inside the team. If the same two people are always free, they end up running every interview. A simple rotation across a pool of trained interviewers, with a limit per week, keeps the load even. And when a required interviewer has no time in the window, the workflow tells the coordinator rather than quietly offering times without them.',
     ],
     points: [
-      { title: 'Required and Optional Interviewers', description: 'Mark who must attend and who can join if free, so optional people never block a booking.' },
-      { title: 'Multi-Round Sequences', description: 'A first round can lead to the next round being scheduled once a person approves progression.' },
-      { title: 'Candidate-Led Changes', description: 'A candidate asking to move is offered new times rather than starting a fresh email chain.' },
-      { title: 'Escalation Rules', description: 'Unresolved conflicts go to a named recruiter with the full history attached.' },
+      { title: 'Required vs Optional', description: 'Optional interviewers never block a booking.' },
+      { title: 'All Required Free', description: 'No time offered unless every required person is free.' },
+      { title: 'Shared Load', description: 'Interviews rotated across a trained pool, with weekly limits.' },
+      { title: 'No Silent Gaps', description: 'If nobody fits, a coordinator is told.' },
+      { title: 'Multi-Round', description: 'The next round is scheduled only after a person approves progression.' },
     ],
   },
 
   extras: [
     {
-      eyebrow: 'Hand-Offs',
-      heading: 'After the Final Interview',
-      accentWords: 2,
+      eyebrow: 'What You Already Own',
+      heading: 'Interview Scheduling Software vs ATS: What Your Hiring System Already Does',
+      accentWords: 5,
       paragraphs: [
-        'Scheduling does not stop at the interview itself. Interviewers need a simple way to record feedback while it is fresh, and the hiring manager needs that feedback in one place before deciding. The workflow can ask each interviewer for their notes after the interview and gather them on the candidate record.',
-        'Once an offer is accepted, the work changes from recruiting to onboarding. That stage is covered by [AI HR automation](/products/ai-hr-recruitment/ai-hr-automation), which handles new-hire steps, documents and internal requests after the decision is made.',
+        'Before buying anything, check what your applicant tracking system already does. Greenhouse documents candidate self-scheduling in which a self-schedule request only allows a user to select a single date and time, interviews can be scheduled up to 30 days in the future, and candidates can only book interviews scheduled at least 24 hours in advance. Its availability requests let candidates click and drag to mark when they are free, and only once they have reached a stage with a scheduled interview. Workable documents self-scheduling that needs a Google or Microsoft 365 Outlook calendar integration, shows slots in 15-minute intervals that are not customisable, and lets the candidate view times in their own time zone or the interviewer’s.',
+        'So the question is rarely whether to buy separate interview scheduling software. It is where the built-in feature stops. Common gaps are panels with no common availability, notice and booking windows that do not fit your roles, reminders that cannot be worded your way, adjustment requests with nowhere to go, and feedback that nobody chases. Those gaps are what we build around, using your hiring system’s own scheduling where it works. Working out which of them actually slow your hiring is a short piece of [AI process optimization](/products/general-ai-automation/ai-process-optimization) before anything is built.',
       ],
       points: [
-        { title: 'Feedback Requests', description: 'Each interviewer is asked for their notes after the interview, using the structure your team prefers.' },
-        { title: 'Feedback in One Place', description: 'Notes are attached to the candidate record so the hiring manager reads them together.' },
-        { title: 'Decision Prompts', description: 'The hiring manager is notified when all feedback for a round is in.' },
-        { title: 'Clean Hand-Off', description: 'Hired candidates pass to the onboarding workflow with their details already recorded.' },
+        { title: 'Single Interviews', description: 'Usually handled well by the hiring system’s own self-scheduling.' },
+        { title: 'Fixed Windows', description: 'Booking windows and notice periods may not suit every role.' },
+        { title: 'Panels', description: 'Often limited, or sold as an add-on.' },
+        { title: 'Adjustments', description: 'Rarely given their own path.' },
+        { title: 'Feedback', description: 'Often left to manual chasing.' },
+      ],
+    },
+    {
+      eyebrow: 'Calendar Tools',
+      heading: 'Calendar Booking Tools and Their Limits',
+      accentWords: 3,
+      paragraphs: [
+        'Many smaller teams schedule interviews with a general booking tool instead of an ATS. Calendly’s Round Robin event type rotates one-on-one meetings across team members, buffers add extra time before or after meetings, and a minimum scheduling notice prevents last-minute bookings. Google Calendar’s appointment schedules generate a booking page for eligible Workspace accounts, with a 4-hour minimum lead time by default and up to five reminders, but they cannot be created on Workspace Frontline, Essentials or older editions no longer offered. Outlook’s scheduling poll has replaced the FindTime add-in, lets an organiser offer up to 15 time options, and creates holds on everyone’s calendar as soon as the poll is sent.',
+        'These tools are good at booking. What they do not do is know your hiring stages: they will not start when a candidate moves to interview, will not update the candidate record, and will not chase feedback. That is where a workflow connecting the booking tool to the hiring system helps. Where your systems need custom connections, that work is part of our [AI integration services](/products/general-ai-automation/ai-integration-services).',
+      ],
+      points: [
+        { title: 'Round Robin', description: 'Shares one-to-one interviews across a team.' },
+        { title: 'Buffers and Notice', description: 'Space between interviews and no last-minute bookings.' },
+        { title: 'Edition Limits', description: 'Some calendar features depend on the plan you hold.' },
+        { title: 'No Hiring Stages', description: 'Booking tools do not know where a candidate is in your process.' },
+      ],
+    },
+    {
+      eyebrow: 'Self-Scheduling',
+      heading: 'Candidate Self-Scheduling Done Well',
+      accentWords: 3,
+      paragraphs: [
+        'Candidate self-scheduling gives control to the person with the least room in their diary, often someone working a full-time job. Done well, it offers enough slots across different days and times, shows them in the candidate’s own time zone, says how long the interview is and who will attend, and makes interview rescheduling as easy as booking. Greenhouse, for example, documents that candidates can reschedule through their interview reminder email if the setting is enabled.',
+        'Done badly, it is a page full of times that suit nobody, or a slot that disappears while the candidate is reading. Two details matter for fairness. If a booking page holds a slot for a limited time, the WCAG 2.2 accessibility standard asks that people be warned before time runs out and be able to extend it with a simple action. And every self-schedule message should offer another way to arrange a time, by email or phone, for anyone who cannot use the link. Where candidates prefer to arrange a time in a chat window, the same rules can sit behind one of our [AI chatbots](/services/ai-chatbots).',
+      ],
+      points: [
+        { title: 'Enough Real Options', description: 'Slots across different days and times of day.' },
+        { title: 'Candidate’s Time Zone', description: 'Times shown where the candidate lives.' },
+        { title: 'Clear Details', description: 'Length, format and who will attend.' },
+        { title: 'Easy to Move', description: 'Rescheduling as simple as booking.' },
+        { title: 'Another Route', description: 'Email or phone for anyone who cannot use the link.' },
+      ],
+    },
+    {
+      eyebrow: 'Time Zones',
+      heading: 'Interview Scheduling Across Time Zones',
+      accentWords: 4,
+      paragraphs: [
+        'Interview scheduling across time zones fails in predictable ways: a time sent in the interviewer’s zone and read in the candidate’s, a meeting that moves by an hour when one country changes its clocks, or a system that stores everything in UTC and displays it raw. Microsoft Graph returns meeting suggestions and free and busy times in UTC by default unless a time zone is requested. Google’s Calendar API expects time zones as IANA Time Zone Database names, such as Europe/Zurich, and the IANA database itself is updated several times a year as countries change their rules.',
+        'Our workflows store each interview with a named time zone rather than a fixed offset, show the candidate the time in their own zone with the zone written out, and include the interviewer’s time in internal messages. Reminders are generated from the calendar event itself, so a clock change does not leave a reminder pointing at the wrong hour.',
+      ],
+      points: [
+        { title: 'Named Zones', description: 'Stored as a place, not a fixed offset.' },
+        { title: 'Written Out', description: 'Every message states the time zone in words.' },
+        { title: 'Both Sides', description: 'Candidate and interviewer each see their own time.' },
+        { title: 'Clock Changes', description: 'Reminders follow the event, not a copied time.' },
+      ],
+    },
+    {
+      eyebrow: 'Reminders',
+      heading: 'Interview Reminders and How to Reduce Interview No-Shows',
+      accentWords: 3,
+      paragraphs: [
+        'Interview reminders help, but the bigger levers for how to reduce interview no-shows sit earlier: a short gap between being invited and the interview, a clear description of what the interview involves, and an easy way to move the time. A candidate who cannot find a way to reschedule often just does not appear. So our workflows put a reschedule option in every confirmation and reminder.',
+        'Text messages need care. Calendly says invitees must choose to receive texts before it can send them automated messages, which is why its phone number field cannot be made required. Microsoft Bookings lets attendees opt in or out of text notifications on the booking page or by replying STOP, and supports only United States, Canada and United Kingdom numbers. The rules on automated text messages differ by country, so we send reminders by email by default, add text messages only where the candidate has opted in, and ask you to confirm the rules for your locations with your advisers.',
+      ],
+      points: [
+        { title: 'Short Gap', description: 'Invite to interview as quickly as the panel allows.' },
+        { title: 'Clear Expectations', description: 'Length, format, who attends and what to prepare.' },
+        { title: 'Reschedule Link', description: 'In every confirmation and reminder.' },
+        { title: 'Texts by Opt-In', description: 'Email by default; text only where the candidate agrees.' },
+      ],
+    },
+    {
+      eyebrow: 'Adjustments',
+      heading: 'Reasonable Adjustments at Interview',
+      accentWords: 3,
+      paragraphs: [
+        'The scheduling message is the natural place to ask whether a candidate needs anything to take part. In the UK, the Equality Act 2010 places a duty on employers to make reasonable adjustments, and Schedule 8 applies it to deciding to whom to offer employment, so it covers applicants. The duty does not apply where the employer does not know, and could not reasonably be expected to know, about the disability, which is one more reason to ask. Acas gives examples such as more time for written or reading tests that are part of an interview, and an interview room that is accessible to someone who uses a wheelchair.',
+        'In the US, the EEOC’s guidance on reasonable accommodation says an employer may tell applicants what the hiring process involves and ask whether they will need a reasonable accommodation for it. Its own example describes an employer that cancelled an interview after a deaf applicant asked for a sign language interpreter, and says the employer violated the ADA. So every booking message we build asks the question in plain words, and every answer goes to a named person, never to an automated reply. This is not legal advice.',
+      ],
+      points: [
+        { title: 'Asked Every Time', description: 'A plain question in every booking message.' },
+        { title: 'Sent to a Person', description: 'Answers are handled by a named recruiter.' },
+        { title: 'Time and Format', description: 'Extra time, breaks, a different format or an accessible room.' },
+        { title: 'Kept Private', description: 'Shared only with those who need to act on it.' },
+      ],
+    },
+    {
+      eyebrow: 'Privacy and Rules',
+      heading: 'Privacy, Calendars and the Rules',
+      accentWords: 3,
+      paragraphs: [
+        'A scheduling workflow needs to know when interviewers are busy, not what they are doing. Google’s Calendar API free/busy query returns busy time ranges, not event details. Microsoft Graph’s getSchedule returns free and busy status, can look up to 20 people or rooms at once for periods under 62 days, and leaves the requested user in control of what event detail is shared. We use these narrower lookups wherever possible. That follows the UK GDPR principles that personal data should be limited to what is necessary and kept for no longer than is necessary. The same care applies to staff records generally, covered under [AI employee management software](/products/ai-hr-recruitment/ai-employee-management-software).',
+        'Scheduling admin is not what the hiring rules mainly target. The EU AI Act lists as high-risk AI systems intended for recruitment or selection, in particular to place targeted job advertisements, to analyse and filter job applications and to evaluate candidates. New York City’s guidance describes automated employment decision tools as ones that substantially assist or replace discretionary decision-making. A tool that only arranges times sits outside those descriptions; a scheduling tool that also scores, filters or drops candidates may not. That is one more reason ours does neither. [Recruitment agencies](/industries/ai-automation-for-professional-services) arranging interviews for clients have the same considerations. This is not legal advice.',
+      ],
+      points: [
+        { title: 'Busy, Not Details', description: 'Free and busy lookups instead of full calendar access.' },
+        { title: 'Least Access', description: 'Only the calendars and permissions the workflow needs.' },
+        { title: 'Retention Set', description: 'Scheduling data kept for as long as your policy says, then removed.' },
+        { title: 'No Scoring', description: 'Logistics only, never decisions about people.' },
+      ],
+    },
+    {
+      eyebrow: 'After the Interview',
+      heading: 'After the Interview: Feedback and the Next Round',
+      accentWords: 3,
+      paragraphs: [
+        'Interview feedback reminders are some of the most useful messages a workflow sends. Each interviewer is asked for their notes shortly after the interview, in the structure your team uses, and reminded once if nothing arrives. The hiring manager is told when all feedback for a round is in, so the decision is not held up by one missing form. The workflow does not summarise feedback into a recommendation.',
+        'If a person approves progression, the next round is scheduled the same way. Once an offer is accepted, the work moves from hiring to onboarding, which is covered by [AI HR automation](/products/ai-hr-recruitment/ai-hr-automation).',
+      ],
+      points: [
+        { title: 'Asked Promptly', description: 'Feedback requested soon after the interview.' },
+        { title: 'One Reminder', description: 'Then the coordinator is told.' },
+        { title: 'Manager Notified', description: 'When every interviewer has replied.' },
+        { title: 'Next Round', description: 'Scheduled only after a person approves.' },
+      ],
+    },
+    {
+      eyebrow: 'Worked Example',
+      heading: 'Example: An Engineering Consultancy Hiring Across Two Time Zones',
+      accentWords: 3,
+      paragraphs: [
+        'This is an illustration, not a client case. A 60-person engineering consultancy with offices in Manchester and Boston hires a steady flow of engineers. Each role has a first interview with one engineer and a second-round panel of three, often split across the two offices. The company uses Microsoft 365 and an applicant tracking system whose self-scheduling handles single interviews but not panels. One coordinator spends much of the week on email.',
+        'The first round stays on the hiring system’s own self-scheduling, with the booking window adjusted. For the panel, the workflow starts when the hiring manager moves a candidate to round two. It reads free and busy time for the panel pool, offers the candidate times when all three required interviewers are free, shown in the candidate’s own time zone, and asks about adjustments. Bookings create a Teams meeting and update the candidate record. Reminders go by email, with a reschedule link. Interviewers get a brief the day before and a feedback request afterwards. Anything the workflow cannot fit goes to the coordinator. Before launch, the team writes a short note on what AI may and may not do in hiring, with help from our [AI strategy and advisory](/services/ai-strategy-advisory) work.',
+      ],
+      points: [
+        { title: 'Built-In First', description: 'Single interviews stay on the hiring system’s own tool.' },
+        { title: 'Panels Automated', description: 'All three required interviewers free, or the coordinator is told.' },
+        { title: 'Two Time Zones', description: 'Each side sees its own time, written out.' },
+        { title: 'Feedback Chased', description: 'The hiring manager knows when the round is complete.' },
       ],
     },
   ],
 
   audience: {
-    eyebrow: 'Use Cases',
-    heading: 'Who Needs Interview Scheduling Automation',
+    eyebrow: 'Who It Is For',
+    heading: 'Who Interview Scheduling Automation Suits',
     items: [
-      { title: 'In-House Recruiting Teams', description: 'Recruiters coordinating many open roles and hiring managers at the same time.' },
-      { title: 'Recruitment Agencies', description: 'Consultants arranging interviews between candidates and several client companies.' },
-      { title: 'Volume Hiring', description: 'Roles with many first-round interviews in a short period, such as seasonal or contact-centre hiring.' },
-      { title: 'Panel-Heavy Processes', description: 'Technical and leadership hiring where several people take part in each round.' },
-      { title: 'Distributed Teams', description: 'Interviewers and candidates spread across locations and working hours.' },
-      { title: 'Small Businesses', description: 'Founders and managers who run interviews themselves and have little time to coordinate them.' },
+      { title: 'In-House Recruiting Teams', description: 'Coordinators arranging many interviews across open roles.' },
+      { title: 'Recruitment Agencies', description: 'Consultants booking interviews between candidates and client panels.' },
+      { title: 'Volume Hiring', description: 'Many first-round interviews in a short period.' },
+      { title: 'Panel-Heavy Hiring', description: 'Technical and leadership roles with several interviewers per round.' },
+      { title: 'Distributed Teams', description: 'Interviewers and candidates in different time zones.' },
+      { title: 'Small Businesses', description: 'Managers who interview themselves and have no coordinator.' },
     ],
   },
 
   integrations: {
-    eyebrow: 'Platforms',
-    heading: 'Tools the Scheduling Workflow Connects',
+    eyebrow: 'Tools',
+    heading: 'Where the Scheduling Workflow Runs',
     paragraphs: [
-      'The workflow sits between your calendars, your candidate records and the channels your team reads. We confirm during the audit which calendar tools you use and what they allow us to connect to, then list it in the quote. Many teams already run hiring admin through Zapier, and our [Zapier automation services](/platforms/zapier-automation-services) cover candidate intake and internal notifications of this kind.',
-      'Where Zapier is not the right fit, we build on n8n or Make, or connect directly through a tool’s API. We do not ask you to change the calendar or hiring tools your team relies on.',
+      'We connect your hiring system, calendars and messaging with [Make](/platforms/make-automation-services), [Zapier](/platforms/zapier-automation-services) or [n8n](/platforms/n8n-automation-services), and use an AI model from OpenAI, Anthropic or Google only for reading replies and drafting text. Calendar connections use Microsoft Graph or the Google Calendar API, with the narrowest permission that works. Video links can be created with the booking: Microsoft Graph creates a Teams meeting when an event is set as an online meeting, and Google’s Calendar API can attach a Meet conference to a new event.',
+      'Each connection depends on your hiring system and calendar offering an API or integration, which is confirmed during discovery. If your hiring system already schedules some interviews well, we keep using it.',
     ],
     groups: [
-      { label: 'Calendars', items: ['Your team’s existing calendar tool', 'Shared interviewer calendars'] },
-      { label: 'Candidate Records', items: ['Your current hiring tool', 'Airtable', 'Spreadsheets'] },
-      { label: 'Messages', items: ['Email', 'Slack', 'Microsoft Teams'] },
-      { label: 'Automation Layer', items: ['Zapier', 'Make', 'n8n', 'APIs'] },
+      { label: 'Workflow Platforms', items: ['Make', 'Zapier', 'n8n', 'Power Automate'] },
+      { label: 'Calendars', items: ['Microsoft 365 Outlook', 'Google Calendar'] },
+      { label: 'Booking Tools', items: ['Calendly', 'Microsoft Bookings', 'Google appointment schedules'] },
+      { label: 'Hiring Systems', items: ['Applicant tracking systems with an API', 'Airtable', 'Spreadsheets'] },
+      { label: 'Video', items: ['Microsoft Teams', 'Google Meet', 'Zoom where supported'] },
+      { label: 'Messages', items: ['Outlook', 'Gmail', 'Slack', 'Text messages by opt-in'] },
     ],
   },
 
   whyUs: {
     eyebrow: 'Why Clickmasters',
-    heading: 'Why Build Interview Scheduling With Clickmasters',
-    intro:
-      'Clickmasters is an AI automation agency. We look at how interviews are arranged today and build a workflow that fits your hiring process rather than forcing a new one on it.',
+    heading: 'Why Clickmasters for Interview Scheduling',
+    intro: 'We automate the logistics and leave every decision about a candidate to your team.',
     items: [
-      { title: 'Built Around Your Process', description: 'Rounds, panels, buffers and message wording follow your rules, not a template.' },
-      { title: 'Your Existing Tools', description: 'We work with the calendars and hiring tools your team already uses.' },
-      { title: 'People Stay in Charge', description: 'Recruiters approve templates and handle anything the workflow cannot resolve.' },
-      { title: 'Clear Scope', description: 'We say in writing what the workflow will do and which connections it relies on.' },
-      { title: 'Tested Before Candidates See It', description: 'Every path, including reschedules and no replies, is tested with sample data first.' },
-      { title: 'Yours to Keep', description: 'You own the workflows, accounts and documentation once the build is handed over.' },
+      { title: 'Built-In Tools First', description: 'We use what your hiring system already does well and build only around the gaps.' },
+      { title: 'Panels That Work', description: 'Every required interviewer free, or a person is told.' },
+      { title: 'Adjustments Routed', description: 'Every booking asks, and every answer goes to a person.' },
+      { title: 'Yours to Keep', description: 'Built in your accounts; you own the workflows and documentation.' },
     ],
   },
 
   gettingStarted: {
     eyebrow: 'Getting Started',
-    heading: 'How We Set Up Interview Scheduling Automation',
+    heading: 'How We Set Up Interview Scheduling',
     intro:
-      'We start by mapping how one interview is arranged today, from shortlist to confirmation. You approve the design before we build anything.',
+      'It starts with a [free automation audit](/free-automation-audit) of how one interview gets arranged today, from the decision to interview to feedback in the hiring system. The project then follows the six steps of our [AI process automation services](/services/ai-automation), and you approve the design before anything is built.',
     steps: [
-      { title: 'Free Audit', description: 'A review of your interview process, calendar tools, panel rules and where coordination slows down.' },
-      { title: 'Scheduling Map', description: 'Triggers, interviewers per round, time rules, messages and escalation points are agreed in writing.' },
-      { title: 'Build', description: 'The workflow is built in your tools, with your approved message templates.' },
-      { title: 'Test', description: 'Bookings, panel conflicts, reschedules and no replies are tested with sample candidates.' },
-      { title: 'Staged Rollout', description: 'Scheduling goes live for one role or team first, with recruiters watching the early runs.' },
-      { title: 'Handover', description: 'We hand over the workflows, accounts and documentation so your team owns the system.' },
+      { title: 'Discovery', description: 'Your hiring system, calendars, panel rules, booking tools and where time is lost.' },
+      { title: 'Strategy and Mapping', description: 'Rounds, required interviewers, time rules, messages and escalation agreed in writing.' },
+      { title: 'Development', description: 'The workflow built in your accounts with approved templates.' },
+      { title: 'Testing', description: 'Bookings, panels, time zones, reschedules and no replies tested with sample candidates.' },
+      { title: 'Deployment', description: 'Live on one role or team first, with the coordinator watching early runs.' },
+      { title: 'Monitoring and Improvement', description: 'Unfilled requests and feedback delays reviewed. Scope and terms are agreed per project.' },
     ],
-    note: 'Your written quote lists the workflows in scope, the platforms involved, deliverables, usage costs and a timeline for each stage.',
+    note: 'Bring one recent panel interview, the emails it took to arrange, and your current booking settings to the audit.',
   },
 
   cta: {
-    bandHeading: 'Find out how much coordination you can automate',
-    heading: 'Get Candidates From Shortlist to Interview Faster',
+    bandHeading: 'From decision to interview, faster',
+    heading: 'Get Candidates From Shortlist to Interview Without the Email Chains',
     description:
-      'Book a free, no-obligation interview scheduling audit. We will map how interviews are arranged today, show where a workflow would remove the waiting and the email chains, and be honest about what should stay with your recruiters.',
-    primary: { text: 'Book a Free Audit', href: '/free-automation-audit' },
+      'Book a free automation audit. We will look at what your hiring system and calendar already do, show where interviews stall, and scope a workflow for the gaps.',
+    primary: { text: 'Book a Free Automation Audit', href: '/free-automation-audit' },
     secondary: { text: 'Contact the Team', href: '/contact' },
   },
 
-  faqHeading: 'AI Interview Scheduling: Common Questions',
-  faqSideText: 'Curious how scheduling would work with your calendars and panels? Book a free audit and we will map it out with you.',
+  faqHeading: 'AI Interview Scheduling Software: Common Questions',
+  faqSideText: 'Not sure whether your hiring system can already do this? Bring your settings to a free audit and we will check.',
   faqs: [
     {
       question: 'What is AI interview scheduling software?',
       answer:
-        'AI interview scheduling software coordinates interviews between candidates and interviewers: it gathers availability, offers time options, records the booking and handles changes. Clickmasters builds it as a workflow inside your existing calendar and hiring tools.',
+        'Software that arranges interviews: it reads interviewer availability, offers the candidate times, books the slot with a video link, sends reminders and handles changes. Most of it is calendar rules; AI mainly reads written replies and drafts messages.',
     },
     {
-      question: 'Is this a scheduling app we sign up for?',
+      question: 'Can AI schedule interviews on its own?',
       answer:
-        'No. Clickmasters is an automation agency. We scope and build a scheduling workflow in the tools you already use, and you own it once it is handed over.',
+        'It can book interviews within rules you set, such as working hours, notice and who must attend. It should not decide who is interviewed or who moves forward. In our workflows a person makes those decisions and handles anything the rules cannot fit.',
     },
     {
-      question: 'Will it work with our calendar?',
+      question: 'Do we need separate software if our ATS already schedules interviews?',
       answer:
-        'We confirm this during the audit. We check which calendar tools your team uses and what they allow us to connect to, and the quote lists exactly what the workflow will rely on.',
+        'Often not. Many applicant tracking systems handle self-scheduling for single interviews. Separate tools or a workflow help where the built-in feature stops: panels, booking windows, adjustments, custom reminders and feedback chasing.',
     },
     {
-      question: 'Can it schedule panel interviews?',
+      question: 'How does candidate self-scheduling work?',
       answer:
-        'Yes, that is one of the main reasons teams automate scheduling. The workflow only offers times when every required interviewer is free and escalates to a recruiter when no time fits.',
+        'The candidate receives a link and picks one of the open times, which are worked out from interviewer calendars, working hours and notice rules. Good self-scheduling shows times in the candidate’s own time zone and makes rescheduling as easy as booking.',
     },
     {
-      question: 'What happens when a candidate needs to reschedule?',
+      question: 'How do you schedule a panel interview?',
       answer:
-        'The request is treated as a new scheduling step. The candidate is offered new times, calendars and records are updated, and everyone is told what changed. Anything unusual goes to a recruiter.',
+        'Mark which interviewers are required and which are optional, then offer only times when every required person is free. If nobody fits within the window, a coordinator should be told rather than the system booking without someone.',
     },
     {
-      question: 'Can candidates receive reminders before the interview?',
+      question: 'How do you handle different time zones?',
       answer:
-        'Reminder messages can be scoped into the workflow if you want them, using wording your team approves. We decide timing and channel with you in the audit.',
+        'Store each interview with a named time zone, show the candidate the time in their own zone with the zone written out, and generate reminders from the calendar event so clock changes do not shift them.',
     },
     {
-      question: 'Do candidates talk to an AI?',
+      question: 'How can we reduce interview no-shows?',
       answer:
-        'Candidates receive messages from the workflow, written from templates your team has approved. AI can help read replies, such as a request for a different day, but people handle anything sensitive or unclear.',
+        'Keep the gap between invitation and interview short, explain what the interview involves, put a reschedule link in every message and send reminders. We send reminders by email and use text messages only where the candidate opts in.',
+    },
+    {
+      question: 'Can we send interview reminders by text message?',
+      answer:
+        'Yes, where the candidate has opted in and your tools support it. Calendly requires invitees to opt in before sending texts, and Microsoft Bookings supports only some countries. The rules differ by country, so confirm them with your advisers.',
+    },
+    {
+      question: 'How are adjustment requests handled?',
+      answer:
+        'Every booking message asks whether the candidate needs anything to take part. Each answer goes to a named person to arrange, such as extra time, a different format or an accessible room. Nothing about it is automated beyond the question.',
+    },
+    {
+      question: 'Does the workflow read our interviewers’ calendars?',
+      answer:
+        'It reads free and busy time, using the narrowest calendar permission that works. Google and Microsoft both offer lookups that return busy periods without meeting titles or details.',
+    },
+    {
+      question: 'Is interview scheduling covered by AI hiring laws?',
+      answer:
+        'The main rules target tools that filter, evaluate or substantially assist decisions about candidates. A tool that only arranges times sits outside those descriptions, but one that also scores or drops candidates may not. This is not legal advice.',
     },
     {
       question: 'Does this replace our recruiting coordinator?',
       answer:
-        'No. It removes the repetitive back-and-forth so coordinators can focus on candidates, hiring managers and the cases that need judgment.',
-    },
-    {
-      question: 'How is interview scheduling different from resume screening?',
-      answer:
-        'Screening decides who should be interviewed, with a person confirming each outcome. Scheduling starts after that decision and arranges the interview itself. The two can be connected so confirmed candidates move straight into scheduling.',
-    },
-    {
-      question: 'How do we get started?',
-      answer:
-        'Book a free audit. We map how interviews are arranged today, agree the first roles or teams to cover and send a written quote with scope, platforms, deliverables, usage costs and timeline.',
+        'No. It removes the repetitive back-and-forth so coordinators spend their time on candidates, hiring managers, adjustments and the schedules that need judgment.',
     },
   ],
 };

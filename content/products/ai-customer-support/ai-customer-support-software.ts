@@ -1,13 +1,27 @@
 // content/products/ai-customer-support/ai-customer-support-software.ts
 // Copy + SEO for /products/ai-customer-support/ai-customer-support-software.
+// Rewritten 10 December 2026. Package: seo-content/products-ai-customer-support-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
-// - Only capabilities already stated elsewhere on the site. No SMS, social DMs, multilingual
-//   support, sentiment analysis or self-training claims.
-// - No statistics, prices, testimonials, guarantees, or ongoing-support promises.
-// - Clickmasters builds this inside the client's existing help desk and channels — it is not a standalone SaaS app.
+// - Focus is help desk AI from the support TEAM's side: agent assist (reply suggestions, summaries, tone), the
+//   knowledge base (gaps, drafting articles), AI quality assurance, readiness (history, languages), admin and data
+//   controls, and choosing between built-in AI, a new help desk or workflows. Owned elsewhere: the parent owns "AI
+//   customer support" and built-in billing per resolution; ai-chatbot-software owns customer-facing bot software and
+//   billed-resolution definitions; ai-customer-service-automation owns classification, routing and workflow; the
+//   /solutions/customer-support-automation hub owns help desk and ticket automation. Triage is covered briefly here
+//   and linked out.
+// - Same controls as the parent: agents review and send AI-drafted replies in what we build; AI QA scores are never
+//   used on their own for decisions about staff.
+// - Vendor facts are dated and sourced (Zendesk, Intercom, Freshdesk/Freshworks, HubSpot, Salesforce, Help Scout).
+//   NOT stated (unverified on 10 Dec 2026): Moffatt v Air Canada wording, ISO/IEC 42001, EAA coverage of support
+//   channels, Salesforce Case Classification minimums, Zendesk suggested-first-replies retirement. No vendor prices.
+// - No statistics, percentages, resolution rates, testimonials, client names, guarantees. Not legal advice. The
+//   worked example is an illustration.
+// - Third-party facts were opened on 10 December 2026 and are listed in the package's 06 file and in
+//   content/products/sources.ts.
 //
-// Inline links use [anchor text](/path). This page contains EXACTLY FIVE contextual internal links.
+// Inline links use [anchor text](/path) and only work in rich fields: paragraphs, features.intro and
+// gettingStarted.intro. Every link used is listed in `internalLinks`. No links to noindex /solutions/*/for-* pages.
 
 import type { HubSeo } from '@/lib/hub-seo';
 import type { ProductPageContent } from '@/content/products/types';
@@ -17,9 +31,9 @@ export const AI_CUSTOMER_SUPPORT_SOFTWARE_PATH = '/products/ai-customer-support/
 export const aiCustomerSupportSoftwareSeo: HubSeo = {
   name: 'AI Customer Support Software',
   path: AI_CUSTOMER_SUPPORT_SOFTWARE_PATH,
-  title: 'AI Customer Support Software for Your Team | Clickmasters',
+  title: 'AI Customer Support Software: A Team Guide | Clickmasters',
   description:
-    'AI customer support software built into your help desk: multi-channel intake, triage, answers from your docs and agent-approved drafts. Book a free audit.',
+    'AI customer support software for help desk teams: reply suggestions, summaries, knowledge gaps and AI QA, what is built in, and the controls to keep.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI Customer Support', path: '/products/ai-customer-support' },
@@ -30,23 +44,42 @@ export const aiCustomerSupportSoftwareSeo: HubSeo = {
 export const aiCustomerSupportSoftwareKeywords = [
   'AI customer support software',
   'AI customer service software',
-  'customer support automation software',
-  'AI support platform',
-  'intelligent customer support system',
-  'AI-powered support software',
-  'customer service management software',
   'help desk AI',
-  'AI ticket triage software',
-  'AI support software for Zendesk',
+  'AI agent assist',
+  'AI reply suggestions',
+  'AI ticket summaries',
+  'AI ticket triage',
+  'AI knowledge base software',
+  'AI quality assurance for customer support',
+  'auto QA scoring',
+  'AI training on support data',
+  'support AI readiness',
+  'switch help desk or add AI',
+  'measuring AI in customer support',
+  'best AI customer support software',
 ];
 
-// The five contextual internal links used in the copy below.
+// Contextual internal links used in the copy below (all indexable; checked 10 Dec 2026).
 export const internalLinks = [
-  { anchor: 'wider AI customer support offering', href: '/products/ai-customer-support', section: 'What Is AI Customer Support Software?' },
-  { anchor: 'grounding method behind our AI knowledge assistants', href: '/services/ai-knowledge-assistants', section: 'Inside the System (explainer)' },
-  { anchor: 'customer-facing chat channel', href: '/products/ai-customer-support/ai-chatbot-software', section: 'Core Capabilities' },
-  { anchor: 'automating the service processes', href: '/products/ai-customer-support/ai-customer-service-automation', section: 'AI-Powered Support Workflows (extras)' },
-  { anchor: 'customer support automation solutions', href: '/solutions/customer-support-automation', section: 'Implementation' },
+  { anchor: 'AI customer support', href: '/products/ai-customer-support', section: 'What Is AI Customer Support Software?' },
+  { anchor: 'AI chatbot software', href: '/products/ai-customer-support/ai-chatbot-software', section: 'What Is AI Customer Support Software?' },
+  { anchor: 'AI customer service automation', href: '/products/ai-customer-support/ai-customer-service-automation', section: 'Help Desk AI: What Comes Built In' },
+  { anchor: 'AI workflow automation', href: '/services/ai-workflow-automation', section: 'What We Set Up for Your Support Team' },
+  { anchor: 'intelligent business automation', href: '/products/general-ai-automation/intelligent-business-automation', section: 'What AI Does and What Agents Keep' },
+  { anchor: 'AI knowledge assistants', href: '/services/ai-knowledge-assistants', section: 'AI Knowledge Base Software and Content Gaps' },
+  { anchor: 'customer support automation', href: '/solutions/customer-support-automation', section: 'AI Ticket Triage, Briefly' },
+  { anchor: 'AI employee management software', href: '/products/ai-hr-recruitment/ai-employee-management-software', section: 'AI Quality Assurance for Customer Support' },
+  { anchor: 'AI strategy and advisory', href: '/services/ai-strategy-advisory', section: 'AI Training on Support Data' },
+  { anchor: 'AI chatbots', href: '/services/ai-chatbots', section: 'Choosing the Best AI Customer Support Software for Your Team' },
+  { anchor: 'AI virtual assistant', href: '/products/ai-customer-support/ai-virtual-assistant', section: 'Choosing the Best AI Customer Support Software for Your Team' },
+  { anchor: 'AI voice agent', href: '/products/ai-customer-support/ai-voice-agent', section: 'Measuring AI in Customer Support' },
+  { anchor: 'AI integration services', href: '/products/general-ai-automation/ai-integration-services', section: 'Example: A 20-Agent Software Support Team' },
+  { anchor: 'HubSpot', href: '/platforms/hubspot-automation-services', section: 'Where the Support AI Runs' },
+  { anchor: 'Make', href: '/platforms/make-automation-services', section: 'Where the Support AI Runs' },
+  { anchor: 'Zapier', href: '/platforms/zapier-automation-services', section: 'Where the Support AI Runs' },
+  { anchor: 'n8n', href: '/platforms/n8n-automation-services', section: 'Where the Support AI Runs' },
+  { anchor: 'free automation audit', href: '/free-automation-audit', section: 'How We Set Up Support AI' },
+  { anchor: 'AI process automation services', href: '/services/ai-automation', section: 'How We Set Up Support AI' },
 ] as const;
 
 export const aiCustomerSupportSoftware: ProductPageContent = {
@@ -54,277 +87,381 @@ export const aiCustomerSupportSoftware: ProductPageContent = {
 
   hero: {
     badge: 'AI Customer Support Software',
-    heading: 'AI Customer Support Software That Runs Your Whole Support Operation',
-    accentWords: 4,
+    heading: 'AI Customer Support Software for the People Answering Tickets',
+    accentWords: 5,
     subheading:
-      'Clickmasters builds AI customer support software around the help desk your team already uses. It gathers inquiries from every channel, sorts them by urgency and prepares answers, so agents focus on the conversations that need them.',
-    primaryCta: { text: 'Book a Free Support Software Audit', href: '/free-automation-audit' },
+      'Most help desks now include AI for agents: suggested replies, ticket summaries, tone rewrites, article drafts and automatic quality scoring. This guide explains what those tools actually do, what they need to work, what happens to your data, and the review steps we set up so agents stay in charge of every reply.',
+    primaryCta: { text: 'Book a Free Automation Audit', href: '/free-automation-audit' },
     secondaryCta: { text: 'See How It Works', href: '#how-it-works' },
-    image: '/images/products/ai-customer-support-software-human-and-ai-collaboration.webp',
-    imageAlt: 'A human finger and a robotic finger touching a glowing data chart screen on a teal background, showing people and AI working together',
-    imageWidth: 1000,
-    imageHeight: 600,
-    marquee: ['Unified inquiry intake', 'Priority triage', 'Grounded answers', 'Agent-approved drafts', 'Support reporting'],
+    image: '/images/products/ai-customer-support-software/og.webp',
+    imageAlt:
+      'AI customer support software explained by Clickmasters: reply suggestions, ticket summaries, knowledge base gaps and AI quality assurance inside a help desk, with agents reviewing every reply',
+    imageWidth: 1200,
+    imageHeight: 630,
+    marquee: ['Reply suggestions reviewed', 'Ticket summaries', 'Knowledge gaps found', 'AI QA with people', 'Data settings checked', 'Agents in charge'],
   },
 
   intro: {
-    eyebrow: 'The Complete System',
+    eyebrow: 'The Basics',
     heading: 'What Is AI Customer Support Software?',
     paragraphs: [
-      'AI customer support software is the system around your help desk that does the groundwork of service. It takes in each request, works out its topic and urgency, finds the answer in your own content and passes a prepared case to the right person.',
-      'Think of it as an operating layer, not a single bot. Intake, triage, answers, drafts, history and reporting work together, and our [wider AI customer support offering](/products/ai-customer-support) shows how each part fits your service stack.',
-      'Clickmasters does not sell another app to log into; we build the system inside the tools you already run.',
+      'AI customer support software, sometimes called AI customer service software, is the AI built into a help desk to help the team that answers tickets. It suggests replies from your help articles and past answers, summarises long conversations, rewrites a draft in a friendlier or more formal tone, drafts new help articles from solved tickets and scores conversations for quality. The customer usually never sees it; the agent does.',
+      'Help desk AI has moved fast. Zendesk, Intercom, Freshdesk, HubSpot, Salesforce and Help Scout each document a set of agent-facing AI features, and many are switched on by default or sold as an add-on to the plan you already have. So the practical work is rarely buying new software. It is deciding which features to use, preparing the content and history they depend on, and setting the rules for review.',
+      'This page covers the team side of our [AI customer support](/products/ai-customer-support) work. Software that answers customers directly, such as a website bot, is covered on our [AI chatbot software](/products/ai-customer-support/ai-chatbot-software) page.',
     ],
     problems: [
-      'Requests arrive in several places and nobody sees the full picture.',
-      'Agents lose the first minutes of every ticket working out what the customer wants.',
-      'Answers vary between agents because the help content is hard to search.',
-      'Managers cannot tell which questions keep returning or where the docs fall short.',
+      'Agents rewrite the same answers all day.',
+      'Long threads take minutes to read before anyone can reply.',
+      'The help centre is out of date and nobody knows which articles are missing.',
+      'Only a small share of conversations is ever reviewed for quality.',
+      'AI features are switched on, but nobody decided how they should be used.',
+      'Nobody is sure whether ticket data is used to train the vendor’s AI.',
     ],
   },
 
   explainer: {
-    eyebrow: 'Inside the System',
-    heading: 'The Building Blocks of an Intelligent Customer Support System',
+    eyebrow: 'Built In',
+    heading: 'Help Desk AI: What Comes Built In',
     paragraphs: [
-      'At its core, the system pairs a language model with search across your help articles, policies and product documentation. Because the AI answers from what it retrieves, replies stay consistent with the rules your team follows. This is retrieval-augmented generation (RAG).',
-      'We apply the same [grounding method behind our AI knowledge assistants](/services/ai-knowledge-assistants) and add support-specific controls. When your documentation has no answer, the AI admits it and passes the case on instead of improvising.',
+      'The documentation is consistent on one point: AI for agents drafts and the agent decides. Intercom describes its inbox AI features as agent-facing rather than customer-facing, requiring human input and review, and says Copilot answers can always be edited before being sent. Zendesk says agents review and approve the replies or actions suggested by its auto assist. Salesforce’s Service Replies for Email creates a draft in the composer to review, edit and send. HubSpot’s reply recommendations can be edited, used as they are or dismissed.',
+      'Where vendors differ is in what each feature needs and where it works. Zendesk’s auto assist supports messaging and email but cannot be configured for chat or voice. Intercom’s Copilot supports 45 languages, while its translate feature lists 11. Help Scout needs about 100 conversation replies before its AI Drafts start, and Salesforce needs at least one knowledge article in the language you want to reply in. These details decide whether a feature will help your team or sit unused.',
+      'Classification and routing, the work that moves a ticket to the right queue, is covered on our [AI customer service automation](/products/ai-customer-support/ai-customer-service-automation) page.',
     ],
     points: [
-      { title: 'Knowledge Retrieval', description: 'The AI searches your approved help content first and builds each answer from it.' },
-      { title: 'Intent and Urgency Reading', description: 'Each message gets a topic and a priority that decide whether the AI answers, drafts or escalates.' },
-      { title: 'Live Data Where Connected', description: 'Where your tools allow it, the AI checks real records, such as order tracking, before replying.' },
-      { title: 'Controls You Define', description: 'Your guardrails set what the AI may say and which subjects always belong to a person.' },
+      { title: 'Reply Suggestions', description: 'Drafts from help articles and past answers.' },
+      { title: 'Summaries', description: 'Long threads recapped for the next agent.' },
+      { title: 'Tone and Rewrite', description: 'Expand, simplify, make friendlier or more formal.' },
+      { title: 'Article Drafts', description: 'New help content drafted from solved tickets.' },
+      { title: 'Quality Scoring', description: 'Conversations scored against set categories.' },
     ],
   },
 
   features: {
-    eyebrow: 'Core Capabilities',
-    heading: 'Core Capabilities of AI Customer Support Software',
+    eyebrow: 'What We Set Up',
+    heading: 'What We Set Up for Your Support Team',
     intro:
-      'Each capability feeds the next, so a question that starts in chat ends as a logged, reported case. Website conversations run through a [customer-facing chat channel](/products/ai-customer-support/ai-chatbot-software) that follows the same triage and handoff rules as email.',
+      'We configure the AI your help desk already includes and add [AI workflow automation](/services/ai-workflow-automation) only where it stops. Every reply a customer sees is sent by an agent.',
     items: [
-      { title: 'Multi-Channel Intake', description: 'Web chat, email, WhatsApp and Messenger requests land in one queue, with calls handled by AI voice agents.' },
-      { title: 'Automatic Classification', description: 'Each inquiry gets a topic and urgency label on arrival, then goes to the right queue.' },
-      { title: 'Grounded Answers', description: 'Routine questions get replies drawn from your own policies and help articles.' },
-      { title: 'Drafted Replies', description: 'For cases that need an agent, the AI prepares a response to approve or edit in one click.' },
-      { title: 'Conversation Summaries', description: 'Long threads come with a short summary, so the next person understands the case at a glance.' },
-      { title: 'Handoff With History', description: 'Escalations carry the full thread and a summary, so customers never explain twice.' },
-      { title: 'Follow-Ups and Feedback', description: 'Status updates, post-resolution check-ins and feedback requests go out without manual typing.' },
-      { title: 'Operational Reporting', description: 'Reports show ticket volume, response time, AI-handled cases and gaps in the docs.' },
+      { title: 'Reply Suggestions', description: 'Switched on for the channels and languages where they work, with sources shown.' },
+      { title: 'Summaries and Hand-Offs', description: 'Summaries added as internal notes when tickets change hands.' },
+      { title: 'Knowledge Clean-Up', description: 'Out-of-date articles fixed before AI starts quoting them.' },
+      { title: 'Gap Reports', description: 'Questions with no good article listed for your content owner.' },
+      { title: 'Article Drafts', description: 'Drafted from solved tickets, edited and published by a person.' },
+      { title: 'AI QA Calibrated', description: 'Scoring categories checked against human reviews.' },
+      { title: 'Data Settings Decided', description: 'Training, retention and redaction settings recorded.' },
+      { title: 'Usage Reports', description: 'Which suggestions agents use, edit or discard.' },
     ],
   },
 
   howItWorks: {
     eyebrow: 'How It Works',
-    heading: 'How AI Customer Support Software Moves Each Request Forward',
-    intro:
-      'Every request follows one path through your help desk. At each stage, your rules decide whether the AI acts alone or prepares the work for a person.',
+    heading: 'One Ticket With AI Assist',
+    intro: 'The path for a single email ticket. The agent decides at every step the customer sees.',
     steps: [
-      { title: 'Capture', description: 'A message arrives by chat, email, messaging app or voice line, and the system opens or updates a ticket.' },
-      { title: 'Classify', description: 'The AI tags intent and urgency, then checks the request against your escalation rules.' },
-      { title: 'Look Up', description: 'It searches your documentation and, where integrated, your store or CRM for live details.' },
-      { title: 'Resolve or Prepare', description: 'Simple questions get a direct reply; anything else gets a draft waiting for an agent.' },
-      { title: 'Hand Over', description: 'Complex, sensitive or uncertain cases move to the right person with a summary attached.' },
-      { title: 'Log and Report', description: 'The system records the outcome, sends any follow-up and adds the case to your reporting.' },
+      { title: 'Ticket Arrives', description: 'Classified and routed by your help desk’s rules.' },
+      { title: 'Context Gathered', description: 'Similar solved tickets and relevant articles shown.' },
+      { title: 'Summary Ready', description: 'A short recap of a long thread for the agent.' },
+      { title: 'Reply Suggested', description: 'A draft built from your articles, with sources.' },
+      { title: 'Agent Edits', description: 'The agent checks facts, adjusts tone and adds detail.' },
+      { title: 'Agent Sends', description: 'The reply goes out under the agent’s name.' },
+      { title: 'Gap Logged', description: 'If no article helped, the question is logged for content.' },
+      { title: 'Quality Checked', description: 'After solving, the conversation is scored and sampled for review.' },
+    ],
+  },
+
+  benefits: {
+    eyebrow: 'What You Gain',
+    heading: 'What AI Agent Assist Gives the Team',
+    intro: 'The gain is faster, more consistent replies and a help centre that improves itself, with agents still writing to customers.',
+    items: [
+      { title: 'Less Rewriting', description: 'Common answers drafted, not typed from scratch.' },
+      { title: 'Faster Hand-Offs', description: 'Summaries save reading time on long threads.' },
+      { title: 'Consistent Answers', description: 'Drafts built from the same approved articles.' },
+      { title: 'A Better Help Centre', description: 'Gaps found and filled from real questions.' },
+      { title: 'Wider Quality Review', description: 'More conversations checked than manual sampling allows.' },
+      { title: 'Faster Onboarding', description: 'New agents learn from suggested answers and sources.' },
+    ],
+  },
+
+  aiAutomation: {
+    eyebrow: 'AI and People',
+    heading: 'What AI Does and What Agents Keep',
+    paragraphs: [
+      'AI in support is good at finding and phrasing: the relevant article, a similar solved ticket, a clear summary, a smoother sentence. It is weaker at knowing whether the answer is right for this customer. NIST’s generative AI profile calls the risk confabulation, confidently stated but false content, and warns that users may act on it because of its confident tone. Help Scout says plainly that its summaries can be inaccurate or misleading. Research on automation bias, covered on our [intelligent business automation](/products/general-ai-automation/intelligent-business-automation) page, shows people tend to accept what software suggests, so agents are trained to check the source behind each suggestion, not just the wording.',
+      'Some things stay with agents and team leads in every setup we build: refunds, credits and exceptions, anything legal or safety-related, complaints, and any judgment about an individual agent’s performance.',
+    ],
+    aiDoes: [
+      'Suggests replies from approved articles',
+      'Summarises long conversations',
+      'Rewrites drafts for tone and length',
+      'Finds similar solved tickets',
+      'Drafts help articles from solved tickets',
+      'Scores conversations for quality',
+    ],
+    peopleDo: [
+      'Check facts and send every reply',
+      'Decide refunds and exceptions',
+      'Handle complaints and sensitive cases',
+      'Approve every published article',
+      'Calibrate and review quality scores',
+      'Make all decisions about staff',
     ],
   },
 
   spotlight: {
-    eyebrow: 'Customer Inquiry Management',
-    heading: 'Managing Every Customer Inquiry From First Message to Close',
+    eyebrow: 'Knowledge',
+    heading: 'AI Knowledge Base Software and Content Gaps',
     paragraphs: [
-      'Without proper inquiry management, agents copy details between inboxes, guess at priority and lose track of promises. With it, each request becomes one structured ticket showing channel, topic, urgency and owner.',
-      'Because the AI sorts on arrival, a delivery complaint no longer waits behind a password question. Your team opens the queue and sees urgent work first, already labelled and partly answered.',
+      'Every AI reply is only as good as the articles behind it. HubSpot’s reply recommendations are based on the content sources synced with its customer agent; Salesforce needs a knowledge article in the reply language; Intercom’s Fin uses only the knowledge and procedures you approve. So the first job in any setup is the knowledge base: retire wrong articles, merge duplicates, fill obvious gaps and assign an owner to each topic.',
+      'AI knowledge base software now helps with the second job: finding what is missing. Zendesk’s automation potential report can draft an article from the last 90 days of ticket data, which an admin reviews and edits. Freshdesk’s Solution Article Generator drafts help articles from tickets, and its documentation tells users to always review and refine them for accuracy. We add a simple gap log: when an agent finds no useful article, the question is recorded, and the content owner sees the most common gaps each week. Answers drawn from internal documents, rather than the public help centre, are built with our [AI knowledge assistants](/services/ai-knowledge-assistants) approach.',
     ],
     points: [
-      { title: 'One Queue for All Channels', description: 'Chat, email and messaging requests become tickets in the help desk your agents know.' },
-      { title: 'Priority on Arrival', description: 'Urgency detection lifts time-sensitive issues to the top before anyone reads them.' },
-      { title: 'Clear Ownership', description: 'Routing rules send each topic to the team or person responsible for it.' },
+      { title: 'Clean First', description: 'Wrong and duplicate articles fixed before AI uses them.' },
+      { title: 'Owners Named', description: 'Each topic has a person who keeps it current.' },
+      { title: 'Gaps Logged', description: 'Unanswered questions recorded as they happen.' },
+      { title: 'Drafts Reviewed', description: 'AI-written articles edited and approved before publishing.' },
+      { title: 'Weekly Review', description: 'The most common gaps fixed first.' },
     ],
   },
 
   extras: [
     {
-      eyebrow: 'AI-Powered Support Workflows',
-      heading: 'Support Workflows That Keep Cases Moving',
-      accentWords: 2,
+      eyebrow: 'Agent Assist',
+      heading: 'AI Reply Suggestions and AI Ticket Summaries',
+      accentWords: 3,
       paragraphs: [
-        'Much of support work happens around the conversation: creating tickets, updating statuses and following up once a problem is fixed. The software runs these steps through an automation layer such as n8n, Make or Zapier.',
-        'If your priority is [automating the service processes](/products/ai-customer-support/ai-customer-service-automation) themselves, that page goes deeper. Here, the workflows serve one goal: no case stalls for lack of admin.',
+        'AI reply suggestions save the most time on common questions and the least on unusual ones. Freshdesk’s Reply Suggester shows its draft as grey text in the editor that the agent inserts or removes, and lets agents check the response against its cited sources before sending. Zendesk’s auto assist lets agents edit a suggestion in their own language and sends the approved message in the customer’s language. Writing tools such as Zendesk’s expand, simplify and tone options are, by its own documentation, enabled by default unless an admin changes the settings, and they ask agents to read the result to check it says what they meant.',
+        'AI ticket summaries are most useful at hand-offs: escalation to a specialist, a shift change, or a customer who comes back after a week. Intercom lets teammates edit a summary before adding it as a note; Salesforce’s Work Summaries are generated when a conversation ends and reviewed and saved by the agent by default, though admins can switch on automatic saving without review. We keep review on, because a wrong summary misleads everyone who reads the ticket afterwards.',
       ],
       points: [
-        { title: 'Ticket Creation and Updates', description: 'Incoming messages open tickets, and statuses change as work progresses.' },
-        { title: 'Post-Resolution Follow-Ups', description: 'A check-in and feedback request go out once a case closes.' },
-        { title: 'Review and Survey Responses', description: 'The AI drafts replies to reviews and survey feedback for your approval.' },
-        { title: 'After-Hours Coverage', description: 'Nights and weekends still get grounded answers, while complex cases wait, prepared, for morning.' },
+        { title: 'Sources Visible', description: 'Agents see which article a suggestion came from.' },
+        { title: 'Edit, Then Send', description: 'No suggestion goes out unread.' },
+        { title: 'Defaults Checked', description: 'Features on by default reviewed and decided.' },
+        { title: 'Summaries Reviewed', description: 'Automatic saving without review left off.' },
       ],
     },
     {
-      eyebrow: 'Customer Interaction Management',
-      heading: 'A Complete Record of Every Customer Interaction',
+      eyebrow: 'Triage',
+      heading: 'AI Ticket Triage, Briefly',
       accentWords: 3,
       paragraphs: [
-        'Good service depends on memory. The software logs each conversation against the customer record, so agents see past questions and open issues before replying. During escalation, that history means the conversation continues rather than restarting.',
+        'AI ticket triage classifies incoming tickets so they reach the right queue with the right priority. Zendesk’s intelligent triage classifies new tickets by topic, sentiment, language and entities from the subject and first comment, detects around 150 languages, and needs the Copilot add-on to use those classifications in workflows. Freshdesk’s Auto Triage suggests or sets priority, group and type, recommends a minimum of 2,000 tickets of history, and can run in a manual mode where the agent clicks to apply, or an automatic mode.',
+        'Two cautions apply. Triage learns from your past tickets, so inconsistent tagging in the past becomes inconsistent triage in future. And automatic mode means a wrong priority is applied with no one seeing it. We start in suggestion mode and compare its choices with the team’s for a few weeks. Routing rules and workflows built on triage are covered by our [customer support automation](/solutions/customer-support-automation) work.',
       ],
       points: [
-        { title: 'Logged Where You Work', description: 'Interactions land in your help desk or CRM, such as HubSpot, Salesforce or Zoho.' },
-        { title: 'Context Across Channels', description: 'A customer who emails after a chat reaches an agent who can see both conversations.' },      ],
+        { title: 'History Needed', description: 'Some tools need thousands of past tickets.' },
+        { title: 'Clean Tags', description: 'Past tagging quality becomes future triage quality.' },
+        { title: 'Suggest First', description: 'Manual mode before automatic.' },
+        { title: 'Compared With People', description: 'Choices checked against the team’s for weeks.' },
+      ],
+    },
+    {
+      eyebrow: 'Quality',
+      heading: 'AI Quality Assurance for Customer Support',
+      accentWords: 3,
+      paragraphs: [
+        'AI quality assurance for customer support, often called auto QA scoring, rates conversations against categories such as greeting, empathy, spelling and grammar, closing, solution offered, tone, readability and comprehension, the defaults Zendesk QA lists. For text conversations, Zendesk scores only after a ticket is solved or closed. The benefit is coverage: patterns across thousands of conversations, not a handful of samples. The risk is that a score becomes a judgment about a person.',
+        'That risk is recognised in law. The EU AI Act lists AI systems intended to monitor and evaluate the performance and behaviour of workers as high-risk, with those obligations applying from 2 December 2027. In the UK, a significant decision about a person based solely on automated processing, with no meaningful human involvement, must come with safeguards including the right to make representations, obtain human intervention and contest it. So in what we set up, AI QA scores guide coaching and sampling, are calibrated against human reviews, and are never used on their own for decisions about pay, discipline or dismissal. Staff records and reviews more generally are covered on our [AI employee management software](/products/ai-hr-recruitment/ai-employee-management-software) page. This is not legal advice.',
+      ],
+      points: [
+        { title: 'Coverage, Not Verdicts', description: 'Scores find patterns for coaching.' },
+        { title: 'Calibrated', description: 'AI scores compared with human reviewers.' },
+        { title: 'People Decide', description: 'No staff decision based on AI scores alone.' },
+        { title: 'Agents Informed', description: 'The team knows what is scored and how.' },
+      ],
+    },
+    {
+      eyebrow: 'Data',
+      heading: 'AI Training on Support Data',
+      accentWords: 4,
+      paragraphs: [
+        'Support tickets hold customers’ names, orders, complaints and sometimes health or financial details, so check what each vendor does with them. Zendesk says it may use service data to develop or refine its own AI models, contractually prohibits third-party model providers from training on it, redacts personal identifiers such as names and email addresses, and automatically excludes the data of customers with a business associate agreement. Intercom says Fin can use anonymised customer data for fine-tuning, which you can opt out of with data deleted within 30 days. Freshworks says it does not use customer data to train third-party models and offers an opt-out from its own model training. HubSpot’s setting for training its own models is on by default, Super Admins can opt out, and previously used data cannot be deleted from trained models. Help Scout says data sent for AI Summarize may be stored by OpenAI for up to 30 days.',
+        'We record each setting and your decision during the audit, and revisit them when vendors change their terms. A short AI policy for the support team, covering what may be pasted into AI tools and what must never be, is worth writing first; our [AI strategy and advisory](/services/ai-strategy-advisory) work can help.',
+      ],
+      points: [
+        { title: 'Own-Model Training', description: 'Some vendors train their own models by default.' },
+        { title: 'Third Parties', description: 'Most bar model providers from training on your data.' },
+        { title: 'Opt-Outs Recorded', description: 'Your decision written down per tool.' },
+        { title: 'Sensitive Tickets', description: 'Redaction and exclusions set where needed.' },
+      ],
+    },
+    {
+      eyebrow: 'Choosing',
+      heading: 'Choosing the Best AI Customer Support Software for Your Team',
+      accentWords: 6,
+      paragraphs: [
+        'There is no single best AI customer support software; there is the right fit for your volume, channels, languages and content. The first decision is whether to switch help desk or add AI to the one you have. Switching makes sense when your current help desk lacks features your team needs regardless of AI. Adding AI makes sense when your help desk already includes it, which is now common. A third route, building workflows around your help desk, fits gaps that neither covers, such as pulling order data from another system into a suggested reply.',
+        'Support AI readiness comes down to a few checks: enough ticket history for the features that learn from it, a help centre worth quoting, consistent past tagging, the languages your customers write in, and the channels you need covered. Customer-facing tools are separate decisions: a website bot built with our [AI chatbots](/services/ai-chatbots) service, or an [AI virtual assistant](/products/ai-customer-support/ai-virtual-assistant) that handles requests across channels.',
+      ],
+      points: [
+        { title: 'Switch or Add', description: 'Switch only for reasons beyond AI.' },
+        { title: 'History', description: 'Enough past tickets for learning features.' },
+        { title: 'Content', description: 'A help centre worth quoting.' },
+        { title: 'Languages and Channels', description: 'Check each feature supports yours.' },
+        { title: 'Build Around', description: 'Workflows for gaps the help desk cannot fill.' },
+      ],
+    },
+    {
+      eyebrow: 'Measuring',
+      heading: 'Measuring AI in Customer Support',
+      accentWords: 3,
+      paragraphs: [
+        'Measuring AI in customer support starts before anything is switched on: record handling time, first reply time, reopen rate and customer satisfaction for a few weeks. Then watch the same numbers, plus how often agents use, edit or discard suggestions. A high discard rate in one topic usually points to a missing or wrong article.',
+        'Be wary of numbers that only measure the AI. The CFPB’s 2023 review of chatbots in consumer finance found they may be useful for basic inquiries but that their effectiveness wanes as problems become more complex, and described doom loops when an issue falls outside a bot’s capabilities. Agent-assist tools fail more quietly, as a slightly wrong reply an agent did not check, so reopen rates and complaints matter as much as speed. Phone support has its own measures, covered on our [AI voice agent](/products/ai-customer-support/ai-voice-agent) page.',
+      ],
+      points: [
+        { title: 'Baseline First', description: 'Measure before switching anything on.' },
+        { title: 'Suggestion Use', description: 'Used, edited or discarded, by topic.' },
+        { title: 'Reopens and Complaints', description: 'Quality, not only speed.' },
+        { title: 'Satisfaction', description: 'Customers’ view alongside the team’s.' },
+      ],
+    },
+    {
+      eyebrow: 'Worked Example',
+      heading: 'Example: A 20-Agent Software Support Team',
+      accentWords: 3,
+      paragraphs: [
+        'This is an illustration, not a client case. A subscription software company has 20 support agents answering email and chat in English and German on Freshdesk. Several AI features came with the plan, some are switched on and some are not, and agents use them unevenly. The help centre has not been reviewed in a year.',
+        'The team starts with content: wrong articles fixed, duplicates merged and an owner named for each product area. Reply suggestions are switched on for email and chat, with agents trained to check the cited source. Summaries are added as notes on escalations. Auto triage runs in manual mode for a month and is compared with the team leads’ choices before automatic mode is considered. Training settings are checked and recorded. A small workflow adds each customer’s plan and recent billing events from the billing system to the ticket, so suggestions account for them; that connection is part of our [AI integration services](/products/general-ai-automation/ai-integration-services). AI QA scores feed weekly coaching, with team leads reviewing a sample of each agent’s conversations themselves.',
+      ],
+      points: [
+        { title: 'Content First', description: 'Help centre fixed before suggestions go live.' },
+        { title: 'Suggestions With Sources', description: 'Agents check before sending.' },
+        { title: 'Triage on Trial', description: 'Manual mode compared with team leads.' },
+        { title: 'QA for Coaching', description: 'Scores reviewed by people.' },
+      ],
     },
   ],
 
-  benefits: {
-    eyebrow: 'Benefits',
-    heading: 'What Help Desk AI Changes for Your Support Team',
-    intro: 'The gains show up in daily operations: cleaner queues, quicker first replies and agents focused on real problems.',
-    items: [
-      { title: 'Quicker First Replies', description: 'Routine questions get an accurate answer right away, even outside office hours.' },
-      { title: 'Calmer Queues', description: 'Sorted, prioritized tickets replace the mixed inbox agents once triaged by hand.' },
-      { title: 'One Source of Truth', description: 'Every answer draws on the same approved content, whichever channel handles it.' },
-      { title: 'Better Management Insight', description: 'Reports reveal recurring topics, response times and weak spots in your help content.' },
-    ],
-  },
-
-  aiAutomation: {
-    eyebrow: 'Human Team Collaboration',
-    heading: 'How the Software and Your Agents Share the Work',
-    paragraphs: [
-      'AI-powered support software should make agents faster, not invisible. It cannot replace a support team, and a vendor who claims otherwise is overselling. The AI suits routine, well-documented work, while judgment calls stay with people.',
-      'During rollout, the software suggests replies instead of sending them. Agents approve, edit or reject each draft, and the AI takes on more only once its answers prove dependable.',
-    ],
-    aiDoes: [
-      'Collects requests from every connected channel',
-      'Tags intent and urgency, then routes each ticket',
-      'Answers routine questions from your documentation',
-      'Checks order status and tracking, where integrated',
-      'Prepares draft replies and thread summaries',
-    ],
-    peopleDo: [
-      'Approve or edit drafts before customers see them',
-      'Take over sensitive, emotional or complex conversations',
-      'Decide on refunds, exceptions and policy edge cases',
-      'Set the rules, tone and guardrails the AI follows',
-    ],
-  },
-
   audience: {
-    eyebrow: 'Industry Applications',
-    heading: 'Which Teams Benefit From AI Customer Service Software?',
+    eyebrow: 'Who It Is For',
+    heading: 'Who AI Customer Support Software Suits',
     items: [
-      { title: 'E-commerce Brands', description: 'Order tracking, returns, sizing and product questions answered from store data, with payment problems passed to staff.' },
-      { title: 'SaaS Businesses', description: 'Onboarding questions answered in the product and technical issues triaged for the right team.' },
-      { title: 'Healthcare Practices', description: 'Appointment scheduling, reminders and intake calls through AI voice agents, with clinical questions left to staff.' },
-      { title: 'Logistics Companies', description: 'Delivery status questions answered from connected systems, freeing dispatch teams.' },
-      { title: 'Hospitality Operators', description: 'Booking confirmations and reservation changes handled promptly, with special requests routed to the team.' },
-      { title: 'Financial Services Firms', description: 'Account enquiries and payment reminders managed consistently, with advisory questions kept with a person.' },
+      { title: 'Growing Support Teams', description: 'Teams whose volume is rising faster than headcount.' },
+      { title: 'Multilingual Support', description: 'Teams answering customers in several languages.' },
+      { title: 'Support Leaders', description: 'Managers who want AI used consistently, not ad hoc.' },
+      { title: 'QA and Training Leads', description: 'People reviewing quality and coaching agents.' },
+      { title: 'Knowledge Managers', description: 'Owners of help centres that need to keep up.' },
+      { title: 'Regulated Industries', description: 'Teams that must control what data reaches AI tools.' },
     ],
   },
 
   integrations: {
-    eyebrow: 'Integrations & Scalability',
-    heading: 'Integrations and Room to Scale',
+    eyebrow: 'Tools',
+    heading: 'Where the Support AI Runs',
     paragraphs: [
-      'The system plugs into help desks such as Zendesk, Intercom, Freshdesk, Gorgias and Help Scout, and draws on Shopify or WooCommerce store data. Slack or Microsoft Teams can carry internal alerts.',
-      'Connections depend on each tool’s integration options and APIs; if a system has no API, we assess alternatives during the audit. Once the first workflows prove reliable, you can add channels, topics and automations stage by stage.',
+      'We work inside the help desk you already use, including Zendesk, Intercom, Freshdesk, Salesforce Service Cloud, Help Scout and [HubSpot](/platforms/hubspot-automation-services), and use its own AI first. Where data from other systems needs to reach the agent, we connect it with [Make](/platforms/make-automation-services), [Zapier](/platforms/zapier-automation-services) or [n8n](/platforms/n8n-automation-services), and use an AI model from OpenAI, Anthropic or Google only for drafts agents review.',
+      'Each connection depends on your help desk and other systems offering an API or integration, which is confirmed during discovery.',
     ],
     groups: [
-      { label: 'Help Desks', items: ['Zendesk', 'Intercom', 'Freshdesk', 'Gorgias', 'Help Scout'] },
-      { label: 'Customer Channels', items: ['Web chat', 'Email', 'WhatsApp', 'Messenger', 'Phone (AI voice agents)'] },
-      { label: 'CRM & Commerce', items: ['HubSpot', 'Salesforce', 'Zoho', 'Shopify', 'WooCommerce'] },
-      { label: 'Automation & Alerts', items: ['n8n', 'Make', 'Zapier', 'Slack', 'Microsoft Teams'] },
+      { label: 'Help Desks', items: ['Zendesk', 'Intercom', 'Freshdesk', 'HubSpot Service Hub', 'Salesforce Service Cloud', 'Help Scout'] },
+      { label: 'Knowledge', items: ['Help centres', 'Internal wikis', 'Shared drives'] },
+      { label: 'Business Systems', items: ['CRMs', 'Billing systems', 'Order systems'] },
+      { label: 'Workflow Platforms', items: ['Make', 'Zapier', 'n8n', 'Power Automate'] },
+      { label: 'AI Models', items: ['OpenAI GPT', 'Anthropic Claude', 'Google Gemini'] },
+      { label: 'Team Tools', items: ['Slack', 'Microsoft Teams'] },
     ],
   },
 
   whyUs: {
     eyebrow: 'Why Clickmasters',
-    heading: 'Why Teams Choose Clickmasters for Customer Support Automation Software',
-    intro:
-      'Clickmasters is an AI automation agency that designs agents, workflows and integrations for support, sales and operations teams.',
+    heading: 'Why Clickmasters for Support AI',
+    intro: 'We help support teams get value from the AI they already have, with agents in charge of every reply.',
     items: [
-      { title: 'Built Into Your Stack', description: 'You keep your help desk and channels; we add the intelligence around them.' },
-      { title: 'Honest About Limits', description: 'We tell you which questions suit automation and which should stay with agents.' },
-      { title: 'Careful Rollout', description: 'Suggested replies come before automatic ones, and scope widens only when results hold.' },
-      { title: 'Full Hand-Over', description: 'Workflows, accounts and documentation transfer to your team at delivery.' },
+      { title: 'Built-In AI First', description: 'We configure your help desk’s own AI before adding anything.' },
+      { title: 'Content Before Features', description: 'The help centre fixed so suggestions are right.' },
+      { title: 'Agents Send Every Reply', description: 'Suggestions are drafts, never automatic sends.' },
+      { title: 'Yours to Keep', description: 'Settings, workflows and documentation in your accounts.' },
     ],
   },
 
   gettingStarted: {
-    eyebrow: 'Implementation',
-    heading: 'How We Implement AI Customer Support Software',
+    eyebrow: 'Getting Started',
+    heading: 'How We Set Up Support AI',
     intro:
-      'Our build process mirrors the approach behind our [customer support automation solutions](/solutions/customer-support-automation). You approve the plan before we build anything in your help desk.',
+      'It starts with a [free automation audit](/free-automation-audit) of your help desk, its AI settings, your help centre and a sample of recent tickets. The project then follows the six steps of our [AI process automation services](/services/ai-automation), and you approve the plan before anything changes in your help desk.',
     steps: [
-      { title: 'Free Audit', description: 'We review your channels, help desk and ticket mix at no cost and identify safe starting points.' },
-      { title: 'Knowledge, Rules and Plan', description: 'We gather help content, agree guardrails and escalation rules, and you sign off the plan.' },
-      { title: 'Build', description: 'Our team connects channels and the help desk, then configures answering, triage and workflows.' },
-      { title: 'Testing', description: 'We run common, ambiguous and high-priority cases through the system before customers see it.' },
-      { title: 'Staged Launch', description: 'Low-risk questions go live first, and drafts stay in suggestion mode until they earn trust.' },
-      { title: 'Review', description: 'Together we check results and agree next steps under the support terms in your quote.' },
+      { title: 'Discovery', description: 'Help desk plan, AI features, data settings, content and ticket history.' },
+      { title: 'Strategy and Mapping', description: 'Which features to use, review rules and content work agreed.' },
+      { title: 'Development', description: 'Features configured, content fixed and any workflows built.' },
+      { title: 'Testing', description: 'Suggestions and summaries checked against past tickets.' },
+      { title: 'Deployment', description: 'Live for one team or channel first, with agent feedback.' },
+      { title: 'Monitoring and Improvement', description: 'Suggestion use, gaps and quality reviewed. Scope and terms are agreed per project.' },
     ],
-    note: 'After the audit, you receive a written quote covering scope, deliverables, platform and usage costs, support terms and a timeline, so you can judge the project before committing.',
+    note: 'Bring a list of the AI features in your help desk plan and twenty recent tickets to the audit.',
   },
 
   cta: {
-    bandHeading: 'See what your support system could handle',
-    heading: 'Give Your Support Team a System That Does the Groundwork',
+    bandHeading: 'AI your agents actually use',
+    heading: 'Get More From the AI Already in Your Help Desk',
     description:
-      'Book a free, no-obligation audit. We will map your channels and ticket types, point out which requests AI can answer safely and explain which belong with your people.',
-    primary: { text: 'Book a Free Audit', href: '/free-automation-audit' },
+      'Book a free automation audit. We will review your help desk’s AI features, your help centre and your data settings, and show where AI can save your team time with agents in charge.',
+    primary: { text: 'Book a Free Automation Audit', href: '/free-automation-audit' },
     secondary: { text: 'Contact the Team', href: '/contact' },
   },
 
-  faqHeading: 'Questions About AI Customer Support Software',
-  faqSideText: 'Weighing up support software for your team? A free audit answers your questions using your own queue.',
+  faqHeading: 'AI Customer Support Software: Common Questions',
+  faqSideText: 'Not sure which AI features your help desk plan includes? Bring your plan details to a free audit.',
   faqs: [
     {
-      question: 'How does AI support software differ from a standard help desk?',
+      question: 'What is AI customer support software?',
       answer:
-        'A help desk stores tickets, while the AI layer reads them. It classifies requests, answers routine ones from your documentation and drafts replies for the rest.',
+        'AI built into a help desk to help the support team: reply suggestions, ticket summaries, tone rewrites, article drafts and quality scoring. Agents review and send every reply.',
     },
     {
-      question: 'Do we need to replace our current help desk to use it?',
+      question: 'Do we need new software to use AI in support?',
       answer:
-        'No. We build on top of tools such as Zendesk, Intercom, Freshdesk, Gorgias or Help Scout, and agents keep working in the interface they know.',
+        'Usually not. Most major help desks now include agent-facing AI or offer it as an add-on. Switching help desk only makes sense for reasons beyond AI.',
     },
     {
-      question: 'Is this a subscription app we sign up for?',
+      question: 'Will AI send replies to customers automatically?',
       answer:
-        'No. Clickmasters builds the system inside your existing tools and hands over the workflows, accounts and documentation. You pay for the build plus the platform and usage costs listed in your quote.',
+        'Not in what we set up for agents. Suggestions are drafts the agent edits and sends. Customer-facing bots that answer on their own are a separate decision with their own rules.',
     },
     {
-      question: 'Which customer channels can the software bring together?',
+      question: 'How accurate are AI reply suggestions?',
       answer:
-        'Web chat, email, WhatsApp and Messenger can feed one queue, and AI voice agents can cover phone support. Slack and Microsoft Teams serve internal alerts only.',
+        'They are as good as the articles and past answers behind them. They can be confidently wrong, so agents check the source of each suggestion before sending.',
     },
     {
-      question: 'How does the system decide which tickets are urgent?',
+      question: 'What does AI need to work well in support?',
       answer:
-        'The AI reads each message for intent and urgency, then applies the priority and routing rules agreed during setup. Topics you mark as sensitive always go to a person.',
+        'A current help centre, enough ticket history for learning features, consistent past tagging, and support for your languages and channels. Some features need thousands of past tickets; others need a knowledge article in each language.',
     },
     {
-      question: 'What happens when the AI cannot find an answer in our documentation?',
+      question: 'Can AI find gaps in our help centre?',
       answer:
-        'It says so and hands the case to your team with the conversation and a summary. Reporting then flags the question as a documentation gap.',
+        'Yes. Some help desks draft articles from recent tickets, and we add a log of questions agents could not answer from existing articles. A person edits and approves every article.',
     },
     {
-      question: 'Can agents check AI replies before customers receive them?',
+      question: 'What is auto QA scoring?',
       answer:
-        'Yes, and every rollout starts that way. The AI drafts, an agent approves or edits in one click, and automatic sending applies only to question types that have proved reliable.',
+        'AI rates support conversations against categories such as empathy, tone, solution offered and grammar. It widens review coverage, but scores are calibrated against human reviews and used for coaching.',
     },
     {
-      question: 'Which support cases should AI not handle on its own?',
+      question: 'Can AI QA scores be used to discipline agents?',
       answer:
-        'Sensitive, emotional and judgment-heavy cases, such as out-of-policy refunds and complaints, should stay with people. AI suits routine, documented questions, and no honest build removes your support team.',
+        'Not on their own in what we set up. AI that evaluates workers is high-risk under the EU AI Act from December 2027, and UK law requires safeguards for significant automated decisions. People make every staff decision.',
     },
     {
-      question: 'Does a small support team get value from this kind of system?',
+      question: 'Does the help desk vendor train AI on our tickets?',
       answer:
-        'Often, yes. A small team gains after-hours answers and a sorted queue without hiring, and the first phase can cover one channel and a short list of frequent questions.',
+        'It depends on the vendor and your settings. Some train their own models on customer data by default, with an opt-out. We check each tool’s terms and record your decision.',
     },
     {
-      question: 'How do we get a price for support software built around our help desk?',
+      question: 'Is AI ticket triage worth switching on?',
       answer:
-        'Start with the free audit, because cost depends on channels, integrations, knowledge sources and workflow scope. We then send a written quote setting out scope, deliverables, platform and usage costs, support terms and a timeline.',
+        'Often, once you have enough clean ticket history. We run it in suggestion mode first and compare its choices with your team’s before letting it set fields automatically.',
+    },
+    {
+      question: 'How do we measure whether it is working?',
+      answer:
+        'Record handling time, first reply time, reopens and satisfaction before switching anything on, then compare. Also track how often agents use, edit or discard suggestions.',
+    },
+    {
+      question: 'Will AI replace our support agents?',
+      answer:
+        'No. It handles drafting, summarising and searching so agents spend more time on customers who need judgment, care and decisions.',
     },
   ],
 };
