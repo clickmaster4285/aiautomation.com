@@ -1,0 +1,7 @@
+# 07 · Content strategy
+
+**Angle:** the checks around AI actions. Answering is low risk; changing things is not. Identity, confirmation, limits, failure handling and a way to a person, from vendor docs.
+
+**Structure:** intro → what tasks can be automated (three groups; Intercom loop-in teammate, Salesforce guardrails, Freshdesk confirmation) → what we build → one cancellation → benefits → AI and people (NIST confabulation) → spotlight: actions with guardrails (Zendesk action flows and custom actions, Intercom templates without confirmation, Freshdesk confirmation skipped for email, HubSpot 20 actions) → extras: classification and intent (Zendesk triage ~150 languages, first comment, Copilot add-on); identity verification (Intercom, Salesforce private actions, HubSpot match/verify, FCC SIM-change example); refunds and cancellations (Shopify fulfilment limits, Gorgias 3PL note, CRA s.20, CCR reg 34, FTC mail order rule); order status and proactive service (WhatsApp templates, CAN-SPAM transactional, PECR and DPA s.122(5)); failures (Intercom 3s/30s/5 MB, Zendesk fallback); escalation (CFPB doom loops, Fin escalation, HubSpot handoff, UK Arts 22A–22D from 5 Feb 2026); CSAT and measurement (Zendesk 24 hours, Intercom triggers, AI Act Art 50 from 2 Aug 2026); worked example → audience → tools → why us → getting started → 12 FAQs.
+
+**Tone:** plain English, short paragraphs, vendor-neutral, every third-party fact sourced, no statistics or prices.

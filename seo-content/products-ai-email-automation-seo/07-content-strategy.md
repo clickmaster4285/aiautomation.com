@@ -1,0 +1,7 @@
+# 07 · Content strategy
+
+**Angle:** AI email features are only as good as the data and the deliverability under them: each feature’s documented minimums, Apple MPP, sender rules, stop rules and consent.
+
+**Structure:** intro → workflows and where AI fits (Klaviyo 12,000 and predictive minimums, HubSpot Enterprise, Mailchimp "enough data") → what we set up → one triggered email → benefits → AI and people (Klaviyo, HubSpot verify accuracy, Mailchimp review, Klaviyo segment responsibility) → spotlight: send time optimization (Klaviyo test phases, HubSpot 90 days and 168 hours, Einstein 90 days and 72 hours, Mailchimp not for automated emails) → extras: AI subject lines and copy (HubSpot all plans, Klaviyo 3 options, Mailchimp beta, regions, restricted topics); segmentation with AI (Klaviyo Segments AI paid, not EU-hosted; predictions); behavior-triggered emails (exit rules); sequences and follow-ups (HubSpot unenrol on reply, 500/1,000 per day rolling); deliverability (Google Feb 2024, 0.10%/0.30%, 48 hours, Nov 2025 enforcement; Yahoo 2 days, RFC 8058; Microsoft 5 May 2025); measuring after MPP (Apple, Klaviyo, Mailchimp); consent and rules (CAN-SPAM, PECR soft opt-in, GDPR Art 21, FTC reviews rule, AI Act Art 50(4)) → worked example → audience → tools → why us → getting started → 12 FAQs.
+
+**Tone:** plain English, short paragraphs, vendor-neutral, every third-party fact sourced, no statistics or prices.
