@@ -45,3 +45,8 @@
 - a markets FAQ (13 FAQs in total)
 
 Not added, needs the owner: proof (testimonials, case studies), timeline ranges, a running-cost estimate offer, NDA, and support terms after launch. Score is 97 (URL slug ceiling).
+
+## Blog support (11 Dec 2026)
+
+- New post /blog/workflow-automation-roi owns "workflow automation ROI" and "how to calculate automation ROI". It links to this page as "AI workflow automation services" and "custom AI workflow automation".
+- This page links back from "Is This Workflow Worth Automating?" and from the Guides line. Research: seo-content/blog-workflow-automation-roi-seo/README.md.

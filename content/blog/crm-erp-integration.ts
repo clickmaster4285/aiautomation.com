@@ -1,0 +1,306 @@
+// content/blog/crm-erp-integration.ts
+// Research, keyword ownership and sources: seo-content/blog-crm-erp-integration-seo/README.md (11 Dec 2026).
+// Primary keyword: "CRM and ERP integration" (with "how to integrate CRM and ERP", "ERP CRM integration").
+// Supports /services/data-and-integration (commercial owner of "data and integration services", "data integration
+// services", "API integration services", "data sync between systems"). Do NOT target those here; link instead.
+// "CRM automation" belongs to /solutions/crm-automation, "AI integration services" to the general-ai-automation product.
+// Business limits (from the service page): Clickmasters connects and syncs records between systems a business already
+// runs. It does not implement or migrate ERPs or CRMs, and does not run large ERP integration programmes; say so.
+// Rules: no prices, durations, statistics, client names or results for Clickmasters. Third-party facts are in `sources`,
+// opened 11 Dec 2026. Not used (could not be read): Salesforce upsert docs (403), NetSuite article (403), Pipedrive (404),
+// and vendor cost or timeline figures. No links inside FAQ answers.
+import type { BlogArticle } from './types';
+
+const IMG = '/images/blog/crm-erp-integration';
+const srcSet = (name: string) => `${IMG}/${name}-960.webp 960w, ${IMG}/${name}-1920.webp 1920w, ${IMG}/${name}-2560.webp 2560w`;
+
+export const crmErpIntegration: BlogArticle = {
+  slug: 'crm-erp-integration',
+  title: 'CRM and ERP Integration: How to Connect Them | Clickmasters',
+  metaDescription:
+    'CRM and ERP integration explained: which system owns which data, one-way or two-way sync, timing, the ways to connect them, and how to plan for failures.',
+  keywords:
+    'crm and erp integration, how to integrate crm and erp, crm erp integration, erp crm integration, integrate crm with erp, crm erp sync, two-way sync between crm and erp',
+  h1: 'CRM and ERP Integration: How to Connect Them Without Breaking Data',
+  excerpt:
+    'Connecting a CRM and an ERP is mostly about decisions, not software: which system owns each piece of data, how records are matched, which way changes flow, how fast, and what happens when a sync fails.',
+  ogImage: `${IMG}/og.webp`,
+  category: 'Data and Integration',
+  datePublished: '2026-12-11',
+  dateModified: '2026-12-11',
+  readMinutes: 13,
+  intro: [
+    'Sales lives in the CRM, whether that is a classic system or an [AI CRM](/products/ai-sales-crm/ai-crm-software). Orders, stock, invoices and payments live in the ERP or the accounting system. When the two do not talk, people fill the gap by hand: a won deal is retyped as a sales order, a salesperson emails finance to ask whether a customer has paid, and a customer’s new address reaches one system but not the other.',
+    'CRM and ERP integration closes that gap by keeping the records both systems need in step automatically. Most guides stop at the benefits. This one covers the decisions that make or break the project: which system owns each piece of data, how records are matched, whether changes flow one way or both, how quickly they need to arrive, the ways to connect the two, and how to plan for the day a sync fails.',
+  ],
+  keyTakeaways: [
+    'Give **every field one owner**: usually the CRM for contacts, deals and quotes, and the ERP for products, prices, stock, orders, invoices and payments.',
+    '**Match records before you sync them.** Merge duplicates and store each system’s record ID on the other side, or the first sync will create copies.',
+    'Prefer **one-way sync** per field. Use two-way sync only for the few fields both teams genuinely edit, and write down which system wins a conflict.',
+    'Choose timing by need: event-driven for things that cost sales if late, scheduled for things that can be a few hours old.',
+    'Build for failure from the start: retries, duplicate checks, API rate limits and an alert that reaches a named person.',
+  ],
+  sections: [
+    {
+      heading: 'CRM and ERP integration: the short answer',
+      blocks: [
+        {
+          type: 'p',
+          text: 'CRM and ERP integration means connecting your customer relationship management system and your enterprise resource planning system so that the data both need, such as customers, products, orders and invoices, is created once and copied automatically to the other side. IBM describes data integration in general as "the process of combining and harmonizing data from multiple sources"; between a CRM and an ERP, that mostly means keeping a small set of shared records consistent.',
+        },
+        {
+          type: 'p',
+          text: 'The typical flow is simple to describe. A salesperson wins a deal in the CRM; the integration creates or updates the customer account and the sales order in the ERP. The ERP then sends back what sales needs to see: prices, stock, order status, invoices and whether the customer has paid. The hard part is not the connection itself but agreeing the rules: who owns each field, how records are matched, and what happens when the two disagree.',
+        },
+        {
+          type: 'callout',
+          title: 'A note on terms',
+          text: 'Many small businesses do not run a full ERP. If your "back office" is accounting software plus an inventory or order tool, everything here still applies: replace ERP with whichever system holds your orders, stock and invoices. [AI accounting automation](/products/ai-finance-accounting/ai-accounting-automation) covers the accounting side in more detail.',
+        },
+      ],
+    },
+    {
+      heading: 'What each system should own',
+      blocks: [
+        {
+          type: 'p',
+          text: 'The first decision, and the one most integrations skip, is naming an owner for each piece of data. The owner is the system where the data is created and kept correct. The other system holds a copy and should not change it. Two systems that both think they own a field will overwrite each other, and nobody will know which version is right.',
+        },
+        {
+          type: 'figure',
+          src: `${IMG}/ownership-1920.webp`,
+          srcSet: srcSet('ownership'),
+          alt: 'One owner for each piece of data in a CRM and ERP integration: the CRM owns leads, contacts, deals and quotes, which flow to the ERP as customer accounts and sales orders when a deal is won; the ERP owns products and prices, stock levels, invoices and payments, which flow to the CRM as read-only price lists, stock and an account summary; each row is one-way, and two-way sync is kept to the few fields both teams edit.',
+          width: 1920,
+          height: 2435,
+        },
+        {
+          type: 'table',
+          caption: 'A common starting split (agree your own, field by field)',
+          head: ['Data', 'Usual owner', 'Flows to', 'Why'],
+          rows: [
+            ['Leads, contacts, consent', 'CRM', 'ERP, when a customer is created', 'Sales and marketing create and update them'],
+            ['Deals and quotes', 'CRM', 'ERP, as a sales order when won', 'The deal is a sales record until it is won'],
+            ['Customer billing details, credit terms', 'ERP', 'CRM, read-only', 'Finance is responsible for them'],
+            ['Products and prices', 'ERP', 'CRM, read-only', 'One price list avoids quoting old prices'],
+            ['Stock and order status', 'ERP', 'CRM, read-only', 'Changes with every delivery and shipment'],
+            ['Invoices and payments', 'ERP or accounting', 'CRM, as a summary', 'The books must stay the record'],
+          ],
+        },
+        {
+          type: 'p',
+          text: 'The answer can differ field by field inside one record. A customer’s phone number may belong to the CRM while the same customer’s payment terms belong to the ERP. Write the decisions in a field map: each field, its owner, its direction, its format in each system, and who fixes it when it is wrong.',
+        },
+      ],
+    },
+    {
+      heading: 'Match records before you sync them',
+      blocks: [
+        {
+          type: 'p',
+          text: 'Before anything syncs, both systems need a reliable way to know that "Acme Ltd" in the CRM and "ACME Limited" in the ERP are the same customer. If they cannot tell, the first sync creates duplicates, and every sync after that makes it worse.',
+        },
+        {
+          type: 'list',
+          items: [
+            '**Store each system’s ID on the other side.** When a customer is created in the ERP from a won deal, write the ERP customer number back into the CRM, and the CRM record ID into the ERP. From then on, records match by ID, not by name.',
+            '**Know how your connector matches by default.** HubSpot’s data sync (see [HubSpot automation services](/platforms/hubspot-automation-services) if HubSpot is your CRM), for example, matches contacts by email address and companies by name or domain unless you change it. That works for contacts with unique emails and badly for companies with several trading names.',
+            '**Clean before the first load.** Merge duplicates, fill missing keys such as VAT numbers or account codes, and agree formats for names, addresses, currencies and dates. Keeping the CRM side tidy afterwards is the job of [CRM automation](/solutions/crm-automation).',
+          ],
+        },
+      ],
+    },
+    {
+      heading: 'One-way or two-way sync?',
+      blocks: [
+        {
+          type: 'p',
+          text: '**One-way sync** copies changes from the owner to the copy and never back. It is simple to reason about and hard to break. **Two-way sync** lets changes flow in both directions, which sounds convenient but raises questions one-way sync never has to answer: what happens when both sides change the same field at the same time, and how do you stop an update in one system triggering an update back, which triggers another, in a loop?',
+        },
+        {
+          type: 'figure',
+          src: `${IMG}/decide-1920.webp`,
+          srcSet: srcSet('decide'),
+          alt: 'Choosing the sync for each record type: if only one team changes the data, one-way sync from the owner; if both teams edit a few of the same fields, two-way sync for those fields with a rule for who wins; if a delay would cost a sale or upset a customer, event-driven sync with webhooks; if a copy a few hours old is fine, a scheduled hourly or nightly sync.',
+          width: 1920,
+          height: 2094,
+        },
+        {
+          type: 'p',
+          text: 'Where a two-way sync between CRM and ERP is genuinely needed, such as a delivery address that both sales and the warehouse correct, decide the conflict rule in advance. Off-the-shelf tools often make you choose: HubSpot’s data sync, for instance, offers one-way or two-way sync per app and asks you to "select the default app that’ll overwrite the other when there are data discrepancies". Custom integrations need the same rule written into the code, plus a marker so the integration ignores changes it made itself.',
+        },
+      ],
+    },
+    {
+      heading: 'Real-time or scheduled?',
+      blocks: [
+        {
+          type: 'p',
+          text: 'Not every record needs to arrive instantly. Match the timing to what a delay would cost:',
+        },
+        {
+          type: 'list',
+          items: [
+            '**Event-driven (seconds to minutes):** a won deal becoming an order, a stock level shown to a salesperson quoting delivery dates, a payment that unlocks a customer. These usually rely on webhooks, where one system notifies the other the moment something changes.',
+            '**Near real-time (minutes):** many connectors check for changes on a short cycle. HubSpot says that after the initial sync, records sync "within 10 minutes of a change". That is fine for contact updates and most order statuses.',
+            '**Scheduled (hourly or nightly):** price lists, product catalogues, account balances for reporting. A batch is easier to check as a whole before it is applied and puts less load on both systems.',
+          ],
+        },
+        {
+          type: 'p',
+          text: 'A common pattern combines both: webhooks for live changes, plus a scheduled check that compares the two systems and catches anything a webhook missed.',
+        },
+      ],
+    },
+    {
+      heading: 'Four ways to set up CRM and ERP integration',
+      blocks: [
+        {
+          type: 'table',
+          caption: 'Integration methods compared',
+          head: ['Method', 'Good for', 'Watch out for'],
+          rows: [
+            ['Native connector (built by one of the vendors)', 'Standard objects and common pairs, quick to switch on', 'Fixed field mappings, limited rules, may only sync one way'],
+            ['The ERP or CRM vendor’s own link', 'Pairs from the same vendor family', 'Ties you to that vendor; still needs field decisions'],
+            ['Integration platform (Zapier, Make, n8n and similar)', 'Custom rules, several systems, moderate volumes', 'Someone must own and monitor the workflows'],
+            ['Custom code against both APIs', 'Complex logic, high volumes, unusual systems', 'Needs developers to change and maintain it'],
+          ],
+        },
+        {
+          type: 'p',
+          text: 'Vendor-built links can go deep when both systems come from one family. Microsoft’s dual-write, for example, "provides tightly coupled, bidirectional integration" between Dynamics 365 finance and operations apps and Dataverse, with "near-real-time interaction" with its customer engagement apps. For mixed stacks, an integration platform is often the middle ground: [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services) and [n8n](/platforms/n8n-automation-services) each suit different teams, compared in [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make). When none of those fit, [custom AI development](/services/custom-ai-development) and code against the APIs is the remaining route.',
+        },
+        {
+          type: 'p',
+          text: 'Data warehouse and pipeline tools, such as Azure Data Factory, AWS Glue, Apache Airflow or Airbyte, solve a different problem: copying data from many systems into one place for analysis. They are not usually the tool for keeping a live sales order and a live customer record in step between two operational systems, although the same connected data can later feed [reporting automation](/solutions/reporting-automation).',
+        },
+      ],
+    },
+    {
+      heading: 'Plan for failure: retries, duplicates and rate limits',
+      blocks: [
+        {
+          type: 'p',
+          text: 'Every integration fails sometimes: a password expires, an API is down for maintenance, a field is renamed. The difference between a good integration and a bad one is whether anyone finds out before a customer or the accountant does.',
+        },
+        {
+          type: 'list',
+          items: [
+            '**Retries:** messages get resent after a failure. Shopify, for instance, retries a failed webhook "8 times over the next 4 hours", and its documentation says an app "might receive the same webhook more than once". Your integration must be ready for both.',
+            '**Duplicate protection:** processing the same message twice must not create two orders. The usual technique is an idempotency key, a unique reference sent with each request; Stripe describes it as a way to safely repeat a request "without risk of creating a second object or performing the update twice".',
+            '**Order of events:** messages do not always arrive in sequence. Shopify notes it "doesn’t guarantee ordering" of webhooks, so an integration should check timestamps rather than assume the last message is the newest.',
+            '**Rate limits:** APIs cap how many requests you can make. HubSpot’s limits for private apps start at 100 requests per 10 seconds and 250,000 a day on Free and Starter, rising to 190 per 10 seconds and 625,000 or 1,000,000 a day on Professional and Enterprise, and the daily limit is shared by every app in the account. A first full load of thousands of records has to be paced.',
+            '**Alerts and a failed-records list:** anything that cannot be processed goes to a list a named person reviews, with an alert, instead of disappearing silently.',
+          ],
+        },
+      ],
+    },
+    {
+      heading: 'How to integrate CRM and ERP, step by step',
+      blocks: [
+        {
+          type: 'figure',
+          src: `${IMG}/steps-1920.webp`,
+          srcSet: srcSet('steps'),
+          alt: 'How to integrate CRM and ERP in seven steps: list the records that must match; name an owner for each field in a field map; clean and match existing records and store each system’s ID on the other side; pick the method and timing; build with retries, duplicate checks, rate limits and alerts; test on copies then load history once; switch on one record type at a time with a daily check that both sides agree.',
+          width: 1920,
+          height: 2789,
+        },
+        {
+          type: 'list',
+          ordered: true,
+          items: [
+            '**List the records that must match.** Usually customers, products and prices, orders, invoices and payments. Leave out anything nobody needs in both places.',
+            '**Name an owner for each field** and write it in a field map with direction, format and who fixes errors.',
+            '**Clean and match existing records,** and decide where each system’s ID will be stored on the other side.',
+            '**Pick the method and timing** per record type, using the questions above.',
+            '**Build with failure in mind:** retries, duplicate checks, rate limits, alerts and a failed-records list.',
+            '**Test on copies, then load history.** Use sandbox or test accounts with real-looking cases: a new customer, a changed address, a cancelled order, a part payment. Then do the first full load once, carefully paced.',
+            '**Switch on in stages and watch.** One record type at a time, with a simple daily check that totals and counts agree on both sides for the first weeks.',
+          ],
+        },
+        {
+          type: 'p',
+          text: 'A quote-to-cash example shows how the pieces fit. A deal is won in the CRM; the integration finds the customer in the ERP by its stored ID, or creates it; it creates the sales order with prices taken from the ERP’s own price list; the ERP raises the invoice, and [invoice automation](/solutions/invoice-automation) or your accounting system handles the rest; the invoice status and payment flow back to the CRM, so the salesperson can see the customer has paid without asking finance. Online orders follow the same pattern, covered in [AI order processing automation](/products/ai-ecommerce-automation/ai-order-processing-automation).',
+        },
+      ],
+    },
+    {
+      heading: 'When you need an ERP partner instead',
+      blocks: [
+        {
+          type: 'p',
+          text: 'Connecting two systems you already run is a different job from choosing, implementing or replacing one. If the ERP itself no longer fits the business, if you are moving from one ERP to another, or if the project spans dozens of systems across several countries, you need an ERP implementation partner or a large systems integrator, and the connection work comes after.',
+        },
+        {
+          type: 'p',
+          text: 'The integration described here is the practical part most growing businesses need: a reliable link between the CRM and the back office they already use. That is what our [data integration services](/services/data-and-integration) cover: field maps, matching, sync rules, monitoring and alerts, built on a platform or in code. If you also want AI to read from or write to these systems, see [AI integration services](/products/general-ai-automation/ai-integration-services).',
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: 'What is CRM and ERP integration?',
+      answer:
+        'It is connecting your CRM, where sales and customer contact live, with your ERP, where orders, products, stock, invoices and payments live, so that shared records are created once and copied automatically. A won deal becomes a sales order without retyping, and sales can see prices, stock and payment status without asking finance.',
+    },
+    {
+      question: 'Which system should be the source of truth, the CRM or the ERP?',
+      answer:
+        'Usually both, for different data. The CRM is typically the owner of leads, contacts, deals and quotes; the ERP of products, prices, stock, orders, invoices and payments. The answer can differ field by field, so write it down in a field map before building anything.',
+    },
+    {
+      question: 'Should a CRM and ERP sync one way or two ways?',
+      answer:
+        'One way wherever possible, from the system that owns the data to the one that holds a copy. Use two-way sync only for the few fields both teams genuinely edit, and decide in advance which system wins when both change the same field.',
+    },
+    {
+      question: 'Does CRM and ERP integration need to be real-time?',
+      answer:
+        'Only for data where a delay costs something, such as a won deal becoming an order or stock shown to a salesperson. Many records are fine syncing every few minutes, and price lists or reporting data can sync hourly or nightly.',
+    },
+    {
+      question: 'Can I integrate a CRM with accounting software instead of a full ERP?',
+      answer:
+        'Yes. The same approach applies: decide who owns customers, products, invoices and payments, match the records, and choose a sync direction for each. Many accounting tools offer native CRM connectors; check which objects they sync and in which direction before relying on them.',
+    },
+    {
+      question: 'Why do CRM and ERP integrations create duplicate records?',
+      answer:
+        'Usually because records are matched by name or email instead of by a stored ID, because existing duplicates were not cleaned before the first sync, or because a retried message was processed twice. Storing each system’s ID on the other side and checking for duplicates before creating records prevents most of it.',
+    },
+    {
+      question: 'What happens when the integration fails?',
+      answer:
+        'A well-built integration retries temporary failures, puts records it cannot process on a list for a person to review, and sends an alert. A daily check that counts and totals agree on both sides catches anything that slipped through. Without these, failures are often found weeks later.',
+    },
+    {
+      question: 'Do I need a data warehouse to connect my CRM and ERP?',
+      answer:
+        'No. A warehouse collects data from many systems for analysis. Keeping live customers, orders and invoices in step between two operational systems is a direct integration between them. A warehouse can be added later if you need history and reporting across many sources.',
+    },
+    {
+      question: 'Is CRM and ERP integration the same as an ERP implementation?',
+      answer:
+        'No. Implementation means setting up or replacing the ERP itself. Integration connects systems you already run. If the ERP no longer fits the business or you are migrating to a new one, start with an implementation partner, and do the integration afterwards.',
+    },
+  ],
+  related: [
+    { href: '/services/data-and-integration', label: 'Data and integration services' },
+    { href: '/solutions/crm-automation', label: 'CRM automation' },
+    { href: '/products/general-ai-automation/ai-integration-services', label: 'AI integration services' },
+    { href: '/platforms/hubspot-automation-services', label: 'HubSpot automation services' },
+    { href: '/blog/n8n-vs-zapier-vs-make', label: 'n8n vs Zapier vs Make' },
+    { href: '/free-automation-audit', label: 'Free automation audit' },
+  ],
+  sources: [
+    { label: 'IBM: What is data integration?', url: 'https://www.ibm.com/think/topics/data-integration', checked: '2026-12-11' },
+    { label: 'HubSpot Knowledge Base: Connect and use HubSpot data sync', url: 'https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync', checked: '2026-12-11' },
+    { label: 'HubSpot Developers: API usage guidelines and limits', url: 'https://developers.hubspot.com/docs/api/usage-details', checked: '2026-12-11' },
+    { label: 'Shopify Dev: About webhooks', url: 'https://shopify.dev/docs/apps/build/webhooks', checked: '2026-12-11' },
+    { label: 'Shopify Dev: Verify webhook deliveries', url: 'https://shopify.dev/docs/apps/build/webhooks/verify-deliveries', checked: '2026-12-11' },
+    { label: 'Stripe API: Idempotent requests', url: 'https://docs.stripe.com/api/idempotent_requests', checked: '2026-12-11' },
+    { label: 'Microsoft Learn: Dual-write overview', url: 'https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/data-entities/dual-write/dual-write-overview', checked: '2026-12-11' },
+  ],
+};

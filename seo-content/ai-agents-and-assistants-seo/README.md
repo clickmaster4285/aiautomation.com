@@ -64,3 +64,5 @@
 2. Decide on the two customer-support pages, and on the conflicting claims on the child pages (file 05).
 3. Add links back to this page from the five child pages and the three solution hubs.
 4. Check keyword volume in Search Console after 4–6 weeks.
+
+**11 Dec 2026:** supporting blog published at /blog/ai-agents-vs-ai-assistants (informational twin of this page; research in seo-content/blog-ai-agents-vs-ai-assistants-seo). Linked from this page's "Guides" line. This page keeps the commercial terms.
