@@ -69,8 +69,8 @@ export const aiWorkflowAutomation: ServiceContent = {
       content: [
         'A workflow is a chain of steps that runs when something happens. A form is submitted, an email arrives, a deal changes stage or a date comes round. Most businesses already have dozens of these chains, run by people copying details from one screen to another. Workflow automation hands the chain to software. AI workflow automation adds a model at the steps where someone used to have to read: working out what an email is asking for, pulling the order number out of a message, deciding which team a request belongs to, or drafting a reply.',
         'A service is different from buying a tool. The tools are easy to sign up for and hard to run well. What we deliver is the working system around them:',
-        '• **A mapped process:** the trigger, every step, the decision points, the exceptions and who owns each one, agreed before anything is built.\n• **The build:** connections to your apps, the rules, the AI steps with their instructions and output checks, and the approval points.\n• **Failure handling:** retries for temporary errors, alerts to a named person when something keeps failing, and a way to re-run failed items without duplicates.\n• **A record:** a log of what each run received, decided and changed, so you can answer "why did this happen?".\n• **Documentation and ownership:** everything lives in your accounts, written up so your team, or another provider, can maintain it.',
-        'If you want the concept rather than the service, our page on [AI workflow automation](/solutions/ai-workflow-automation) explains how AI steps fit into rule-based flows, and [AI workflow automation software](/products/ai-workflow-business-process-automation/ai-workflow-automation-software) covers the parts of a workflow tool. When a process spans several teams with approvals and hand-offs, it is usually [business process automation](/services/business-process-automation). When the only way into a system is its screen, it is [robotic process automation](/services/robotic-process-automation).',
+        '• **A mapped process:** the trigger, every step, the decision points, the exceptions and who owns each one, agreed before anything is built.\n• **The build:** connections to your apps, the rules, the AI steps with their instructions and output checks, and the approval points.\n• **Failure handling:** retries for temporary errors, alerts to a named person when something keeps failing, and a way to re-run failed items without duplicates.\n• **A record:** a log of what each run received, decided and changed, so you can answer "why did this happen?".\n• **Documentation and ownership:** the workflows, custom code, configuration and AI instructions are built in accounts you own and written up so your team, or another provider, can maintain them. The platforms and AI models underneath remain the providers\' products, used under their terms.',
+        'If you want the concept rather than the service, our page on [AI workflow automation](/solutions/ai-workflow-automation) explains how AI steps fit into rule-based flows, and [AI workflow automation software](/products/ai-workflow-business-process-automation/ai-workflow-automation-software) covers the parts of a workflow tool. When a process spans several teams with approvals and hand-offs, it is usually [business process automation](/services/business-process-automation). When the only way into a system is its screen, it is [robotic process automation](/services/robotic-process-automation). When an AI system should choose its own steps within set permissions, rather than follow a fixed path, it is [AI agent development](/services/ai-agent-development).',
       ],
       figure: fig(
         'workflow-anatomy',
@@ -198,21 +198,21 @@ export const aiWorkflowAutomation: ServiceContent = {
           title: 'Zapier',
           columns: [
             'Many popular apps, simple to moderate logic, and a team that wants to make small changes itself. See [Zapier automation](/platforms/zapier-automation-services)',
-            'Billing is per task: each successful action step counts, while triggers, filters, formatting and delays do not. Polling triggers check every 2 minutes on Pro and every 15 on Free, so use instant (webhook) triggers where speed matters',
+            'Billing is per task: each successful action step counts, while triggers, filters, formatting and delays do not. Polling triggers check every 15 minutes on Free, every 2 on Professional and every minute on Team and Enterprise, so use instant (webhook) triggers where speed matters',
           ],
         },
         {
           title: 'Make',
           columns: [
             'Branching, loops and data transformation, with a visual editor that shows the whole flow. See [Make automation](/platforms/make-automation-services)',
-            'Since 27 August 2025 Make bills in credits, used by each module run. AI modules on your own OpenAI or Claude connection also incur token charges from the provider. Large scenarios get hard for non-specialists to change',
+            'Since 27 August 2025 Make bills in credits, by default one per module operation. Make\'s built-in AI modules can use more credits, and AI modules on your own OpenAI or Claude connection add token charges paid to that provider. Large scenarios get hard for non-specialists to change',
           ],
         },
         {
           title: 'n8n',
           columns: [
             'Complex logic, code steps, and data that must stay on infrastructure you control. See [n8n automation](/platforms/n8n-automation-services)',
-            'Self-hosting the Community edition is free, but you run the server, updates and backups. Paid plans bill per workflow execution, however many steps. Its Sustainable Use License limits reselling n8n itself as a service',
+            'Self-hosting the Community edition is free, but you run the server, updates and backups. Paid plans bill per workflow execution, however many steps. Its Sustainable Use License allows use only for your own internal business purposes or non-commercial use',
           ],
         },
         {
@@ -326,9 +326,9 @@ export const aiWorkflowAutomation: ServiceContent = {
       heading: 'Reliability, Security and AI Risk in Automated Workflows',
       content: [
         'An automated workflow acts on your behalf many times a day, often when nobody is watching. Most problems come from four places, and each has a design answer:',
-        '• **Retries that create duplicates.** Platforms retry failed runs for you. Zapier\'s Autoreplay retries an errored run up to five times over roughly ten and a half hours, and Make automatically retries runs that hit rate limits, connection errors or timeouts up to eight times. That is helpful, but a retried "create" step can create a second invoice or a second contact. We match records by ID before creating anything, so a retry updates rather than duplicates.\n• **AI output that looks right but is not.** OpenAI\'s Structured Outputs (August 2024) and Anthropic\'s structured outputs (generally available since 4 February 2026) make a model return data in the exact shape a workflow expects. The shape being right does not make the values right, so we still check them against allowed values and existing records, and send anything uncertain to a person.\n• **Instructions hidden in the text the AI reads.** The OWASP Top 10 for LLM Applications 2026, published 3 August 2026, lists prompt injection first, excessive agency third and improper output handling tenth. An email that an AI step reads can contain instructions, so AI steps in our workflows read and draft but cannot send, pay, delete or change permissions on their own, and their output is never run as code or used unchecked.\n• **Access and data spread across tools.** Every connection holds credentials to one of your apps. We give each one the narrowest access it needs, keep credentials in your accounts, and send an AI model only the fields a task needs. Under the EU GDPR, personal data must be limited to what is necessary (Article 5(1)(c)) and processors must work under a written contract (Article 28), so each tool in a workflow that handles personal data needs to be covered.',
+        '• **Retries that create duplicates.** Platforms retry failed runs for you. Zapier\'s Autoreplay retries an errored run up to five times over roughly ten and a half hours, and Make automatically retries runs that hit rate limits, connection errors or timeouts up to eight times. That is helpful, but a retried "create" step can create a second invoice or a second contact. We match records by ID before creating anything, so a retry updates rather than duplicates.\n• **AI output that looks right but is not.** OpenAI\'s Structured Outputs (August 2024) and Anthropic\'s structured outputs (generally available since 4 February 2026) make a model return data in the exact shape a workflow expects. The shape being right does not make the values right, so we still check them against allowed values and existing records, and send anything uncertain to a person.\n• **Instructions hidden in the text the AI reads.** The OWASP Top 10 for LLM Applications 2026, published in August 2026, lists prompt injection first, excessive agency third and improper output handling tenth. An email that an AI step reads can contain instructions, so AI steps in our workflows read and draft but cannot send, pay, delete or change permissions on their own, and their output is never run as code or used unchecked.\n• **Access and data spread across tools.** Every connection holds credentials to one of your apps. We give each one the narrowest access it needs, keep credentials in your accounts, and send an AI model only the fields a task needs. Each tool in a workflow that handles personal data should be covered by your data protection agreements, and we confirm which apply during discovery.',
         'Cost is a risk too. AI steps and platform usage are charged per use, so a loop or a sudden rise in volume shows up on the invoice. We set usage alerts and, where the platform allows, limits on AI steps per run.',
-        'Platform and regulatory details above are correct as of December 2026 and change often, so check them again before you rely on them. Formal compliance, such as GDPR or HIPAA, is a shared responsibility that depends on your setup and is confirmed for your project. We do not provide legal advice.',
+        'Platform details above are correct as of December 2026 and change often, so check them again before you rely on them. Formal compliance, such as GDPR or HIPAA, is a shared responsibility that depends on your setup and is confirmed for your project. We do not provide legal advice.',
       ],
     },
 
@@ -341,7 +341,7 @@ export const aiWorkflowAutomation: ServiceContent = {
       content: [
         'A workflow that nobody watches drifts. Apps change their fields, people change how they word things, and volumes grow. These are the measures we review with clients, because each one points to a specific fix:',
         '• **Runs and failures:** how many runs completed, how many failed and why, and whether failed items were re-run.\n• **Human review rate:** the share of items sent to a person, by reason. It should fall as rules and instructions improve, without errors rising.\n• **Reviewer changes:** how often people edit or reject what the AI produced. This is the best early signal that an AI step needs better instructions or a rule.\n• **Time from trigger to done:** how long an item takes to get through the workflow, compared with before.\n• **Usage and cost:** platform tasks, credits or executions, and AI usage per workflow, so growth in cost is noticed before the invoice.\n• **What still happens by hand:** the steps people still do around the workflow, which are often the next thing to automate.',
-        'Monitoring and improvement after launch is part of our process, and scope and terms are agreed per project. Some clients keep us on to maintain and extend their workflows. Others take full ownership after handover, using the documentation we leave. Either way, the workflows and accounts belong to you, and you pay platform and AI usage costs directly to the providers.',
+        'Monitoring and improvement after launch is part of our process, and scope and terms are agreed per project. Some clients keep us on to maintain and extend their workflows. Others take full ownership after handover, using the documentation we leave. Either way, the workflows we build and the accounts they run in are yours. The platforms and AI models stay the providers\', and you pay their usage costs directly.',
       ],
     },
 
@@ -482,7 +482,7 @@ export const aiWorkflowAutomation: ServiceContent = {
         {
           title: 'Work with Clickmasters',
           columns: [
-            'Process mapping, build, testing, monitoring and documentation from one team. Platform-neutral. Built in your accounts, which you own',
+            'Process mapping, build, testing, monitoring and documentation from one team. Platform-neutral. Built and documented in accounts you own',
             'Costs more up front than doing it yourself. Needs time from the people who run the process. Not worth it for rare or unstable workflows',
           ],
         },
@@ -563,7 +563,7 @@ export const aiWorkflowAutomation: ServiceContent = {
         {
           title: 'Who owns the workflows?',
           description:
-            'You do. The workflows, connections, accounts and the AI instructions (prompts) are yours, and you receive the documentation and access at deployment. You pay platform and AI usage costs directly to the providers. You can keep us on for monitoring and changes, hand the work to your own team, or move it to another provider later.',
+            'You do. The workflows, connections, accounts and the AI instructions (prompts) are yours, and you receive the documentation and access at deployment. The platforms underneath, such as Zapier, Make, n8n or an AI model, are not: you use them under each provider\'s terms and pay their usage costs directly. You can keep us on for monitoring and changes, hand the work to your own team, or move it to another provider later.',
         },
       ],
     },
@@ -573,7 +573,7 @@ export const aiWorkflowAutomation: ServiceContent = {
       type: 'cta',
       heading: 'Start With the Workflow Your Team Repeats Most',
       subheading:
-        'Book a free automation audit. We look at the workflows your team runs by hand, then send back which are worth automating first, where AI helps and where rules are enough, the platform we would use and a scoped proposal. If a workflow is not worth automating, we will tell you. There is no obligation to go further.',
+        'Book a free automation audit. We look at the workflows your team runs by hand and the tools you already use, then send back which are worth automating first, where AI helps and where rules are enough, the platform we would use and a scoped proposal. If a workflow is not worth automating, we will tell you. There is no obligation to go further.',
       cta: {
         text: 'Book a Free Automation Audit',
         link: '/free-automation-audit',

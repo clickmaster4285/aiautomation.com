@@ -64,3 +64,9 @@ The page has 50 in-copy links to 25 destinations, plus 5 card links. All 74 inte
 - [x] Desktop (1440) and mobile (390) screenshots reviewed
 - [x] Unapproved claims removed
 - [ ] [CONFIRM] items in file 08
+
+## 11 Dec 2026 revision
+
+- H1 "Robotic Process Automation Services for Business Workflows"; 34 H2s on the rendered page (including form, related-cards and footer headings); new H2s for services, use cases, five-way comparison, attended vs unattended, platform types, eight stages, governance, reliability, managed RPA, cost and ROI.
+- New internal links: /products/ai-document-data-intelligence/ai-data-extraction-software, /products/ai-document-data-intelligence/ai-document-processing-software, /services/ai-agent-development, /industries/ai-automation-for-finance-accounting (use-case table), /about, /contact. Removed from the copy: /services/ai-agents-and-assistants, the AI OCR and AI integration services product links (still reachable elsewhere). 27 unique contextual links; FAQs contain none. There is no "AI automation for HR" industry page; /products/ai-hr-recruitment/ai-hr-automation is linked instead.
+- Schema unchanged in type: Service, BreadcrumbList, FAQPage (15, matching visible FAQs).

@@ -85,3 +85,17 @@
 | First sentence | "Robotic process automation (RPA) uses software bots…" |
 | H2s | "…Services at a Glance", "What Robotic Process Automation Services Include", "Our RPA Implementation Process…", "What Robotic Process Automation Services Cost", "RPA Project or RPA as a Service?" |
 | FAQ | "What do robotic process automation services include?", "What is RPA as a service?", "How much do RPA services cost?" |
+
+## 11 Dec 2026 revision
+
+No volume, difficulty or ranking data was collected or invented. Intent from the web search tool (file 02, 11 Dec section):
+
+| Term | Intent | Decision |
+|---|---|---|
+| robotic process automation services | Commercial service (large consultancies dominate) | Primary (unchanged) |
+| RPA development / consulting / implementation services | Commercial service (dev shops) | Secondary; one services section names each |
+| RPA integration services | Mixed (vendor docs) | Secondary, light |
+| managed RPA services; RPA as a service | Commercial service | Secondary; section renamed "Managed RPA Services or a One-Off Project?" |
+| custom RPA solutions | Commercial service | Secondary, one mention |
+| RPA automation company; robotic process automation company; enterprise RPA solutions | Lists, directories, vendors | Not targeted; supporting copy only ("RPA services company" in one heading) |
+| business process automation | Owned by /services/business-process-automation | Not targeted; linked |

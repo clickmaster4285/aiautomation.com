@@ -23,3 +23,9 @@ There is no `/solutions/robotic-process-automation` page, so this page has the R
 ## Remaining risk
 
 Low. One watch item: "RPA as a service" is read by Google as cloud RPA software (UiPath, Automation Anywhere), so the page is unlikely to rank for the bare term. The section is still useful for buyers.
+
+## 11 Dec 2026 revision
+
+- New sections link out rather than repeat: document extraction to the IDP, data extraction and document processing products; AI agents to /services/ai-agent-development; whole processes to business process automation; API flows to AI workflow automation and data and integration.
+- Measured overlap after the revision: 10.6% BPA, 10.5% AI workflow automation, 10.3% data and integration, 9.9% AI automation, 8.7–8.8% IPA/IDP products (8-word shingles, mostly shared site chrome).
+- "Business process automation" and "enterprise RPA solutions" are deliberately not in the keyword list.
