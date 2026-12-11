@@ -29,7 +29,7 @@ export const aiWorkflowAutomation: ServiceContent = {
   metaDescription:
     'AI workflow automation services: we design, build and run workflows across your apps on Zapier, Make, n8n or code, with AI steps and human approval.',
   keywords:
-    'AI workflow automation services, workflow automation agency, workflow automation company, workflow automation consultant, AI automation agency, done-for-you workflow automation, Zapier Make n8n experts',
+    'AI workflow automation services, AI workflow automation, workflow automation services, Zapier, Make and n8n workflows, workflow automation with human approval',
   sections: [
     // ========== HERO ==========
     {

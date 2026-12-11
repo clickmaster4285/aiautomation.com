@@ -40,3 +40,18 @@ Hero → "Professional AI Workflow Automation Services — Needed by Every Busin
 | Platform list (Zapier, Make, n8n, HubSpot/GoHighLevel, LLMs, code) | — | **Kept and expanded** with dated billing facts |
 
 Hero image `/images/aiworkflow.webp` is no longer used by this page (the pillar hero uses the audit form). The file was not deleted.
+
+## Re-audit, 11 Dec 2026 (brief: "Audit and Improve AI Workflow Automation Service Page")
+
+- GSC: 0 clicks, 2 impressions (from the brief). No Search Console integration in this session, so queries, position, countries, devices and URL Inspection need checking by hand. Two impressions are too few to judge CTR or rankings.
+- The duplicates the brief lists (Process Mapping and Consulting, Speed-to-Lead, Human-in-the-Loop, repeated industry cards and case studies, packages vs ways to work) and its statistics (500+ projects, 120+ clients, 98%+ accuracy, 42%/45%/80%/60% results) are **not on the live page or in the code**. They came from the pre-5 Dec version. The live page (checked 11 Dec) is the 5 Dec rewrite: one H1, 19 content H2s, no statistics, testimonials or case studies.
+- The text that appears twice in a text extraction is the PillarTable component (desktop table plus mobile cards, one shown per breakpoint) and the four-copy Marquee. Both are intended and were left alone.
+- The old content file `content/services/ai-workflow-automation-service.ts` (with "500+" and "120+") is still registered in `content/services/index.ts`, but it isn't in `allServices`, so it isn't routed: /services/ai-workflow-automation-service returns 404 live. It wasn't deleted; that needs the owner's decision.
+- Changes made:
+  - Ownership wording now separates deliverables (workflows, custom code, configuration, AI instructions, documentation, accounts) from third-party platforms and AI models, in five places.
+  - Added an AI agent development link to the "what it is" paragraph, next to the business process automation and RPA comparisons.
+  - Platform facts re-verified (see 06).
+  - GDPR article citations removed (couldn't be re-verified this session).
+  - The audit CTA now mentions the existing tools.
+  - The `keywords` field was cut to phrases the page actually covers.
+- Score 92 → 97/100. The URL slug check can't pass without changing the URL.

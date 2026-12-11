@@ -38,3 +38,21 @@ None beyond what the site already publishes (file 05). All stats, case results, 
 - **January 2027:** Zapier billing (Next Gen Zaps, MCP charges).
 - **Every 6 months:** Make and n8n billing and licence pages; Zapier polling intervals.
 - **August 2027:** OWASP list.
+
+## Re-verification, 11 Dec 2026 (primary sources, fetched 11 Dec 2026)
+
+| Claim | Result | Source |
+|---|---|---|
+| Zapier: triggers, Filter/Paths, Formatter and Delay don't use tasks | Verified | help.zapier.com/hc/en-us/articles/8496196837261 |
+| Zapier polling: Free 15 min, Professional 2, Team/Enterprise 1 | Verified; page corrected from "Pro" and Team/Enterprise added | help.zapier.com/hc/en-us/articles/8496244568589 |
+| Zapier Autoreplay: up to 5 replays, final about 10 h 35 min after the first error | Verified | help.zapier.com/hc/en-us/articles/19220226086797 |
+| Make credits "Effective August 27th, 2025"; 1 operation = 1 credit by default; built-in AI can use more; own AI connection = tokens paid to the provider | Verified; page now mentions built-in AI credits. Note: a separate Make post dated 5 Aug 2025 says "as of today" | help.make.com/coming-soon-credits-as-new-billing-unit-in-make, help.make.com/credits, help.make.com/introducing-credits-new-billing-unit-live-in-make |
+| Make auto-retries RateLimitError, ConnectionError, ModuleTimeoutError up to 8 times | Verified | help.make.com/automatic-retry-of-incomplete-executions |
+| n8n paid plans priced on executions "regardless of complexity"; Community free | Verified | n8n.io/pricing, docs.n8n.io/hosting/community-edition-features |
+| n8n Sustainable Use License | Reworded: "only for your own internal business purposes or for non-commercial or personal use" (the licence doesn't use the word "resell") | github.com/n8n-io/n8n/blob/master/LICENSE.md |
+| OpenAI Structured Outputs, Aug 2024 | Verified (6 Aug 2024) | openai.com/index/introducing-structured-outputs-in-the-api |
+| Anthropic structured outputs GA 4 Feb 2026 | Verified | claude.com/blog/structured-outputs-on-the-claude-developer-platform |
+| OWASP LLM Top 10 2026: LLM01 Prompt Injection, LLM03 Excessive Agency, LLM10 Improper Output Handling | Rankings verified. Date conflicts (resource page 3 Aug, GitHub README 4 Aug), so the page now says "August 2026" | genai.owasp.org/resource/owasp-genai-llm-top-10-2026, GenAI-LLM-Top10 README |
+| GDPR Art. 5(1)(c), Art. 28 | **Unverifiable this session** (EUR-Lex returned empty bodies). Citations removed from the page; the practical advice is kept without the legal claim | — |
+
+Clickmasters claims: no statistics, client results, testimonials or case studies are on the page. Nothing to verify; nothing added.
