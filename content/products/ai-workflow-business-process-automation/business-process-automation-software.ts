@@ -77,7 +77,7 @@ export const internalLinks = [
   { anchor: 'n8n', href: '/platforms/n8n-automation-services', section: 'Where Business Process Automation Runs' },
   { anchor: 'Make', href: '/platforms/make-automation-services', section: 'Where Business Process Automation Runs' },
   { anchor: 'Zapier', href: '/platforms/zapier-automation-services', section: 'Where Business Process Automation Runs' },
-  { anchor: 'AI automation for finance and accounting', href: '/industries/ai-automation-for-finance-accounting', section: 'Example: An Accountancy Firm’s Client Onboarding' },
+  { anchor: 'AI automation for accounting firms', href: '/industries/ai-automation-for-finance-accounting', section: 'Example: An Accountancy Firm’s Client Onboarding' },
   { anchor: 'free automation audit', href: '/free-automation-audit', section: 'How We Set It Up' },
   { anchor: 'AI process automation services', href: '/services/ai-automation', section: 'How We Set It Up' },
 ] as const;
@@ -365,7 +365,7 @@ export const businessProcessAutomationSoftware: ProductPageContent = {
       accentWords: 4,
       paragraphs: [
         'This is an illustration, not a client case. A 70-person accountancy firm onboards new clients through email, a shared spreadsheet and a Zap that creates the client in its practice software. Identity documents arrive late, partners approve by replying to emails, and the Zap sometimes runs before checks are finished. When the firm’s supervisor asks for evidence of checks on a sample of clients, it takes two people a week to gather.',
-        'Onboarding is rebuilt as a case in a process tool connected to the practice software. The enquiry opens a case, documents are requested by form with reminders, a trained person reviews the checks in a task inbox, and a partner approves in the same place. Only after approval is the engagement letter generated and the client created in the practice and billing systems. Each step has a deadline, late steps escalate to the onboarding manager, and every document and decision stays on the case. A planned change to the checks is introduced as a new version, with open cases finishing on the old one. More on firms like this is on our [AI automation for finance and accounting](/industries/ai-automation-for-finance-accounting) page.',
+        'Onboarding is rebuilt as a case in a process tool connected to the practice software. The enquiry opens a case, documents are requested by form with reminders, a trained person reviews the checks in a task inbox, and a partner approves in the same place. Only after approval is the engagement letter generated and the client created in the practice and billing systems. Each step has a deadline, late steps escalate to the onboarding manager, and every document and decision stays on the case. A planned change to the checks is introduced as a new version, with open cases finishing on the old one. More on firms like this is on our [AI automation for accounting firms](/industries/ai-automation-for-finance-accounting) page.',
       ],
       points: [
         { title: 'Case, Not Spreadsheet', description: 'One record per client.' },

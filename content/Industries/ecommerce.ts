@@ -5,9 +5,10 @@
 // Primary keyword: "AI automation for ecommerce", with "AI automation for ecommerce businesses", "ecommerce
 // automation services", "AI automation for online stores", "ecommerce workflow automation", "ecommerce operations
 // automation" and "ecommerce business automation".
-// NOT targeted here (owned elsewhere, linked instead): /products/ai-ecommerce-automation owns "AI e-commerce
-// automation", "ecommerce automation", "AI for online stores", "Shopify automation" and "ecommerce automation
-// agency"; its children own software, order processing, inventory, recommendations and shopping assistant terms;
+// Since the 11 Dec 2026 site audit this page also owns "AI e-commerce automation", "ecommerce automation",
+// "AI for online stores" and "ecommerce automation agency" (they return the same results as the primary).
+// NOT targeted here (owned elsewhere, linked instead): /products/ai-ecommerce-automation owns "AI product data and
+// catalog automation", catalog enrichment and "Shopify automation"; its children own software, order processing, inventory, recommendations and shopping assistant terms;
 // /solutions/customer-support-automation and /solutions/marketing-automation own support and marketing automation.
 // The /solutions/*/for-ecommerce pages are noindexed and not linked.
 // Scope rules shared with the product hub: real-time stock sync, WMS, automatic purchase orders, carrier
@@ -66,7 +67,7 @@ export const ecommerce: ServiceContent = {
       tone: 'ink',
       heading: 'AI Automation for E-commerce Businesses at a Glance',
       content: [
-        '• **What we offer:** e-commerce automation services, from the audit to design, build, integration and support after launch.\n• **What it covers:** order and fulfilment updates, customer questions, returns and refunds, catalogue upkeep, and review, back-in-stock and lifecycle email.\n• **What it connects:** your store platform, help desk, email and SMS platform, accounting tool, marketplaces and spreadsheets, through their built-in features, APIs and webhooks.\n• **What stays with a person:** refunds outside policy, fraud decisions, pricing, supplier commitments, compensation and any customer who is upset.\n• **Where to start:** a [free automation audit](/free-automation-audit). For the software side of the same work, see [AI e-commerce automation](/products/ai-ecommerce-automation).',
+        '• **What we offer:** e-commerce automation services, from the audit to design, build, integration and support after launch.\n• **What it covers:** order and fulfilment updates, customer questions, returns and refunds, catalogue upkeep, and review, back-in-stock and lifecycle email.\n• **What it connects:** your store platform, help desk, email and SMS platform, accounting tool, marketplaces and spreadsheets, through their built-in features, APIs and webhooks.\n• **What stays with a person:** refunds outside policy, fraud decisions, pricing, supplier commitments, compensation and any customer who is upset.\n• **Where to start:** a [free automation audit](/free-automation-audit). For the software side of the same work, starting with your product data, see [AI product data and catalog automation](/products/ai-ecommerce-automation).',
       ],
     },
 
@@ -543,7 +544,7 @@ export const ecommerce: ServiceContent = {
       tone: 'paper',
       heading: 'Related E-commerce Solutions, Products and Platforms',
       content: [
-        '• **E-commerce software:** [AI e-commerce automation](/products/ai-ecommerce-automation), [AI order processing automation](/products/ai-ecommerce-automation/ai-order-processing-automation), [AI inventory management software](/products/ai-ecommerce-automation/ai-inventory-management-software), [AI shopping assistants](/products/ai-ecommerce-automation/ai-shopping-assistant) and [AI product recommendation software](/products/ai-ecommerce-automation/ai-product-recommendation-software).\n• **The jobs in depth:** [customer support automation](/solutions/customer-support-automation), [AI chatbots](/solutions/ai-chatbots), [marketing automation](/solutions/marketing-automation), [invoice automation](/solutions/invoice-automation) and [reporting automation](/solutions/reporting-automation).\n• **Platforms we build on:** [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services), [n8n](/platforms/n8n-automation-services) and [Airtable](/platforms/airtable-automation-services).\n• **Connecting systems:** [data and integration services](/services/data-and-integration) and [AI workflow automation](/services/ai-workflow-automation).',
+        '• **E-commerce software:** [AI product data and catalog automation](/products/ai-ecommerce-automation), [AI order processing automation](/products/ai-ecommerce-automation/ai-order-processing-automation), [AI inventory management software](/products/ai-ecommerce-automation/ai-inventory-management-software), [AI shopping assistants](/products/ai-ecommerce-automation/ai-shopping-assistant) and [AI product recommendation software](/products/ai-ecommerce-automation/ai-product-recommendation-software).\n• **The jobs in depth:** [customer support automation](/solutions/customer-support-automation), [AI chatbots](/solutions/ai-chatbots), [marketing automation](/solutions/marketing-automation), [invoice automation](/solutions/invoice-automation) and [reporting automation](/solutions/reporting-automation).\n• **Platforms we build on:** [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services), [n8n](/platforms/n8n-automation-services) and [Airtable](/platforms/airtable-automation-services).\n• **Connecting systems:** [data and integration services](/services/data-and-integration) and [AI workflow automation](/services/ai-workflow-automation).',
       ],
     },
 

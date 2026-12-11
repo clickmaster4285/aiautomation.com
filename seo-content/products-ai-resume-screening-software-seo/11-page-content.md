@@ -11,7 +11,7 @@ Most AI resume screening software scores and ranks candidates, and some of it re
 
 ## What Is AI Resume Screening Software?
 
-AI resume screening software reads job applications and helps decide who moves forward. Almost every product does three things: it parses each CV into fields such as job titles, dates and skills; it compares those fields with the job’s requirements; and it presents the result as a score, a grade or an ordered list. Some products go further and reject or advance candidates on their own.
+AI resume screening software, also sold as candidate screening or applicant screening software and often built into an applicant tracking system (ATS), reads job applications and helps decide who moves forward. Almost every product does three things: it parses each CV into fields such as job titles, dates and skills; it compares those fields with the job’s requirements; and it presents the result as a score, a grade or an ordered list. Some products go further and reject or advance candidates on their own.
 
 That comparison step is where the risk sits. A score is a judgment about a person, made by software whose reasoning is hard to inspect, and the newest hiring rules are aimed squarely at it. So this page does two things. It explains what AI resume screening and AI CV screening tools really do, using their own documentation. And it sets out what we build instead, inside our wider [AI HR and recruitment automation](/products/ai-hr-recruitment) work: a screening workflow where AI never scores, ranks, shortlists or rejects anyone.
 
@@ -26,14 +26,16 @@ If you are here because you are a candidate wondering how to get past the softwa
 
 ## What AI Resume Screening Software Actually Does
 
-Vendors describe their tools carefully, and the documentation is worth reading in full. Greenhouse calls its Talent Matching assistive AI, not automated decision-making, says recruiters and hiring managers remain responsible for all hiring decisions and that it does not automatically advance or reject candidates. It also scores candidates against a calibration, a set of criteria the customer defines and weights, and it can be switched off per job, office or department. LinkedIn says its Hiring Assistant turns a recruiter’s qualifications into search queries, retrieves and ranks candidates using LinkedIn Recruiter’s standard ranking, and does not make autonomous decisions.
+Vendors describe their tools carefully, and the documentation is worth reading in full. Greenhouse calls its Talent Matching assistive AI, not automated decision-making, says recruiters and hiring managers remain responsible for all hiring decisions and that it does not automatically advance or reject candidates. It also sorts candidates into match labels, from strong match to limited match, against a calibration, a set of criteria the customer defines and weights; it can be switched off per job, office or department, and customers can let candidates ask for a review without AI. LinkedIn says its Hiring Assistant turns a recruiter’s qualifications into search queries, retrieves and ranks candidates using LinkedIn Recruiter’s standard ranking, and does not make autonomous decisions.
 
-Other features do act on their own. Workday’s documentation for HiredScore describes Candidate Grading, which prioritises candidates by comparing job requirements with their resumes, and Candidate Fast Lane, which can automatically advance top-rated applicants through the hiring process. Workable describes its screening assistant as a first pass to help filter out candidates without the basic required skill set.
+Other features do act on their own. Workday’s documentation for HiredScore describes Candidate Grading, which prioritises candidates by comparing job requirements with their resumes, and Candidate Fast Lane, which can automatically advance top-rated applicants to the hiring manager review stage. Workable describes its screening assistant as a first pass to help filter out candidates without the basic required skill set.
 
-So AI candidate ranking is the norm, even where the final decision is formally a person’s. That matters because people tend to follow a ranked list. If you already have one of these tools, switching the matching on or off is your decision, ideally made with an AI use policy written first, which our [AI strategy and advisory](/services/ai-strategy-advisory) work can help with. The wider hiring pipeline, from posting to offer, is covered on our [AI recruitment software](/products/ai-hr-recruitment/ai-recruitment-software) page.
+Matching itself comes in two kinds. The older kind is keyword matching: filters in an applicant tracking system look for the exact words in the advert, so someone who writes “client support” where the advert says “customer service” can be missed. Newer tools use language models to infer related skills, which misses fewer people but is harder to inspect, because the reason for a match is no longer a word you can point to.
+
+So AI candidate ranking, scoring or grading is the norm, even where the final decision is formally a person’s. That matters because people tend to follow a ranked list. If you already have one of these tools, switching the matching on or off is your decision, ideally made with an AI use policy written first, which our [AI strategy and advisory](/services/ai-strategy-advisory) work can help with. The wider hiring pipeline, from posting to offer, is covered on our [AI recruitment software](/products/ai-hr-recruitment/ai-recruitment-software) page.
 
 - **Parse:** The CV is read into fields: titles, dates, employers, skills, education.
-- **Match:** Fields compared with the job’s requirements or a weighted calibration.
+- **Match:** Exact keywords, or skills inferred by a model, compared with the job’s requirements.
 - **Score or Grade:** Each candidate gets a number, grade or label.
 - **Rank:** Candidates are presented in order, best match first.
 - **Act:** Some features reject or advance candidates without a person.
@@ -79,7 +81,7 @@ The time saved comes from admin and preparation, not from handing judgment to so
 
 Human review in AI hiring only works if the person is actually judging, not confirming. Research on automation bias, covered on our [intelligent business automation](/products/general-ai-automation/intelligent-business-automation) page, shows that people tend to go along with an automated suggestion, and a ranked list is a strong suggestion. That is the main reason we leave scores and order out altogether: a reviewer with no ranking to follow has to read.
 
-There is also a better use for the time saved. A 2022 review of selection research by Sackett, Zhang, Berry and Lievens, published in the Journal of Applied Psychology, found that structured interviews emerged as the top-ranked selection procedure. Screening only decides who gets to that stage. Making it fair and consistent, and spending the saved hours on well-run interviews, is the stronger approach.
+There is also a better use for the time saved. Screening only decides who gets to the next stage, where people meet the candidate. Making screening fair and consistent, and spending the saved hours on well-prepared, structured interviews with the same questions for everyone, is the stronger approach.
 
 **AI does:**
 - Reads CVs and cover letters into fields
@@ -101,7 +103,7 @@ There is also a better use for the time saved. A 2022 review of selection resear
 
 Bias in screening did not start with AI. In a well-known field experiment published in the American Economic Review in 2004, Marianne Bertrand and Sendhil Mullainathan sent fictitious resumes to job adverts in Boston and Chicago, and resumes with White-sounding names received substantially more callbacks than identical ones with Black-sounding names. People screening CVs carry bias, and any system trained on their past decisions can learn it.
 
-Language models are not neutral either. Kyra Wilson and Aylin Caliskan, in a study presented at the AAAI/ACM Conference on AI, Ethics, and Society in 2024, tested how retrieval models ranked the same resumes with different names against real job descriptions. They found the models significantly favoured White-associated names, and that Black men were the most disadvantaged group. The study tested a particular kind of model, so the results do not transfer automatically to every product, but they show why AI resume screening bias has to be tested, not assumed away.
+Language models are not neutral either. Kyra Wilson and Aylin Caliskan, in a study presented at the AAAI/ACM Conference on AI, Ethics, and Society in 2024, tested how retrieval models ranked the same resumes with different names against publicly available job descriptions in nine occupations. They found the models significantly favoured White-associated names, and that Black men were disadvantaged in up to 100% of cases, depending on the test. The study tested a particular kind of model, so the results do not transfer automatically to every product, but they show why AI resume screening bias has to be tested, not assumed away.
 
 This is why we do not build tools that compare candidates. Where AI only notes where a stated fact appears in a document, there is far less room for a name or a postcode to shift the result, and a person still reads the whole application. Outcomes are reviewed for unfair patterns all the same, because criteria and reviewers can carry bias too.
 
@@ -111,19 +113,34 @@ This is why we do not build tools that compare candidates. Where AI only notes w
 - **Facts, Not Judgments:** AI notes where facts appear; a person judges.
 - **Outcomes Reviewed:** Patterns in decisions checked, whoever made them.
 
+## Questions to Ask Before Buying AI Resume Screening Software
+
+If you are choosing a tool, or deciding whether to switch on the one already in your applicant tracking system, a handful of questions separate a careful product from a risky one. Ask for the answers in writing, from the vendor’s documentation rather than the sales presentation.
+
+First, what does it do without a person? Some features only label or order candidates; others, such as knockout rules and automatic advancing, act on their own. Second, what evidence sits behind each result: can a reviewer see which part of the CV matched which requirement, or only a score? Third, is there a recent bias audit, who carried it out, and does it cover the places you hire? New York City requires employers to publish a summary of one before using such a tool. Fourth, what happens to CVs it cannot read, and does an empty field count against the candidate? Fifth, is your candidates’ data used to train the vendor’s models, and where is it stored?
+
+Finally, test it before relying on it. Run a recently closed role through the tool and compare its output with the decisions your team actually made, paying most attention to strong candidates it marked down. If you cannot see why it disagreed, you will not be able to explain a decision to a candidate either.
+
+- **What Acts Alone?:** Labels and order, or rejections and advances with no person involved.
+- **Evidence per Criterion:** The part of the CV behind each result, not just a number.
+- **Bias Audit:** How recent, by whom, and for the places you hire.
+- **Unreadable CVs:** What happens to them, and whether empty fields count against anyone.
+- **Data and Training:** Whether candidate data trains the vendor’s models, and where it is stored.
+- **Test on a Closed Role:** Compare its output with the decisions your team made.
+
 ## Is AI Resume Screening Legal?
 
 Usually, yes, but screening is exactly what the newer rules describe. New York City’s Department of Consumer and Worker Protection defines an automated employment decision tool as one that uses machine learning, statistical modelling, data analytics or AI, helps employers make employment decisions, and substantially assists or replaces discretionary decision-making. Employers using one must have had a bias audit within the past year, publish a summary of the results and give notice 10 business days before use. California’s Civil Rights Council regulations, in effect since 1 October 2025, list screening resumes for particular terms or patterns as an example of what an automated-decision system can do, and require the related records, including automated-decision system data, to be kept for four years.
 
-Colorado repealed and re-enacted its AI law in 2026; the new act on automated decision-making technology, signed on 14 May 2026, covers consequential decisions including employment and sets most duties from 2027. In the EU, the AI Act lists AI systems intended to analyse and filter job applications and to evaluate candidates as high-risk in Annex III, and as amended in 2026 those rules apply from 2 December 2027. In the UK, the government’s Responsible AI in recruitment guide says bias audits should be repeated at regular intervals once a system is in use, and that reasonable adjustments should be planned before the technology is deployed. The same rules matter to [recruitment agencies](/industries/ai-automation-for-professional-services) screening for clients.
+Colorado repealed and re-enacted its AI law in 2026; the new act on automated decision-making technology, signed on 14 May 2026, covers consequential decisions including employment, takes effect on 1 January 2027 and applies to decisions made from that date. In the EU, the AI Act lists AI systems intended to analyse and filter job applications and to evaluate candidates as high-risk in Annex III, and as amended in 2026 those rules apply from 2 December 2027. In the UK, the government’s Responsible AI in recruitment guide says bias audits should be repeated at regular intervals once a system is in use, and that reasonable adjustments should be planned before the technology is deployed. The same rules matter to [recruitment agencies](/industries/ai-automation-for-professional-services) screening for clients.
 
-Two further UK rules apply to every screening process, automated or not. Under section 19 of the Equality Act 2010, a provision, criterion or practice that puts people sharing a protected characteristic at a particular disadvantage is indirect discrimination unless it is a proportionate means of achieving a legitimate aim; a knockout question is such a criterion. And Article 22A of the UK GDPR sets safeguards for significant decisions taken without meaningful human involvement. Our parent page covers the wider rules. None of this is legal advice: confirm your obligations with your own advisers.
+Two further UK rules apply to every screening process, automated or not. Under section 19 of the Equality Act 2010, a provision, criterion or practice that puts people sharing a protected characteristic at a particular disadvantage is indirect discrimination unless it is a proportionate means of achieving a legitimate aim; a knockout question is such a criterion. And Articles 22A to 22D of the UK GDPR, fully in force since 5 February 2026, set safeguards for significant decisions taken without meaningful human involvement. Our parent page covers the wider rules. None of this is legal advice: confirm your obligations with your own advisers.
 
 - **New York City:** Automated tools that substantially assist decisions: yearly bias audit, published summary, 10 business days’ notice.
 - **California:** Resume screening named as an ADS example; records kept four years; from 1 October 2025.
-- **Colorado:** New automated decision-making law signed 14 May 2026; most duties from 2027.
+- **Colorado:** New automated decision-making law signed 14 May 2026; applies to decisions from 1 January 2027.
 - **EU AI Act:** Filtering applications and evaluating candidates is high-risk; from 2 December 2027.
-- **UK:** Equality Act s.19 on criteria; UK GDPR Art 22A; DSIT guide on audits and adjustments.
+- **UK:** Equality Act s.19 on criteria; UK GDPR Arts 22A–22D; DSIT guide on audits and adjustments.
 
 ## Knockout Questions: The Rejections Nobody Sees
 
@@ -140,19 +157,19 @@ That silence is the problem. A badly worded question can turn away people who wo
 
 Resume parsing is the step that turns a document into fields, and it fails more often than vendors suggest. Greenhouse’s own help page on unsuccessful parses lists the usual causes: files above 2.5MB, resumes uploaded as images rather than documents, complex layouts with tables, headers and footers, and columned layouts. When that happens, it says, someone has to type the candidate’s details in by hand.
 
-The risk is not just extra work. A candidate with a well-designed two-column CV can end up with empty fields, and if a matching tool scores those fields, they score badly for reasons that have nothing to do with them. Our workflows flag empty or odd fields, never treat a missing field as a missing qualification, and always show the reviewer the original document. The extraction itself uses the same methods as our [AI data extraction software](/products/ai-document-data-intelligence/ai-data-extraction-software), and the same principle as [document automation](/solutions/document-automation) generally: uncertain items go to a person.
+Photographed and scanned CVs, common when people apply from a phone, need optical character recognition (OCR) before parsing can even start, and each step can lose information. The risk is not just extra work. A candidate with a well-designed two-column CV can end up with empty fields, and if a matching tool scores those fields, they score badly for reasons that have nothing to do with them. Our workflows flag empty or odd fields, never treat a missing field as a missing qualification, and always show the reviewer the original document. The extraction itself uses the same methods as our [AI data extraction software](/products/ai-document-data-intelligence/ai-data-extraction-software), and the same principle as [document automation](/solutions/document-automation) generally: uncertain items go to a person.
 
 - **Large Files:** Some systems will not parse files above a size limit.
-- **Images:** A photographed or scanned CV may not parse at all.
+- **Images:** A photographed or scanned CV needs OCR first and may not parse at all.
 - **Tables, Headers, Columns:** Designed layouts often lose information.
 - **Empty Is Not Absent:** A missing field never counts against a candidate.
 - **Original Always Shown:** The reviewer reads the real document.
 
 ## Prompt Injection in Resumes
 
-Any tool that asks a language model to evaluate a CV can be manipulated by the CV. The OWASP Top 10 for LLM applications lists prompt injection as its first risk, and one of its example scenarios is exactly this: an attacker uploads a resume with split malicious prompts, and when an LLM is used to evaluate the candidate, the combined prompts manipulate the model’s response. OWASP gives a second, quieter example: a job description containing an instruction meant to detect AI-generated applications can itself change how a model behaves.
+Any tool that asks a language model to evaluate a CV can be manipulated by the CV. The OWASP Top 10 for LLM applications lists prompt injection as its first risk, and one of its example scenarios is exactly this: an attacker uploads a resume with split malicious prompts, and when an LLM is used to evaluate the candidate, the combined prompts manipulate the model’s response. OWASP gives a second, quieter example: an instruction hidden in a job description to catch AI-generated applications can be picked up by an applicant’s own AI tool, flagging someone who never saw it.
 
-Prompt injection in resumes is another reason not to let a model judge candidates. In our workflows the model is only asked to note where stated facts appear, CV text is passed as data rather than as part of the instruction, outputs are limited to a fixed set of fields, and a person checks every noted fact against the original. The same defences apply to any AI that reads untrusted text, which we cover under [AI agent development](/products/ai-agents-platforms/ai-agent-development).
+Prompt injection in resumes is another reason not to let a model judge candidates. In our workflows the model is only asked to note where stated facts appear, CV text is passed as data rather than as part of the instruction, outputs are limited to a fixed set of fields, and a person checks every noted fact against the original. The same defences apply to any AI that reads untrusted text, which we cover under [AI agent development](/products/ai-agents-platforms/ai-agent-development). CVs written with AI, and applicants who are not who they say they are, are a separate problem, covered under [application fraud and fake candidates](/products/ai-hr-recruitment/ai-recruitment-software).
 
 - **OWASP LLM01:** Prompt injection is the top-listed risk for LLM applications.
 - **Resume Scenario:** Split prompts in a CV can manipulate an evaluating model.
@@ -251,7 +268,19 @@ No. AI notes where each stated fact appears in the CV, with a quote, and does no
 
 ### Is AI resume screening legal?
 
-Usually, but rules apply. New York City requires bias audits and notice for automated tools that substantially assist decisions, California treats resume screening as an automated-decision system, and the EU AI Act treats filtering applications as high-risk from December 2027. This is not legal advice.
+Usually, but rules apply. New York City requires bias audits and notice for automated tools that substantially assist decisions, California names resume screening as an example of what an automated-decision system does, and the EU AI Act treats filtering applications as high-risk from December 2027. This is not legal advice.
+
+### Does AI resume screening software automatically reject candidates?
+
+Some features do. Workable’s knockout questions disqualify anyone who answers no to one of them, and Workday’s Candidate Fast Lane can advance top-rated applicants automatically. Greenhouse says its Talent Matching does not advance or reject anyone. Check each feature in the vendor’s documentation.
+
+### Is AI resume screening software the same as an ATS?
+
+No. An applicant tracking system stores applications and moves them through hiring. Screening compares applications with a job, and is increasingly built into the ATS itself. Our workflows run around your ATS rather than replacing it.
+
+### How accurate is AI resume screening?
+
+It depends on parsing and on the criteria. Unreadable layouts, photographed CVs and badly worded knockout questions all produce false negatives: good candidates marked down or turned away. Test any tool on a recently closed role before relying on it.
 
 ### Is AI resume screening biased?
 

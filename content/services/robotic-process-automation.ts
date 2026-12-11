@@ -78,7 +78,7 @@ export const roboticProcessAutomation: ServiceContent = {
         '• Copying information between business applications that do not talk to each other.\n• Processing structured forms with the same fields every time.\n• Downloading files from portals and filing them in the right folders.\n• Updating CRM records from another system.\n• Entering invoices, orders or timesheets into an ERP.\n• Producing scheduled reports from systems that only show them on screen.\n• Routine onboarding steps, such as creating accounts in several systems.\n• Comparing records between two systems and listing the differences.',
         'RPA works best when the rules are predictable and the inputs are stable: the same screens, the same fields and clear rules for what counts as an exception. It is a poor fit when the process changes from case to case, when inputs are free text or varied documents, or when the systems already have reliable APIs that can be connected directly. In those cases a bot breaks more often and costs more to keep running than the alternatives below.',
         'Combining RPA with AI, so that an AI step reads emails and documents and a bot enters the result into a system with no API, is often called intelligent automation. Our [intelligent process automation](/products/ai-workflow-business-process-automation/intelligent-process-automation) page covers that combination in depth.',
-        'RPA is common in regulated, system-heavy industries. Insurers use bots for claims and policy administration in older core systems, banks for account checks and reconciliations, and healthcare providers for eligibility and claim-status checks in payer portals. See [AI automation for healthcare](/industries/ai-automation-for-healthcare) and [AI automation for finance and accounting](/industries/ai-automation-for-finance-accounting).',
+        'RPA is common in regulated, system-heavy industries. Insurers use bots for claims and policy administration in older core systems, banks for account checks and reconciliations, and healthcare providers for eligibility and claim-status checks in payer portals. See [AI automation for healthcare](/industries/ai-automation-for-healthcare) and [AI automation for accounting firms and finance teams](/industries/ai-automation-for-finance-accounting).',
       ],
       figure: fig(
         'bot-anatomy',
@@ -125,7 +125,7 @@ export const roboticProcessAutomation: ServiceContent = {
           columns: [
             'Downloading statements, comparing them with the ledger and building month-end reports.',
             'Downloads statements, lists matches and differences, and assembles the report pack.',
-            'Bank portals, accounting system, spreadsheets. See [AI automation for finance and accounting](/industries/ai-automation-for-finance-accounting).',
+            'Bank portals, accounting system, spreadsheets. See [AI automation for accounting firms and finance teams](/industries/ai-automation-for-finance-accounting).',
             'Unmatched items and sign-off of the reconciliation.',
           ],
         },

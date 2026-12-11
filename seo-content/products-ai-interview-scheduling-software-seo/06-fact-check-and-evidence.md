@@ -359,3 +359,35 @@ Note: the fetch tool caps verbatim quotes at about 125 characters, so long provi
 - California Penal Code 632 on leginfo (403)
 - ICO: PECR scope, recruitment/retention, recording/monitoring (ico.org.uk 403)
 - NYC Admin Code 20-870 statutory text (not attempted; the DCWP FAQ was used instead)
+
+## 11 Dec 2026, re-verification (31 claims, every source re-opened; none blocked)
+
+26 claims are verified unchanged:
+- Greenhouse: scheduling overview (7 Apr 2026), self-scheduling limits, availability requests, rescheduling from the reminder email.
+- Workable: no common availability means no self-schedule link; 15-minute slots.
+- Calendly: Collective, Round Robin, buffers, minimum notice, SMS opt-in.
+- Microsoft Graph: findMeetingTimes 50% default and UTC; getSchedule (20 people, under 62 days); online meetings.
+- Google: freebusy, IANA names, Meet conferenceData, appointment schedules (4-hour lead time, 5 reminders, edition limits).
+- Outlook Scheduling Poll: replaces FindTime, 15 options, holds.
+- UK law and guidance: Equality Act s.20 and Schedule 8 (including the "does not know" exception), Acas examples, UK GDPR Art 5. Art 5(1)(e) was amended from 5 Feb 2026, but the wording the page relies on is unchanged.
+- US and other rules: EEOC accommodation guidance and its example, NYC AEDT wording, EU AI Act Annex III.
+
+Changed on the page:
+- **C1 findMeetingTimes:** it already treats every person as required, so the fix is minimumAttendeePercentage = 100. The page wrongly implied that marking interviewers as "required" was the fix.
+- **C2 WCAG 2.2.1:** time limits can be turned off, adjusted or extended. Warn-and-extend is one example, not the only option.
+- **C3 IANA:** "updated periodically" (current release 2026f, 27 Oct 2026).
+- **C4 Ashby:** Advanced Scheduling Automation is still an add-on, and is included in the Enterprise plan.
+- **C5 calendar FAQ:** Microsoft getSchedule may share subject and location if each person allows it, so "no details" is true only for Google.
+
+Added:
+- Microsoft Bookings text notifications for virtual appointments are part of Teams Premium (page updated 10 Dec 2026; still US, Canada and UK only).
+- EU Annex III high-risk rules apply from 2 Dec 2027 under the 2026 amendment (in force 27 Jul 2026).
+
+Sources added to sources.ts:
+- Greenhouse "Scheduling overview"
+- Calendly "How to fine-tune your availability settings"
+- EU AI Act Article 113 (AI Act Service Desk)
+
+Other notes:
+- Calendly plans are now Professional, Standard, Standard Plus, Teams, Teams Plus and Enterprise (not named on the page).
+- A new version of Scheduling Poll is "currently being released".

@@ -21,10 +21,14 @@
 //   seo-content/products-ai-ecommerce-automation-seo/06. Vendor billing is stated as basis only, never price.
 // - Connections are phrased as "where they offer access; confirmed in the audit".
 //
-// Keyword ownership (seo-content/products-ai-ecommerce-automation-seo/05): this page owns "AI e-commerce
-// automation", "ecommerce automation", "AI for online stores", "how to use AI in ecommerce", "what can be
-// automated in an online store", "Shopify automation", "ecommerce product data automation" and "product data
-// for AI shopping agents". The children own ecommerce automation software / tools, order processing,
+// Keyword ownership, changed 11 Dec 2026 after the site audit (seo-content/site-audit-2026-12-11/05): a search
+// check showed "AI e-commerce automation", "AI automation for ecommerce" and "ecommerce automation services" all
+// return the same results, so this hub and /industries/ai-automation-for-ecommerce competed. The industry page now
+// owns those head terms, "AI for online stores", "how to use AI in ecommerce" and "ecommerce automation agency".
+// This page owns "AI product data and catalog automation", "ecommerce product data automation", "AI catalog
+// management", "product catalog automation", "catalog enrichment", "what can be automated in an online store",
+// "Shopify automation" and "product data for AI shopping agents" (catalog searches return a different set:
+// BigCommerce catalog enrichment, Mirakl, Akeneo). The breadcrumb and badge keep the category name. The children own ecommerce automation software / tools, order processing,
 // inventory, product recommendations and the AI shopping assistant. "AI automation for ecommerce
 // (businesses)" belongs to the industry page.
 //
@@ -40,9 +44,9 @@ export const AI_ECOMMERCE_AUTOMATION_PATH = '/products/ai-ecommerce-automation';
 export const aiEcommerceAutomationSeo: HubSeo = {
   name: 'AI E-commerce Automation',
   path: AI_ECOMMERCE_AUTOMATION_PATH,
-  title: 'AI E-commerce Automation for Online Stores | Clickmasters',
+  title: 'AI Product Data and Catalog Automation | Clickmasters',
   description:
-    'AI e-commerce automation built on clean product data: what your store platform already does, where AI reads and drafts, and how AI shopping channels change it.',
+    'AI product data and catalog automation for stores: attributes cleaned, copy drafted for review, feeds ready for AI shopping channels, then store workflows.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI E-commerce Automation', path: AI_ECOMMERCE_AUTOMATION_PATH },
@@ -50,22 +54,21 @@ export const aiEcommerceAutomationSeo: HubSeo = {
 };
 
 export const aiEcommerceAutomationKeywords = [
-  'AI e-commerce automation',
-  'ecommerce automation',
-  'AI for online stores',
-  'how to use AI in ecommerce',
+  'AI product data and catalog automation',
+  'ecommerce product data automation',
+  'AI catalog management',
+  'product catalog automation',
+  'catalog enrichment',
   'what can be automated in an online store',
   'Shopify automation',
-  'ecommerce product data automation',
   'product data for AI shopping agents',
   'accurate AI product descriptions',
-  'ecommerce automation agency',
 ];
 
 // Contextual internal links used in the copy below (targets checked against a production build, 9 Dec 2026).
 export const internalLinks = [
-  { anchor: 'AI automation for e-commerce businesses', href: '/industries/ai-automation-for-ecommerce', section: 'What Is AI E-commerce Automation?' },
-  { anchor: 'AI workflow automation', href: '/solutions/ai-workflow-automation', section: 'What Is AI E-commerce Automation?' },
+  { anchor: 'AI automation for e-commerce businesses', href: '/industries/ai-automation-for-ecommerce', section: 'What AI E-commerce Automation Covers, From Catalog to Customer' },
+  { anchor: 'AI workflow automation', href: '/solutions/ai-workflow-automation', section: 'What AI E-commerce Automation Covers, From Catalog to Customer' },
   { anchor: 'AI ecommerce automation software', href: '/products/ai-ecommerce-automation/ai-ecommerce-automation-software', section: 'What We Automate in a Store' },
   { anchor: 'AI order processing automation', href: '/products/ai-ecommerce-automation/ai-order-processing-automation', section: 'What We Automate in a Store' },
   { anchor: 'AI shopping assistant', href: '/products/ai-ecommerce-automation/ai-shopping-assistant', section: 'Where AI Helps a Store and Where People Decide' },
@@ -91,15 +94,15 @@ export const aiEcommerceAutomation: ProductPageContent = {
 
   hero: {
     badge: 'AI E-commerce Automation',
-    heading: 'AI E-commerce Automation Built on Clean Product Data',
-    accentWords: 4,
+    heading: 'AI Product Data and Catalog Automation for Online Stores',
+    accentWords: 3,
     subheading:
       'Every store automation, and now every AI shopping channel, runs on your product and order data. Clickmasters gets that data right first, switches on what your store platform already does, adds AI where text needs reading or writing, and keeps refunds, published copy and customer exceptions with your team.',
     primaryCta: { text: 'Book a Free E-commerce Automation Audit', href: '/free-automation-audit' },
     secondaryCta: { text: 'See How It Works', href: '#how-it-works' },
     image: '/images/products/ai-ecommerce-automation/og.webp',
     imageAlt:
-      'AI e-commerce automation by Clickmasters: clean product data feeding store workflows, customer answers and AI shopping channels, with people approving refunds and published copy',
+      'AI product data and catalog automation by Clickmasters: clean product data feeding store workflows, customer answers and AI shopping channels, with people approving refunds and published copy',
     imageWidth: 1200,
     imageHeight: 630,
     marquee: ['Product data clean-up', 'Order workflows', 'Stock alerts', 'Customer answers', 'Returns and reviews', 'AI shopping channels'],
@@ -107,7 +110,7 @@ export const aiEcommerceAutomation: ProductPageContent = {
 
   intro: {
     eyebrow: 'What It Is',
-    heading: 'What Is AI E-commerce Automation?',
+    heading: 'What AI E-commerce Automation Covers, From Catalog to Customer',
     paragraphs: [
       'AI e-commerce automation is software doing the repeatable work behind an online store. When an order is placed, a product is added, a return is requested or a customer writes in, a workflow picks it up, checks it against your rules and moves it to the right place: the store, the help desk, the email platform, the stock sheet or a person’s queue. Fixed rules handle the exact parts, such as tagging a wholesale order or sending a review request a set number of days after delivery. AI handles the parts that need reading or writing, such as working out what a customer email is about, turning a supplier’s spec sheet into a draft product description or answering “does this run small?” from your size guide.',
       'This page is the overview of that software side. It covers why product data comes first, the three layers of store automation and which to use first, how AI shopping channels such as ChatGPT and Google’s AI Mode now read your catalog, how to keep AI-written product copy accurate and lawful, and which of the five pages below fits your problem. If you want to know what a store at your stage should automate first and which seller rules apply, our page on [AI automation for e-commerce businesses](/industries/ai-automation-for-ecommerce) is written for that. For workflow examples outside retail, see [AI workflow automation](/solutions/ai-workflow-automation).',
@@ -212,10 +215,10 @@ export const aiEcommerceAutomation: ProductPageContent = {
 
   spotlight: {
     eyebrow: 'Product Data First',
-    heading: 'Product Data Is the Foundation of Every Store Automation',
+    heading: 'AI Catalog Management: Product Data Comes First',
     paragraphs: [
-      'Almost every store workflow reads product data. A shopping assistant can answer a fit question only if the size guide exists. A low-stock alert helps only if the SKU is the same in the store and the stock sheet, which is the problem our [AI inventory management software](/products/ai-ecommerce-automation/ai-inventory-management-software) page deals with. A feed is rejected if the price or availability is missing. So before we automate anything that depends on it, we check the catalog: every product has a consistent title pattern, the attributes shoppers filter by, variants that match the stock records, the images and dimensions it needs, and the policies the channels ask for.',
-      'This is where AI saves the most time. A supplier sends a spreadsheet of 300 new products with terse names and mixed units. A workflow reads it, maps each colour, size and material to your standard values, drafts titles and descriptions from the facts in the file, and lists every row with a missing or conflicting value. Nothing is published until a person has checked it. Larger catalogs often keep this working data in a table such as [Airtable](/platforms/airtable-automation-services) before it goes to the store. Clean attributes also feed the related-product and cross-sell rules covered on our [AI product recommendation software](/products/ai-ecommerce-automation/ai-product-recommendation-software) page.',
+      'Almost every store workflow reads product data. A shopping assistant can answer a fit question only if the size guide exists. A low-stock alert helps only if the SKU is the same in the store and the stock sheet, which is the problem our [AI inventory management software](/products/ai-ecommerce-automation/ai-inventory-management-software) page deals with. A feed is rejected if the price or availability is missing. So before we automate anything that depends on it, we check the catalog, the work often called catalog enrichment: every product has a consistent title pattern, the attributes shoppers filter by, variants that match the stock records, the images and dimensions it needs, and the policies the channels ask for.',
+      'This is where AI saves the most time. A supplier sends a spreadsheet of 300 new products with terse names and mixed units. A workflow reads it, maps each colour, size and material to your standard values, suggests a category, drafts titles and descriptions from the facts in the file, and lists every row with a missing or conflicting value. Nothing is published until a person has checked it. Larger catalogs often keep this working data in a table such as [Airtable](/platforms/airtable-automation-services) before it goes to the store. If you already run a product information management (PIM) system, it stays the source of truth and the same checks run against it, where it offers access; confirmed in the audit. Clean attributes also feed the related-product and cross-sell rules covered on our [AI product recommendation software](/products/ai-ecommerce-automation/ai-product-recommendation-software) page.',
     ],
     points: [
       { title: 'One Attribute Standard', description: 'Colours, sizes, materials and units mapped to one set of values across the catalog.' },
@@ -425,13 +428,13 @@ export const aiEcommerceAutomation: ProductPageContent = {
     ],
   },
 
-  faqHeading: 'AI E-commerce Automation: Common Questions',
+  faqHeading: 'Store and Catalog Automation: Common Questions',
   faqSideText: 'Not sure which part of your store to automate first? Book a free audit and we will look at it with you.',
   faqs: [
     {
-      question: 'What is AI e-commerce automation?',
+      question: 'What is AI product data and catalog automation?',
       answer:
-        'It is the use of workflows and AI to run the repeatable work behind an online store, such as product data clean-up, description drafts, order checks, stock alerts, customer answers and follow-up emails. Rules handle the exact steps, AI reads and drafts, and people approve anything that affects money, customers or published copy.',
+        'It is the use of workflows and AI to keep a store’s product data complete and consistent, then run the work that depends on it: attribute clean-up, description drafts, order checks, stock alerts, customer answers and follow-up emails. Rules handle the exact steps, AI reads and drafts, and people approve anything that affects money, customers or published copy.',
     },
     {
       question: 'What can be automated in an online store?',

@@ -21,3 +21,19 @@ No paid tool used. Terms from 02 and the old page. No volumes claimed.
 | how to schedule interviews faster | Secondary | Benefits H2 |
 
 Avoided (owned elsewhere): screening and shortlisting (ai-resume-screening-software), the hiring pipeline (ai-recruitment-software), onboarding (ai-hr-automation), customer booking terms (/solutions/appointment-booking-automation), recruitment agency terms (/industries/ai-automation-for-professional-services).
+
+## 11 Dec 2026, additions (terms observed in search results; no volumes)
+
+| Term | Evidence | Where |
+|---|---|---|
+| interview loop | Pin "four-stage loop", Lever "multi-panel loops", Phenom FAQ | Panel section |
+| interviewer load balancing | Pin H3, GoodTime, ModernLoop | Panel section, points |
+| conversational scheduling | Paradox title and FAQ | Explainer |
+| time to schedule | GoodTime, Phenom, 4Spot | Monitoring step |
+| which ATS does it work with | GoodTime, ModernLoop, Paradox FAQs | FAQ |
+
+Not targeted:
+- "best/free interview scheduling software": vendor listicles.
+- No-show how-tos: blogs (Indeed, Harver).
+- How to automate panel interview scheduling: a candidate blog post.
+- Zapier, Make and n8n scheduling templates: belong on the platform pages.

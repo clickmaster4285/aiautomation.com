@@ -30,3 +30,5 @@ Page: /industries/ai-automation-for-ecommerce. Rewritten 8 December 2026 as a pi
 
 
 **11 Dec 2026, research-based update:** fresh SERP and competitor analysis (8 queries, 5 competitors; vendor blogs and marketplaces hold every top 10) in 02. Added: WISMO, chatbot vs AI agent, how success is measured against the store's baseline (process paragraph plus a new FAQ, 14 FAQs in total). Not added, needs the owner: timelines in weeks, support terms after launch (the at-a-glance section already says 'support after launch', which the homepage sign-off S-9 has not approved yet), Amazon builds, stock sync scope, proof, prices. Score 100.
+
+**11 Dec 2026, site audit:** this page is now the only one targeting "AI automation for ecommerce" and the equivalent "AI e-commerce automation" / "ecommerce automation" terms. The product hub was moved to "AI product data and catalog automation". The two links from this page to the hub now use that anchor. Nothing else changed.

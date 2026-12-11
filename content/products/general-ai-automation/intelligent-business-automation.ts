@@ -179,7 +179,7 @@ export const intelligentBusinessAutomation: ProductPageContent = {
     eyebrow: 'What You Gain',
     heading: 'What a Well-Designed Split Gives Your Team',
     intro:
-      'The point is not to remove people. It is to stop spending their time on steps a rule or a model can do, so their attention goes where it matters.',
+      'The point is not to remove people. It is to stop spending their time on steps a rule or a model can do, so their attention goes where it matters. That is where intelligent automation creates business value: more cases handled without a person, fewer errors reaching customers, and decisions that can be explained afterwards.',
     items: [
       { title: 'More of the Work Handled', description: 'The automation no longer stops at the first case that does not fit a rule.' },
       { title: 'Fewer Confident Mistakes', description: 'Cases that fail a check go to a person instead of being guessed.' },
@@ -322,7 +322,7 @@ export const intelligentBusinessAutomation: ProductPageContent = {
     },
     {
       eyebrow: 'Worked Example',
-      heading: 'Example: A Distributor’s Shared Orders Inbox',
+      heading: 'Intelligent Automation Example: A Distributor’s Shared Orders Inbox',
       accentWords: 3,
       paragraphs: [
         'This is an illustration of how we would design the split, not a client case. A distributor of catering equipment with about 30 staff receives order changes, delivery questions, returns and quote requests in one shared inbox, mostly as free-text emails, some with PDFs attached. The team works in Microsoft 365, keeps orders in its ERP and uses a help desk for customer cases.',
@@ -372,7 +372,7 @@ export const intelligentBusinessAutomation: ProductPageContent = {
     heading: 'Tools We Build Intelligent Automation With',
     paragraphs: [
       'We build in the platforms you already pay for where they can do the job: Zapier, Make, n8n or Power Automate for the workflow, with AI models from OpenAI, Anthropic or Google, and your CRM, help desk, ERP and email as the systems of record. Each connection depends on the system offering an API or integration, which is confirmed during discovery.',
-      'Where the AI needs to reach company data or several systems at once, the connection work itself is covered on our [AI integration services](/products/general-ai-automation/ai-integration-services) page. Older systems without an API can sometimes be reached through files or screen automation, decided case by case.',
+      'Where the AI needs to reach company data or several systems at once, the connection work itself is covered on our [AI integration services](/products/general-ai-automation/ai-integration-services) page. Older systems without an API can sometimes be reached through files or screen automation, decided case by case. Document-heavy steps use [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing), and screen automation is covered by our [robotic process automation](/services/robotic-process-automation) service.',
     ],
     groups: [
       { label: 'Workflow Platforms', items: ['Zapier', 'Make', 'n8n', 'Power Automate'] },
@@ -400,9 +400,9 @@ export const intelligentBusinessAutomation: ProductPageContent = {
     eyebrow: 'Getting Started',
     heading: 'How We Design and Build It',
     intro:
-      'It starts with a [free automation audit](/free-automation-audit), where we look at one process, its exceptions and who decides what. Projects then follow the same steps as our [AI process automation services](/services/ai-automation), and you approve the design before anything is built.',
+      'Our intelligent automation services start with a [free automation audit](/free-automation-audit), where we look at one process, its exceptions and who decides what. Projects then follow the same steps as our [AI process automation services](/services/ai-automation), and you approve the design before anything is built.',
     steps: [
-      { title: 'Discovery', description: 'The process, the systems, the people involved and a set of real cases, including the awkward ones.' },
+      { title: 'Discovery', description: 'Process discovery: which process to automate first, then its systems, the people involved and a set of real cases, including the awkward ones.' },
       { title: 'Design', description: 'The rules, AI and people split, the checks, the exception paths, the approvals and the log, written down for you to approve.' },
       { title: 'Build', description: 'Workflows, AI instructions and review screens, built in your accounts.' },
       { title: 'Test on Past Cases', description: 'Your past cases run through; results measured; any thresholds set from the results.' },
@@ -438,6 +438,11 @@ export const intelligentBusinessAutomation: ProductPageContent = {
       question: 'How is it different from RPA?',
       answer:
         'RPA follows fixed steps on screens and works when input is predictable. Intelligent business automation adds AI to read messy input and people to decide uncertain or important cases. RPA can still be one part of the build, for a system with no API.',
+    },
+    {
+      question: 'What technologies are used in intelligent automation?',
+      answer:
+        'Usually a mix: a workflow platform such as Zapier, Make, n8n or Power Automate to run the steps, AI models to read and draft, intelligent document processing for forms and attachments, robotic process automation for systems with no API, and process mining or a simple step-by-step review to find which processes to automate. We use only the parts a process needs.',
     },
     {
       question: 'What is human-in-the-loop automation?',
@@ -477,7 +482,7 @@ export const intelligentBusinessAutomation: ProductPageContent = {
     {
       question: 'Which processes suit intelligent automation?',
       answer:
-        'Processes with many similar requests that arrive in varied, free-text form, plus a steady share of exceptions: shared inboxes, request intake and document-heavy back-office work. If every input is structured and every answer is clear, rules alone are usually better.',
+        'Intelligent automation solutions suit processes with many similar requests that arrive in varied, free-text form, plus a steady share of exceptions: shared inboxes, request intake and document-heavy back-office work. If every input is structured and every answer is clear, rules alone are usually better.',
     },
     {
       question: 'Who owns the automation once it is built?',

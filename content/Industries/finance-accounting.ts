@@ -4,11 +4,15 @@
 // Audience: BOTH in-house finance departments (corporate and small business) and accounting firms (bookkeeping, tax,
 // general, audit, outsourced finance, payroll bureaus). Sections are labelled "Finance teams:" or "Accounting firms:"
 // in their eyebrows, which drive the on-page contents bar.
-// Primary keyword: "AI automation for finance and accounting" (matches the URL), with "AI automation for accounting
-// firms", "AI automation for finance teams", finance department automation, accounting firm / practice / CPA /
+// Primary keyword (changed 11 Dec 2026, site audit): "AI automation for accounting firms", with "AI automation for
+// finance teams", "accounting firm automation", finance department automation, accounting firm / practice / CPA /
 // bookkeeping firm / tax practice automation, "AI for accountants", accounting workflow automation and financial
 // workflow automation.
-// NOT targeted here (owned elsewhere, linked instead): "finance automation", "finance and accounting automation",
+// "AI automation for finance and accounting" is no longer the target: a search check on 11 Dec 2026 showed it returns the
+// same results as "AI finance and accounting automation" (/products/ai-finance-accounting), so the two pages competed.
+// "AI automation for accounting firms" returns a different, firm-focused set (Ramp, Tallyfy, TaxDome, AccountingWEB).
+// See seo-content/site-audit-2026-12-11/05-cannibalization.md.
+// NOT targeted here (owned elsewhere, linked instead): "AI automation for finance and accounting", "finance automation", "finance and accounting automation",
 // "accounting automation software" (/products/ai-finance-accounting); "AI accounting automation", automated bank
 // reconciliation, month-end close automation (ai-accounting-automation); accounts payable automation, invoice
 // processing (ai-invoice-processing-software); expense management automation (ai-expense-management-software);
@@ -42,21 +46,21 @@ export const financeAccounting: ServiceContent = {
   template: 'pillar',
   faqSchema: true,
   ogImage: `${IMG}/og.webp`,
-  title: 'AI Automation for Finance and Accounting | Clickmasters',
+  title: 'AI Automation for Accounting Firms | Clickmasters',
   metaDescription:
-    'AI automation for finance and accounting, for in-house finance teams and accounting firms: what to automate first, what stays with people, the rules that apply.',
+    'AI automation for accounting firms and in-house finance teams: onboarding, document chasing, coding and review queues, what stays with people, the rules.',
   keywords:
-    'ai automation for finance and accounting, ai automation for accounting firms, ai automation for finance teams, finance department automation, accounting firm automation, accounting practice automation, cpa firm automation, bookkeeping firm automation, tax practice automation, ai for accountants, accounting workflow automation, financial workflow automation, automated accounting workflows',
+    'ai automation for accounting firms, ai automation for finance teams, finance department automation, accounting firm automation, accounting practice automation, cpa firm automation, bookkeeping firm automation, tax practice automation, ai for accountants, accounting workflow automation, financial workflow automation, automated accounting workflows',
   sections: [
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Automation for Finance and Accounting Teams',
+      heading: 'AI Automation for Accounting Firms and Finance Teams',
       subheading:
-        'AI automation for finance and accounting takes the repeatable work off two kinds of team: in-house finance departments handling payables, receivables, reconciliations and the close, and accounting firms onboarding clients, chasing documents and queuing work for review. We build it in the accounting, ERP and practice management tools you already run. AI reads and drafts, rules check, workflows route, and approvals, payments, advice and sign-off stay with qualified people.',
+        'AI automation for accounting firms and finance teams takes the repeatable work off two kinds of team: accounting firms onboarding clients, chasing documents and queuing work for review, and in-house finance departments handling payables, receivables, reconciliations and the close. We build it in the accounting, ERP and practice management tools you already run. AI reads and drafts, rules check, workflows route, and approvals, payments, advice and sign-off stay with qualified people.',
       stats: [
-        { label: 'FINANCE TEAMS', value: 'Payables, reconciliations and the close prepared' },
         { label: 'ACCOUNTING FIRMS', value: 'Onboarding, documents and review queues moving' },
+        { label: 'FINANCE TEAMS', value: 'Payables, reconciliations and the close prepared' },
         { label: 'THE LINE', value: 'No payments, advice or sign-off automated' },
         { label: 'START', value: 'Free audit before anything is built' },
       ],
@@ -71,9 +75,9 @@ export const financeAccounting: ServiceContent = {
       type: 'text',
       eyebrow: 'At a glance',
       tone: 'ink',
-      heading: 'AI Automation for Finance and Accounting at a Glance',
+      heading: 'AI Automation for Accounting Firms and Finance Teams at a Glance',
       content: [
-        'AI automation for finance and accounting means using AI, rules and integrations together on the routine work of a finance function. AI reads documents and drafts; rules check numbers, matches and policies; integrations move approved data between systems; and authorised people make every financial decision. Clickmasters is an automation agency, not an accounting software vendor. We design and build these workflows in the tools you already use, and you own them.',
+        'AI automation for accounting firms and finance teams means using AI, rules and integrations together on routine finance and accounting work. AI reads documents and drafts; rules check numbers, matches and policies; integrations move approved data between systems; and authorised people make every financial decision. Clickmasters is an automation agency, not an accounting software vendor. We design and build these workflows in the tools you already use, and you own them.',
         '• **What it covers for finance teams:** supplier invoice intake and matching, approval routing, receivables follow-up, bank reconciliation preparation, expenses, month-end close coordination, reporting and budget monitoring.\n• **What it covers for accounting firms:** intake, identity and anti-money-laundering checks, engagement letters, document requests, suggested coding and reconciliation matches, review queues, deadlines, client status updates and billing.\n• **What it never does:** approve or send a payment, change bank details, make a credit decision, give tax or accounting advice, decide whether a client passes due diligence, sign off accounts, returns or the close, or file with a tax authority.\n• **What shapes it:** internal controls and segregation of duties, client confidentiality, the FTC Safeguards Rule for US tax preparers, consent rules on tax return information, IRS e-signature rules, UK money laundering rules, Making Tax Digital and GDPR.\n• **How it starts:** a free audit of where work waits, which systems hold the truth and which steps need a qualified person.',
       ],
     },
@@ -567,10 +571,10 @@ export const financeAccounting: ServiceContent = {
     // ========== FAQ ==========
     {
       type: 'faq',
-      heading: 'AI Automation for Finance and Accounting FAQs',
+      heading: 'AI Automation for Accounting Firms and Finance Teams: FAQs',
       items: [
         {
-          title: 'What is AI automation for finance and accounting?',
+          title: 'What is AI automation for accounting firms and finance teams?',
           description:
             'It is the use of AI, rules and integrations on the routine work of finance teams and accounting firms. AI reads documents and drafts; rules check numbers, matches and policies; integrations move approved data between systems; and authorised people approve, advise and sign off. Clickmasters builds it in the tools you already run.',
         },

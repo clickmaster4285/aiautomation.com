@@ -161,7 +161,7 @@ export const aiWorkflowAutomation: ServiceContent = {
           title: 'Finance and accounting',
           columns: [
             'Invoice and receipt intake prepared for review, client document chasing, and month-end reminders and checklists.',
-            '[AI automation for finance and accounting](/industries/ai-automation-for-finance-accounting)',
+            '[AI automation for accounting firms](/industries/ai-automation-for-finance-accounting)',
           ],
         },
         {
