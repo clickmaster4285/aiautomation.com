@@ -278,6 +278,10 @@ export const NAV_MENUS: NavMenu[] = [
           { label: 'AI Automation Blog', href: '/blog', description: 'All guides and articles', icon: Newspaper },
           { label: 'n8n vs Zapier vs Make', href: '/blog/n8n-vs-zapier-vs-make', description: 'Which platform fits your team', icon: GitCompare },
           { label: 'AI Agents vs Workflow Automation', href: '/blog/ai-agents-vs-workflow-automation', description: 'When an agent is worth it', icon: Brain },
+          { label: 'AI Agents vs AI Assistants', href: '/blog/ai-agents-vs-ai-assistants', description: 'Which one a task needs', icon: MessageSquare },
+          { label: 'Sales vs Marketing Automation', href: '/blog/sales-automation-vs-marketing-automation', description: 'Where the handoff sits', icon: TrendingUp },
+          { label: 'CRM and ERP Integration', href: '/blog/crm-erp-integration', description: 'Who owns which data', icon: Plug },
+          { label: 'Workflow Automation ROI', href: '/blog/workflow-automation-roi', description: 'Whether a workflow pays back', icon: BarChart3 },
         ],
       },
       {

@@ -5,9 +5,10 @@
 // Primary keyword: "AI automation for ecommerce", with "AI automation for ecommerce businesses", "ecommerce
 // automation services", "AI automation for online stores", "ecommerce workflow automation", "ecommerce operations
 // automation" and "ecommerce business automation".
-// NOT targeted here (owned elsewhere, linked instead): /products/ai-ecommerce-automation owns "AI e-commerce
-// automation", "ecommerce automation", "AI for online stores", "Shopify automation" and "ecommerce automation
-// agency"; its children own software, order processing, inventory, recommendations and shopping assistant terms;
+// Since the 11 Dec 2026 site audit this page also owns "AI e-commerce automation", "ecommerce automation",
+// "AI for online stores" and "ecommerce automation agency" (they return the same results as the primary).
+// NOT targeted here (owned elsewhere, linked instead): /products/ai-ecommerce-automation owns "AI product data and
+// catalog automation", catalog enrichment and "Shopify automation"; its children own software, order processing, inventory, recommendations and shopping assistant terms;
 // /solutions/customer-support-automation and /solutions/marketing-automation own support and marketing automation.
 // The /solutions/*/for-ecommerce pages are noindexed and not linked.
 // Scope rules shared with the product hub: real-time stock sync, WMS, automatic purchase orders, carrier
@@ -66,7 +67,7 @@ export const ecommerce: ServiceContent = {
       tone: 'ink',
       heading: 'AI Automation for E-commerce Businesses at a Glance',
       content: [
-        '• **What we offer:** e-commerce automation services, from the audit to design, build, integration and support after launch.\n• **What it covers:** order and fulfilment updates, customer questions, returns and refunds, catalogue upkeep, and review, back-in-stock and lifecycle email.\n• **What it connects:** your store platform, help desk, email and SMS platform, accounting tool, marketplaces and spreadsheets, through their built-in features, APIs and webhooks.\n• **What stays with a person:** refunds outside policy, fraud decisions, pricing, supplier commitments, compensation and any customer who is upset.\n• **Where to start:** a [free automation audit](/free-automation-audit). For the software side of the same work, see [AI e-commerce automation](/products/ai-ecommerce-automation).',
+        '• **What we offer:** e-commerce automation services, from the audit to design, build, integration and support after launch.\n• **What it covers:** order and fulfilment updates, customer questions, returns and refunds, catalogue upkeep, and review, back-in-stock and lifecycle email.\n• **What it connects:** your store platform, help desk, email and SMS platform, accounting tool, marketplaces and spreadsheets, through their built-in features, APIs and webhooks.\n• **What stays with a person:** refunds outside policy, fraud decisions, pricing, supplier commitments, compensation and any customer who is upset.\n• **Where to start:** a [free automation audit](/free-automation-audit). For the software side of the same work, starting with your product data, see [AI product data and catalog automation](/products/ai-ecommerce-automation).',
       ],
     },
 
@@ -182,7 +183,7 @@ export const ecommerce: ServiceContent = {
         {
           title: 'AI agents and chat',
           columns: [
-            'Conversations that look up orders and policies within set permissions.',
+            'Conversations that look up orders and policies within set permissions. Unlike a scripted chatbot that follows fixed menus, an AI agent can understand free text, look things up and take limited actions.',
             'A chat assistant answers "where is my order?" from live data and hands off when unsure.',
             'Refunds, fraud, pricing or supplier decisions on its own.',
           ],
@@ -217,7 +218,7 @@ export const ecommerce: ServiceContent = {
       columns: ['Workflow', 'Trigger and data', 'Steps and systems', 'Exceptions and who approves', 'What changes for the team'],
       items: [
         {
-          title: 'Order status ("where is my order?")',
+          title: 'Order status ("where is my order?", or WISMO)',
           columns: [
             'A customer message; order and tracking data from the store and carrier.',
             'The message is matched to the order, the live status and tracking link are pulled, and a reply is sent or drafted in the help desk.',
@@ -485,7 +486,7 @@ export const ecommerce: ServiceContent = {
       tone: 'paper',
       heading: 'How We Automate an Online Store: Six Phases, Each With a Gate',
       content: [
-        'Every project follows the same six phases. Each one ends with a gate you sign off before the next begins, and nothing goes live in your store without your approval. How long it takes depends on the number of processes and tools and the state of your data, so the timeline is agreed in the proposal. We avoid switching on new automations during your peak trading weeks.',
+        'Every project follows the same six phases. Each one ends with a gate you sign off before the next begins, and nothing goes live in your store without your approval. How long it takes depends on the number of processes and tools and the state of your data, so the timeline is agreed in the proposal. We avoid switching on new automations during your peak trading weeks. Before launch we agree how success will be measured, such as first-response time, the share of questions resolved without a person, refund handling time and error rate, and record your current figures so the results are compared with your own baseline.',
       ],
       figure: fig(
         'process-phases',
@@ -543,7 +544,7 @@ export const ecommerce: ServiceContent = {
       tone: 'paper',
       heading: 'Related E-commerce Solutions, Products and Platforms',
       content: [
-        '• **E-commerce software:** [AI e-commerce automation](/products/ai-ecommerce-automation), [AI order processing automation](/products/ai-ecommerce-automation/ai-order-processing-automation), [AI inventory management software](/products/ai-ecommerce-automation/ai-inventory-management-software), [AI shopping assistants](/products/ai-ecommerce-automation/ai-shopping-assistant) and [AI product recommendation software](/products/ai-ecommerce-automation/ai-product-recommendation-software).\n• **The jobs in depth:** [customer support automation](/solutions/customer-support-automation), [AI chatbots](/solutions/ai-chatbots), [marketing automation](/solutions/marketing-automation), [invoice automation](/solutions/invoice-automation) and [reporting automation](/solutions/reporting-automation).\n• **Platforms we build on:** [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services), [n8n](/platforms/n8n-automation-services) and [Airtable](/platforms/airtable-automation-services).\n• **Connecting systems:** [data and integration services](/services/data-and-integration) and [AI workflow automation](/services/ai-workflow-automation).',
+        '• **E-commerce software:** [AI product data and catalog automation](/products/ai-ecommerce-automation), [AI order processing automation](/products/ai-ecommerce-automation/ai-order-processing-automation), [AI inventory management software](/products/ai-ecommerce-automation/ai-inventory-management-software), [AI shopping assistants](/products/ai-ecommerce-automation/ai-shopping-assistant) and [AI product recommendation software](/products/ai-ecommerce-automation/ai-product-recommendation-software).\n• **The jobs in depth:** [customer support automation](/solutions/customer-support-automation), [AI chatbots](/solutions/ai-chatbots), [marketing automation](/solutions/marketing-automation), [invoice automation](/solutions/invoice-automation) and [reporting automation](/solutions/reporting-automation).\n• **Platforms we build on:** [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services), [n8n](/platforms/n8n-automation-services) and [Airtable](/platforms/airtable-automation-services).\n• **Connecting systems:** [data and integration services](/services/data-and-integration) and [AI workflow automation](/services/ai-workflow-automation).',
       ],
     },
 
@@ -601,6 +602,11 @@ export const ecommerce: ServiceContent = {
           title: 'How long does implementation take?',
           description:
             'It depends on the number of processes and tools, and how clean your order and product data is. A single delay-notice rule is much quicker than returns across several channels. The timeline is agreed in the proposal, and new automations are launched outside your peak weeks.',
+        },
+        {
+          title: 'How do you measure whether e-commerce automation is working?',
+          description:
+            'We agree the measures before launch and record your current figures, so results are compared with your own store rather than an industry average. Typical measures are first-response time, the share of order and returns questions resolved without a person, how often customers ask again, refund handling time, errors and hand-offs. We review them after launch and adjust rules, wording and hand-off points.',
         },
         {
           title: 'How is customer data protected?',

@@ -42,3 +42,7 @@
 2. Decide on the duplicate sales and marketing service pages, and on the "1M+ / 3.2x" stats (file 05).
 3. Add links back from the five child pages.
 4. Check keyword volume in Search Console after 4–6 weeks.
+
+## Blog support (11 Dec 2026)
+
+New post /blog/sales-automation-vs-marketing-automation supports this page (informational comparison; this page keeps the commercial terms). A Guides link to it was added to the page's Related section. Research: seo-content/blog-sales-automation-vs-marketing-automation-seo/README.md.

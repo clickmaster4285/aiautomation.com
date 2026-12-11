@@ -4,11 +4,15 @@
 // Audience: BOTH in-house finance departments (corporate and small business) and accounting firms (bookkeeping, tax,
 // general, audit, outsourced finance, payroll bureaus). Sections are labelled "Finance teams:" or "Accounting firms:"
 // in their eyebrows, which drive the on-page contents bar.
-// Primary keyword: "AI automation for finance and accounting" (matches the URL), with "AI automation for accounting
-// firms", "AI automation for finance teams", finance department automation, accounting firm / practice / CPA /
+// Primary keyword (changed 11 Dec 2026, site audit): "AI automation for accounting firms", with "AI automation for
+// finance teams", "accounting firm automation", finance department automation, accounting firm / practice / CPA /
 // bookkeeping firm / tax practice automation, "AI for accountants", accounting workflow automation and financial
 // workflow automation.
-// NOT targeted here (owned elsewhere, linked instead): "finance automation", "finance and accounting automation",
+// "AI automation for finance and accounting" is no longer the target: a search check on 11 Dec 2026 showed it returns the
+// same results as "AI finance and accounting automation" (/products/ai-finance-accounting), so the two pages competed.
+// "AI automation for accounting firms" returns a different, firm-focused set (Ramp, Tallyfy, TaxDome, AccountingWEB).
+// See seo-content/site-audit-2026-12-11/05-cannibalization.md.
+// NOT targeted here (owned elsewhere, linked instead): "AI automation for finance and accounting", "finance automation", "finance and accounting automation",
 // "accounting automation software" (/products/ai-finance-accounting); "AI accounting automation", automated bank
 // reconciliation, month-end close automation (ai-accounting-automation); accounts payable automation, invoice
 // processing (ai-invoice-processing-software); expense management automation (ai-expense-management-software);
@@ -42,21 +46,21 @@ export const financeAccounting: ServiceContent = {
   template: 'pillar',
   faqSchema: true,
   ogImage: `${IMG}/og.webp`,
-  title: 'AI Automation for Finance and Accounting | Clickmasters',
+  title: 'AI Automation for Accounting Firms | Clickmasters',
   metaDescription:
-    'AI automation for finance and accounting, for in-house finance teams and accounting firms: what to automate first, what stays with people, the rules that apply.',
+    'AI automation for accounting firms and in-house finance teams: onboarding, document chasing, coding and review queues, what stays with people, the rules.',
   keywords:
-    'ai automation for finance and accounting, ai automation for accounting firms, ai automation for finance teams, finance department automation, accounting firm automation, accounting practice automation, cpa firm automation, bookkeeping firm automation, tax practice automation, ai for accountants, accounting workflow automation, financial workflow automation, automated accounting workflows',
+    'ai automation for accounting firms, ai automation for finance teams, finance department automation, accounting firm automation, accounting practice automation, cpa firm automation, bookkeeping firm automation, tax practice automation, ai for accountants, accounting workflow automation, financial workflow automation, automated accounting workflows',
   sections: [
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Automation for Finance and Accounting Teams',
+      heading: 'AI Automation for Accounting Firms and Finance Teams',
       subheading:
-        'AI automation for finance and accounting takes the repeatable work off two kinds of team: in-house finance departments handling payables, receivables, reconciliations and the close, and accounting firms onboarding clients, chasing documents and queuing work for review. We build it in the accounting, ERP and practice management tools you already run. AI reads and drafts, rules check, workflows route, and approvals, payments, advice and sign-off stay with qualified people.',
+        'AI automation for accounting firms and finance teams takes the repeatable work off two kinds of team: accounting firms onboarding clients, chasing documents and queuing work for review, and in-house finance departments handling payables, receivables, reconciliations and the close. We build it in the accounting, ERP and practice management tools you already run. AI reads and drafts, rules check, workflows route, and approvals, payments, advice and sign-off stay with qualified people.',
       stats: [
-        { label: 'FINANCE TEAMS', value: 'Payables, reconciliations and the close prepared' },
         { label: 'ACCOUNTING FIRMS', value: 'Onboarding, documents and review queues moving' },
+        { label: 'FINANCE TEAMS', value: 'Payables, reconciliations and the close prepared' },
         { label: 'THE LINE', value: 'No payments, advice or sign-off automated' },
         { label: 'START', value: 'Free audit before anything is built' },
       ],
@@ -71,9 +75,9 @@ export const financeAccounting: ServiceContent = {
       type: 'text',
       eyebrow: 'At a glance',
       tone: 'ink',
-      heading: 'AI Automation for Finance and Accounting at a Glance',
+      heading: 'AI Automation for Accounting Firms and Finance Teams at a Glance',
       content: [
-        'AI automation for finance and accounting means using AI, rules and integrations together on the routine work of a finance function. AI reads documents and drafts; rules check numbers, matches and policies; integrations move approved data between systems; and authorised people make every financial decision. Clickmasters is an automation agency, not an accounting software vendor. We design and build these workflows in the tools you already use, and you own them.',
+        'AI automation for accounting firms and finance teams means using AI, rules and integrations together on routine finance and accounting work. AI reads documents and drafts; rules check numbers, matches and policies; integrations move approved data between systems; and authorised people make every financial decision. Clickmasters is an automation agency, not an accounting software vendor. We design and build these workflows in the tools you already use, and you own them.',
         '• **What it covers for finance teams:** supplier invoice intake and matching, approval routing, receivables follow-up, bank reconciliation preparation, expenses, month-end close coordination, reporting and budget monitoring.\n• **What it covers for accounting firms:** intake, identity and anti-money-laundering checks, engagement letters, document requests, suggested coding and reconciliation matches, review queues, deadlines, client status updates and billing.\n• **What it never does:** approve or send a payment, change bank details, make a credit decision, give tax or accounting advice, decide whether a client passes due diligence, sign off accounts, returns or the close, or file with a tax authority.\n• **What shapes it:** internal controls and segregation of duties, client confidentiality, the FTC Safeguards Rule for US tax preparers, consent rules on tax return information, IRS e-signature rules, UK money laundering rules, Making Tax Digital and GDPR.\n• **How it starts:** a free audit of where work waits, which systems hold the truth and which steps need a qualified person.',
       ],
     },
@@ -163,7 +167,7 @@ export const financeAccounting: ServiceContent = {
       content: [
         'Accounting firm automation looks much the same whether the firm is a CPA firm, a bookkeeping firm or a tax practice, because the work is recurring and deadline-driven. The same client comes back every month, quarter or year, and every job follows a pattern the firm already knows. That makes most of the admin around it predictable, which is what automation needs. The work sits in two halves:',
         '• **Taking on a client.** An enquiry arrives. Someone checks the scope, collects identity documents, runs due diligence, drafts an engagement letter, chases the signature, sets up the portal and client record, and schedules the recurring jobs and deadlines. Each step touches a different system and most of the details are typed more than once.\n• **Doing the work.** Documents are requested and chased, often several times. Transactions are coded and accounts reconciled. Work goes to a reviewer, comes back with notes, and goes out for client approval and signature. Then the job is filed, invoiced and closed, while the client emails to ask where things are.',
-        'Most of those steps repeat for every client and follow rules the firm already uses. The waiting between them is where the hours go and where clients notice. The judgements, such as whether a client is acceptable, how a transaction should be treated or whether a return is ready, are where automation should stop.',
+        'Most of those steps repeat for every client and follow rules the firm already uses. The waiting between them is where the hours go and where clients notice. The judgements, such as whether a client is acceptable, how a transaction should be treated or whether a return is ready, are where automation should stop. Taking the chasing and retyping off your staff frees their time for review and advisory work. How much time depends on your volumes, so the audit estimates it from your own figures rather than promising a number.',
       ],
       figure: fig(
         'firm-workload',
@@ -280,7 +284,7 @@ export const financeAccounting: ServiceContent = {
       content: [
         '**Accounts payable.** Most of the time in payables goes on getting a supplier invoice from an inbox into the ledger, correctly and once:',
         '• **Intake and extraction.** Invoices arriving by email, supplier portal or upload are picked up in one place, and the invoice number, supplier, dates, amounts, tax, line items and any purchase order reference are extracted.\n• **Supplier and duplicate checks.** The supplier is matched to your vendor records, and an invoice number the same supplier has sent before is stopped before it is entered twice.\n• **Matching.** Where purchase orders are used, the invoice is compared with the order, and with the goods receipt for three-way matching where your system records receipts. Differences beyond your tolerances go to an exception queue with the reason shown.\n• **Approval routing.** Invoices are routed to the budget holder or approver your rules name, by amount, department or entity, with reminders and escalation when they wait.\n• **Posting after approval.** Only approved invoices are posted to the accounting system as bills, with the original document attached.\n• **Never automated.** Approving an invoice on a person’s behalf, releasing a payment, and changing supplier bank details. A bank detail change always goes to a person, who confirms it by phone on a number already on file.',
-        'The invoice side is covered in depth by our [AI invoice processing software](/products/ai-finance-accounting/ai-invoice-processing-software) page and the [invoice automation](/solutions/invoice-automation) solution.',
+        'The invoice side is covered in depth by our [AI invoice processing software](/products/ai-finance-accounting/ai-invoice-processing-software) page and the [invoice automation](/solutions/invoice-automation) solution. This is different from buying a separate AP software product or outsourcing payables to a service provider: we build the workflow around the accounting system and approval rules you already have, and your team keeps every approval.',
         '**Accounts receivable.** Receivables work is mostly follow-up:',
         '• **Invoices from approved records.** Customer invoices are generated from approved orders, contracts or time records, not typed again.\n• **Reminders and tracking.** Payment reminders go out on an agreed schedule, outstanding invoices are tracked by customer and age, and payment status updates when money is matched.\n• **Queries and escalation.** Customer questions about invoices are routed to the right person, and overdue accounts are escalated to the credit controller or account owner at agreed points.\n• **Reporting.** Receivables are reported by customer, age and owner from the ledger, not from a spreadsheet.\n• **Never automated.** Credit limits, payment plans, write-offs and any change to where customers pay. Automation does not make credit decisions.',
         'Receivables and the connections between your CRM and accounting system are covered on [AI financial automation](/products/ai-finance-accounting/ai-financial-automation).',
@@ -567,10 +571,10 @@ export const financeAccounting: ServiceContent = {
     // ========== FAQ ==========
     {
       type: 'faq',
-      heading: 'AI Automation for Finance and Accounting FAQs',
+      heading: 'AI Automation for Accounting Firms and Finance Teams: FAQs',
       items: [
         {
-          title: 'What is AI automation for finance and accounting?',
+          title: 'What is AI automation for accounting firms and finance teams?',
           description:
             'It is the use of AI, rules and integrations on the routine work of finance teams and accounting firms. AI reads documents and drafts; rules check numbers, matches and policies; integrations move approved data between systems; and authorised people approve, advise and sign off. Clickmasters builds it in the tools you already run.',
         },
@@ -638,6 +642,21 @@ export const financeAccounting: ServiceContent = {
           title: 'Does Section 7216 affect automation?',
           description:
             'It can. Preparers generally need the taxpayer’s knowing and voluntary consent, in the form set by Revenue Procedure 2013-14, to use or disclose return information for other purposes, and consent before disclosure to a preparer outside the US. Your counsel confirms whether a new tool needs consent.',
+        },
+        {
+          title: 'How accurate is AI at reading invoices and financial documents?',
+          description:
+            'It depends on the documents: clean digital invoices read more reliably than scans, photos or unusual layouts. So we do not quote a single accuracy figure. Every extracted value is checked before it is used: totals must add up, the supplier must match your records, and the invoice must not be a duplicate. Anything that fails a check or that the model is unsure about goes to a person. In testing we run your own documents through the workflow and measure how often reviewers have to correct it.',
+        },
+        {
+          title: 'Is our clients\' financial data used to train AI models?',
+          description:
+            'It depends on the AI provider, the plan and the settings, and the terms for consumer chat apps and business API plans often differ. During discovery we check the current terms of each AI provider in the workflow, choose a plan and settings where your data is not used for training, and record that in the documentation. Only the fields a task needs are sent to the model.',
+        },
+        {
+          title: 'How long does finance automation implementation take?',
+          description:
+            'It depends on how many processes and approval paths are involved, which systems need connecting, how quickly access is granted and whether AI steps are needed. Firms with a busy season usually build before it starts rather than during it. The timeline is set in your proposal after discovery, and workflows are switched on in stages, with closer human checks at first.',
         },
         {
           title: 'How much does finance automation implementation cost?',

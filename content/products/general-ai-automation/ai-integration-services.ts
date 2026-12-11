@@ -134,9 +134,9 @@ export const aiIntegrationServices: ProductPageContent = {
     eyebrow: 'Routes',
     heading: 'Three Routes to a Model, and When to Use Each',
     paragraphs: [
-      'There are three ways to bring a model into your systems. The first is the AI already built into software you pay for: CRM assistants, help desk AI, Microsoft 365 Copilot. It needs no integration work and inherits the vendor’s permissions, but it only works inside that product. Our page on [AI-powered business software](/products/general-ai-automation/ai-powered-business-software) covers this route.',
-      'The second is calling a model provider’s API directly: OpenAI, Anthropic or Google. This gives the most choice of models and features and the least setup. The third is reaching the same kinds of models through your cloud platform: Microsoft Foundry on Azure, Amazon Bedrock on AWS or Vertex AI on Google Cloud. It suits businesses that already run on that cloud and want the model under the same contracts, billing, network and access controls as everything else.',
-      'Most of our integrations use the second or third route, and many mix in the first where the built-in AI already does the job. If a project needs substantial new code, such as a connector for a system with no integration, the build-and-own questions are covered on our [custom AI automation software](/products/general-ai-automation/custom-ai-automation-software) page.',
+      'There are three ways to bring a model into your systems. The first is the AI already built into software you pay for: CRM assistants, help desk AI, Microsoft Copilot in Microsoft 365. It needs no integration work and inherits the vendor’s permissions, but it only works inside that product. Our page on [AI-powered business software](/products/general-ai-automation/ai-powered-business-software) covers this route.',
+      'The second is AI API integration with a model provider directly: OpenAI, Anthropic or Google. This gives the most choice of models and features and the least setup. The third is reaching the same kinds of models through your cloud platform: Microsoft Foundry on Azure, Amazon Bedrock on AWS or Gemini Enterprise Agent Platform (formerly Vertex AI) on Google Cloud. It suits businesses that already run on that cloud and want the model under the same contracts, billing, network and access controls as everything else.',
+      'Many integrations use the second or third route, often mixed with the first where the built-in AI already does the job. If a project needs substantial new code, such as a connector for a system with no integration, the build-and-own questions are covered on our [custom AI automation software](/products/general-ai-automation/custom-ai-automation-software) page.',
     ],
     points: [
       { title: 'Built-in AI', description: 'No integration work, the vendor’s permissions, but limited to one product.' },
@@ -239,7 +239,7 @@ export const aiIntegrationServices: ProductPageContent = {
       heading: 'CRM AI Integration and Writing Back Safely',
       accentWords: 3,
       paragraphs: [
-        'A CRM AI integration is the most common request we see, and the question behind it is often how to connect ChatGPT to a CRM. Reading is the easy half: the integration fetches the contact, company, deals and recent activity, and the model summarises them or drafts a follow-up. Writing back is where care is needed, because the CRM is the record your sales team and reports rely on.',
+        'A CRM AI integration is a common starting point, and the question behind it is often how to connect ChatGPT to a CRM. Reading is the easy half: the integration fetches the contact, company, deals and recent activity, and the model summarises them or drafts a follow-up. Writing back is where care is needed, because the CRM is the record your sales team and reports rely on.',
         'So write-back is narrow and checked. The model proposes changes in a fixed format, such as a stage, a next step or a note. Code checks each proposal: does the record exist, is the value allowed, is the change within limits? Notes and drafts can be written straight away. Changes to amounts, owners or stages can wait for a person. This is the same thinking as our [intelligent business automation](/products/general-ai-automation/intelligent-business-automation) work: the model proposes, rules and people decide.',
         'Many CRMs now include their own AI, and sometimes that is enough. Our page on [AI CRM software](/products/ai-sales-crm/ai-crm-software) covers what comes built in, and [CRM automation](/solutions/crm-automation) covers the workflows around it. An integration earns its place when the AI needs information from outside the CRM, or must act across several systems.',
       ],
@@ -257,8 +257,8 @@ export const aiIntegrationServices: ProductPageContent = {
       accentWords: 2,
       paragraphs: [
         'Models act on systems through tools. OpenAI calls this function calling and Anthropic calls it tool use, and they work the same way: you describe the functions available, the model replies with a structured request to call one, and your code decides whether to run it. The model never touches the system directly. That checkpoint is where permissions, validation and approvals live.',
-        'The Model Context Protocol (MCP) standardises how those tools are offered. Its specification describes it as an open protocol for connecting AI applications to external data sources and tools, and a growing number of systems now publish MCP servers. OpenAI’s API can connect to remote MCP servers and, by default, asks for approval before data is shared with one; its documentation advises using only remote MCP servers you trust. Anthropic offers an MCP connector in its API, currently in beta, for remote servers reached over HTTP.',
-        'MCP integration is convenient, and it needs the same scrutiny as any other connection. The specification requires remote servers that use authorisation to follow OAuth 2.1 and forbids a server from accepting tokens that were not issued to it. We check who runs each server, what tools it exposes, and what those tools can change, and we turn off the ones a task does not need. For agents that chain many tools together, see our pages on the [AI agent platform](/products/ai-agents-platforms/ai-agent-platform) stack and on [AI agent development](/products/ai-agents-platforms/ai-agent-development).',
+        'The Model Context Protocol (MCP) standardises how those tools are offered. Its specification describes it as an open protocol for connecting AI applications to external data sources and tools, and many software vendors publish MCP servers for their products. OpenAI’s API can connect to remote MCP servers and, by default, asks for approval before data is shared with one; its documentation advises using only remote MCP servers you trust. Anthropic offers an MCP connector in its API, currently in beta, for remote servers reached over HTTP.',
+        'MCP integration services are convenient, and each server needs the same scrutiny as any other connection. The specification bases authorisation for HTTP servers on OAuth 2.1 and forbids a server from accepting tokens that were not issued to it. We check who runs each server, what tools it exposes, and what those tools can change, and we turn off the ones a task does not need. For agents that chain many tools together, see our pages on the [AI agent platform](/products/ai-agents-platforms/ai-agent-platform) stack and on [AI agent development](/products/ai-agents-platforms/ai-agent-development).',
       ],
       points: [
         { title: 'Your Code Runs the Tool', description: 'The model requests; your code validates and executes.' },
@@ -307,8 +307,8 @@ export const aiIntegrationServices: ProductPageContent = {
       heading: 'Where Your Data Goes: Training, Retention and AI Data Residency',
       accentWords: 3,
       paragraphs: [
-        'Each provider sets its own terms, and they differ by product and plan. OpenAI says data sent to its API has not been used to train its models since 1 March 2023 unless you opt in. Anthropic says that by default it does not use inputs or outputs from its commercial products to train its models. Google’s Gemini API terms draw a sharp line: on unpaid services, Google may use what you submit to improve its products and human reviewers may read it, and it tells users not to submit sensitive, confidential or personal information; on paid services, it does not use prompts or responses to improve its products. Vertex AI says Google will not use your data to train models without your permission.',
-        'Cloud routes add their own commitments. Microsoft says prompts and completions in Foundry are not available to OpenAI and are not used to train foundation models without permission. AWS says Amazon Bedrock content is not used to improve the base models and is not shared with model providers. AI data residency also varies: OpenAI offers regional options for eligible API customers, including Europe, while Anthropic’s inference location setting currently offers global or US-only processing.',
+        'Each provider sets its own terms, and they differ by product and plan. OpenAI says data sent to its API has not been used to train its models since 1 March 2023 unless you opt in. Anthropic says that by default it does not use inputs or outputs from its commercial products to train its models. Google’s Gemini API terms draw a sharp line: on unpaid services, Google may use what you submit to improve its products and human reviewers may read it, and it tells users not to submit sensitive, confidential or personal information; on paid services, it does not use prompts or responses to improve its products. For Gemini Enterprise Agent Platform, formerly Vertex AI, Google says it will not use your data to train or fine-tune models without your permission.',
+        'Cloud routes add their own commitments. Microsoft says prompts and completions in Foundry are not available to OpenAI and are not used to train foundation models without permission. AWS says Amazon Bedrock content is not used to improve the base models and is not shared with model providers. AI data residency also varies: OpenAI offers regional options for eligible API customers, with storage and processing in Europe but storage only in the UK, while Anthropic’s inference location setting currently offers global or US-only processing.',
         'Under the UK GDPR, a business sending personal data to a provider must use a processor that gives sufficient guarantees, under a contract that sets out how the data is handled (Article 28). We record the provider, plan, region and retention for each integration and confirm them with you and, where needed, your data protection lead. Larger organisations usually fold this into wider [enterprise AI automation](/products/general-ai-automation/enterprise-ai-automation-solutions) governance. This is general information, not legal advice.',
       ],
       points: [
@@ -378,7 +378,7 @@ export const aiIntegrationServices: ProductPageContent = {
       { title: 'Support and Service Teams', description: 'Answers that depend on the help desk, CRM and policy library together.' },
       { title: 'Sales Operations', description: 'CRM records summarised and follow-ups drafted from activity across systems.' },
       { title: 'Finance and Operations', description: 'Documents read and checked against the ERP before anything is posted.' },
-      { title: 'Microsoft, Google or AWS Shops', description: 'Businesses that want models under their existing cloud contract.' },
+      { title: 'Microsoft, Google or AWS Shops', description: 'Businesses that want models under their existing cloud contract, often as part of enterprise AI integration.' },
       { title: 'Data-Sensitive Businesses', description: 'Firms that need provider terms, regions and access decided deliberately.' },
     ],
   },
@@ -387,14 +387,15 @@ export const aiIntegrationServices: ProductPageContent = {
     eyebrow: 'Systems',
     heading: 'Models, Systems and Connection Methods',
     paragraphs: [
-      'We connect models from OpenAI, Anthropic and Google, directly or through Microsoft Foundry, Amazon Bedrock or Vertex AI, to the systems below, where each system offers an API or integration, confirmed during discovery.',
+      'We connect models from OpenAI, Anthropic and Google, directly or through Microsoft Foundry, Amazon Bedrock or Gemini Enterprise Agent Platform, to the systems below, where each system offers an API or integration, confirmed during discovery.',
       'Connections use the system’s own API, webhooks, MCP servers where they are trustworthy and fit the task, or a workflow platform in between. Older systems without an API can sometimes be reached through file exchange or screen automation, decided case by case.',
     ],
     groups: [
       { label: 'Model Providers', items: ['OpenAI', 'Anthropic', 'Google Gemini'] },
-      { label: 'Cloud Platforms', items: ['Microsoft Foundry', 'Amazon Bedrock', 'Vertex AI'] },
+      { label: 'Cloud Platforms', items: ['Microsoft Foundry', 'Amazon Bedrock', 'Gemini Enterprise Agent Platform'] },
       { label: 'CRMs', items: ['HubSpot', 'Salesforce', 'Zoho', 'Pipedrive'] },
       { label: 'Help Desks', items: ['Zendesk', 'Freshdesk', 'Intercom'] },
+      { label: 'ERPs and Back Office', items: ['ERP systems with an API', 'Accounting software', 'Order and inventory systems'] },
       { label: 'Documents and Data', items: ['SharePoint', 'Google Drive', 'SQL databases', 'Airtable'] },
       { label: 'Connection Methods', items: ['REST APIs', 'Webhooks', 'MCP', 'n8n, Make, Zapier'] },
     ],
@@ -403,7 +404,7 @@ export const aiIntegrationServices: ProductPageContent = {
   whyUs: {
     eyebrow: 'Why Clickmasters',
     heading: 'Why Clickmasters for AI Integration',
-    intro: 'We treat an AI integration as access to your business, and design it with the same care.',
+    intro: 'What matters most in an AI integration company is how it handles access to your business. We design that access with the same care as the AI itself.',
     items: [
       { title: 'Permissions Before Prompts', description: 'Access is listed, minimised and approved before the first model call.' },
       { title: 'Provider-Neutral', description: 'OpenAI, Anthropic or Google, direct or through your cloud, chosen per task.' },
@@ -418,14 +419,14 @@ export const aiIntegrationServices: ProductPageContent = {
     intro:
       'It starts with a [free automation audit](/free-automation-audit), where we look at the task, the systems involved and the data the AI would need. If you are still deciding where AI fits at all, our [AI strategy advisory](/services/ai-strategy-advisory) service is the better first step.',
     steps: [
-      { title: 'Discovery', description: 'The task, the systems, their APIs and permissions, and the data the AI would need.' },
+      { title: 'Discovery', description: 'The consulting step: the task, the systems, their APIs and permissions, and the data the AI would need.' },
       { title: 'Design', description: 'Route to the model, identities and scopes, retrieval, write-back rules, data terms and cost limits, for your approval.' },
       { title: 'Build', description: 'Connections, functions, retrieval and checks, built in your accounts.' },
       { title: 'Test', description: 'Real examples, permission checks, injection tests and failure cases.' },
       { title: 'Launch', description: 'Read-only or draft-only first, with logging, caps and alerts on.' },
       { title: 'Monitor and Adjust', description: 'Usage, errors and outputs reviewed; access widened only when justified. Scope and terms are agreed per project.' },
     ],
-    note: 'Bring a list of the systems involved and who administers each one. Access is usually the longest step.',
+    note: 'Bring a list of the systems involved and who administers each one. Access approvals can take time, so they are worth starting early.',
   },
 
   cta: {
@@ -458,7 +459,7 @@ export const aiIntegrationServices: ProductPageContent = {
     {
       question: 'What is MCP?',
       answer:
-        'The Model Context Protocol is an open standard for offering tools and data to AI applications. Many systems now publish MCP servers. They are convenient but need vetting: who runs the server, which tools it exposes and what those tools can change.',
+        'The Model Context Protocol is an open standard for offering tools and data to AI applications. Many software vendors publish MCP servers. They are convenient but need vetting: who runs the server, which tools it exposes and what those tools can change.',
     },
     {
       question: 'What is RAG integration with company data?',
@@ -473,7 +474,7 @@ export const aiIntegrationServices: ProductPageContent = {
     {
       question: 'Can our data stay in the UK or EU?',
       answer:
-        'Sometimes. OpenAI offers regional options for eligible API customers, including Europe. Anthropic’s setting currently offers global or US-only processing. Cloud platforms have their own regions. We choose a route that meets your requirement where one exists.',
+        'Sometimes. OpenAI offers regional options for eligible API customers: storage and processing in Europe, storage only in the UK. Anthropic’s setting currently offers global or US-only processing. Cloud platforms have their own regions. We choose a route that meets your requirement where one exists.',
     },
     {
       question: 'How do you stop prompt injection?',
@@ -486,6 +487,11 @@ export const aiIntegrationServices: ProductPageContent = {
         'Model usage, any workflow platform fees and upkeep. Costs depend on volumes, how much context each call needs and which models are used. We estimate them from your volumes during scoping and set spending limits and alerts from the first day.',
     },
     {
+      question: 'How long does an AI integration project take?',
+      answer:
+        'It depends on how many systems are involved, how quickly access is approved, whether the AI only reads or also writes back, and how much testing the data needs. A read-only assistant over one system is far quicker than write-back across several. The timeline is set in your proposal after discovery, and launch starts read-only or draft-only.',
+    },
+    {
       question: 'Should we use the AI built into our CRM instead?',
       answer:
         'Often, yes. If the built-in AI does the job, it needs no integration work. An integration makes sense when the AI needs information from outside that product or must act across several systems.',
@@ -496,9 +502,14 @@ export const aiIntegrationServices: ProductPageContent = {
         'We look for another supported route, such as file exchange, a database connection or screen automation. If there is none, we will say so rather than promise a connection.',
     },
     {
+      question: 'Do we have to replace or rewrite our existing systems?',
+      answer:
+        'Usually not. An integration connects AI to the systems you already run through their APIs, webhooks or a workflow platform, so the systems stay as they are. Changes are only needed where a system has no supported way in, and then we look at file exchange, a database connection or screen automation first.',
+    },
+    {
       question: 'Who owns the integration?',
       answer:
-        'You do. It runs in your accounts, with API keys and provider contracts in your name. You own the code and documentation and pay usage costs directly to the providers.',
+        'You do. It runs in your accounts, with API keys and provider contracts in your name. You own the integration code and documentation; the models and platforms stay the providers’ products, used under their terms, and you pay usage costs directly.',
     },
   ],
 };

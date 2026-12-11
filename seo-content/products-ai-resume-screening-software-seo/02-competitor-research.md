@@ -27,3 +27,48 @@ What is AI resume screening? Is AI resume screening legal? Is AI resume screenin
 - Prompt injection in CVs (OWASP LLM01:2025).
 - Selection research (Sackett et al. 2022) on where time is better spent.
 - An openly stated position: no scoring or ranking AI, people read every application.
+
+## 11 Dec 2026, research round 2
+
+Searched with WebSearch (US results, not Google rank). No volumes or rankings are claimed.
+
+- **What the results show.** The head term and "best tools" searches are mostly vendor-written listicles, vendor product pages and G2 or SourceForge. "AI resume screening" brings up vendor explainers. Searches on bias and legality bring up research, news and law firms. There is no agency service page in the results, only n8n templates that score candidates.
+- **Honest view.** A buyer's guide that refuses to score candidates is unlikely to reach page 1 for "AI resume screening software". Its best chances are "AI resume screening", "AI CV screening", the legality and bias questions, and longer buyer questions.
+- **Competitors analysed:**
+  - Workable screening assistant
+  - Indeed guide
+  - 100Hires (the strongest vendor page)
+  - Manatal (parsing)
+  - Metaview listicle (the closest to a buyer's guide)
+  - Willo listicle
+  - Recruiterflow guide
+  - n8n template 8646 (a scoring pipeline)
+  - Not loaded: People Managing People (403)
+- **Where we lead:**
+  - Only 2 of the 8 mention the law, in one or two lines (NYC and the EU). We cover NYC, California, Colorado, the EU and the UK.
+  - None cite primary bias research, and 3 claim AI *reduces* bias.
+  - None cover prompt injection or automation bias.
+  - None critique vendor features using the vendors' own documentation.
+- **Gaps found (count):**
+  - ATS relationship (5)
+  - keyword vs contextual matching (5)
+  - buyer checklist (4)
+  - "does it auto-reject?" (4)
+  - accuracy and false negatives (4)
+  - cost (4; ours NEEDS OWNER)
+  - test on a closed role (4)
+  - data privacy and model training (3)
+  - AI-written CVs (3; owned by the sibling ai-recruitment-software)
+- **Added:**
+  - "candidate screening", "applicant screening" and "applicant tracking system (ATS)" in the intro
+  - keyword matching vs inferred matching in the explainer
+  - a new section, "Questions to Ask Before Buying AI Resume Screening Software": what the tool does alone, evidence per criterion, bias audit, unreadable CVs, data and training, testing on a closed role
+  - OCR for photographed CVs in the parsing section
+  - a link to the sibling's section on application fraud
+  - FAQs: does it auto-reject, is it the same as an ATS, how accurate is it (15 FAQs in total)
+- **NEEDS OWNER:**
+  - our pricing
+  - how our builds handle candidate data (no training on CVs, DPAs, residency)
+  - timelines and results
+  - any change to the testing step
+  - any promise of a reasonable-adjustments route

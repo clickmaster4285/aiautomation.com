@@ -28,7 +28,7 @@ Scheduling starts after a person has decided to interview someone. That decision
 
 Yes, for the parts that follow rules, and the documentation shows that most of what is sold as AI scheduling is automated scheduling. Greenhouse’s help centre, for example, describes automated scheduling that automatically searches the calendar for the best time slots based on the candidate’s availability, with suggestions inside a window that starts tomorrow and extends 30 days out, and says the calendar must first be connected before it can generate suggestions. That is a search over free and busy time, not judgment.
 
-There are three common ways automated interview scheduling works. The candidate gets a self-schedule link and picks a time from open slots. Or the candidate is sent an availability request and marks when they are free, and a coordinator or the system picks a time that suits the panel. Or the system suggests times to the coordinator, who sends them. Language models add a fourth, conversational route: reading a candidate’s reply in their own words and turning it into a time request, which is useful but should never book anything the rules would not.
+There are three common ways automated interview scheduling works. The candidate gets a self-schedule link and picks a time from open slots. Or the candidate is sent an availability request and marks when they are free, and a coordinator or the system picks a time that suits the panel. Or the system suggests times to the coordinator, who sends them. Language models add a fourth route, often sold as conversational scheduling: reading a candidate’s reply in their own words and turning it into a time request, which is useful but should never book anything the rules would not.
 
 Scheduling is one stage of the hiring pipeline. The pipeline as a whole, from job posting to offer, is covered on our [AI recruitment software](/products/ai-hr-recruitment/ai-recruitment-software) page.
 
@@ -79,7 +79,7 @@ The time saved comes from removing waiting and retyping. Nothing about who you i
 
 Recruiting coordinator automation works best when the rules are clear and the exceptions go to a person. Rules decide which times are offered and who must attend. AI reads candidate replies written in plain language, drafts messages and briefs, and summarises what changed when a schedule moves. A person handles anything sensitive or unclear: an adjustment request, a candidate who cannot make any offered time, an interviewer who keeps cancelling. The same split, rules first, AI where language is involved and people for judgment, is described on our [intelligent business automation](/products/general-ai-automation/intelligent-business-automation) page.
 
-The workflow never decides who is interviewed, who moves to the next round or who is turned down, and it does not score candidates on their replies. If a candidate is slow to respond, a coordinator is told; nobody is dropped automatically.
+The workflow never decides who is interviewed, who moves to the next round or who is turned down, and it does not score candidates on their replies. If a candidate is slow to respond, a coordinator is told; nobody is dropped automatically. Some vendors now describe scheduling as an AI agent that acts on its own. What we build is closer to an assistant: it books only within rules your team has set, and anything outside them goes to a person.
 
 **AI does:**
 - Reads replies asking for different times
@@ -99,15 +99,19 @@ The workflow never decides who is interviewed, who moves to the next round or wh
 
 ## Panel Interview Scheduling That Actually Lines Up
 
-Panel interview scheduling is where manual coordination breaks and where tools differ most. Workable’s help centre says that with several interviewers, if there is no common availability then the self-schedule link cannot be sent. Ashby documents direct booking links only when the interview has a single interview event, and offers multi-interviewer automatic scheduling as an add-on. Calendly’s Collective event type means invitees can only book when all selected hosts are available.
+Panel interview scheduling is where manual coordination breaks and where tools differ most. Workable’s help centre says that with several interviewers, if there is no common availability then the self-schedule link cannot be sent. Ashby documents direct booking links only when the interview has a single interview event, and offers automatic scheduling across several interviewers in its Advanced Scheduling Automation add-on, which is included in its Enterprise plan. Calendly’s Collective event type means invitees can only book when all selected hosts are available.
 
-If you build with Microsoft’s own calendar tools, one default matters. Microsoft Graph’s findMeetingTimes, which suggests meeting times from attendee availability, assumes a minimum attendee percentage of 50% unless told otherwise, and returns each suggestion with a confidence value based on attendees’ free and busy status. Left at the default, it can suggest a time when half the panel is busy. Our workflows mark every required interviewer as required and never offer a time unless all of them are free.
+If you build with Microsoft’s own calendar tools, one default matters. Microsoft Graph’s findMeetingTimes, which suggests meeting times from attendee availability, assumes a minimum attendee percentage of 50% unless told otherwise, and returns each suggestion with a confidence value based on attendees’ free and busy status. It also treats every person invited as required, so marking interviewers as required does not change this on its own: left at the default, it can suggest a time when half the panel is busy. Our workflows set that threshold to 100% for the required interviewers, so a time is offered only when every one of them is free.
 
-Panels also need fairness inside the team. If the same two people are always free, they end up running every interview. A simple rotation across a pool of trained interviewers, with a limit per week, keeps the load even. And when a required interviewer has no time in the window, the workflow tells the coordinator rather than quietly offering times without them.
+Panels also need fairness inside the team. If the same two people are always free, they end up running every interview. Interviewer load balancing, a simple rotation across a pool of trained interviewers with a limit per week, keeps the load even. When an interviewer drops out, the workflow can suggest a trained substitute from the same pool, but a coordinator approves the swap before the candidate is told. And when a required interviewer has no time in the window, the workflow tells the coordinator rather than quietly offering times without them.
+
+Some roles need an interview loop: several sessions with different interviewers on the same day, back to back. For the candidate, a loop should feel like one booking: one set of times to choose from, one confirmation listing every session and who runs it, and breaks between sessions that run long. Behind the scenes, each session is its own calendar event, so one interviewer’s change does not disturb the rest.
 
 - **Required vs Optional:** Optional interviewers never block a booking.
 - **All Required Free:** No time offered unless every required person is free.
-- **Shared Load:** Interviews rotated across a trained pool, with weekly limits.
+- **Load Balancing:** Interviews rotated across a trained pool, with weekly limits.
+- **Substitutes Approved:** A replacement interviewer is suggested; a coordinator confirms it.
+- **Interview Loops:** Back-to-back sessions offered and confirmed as one booking.
 - **No Silent Gaps:** If nobody fits, a coordinator is told.
 - **Multi-Round:** The next round is scheduled only after a person approves progression.
 
@@ -138,7 +142,7 @@ These tools are good at booking. What they do not do is know your hiring stages:
 
 Candidate self-scheduling gives control to the person with the least room in their diary, often someone working a full-time job. Done well, it offers enough slots across different days and times, shows them in the candidate’s own time zone, says how long the interview is and who will attend, and makes interview rescheduling as easy as booking. Greenhouse, for example, documents that candidates can reschedule through their interview reminder email if the setting is enabled.
 
-Done badly, it is a page full of times that suit nobody, or a slot that disappears while the candidate is reading. Two details matter for fairness. If a booking page holds a slot for a limited time, the WCAG 2.2 accessibility standard asks that people be warned before time runs out and be able to extend it with a simple action. And every self-schedule message should offer another way to arrange a time, by email or phone, for anyone who cannot use the link. Where candidates prefer to arrange a time in a chat window, the same rules can sit behind one of our [AI chatbots](/services/ai-chatbots).
+Done badly, it is a page full of times that suit nobody, or a slot that disappears while the candidate is reading. Two details matter for fairness. If a booking page holds a slot for a limited time, the WCAG 2.2 accessibility standard expects people to be able to turn off, adjust or extend the time limit, for example by being warned before time runs out and extending it with a simple action. And every self-schedule message should offer another way to arrange a time, by email or phone, for anyone who cannot use the link. Where candidates prefer to arrange a time in a chat window, the same rules can sit behind one of our [AI chatbots](/services/ai-chatbots).
 
 - **Enough Real Options:** Slots across different days and times of day.
 - **Candidate’s Time Zone:** Times shown where the candidate lives.
@@ -148,7 +152,7 @@ Done badly, it is a page full of times that suit nobody, or a slot that disappea
 
 ## Interview Scheduling Across Time Zones
 
-Interview scheduling across time zones fails in predictable ways: a time sent in the interviewer’s zone and read in the candidate’s, a meeting that moves by an hour when one country changes its clocks, or a system that stores everything in UTC and displays it raw. Microsoft Graph returns meeting suggestions and free and busy times in UTC by default unless a time zone is requested. Google’s Calendar API expects time zones as IANA Time Zone Database names, such as Europe/Zurich, and the IANA database itself is updated several times a year as countries change their rules.
+Interview scheduling across time zones fails in predictable ways: a time sent in the interviewer’s zone and read in the candidate’s, a meeting that moves by an hour when one country changes its clocks, or a system that stores everything in UTC and displays it raw. Microsoft Graph returns meeting suggestions and free and busy times in UTC by default unless a time zone is requested. Google’s Calendar API expects time zones as IANA Time Zone Database names, such as Europe/Zurich, and the IANA database itself is updated periodically as governments change their clock rules.
 
 Our workflows store each interview with a named time zone rather than a fixed offset, show the candidate the time in their own zone with the zone written out, and include the interviewer’s time in internal messages. Reminders are generated from the calendar event itself, so a clock change does not leave a reminder pointing at the wrong hour.
 
@@ -161,7 +165,7 @@ Our workflows store each interview with a named time zone rather than a fixed of
 
 Interview reminders help, but the bigger levers for how to reduce interview no-shows sit earlier: a short gap between being invited and the interview, a clear description of what the interview involves, and an easy way to move the time. A candidate who cannot find a way to reschedule often just does not appear. So our workflows put a reschedule option in every confirmation and reminder.
 
-Text messages need care. Calendly says invitees must choose to receive texts before it can send them automated messages, which is why its phone number field cannot be made required. Microsoft Bookings lets attendees opt in or out of text notifications on the booking page or by replying STOP, and supports only United States, Canada and United Kingdom numbers. The rules on automated text messages differ by country, so we send reminders by email by default, add text messages only where the candidate has opted in, and ask you to confirm the rules for your locations with your advisers.
+Text messages need care. Calendly says invitees must choose to receive texts before it can send them automated messages, which is why its phone number field cannot be made required. Microsoft Bookings lets attendees opt in or out of text notifications on the booking page or by replying STOP, and supports only United States, Canada and United Kingdom numbers; for virtual appointments, Microsoft now includes text notifications in Teams Premium. The rules on automated text messages differ by country, so we send reminders by email by default, add text messages only where the candidate has opted in, and ask you to confirm the rules for your locations with your advisers.
 
 - **Short Gap:** Invite to interview as quickly as the panel allows.
 - **Clear Expectations:** Length, format, who attends and what to prepare.
@@ -183,7 +187,7 @@ In the US, the EEOC’s guidance on reasonable accommodation says an employer ma
 
 A scheduling workflow needs to know when interviewers are busy, not what they are doing. Google’s Calendar API free/busy query returns busy time ranges, not event details. Microsoft Graph’s getSchedule returns free and busy status, can look up to 20 people or rooms at once for periods under 62 days, and leaves the requested user in control of what event detail is shared. We use these narrower lookups wherever possible. That follows the UK GDPR principles that personal data should be limited to what is necessary and kept for no longer than is necessary. The same care applies to staff records generally, covered under [AI employee management software](/products/ai-hr-recruitment/ai-employee-management-software).
 
-Scheduling admin is not what the hiring rules mainly target. The EU AI Act lists as high-risk AI systems intended for recruitment or selection, in particular to place targeted job advertisements, to analyse and filter job applications and to evaluate candidates. New York City’s guidance describes automated employment decision tools as ones that substantially assist or replace discretionary decision-making. A tool that only arranges times sits outside those descriptions; a scheduling tool that also scores, filters or drops candidates may not. That is one more reason ours does neither. [Recruitment agencies](/industries/ai-automation-for-professional-services) arranging interviews for clients have the same considerations. This is not legal advice.
+Scheduling admin is not what the hiring rules mainly target. The EU AI Act lists as high-risk AI systems intended for recruitment or selection, in particular to place targeted job advertisements, to analyse and filter job applications and to evaluate candidates; following a 2026 amendment, those high-risk rules apply from 2 December 2027. New York City’s guidance describes automated employment decision tools as ones that substantially assist or replace discretionary decision-making. A tool that only arranges times sits outside those descriptions; a scheduling tool that also scores, filters or drops candidates may not. That is one more reason ours does neither. [Recruitment agencies](/industries/ai-automation-for-professional-services) arranging interviews for clients have the same considerations. This is not legal advice.
 
 - **Busy, Not Details:** Free and busy lookups instead of full calendar access.
 - **Least Access:** Only the calendars and permissions the workflow needs.
@@ -216,7 +220,7 @@ The first round stays on the hiring system’s own self-scheduling, with the boo
 
 - **In-House Recruiting Teams:** Coordinators arranging many interviews across open roles.
 - **Recruitment Agencies:** Consultants booking interviews between candidates and client panels.
-- **Volume Hiring:** Many first-round interviews in a short period.
+- **Volume Hiring:** Many first-round interviews in a short period, booked by link, chat or text where candidates opt in.
 - **Panel-Heavy Hiring:** Technical and leadership roles with several interviewers per round.
 - **Distributed Teams:** Interviewers and candidates in different time zones.
 - **Small Businesses:** Managers who interview themselves and have no coordinator.
@@ -252,7 +256,7 @@ It starts with a [free automation audit](/free-automation-audit) of how one inte
 3. **Development:** The workflow built in your accounts with approved templates.
 4. **Testing:** Bookings, panels, time zones, reschedules and no replies tested with sample candidates.
 5. **Deployment:** Live on one role or team first, with the coordinator watching early runs.
-6. **Monitoring and Improvement:** Unfilled requests and feedback delays reviewed. Scope and terms are agreed per project.
+6. **Monitoring and Improvement:** Time to schedule, unfilled requests and feedback delays reviewed against how things ran before. Scope and terms are agreed per project.
 
 Bring one recent panel interview, the emails it took to arrange, and your current booking settings to the audit.
 
@@ -296,11 +300,19 @@ Every booking message asks whether the candidate needs anything to take part. Ea
 
 ### Does the workflow read our interviewers’ calendars?
 
-It reads free and busy time, using the narrowest calendar permission that works. Google and Microsoft both offer lookups that return busy periods without meeting titles or details.
+It reads free and busy time, using the narrowest calendar permission that works. Google’s free/busy lookup returns only busy periods, and Microsoft’s returns free and busy status, with each person controlling whether any meeting details are shared.
 
 ### Is interview scheduling covered by AI hiring laws?
 
 The main rules target tools that filter, evaluate or substantially assist decisions about candidates. A tool that only arranges times sits outside those descriptions, but one that also scores or drops candidates may not. This is not legal advice.
+
+### Which applicant tracking systems does this work with?
+
+Any hiring system that offers an API, or an integration through Make, Zapier or n8n, which is checked during discovery. Where your system’s own scheduling already works well, such as self-scheduling for single interviews, we keep using it.
+
+### How much does interview scheduling automation cost?
+
+It depends on the number of rounds, systems and rules involved, and is agreed per project after the free audit. The workflows run in your own accounts, so platform and AI usage costs are paid directly to those providers.
 
 ### Does this replace our recruiting coordinator?
 

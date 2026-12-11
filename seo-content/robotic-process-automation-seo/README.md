@@ -39,3 +39,6 @@ There are no case studies or testimonials on the page or in the live site; the f
 1. Approve the [CONFIRM] items in file 08.
 2. Deploy, then request indexing in Search Console. No ranking or traffic change is claimed.
 3. Re-check platform prices and plan names in March 2027 (file 06).
+
+
+**11 Dec 2026, research-based update:** fresh SERP and competitor analysis (8 queries, 8 competitors) in 02. Added: an intelligent automation paragraph linking the IPA product page (8 of 8 competitors), insurance, banking and healthcare examples (6 of 8), HIPAA, SOX and PCI DSS without a compliance claim (5 of 8), 'proof of concept', 'RPA development company', and an FAQ on adding AI to existing bots (16 FAQs in total). Not added, needs the owner: case studies, PoC duration, prices, partner status, bot migration, directory listings, intended H1. The GDPR article citations on this page could not be re-fetched today (EUR-Lex empty), so re-verify them. Score 97 (URL slug ceiling).

@@ -36,8 +36,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url: canonicalUrl(`/blog/${slug}`),
       publishedTime: article.datePublished,
       modifiedTime: article.dateModified,
+      ...(article.ogImage ? { images: [{ url: article.ogImage, width: 1200, height: 630, alt: article.h1 }] } : {}),
     },
   });
+}
+
+/** Diagram alt texts "Short name: full description" → short alt plus a visible text version (as on pillar pages). */
+function splitAlt(alt: string): { short: string; long?: string } {
+  if (alt.length <= 100) return { short: alt };
+  const i = alt.indexOf(': ');
+  if (i > 0 && i <= 100) return { short: alt.slice(0, i), long: alt };
+  return { short: alt };
 }
 
 const formatDate = (iso: string) =>
@@ -97,6 +106,39 @@ function Block({ block }: { block: ArticleBlock }) {
           </table>
         </div>
       );
+    case 'figure': {
+      const alt = splitAlt(block.alt);
+      return (
+        <figure className="mb-8">
+          <div className="border border-border bg-white p-2 md:p-3">
+            {/* Served as-is (no next/image re-encoding) so the diagram text stays sharp. */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={block.src}
+              srcSet={block.srcSet}
+              // The article column is max-w-3xl (48rem) inside a 6-unit padded container.
+              sizes="(min-width: 832px) 48rem, calc(100vw - 3rem)"
+              alt={alt.short}
+              width={block.width}
+              height={block.height}
+              loading="lazy"
+              decoding="async"
+              className="h-auto w-full"
+            />
+          </div>
+          {block.caption && <figcaption className="eyebrow mt-3 text-xs text-muted-foreground">{block.caption}</figcaption>}
+          {alt.long && (
+            <details className="group mt-3">
+              <summary className="eyebrow inline-flex cursor-pointer list-none items-center gap-2 text-xs text-muted-foreground transition-colors hover:text-brand">
+                <span className="inline-block transition-transform group-open:rotate-90" aria-hidden="true">›</span>
+                Text version of this diagram
+              </summary>
+              <p className="mt-3 text-sm leading-relaxed text-ink/80">{alt.long}</p>
+            </details>
+          )}
+        </figure>
+      );
+    }
     case 'callout':
       return (
         <aside className="mb-6 border-l-2 border-brand bg-brand/5 p-5 md:p-6">
@@ -138,7 +180,7 @@ export default async function Page({ params }: Props) {
         publisher: organizationRef(),
         isPartOf: { '@id': WEBSITE_ID },
         mainEntityOfPage: url,
-        image: canonicalUrl(DEFAULT_SHARE_IMAGE.url),
+        image: canonicalUrl(article.ogImage ?? DEFAULT_SHARE_IMAGE.url),
         articleSection: article.category,
         ...(article.keywords ? { keywords: article.keywords } : {}),
       },

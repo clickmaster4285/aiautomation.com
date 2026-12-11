@@ -18,3 +18,5 @@ Page: /products/ai-finance-accounting. Rewritten on 9 December 2026 within the p
 | 11-page-content.md | Full page text, generated from the content file |
 
 To regenerate the image, run `node scripts/content-images/generate.mjs products-ai-finance-accounting`.
+
+**11 Dec 2026, site audit:** this hub is now the only page targeting "AI finance and accounting automation" / "AI automation for finance and accounting". The industry page was moved to "AI automation for accounting firms" (see seo-content/site-audit-2026-12-11/05). No change to this page.

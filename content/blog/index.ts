@@ -3,8 +3,12 @@
 import type { BlogArticle } from './types';
 import { n8nVsZapierVsMake } from './n8n-vs-zapier-vs-make';
 import { aiAgentsVsWorkflowAutomation } from './ai-agents-vs-workflow-automation';
+import { aiAgentsVsAiAssistants } from './ai-agents-vs-ai-assistants';
+import { salesAutomationVsMarketingAutomation } from './sales-automation-vs-marketing-automation';
+import { crmErpIntegration } from './crm-erp-integration';
+import { workflowAutomationRoi } from './workflow-automation-roi';
 
-export const blogArticles: BlogArticle[] = [n8nVsZapierVsMake, aiAgentsVsWorkflowAutomation].sort((a, b) =>
+export const blogArticles: BlogArticle[] = [n8nVsZapierVsMake, aiAgentsVsWorkflowAutomation, aiAgentsVsAiAssistants, salesAutomationVsMarketingAutomation, crmErpIntegration, workflowAutomationRoi].sort((a, b) =>
   b.datePublished.localeCompare(a.datePublished),
 );
 

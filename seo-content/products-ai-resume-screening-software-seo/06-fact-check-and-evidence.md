@@ -40,3 +40,39 @@ Opened 10 December 2026. Web quotes came back as short extracts through a fetch 
 - **UK GDPR Article 22A** (legislation.gov.uk): "Automated processing and significant decisions"; fully in force from 5 February 2026.
 - **Illinois HB 3773 / PA 103-0804**: NOT VERIFIED (ilga.gov refused connections); not cited on this page.
 - **EEOC**: removal of AI technical assistance NOT VERIFIED; not cited on this page. The parent page /products/ai-hr-recruitment states "In January 2025 the US EEOC removed its technical assistance" — flagged for re-check.
+
+## 11 Dec 2026, re-verification (every source re-opened; nothing carried over)
+
+**Verified:**
+- **Greenhouse:**
+  - Talent Matching (updated 30 Nov 2026): assistive AI, people responsible, never advances or rejects. It now labels candidates (Strong, Good, Partial or Limited match, or Needs manual review). Customers can let candidates ask for manual, non-AI review.
+  - AI/ML privacy (30 Jan 2026): can be switched on or off by office, department and job.
+  - Unsuccessful parse (30 Nov 2026): files over 2.5MB, image uploads, tables, headers and footers, columns.
+- **Workable:** screening assistant (a "first pass") and knockouts (yes/no; one "No" disqualifies; the candidate is not told).
+- **LinkedIn:** Hiring Assistant.
+- **Workday HiredScore:** Candidate Grading and Candidate Fast Lane. The names are unchanged; the document is dated 18 Oct 2024. Fast Lane advances people "to the Hiring Manager review phase".
+- **OWASP:** LLM01:2025, both scenarios.
+- **Bertrand & Mullainathan:** AER 2004.
+- **NYC:** AEDT definition, bias audit within one year, published summary, 10 business days' notice. No rule amendment found.
+- **California:** the final text has §11008.1 "Screening resumes for particular terms or patterns" and §11013(c), four-year records including "automated-decision system data". In effect from 1 Oct 2025.
+- **Colorado:** SB26-189 is Session Laws Chapter 131, signed 14 May 2026. It repeals and re-enacts SB24-205, "takes effect January 1, 2027" and "applies to consequential decisions made on or after January 1, 2027".
+- **EU AI Act:** Annex III 4(a). Under Article 113 as amended, Annex III high-risk obligations apply from 2 Dec 2027.
+- **UK:** the DSIT guide (repeat bias audits; plan reasonable adjustments before deployment), and Equality Act s.19.
+
+**Changed on the page:**
+- **Wilson & Caliskan (AIES 2024; v3 with errata, Aug 2026):** "the most disadvantaged group" is not in the abstract, so the page now says "disadvantaged in up to 100% of cases, depending on the test". "Real job descriptions" is now "publicly available job descriptions in nine occupations".
+- **UK GDPR:** Article 22A only defines the terms; the safeguards are in Article 22C. The page now says "Articles 22A to 22D… fully in force since 5 February 2026". Article 22C was added to sources.ts.
+- **Colorado:** the page now says "takes effect on 1 January 2027 and applies to decisions made from that date". The session-law PDF was added to sources.ts.
+- **Workday Fast Lane:** now "to the hiring manager review stage".
+- **Greenhouse:** "scores" is now "match labels". The manual-review option was added.
+- **OWASP job-description scenario:** reworded to match the source.
+- **California FAQ:** now "names resume screening as an example of what an automated-decision system does".
+
+**Removed:**
+- **Sackett et al. 2022:** no primary source could be reopened (APA PsycNet showed only a JavaScript shell, Europe PMC returned 503/500, PubMed has a cookie wall). The paragraph now recommends structured interviews without citing research. The source was removed from sources.ts.
+
+**Not cited:**
+- **Illinois HB 3773:** ilga.gov still refuses connections.
+- **NY State Comptroller audit of DCWP (2 Dec 2025):** osc.ny.gov returned 403.
+
+**Link check:** calcivilrights.ca.gov returns 403 to curl but loads in Chrome.

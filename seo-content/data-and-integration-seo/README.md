@@ -59,3 +59,7 @@
 2. Decide what to do with the orphaned `ai-integration-service.ts` and `ai-data-document-automation.ts`, and the `/ai-integration-services` → `/solutions` redirect (file 05).
 3. Add links back from the two child pages (file 09).
 4. Re-verify the dated facts in January, August and September 2027 (file 06).
+
+## Blog support (11 Dec 2026)
+
+New post /blog/crm-erp-integration (informational how-to) supports this page, which keeps the commercial terms. A Guides link to it was added to the Related section. Research and competitor notes: seo-content/blog-crm-erp-integration-seo/README.md.

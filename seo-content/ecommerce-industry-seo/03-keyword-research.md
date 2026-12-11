@@ -47,3 +47,8 @@ No volumes, difficulty or rankings were collected or invented. Web search tool r
 Keyword string now: ai automation for ecommerce; ai automation for ecommerce businesses; ecommerce automation services; ai automation for online stores; ecommerce workflow automation; ecommerce operations automation; ecommerce business automation; automated returns management; woocommerce automation.
 
 Dropped from the string: ecommerce back office automation, online retail automation, automation for online retailers (never covered naturally). Not targeted: Shopify automation (services) (product hub), ecommerce customer support/service automation (/solutions/customer-support-automation), order processing automation (product child).
+
+
+## Keyword discovery re-run, 11 Dec 2026
+
+See the 11 Dec section at the end of 02-competitor-research.md (one combined research file: observed terms, clusters by page type, recommended terms). No search volumes.

@@ -13,7 +13,7 @@ Automating a process with too many steps, handoffs and workarounds gives you a f
 
 AI process optimization is the work done on one process before it is automated: finding out how it really runs, where work waits, which steps add nothing and where decisions belong, then redesigning it so the version that gets automated is simpler. The “AI” is in two places. It is part of the redesigned process, doing the reading and sorting that people used to do by hand. And it helps with the analysis itself, for example by grouping a few hundred past emails by what they asked for.
 
-Search for the term and you find two different things: industrial optimisation, where models tune a plant or a supply chain, and business process optimization with AI, where office work is redesigned. This page is the second. It is also narrower than company-wide planning. Deciding which processes across the business to work on is [AI strategy and advisory](/services/ai-strategy-advisory); this page starts once one process has been chosen, often with the five questions we use for [choosing the first process to automate](/products/general-ai-automation).
+Search for the term and you find two different things: industrial optimisation, where models tune a plant or a supply chain, and business process optimization with AI, where office work is redesigned, sometimes called process improvement or workflow optimization. This page is the second. It is also narrower than company-wide planning. Deciding which processes across the business to work on is [AI strategy and advisory](/services/ai-strategy-advisory); this page starts once one process has been chosen, often with the five questions we use for [choosing the first process to automate](/products/general-ai-automation).
 
 One thing we do not do is process mining. We do not install software that reads event logs or records people’s screens. For the size of business we work with, interviews, a sample of real cases and exports from your existing systems show where the problems are, and they cost far less.
 
@@ -65,7 +65,7 @@ Eight steps for one process, from first interview to an agreed design.
 
 ## What Optimizing First Gives You
 
-The main gain is that the automation you build is smaller, cheaper to run and easier to change, because it supports a process that no longer carries old workarounds.
+The main gain is that the automation you build is smaller, cheaper to run and easier to change, because it supports a process that no longer carries old workarounds. The as-is numbers also give you a baseline, so the effect of each change can be measured rather than guessed.
 
 - **Less to Build:** Steps removed before the build never need to be automated or maintained.
 - **Shorter Waits:** Queues found and shortened, often by changing the process, not the software.
@@ -100,7 +100,7 @@ It is not a substitute for watching the work. A model reading exports does not k
 
 Process mining vs process mapping is a common question, and the difference is the source of the evidence. Microsoft describes process mining as a technology that helps businesses understand their real processes by extracting event data from their systems of record. Celonis says every step of a business process leaves a digital footprint, event log data, in transactional systems. SAP Signavio describes it as a data-driven method that reconstructs how processes actually run from event logs. Task mining goes further: Microsoft describes it as capturing the detailed steps of tasks people perform on their desktops.
 
-These tools are built for large organisations whose processes run through a few big systems that log every event. Most small and mid-sized businesses do not work like that. Half the process happens in email, chat and spreadsheets that log nothing useful, and recording people’s screens raises questions most teams would rather not face. So our process mapping for automation uses three cheaper sources that, together, catch what event logs miss.
+These tools are built for large organisations whose processes run through a few big systems that log every event. Most small and mid-sized businesses do not work like that. Half the process happens in email, chat and spreadsheets that log nothing useful, and recording people’s screens raises questions most teams would rather not face. So our process discovery, the stage of finding out how the work really runs, uses three cheaper sources that, together, catch what event logs miss.
 
 The first is interviews with the people who do the work, one at a time, asking them to describe the last few cases they handled rather than the process in general. The second is walking real cases through: taking a sample of past cases and following each one through every inbox and system, noting every handoff and wait. The third is exports from your existing systems, such as created and closed dates from a help desk or approval timestamps from a finance system, which turn “it feels slow” into numbers. Where an export needs joining across systems, that is ordinary [data and integration services](/services/data-and-integration) work.
 
@@ -115,14 +115,14 @@ The first is interviews with the people who do the work, one at a time, asking t
 
 ISO’s quality management guidance defines a process as a set of interrelated or interacting activities that use inputs to deliver an intended result, and describes the process approach as understanding and managing activities as interrelated processes that function as a coherent system. That is a fair description of what as-is and to-be process mapping is for: seeing the process as one system rather than as a series of separate jobs.
 
-The as-is map shows the process as it runs today, not as the procedure says. We use simple swimlane diagrams, one lane per role or system, because everyone can read them. Each step records who does it, what it needs, what it produces and how long work typically waits before it. Rework loops, where a case goes back a step, are drawn explicitly, because they are often where most of the delay hides. The team checks the map before anything else happens.
+The as-is map, also called the current-state map, shows the process as it runs today, not as the procedure says. We use simple swimlane diagrams, one lane per role or system, because everyone can read them. Microsoft’s Visio guidance describes the same idea: in a cross-functional flowchart, the swimlanes represent functional units such as departments or positions. Each step records who does it, what it needs, what it produces and how long work typically waits before it. Rework loops, where a case goes back a step, are drawn explicitly, because they are often where most of the delay hides. Each loop gets a simple root cause analysis: the case is traced back to the step where the problem started, which is often earlier than the step where it was noticed. The team checks the map before anything else happens.
 
-The to-be map is the redesigned process. It is drawn in the same way so the two can be compared side by side, and each change is labelled with its reason. This pair of maps becomes the core of the process documentation for automation: the builder works from the to-be map, and the as-is map explains why the design is the way it is.
+The to-be, or future-state, map is the redesigned process. It is drawn in the same way so the two can be compared side by side, and each change is labelled with its reason. This pair of maps becomes the core of the process documentation for automation: the builder works from the to-be map, and the as-is map explains why the design is the way it is.
 
 - **One Lane per Role or System:** Simple swimlanes anyone in the business can read.
 - **Inputs and Outputs per Step:** What each step needs and what it hands on.
 - **Waits Marked:** How long work typically sits before each step.
-- **Rework Loops Drawn:** Where cases go back, and why.
+- **Rework Loops Traced:** Where cases go back, and the step where the problem started.
 - **Changes Labelled:** Every difference between as-is and to-be has a reason.
 
 ## Process Bottleneck Analysis for Office Queues
@@ -158,10 +158,13 @@ Every step on the as-is map is challenged with four questions, in order. Does it
 
 The common removals are predictable. Re-keying disappears when systems are connected. Chasing missing information disappears when the intake form or email reply asks for it up front. Reports nobody reads are stopped rather than automated; the ones that matter are rebuilt properly, which we cover under [reporting automation](/services/ai-reporting-automation). Sign-offs that are never refused are questioned, though not automatically removed, because some exist for good reasons covered in the next section.
 
+Where each person runs the process slightly differently, the to-be map sets one standard path for the normal case and a separate, named path for genuine exceptions, so that one unusual case does not shape the process for everyone. For each step it also records whether the step will be automated, removed or moved to another role, and why.
+
 - **Does It Need to Exist?:** If nobody would miss it, it goes.
 - **Can It Be Merged?:** Two checks by two people may be one check by one.
 - **Can It Move Earlier?:** Catch missing information at intake, not halfway.
 - **Does It Need a Person?:** Or only a rule that behaves the same every time.
+- **One Standard Path:** The normal case runs one way; real exceptions get their own path.
 
 ## Where Approvals Sit in a Process
 
@@ -256,7 +259,7 @@ It starts with a [free automation audit](/free-automation-audit) of the process 
 3. **Development:** The redesigned process automated in your accounts, if you choose to continue.
 4. **Testing:** Real cases run through it, including failure scenarios.
 5. **Deployment:** It goes live, with documentation and access handed over.
-6. **Monitoring and Improvement:** Waits and exceptions watched against the as-is numbers. Scope and terms are agreed per project.
+6. **Monitoring and Improvement:** Waits and exceptions measured against the as-is numbers, which serve as the baseline. Scope and terms are agreed per project.
 
 Bring a sample of real cases from the last month to the audit, including the ones that went wrong.
 
@@ -292,7 +295,7 @@ The Lean Enterprise Institute lists overproduction, waiting, conveyance, process
 
 ### What is value-stream mapping?
 
-It is a lean method for diagramming every step in the material and information flows needed to deliver a product or service, so waste and waiting become visible. Our as-is maps borrow from it, using simple swimlanes.
+It is a lean method for diagramming every step in the material and information flows needed to bring a product from order to delivery, so waste and waiting become visible. Our as-is maps borrow from it, using simple swimlanes.
 
 ### Will automation remove our approvals?
 
@@ -305,6 +308,18 @@ An as-is map, a to-be map with every change explained, the queue and wait number
 ### How is this different from AI strategy work?
 
 Strategy work decides which processes across the business are worth attention. Process optimization starts once one process has been chosen and goes deep into how it runs and how it should run.
+
+### How long does process optimization take?
+
+It depends on the size of the process, how many people handle it and how quickly exports can be pulled from your systems. The timeline is agreed before the work starts, once the boundaries of the process are set.
+
+### How do you get the team to work the new way?
+
+By building the new process with them. The people who do the work are interviewed, walk through real cases and check both maps, so the to-be process reflects how they say the work should run. The process owner signs it off, and the written process goes to everyone who uses it.
+
+### Can we optimize a process ourselves?
+
+Yes. The method on this page, from interviews and real cases to the four questions for each step, can be run by your own team. Outside help is most useful when nobody has time to step back from the daily work, or when the people closest to the process no longer notice its workarounds.
 
 ### Who decides what changes?
 

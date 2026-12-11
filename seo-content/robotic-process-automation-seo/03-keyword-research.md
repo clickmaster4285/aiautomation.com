@@ -99,3 +99,8 @@ No volume, difficulty or ranking data was collected or invented. Intent from the
 | custom RPA solutions | Commercial service | Secondary, one mention |
 | RPA automation company; robotic process automation company; enterprise RPA solutions | Lists, directories, vendors | Not targeted; supporting copy only ("RPA services company" in one heading) |
 | business process automation | Owned by /services/business-process-automation | Not targeted; linked |
+
+
+## Keyword discovery re-run, 11 Dec 2026
+
+See the 11 Dec section at the end of 02-competitor-research.md (one combined research file: observed terms, clusters by page type, recommended terms). No search volumes.

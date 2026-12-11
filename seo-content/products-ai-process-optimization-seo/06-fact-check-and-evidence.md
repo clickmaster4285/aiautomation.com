@@ -28,3 +28,25 @@ Opened 10 December 2026. Web-page quotes came back as short extracts through a f
 - **HM Treasury, Managing Public Money (April 2026), Box 4.4, p.44**: "separation of authorisation and payment, with appropriate controls, including validation and recording, at each step to provide a clear audit trail".
 - Not verified, not used: BPMN 2.0 (omg.org 403), COSO on segregation of duties.
 
+
+## 11 Dec 2026, re-verification (every source re-opened; nothing carried over)
+
+- **Verified unchanged:**
+  - Lean Enterprise Institute: muda, the seven wastes (names and order exact, Ohno named, "typically found in mass production") and value-stream mapping.
+  - Little 2011: both "L = λW" and "In most cases, service is the bottleneck that creates the queue…". Read in the full-text copy on people.cs.umass.edu; the publisher returned 403.
+  - Hammer, HBR July–August 1990.
+  - Celonis "digital footprint – event log data".
+  - SAP Signavio (URL live).
+  - ISO/IAF APG Guidance on Processes, Edition 2, dated 2020-07-19.
+  - HM Treasury Managing Public Money, April 2026: still the current edition; Box 4.4 on page 44, wording exact.
+- **Microsoft Learn:**
+  - The process mining overview was updated 2026-09-01 and the task mining overview 2026-10-29. Both paraphrases are fair.
+  - The process-mining sentence joins two Microsoft sentences, so it must stay unquoted.
+  - Neither page has a retirement notice.
+- **Corrections:**
+  - The value-stream FAQ now says "bring a product from order to delivery" (it said "deliver a product or service").
+  - The ISO source publisher is now "ISO & IAF".
+- **Added fact:** Microsoft Support, "Create a cross-functional flowchart" (support.microsoft.com/en-us/visio/create-a-cross-functional-flowchart): "The swimlanes in the flowchart represent functional units, such as departments or positions." Used in the maps section and added to sources.ts.
+- **Tool names:** Miro, Lucidchart (now served at lucid.co), Visio, Make (a Celonis company), n8n and Power Automate are all unchanged.
+- **Unverified, not used:** ISO 9001:2026 publication (iso.org 403; the page names no edition). DMAIC (asq.org 403). BPMN (omg.org 403).
+- **Link check:** lean.org returns 403 to curl but loads in Chrome. The DOI link shows a Cloudflare check that browsers pass.

@@ -6,7 +6,13 @@ export type ArticleBlock =
   | { type: 'p'; text: string }
   | { type: 'list'; items: string[]; ordered?: boolean }
   | { type: 'table'; caption?: string; head: string[]; rows: string[][] }
-  | { type: 'callout'; title?: string; text: string };
+  | { type: 'callout'; title?: string; text: string }
+  /**
+   * A diagram from scripts/content-images (public/images/blog/<slug>/). src is the 1920px file, srcSet the
+   * 960/1920/2560 files. Alt text over ~100 characters is written "Short name: full description"; the page
+   * shows the short name as alt and the full description as a text version under the image.
+   */
+  | { type: 'figure'; src: string; srcSet?: string; alt: string; width: number; height: number; caption?: string };
 
 export interface ArticleSection {
   /** H2. An id is derived from it for the table of contents. */
@@ -23,6 +29,8 @@ export interface BlogArticle {
   /** Meta description, 140 to 155 characters. */
   metaDescription: string;
   keywords?: string;
+  /** Share image (1200x630) for Open Graph, Twitter and the BlogPosting schema. Defaults to the site image. */
+  ogImage?: string;
   /** H1, max 70 characters. */
   h1: string;
   /** Card and hub summary. */

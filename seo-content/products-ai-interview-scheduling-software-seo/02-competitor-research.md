@@ -162,3 +162,30 @@ Outcome/informational: how to schedule interviews faster, reduce interview no-sh
 
 ## Recommended page angle (for brief)
 Service/solution page (~2,000-2,800 words): what AI interview scheduling is; how it works (step flow: ATS trigger -> availability -> candidate self-book/chat -> invites -> reminders -> reschedule -> debrief chase); panel and multi-round loops; high-volume vs complex hiring; build-on-your-stack vs buy (Zapier/Make/n8n + ATS + calendar); no-show reduction levers; metrics to track; privacy/compliance and human-in-the-loop; FAQ (8-10 PAA questions above). Avoid vendor stats unless verified at primary source.
+
+## 11 Dec 2026, research round 2
+
+Researched with WebSearch (US results, not Google rank). No search volumes, rankings or difficulty are claimed.
+
+- **What ranks:** SHRM articles, vendor product pages, vendor-written "best X" lists and G2 hold the head terms. No agency page is in the top 10 for any of the 10 queries.
+- **Where this page can realistically rank:** we are unlikely to rank for "interview scheduling software" or "interview scheduling tool for recruiters". Our best chances are "interview scheduling automation", "automated interview scheduling" and "AI interview scheduling", where Zapier, Make and n8n templates rank.
+- **Competitors analysed:** Phenom, Paradox, GoodTime, ModernLoop, Calendly for recruiting, the Lever top-10 list, a Pin guide, and 4Spot Consulting (the only consultant found). Ashby's page returned 404.
+- **Where we lead:** none of the 8 cover adjustments or accommodations, AI hiring law, calendar privacy, or using the ATS's own tools first. Every competitor relies on figures it reports itself.
+- **Gaps, with how many of the 8 cover them:**
+  - multi-round loops and back-to-back sessions (6)
+  - named ATSs, or a "which ATS?" FAQ (6)
+  - metrics such as time to schedule (5)
+  - booking by text or WhatsApp for volume hiring (4–5)
+  - "load balancing" wording (4)
+  - substitute interviewers (4)
+  - "AI agent" framing (4)
+  - a cost FAQ (3)
+- **Added:**
+  - conversational scheduling (explainer)
+  - interviewer load balancing, approved substitutes and interview loops (panel section and points)
+  - a contrast with "AI agent" framing (AI and people section)
+  - booking by link, chat or text with opt-in (volume hiring card)
+  - time to schedule (Monitoring step)
+  - FAQs: which applicant tracking systems it works with (any with an API or integration; none named), and cost (agreed per project, no prices). The page now has 14 FAQs.
+- **Not added:** interview recording, AI scorecards and interview intelligence, which are out of scope under the people policy.
+- **NEEDS OWNER:** prices and pricing model, timelines, which ATSs we have actually integrated with, any metric or result, and certifications. Do not reuse competitor figures such as Paradox's "40% fewer no-shows". WhatsApp opt-in rules were not verified, so WhatsApp is not named on the page.
