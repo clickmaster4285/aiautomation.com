@@ -42,3 +42,12 @@ There are no case studies or testimonials on the page or in the live site; the f
 
 
 **11 Dec 2026, research-based update:** fresh SERP and competitor analysis (8 queries, 8 competitors) in 02. Added: an intelligent automation paragraph linking the IPA product page (8 of 8 competitors), insurance, banking and healthcare examples (6 of 8), HIPAA, SOX and PCI DSS without a compliance claim (5 of 8), 'proof of concept', 'RPA development company', and an FAQ on adding AI to existing bots (16 FAQs in total). Not added, needs the owner: case studies, PoC duration, prices, partner status, bot migration, directory listings, intended H1. The GDPR article citations on this page could not be re-fetched today (EUR-Lex empty), so re-verify them. Score 97 (URL slug ceiling).
+
+**12 Dec 2026, round 2 (15-phase brief):** research in `research-round-2-2026-12-12.md`, fact check (39 claims; 7 required fixes, all applied) in `fact-check-round-2-2026-12-12.md`.
+- Kept: URL, slug, title "Robotic Process Automation Services (RPA) | Clickmasters" (the research agent's "(RPA) Services" variant dropped the exact keyword and cost 5 points; reverted). New meta: "Robotic process automation services for legacy systems and portals. We build, integrate, monitor and maintain custom RPA bots, with exceptions sent to people."
+- H1 now "Robotic Process Automation Services for Legacy Systems and Portals" [CONFIRM].
+- Added: "Why Work With Clickmasters as Your RPA Service Provider" (built only from claims already on the page), portal and legacy-reporting use-case rows, process discovery / feasibility assessment / hypercare / total cost of ownership / audit trail wording, baseline-measurement sentence, a sources line (10 primary links) under Reliability.
+- Consolidated: the "Which Approach Fits Each Step?" grid removed (duplicated the 5-way comparison); "Is RPA the Right Tool" moved after the comparison; "After Launch" merged into "Managed RPA Services, Support and Maintenance"; six-phase process figure removed (`process-phases` image now unused).
+- Removed: HIPAA and SOX mentions (HIPAA source could not be opened; SOX only via Cornell LII). US spelling throughout.
+- New supporting post: /blog/processes-suitable-for-rpa (see seo-content/blog-processes-suitable-for-rpa-seo/). Linked from "Is RPA the Right Tool" and the Guides line.
+- Score 100. Owner items: proof/case studies, certifications, named ERP/CRM systems, managed SLA hours and hypercare length, pilot timeline, H1, whether to delete the unused process-phases image.

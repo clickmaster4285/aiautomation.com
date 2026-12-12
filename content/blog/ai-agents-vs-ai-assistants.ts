@@ -17,11 +17,11 @@ export const aiAgentsVsAiAssistants: BlogArticle = {
     'ai agents vs ai assistants, ai assistant vs ai agent, difference between ai agents and ai assistants, ai agents vs ai assistants vs chatbots, ai assistant vs chatbot, is a chatbot an ai agent, can an ai assistant become an ai agent',
   h1: 'AI Agents vs AI Assistants: What Is the Difference for a Business?',
   excerpt:
-    'An AI assistant answers and drafts when a person asks. An AI agent is given a goal and the tools to reach it, and acts in your systems. How to tell them apart, where chatbots fit, and which one to start with.',
+    'AI agents vs AI assistants in one line: an assistant answers and drafts when a person asks. An AI agent is given a goal and the tools to reach it, and acts in your systems. How to tell them apart, where chatbots fit, and which one to start with.',
   ogImage: '/images/blog/ai-agents-vs-ai-assistants/og.webp',
   category: 'AI Agents',
   datePublished: '2026-12-11',
-  dateModified: '2026-12-11',
+  dateModified: '2026-12-12',
   readMinutes: 11,
   intro: [
     'The AI agents vs AI assistants question sounds like a vendor naming debate, and partly it is. The same product can be sold as an assistant one year and an agent the next. But underneath the labels there is a real difference that matters to a business: whether the software only answers and drafts for a person, or whether it is allowed to act in your systems on its own.',
@@ -108,7 +108,7 @@ export const aiAgentsVsAiAssistants: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'The categories overlap in real products. A customer service chatbot that can only answer from your help centre is an assistant with a chat window. Give the same chatbot a tool to cancel orders and it starts to behave like an agent, and it needs the controls an agent needs.',
+          text: 'The categories overlap in real products. A customer service chatbot that can only answer from your help centre is an assistant with a chat window. Give the same chatbot a tool to cancel orders and it starts to behave like an agent, and it needs the controls an agent needs. That is the short answer to the AI assistant vs chatbot question too: the chatbot is the window, and the assistant or agent is what works behind it. Our [AI chatbot examples](/solutions/ai-chatbots) show each kind in use.',
         },
       ],
     },
@@ -139,7 +139,7 @@ export const aiAgentsVsAiAssistants: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'OpenAI’s guide describes an agent’s core components as a **model**, **tools** and **instructions**. The tools are the actions the agent can take: search the order system, read a calendar, create a ticket, update a CRM field. The agent runs in a loop: it reads the situation, chooses a tool, looks at the result, and decides what to do next until the task is done or it hands over to a person.',
+              text: 'OpenAI’s guide describes an agent’s core components as a **model**, **tools** and **instructions**. The tools are the actions the agent can take: search the order system, read a calendar, create a ticket, update a CRM field. The agent runs in a loop: it reads the situation, chooses a tool, looks at the result, and decides what to do next until the task is done or it hands over to a person. We break down the model, tool, memory and monitoring layers on our [AI agent platform](/products/ai-agents-platforms/ai-agent-platform) page.',
             },
           ],
         },
@@ -189,7 +189,7 @@ export const aiAgentsVsAiAssistants: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Notice the last row. An agent is not automatically better. Where the job is answering questions, an assistant does it more cheaply and with less risk. For more worked examples, see our [examples of AI agents by department](/solutions/ai-agents).',
+          text: 'Notice the last row. An agent is not automatically better. Where the job is answering questions, an assistant does it more cheaply and with less risk. For more worked examples, see our [examples of AI agents by department](/solutions/ai-agents). Each row also has its own page: [customer support automation](/solutions/customer-support-automation), an [AI sales assistant](/products/ai-sales-crm/ai-sales-assistant) for the sales row, [appointment booking automation](/solutions/appointment-booking-automation) for the front desk and [invoice automation](/solutions/invoice-automation) for finance.',
         },
       ],
     },
@@ -277,8 +277,8 @@ export const aiAgentsVsAiAssistants: BlogArticle = {
             '**Read or write.** An assistant that only reads approved content is the simplest build. Every action an agent may take needs a tool, permission rules, approval steps and tests.',
             '**Number of systems.** Each system the AI must read from or write to adds integration work, and depends on what access that system offers.',
             '**Content readiness.** Outdated or scattered help content has to be fixed before any assistant answers from it.',
-            '**Channels.** Website chat, messaging apps and phone each add work; voice adds speech handling and call routing.',
-            '**Testing and monitoring.** Agents need a set of realistic test cases run before launch and after every change, plus logs someone reviews.',
+            '**Channels.** Website chat, messaging apps and phone each add work; voice adds speech handling and call routing (see our [AI voice agent use cases](/solutions/ai-voice-agents)).',
+            '**Testing and monitoring.** Agents need a set of realistic test cases run before launch and after every change, plus logs someone reviews. Our [AI agent evaluation checklist](/blog/ai-agent-evaluation-checklist) lists what to test before go-live.',
             '**Running costs.** Model usage, platform fees and phone or messaging charges continue after launch. An agent that takes many steps per task costs more to run than an assistant that answers once.',
           ],
         },

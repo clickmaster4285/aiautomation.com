@@ -1,6 +1,7 @@
 ﻿// content/services/robotic-process-automation.ts
 // Service page: /services/robotic-process-automation (child of the AI Automation pillar, /services/ai-automation).
-// Rewritten 5 Dec 2026; revised 11 Dec 2026 from a 20-phase SEO brief (package: seo-content/robotic-process-automation-seo).
+// Rewritten 5 Dec 2026; revised 11 Dec 2026 from a 20-phase SEO brief; revised again 12 Dec 2026 (round 2: SERP and
+// competitor research, fresh fact check, consolidation). Package: seo-content/robotic-process-automation-seo (round-2 files).
 // Primary keyword: "robotic process automation services" (the done-for-you service), with RPA services, RPA development,
 // consulting, implementation and integration services, managed RPA services, RPA as a service and custom RPA solutions.
 // NOT targeted here (owned elsewhere, linked instead): business process automation (/services/business-process-automation);
@@ -10,8 +11,9 @@
 // says so, compares RPA with API, AI, IDP and agents, and treats them as complementary.
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results, partner status or
 // certifications. No case studies or testimonials exist for RPA; the worked example is labelled as an illustration.
-// Platform facts re-verified on vendor pages on 11 Dec 2026 (file 06). Not stated (unverified or conflicting): Power
-// Automate trial length (30 vs 90 days), Automation Anywhere current bot-runner licence terms, a "least privilege" quote
+// Platform facts re-verified on vendor pages on 11 Dec 2026 (file 06) and again on 12 Dec 2026 (fact-check-round-2).
+// 12 Dec: HIPAA and SOX removed from the compliance sentence (official sources could not be opened); PCI DSS kept. Not stated (unverified or conflicting): Power
+// Automate trial length (30 vs 90 days), Automation Anywhere current bot-runner license terms, a "least privilege" quote
 // from either vendor, a default retention period for desktop flow run history.
 import { ServiceContent } from '../type';
 
@@ -33,25 +35,25 @@ export const roboticProcessAutomation: ServiceContent = {
   ogImage: `${IMG}/og.webp`,
   title: 'Robotic Process Automation Services (RPA) | Clickmasters',
   metaDescription:
-    'Robotic process automation services: custom RPA bots built, integrated, deployed and managed across your systems, with secure logins and exceptions to people.',
+    'Robotic process automation services for legacy systems and portals. We build, integrate, monitor and maintain custom RPA bots, with exceptions sent to people.',
   keywords:
-    'robotic process automation services, RPA services, RPA development services, RPA consulting services, RPA implementation services, RPA integration services, managed RPA services, RPA as a service, custom RPA solutions, attended and unattended RPA, RPA for legacy systems',
+    'robotic process automation services, RPA services, RPA development services, RPA consulting services, RPA implementation services, RPA service provider, managed RPA services, RPA support and maintenance, RPA integration services, custom RPA solutions, RPA process discovery, RPA feasibility assessment, attended and unattended RPA, legacy system automation, desktop automation',
   sections: [
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'Robotic Process Automation Services for Business Workflows',
+      heading: 'Robotic Process Automation Services for Legacy Systems and Portals',
       subheading:
-        'Robotic process automation (RPA) uses software bots to do repetitive, rule-based work through the same screens your team uses: copying data between systems, entering invoices and orders, updating records and pulling reports. Our robotic process automation services cover the whole job. We check which tasks suit a bot, build it, connect it to your systems, run it with secure logins and send anything unusual to a person. Where a direct integration would work better, we say so.',
+        'Our robotic process automation services build, integrate, monitor and maintain software bots for systems that cannot be connected any other way: legacy desktop applications, ERPs with no usable API, and supplier, carrier and government portals. RPA bots do repetitive, rule-based work through the same screens your team uses, such as copying data between systems, entering invoices and orders, and pulling reports. We check first whether an API or import would do the job better. Where a bot is the right tool, we build it for production, with secure logins and anything unusual sent to a person.',
       stats: [
-        { label: 'WHAT', value: 'Bots for repetitive screen work across your systems' },
-        { label: 'WHERE', value: 'ERPs, CRMs, legacy desktop apps and web portals' },
-        { label: 'EXCEPTIONS', value: 'Unusual items sent to a named person' },
-        { label: 'START', value: 'Free consultation before anything is built' },
+        { label: 'API CHECK FIRST', value: 'A bot only where no API or import will do' },
+        { label: 'BUILT TO RUN', value: 'Vaulted logins, checks after every step, exceptions to people' },
+        { label: 'YOURS', value: 'Bot designs, documentation and run logs you own' },
+        { label: 'START', value: 'A free review: bot, integration or leave it, task by task' },
       ],
       ctas: [
         { text: 'Book a Free RPA Consultation', link: '/free-automation-audit', primary: true },
-        { text: 'See all AI automation services', link: '/services/ai-automation' },
+        { text: 'See how we implement RPA', link: '#how-we-implement-rpa-from-discovery-to-monitoring' },
       ],
     },
 
@@ -62,7 +64,7 @@ export const roboticProcessAutomation: ServiceContent = {
       tone: 'ink',
       heading: 'Robotic Process Automation Services at a Glance',
       content: [
-        '• **What we do:** consult, build, integrate, deploy and run software bots for repetitive screen work.\n• **Typical tasks:** re-keying between systems, invoice and order entry, record updates, account set-up, file downloads and scheduled report pulls.\n• **Where RPA fits best:** stable, rule-based tasks in systems with no usable API or import. If a system can be connected directly, an [integration](/services/data-and-integration) is cheaper to run and less likely to break.\n• **How it runs:** as a one-off project your team takes over, or as a managed service where we host, monitor and fix the bots.\n• **What stays with people:** decisions, approvals and anything the bot cannot complete with confidence.\n• **Where it fits:** one part of our [AI process automation services](/services/ai-automation). Start with a [free consultation](/free-automation-audit).',
+        '• **What we do:** consult, build, integrate, deploy and run software bots for repetitive screen work.\n• **Typical tasks:** re-keying between systems, invoice and order entry, record updates, account set-up, file downloads and scheduled report pulls.\n• **Where RPA fits best:** desktop automation and portal work: stable, rule-based tasks in systems with no usable API or import. If a system can be connected directly, an [integration](/services/data-and-integration) is cheaper to run and less likely to break.\n• **How it runs:** as a one-off project your team takes over, or as a managed service where we host, monitor and fix the bots.\n• **What stays with people:** decisions, approvals and anything the bot cannot complete with confidence.\n• **Where it fits:** one part of our [AI process automation services](/services/ai-automation). Start with a [free consultation](/free-automation-audit).',
       ],
     },
 
@@ -78,7 +80,7 @@ export const roboticProcessAutomation: ServiceContent = {
         '• Copying information between business applications that do not talk to each other.\n• Processing structured forms with the same fields every time.\n• Downloading files from portals and filing them in the right folders.\n• Updating CRM records from another system.\n• Entering invoices, orders or timesheets into an ERP.\n• Producing scheduled reports from systems that only show them on screen.\n• Routine onboarding steps, such as creating accounts in several systems.\n• Comparing records between two systems and listing the differences.',
         'RPA works best when the rules are predictable and the inputs are stable: the same screens, the same fields and clear rules for what counts as an exception. It is a poor fit when the process changes from case to case, when inputs are free text or varied documents, or when the systems already have reliable APIs that can be connected directly. In those cases a bot breaks more often and costs more to keep running than the alternatives below.',
         'Combining RPA with AI, so that an AI step reads emails and documents and a bot enters the result into a system with no API, is often called intelligent automation. Our [intelligent process automation](/products/ai-workflow-business-process-automation/intelligent-process-automation) page covers that combination in depth.',
-        'RPA is common in regulated, system-heavy industries. Insurers use bots for claims and policy administration in older core systems, banks for account checks and reconciliations, and healthcare providers for eligibility and claim-status checks in payer portals. See [AI automation for healthcare](/industries/ai-automation-for-healthcare) and [AI automation for accounting firms and finance teams](/industries/ai-automation-for-finance-accounting).',
+        'RPA suits regulated, system-heavy industries. Insurers can use bots for claims and policy administration in older core systems, banks for account checks and reconciliations, and healthcare providers for eligibility and claim-status checks in payer portals. See [AI automation for healthcare](/industries/ai-automation-for-healthcare) and [AI automation for accounting firms and finance teams](/industries/ai-automation-for-finance-accounting).',
       ],
       figure: fig(
         'bot-anatomy',
@@ -97,7 +99,19 @@ export const roboticProcessAutomation: ServiceContent = {
       content: [
         'Our RPA services cover five kinds of work. You can buy them together, as one project, or separately.',
         '• **RPA consulting services.** We map how the work is done today, assess each task for automation and check for a better route such as an API. We then rank tasks by volume, rule stability and effort, and explain how to estimate the return from your own figures. The output is a platform recommendation and an implementation plan.\n• **RPA development services.** We build custom RPA solutions: the workflow logic, how the bot reads and types into each application, how it handles data, and what it does when something goes wrong. Common steps such as signing in or reading a report become reusable components. Every bot is tested on real past cases before it goes near production.\n• **RPA implementation services.** We set up the environment: machines, bot accounts, credential vault, queues and schedules. We plan the deployment, run user acceptance testing with your team, roll out in stages, and hand over training and documentation.\n• **RPA integration services.** Bots work alongside ERPs, CRMs, databases, legacy desktop applications, web applications, cloud platforms and your own internal tools. Where part of a process has an API, that part uses an integration and the bot handles only the screens that need it.\n• **Managed RPA services.** After launch we monitor every run, alert on failures, update bots when applications change, track performance and adjust workflows as your rules change. See managed RPA and RPA as a service below.',
-        'For whole processes across teams, see [business process automation](/services/business-process-automation). For flows between apps that have APIs, see [AI workflow automation](/services/ai-workflow-automation).',
+        'For whole processes across teams, see [business process automation services](/services/business-process-automation). For flows between apps that have APIs, see [AI workflow automation](/services/ai-workflow-automation).',
+      ],
+    },
+
+    // ========== WHY US ==========
+    {
+      type: 'text',
+      eyebrow: 'Why Clickmasters',
+      tone: 'paper',
+      heading: 'Why Work With Clickmasters as Your RPA Service Provider',
+      content: [
+        'Most RPA providers start from the bot. We start from the task, and a bot is only one of the possible answers.',
+        '• **We check for an API first.** If a system can be connected directly, we build an integration instead and explain why. Bots are kept for the screens that need them.\n• **Bots are built for production, not demos.** Dedicated bot accounts, logins in a credential vault, a work queue, a check after every step and an exception route to a named person, from the first release.\n• **Platform advice without a sales target.** We recommend a platform by fit with your systems, volumes and existing licenses. You buy licenses directly from the vendor.\n• **You own the work.** Bot designs, documentation and run logs are yours. If you take the bots in-house later, we hand everything over.\n• **Existing bots are welcome.** Bots that break every month, or never reached production, can be reviewed, stabilized and documented, then run by us or handed back.\n• **We say when RPA is the wrong tool.** If a task runs rarely, its screens change constantly or a portal prohibits automated access, we tell you before anything is built.',
       ],
     },
 
@@ -160,7 +174,7 @@ export const roboticProcessAutomation: ServiceContent = {
           title: 'Customer operations: records and ticket admin',
           columns: [
             'Updating customer details in several systems and filing tickets into the right queue.',
-            'Updates every system that holds the record; files tickets once an AI step or a person has categorised them.',
+            'Updates every system that holds the record; files tickets once an AI step or a person has categorized them.',
             'CRM, ticketing tool, billing system. See [customer support automation](/solutions/customer-support-automation).',
             'Complaints, refunds and anything a customer will read.',
           ],
@@ -181,6 +195,24 @@ export const roboticProcessAutomation: ServiceContent = {
             'Enters orders, reads tracking statuses and updates the order and inventory records.',
             'Customer and carrier portals, ERP or warehouse system. See [AI logistics automation](/products/industry-specific-ai-automation/ai-logistics-automation).',
             'Address or stock mismatches, delays and damaged goods.',
+          ],
+        },
+        {
+          title: 'Portals: supplier, carrier and government sites',
+          columns: [
+            'Signing in to portals every day to download documents, check statuses or submit routine forms.',
+            'Signs in with credentials from the vault, downloads or submits the items and files them, where the portal’s terms allow automated access.',
+            'Supplier, carrier, bank and government portals, shared drives and the ERP.',
+            'Portals that prohibit automated access, verification challenges, and any submission that needs a declaration or signature.',
+          ],
+        },
+        {
+          title: 'Reporting: data from legacy systems',
+          columns: [
+            'Running the same on-screen reports in an older system and pasting the figures into spreadsheets.',
+            'Runs the reports on a schedule, exports or reads the figures and builds the file for the reporting tool.',
+            'Legacy desktop or terminal applications, spreadsheets and BI tools.',
+            'Figures that do not reconcile, and sign-off before a report goes out.',
           ],
         },
       ],
@@ -231,7 +263,7 @@ export const roboticProcessAutomation: ServiceContent = {
           title: 'AI workflow automation',
           columns: [
             'Steps that involve reading or writing language, such as classifying emails or drafting replies. Inputs can be unstructured.',
-            'Makes probabilistic judgements. Low-confidence results go to a person.',
+            'Makes probabilistic judgments. Low-confidence results go to a person.',
             'Good, not perfect: outputs need checks. Needs clear instructions, test cases and review steps.',
             'Varied inputs within a defined workflow. See [AI workflow automation](/services/ai-workflow-automation).',
           ],
@@ -251,42 +283,28 @@ export const roboticProcessAutomation: ServiceContent = {
             'Multi-step tasks across tools, such as researching a case and preparing a response. Inputs can be mixed.',
             'Plans steps and chooses tools within set permissions. High-risk actions need human approval.',
             'The least predictable option. Needs tight permissions, logging and safeguards.',
-            'Varied tasks that need some judgement. See [AI agent development](/services/ai-agent-development).',
+            'Varied tasks that need some judgment. See [AI agent development](/services/ai-agent-development).',
           ],
         },
       ],
     },
 
-    // ========== WHICH FITS EACH STEP ==========
+    // ========== DECISION FRAMEWORK (replaces the 11 Dec "Which Approach Fits Each Step?" grid) ==========
     {
-      type: 'grid',
-      eyebrow: 'Choosing per step',
-      tone: 'ink',
-      heading: 'Which Approach Fits Each Step?',
-      subheading: 'Bots are the most fragile way to connect systems, so each step gets the most robust option available.',
-      columns: ['Situation', 'Best option', 'Why'],
-      items: [
-        {
-          title: 'The system has an API or a reliable import',
-          columns: ['[Integration](/services/data-and-integration).', 'Faster, cheaper to run and unaffected by screen changes.'],
-        },
-        {
-          title: 'No API, and the screens are stable',
-          columns: ['RPA.', 'The bot works through the same screens a person uses.'],
-        },
-        {
-          title: 'No API, and the screens change often',
-          columns: ['Ask the vendor, or keep it manual.', 'A bot on a changing screen breaks often and costs more to maintain than it saves.'],
-        },
-        {
-          title: 'Inputs are emails, scans or varied documents',
-          columns: ['AI reads, the bot enters.', 'AI extracts and checks the values; the bot types them into the system; uncertain items go to a person.'],
-        },
-        {
-          title: 'A step needs judgement or approval',
-          columns: ['A person.', 'The bot prepares the work and records the decision.'],
-        },
+      type: 'text',
+      eyebrow: 'Should you use RPA?',
+      tone: 'secondary',
+      heading: 'Is RPA the Right Tool for This Task? Five Questions',
+      content: [
+        'Bots are the most fragile way to connect systems, so each step gets the sturdiest option available. A common cause of RPA disappointment is using a bot where something sturdier would have worked. We ask these questions about each task in the consultation, in this order, starting with whether an API or import already exists.',
+        '1. **Does the system have an API, import or vendor feature?** If yes, integrate instead. It is faster, cheaper to run and unaffected by screen changes.\n2. **Are the screens stable?** If they change every few weeks, ask the vendor for an export or keep the task manual. A bot would cost more to maintain than it saves.\n3. **Does the task run often enough?** A task that runs a few times a month is usually better served by a checklist.\n4. **Do the portal’s terms allow automated access?** If not, we do not automate it.\n5. **Are the inputs documents or free text?** Add an AI step that reads them and checks the values against your records. The bot then enters the result, and uncertain items go to a person.',
+        'Steps that need judgment or approval stay with a person: the bot prepares the work and records the decision. To rank a list of tasks against each other, use our guide on [how to identify processes suitable for RPA](/blog/processes-suitable-for-rpa), which scores seven factors with a worked example. To see where RPA sits next to workflow automation and whole-process automation, read [BPA vs RPA vs workflow automation](/blog/bpa-vs-rpa-vs-workflow-automation). For a comparison of workflow platforms that connect apps through APIs, see [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make). For where AI agents fit alongside bots, see [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation).',
       ],
+      figure: fig(
+        'rpa-decision',
+        'Five questions before building an RPA bot: if the system has an API or import, integrate instead; if the screens change often, ask the vendor or keep it manual; if the task runs only a few times a month, keep it manual with a checklist; if the portal\'s terms prohibit automated access, do not automate it; and if inputs are documents or free text, add an AI step that reads them before the bot enters the data.',
+        1321
+      ),
     },
 
     // ========== ATTENDED VS UNATTENDED ==========
@@ -316,21 +334,21 @@ export const roboticProcessAutomation: ServiceContent = {
         {
           title: 'Good for',
           columns: [
-            'Steps inside a task that still needs a person\'s judgement, such as gathering details during a call.',
+            'Steps inside a task that still needs a person\'s judgment, such as gathering details during a call.',
             'High volumes of rule-based work, such as overnight order entry or report pulls.',
           ],
         },
         {
           title: 'What it needs',
           columns: [
-            'A licence for the user and a short guide for when to run it.',
+            'A license for the user and a short guide for when to run it.',
             'Bot accounts, a credential vault, monitoring, alerts and an exception route, because nobody is watching.',
           ],
         },
         {
           title: 'Example',
           columns: [
-            'A contact centre agent runs a bot that writes the agreed call outcome into three systems.',
+            'A contact center agent runs a bot that writes the agreed call outcome into three systems.',
             'A bot downloads supplier statements every morning and lists the differences for finance.',
           ],
         },
@@ -344,13 +362,13 @@ export const roboticProcessAutomation: ServiceContent = {
       tone: 'ink',
       heading: 'RPA Platforms: Power Automate, UiPath, Automation Anywhere, Blue Prism and More',
       subheading:
-        'We choose the platform by fit with your systems, volumes, licences and team, not by brand. Platform names are given for comparison; you buy licences directly from the vendor. Facts as published by each vendor in December 2026.',
+        'We choose the platform by fit with your systems, volumes, licenses and team, not by brand. Platform names are given for comparison; you buy licenses directly from the vendor. Facts as published by each vendor in December 2026.',
       columns: ['Platform', 'Good fit when', 'Watch out for'],
       items: [
         {
           title: 'Microsoft Power Automate',
           columns: [
-            'Businesses on Microsoft 365. Building desktop flows and running them by hand on your own Windows computer needs no paid licence. Attended runs triggered from the cloud need Premium, listed at $15 per user per month, paid yearly.',
+            'Businesses on Microsoft 365. Building desktop flows and running them by hand on your own Windows computer needs no paid license. Attended runs triggered from the cloud need Premium, listed at $15 per user per month, paid yearly.',
             'Unattended bots need the Process plan, listed at $150 per bot per month, or Hosted Process at $215 on a Microsoft-hosted machine (paid yearly). Each bot runs one unattended desktop flow at a time.',
           ],
         },
@@ -364,14 +382,14 @@ export const roboticProcessAutomation: ServiceContent = {
         {
           title: 'Automation Anywhere',
           columns: [
-            'Organisations already standardised on it. It now describes itself as an agentic process automation platform.',
+            'Organizations already standardized on it. It now describes itself as an agentic process automation platform.',
             'No price is published on its website; licensing is based on its Automation Credits.',
           ],
         },
         {
           title: 'SS&C Blue Prism',
           columns: [
-            'Large organisations wanting governed "digital workers", deployed on-premises, in the cloud or as a managed service.',
+            'Large organizations wanting governed "digital workers", deployed on-premises, in the cloud or as a managed service.',
             'Built for enterprise programmes; no published price. Its Next Generation product has been renamed WorkHQ.',
           ],
         },
@@ -400,38 +418,16 @@ export const roboticProcessAutomation: ServiceContent = {
       ],
     },
 
-    // ========== SHOULD YOU USE RPA ==========
-    {
-      type: 'text',
-      eyebrow: 'Should you use RPA?',
-      tone: 'secondary',
-      heading: 'Is RPA the Right Tool for This Task? Five Questions',
-      content: [
-        'Most RPA disappointment comes from using a bot where something sturdier would have worked. We ask these questions about each task in the consultation, in this order. The first one rules out more bots than any other.',
-        'For a comparison of workflow platforms that connect apps through APIs, see [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make). For where AI agents fit alongside bots, see [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation).',
-      ],
-      figure: fig(
-        'rpa-decision',
-        'Five questions before building an RPA bot: if the system has an API or import, integrate instead; if the screens change often, ask the vendor or keep it manual; if the task runs only a few times a month, keep it manual with a checklist; if the portal\'s terms prohibit automated access, do not automate it; and if inputs are documents or free text, add an AI step that reads them before the bot enters the data.',
-        1321
-      ),
-    },
-
     // ========== PROCESS ==========
     {
       type: 'text',
       eyebrow: 'Our process',
       tone: 'ink',
-      heading: 'Our RPA Implementation Process: Six Phases, Each With a Gate',
+      heading: 'How We Implement RPA: From Discovery to Monitoring',
       content: [
-        'RPA follows the same six-phase process as all our work, from audit to production. Each phase ends with a gate you sign off. The eight stages in the table below show what happens inside those phases for a bot.',
-        'Two things matter most. Before building, we record the task with the person who does it, including the odd cases they handle from memory. Before go-live, the bot works through real past cases on the real screens, then runs with someone watching before it runs alone. How long each stage takes depends on the number of systems and screens, access to test environments and how quickly bot accounts are set up, so the timeline is set in your proposal.',
+        'Every RPA project runs through the eight stages below, from process discovery to monitoring. Each stage ends with a deliverable you accept before the next one starts, and the table shows what we do, what you provide and what you get at each one.',
+        'Two things matter most. Before building, we record the task with the person who does it, including the odd cases they handle from memory. Before go-live, the bot works through real past cases on the real screens, then runs with someone watching during a hypercare period before it runs alone. How long each stage takes depends on the number of systems and screens, access to test environments and how quickly bot accounts are set up, so the timeline is set in your proposal.',
       ],
-      figure: fig(
-        'process-phases',
-        'Six phases of an RPA project with the gate after each: discovery (task recorded and better routes ruled out), strategy and design (you approve the steps, checks and exceptions), development (runs in a test environment), testing on real past cases (your team signs off), supervised deployment on a dedicated machine (named owner and alerts on) and monitoring of runs, exceptions and screen changes.',
-        1127
-      ),
     },
     {
       type: 'grid',
@@ -442,7 +438,7 @@ export const roboticProcessAutomation: ServiceContent = {
       columns: ['Stage', 'What happens', 'What you provide', 'Deliverable'],
       items: [
         {
-          title: '1. Discovery and process assessment',
+          title: '1. Process discovery and assessment',
           columns: [
             'We watch the task with the person who does it and count volumes, exceptions and systems.',
             'Access to the person who does the task, and rough volumes.',
@@ -458,7 +454,7 @@ export const roboticProcessAutomation: ServiceContent = {
           ],
         },
         {
-          title: '3. Automation feasibility analysis',
+          title: '3. Automation feasibility assessment',
           columns: [
             'We check for an API, import or vendor feature, screen stability and portal terms.',
             'System details and any vendor contacts.',
@@ -469,7 +465,7 @@ export const roboticProcessAutomation: ServiceContent = {
           title: '4. Solution and platform design',
           columns: [
             'We design the bot\'s steps, checks, exceptions, accounts and platform.',
-            'Your security rules and existing licences.',
+            'Your security rules and existing licenses.',
             'A design you approve in writing.',
           ],
         },
@@ -490,15 +486,15 @@ export const roboticProcessAutomation: ServiceContent = {
           ],
         },
         {
-          title: '7. Deployment and staff training',
+          title: '7. Deployment, hypercare and training',
           columns: [
-            'The bot moves to a dedicated machine, runs under supervision, then alone.',
+            'The bot moves to a dedicated machine and runs under supervision during an agreed hypercare period, then alone.',
             'Production accounts and a named owner.',
             'A live bot, run guide, documentation and trained staff.',
           ],
         },
         {
-          title: '8. Monitoring and continuous optimisation',
+          title: '8. Monitoring and continuous optimization',
           columns: [
             'We watch success rates, exceptions and screen changes, and update the bot.',
             'Feedback from the team handling exceptions.',
@@ -516,10 +512,10 @@ export const roboticProcessAutomation: ServiceContent = {
       heading: 'RPA Security and Governance: How Bots Are Controlled',
       content: [
         'A bot holds logins to your systems and acts on them, often with nobody watching. These controls are part of every production bot:',
-        '• **Bot identities and role-based access.** Each bot gets its own account with only the access its task needs, never a person\'s login. That keeps its actions separate in audit logs. UiPath calls these robot accounts, and Microsoft recommends dedicated credentials for unattended runs.\n• **Secure credential storage.** Logins are kept in a vault and fetched at run time. Power Automate supports Azure Key Vault and CyberArk, and UiPath Orchestrator supports stores including Azure Key Vault, CyberArk, HashiCorp Vault and AWS Secrets Manager.\n• **Audit logs.** Every item, action and exception is logged with time and outcome, so you can see what each bot did.\n• **Human approval checkpoints.** Payments, approvals, changes to bank details and anything a customer will read wait for a person.\n• **Monitoring and alerts.** Failed runs, rising exception counts and stopped bots raise alerts to a named owner.\n• **Testing before production.** No bot reaches production without passing real past cases in a test environment.\n• **Change management.** Bot changes are tested and released like any software change, with a record of what changed.\n• **Backup and recovery.** Bot definitions are versioned, and the run guide covers what the team does by hand if a bot is down.\n• **Data retention.** Screenshots and logs are kept only as long as agreed, especially where they contain personal data.',
+        '• **Bot identities and role-based access.** Each bot gets its own account with only the access its task needs, never a person\'s login. That keeps its actions separate in audit logs. UiPath calls these robot accounts, and Microsoft\'s guidance maps each machine or Windows session to dedicated credentials.\n• **Secure credential storage.** Logins are kept in a vault and fetched at run time. Power Automate supports Azure Key Vault and CyberArk (CyberArk is in preview for connections), and UiPath Orchestrator supports stores including Azure Key Vault, CyberArk, HashiCorp Vault and AWS Secrets Manager.\n• **Audit logs.** Every item, action and exception is logged with time and outcome, giving an audit trail of what each bot did.\n• **Human approval checkpoints.** Payments, approvals, changes to bank details and anything a customer will read wait for a person.\n• **Monitoring and alerts.** Failed runs, rising exception counts and stopped bots raise alerts to a named owner.\n• **Testing before production.** No bot reaches production without passing real past cases in a test environment.\n• **Change management.** Bot changes are tested and released like any software change, with a record of what changed.\n• **Backup and recovery.** Bot definitions are versioned, and the run guide covers what the team does by hand if a bot is down.\n• **Data retention.** Screenshots and logs are kept only as long as agreed, especially where they contain personal data.',
         'Two things bots should not do:',
         '• **Break a site\'s terms.** Some platforms prohibit automated access. LinkedIn\'s User Agreement, for example, forbids using "bots or other unauthorized automated methods to access the Services". We check each portal\'s terms before building and do not automate access that is prohibited.\n• **Take instructions from documents.** Where AI reads emails or documents before a bot enters the data, hidden text can try to steer it. OWASP ranks prompt injection first in its 2026 Top 10 for LLM applications. The AI step only extracts values, which are checked against your records, and it cannot trigger actions on its own.',
-        'Bots often handle personal data. Under GDPR Article 5(1)(c), processing should be limited to what is necessary, and Article 32 requires security appropriate to the risk. Separate bot accounts with limited access and logged actions support both. The same applies to sector rules such as HIPAA for US health data, SOX controls over financial reporting and PCI DSS for card data: bot accounts, credential vaults and audit logs can support those controls, but they do not make a process compliant on their own. No platform or bot is secure or compliant by default: compliance depends on your setup and is confirmed for your project. We do not provide legal advice.',
+        'Bots often handle personal data. Under GDPR Article 5(1)(c), processing should be limited to what is necessary, and Article 32 requires security appropriate to the risk. Separate bot accounts with limited access and logged actions support both. The same applies to sector rules such as PCI DSS for payment card data: bot accounts, credential vaults and audit logs can support those controls, but they do not make a process compliant on their own. No platform or bot is secure or compliant by default: compliance depends on your setup and is confirmed for your project. We do not provide legal advice.',
       ],
     },
 
@@ -531,45 +527,37 @@ export const roboticProcessAutomation: ServiceContent = {
       heading: 'Why a Good Bot Stops Instead of Guessing',
       content: [
         'A bot that carries on after something unexpected does more harm than a bot that stops. It can enter the wrong value into hundreds of records before anyone notices. So every step checks its result, and anything unexpected stops that item and sends it to a person with a screenshot and the reason.',
-        '• **Business exceptions and system exceptions.** A business exception is a problem with the data, such as an unknown customer; retrying will not fix it, so it goes to a person. A system exception is a technical failure, such as a slow screen; it can be retried a set number of times. UiPath does not retry business exceptions by default.\n• **Screens that change.** Bots find buttons and fields through selectors. When an application update moves them, a step fails. Power Automate can try fallback selectors in a set order, and UiPath\'s Object Repository keeps screen elements in one place so they can be updated once. Monitoring shows the failure the same day.\n• **Virtual desktops.** On Citrix or a remote desktop a bot may see only an image of the screen. Microsoft\'s agent for virtual desktops supports Windows remote desktop, RemoteApp and Citrix, and other platforms are not supported, so we test your environment first.\n• **Unattended machines.** Power Automate needs a machine with all users signed out for unattended runs, and keeps the screen locked while the bot works. Unattended bots therefore run on dedicated machines, never on a staff laptop.\n• **Projects that stall.** In its 2016 report Get ready for robots, EY wrote that it had "seen as many as 30 to 50% of initial RPA projects fail", adding that this "isn\'t a reflection of the technology". The usual causes are planning ones: the wrong task, no production set-up and no owner. The stages and controls above exist to catch them.',
+        '• **Business exceptions and system exceptions.** A business exception is a problem with the data, such as an unknown customer; retrying will not fix it, so it goes to a person. A system exception is a technical failure, such as a slow screen (UiPath calls these application exceptions); it can be retried a set number of times. UiPath does not retry business exceptions by default.\n• **Screens that change.** Bots find buttons and fields through selectors. When an application update moves them, a step fails. Power Automate can try fallback selectors in a set order, and UiPath\'s Object Repository keeps screen elements in one place so they can be updated once. Monitoring shows the failure the same day.\n• **Virtual desktops.** On Citrix or a remote desktop a bot may see only an image of the screen. Microsoft\'s agent for virtual desktops supports Windows remote desktop, RemoteApp and Citrix, and other platforms are not supported, so we test your environment first.\n• **Unattended machines.** Power Automate needs a machine with all users signed out for unattended runs, and keeps the screen locked while the bot works. Unattended bots therefore run on dedicated machines, never on a staff laptop.\n• **Projects that stall.** In its 2016 report Get ready for robots, EY wrote that it had "seen as many as 30 to 50% of initial RPA projects fail", adding that this "isn\'t a reflection of the technology". The usual causes are planning ones: the wrong task, no production set-up and no owner. The stages and controls above exist to catch them.',
+        '**Sources, checked 12 December 2026:** [Microsoft: run unattended desktop flows](https://learn.microsoft.com/en-us/power-automate/desktop-flows/run-unattended-desktop-flows), [Microsoft: secure your data in desktop flows](https://learn.microsoft.com/en-us/power-automate/guidance/desktop-flow-coding-guidelines/secure-your-data), [Microsoft: automate virtual desktops](https://learn.microsoft.com/en-us/power-automate/desktop-flows/virtual-desktops), [Microsoft: UI elements and selectors](https://learn.microsoft.com/en-us/power-automate/desktop-flows/ui-elements), [UiPath: business vs application exceptions](https://docs.uipath.com/orchestrator/automation-cloud/latest/user-guide/business-exception-vs-application-exception), [UiPath: credential stores](https://docs.uipath.com/orchestrator/automation-cloud/latest/user-guide/about-credential-stores), [UiPath: Object Repository](https://docs.uipath.com/studio/standalone/latest/user-guide/about-object-repository), [LinkedIn User Agreement](https://www.linkedin.com/legal/user-agreement), [OWASP: LLM01:2026 prompt injection](https://genai.owasp.org/llm2026/llm012026-prompt-injection/) and [EY: Get ready for robots (2016)](https://www.eyfinancialservicesthoughtgallery.ie/wp-content/uploads/2016/11/ey-get-ready-for-robots.pdf).',
       ],
     },
 
-    // ========== MANAGED RPA ==========
+    // ========== MANAGED RPA (merged with the former "After Launch" section) ==========
     {
       type: 'text',
       eyebrow: 'Managed RPA',
       tone: 'secondary',
-      heading: 'Managed RPA Services or a One-Off Project?',
+      heading: 'Managed RPA Services, Support and Maintenance',
       content: [
-        'There are two ways to own bots. In a **project**, we build and test the bot, set it up in your environment, and hand over the documentation for your team to run. With **managed RPA services**, also called RPA as a service, we keep running the bots for you. We host or manage the machines, watch every run and fix bots when a screen or rule changes, under an agreed service level and a monthly plan.',
-        '• **Choose a project** when you have an IT team ready to own bots, the screens rarely change, and you already hold platform licences.\n• **Choose managed RPA** when you would rather not manage bots, the systems change often, or you want to start with one task and add more as each proves its value.\n• **Either way,** the bot designs, documentation and run logs are yours. If you move bots in-house later, we hand everything over. Bots can run on machines you control if your data must stay in your environment.',
-        'Already have bots that were built but never reached production, or that break every month? We can review, stabilise and document them, then run them or hand them back.',
+        'Our robotic process automation services can end at launch or carry on after it. There are two ways to own bots. In a **project**, we build and test the bot, set it up in your environment, and hand over the documentation for your team to run. With **managed RPA services**, also called RPA as a service, we keep running the bots for you: we host or manage the machines, watch every run and fix bots when a screen or rule changes, under an agreed service level and a monthly plan.',
+        'What RPA support and maintenance covers under a managed plan:',
+        '• **Monitoring and alerts:** every run is logged, and failed runs, stopped bots and rising exception counts raise an alert.\n• **Fixes after application changes:** when a screen, portal or login changes, the affected bot is updated, tested and released.\n• **Rule changes:** new exception rules, fields or steps as your process changes.\n• **Response and fix targets:** written into the service agreement, so both sides know what happens when a bot stops.\n• **Hypercare after each go-live:** a supervised period in which new bots are watched closely before they run alone.\n• **A regular report:** the measures below, reviewed with you.',
+        'These are the measures we review, because each one points to a specific fix:',
+        '• **Success rate:** the share of items each bot completes without help. A sudden drop usually means a screen changed.\n• **Exception reasons:** why items went to a person. Repeated reasons are usually a rule to add or a data problem upstream.\n• **Run failures and restarts:** how often a run stopped, and whether it recovered on its own.\n• **Time to fix:** how long a broken bot stayed broken after a change.\n• **Work still done by hand:** items people still enter themselves, and why.\n• **Retirement candidates:** bots that can be replaced by an API or vendor feature that has since become available.',
+        '• **Choose a project** when you have an IT team ready to own bots, the screens rarely change, and you already hold platform licenses.\n• **Choose managed RPA** when you would rather not manage bots, the systems change often, or you want to start with one task and add more as each proves its value.\n• **Either way,** the bot designs, documentation and run logs are yours. If you move bots in-house later, we hand everything over. Bots can run on machines you control if your data must stay in your environment.',
       ],
     },
 
-    // ========== CONTACT CENTRE ==========
+    // ========== CONTACT CENTER ==========
     {
       type: 'text',
-      eyebrow: 'Contact centre',
+      eyebrow: 'Contact center',
       tone: 'paper',
-      heading: 'RPA in the Contact Centre',
+      heading: 'RPA in the Contact Center',
       content: [
-        'Contact centre agents spend much of each call switching between systems. They find the customer in the CRM, the order system and the billing tool, then type the outcome into each one after the call. Attended bots take on that background work while the agent stays with the customer.',
+        'Contact center agents often switch between several systems during a call. They find the customer in the CRM, the order system and the billing tool, then type the outcome into each one after the call. Attended bots take on that background work while the agent stays with the customer.',
         '• **Lookups:** account, order and case details gathered from several screens into one view when the call starts.\n• **After-call work:** call outcome, notes and follow-up tasks written into the CRM and ticketing tools once the agent confirms them.\n• **Routine updates:** an address or contact preference changed in every system that holds it.\n• **Refunds and credits:** requests checked against your policy and prepared for a person to approve.',
         'The best first project is usually the after-call step agents complain about most, because it is frequent, rule-based and easy to measure in your own handling-time reports. Bots in this setup never speak to customers. For automation that does, see [AI voice agents](/services/ai-voice-agents) and [AI chatbots](/services/ai-chatbots).',
-      ],
-    },
-
-    // ========== AFTER LAUNCH ==========
-    {
-      type: 'text',
-      eyebrow: 'After launch',
-      tone: 'ink',
-      heading: 'After Launch: How to Tell If Your Bots Are Working',
-      content: [
-        'Applications update, portals redesign their pages, and passwords expire. These are the measures we review with clients, because each one points to a specific fix:',
-        '• **Success rate:** the share of items each bot completes without help. A sudden drop usually means a screen changed.\n• **Exception reasons:** why items went to a person. Repeated reasons are usually a rule to add or a data problem upstream.\n• **Run failures and restarts:** how often a run stopped, and whether it recovered on its own.\n• **Time to fix:** how long a broken bot stayed broken after a change.\n• **Work still done by hand:** items people still enter themselves, and why.\n• **Retirement candidates:** bots that can be replaced by an API or vendor feature that has since become available.',
       ],
     },
 
@@ -618,12 +606,12 @@ export const roboticProcessAutomation: ServiceContent = {
       tone: 'ink',
       heading: 'What Robotic Process Automation Services Cost, and How to Judge the Return',
       content: [
-        'We do not publish fixed prices, because one bot can be a simple portal download and another a task across several systems with many exceptions. Every proposal ties the fee to deliverables: the consultation, the design, the build and any ongoing service. Platform licences are paid by you directly to the vendor.',
+        'We do not publish fixed prices, because one bot can be a simple portal download and another a task across several systems with many exceptions. Every proposal ties the fee to deliverables: the consultation, the design, the build and any ongoing service. Platform licenses are paid by you directly to the vendor.',
         'What goes into the cost:',
-        '• **Development:** the number of applications, screens and exceptions.\n• **Platform licensing:** per user, per bot or consumption-based, depending on the vendor.\n• **Infrastructure:** machines or virtual machines for unattended bots, and any hosting.\n• **Integration complexity:** API steps, virtual desktops and AI steps for documents.\n• **Maintenance and monitoring:** fixes after screen changes, alerts and reviews, whether done by your team or ours.',
-        'To judge the return, use your own figures rather than industry averages:',
-        '• **Potential annual benefit** = annual manual effort saved + rework and error correction avoided + other measurable benefits, such as faster processing that you can put a value on.\n• **Annual cost** = licences + infrastructure + maintenance and monitoring, plus the build cost spread over the bot\'s expected life.\n• **Manual effort saved** = items per year × minutes per item × the share the bot can complete × the loaded hourly cost, minus the time people spend on exceptions.',
-        'Prioritise tasks that are frequent, high in volume, rule-stable and error-prone, and simple to implement. A task that runs a few times a month, or depends on screens that change often, rarely pays back. In the [free consultation](/free-automation-audit) we work through these numbers with you and tell you which tasks suit a bot, which need an integration and which to leave alone.',
+        '• **Development:** the number of applications, screens and exceptions.\n• **Platform licensing:** per user, per bot or consumption-based, depending on the vendor.\n• **Bot execution environment:** machines or virtual machines for unattended bots, and any hosting.\n• **Integration complexity:** API steps, virtual desktops and AI steps for documents.\n• **Testing:** test environments, past cases and your team’s time for acceptance testing.\n• **Monitoring, maintenance and support:** alerts, reviews and fixes after screen changes, whether done by your team or ours.\n• **Exception handling:** the time people spend on items the bot sends back. It is a running cost, not a one-off.',
+        'To judge the return, measure the task as it runs today before anything is built: items per month, minutes per item, the error and rework rate, and the share of items that are exceptions. Then use your own figures rather than industry averages:',
+        '• **Potential annual benefit** = annual manual effort saved + rework and error correction avoided + other measurable benefits, such as faster processing that you can put a value on.\n• **Annual cost** (the total cost of ownership) = licenses + infrastructure + maintenance, monitoring and support, plus the build cost spread over the bot\'s expected life.\n• **Manual effort saved** = items per year × minutes per item × the share the bot can complete × the loaded hourly cost, minus the time people spend on exceptions.',
+        'Prioritize tasks that are frequent, high in volume, rule-stable and error-prone, and simple to implement. A task that runs a few times a month, or depends on screens that change often, rarely pays back. The method is the same as for any automation; our guide to [workflow automation ROI](/blog/workflow-automation-roi) works through a full example. In the [free consultation](/free-automation-audit) we work through these numbers with you and tell you which tasks suit a bot, which need an integration and which to leave alone.',
       ],
     },
 
@@ -639,7 +627,7 @@ export const roboticProcessAutomation: ServiceContent = {
         {
           title: 'Free RPA consultation',
           columns: [
-            'A review of your repetitive screen work, with a plain answer on bot, integration or leave it.',
+            'A feasibility review of your repetitive screen work: each task with a plain answer on bot, integration or leave it.',
             'Teams that want an outside view before spending anything.',
           ],
         },
@@ -660,7 +648,7 @@ export const roboticProcessAutomation: ServiceContent = {
         {
           title: 'Rescue and take over',
           columns: [
-            'Existing bots reviewed, stabilised and documented, then run by us or handed back.',
+            'Existing bots reviewed, stabilized and documented, then run by us or handed back.',
             'Bots that break often or never reached production.',
           ],
         },
@@ -682,7 +670,7 @@ export const roboticProcessAutomation: ServiceContent = {
       heading: 'When We Are Not the Right Fit',
       content: [
         'We would rather say no early than build a bot that breaks every week. We are probably not the right partner if:',
-        '• **The systems already have APIs.** We will build an [integration](/services/data-and-integration) instead, and tell you why.\n• **You want a bot to get around a site\'s terms.** We do not automate access that a portal or platform prohibits, or scrape data you are not entitled to.\n• **You need an enterprise automation centre of excellence.** Programmes with hundreds of bots and their own governance teams need a large RPA partner.\n• **The screens change every few weeks.** The bot would cost more to maintain than the work it saves.\n• **You want bots to make decisions about customers or staff.** Bots prepare and record the work; people decide.',
+        '• **The systems already have APIs.** We will build an [integration](/services/data-and-integration) instead, and tell you why.\n• **You want a bot to get around a site\'s terms.** We do not automate access that a portal or platform prohibits, or scrape data you are not entitled to.\n• **You need an enterprise automation center of excellence.** Programmes with hundreds of bots and their own governance teams need a large RPA partner.\n• **The screens change every few weeks.** The bot would cost more to maintain than the work it saves.\n• **You want bots to make decisions about customers or staff.** Bots prepare and record the work; people decide.',
       ],
     },
 
@@ -698,7 +686,7 @@ export const roboticProcessAutomation: ServiceContent = {
         {
           title: 'Build bots in-house',
           columns: [
-            'Lowest cash cost if you already hold licences. Your team knows the screens and exceptions.',
+            'Lowest cash cost if you already hold licenses. Your team knows the screens and exceptions.',
             'Bots often run on one person\'s laptop with their login. When that person is away or the screen changes, the work stops.',
           ],
         },
@@ -712,7 +700,7 @@ export const roboticProcessAutomation: ServiceContent = {
         {
           title: 'Work with Clickmasters',
           columns: [
-            'An RPA development company that checks feasibility first, then builds for production: exceptions to people, monitoring and maintenance, in accounts you own.',
+            'An RPA service provider and development company that checks feasibility first, then builds for production: exceptions to people, monitoring and maintenance, in accounts you own.',
             'Costs more up front than a quick script. Needs time from the person who does the task today.',
           ],
         },
@@ -726,7 +714,7 @@ export const roboticProcessAutomation: ServiceContent = {
       tone: 'secondary',
       heading: 'Related Services and Guides',
       content: [
-        '• **The wider service:** [AI process automation services](/services/ai-automation), and its other parts: [business process automation](/services/business-process-automation), [AI workflow automation](/services/ai-workflow-automation) and [AI reporting automation](/services/ai-reporting-automation).\n• **Other AI services:** [data and integration services](/services/data-and-integration), [AI agent development](/services/ai-agent-development), [AI voice agents](/services/ai-voice-agents) and [custom AI development](/services/custom-ai-development).\n• **Documents:** [AI document processing](/products/ai-document-data-intelligence/ai-document-processing-software), [AI data extraction software](/products/ai-document-data-intelligence/ai-data-extraction-software), [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing) and [intelligent process automation](/products/ai-workflow-business-process-automation/intelligent-process-automation).\n• **Solutions:** [invoice automation](/solutions/invoice-automation), [document automation](/solutions/document-automation) and [customer support automation](/solutions/customer-support-automation).\n• **By industry and team:** [finance and accounting](/industries/ai-automation-for-finance-accounting), [HR automation](/products/ai-hr-recruitment/ai-hr-automation), [healthcare](/industries/ai-automation-for-healthcare) and [e-commerce](/industries/ai-automation-for-ecommerce).\n• **About us:** [how we work](/about), or [contact the team](/contact) with a question.',
+        '• **The wider service:** [AI process automation services](/services/ai-automation), and its other parts: [business process automation services](/services/business-process-automation), [AI workflow automation](/services/ai-workflow-automation) and [AI reporting automation](/services/ai-reporting-automation).\n• **Other AI services:** [data and integration services](/services/data-and-integration), [AI agent development](/services/ai-agent-development), [AI voice agents](/services/ai-voice-agents) and [custom AI development](/services/custom-ai-development).\n• **Documents:** [AI document processing](/products/ai-document-data-intelligence/ai-document-processing-software), [AI data extraction software](/products/ai-document-data-intelligence/ai-data-extraction-software), [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing) and [intelligent process automation](/products/ai-workflow-business-process-automation/intelligent-process-automation).\n• **Solutions:** [invoice automation](/solutions/invoice-automation), [document automation](/solutions/document-automation) and [customer support automation](/solutions/customer-support-automation).\n• **By industry and team:** [finance and accounting](/industries/ai-automation-for-finance-accounting), [HR automation](/products/ai-hr-recruitment/ai-hr-automation), [healthcare](/industries/ai-automation-for-healthcare) and [e-commerce](/industries/ai-automation-for-ecommerce).\n• **Guides:** [processes suitable for RPA](/blog/processes-suitable-for-rpa), [BPA vs RPA vs workflow automation](/blog/bpa-vs-rpa-vs-workflow-automation), [how to automate a business process](/blog/how-to-automate-a-business-process) and [workflow automation ROI](/blog/workflow-automation-roi).\n• **About us:** [how we work](/about), or [contact the team](/contact) with a question.',
       ],
     },
 
@@ -743,12 +731,12 @@ export const roboticProcessAutomation: ServiceContent = {
         {
           title: 'What types of business processes can RPA automate?',
           description:
-            'Rule-based screen work with stable inputs: copying data between systems, invoice and order entry, record updates, account set-up, file downloads, reconciliations and scheduled reports. Processes that change case by case or rely on judgement are a poor fit on their own.',
+            'Rule-based screen work with stable inputs: copying data between systems, invoice and order entry, record updates, account set-up, file downloads, reconciliations and scheduled reports. Processes that change case by case or rely on judgment are a poor fit on their own.',
         },
         {
           title: 'How is RPA different from AI automation?',
           description:
-            'RPA follows fixed rules on structured inputs. AI automation handles unstructured inputs such as emails and documents and makes probabilistic judgements that need checks. They work well together: AI reads and classifies, a bot or integration enters the data, and a person approves anything that matters.',
+            'RPA follows fixed rules on structured inputs. AI automation handles unstructured inputs such as emails and documents and makes probabilistic judgments that need checks. They work well together: AI reads and classifies, a bot or integration enters the data, and a person approves anything that matters.',
         },
         {
           title: 'Do we need to replace our existing RPA bots to add AI?',
@@ -758,7 +746,7 @@ export const roboticProcessAutomation: ServiceContent = {
         {
           title: 'What is the difference between attended and unattended RPA?',
           description:
-            'An attended bot runs on a person\'s computer when they start it, as part of their work. An unattended bot runs on its own on a dedicated machine, from a schedule, a queue or a trigger. Unattended bots need their own accounts, a credential vault, monitoring and the right licences.',
+            'An attended bot runs on a person\'s computer when they start it, as part of their work. An unattended bot runs on its own on a dedicated machine, from a schedule, a queue or a trigger. Unattended bots need their own accounts, a credential vault, monitoring and the right licenses.',
         },
         {
           title: 'Can RPA work with legacy software?',
@@ -773,7 +761,7 @@ export const roboticProcessAutomation: ServiceContent = {
         {
           title: 'How much do RPA development services cost?',
           description:
-            'It depends on the number of applications and screens, how stable they are, the exceptions, attended or unattended running, AI steps and whether you choose a project or a managed service. We do not publish fixed prices. Platform licences are paid by you to the vendor.',
+            'It depends on the number of applications and screens, how stable they are, the exceptions, attended or unattended running, AI steps and whether you choose a project or a managed service. We do not publish fixed prices. Platform licenses are paid by you to the vendor.',
         },
         {
           title: 'How long does RPA implementation take?',
@@ -783,7 +771,7 @@ export const roboticProcessAutomation: ServiceContent = {
         {
           title: 'Is RPA suitable for small businesses?',
           description:
-            'Sometimes. It pays off when a task is frequent and rule-based and the system has no API. Many small businesses run tools with good APIs, where an integration is cheaper. Microsoft lets Windows users build and run desktop flows by hand without a paid licence, which can be a low-cost start.',
+            'Sometimes. It pays off when a task is frequent and rule-based and the system has no API. Many small businesses run tools with good APIs, where an integration is cheaper. Microsoft lets Windows users build and run desktop flows by hand without a paid license, which can be a low-cost start.',
         },
         {
           title: 'How are RPA bots monitored and maintained?',
@@ -798,7 +786,7 @@ export const roboticProcessAutomation: ServiceContent = {
         {
           title: 'Does RPA replace employees?',
           description:
-            'It replaces copying, typing and clicking, not the people who understand the work. The person who did the task usually handles the exceptions, checks the results and moves to work that needs judgement. We design bots with them, because they know the odd cases.',
+            'It replaces copying, typing and clicking, not the people who understand the work. The person who did the task usually handles the exceptions, checks the results and moves to work that needs judgment. We design bots with them, because they know the odd cases.',
         },
         {
           title: 'Which RPA platform should a business choose?',

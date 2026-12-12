@@ -37,7 +37,7 @@ const pillar: ServiceContent = {
   title: TITLE,
   metaDescription: DESCRIPTION,
   keywords:
-    'ai agents, ai agent examples, ai agents use cases, examples of ai agents in business, ai agent vs workflow, ai agent vs chatbot, agent washing, what are ai agents, ai agents for small business',
+    'ai agents, ai agent examples, ai agents use cases, examples of ai agents in business, ai agent vs chatbot, agent washing, what are ai agents, ai agents for small business',
   sections: [
     // ========== HERO ==========
     {

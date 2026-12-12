@@ -44,3 +44,10 @@
 2. Decide on the head-term overlap with `/solutions/reporting-automation` (file 05).
 3. Add inbound links (file 09).
 4. Re-check Data Studio, Power BI and Copilot facts in March 2027 (file 06).
+
+**12 Dec 2026, round 2 (15-phase brief):** research in `research-round-2-2026-12-12.md`, fact check (37 rows; 2 required fixes applied) in `fact-check-round-2-2026-12-12.md`. The brief described the pre-5 Dec page: its "2,500+ hours", "99% errors reduced" and "500+ companies" claims were already removed (not in repo or live HTML).
+- Kept: URL, title, H1. Meta now adds "verified data" and "BI tools". Positioning line "verified data first, AI-generated narrative second" added to the hero and the new AI-summary section.
+- New sections: "Reporting Automation, BI Software, Data Integration and AI Analytics" (6-row comparison); "How AI-Generated Report Summaries Are Written and Checked" (5 steps, illustrative draft, Copilot-in-subscriptions and Tableau Pulse facts); "Connecting Your Data Sources" (5 methods); "How We Prepare and Check Every Figure" (7 steps incl. provenance, data-as-of time, audit trail); "Why Spreadsheet Reports Break" (moved evidence); "Metric Definitions" (6 disputed metrics); "Report Delivery, Alerts and Failure Notifications" (7 rows incl. Slack, Teams via Workflows, role-based distribution); "Security, Access and Data Protection" (with a sources line).
+- Changed: five questions now visible text plus a discovery list; tools grid has a Tableau row and says we build in the client's BI tool; phase grid is 4 columns (Phase / Steps / What you receive / Gate); "After Launch" is now "Maintenance, Monitoring and Ownership" with a documentation list; "Three Common Mistakes" removed (folded in; `failure-modes` image now unused); two links to noindexed /for-accounting-firms replaced.
+- New supporting post /blog/how-to-automate-business-reporting, linked from the AI-summary section and Guides line.
+- Score 100. Owner to confirm: Tableau and Teams delivery, the documentation list, access removal at handover, client separation, log retention, read-only service accounts, the illustrative AI draft, proof, timeline, Kyne URL, /for-* rewrite.

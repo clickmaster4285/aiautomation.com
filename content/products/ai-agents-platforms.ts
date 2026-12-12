@@ -66,6 +66,7 @@ export const internalLinks = [
   { anchor: 'AI agent development services', href: '/services/ai-agent-development', section: 'What Are AI Agents for Business?' },
   { anchor: 'AI agents and assistants', href: '/services/ai-agents-and-assistants', section: 'What Are AI Agents for Business?' },
   { anchor: 'AI agents versus workflow automation', href: '/blog/ai-agents-vs-workflow-automation', section: 'Agent, Workflow or Both?' },
+  { anchor: 'AI agents vs AI assistants', href: '/blog/ai-agents-vs-ai-assistants', section: 'Agent, Workflow or Both?' },
   { anchor: 'AI workflow automation', href: '/solutions/ai-workflow-automation', section: 'Agent, Workflow or Both?' },
   { anchor: 'AI knowledge assistants', href: '/services/ai-knowledge-assistants', section: 'What Business AI Agents Can Handle' },
   { anchor: 'AI voice agents', href: '/services/ai-voice-agents', section: 'What Business AI Agents Can Handle' },
@@ -125,7 +126,7 @@ export const aiAgentsPlatforms: ProductPageContent = {
     heading: 'Agent, Workflow or Both?',
     paragraphs: [
       'The first question is not which agent to buy but whether the job needs an agent at all. If the steps are the same every time, a fixed workflow is cheaper, faster and easier to test. If the steps are fixed but one of them involves reading an untidy email or document, a workflow with an AI step does the job: the AI reads and the rules decide. Our [AI workflow automation](/solutions/ai-workflow-automation) page covers those. An agent earns its place when the task is open-ended: the inputs are messy, there are several possible paths and the right next step depends on what it finds along the way.',
-      'In practice the best builds combine all three ideas: fixed steps for the predictable parts, an agent for the judgment-heavy middle, and a person at every point where a mistake would be costly. Our article on [AI agents versus workflow automation](/blog/ai-agents-vs-workflow-automation) goes through the difference in more detail. Most of the processes we automate end up as workflows with one or two AI steps, and that is a good outcome, not a compromise.',
+      'In practice the best builds combine all three ideas: fixed steps for the predictable parts, an agent for the judgment-heavy middle, and a person at every point where a mistake would be costly. Our article on [AI agents versus workflow automation](/blog/ai-agents-vs-workflow-automation) goes through the difference in more detail, and [AI agents vs AI assistants](/blog/ai-agents-vs-ai-assistants) covers when an assistant that only answers is enough. Most of the processes we automate end up as workflows with one or two AI steps, and that is a good outcome, not a compromise.',
     ],
     points: [
       { title: 'Fixed Workflow', description: 'The same steps every time a trigger fires. Reliable and cheap, but stuck when the input does not match the rule.' },

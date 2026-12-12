@@ -70,17 +70,19 @@ export const aiProcessOptimizationKeywords = [
 export const internalLinks = [
   { anchor: 'choosing the first process to automate', href: '/products/general-ai-automation', section: 'What Is AI Process Optimization?' },
   { anchor: 'AI strategy and advisory', href: '/services/ai-strategy-advisory', section: 'What Is AI Process Optimization?' },
-  { anchor: 'business process automation', href: '/services/business-process-automation', section: 'Process Redesign Before Automation' },
+  { anchor: 'business process automation services', href: '/services/business-process-automation', section: 'Process Redesign Before Automation' },
   { anchor: 'intelligent business automation', href: '/products/general-ai-automation/intelligent-business-automation', section: 'What the Optimization Covers' },
   { anchor: 'AI workflow automation', href: '/services/ai-workflow-automation', section: 'What the Optimization Covers' },
   { anchor: 'data and integration services', href: '/services/data-and-integration', section: 'Process Mapping for Automation Without Process-Mining Software' },
   { anchor: 'intelligent document processing', href: '/products/ai-document-data-intelligence/intelligent-document-processing', section: 'Lean Waste in Office Work' },
   { anchor: 'AI customer service automation', href: '/products/ai-customer-support/ai-customer-service-automation', section: 'Process Bottleneck Analysis for Office Queues' },
-  { anchor: 'reporting automation', href: '/services/ai-reporting-automation', section: 'Removing Steps Before Automating' },
+  { anchor: 'AI reporting automation', href: '/services/ai-reporting-automation', section: 'Removing Steps Before Automating' },
   { anchor: 'AI invoice processing software', href: '/products/ai-finance-accounting/ai-invoice-processing-software', section: 'Where Approvals Sit in a Process' },
   { anchor: 'enterprise AI automation', href: '/products/general-ai-automation/enterprise-ai-automation-solutions', section: 'Automation Opportunity Assessment' },
   { anchor: 'robotic process automation', href: '/services/robotic-process-automation', section: 'Automation Opportunity Assessment' },
   { anchor: 'AI agents versus workflow automation', href: '/blog/ai-agents-vs-workflow-automation', section: 'Automation Opportunity Assessment' },
+  { anchor: 'how to calculate workflow automation ROI', href: '/blog/workflow-automation-roi', section: 'Automation Opportunity Assessment' },
+  { anchor: 'how to automate a business process', href: '/blog/how-to-automate-a-business-process', section: 'Automation Opportunity Assessment' },
   { anchor: 'intelligent process automation', href: '/products/ai-workflow-business-process-automation/intelligent-process-automation', section: 'When Optimization Is Not Needed' },
   { anchor: 'matter intake and legal workflow redesign', href: '/products/industry-specific-ai-automation/ai-legal-automation', section: 'Tools Used in the Work' },
   { anchor: 'AI workflow and business process automation', href: '/products/ai-workflow-business-process-automation', section: 'Tools Used in the Work' },
@@ -132,7 +134,7 @@ export const aiProcessOptimization: ProductPageContent = {
     paragraphs: [
       'The argument for process redesign before automation is old. Michael Hammer made it in the Harvard Business Review in 1990 in an article titled “Reengineering Work: Don’t Automate, Obliterate”. The lean tradition makes it from the other side. The Lean Enterprise Institute defines muda, or waste, as any activity that consumes resources without creating value for the customer. Automating waste just produces it faster, and makes it harder to remove later because it is now built into software.',
       'In practice, most processes we look at have three kinds of steps. Some create value: the decision that matters, the reply the customer reads. Some are needed but add nothing the customer would notice: a record kept for audit, a check required by policy. And some exist only because of how the process grew: re-keying data from one system to another, chasing a missing attachment, waiting for a sign-off that is never refused. The third kind is removed first. The second is made as light as possible. Only then is the first kind supported with automation.',
-      'Redesign is not a long report. The output is a to-be process clear enough to build from: every step, who or what does it, what it needs, what it produces and what happens when it fails. That is the brief for [business process automation](/services/business-process-automation), and it is the document that stops the build from copying today’s problems.',
+      'Redesign is not a long report. The output is a to-be process clear enough to build from: every step, who or what does it, what it needs, what it produces and what happens when it fails. That is the brief for [business process automation services](/services/business-process-automation), and it is the document that stops the build from copying today’s problems.',
     ],
     points: [
       { title: 'Value Steps', description: 'The decisions and outputs someone actually wants. Supported, not removed.' },
@@ -291,7 +293,7 @@ export const aiProcessOptimization: ProductPageContent = {
       accentWords: 3,
       paragraphs: [
         'Every step on the as-is map is challenged with four questions, in order. Does it need to exist at all? If it does, could it be merged with another step? Could it move earlier, so problems are caught at the start instead of halfway? And does it need a person, or only a rule? Removing steps before automating is the cheapest improvement there is, because a removed step needs no software, no maintenance and no monitoring.',
-        'The common removals are predictable. Re-keying disappears when systems are connected. Chasing missing information disappears when the intake form or email reply asks for it up front. Reports nobody reads are stopped rather than automated; the ones that matter are rebuilt properly, which we cover under [reporting automation](/services/ai-reporting-automation). Sign-offs that are never refused are questioned, though not automatically removed, because some exist for good reasons covered in the next section.',
+        'The common removals are predictable. Re-keying disappears when systems are connected. Chasing missing information disappears when the intake form or email reply asks for it up front. Reports nobody reads are stopped rather than automated; the ones that matter are rebuilt properly, which we cover under [AI reporting automation](/services/ai-reporting-automation). Sign-offs that are never refused are questioned, though not automatically removed, because some exist for good reasons covered in the next section.',
         'Where each person runs the process slightly differently, the to-be map sets one standard path for the normal case and a separate, named path for genuine exceptions, so that one unusual case does not shape the process for everyone. For each step it also records whether the step will be automated, removed or moved to another role, and why.',
       ],
       points: [
@@ -326,7 +328,7 @@ export const aiProcessOptimization: ProductPageContent = {
       paragraphs: [
         'Once the to-be process is agreed, each remaining step gets an automation opportunity assessment. It starts from the five questions on our hub page: how often the step happens, whether the rules can be written down, what the input looks like, what a mistake costs and what data it touches. To those we add three that only make sense at step level: how long work waits before this step today, whether the system involved offers an API or integration, and whether the step depends on judgment the business would want a person to keep.',
         'Each step is then placed in one of four groups: automate with rules, automate with an AI step and a check, keep with a person but support them with prepared information, or leave alone. The scoring is written down so you can see why each step landed where it did and change it if you disagree. Larger organisations run the same kind of scoring across a whole portfolio of processes, which we cover under [enterprise AI automation](/products/general-ai-automation/enterprise-ai-automation-solutions).',
-        'The assessment ends with a recommended first build: usually the step or group of steps with the longest wait, clear rules and a low cost of error. Systems without an API may need [robotic process automation](/services/robotic-process-automation), and steps where the path varies case by case raise the question covered in our article on [AI agents versus workflow automation](/blog/ai-agents-vs-workflow-automation).',
+        'The assessment ends with a recommended first build: usually the step or group of steps with the longest wait, clear rules and a low cost of error. Systems without an API may need [robotic process automation](/services/robotic-process-automation), and steps where the path varies case by case raise the question covered in our article on [AI agents versus workflow automation](/blog/ai-agents-vs-workflow-automation). To check that the first build will pay for itself, see [how to calculate workflow automation ROI](/blog/workflow-automation-roi). For the build itself, from rules and exceptions to testing and handover, see [how to automate a business process](/blog/how-to-automate-a-business-process).',
       ],
       points: [
         { title: 'Five Hub Questions', description: 'Frequency, written rules, input type, cost of a mistake, data touched.' },

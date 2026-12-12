@@ -7,6 +7,11 @@
 // Source package: seo-content/ai-reporting-automation-seo/. Diagrams: scripts/content-images/pages/ai-reporting-automation.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or
 // certifications. Tool and incident facts are dated and sourced in file 06; re-check them before relying on them.
+// Round 2 (12 Dec 2026): research-round-2-2026-12-12.md. Added the positioning line "verified data first, AI-generated
+// narrative second", visible discovery questions, data sources, preparation and checks, metric definitions, AI summary
+// method, Tableau row, delivery and alerts, security, 4-column phases, maintenance and ownership. The "Three Common
+// Mistakes" section was folded into other sections (failure-modes image now unused). No links to /solutions/*/for-*.
+// Tableau, Microsoft Teams delivery and the handover-pack list need owner confirmation (see the research file).
 import { ServiceContent } from '../type';
 
 const IMG = '/images/services/ai-reporting-automation';
@@ -27,16 +32,16 @@ export const aiReportingAutomation: ServiceContent = {
   ogImage: `${IMG}/og.webp`,
   title: 'AI Reporting Automation Services | Clickmasters',
   metaDescription:
-    'AI reporting automation services: recurring reports and dashboards built from your systems, checked, sent on schedule, with AI summaries a person reviews.',
+    'AI reporting automation services: reports and dashboards built from verified data in your BI tools, sent on schedule, with AI summaries a person approves.',
   keywords:
-    'AI reporting automation, AI reporting automation services, automated management reporting, report automation services, automated client reporting, AI report generation, board report automation, KPI report automation',
+    'AI reporting automation, AI reporting automation services, automated management reporting, report automation services, automated client reporting, AI report generation, board report automation, KPI report automation, reporting automation services, automated reporting services, automated KPI reporting, AI-generated report summaries, automated dashboard reporting',
   sections: [
     // ========== HERO ==========
     {
       type: 'hero',
       heading: 'AI Reporting Automation Services for Management, Finance and Client Reports',
       subheading:
-        'AI reporting automation pulls the figures for your recurring reports from the systems they live in, checks and reconciles them, fills the same report or dashboard on schedule, and adds a short AI-written summary of what changed for a person to review before it goes out. Clickmasters builds it in your own tools, so every number can be traced to its source.',
+        'AI reporting automation pulls the figures for your recurring reports from the systems they live in, checks and reconciles them, fills the same report or dashboard on schedule, and adds a short AI-written summary of what changed for a person to review before it goes out. Clickmasters builds it in your own tools on one rule: verified data first, AI-generated narrative second, so every number can be traced to its source.',
       stats: [
         { label: 'REPORTS', value: 'Management packs, scorecards and client reports' },
         { label: 'CHECKS', value: 'Totals reconciled before anything is sent' },
@@ -56,7 +61,7 @@ export const aiReportingAutomation: ServiceContent = {
       tone: 'ink',
       heading: 'AI Reporting Automation at a Glance',
       content: [
-        '• **What we do:** automate the reports your team already builds by hand, from data collection to delivery, with an AI summary on top.\n• **Typical reports:** weekly management packs, monthly board and investor updates, department scorecards, agency client reports and threshold alerts.\n• **Where it runs:** from your CRM, accounting, billing, ad and operations tools into Google Sheets, Data Studio (formerly Looker Studio), Power BI or a PDF, sent by email or Slack.\n• **Who decides:** the numbers come from your systems through fixed rules. AI drafts the words, and a named person approves them before anything goes out.\n• **Where it fits:** one of our AI & automation services, part of our [AI process automation services](/services/ai-automation). Start with a [free automation audit](/free-automation-audit).',
+        '• **What we do:** automated reporting services for the reports your team already builds by hand, from data collection and checks to delivery, with an AI summary on top.\n• **Typical reports:** weekly management packs, monthly board and investor updates, department scorecards, agency client reports and threshold alerts.\n• **Where it runs:** from your CRM, accounting, billing, ad and operations tools into Google Sheets, Data Studio (formerly Looker Studio), Power BI, Tableau or a PDF, sent by email, Slack or Microsoft Teams.\n• **Who decides:** the numbers come from your systems through fixed rules. AI drafts the words, and a named person approves them before anything goes out.\n• **Where it fits:** one of our AI & automation services, part of our [AI process automation services](/services/ai-automation). Start with a [free automation audit](/free-automation-audit).',
       ],
     },
 
@@ -70,7 +75,7 @@ export const aiReportingAutomation: ServiceContent = {
         'Most recurring reports are built the same way every week or month. Someone exports figures from three or four systems, pastes them into a spreadsheet, fixes whatever broke since last time, checks the totals, writes a paragraph about what changed and emails the file. The work is repetitive, it depends on one person being available, and a single pasting mistake can reach the leadership team or a client. AI reporting automation takes over that assembly, and keeps people in charge of what the report says.',
         'A reporting automation we build has five parts:',
         '• **Collection:** figures pulled from your source systems through their APIs or scheduled exports, for the right period, every time.\n• **Checks:** totals compared with the source, row counts and date ranges confirmed, and duplicates and missing data flagged before anything is calculated.\n• **Calculation:** KPIs, variances and comparisons worked out by fixed formulas you agree, the same way every period.\n• **AI summary:** a short draft of what moved, what looks unusual and what may need a decision, written only from the checked figures.\n• **Review and delivery:** a named person approves the summary, then the report or dashboard is sent to the right people in the format they read.',
-        'AI reporting automation is not a data warehouse or a full business intelligence programme, and it does not prepare statutory accounts or replace your accountant. For the general idea of automated reports, see [reporting automation](/solutions/reporting-automation). For finance-specific workflows such as month-end and receivables, see [AI financial automation](/products/ai-finance-accounting/ai-financial-automation). If the figures you need are scattered across systems that disagree, start with [data and integration services](/services/data-and-integration).',
+        'AI reporting automation is not a data warehouse or a full business intelligence programme, and it does not prepare statutory accounts or replace your accountant. The table below shows where it sits next to the tools and services it is often confused with.',
       ],
       figure: fig(
         'report-pipeline',
@@ -78,6 +83,61 @@ export const aiReportingAutomation: ServiceContent = {
         1117,
         'The five parts of every reporting automation we build. Formulas produce the numbers; AI only writes about them.'
       ),
+    },
+
+    // ========== REPORTING AUTOMATION VS BI AND THE WORK AROUND IT ==========
+    {
+      type: 'grid',
+      eyebrow: 'Where it fits',
+      tone: 'secondary',
+      heading: 'Reporting Automation, BI Software, Data Integration and AI Analytics',
+      subheading:
+        'BI tools show and analyse data. Reporting automation does the work around them: collecting, preparing, checking, assembling, summarising and sending the report. The two usually work together.',
+      columns: ['What it is', 'What it does', 'How it relates to this service'],
+      items: [
+        {
+          title: 'Reporting automation',
+          columns: [
+            'Collects, checks, calculates, summarises and delivers a recurring report on schedule',
+            'This service. For the general idea and examples by department, see [reporting automation examples](/solutions/reporting-automation)',
+          ],
+        },
+        {
+          title: 'BI software (Power BI, Tableau, Data Studio)',
+          columns: [
+            'Models, visualises and lets people explore data in dashboards',
+            'The tool you license. We build in the one you already have and do not ask you to replace it',
+          ],
+        },
+        {
+          title: 'Dashboard development',
+          columns: [
+            'Designs the pages, visuals and filters readers use',
+            'Part of this service when a report needs a dashboard, built in your BI tool',
+          ],
+        },
+        {
+          title: 'Data integration',
+          columns: [
+            'Keeps systems in step so records match, for example CRM and ERP',
+            'A separate service: [data and integration services](/services/data-and-integration). Reports read the result',
+          ],
+        },
+        {
+          title: 'Data pipelines and warehouses',
+          columns: [
+            'Moves and stores large volumes of history across the business',
+            'We build the small, report-level pipeline a report needs. A company-wide data platform needs a data engineering partner',
+          ],
+        },
+        {
+          title: 'AI analytics features',
+          columns: [
+            'Built-in summaries and questions in BI tools, such as Copilot in Power BI',
+            'Useful drafts. We keep a named person approving anything that leaves the business',
+          ],
+        },
+      ],
     },
 
     // ========== REPORTS WE AUTOMATE ==========
@@ -92,7 +152,7 @@ export const aiReportingAutomation: ServiceContent = {
         {
           title: 'Weekly Management Pack',
           description:
-            'Sales, operations, cash and service KPIs from several systems in one consistent pack, with a short summary of what moved since last week.',
+            'Automated KPI reporting across sales, operations, cash and service, from several systems in one consistent pack, with a short summary of what moved since last week.',
           icon: 'BarChart3',
           link: '/solutions/reporting-automation',
         },
@@ -142,7 +202,7 @@ export const aiReportingAutomation: ServiceContent = {
       content: [
         'Take a marketing agency that sends every client a monthly performance report. Today each account manager spends the first days of the month exporting from Google Ads, Meta Ads, Google Analytics and the client\'s CRM, pasting into a slide template and writing a commentary. Reports go out late when a busy month and the start of a new month collide.',
         '1. **Collect:** on the first working day, the workflow pulls the previous month\'s spend, clicks, conversions and leads for each client through the platforms\' APIs.\n2. **Check:** spend is compared with each platform\'s own total, date ranges and currencies are confirmed, and any client with missing or unusual data is flagged to the account manager instead of being reported.\n3. **Calculate:** cost per lead, conversion rates and month-on-month changes are worked out by the agency\'s agreed formulas, not by the AI.\n4. **Build:** the figures fill the client\'s branded dashboard and a PDF version.\n5. **Summarise:** an AI step drafts a short commentary from the checked table: the biggest changes, likely reasons from campaign notes, and suggested next steps.\n6. **Review:** the account manager edits and approves the commentary. Nothing reaches the client without that step.\n7. **Send and log:** the report goes to the client contacts, and the run is logged with the source totals it used.',
-        'The account manager now spends their time on what the numbers mean rather than on building the slides. The same pattern works for a [weekly management pack](/solutions/reporting-automation), a [CRM pipeline report](/solutions/crm-automation) or [reports for accounting firms](/solutions/reporting-automation/for-accounting-firms).',
+        'The account manager now spends their time on what the numbers mean rather than on building the slides. The same pattern works for a [weekly management pack](/solutions/reporting-automation), a [CRM pipeline report](/solutions/crm-automation) or the reports an [accounting or finance team](/industries/ai-automation-for-finance-accounting) sends each month.',
       ],
     },
 
@@ -183,14 +243,28 @@ export const aiReportingAutomation: ServiceContent = {
       ],
     },
 
+    // ========== HOW AI SUMMARIES ARE WRITTEN AND CHECKED ==========
+    {
+      type: 'text',
+      eyebrow: 'AI summaries',
+      tone: 'ink',
+      heading: 'How AI-Generated Report Summaries Are Written and Checked',
+      content: [
+        '**Verified data first, AI-generated narrative second.** AI-powered reporting is only useful if the words match the numbers, so every summary we build follows the same steps:',
+        '1. **Calculate first.** Every difference, percentage and comparison with the previous period is worked out by formulas before the AI step runs.\n2. **Send only the checked table.** The model receives the figures that passed the checks, plus any notes you choose, such as campaign or operations notes. Aggregated figures, not customer-level records, unless agreed.\n3. **Limit what it may say.** The instructions allow it to quote only figures in the table, use each metric\'s agreed name, and say when a cause is not in the data rather than guess.\n4. **Check every number in the text.** An automated step compares each number in the draft with the table before anyone reads it.\n5. **A named person approves.** The reviewer edits and signs off. Edits are kept, so the instructions improve over time.',
+        'An illustrative example, not a client case, of the kind of draft a reviewer sees: "New leads 412, down 9% on last month. Paid search cost per lead rose from 38 to 46 after the budget change on the 12th. Two clients are flagged: their conversion tracking reported no data for six days. Question for review: should those two clients be shown with a note?"',
+        'Language models can be wrong with confidence. Anthropic\'s guidance says they "can sometimes generate text that is factually incorrect" and advises validating critical information, and OpenAI calls hallucinations "a fundamental challenge for all large language models" (September 2025). Built-in BI summaries need the same care. Copilot in Power BI can add a summary to email subscriptions (a preview feature): Microsoft says it is "enabled by default" for new eligible subscriptions, that "All email subscription recipients receive the Copilot summary", and that "Copilot doesn\'t support user-defined prompts". Tableau Pulse takes a similar line to ours: Salesforce says its language model "doesn\'t analyze your data" and instead draws on "pre-calculated insights". For the step-by-step setup in your own tools, see our guide on [how to automate business reporting](/blog/how-to-automate-business-reporting).',
+      ],
+    },
+
     // ========== TOOLS ==========
     {
       type: 'grid',
       eyebrow: 'Where reports live',
       tone: 'ink',
-      heading: 'Google Sheets, Data Studio, Power BI or PDF: Where the Report Lives',
+      heading: 'Dashboards in Sheets, Data Studio, Power BI or Tableau: We Build in the Tool You Have',
       subheading:
-        'We build on the tools your readers already use. The choice depends on who reads the report, how often the data changes and what you already pay for.',
+        'We build on the tools your readers already use and do not ask you to replace your BI platform. The choice depends on who reads the report, how often the data changes and what you already pay for.',
       columns: ['Destination', 'Good fit when', 'Watch out for'],
       items: [
         {
@@ -211,7 +285,14 @@ export const aiReportingAutomation: ServiceContent = {
           title: 'Power BI',
           columns: [
             'Businesses on Microsoft 365 that want governed dashboards across several data sources',
-            'Shared capacity (for example a Pro licence) allows 8 scheduled refreshes a day, Premium or Fabric capacity up to 48. Copilot summaries need paid Fabric capacity, and still need checking',
+            'Shared capacity (for example a Pro licence) allows 8 scheduled refreshes a day per semantic model, Premium or Fabric capacity up to 48. Copilot summaries need paid Fabric capacity, and still need checking',
+          ],
+        },
+        {
+          title: 'Tableau',
+          columns: [
+            'Teams that already run Tableau Cloud or Tableau Server for analysis',
+            'Subscriptions email a PNG or PDF snapshot, and data-driven alerts need a continuous numeric axis. Pulse summaries are separate and still need checking',
           ],
         },
         {
@@ -238,14 +319,191 @@ export const aiReportingAutomation: ServiceContent = {
       tone: 'paper',
       heading: 'Is This Report Worth Automating? Five Questions',
       content: [
-        'Not every report should be automated. Some should be stopped. We ask these questions about each recurring report in the audit, in this order. The first one removes more work than any automation.',
-        'Reports are usually connected to other workflows. Once the figures are flowing, the same connections can drive [AI workflow automation](/services/ai-workflow-automation), such as creating a task when a metric slips, or feed a wider [business process automation](/services/business-process-automation) such as month-end close.',
+        'Not every report should be automated. Some should be stopped. We ask these questions about each recurring report in the audit, in this order. The first one removes more work than any automation, because a report that arrives on time and that nobody acts on only moves the cost from people to software.',
+        '1. **Does anyone act on it?** If not, stop producing it.\n2. **Are the definitions of its figures agreed?** If not, agree them first.\n3. **Can its data sources be reached?** If not, fix access or integration first.\n4. **Does it repeat on a schedule from the same sources?** If so, automate collection, checks and delivery.\n5. **Do readers need context?** If so, add an AI summary that a person reviews.',
+        'For each report that passes, discovery then records: who reads it and what they decide; how it is built today and how long that takes; each source system and who can grant access; the definition and owner of each figure; how fresh the data must be; the format and channel readers use; who reviews the commentary; and whether it holds personal or client-confidential data.',
+        'Reports are usually connected to other workflows. Once the figures are flowing, the same connections can drive [AI workflow automation](/services/ai-workflow-automation), such as creating a task when a metric slips, or feed a wider process such as month-end close, built through our [business process automation services](/services/business-process-automation).',
       ],
       figure: fig(
         'report-decision',
         'Five questions before automating a report: if nobody acts on it, stop producing it; if the definitions of its figures are disputed, agree them first; if the data sits in systems that cannot be reached, fix access or integration first; if it repeats on a schedule from the same sources, automate collection, checks and delivery; and if readers need context, add an AI summary that a person reviews.',
         1321
       ),
+    },
+
+    // ========== DATA SOURCES ==========
+    {
+      type: 'grid',
+      eyebrow: 'Data sources',
+      tone: 'secondary',
+      heading: 'Connecting Your Data Sources: CRM, Finance, Ads, Support and Databases',
+      subheading:
+        'We report from CRMs, accounting and billing tools, ad and analytics platforms, e-commerce stores, helpdesks, databases, spreadsheets and internal apps. How each is reached decides how fresh the report can be.',
+      columns: ['Method', 'When we use it', 'What limits freshness'],
+      items: [
+        {
+          title: 'Native connector in the BI tool',
+          columns: [
+            'The BI tool already connects to the source, such as Google Ads in Data Studio',
+            'The connector\'s own refresh schedule and the fields it exposes',
+          ],
+        },
+        {
+          title: 'Integration platform',
+          columns: [
+            'Pulling from several apps on a schedule through [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services) or [n8n](/platforms/n8n-automation-services)',
+            'Platform run limits, the source\'s API limits and the access the account was given',
+          ],
+        },
+        {
+          title: 'Direct API',
+          columns: [
+            'When we need exact fields, periods or history a connector does not offer',
+            'API rate limits and token expiry, which we confirm per system in discovery',
+          ],
+        },
+        {
+          title: 'Scheduled export or file',
+          columns: [
+            'Systems with no usable API, or files that arrive by email. Data in PDFs or scans needs [document automation](/solutions/document-automation) first',
+            'When the export runs and whether its columns stay the same',
+          ],
+        },
+        {
+          title: 'Read-only database access',
+          columns: [
+            'Systems you host, or a database another team already maintains',
+            'Changes to the database structure, and queries kept light so the live system is not slowed',
+          ],
+        },
+      ],
+    },
+
+    // ========== PREPARATION AND CHECKS ==========
+    {
+      type: 'grid',
+      eyebrow: 'Preparation & checks',
+      tone: 'paper',
+      heading: 'How We Prepare and Check Every Figure Before It Is Reported',
+      subheading:
+        'Each step runs in order on every run. If a blocking check fails, the report is held and its owner alerted instead of being sent. No method makes data perfect; these steps make errors visible before readers see them.',
+      columns: ['Step', 'What happens', 'What it catches'],
+      items: [
+        {
+          title: '1. Extract and wait for complete loads',
+          columns: [
+            'Data for the agreed period is pulled from each source. A late or failed load is retried, then the report is held',
+            'Half-loaded data, expired logins and failed syncs',
+          ],
+        },
+        {
+          title: '2. Standardise',
+          columns: [
+            'Dates, time zones, currencies and naming are put into one format',
+            'Weeks that start on different days, mixed currencies, inconsistent labels',
+          ],
+        },
+        {
+          title: '3. Match records across systems',
+          columns: [
+            'The same client, product or campaign is linked across systems through a mapping table. Unmatched records are listed for a person',
+            'A client spelt differently in the ad account, CRM and billing',
+          ],
+        },
+        {
+          title: '4. Join, remove duplicates and calculate',
+          columns: [
+            'Datasets are joined, duplicates removed by unique ID, and KPIs calculated by the agreed formulas',
+            'Joins that double-count or drop rows; the same invoice counted twice',
+          ],
+        },
+        {
+          title: '5. Reconcile to source',
+          columns: [
+            'Row counts and totals are compared with each source system within an agreed tolerance',
+            'A renamed field or changed filter that quietly changes the totals',
+          ],
+        },
+        {
+          title: '6. Record provenance and freshness',
+          columns: [
+            'Each figure is traced to its system, field and extract time, and the report shows when each source was last updated',
+            'Stale data presented as current; figures nobody can trace',
+          ],
+        },
+        {
+          title: '7. Log the run and sign off',
+          columns: [
+            'An audit trail records inputs, checks passed or failed, the reviewer and the send time. Consequential reports wait for a person to approve',
+            'Questions later about what a report said and why',
+          ],
+        },
+      ],
+    },
+    {
+      type: 'text',
+      eyebrow: 'Why checks matter',
+      tone: 'secondary',
+      heading: 'Why Spreadsheet Reports Break, and What the Checks Replace',
+      content: [
+        'Field audits of business spreadsheets have found errors in most of the ones examined (Raymond Panko, EuSpRIG, 2000 and 2015). In October 2020, Public Health England left 15,841 positive COVID-19 cases, from 25 September to 2 October, out of its daily figures because some files exceeded the maximum file size its system could load. Spreadsheets also have hard limits: Excel holds 1,048,576 rows per sheet, and the old .xls format only 65,536.',
+        'Automated reporting does not remove these risks by itself. An automated report is trusted because it arrives on time and looks the same every month, which makes a wrong number more dangerous, not less. That is why calculations move out of hand-copied cells into fixed, tested formulas, and why every run checks row counts and totals against the source before anything is sent. Google Analytics 4, for example, keeps user-level data for explorations for 2 or 14 months, so a year-on-year comparison needs the data stored elsewhere, and the checks confirm the stored history is complete.',
+      ],
+    },
+
+    // ========== METRIC DEFINITIONS ==========
+    {
+      type: 'grid',
+      eyebrow: 'Metric definitions',
+      tone: 'paper',
+      heading: 'Metric Definitions: The Figures Teams Most Often Disagree On',
+      subheading:
+        'Most reporting arguments are about definitions, not data. Every report we build uses one agreed definition per metric, written down before anything is automated. Operating costs and other KPIs follow the same pattern.',
+      columns: ['Metric', 'Where teams usually disagree', 'What we agree in writing'],
+      items: [
+        {
+          title: 'Revenue',
+          columns: [
+            'Booked, invoiced or received; with or without tax, refunds and credit notes',
+            'Which system and field, which date, what is excluded',
+          ],
+        },
+        {
+          title: 'Leads',
+          columns: [
+            'Every form fill, or only those that meet a qualification rule',
+            'The qualification rule and the system that records it',
+          ],
+        },
+        {
+          title: 'Conversion rate',
+          columns: [
+            'Which step to which step, and over what period',
+            'Numerator, denominator and time window',
+          ],
+        },
+        {
+          title: 'Customer acquisition cost',
+          columns: [
+            'Ad spend only, or including salaries, tools and agency fees',
+            'Which costs are included and how they are allocated',
+          ],
+        },
+        {
+          title: 'Retention',
+          columns: [
+            'Customers or revenue; monthly or annual; how pauses and downgrades count',
+            'The base, the period and the treatment of edge cases',
+          ],
+        },
+        {
+          title: 'Pipeline value',
+          columns: [
+            'Weighted by stage probability or not; which stages count',
+            'Stages included, weighting and the snapshot date',
+          ],
+        },
+      ],
     },
 
     // ========== PROCESS ==========
@@ -255,7 +513,7 @@ export const aiReportingAutomation: ServiceContent = {
       tone: 'secondary',
       heading: 'Our AI Reporting Automation Process: Six Phases, Each With a Gate',
       content: [
-        'Reporting automation follows the same published process as all our work, from audit to production. Two things matter most for reports. Before building, we agree the definition of every figure in writing, because most reporting arguments are about definitions rather than data. And before switching off the manual report, we run the automated version alongside it until the numbers match.',
+        'Reporting automation follows the same published process as all our work, from audit to production. Two things matter most for reports: the metric definitions are approved in writing before building (see [how to write metric definitions](/solutions/reporting-automation) for what each should contain), and the automated report runs alongside the manual one until the numbers match before the manual version is switched off.',
         'How long each phase takes depends on the number of reports and sources, the state of the data and how quickly access is granted, so the timeline is set in your proposal rather than quoted here.',
       ],
       figure: fig(
@@ -270,116 +528,148 @@ export const aiReportingAutomation: ServiceContent = {
       tone: 'ink',
       heading: 'What Each Phase Delivers for Your Reports',
       subheading: 'Nothing moves to the next phase until its gate is met.',
-      columns: ['Phase', 'What happens', 'Gate before the next phase'],
+      columns: ['Phase', 'Steps', 'What you receive', 'Gate before the next phase'],
       items: [
         {
           title: '1. Discovery',
           columns: [
-            'We list your recurring reports, who reads each one and what they do with it, and check how each source system can be reached',
+            'Reporting audit: recurring reports, readers and decisions; source systems and how each can be reached; who grants access',
+            'A list of reports to automate, merge or stop, and a source and access map',
             'Agreement on the first report to automate, and the reports to stop',
           ],
         },
         {
           title: '2. Strategy and mapping',
           columns: [
-            'We write down the definition and source of every figure, the checks, the formulas, the reviewer and the delivery',
+            'Metric definitions, data flow from source to report, checks and tolerances, AI summary rules, reviewer and delivery',
+            'A written metric dictionary and report specification',
             'You approve the definitions and checks in writing',
           ],
         },
         {
           title: '3. Development',
           columns: [
-            'We build the collection, checks, calculations, report template, AI summary step and logging in your accounts',
-            'A working build that runs on test data',
+            'Connections, data preparation, calculations, dashboard or template, AI summary step, alerts and run log, built in your accounts',
+            'A working build',
+            'It runs end to end on test data',
           ],
         },
         {
           title: '4. Testing',
           columns: [
-            'The automated report runs alongside the manual one, including period ends, missing data and source changes, until the figures match',
+            'Runs alongside the manual report, including period ends, missing data, a revoked login and a late file, until the figures match',
+            'A test record showing matched figures and handled failures',
             'Your team signs off on figures and commentary',
           ],
         },
         {
           title: '5. Deployment',
           columns: [
-            'Switched on in stages, report by report. Documentation and access are handed over',
+            'Switched on report by report, with scheduled delivery, alerts and the named owner in place',
+            'Live reports, documentation and access',
             'A named owner on your side and working alerts',
           ],
         },
         {
           title: '6. Monitoring and improvement',
           columns: [
-            'We watch check failures, late deliveries and how much reviewers change the commentary, and adjust. Scope and terms are agreed per project',
-            'Regular review and the next report to automate or retire',
+            'Check failures, late deliveries and commentary edits are reviewed, and fixes made. Scope and terms are agreed per project',
+            'Regular review notes',
+            'The next report to automate or retire',
           ],
         },
       ],
     },
 
-    // ========== ACCURACY & RISK ==========
+    // ========== DELIVERY AND ALERTS ==========
+    {
+      type: 'grid',
+      eyebrow: 'Delivery & alerts',
+      tone: 'paper',
+      heading: 'Report Delivery, Alerts and Failure Notifications',
+      subheading:
+        'Reports reach people in the format they read, each audience gets only its own figures, and a failed run is reported instead of going quiet.',
+      columns: ['Delivery', 'How it works', 'What to watch'],
+      items: [
+        {
+          title: 'Scheduled email and PDF',
+          columns: [
+            'Power BI subscriptions, Data Studio scheduled delivery or Tableau subscriptions, or an email we build',
+            'In Power BI, the image in a subscription email shows data as the subscription owner sees it',
+          ],
+        },
+        {
+          title: 'Dashboard access',
+          columns: [
+            'Readers open the live dashboard, with filters per role where the tool supports them',
+            'Permissions are reviewed when people change role or leave',
+          ],
+        },
+        {
+          title: 'Slack',
+          columns: [
+            'A digest or alert posted to a channel through an incoming webhook',
+            'Slack says a webhook URL "contains a secret", so it is stored like a password',
+          ],
+        },
+        {
+          title: 'Microsoft Teams',
+          columns: [
+            'Messages posted through the Workflows app, which replaced Office 365 connectors in May 2026',
+            'Microsoft notes a workflow is tied to its owner and can be orphaned if no co-owner is assigned, so we add one',
+          ],
+        },
+        {
+          title: 'Threshold alerts',
+          columns: [
+            'A message when a metric crosses a limit you set. Power BI data alerts work on dashboard tiles; Tableau data-driven alerts on charts with a continuous numeric axis. Where an alert should start a task, see [AI workflow automation](/services/ai-workflow-automation)',
+            'Alerts only work on refreshed data, so freshness checks run first',
+          ],
+        },
+        {
+          title: 'Failure notifications',
+          columns: [
+            'When a refresh or check fails, the named owner is told what failed and when the report will follow. By default, Power BI emails refresh failures to the semantic model owner',
+            'Each failure has a named owner and a backup',
+          ],
+        },
+        {
+          title: 'Role-based distribution',
+          columns: [
+            'Each audience has its own recipient list, and each subscription is created by an account that sees only that audience\'s data',
+            'A single subscription for everyone can show one branch or client the figures of another',
+          ],
+        },
+      ],
+    },
+
+    // ========== SECURITY ==========
     {
       type: 'text',
-      eyebrow: 'Accuracy & risk',
-      tone: 'paper',
-      heading: 'Accuracy, Data Protection and AI Risk in Automated Reporting',
+      eyebrow: 'Security & access',
+      tone: 'secondary',
+      heading: 'Security, Access and Data Protection in Automated Reporting',
       content: [
-        'An automated report is trusted because it arrives on time and looks the same every month. That makes a wrong number more dangerous, not less. Most problems come from four places, and each has a design answer:',
-        '• **Spreadsheets that break quietly.** Field audits of business spreadsheets have found errors in most of the ones examined (Raymond Panko, EuSpRIG, 2000 and 2015). In October 2020, Public Health England left 15,841 positive COVID-19 cases, from 25 September to 2 October, out of its daily figures because some files exceeded the maximum file size its system could load. Spreadsheets also have hard limits: Excel holds 1,048,576 rows per sheet, and the old .xls format only 65,536. We move calculations out of hand-copied cells into fixed, tested formulas, and every run checks row counts and totals against the source.\n• **AI that writes a confident wrong number.** Anthropic\'s guidance says language models "can sometimes generate text that is factually incorrect" and advises validating critical information. OpenAI calls hallucinations "a fundamental challenge for all large language models" (September 2025). So the AI never calculates. Every figure comes from the checked table, the summary may only quote figures that are in it, and we check that each number in the text matches the table before a person reviews it.\n• **Built-in BI summaries.** Copilot in Power BI can summarise a whole report, a page or a single visual, and Microsoft\'s own instructions say to read the summary to make sure it is accurate. Tableau Pulse (generally available since February 2024) and Gemini in Data Studio (in preview, needing Data Studio Pro) work in a similar way. They make useful drafts, and we still keep a person approving anything that leaves the business.\n• **Stale or partial data.** Scheduled refreshes have limits: 8 a day for Power BI on shared capacity, up to 48 on Premium or Fabric capacity, and per-connector freshness in Data Studio. Google Analytics 4 keeps user-level data for explorations for 2 or 14 months, so year-on-year detail needs the data stored elsewhere. Each report shows when its data was last refreshed, and a report with stale or missing data is held and its owner alerted instead of being sent.',
-        'Reports often carry customer, staff or financial data. Under GDPR Article 5(1)(c), a report should include only the personal data its reader needs, and any provider that processes personal data for you needs an Article 28 contract. Where we can, we pass the AI step aggregated figures rather than raw customer records, and we use AI providers whose business terms say your data is not used for training.',
-        'Tool and regulatory details above are correct as of December 2026 and change often, so check them again before you rely on them. Automated reports support your finance team and accountants; they do not replace statutory accounts, audits or tax advice. We do not provide legal or accounting advice.',
+        'Reports often carry customer, staff or financial data, so access is designed in from the start:',
+        '• **Least-privilege access.** Each connection uses a service account with read-only access to only the data the report needs.\n• **Credential management.** Logins and keys are kept in your accounts or a secrets store, never in a spreadsheet or a shared document.\n• **Role-based permissions.** Where the BI tool supports row-level security, readers see only their rows. In Power BI, RLS "only restricts data access for users with Viewer permissions", not workspace Admins, Members or Contributors, so workspace roles are kept tight.\n• **Client separation.** For agencies, each client\'s data, credentials and recipients are kept apart, so each client\'s report is built only from that client\'s data.\n• **Secure connections.** Data moves over encrypted connections, and reports are not shared through public links.\n• **Logs and retention.** Run logs and access are kept for an agreed period, then removed.\n• **Handover.** Our access is removed when the work is handed over, unless you keep us on.',
+        'Under GDPR Article 5(1)(c), a report should include only the personal data its reader needs, and any provider that processes personal data for you needs an Article 28 contract. We use AI providers whose business terms say your data is not used for training.',
+        '**Sources, checked 12 December 2026:** [Microsoft: Power BI data refresh](https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-data), [Microsoft: Power BI email subscriptions](https://learn.microsoft.com/en-us/power-bi/collaborate-share/end-user-subscribe), [Microsoft: Copilot summaries in subscriptions](https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-summaries-in-subscriptions), [Microsoft: row-level security](https://learn.microsoft.com/en-us/fabric/security/service-admin-row-level-security), [Microsoft: Power BI data alerts](https://learn.microsoft.com/en-us/power-bi/create-reports/service-set-data-alerts), [Microsoft: Teams webhooks and Workflows](https://learn.microsoft.com/en-us/microsoftteams/platform/webhooks-and-connectors/what-are-webhooks-and-connectors), [Slack: incoming webhooks](https://docs.slack.dev/messaging/sending-messages-using-incoming-webhooks), [Tableau: data-driven alerts](https://help.tableau.com/current/pro/desktop/en-us/data_alerts.htm), [Tableau Pulse release notes](https://docs.salesforce.com/tableau/current/en-us/online/pulse_intro.md) and [Google: Looker Studio is Data Studio](https://cloud.google.com/blog/products/data-analytics/looker-studio-is-data-studio).',
+        'Tool and regulatory details on this page are correct as of December 2026 and change often, so check them again before you rely on them. We do not claim certifications or regulatory compliance on your behalf. Automated reports support your finance team and accountants; they do not replace statutory accounts, audits or tax advice. We do not provide legal or accounting advice.',
       ],
     },
 
     // ========== AFTER LAUNCH ==========
     {
       type: 'text',
-      eyebrow: 'After launch',
+      eyebrow: 'Maintenance & ownership',
       tone: 'ink',
-      heading: 'After Launch: How to Tell If Automated Reports Are Working',
+      heading: 'Maintenance, Monitoring and Ownership After Launch',
       content: [
         'Source systems change their fields, new products and cost centres appear, and readers ask for new figures. These are the measures we review with clients, because each one points to a specific fix:',
         '• **On-time delivery:** reports sent when promised, and the reason for any that were held back.\n• **Check failures:** how often a reconciliation or completeness check stopped a report, and what caused it. A rising count usually means a source system changed.\n• **Commentary edits:** how much reviewers change the AI summary. Heavy edits mean the instructions or the inputs need work.\n• **Questions about the numbers:** how often readers dispute a figure. Each dispute is usually a definition to tighten.\n• **Data freshness:** how old the data is when the report is read, compared with what the readers need.\n• **Reports still built by hand:** the reports, or parts of reports, people still assemble around the automation.',
-        'Monitoring and improvement after launch is part of our process, and scope and terms are agreed per project. Some clients keep us on to maintain and extend their reporting. Others take full ownership after handover, using the documentation we leave. Either way, the reports, dashboards, formulas and AI instructions belong to you, and you pay platform and AI usage costs directly to the providers.',
+        'Maintenance covers what changes after launch: a source system or API that changes its fields, a new metric or product line, a definition the business decides to change, and the triage of any failed run. The documentation handed over covers the metric definitions, a map of sources and connections, the checks and tolerances, the AI instructions, where the run log is kept, a runbook for common failures, and who has access to what.',
+        'Monitoring and improvement after launch is part of our process, and scope and terms are agreed per project. Some clients keep us on to maintain and extend their reporting. Others take full ownership after handover. Either way, the reports, dashboards, formulas and AI instructions belong to you, and you pay platform and AI usage costs directly to the providers.',
       ],
-    },
-
-    // ========== FAILURE MODES ==========
-    {
-      type: 'grid',
-      eyebrow: 'Common mistakes',
-      tone: 'paper',
-      heading: 'Three Common Reporting Automation Mistakes and How to Avoid Them',
-      subheading: 'These are the reasons automated reports lose trust, or keep running long after anyone reads them.',
-      columns: ['Mistake', 'What happens', 'How to avoid it'],
-      items: [
-        {
-          title: 'Automating a report nobody uses',
-          columns: [
-            'The report arrives on time, every time, and nobody acts on it. The cost moves from people to software',
-            'Ask who reads each report and what they do with it. Stop the ones with no answer before automating the rest',
-          ],
-        },
-        {
-          title: 'Letting AI produce the numbers',
-          columns: [
-            'Figures in the summary do not match the table, or change when the report is re-run, and trust is gone',
-            'Formulas calculate every figure. AI writes only about checked figures, and a person reviews it',
-          ],
-        },
-        {
-          title: 'No checks against the source',
-          columns: [
-            'A changed field or failed sync sends a confident report with wrong totals',
-            'Reconcile totals with each source, check row counts and dates, and hold the report if a check fails',
-          ],
-        },
-      ],
-      figure: fig(
-        'failure-modes',
-        'Three common reporting automation mistakes: automating a report nobody uses, avoided by asking who reads each report and stopping the rest; letting AI produce the numbers, avoided by calculating every figure with formulas and having AI write only about checked figures; and no checks against the source, avoided by reconciling totals and holding the report when a check fails.',
-        1011
-      ),
     },
 
     // ========== COST ==========
@@ -392,7 +682,7 @@ export const aiReportingAutomation: ServiceContent = {
         'We do not publish fixed prices, because one report can be a single sheet from one system or a board pack from eight sources with reconciliations and commentary. Every proposal ties the fee to concrete deliverables: the audit, the definitions, the build and any ongoing support. You pay platform, BI and AI usage costs directly to the providers, so there is no mark-up hidden in a licence fee.',
         'What moves the cost:',
         '• **Number of reports and sources.** Each source adds a connection and checks; each report adds a template and a reviewer.\n• **How the sources can be reached.** APIs are quicker than systems that only export files or need screen automation.\n• **State of the data.** Agreed definitions and clean records are quick to build on. Disputed figures and duplicates need work first.\n• **Checks and reconciliations.** Finance and board reports need more of them than an internal dashboard.\n• **AI summaries.** Commentary adds instructions, testing and a review step for each report.\n• **How much you want us to run.** A one-off build costs less up front than a build plus ongoing monitoring.',
-        'The cheapest way to find out is the [free automation audit](/free-automation-audit). We look at the reports your team builds by hand, tell you which to automate, which to merge and which to stop, and give you a scoped proposal if there is a fit.',
+        'To estimate the return from your own figures, see [workflow automation ROI](/blog/workflow-automation-roi). The cheapest way to find out is the [free automation audit](/free-automation-audit). We look at the reports your team builds by hand, tell you which to automate, which to merge and which to stop, and give you a scoped proposal if there is a fit.',
       ],
     },
 
@@ -474,7 +764,7 @@ export const aiReportingAutomation: ServiceContent = {
         {
           title: 'Work with Clickmasters',
           columns: [
-            'Definitions, connections, checks, AI summaries and review steps built around your reports, in tools you own',
+            'Custom reporting automation: definitions, connections, checks, AI summaries and review steps built around your reports, in tools you own',
             'Costs more up front than doing it yourself. Needs time from the people who own the figures. Not worth it for one-off reports',
           ],
         },
@@ -488,7 +778,7 @@ export const aiReportingAutomation: ServiceContent = {
       tone: 'secondary',
       heading: 'Related Services and Guides',
       content: [
-        '• **The wider service:** [AI process automation services](/services/ai-automation), and its other parts: [AI workflow automation](/services/ai-workflow-automation), [business process automation](/services/business-process-automation) and [robotic process automation](/services/robotic-process-automation).\n• **Other AI services:** [data and integration services](/services/data-and-integration), [business growth automation](/services/business-growth-automation) and [AI agents and assistants](/services/ai-agents-and-assistants).\n• **Reporting solutions:** [reporting automation](/solutions/reporting-automation), [reporting automation with n8n](/solutions/reporting-automation/with-n8n), [reporting automation with Salesforce](/solutions/reporting-automation/with-salesforce) and [reporting for accounting firms](/solutions/reporting-automation/for-accounting-firms).\n• **Software:** [AI financial automation](/products/ai-finance-accounting/ai-financial-automation), [AI accounting automation](/products/ai-finance-accounting/ai-accounting-automation), [AI campaign management software](/products/ai-marketing-automation/ai-campaign-management-software) and [AI data extraction software](/products/ai-document-data-intelligence/ai-data-extraction-software).\n• **By industry:** [finance and accounting](/industries/ai-automation-for-finance-accounting), [marketing agencies](/industries/ai-automation-for-marketing-agencies) and [professional services](/industries/ai-automation-for-professional-services).\n• **Guides:** [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).',
+        '• **The wider service:** [AI process automation services](/services/ai-automation), and its other parts: [AI workflow automation](/services/ai-workflow-automation), [business process automation services](/services/business-process-automation) and [robotic process automation](/services/robotic-process-automation).\n• **Other AI services:** [data and integration services](/services/data-and-integration), [business growth automation](/services/business-growth-automation) and [AI agents and assistants](/services/ai-agents-and-assistants).\n• **Reporting solutions:** [reporting automation](/solutions/reporting-automation), [reporting automation with n8n](/solutions/reporting-automation/with-n8n) and [reporting automation with Salesforce](/solutions/reporting-automation/with-salesforce).\n• **Software:** [AI financial automation](/products/ai-finance-accounting/ai-financial-automation), [AI accounting automation](/products/ai-finance-accounting/ai-accounting-automation), [AI campaign management software](/products/ai-marketing-automation/ai-campaign-management-software) and [AI data extraction software](/products/ai-document-data-intelligence/ai-data-extraction-software).\n• **By industry:** [finance and accounting](/industries/ai-automation-for-finance-accounting), [marketing agencies](/industries/ai-automation-for-marketing-agencies) and [professional services](/industries/ai-automation-for-professional-services).\n• **Guides:** [how to automate business reporting](/blog/how-to-automate-business-reporting), [CRM and ERP integration](/blog/crm-erp-integration), [workflow automation ROI](/blog/workflow-automation-roi) and [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).\n• **Documents and agents:** [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing) for figures that arrive as PDFs, and [AI agent development](/services/ai-agent-development) for assistants that answer questions about the data.',
       ],
     },
 
@@ -565,7 +855,7 @@ export const aiReportingAutomation: ServiceContent = {
       type: 'cta',
       heading: 'Start With the Report That Takes the Longest',
       subheading:
-        'Book a free automation audit. We look at the reports your team builds by hand and who reads them, then send back which to automate first, which to merge or stop, how the figures will be checked, and a scoped proposal. If a report is not worth automating, we will tell you. There is no obligation to go further.',
+        'Book a free automation audit and bring one recent report. We look at the reports your team builds by hand and who reads them, then send back which to automate first, which to merge or stop, how the figures will be checked, and a scoped proposal. If a report is not worth automating, we will tell you. There is no obligation to go further.',
       cta: {
         text: 'Book a Free Automation Audit',
         link: '/free-automation-audit',

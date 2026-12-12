@@ -23,11 +23,11 @@ export const crmErpIntegration: BlogArticle = {
     'crm and erp integration, how to integrate crm and erp, crm erp integration, erp crm integration, integrate crm with erp, crm erp sync, two-way sync between crm and erp',
   h1: 'CRM and ERP Integration: How to Connect Them Without Breaking Data',
   excerpt:
-    'Connecting a CRM and an ERP is mostly about decisions, not software: which system owns each piece of data, how records are matched, which way changes flow, how fast, and what happens when a sync fails.',
+    'CRM and ERP integration is mostly about decisions, not software: which system owns each piece of data, how records are matched, which way changes flow, how fast, and what happens when a sync fails.',
   ogImage: `${IMG}/og.webp`,
   category: 'Data and Integration',
   datePublished: '2026-12-11',
-  dateModified: '2026-12-11',
+  dateModified: '2026-12-12',
   readMinutes: 13,
   intro: [
     'Sales lives in the CRM, whether that is a classic system or an [AI CRM](/products/ai-sales-crm/ai-crm-software). Orders, stock, invoices and payments live in the ERP or the accounting system. When the two do not talk, people fill the gap by hand: a won deal is retyped as a sales order, a salesperson emails finance to ask whether a customer has paid, and a customer’s new address reaches one system but not the other.',
@@ -50,7 +50,7 @@ export const crmErpIntegration: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'The typical flow is simple to describe. A salesperson wins a deal in the CRM; the integration creates or updates the customer account and the sales order in the ERP. The ERP then sends back what sales needs to see: prices, stock, order status, invoices and whether the customer has paid. The hard part is not the connection itself but agreeing the rules: who owns each field, how records are matched, and what happens when the two disagree.',
+          text: 'The typical flow is simple to describe. A salesperson wins a deal in the CRM; the integration creates or updates the customer account and the sales order in the ERP. The ERP then sends back what sales needs to see: prices, stock, order status, invoices and whether the customer has paid. The hard part is not the connection itself but agreeing the rules: who owns each field, how records are matched, and what happens when the two disagree. Everything before the won deal, from first enquiry to signed contract, is covered in [sales automation vs marketing automation](/blog/sales-automation-vs-marketing-automation); CRM and ERP integration starts where the deal turns into an order.',
         },
         {
           type: 'callout',
@@ -143,12 +143,12 @@ export const crmErpIntegration: BlogArticle = {
           items: [
             '**Event-driven (seconds to minutes):** a won deal becoming an order, a stock level shown to a salesperson quoting delivery dates, a payment that unlocks a customer. These usually rely on webhooks, where one system notifies the other the moment something changes.',
             '**Near real-time (minutes):** many connectors check for changes on a short cycle. HubSpot says that after the initial sync, records sync "within 10 minutes of a change". That is fine for contact updates and most order statuses.',
-            '**Scheduled (hourly or nightly):** price lists, product catalogues, account balances for reporting. A batch is easier to check as a whole before it is applied and puts less load on both systems.',
+            '**Scheduled (hourly or nightly):** price lists, product catalogues, account balances for reporting. A batch is easier to check as a whole before it is applied and puts less load on both systems. Reports built on synced data need their own timing and checks; see [how to automate business reporting](/blog/how-to-automate-business-reporting).',
           ],
         },
         {
           type: 'p',
-          text: 'A common pattern combines both: webhooks for live changes, plus a scheduled check that compares the two systems and catches anything a webhook missed.',
+          text: 'A common pattern for CRM ERP sync combines both: webhooks for live changes, plus a scheduled check that compares the two systems and catches anything a webhook missed.',
         },
       ],
     },

@@ -56,6 +56,8 @@ import {
   Award,
   Send,
   PhoneIncoming,
+  ListChecks,
+  MessageSquareText,
   type LucideIcon,
 } from 'lucide-react';
 
@@ -282,6 +284,12 @@ export const NAV_MENUS: NavMenu[] = [
           { label: 'Sales vs Marketing Automation', href: '/blog/sales-automation-vs-marketing-automation', description: 'Where the handoff sits', icon: TrendingUp },
           { label: 'CRM and ERP Integration', href: '/blog/crm-erp-integration', description: 'Who owns which data', icon: Plug },
           { label: 'Workflow Automation ROI', href: '/blog/workflow-automation-roi', description: 'Whether a workflow pays back', icon: BarChart3 },
+          { label: 'How to Automate a Business Process', href: '/blog/how-to-automate-a-business-process', description: 'Nine steps, one worked example', icon: ListOrdered },
+          { label: 'BPA vs RPA vs Workflow Automation', href: '/blog/bpa-vs-rpa-vs-workflow-automation', description: 'Which one your process needs', icon: Workflow },
+          { label: 'Processes Suitable for RPA', href: '/blog/processes-suitable-for-rpa', description: 'Score which tasks fit a bot', icon: ClipboardCheck },
+          { label: 'How to Automate Business Reporting', href: '/blog/how-to-automate-business-reporting', description: 'Sources, checks, delivery and AI', icon: BarChart3 },
+          { label: 'AI Agent Evaluation Checklist', href: '/blog/ai-agent-evaluation-checklist', description: 'Twelve checks before go-live', icon: ListChecks },
+          { label: 'AI Chatbot Testing', href: '/blog/ai-chatbot-testing', description: 'Check every answer before launch', icon: MessageSquareText },
         ],
       },
       {

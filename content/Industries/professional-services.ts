@@ -225,7 +225,7 @@ export const professionalServices: ServiceContent = {
       heading: 'What to Automate First: Start Where Hours Leak',
       content: [
         'The best first project is the step your team repeats for every engagement, with clear rules, data you already hold and no judgement inside it. Six signals point to it. Score your firm against all six; where several land on the same process, start there.',
-        'For firms that sell many small engagements, the answer is often proposals and onboarding, because they repeat most. For firms with long projects, it is usually time capture, change requests and invoicing, because that is where billable work goes unbilled. If the process behind the step is not agreed, such as every partner writing scope a different way, we agree one first. Automating an inconsistent process just makes the inconsistency faster.',
+        'For firms that sell many small engagements, the answer is often proposals and onboarding, because they repeat most. For firms with long projects, it is usually time capture, change requests and invoicing, because that is where billable work goes unbilled. If the process behind the step is not agreed, such as every partner writing scope a different way, we agree one first. Automating an inconsistent process just makes the inconsistency faster. Our guide on [how to automate a business process](/blog/how-to-automate-a-business-process) walks a firm’s client onboarding through every step, from the first notes to a tested, monitored automation.',
       ],
       figure: fig(
         'first-automation',

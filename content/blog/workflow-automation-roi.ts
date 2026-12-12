@@ -25,11 +25,11 @@ export const workflowAutomationRoi: BlogArticle = {
     'workflow automation roi, how to calculate automation roi, ai workflow automation roi, automation payback period, is workflow automation worth it, cost of ai in workflows',
   h1: 'Workflow Automation ROI: How to Calculate It, AI Costs Included',
   excerpt:
-    'A practical method for working out whether a workflow is worth automating: a measured baseline, the real cost of an hour, every running cost including AI tokens and review time, and a payback you can defend.',
+    'Workflow automation ROI, worked out properly: a measured baseline, the real cost of an hour, every running cost including AI tokens and review time, and a payback you can defend.',
   ogImage: `${IMG}/og.webp`,
   category: 'AI Workflow Automation',
   datePublished: '2026-12-11',
-  dateModified: '2026-12-11',
+  dateModified: '2026-12-12',
   readMinutes: 12,
   intro: [
     'Before anyone builds an automation, someone asks whether it will pay for itself. The usual answer is a quick sum: hours saved, times an hourly rate, against the build price. That sum is a start, but it leaves out most of what an automated workflow costs to run, and it counts every hour saved as money in the bank.',
@@ -49,7 +49,7 @@ export const workflowAutomationRoi: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Workflow automation ROI is the return you get from automating a piece of work, measured against what the automation costs to build and run. The standard formula is the same one used for any investment: take the benefits, subtract the costs, divide by the costs and multiply by 100 to get a percentage. For automation, it usually helps to also work out the **payback period**: the build cost divided by the net benefit each month, which tells you how many months it takes to earn the build cost back.',
+          text: 'Workflow automation ROI is the return you get from automating a piece of work, measured against what the automation costs to build and run. The standard formula is the same one used for any investment: take the benefits, subtract the costs, divide by the costs and multiply by 100 to get a percentage. So the answer to how to calculate automation ROI is the familiar formula; what changes is what goes into it. It also helps to work out the **automation payback period**: the build cost divided by the net benefit each month, which tells you how many months it takes to earn the build cost back.',
         },
         {
           type: 'list',
@@ -84,7 +84,7 @@ export const workflowAutomationRoi: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Mapping the steps while you measure also shows where the time really goes. Often a few steps, such as copying data between apps or chasing a missing detail, take most of it. If you have several candidate workflows, the guide on [which processes to automate](/solutions/business-process-automation) helps you rank them, and [AI task automation](/products/ai-workflow-business-process-automation/ai-task-automation) covers the small, repetitive tasks that are usually the quickest wins.',
+          text: 'Mapping the steps while you measure also shows where the time really goes. Often a few steps, such as copying data between apps or chasing a missing detail, take most of it. If you have several candidate workflows, the guide on [which processes to automate](/solutions/business-process-automation) helps you rank them, and [AI task automation](/products/ai-workflow-business-process-automation/ai-task-automation) covers the small, repetitive tasks that are usually the quickest wins. For the full sequence after the baseline, from rules and exceptions to testing and handover, see [how to automate a business process](/blog/how-to-automate-a-business-process).',
         },
         {
           type: 'callout',
@@ -268,7 +268,7 @@ export const workflowAutomationRoi: BlogArticle = {
         {
           type: 'callout',
           title: 'Notice what moved the result',
-          text: 'In this example the AI usage barely matters: $8 a month. The figures that decide the outcome are the share of cases that still need a person and the time spent reviewing. That is typical of AI workflows, and it is why the review step is worth designing carefully.',
+          text: 'In this example the AI usage barely matters: $8 a month. The figures that decide the outcome are the share of cases that still need a person and the time spent reviewing. That is typical of AI workflow automation ROI: the cost of AI in workflows is usually the people checking its output, not the tokens, and it is why the review step is worth designing carefully.',
         },
       ],
     },
@@ -349,7 +349,7 @@ export const workflowAutomationRoi: BlogArticle = {
         'Subtract the costs from the benefits, divide by the costs and multiply by 100. Work out the net monthly benefit first: the value of time saved and other measured gains, minus platform, AI, review and maintenance costs. Payback in months is the build cost divided by that net monthly benefit.',
     },
     {
-      question: 'How long does it take for workflow automation to pay back?',
+      question: 'What is a typical automation payback period?',
       answer:
         'It depends on volume, the time each case takes and the running costs, so there is no reliable universal figure. Calculate payback for your own workflow, then repeat the calculation with half the expected saving. If both answers fall within a period you are comfortable with, the case is solid.',
     },
@@ -359,7 +359,7 @@ export const workflowAutomationRoi: BlogArticle = {
         'Usage-based platform fees, AI token costs on every run, time spent reviewing AI output, maintenance when apps or processes change, and the clean-up after failed or wrong runs. Your own team’s time during the build is often missed too.',
     },
     {
-      question: 'How do AI costs change the calculation?',
+      question: 'How does the cost of AI in workflows change the calculation?',
       answer:
         'AI steps add a per-run usage cost, usually priced per million input and output tokens, and they usually add review time, because AI output is not always right. In many workflows the review time matters more than the token cost, so estimate both from a sample of real cases.',
     },
@@ -374,9 +374,9 @@ export const workflowAutomationRoi: BlogArticle = {
         'No. Freed time is capacity. It becomes money when it lets you avoid a hire, cut overtime or outside costs, or handle more work with the same team. If none of those happen, report the saving in hours rather than dollars.',
     },
     {
-      question: 'When is workflow automation not worth it?',
+      question: 'Is workflow automation worth it?',
       answer:
-        'When the task runs rarely, the process changes often, every case needs fresh judgement, mistakes are costly and hard to spot, or the process will change before the build pays back. In those cases improve the process first or automate only the preparation work.',
+        'Often, but not always. It is not worth it when the task runs rarely, the process changes often, every case needs fresh judgement, mistakes are costly and hard to spot, or the process will change before the build pays back. In those cases improve the process first or automate only the preparation work.',
     },
     {
       question: 'Is ROI only about cutting costs?',
