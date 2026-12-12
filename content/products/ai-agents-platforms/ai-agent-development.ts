@@ -79,6 +79,7 @@ export const internalLinks = [
   { anchor: 'AI agent use cases by team', href: '/solutions/ai-agents', section: 'AI Agent Proof of Concept: Scoping and Success Criteria' },
   { anchor: 'AI integration services', href: '/products/general-ai-automation/ai-integration-services', section: 'AI Agent Tool Design' },
   { anchor: 'data and integration', href: '/services/data-and-integration', section: 'AI Agent Tool Design' },
+  { anchor: 'AI agent evaluation checklist', href: '/blog/ai-agent-evaluation-checklist', section: 'AI Agent Evaluation: How to Test AI Agents' },
   { anchor: 'enterprise AI agents', href: '/products/ai-agents-platforms/enterprise-ai-agents', section: 'AI Agent Observability' },
   { anchor: 'AI automation tools for business', href: '/products/general-ai-automation/ai-automation-tools-for-businesses', section: 'AI Agent Development Cost and Running Costs' },
   { anchor: 'n8n', href: '/platforms/n8n-automation-services', section: 'AI Agent Development Cost and Running Costs' },
@@ -219,7 +220,7 @@ export const aiAgentDevelopment: ProductPageContent = {
     paragraphs: [
       'AI agent evaluation is how you know an agent works, rather than hoping it does. OpenAI describes evals as “structured tests for measuring a model’s performance” and recommends eval-driven development: “Evaluate early and often.” Anthropic’s guidance starts one step earlier, with success criteria that are specific, measurable, achievable and relevant, and test sets that mirror the real mix of tasks, edge cases included. It suggests automated grading where possible, with code-based checks the fastest and most reliable, model-based grading for complex judgements once it has been tested, and human grading kept for where it is really needed.',
       'Agents need more than a check on the final answer. Google’s Agent Development Kit, for example, evaluates both the trajectory, meaning the steps and tool calls the agent took, and the quality of the final response, because model output varies and simple pass-or-fail assertions are often unsuitable. Consistency matters too. In the 2024 τ-bench paper, researchers proposed a pass^k measure of whether an agent succeeds on the same task across repeated trials, and found that even leading function-calling agents at the time succeeded on fewer than half of the tasks and were quite inconsistent. So we run important cases several times, not once.',
-      'Useful AI agent evaluation metrics include task success rate, correct tool use, consistency across repeated runs, escalation rate, cost per task and time per task. Which matter most depends on the success criteria agreed at the start.',
+      'Useful AI agent evaluation metrics include task success rate, correct tool use, consistency across repeated runs, escalation rate, cost per task and time per task. Which matter most depends on the success criteria agreed at the start. Before go-live, they become pass marks on a written [AI agent evaluation checklist](/blog/ai-agent-evaluation-checklist), signed off by the owner of the task.',
     ],
     points: [
       { title: 'Task Success', description: 'Did the agent reach the right outcome?' },

@@ -118,7 +118,7 @@ export const serviceCategories: ServiceCategory[] = [
     heroDescription: 'From chatbots to voice agents – create AI assistants that work 24/7 for your business.',
     services: [
       { title: 'AI Agents & Assistants', slug: 'ai-agents-and-assistants', description: 'Overview: chatbots, voice agents, knowledge assistants, AI agents and support automation, and which one you need.' },
-      { title: 'AI Agent Development', slug: 'ai-agent-development', description: 'Build autonomous agents for complex tasks.' },
+      { title: 'AI Agent Development', slug: 'ai-agent-development', description: 'Custom AI agents with narrow access and human approval.' },
       { title: 'AI Chatbots', slug: 'ai-chatbots', description: 'AI-powered chatbots for customer engagement.' },
       { title: 'AI Voice Agents', slug: 'ai-voice-agents', description: 'Voice assistants for hands-free operations.' },
       { title: 'AI Knowledge Assistants', slug: 'ai-knowledge-assistants', description: 'Assistants that retrieve and summarize knowledge.' },

@@ -128,7 +128,7 @@ export const n8nVsZapierVsMake: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'If the AI part is a single classification or summary step inside a predictable process, any of the three works. If you need an agent that decides which tools to call, keeps state across steps and must be tested like software, n8n or custom code is usually the better base. Our guide to [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) covers the AI agent vs workflow decision in detail.',
+          text: 'If the AI part is a single classification or summary step inside a predictable process, any of the three works. If you need an agent that decides which tools to call, keeps state across steps and must be tested like software, n8n or custom code is usually the better base, and our [AI agent development services](/services/ai-agent-development) build on either. Our guide to [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) covers the AI agent vs workflow decision in detail.',
         },
       ],
     },

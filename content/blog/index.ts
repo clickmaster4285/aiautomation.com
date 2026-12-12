@@ -10,8 +10,10 @@ import { workflowAutomationRoi } from './workflow-automation-roi';
 import { howToAutomateABusinessProcess } from './how-to-automate-a-business-process';
 import { bpaVsRpaVsWorkflowAutomation } from './bpa-vs-rpa-vs-workflow-automation';
 import { processesSuitableForRpa } from './processes-suitable-for-rpa';
+import { howToAutomateBusinessReporting } from './how-to-automate-business-reporting';
+import { aiAgentEvaluationChecklist } from './ai-agent-evaluation-checklist';
 
-export const blogArticles: BlogArticle[] = [n8nVsZapierVsMake, aiAgentsVsWorkflowAutomation, aiAgentsVsAiAssistants, salesAutomationVsMarketingAutomation, crmErpIntegration, workflowAutomationRoi, howToAutomateABusinessProcess, bpaVsRpaVsWorkflowAutomation, processesSuitableForRpa].sort((a, b) =>
+export const blogArticles: BlogArticle[] = [n8nVsZapierVsMake, aiAgentsVsWorkflowAutomation, aiAgentsVsAiAssistants, salesAutomationVsMarketingAutomation, crmErpIntegration, workflowAutomationRoi, howToAutomateABusinessProcess, bpaVsRpaVsWorkflowAutomation, processesSuitableForRpa, howToAutomateBusinessReporting, aiAgentEvaluationChecklist].sort((a, b) =>
   b.datePublished.localeCompare(a.datePublished),
 );
 

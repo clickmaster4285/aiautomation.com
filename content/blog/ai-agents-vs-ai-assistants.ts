@@ -278,7 +278,7 @@ export const aiAgentsVsAiAssistants: BlogArticle = {
             '**Number of systems.** Each system the AI must read from or write to adds integration work, and depends on what access that system offers.',
             '**Content readiness.** Outdated or scattered help content has to be fixed before any assistant answers from it.',
             '**Channels.** Website chat, messaging apps and phone each add work; voice adds speech handling and call routing (see our [AI voice agent use cases](/solutions/ai-voice-agents)).',
-            '**Testing and monitoring.** Agents need a set of realistic test cases run before launch and after every change, plus logs someone reviews.',
+            '**Testing and monitoring.** Agents need a set of realistic test cases run before launch and after every change, plus logs someone reviews. Our [AI agent evaluation checklist](/blog/ai-agent-evaluation-checklist) lists what to test before go-live.',
             '**Running costs.** Model usage, platform fees and phone or messaging charges continue after launch. An agent that takes many steps per task costs more to run than an assistant that answers once.',
           ],
         },

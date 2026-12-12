@@ -143,7 +143,7 @@ export const crmErpIntegration: BlogArticle = {
           items: [
             '**Event-driven (seconds to minutes):** a won deal becoming an order, a stock level shown to a salesperson quoting delivery dates, a payment that unlocks a customer. These usually rely on webhooks, where one system notifies the other the moment something changes.',
             '**Near real-time (minutes):** many connectors check for changes on a short cycle. HubSpot says that after the initial sync, records sync "within 10 minutes of a change". That is fine for contact updates and most order statuses.',
-            '**Scheduled (hourly or nightly):** price lists, product catalogues, account balances for reporting. A batch is easier to check as a whole before it is applied and puts less load on both systems.',
+            '**Scheduled (hourly or nightly):** price lists, product catalogues, account balances for reporting. A batch is easier to check as a whole before it is applied and puts less load on both systems. Reports built on synced data need their own timing and checks; see [how to automate business reporting](/blog/how-to-automate-business-reporting).',
           ],
         },
         {
