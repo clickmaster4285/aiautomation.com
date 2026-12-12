@@ -86,3 +86,7 @@
 | First sentence | "Business process automation services take a whole process…" |
 | H2s | "…Services at a Glance", "What Business Process Automation Services Cover", "Our Business Process Automation Process…", "What Business Process Automation Services Cost" |
 | FAQ | "What do business process automation services include?", "How much do business process automation services cost?" |
+
+## Round 2, 12 Dec 2026
+
+See section D of `research-round-2-2026-12-12.md`. The following terms were worked into the page: business process automation company, business process automation consulting, process automation services (once), legacy systems, security, BPA vs RPA, and pilot. Blog verdicts: a merged BPA vs RPA vs workflow automation post and a how-to-automate guide are genuine gaps. Do not write the "what is BPA", examples, "which processes first", ROI or CRM/ERP topics: existing pages cover them.

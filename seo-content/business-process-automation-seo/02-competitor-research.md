@@ -65,3 +65,7 @@ Accuracy was weak everywhere. The pages carry unsourced claims such as "reduce e
 3. **A decision framework and honest "don't automate" guidance.** BPA vs workflow vs RPA vs integration, five readiness questions, a "not a fit" section, and ownership and handover.
 
 **Not taken:** published prices and timelines. That decision is yours (file 08).
+
+## Round 2, 12 Dec 2026
+
+See `research-round-2-2026-12-12.md`, which has 8 SERPs, 8 competitors (Makeitfuture, Brewster, Janea, Velvetech, Imaginovation, N-iX, Innowise, Zignuts) and 16 gaps ranked by count.

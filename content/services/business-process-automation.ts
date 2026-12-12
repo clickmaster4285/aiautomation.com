@@ -7,6 +7,9 @@
 // Source package: seo-content/business-process-automation-seo/. Diagrams: scripts/content-images/pages/business-process-automation.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or
 // certifications. Platform and regulatory facts are dated and sourced in file 06; re-check them before relying on them.
+// Revised 12 Dec 2026 (research-round-2 and fact-check-round-2 files in the package): added the service-inclusions
+// cards, the process table by department, the AI row, systems we connect, reliability and security, ROI and three
+// FAQs. Named systems are examples already used on other Clickmasters pages, never partnerships.
 import { ServiceContent } from '../type';
 
 const IMG = '/images/services/business-process-automation';
@@ -29,7 +32,7 @@ export const businessProcessAutomation: ServiceContent = {
   metaDescription:
     'Business process automation services: we map, fix and automate processes that cross teams and systems, with approvals, exception handling and AI steps.',
   keywords:
-    'business process automation services, business process automation company, business process automation consulting, BPA services, end-to-end process automation, procure to pay automation, order to cash automation, employee onboarding automation, approval workflow automation',
+    'business process automation services, business process automation company, business process automation consulting, BPA services, process automation services, approval workflow automation, employee onboarding automation, purchase to payment automation',
   sections: [
     // ========== HERO ==========
     {
@@ -56,7 +59,7 @@ export const businessProcessAutomation: ServiceContent = {
       tone: 'ink',
       heading: 'Business Process Automation Services at a Glance',
       content: [
-        '• **What we do:** map a process that crosses teams, fix the steps that should not exist, then automate the rest from request to record.\n• **Typical processes:** purchase-to-payment, order-to-cash, employee and client onboarding, approvals and requests, and month-end tasks.\n• **How it runs:** on platforms such as [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services) or [n8n](/platforms/n8n-automation-services), connected to your CRM, accounting, HR and operations systems, with AI steps where inputs are documents or free text.\n• **Who decides:** rules handle the routine path; approvals and exceptions go to named people, and every step is logged.\n• **Where it fits:** one part of our [AI process automation services](/services/ai-automation). Start with a [free automation audit](/free-automation-audit).',
+        '• **What we do:** map a process that crosses teams, fix the steps that should not exist, then automate the rest from request to record. These are process automation services built in your own tools, not a software licence.\n• **Typical processes:** purchase-to-payment, order-to-cash, employee and client onboarding, approvals and requests, and month-end tasks.\n• **How it runs:** on platforms such as [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services) or [n8n](/platforms/n8n-automation-services), connected to your CRM, accounting, HR and operations systems, with AI steps where inputs are documents or free text.\n• **Who decides:** rules handle the routine path; approvals and exceptions go to named people, and every step is logged.\n• **Where it fits:** one part of our [AI process automation services](/services/ai-automation). Start with a [free automation audit](/free-automation-audit).',
       ],
     },
 
@@ -80,56 +83,140 @@ export const businessProcessAutomation: ServiceContent = {
       ),
     },
 
-    // ========== PROCESSES WE AUTOMATE ==========
+    // ========== WHAT THE SERVICE INCLUDES ==========
     {
       type: 'features',
-      eyebrow: 'Processes we automate',
+      eyebrow: 'What the service includes',
       tone: 'secondary',
-      heading: 'Business Processes We Automate Most Often',
+      heading: 'What Our Business Process Automation Services Include',
       subheading:
-        'These are starting points. Each one is mapped with the people who run it and scoped to your systems and approval rules.',
+        'Seven pieces of work. A small project may need only some of them; a process that crosses several teams usually needs all seven.',
       items: [
         {
-          title: 'Purchase-to-Payment',
+          title: 'Process Discovery and Assessment',
           description:
-            'Purchase requests, budget checks, approvals by amount, purchase orders, invoice capture and matching, and payment runs approved by finance.',
-          icon: 'Receipt',
-          link: '/solutions/invoice-automation',
+            'Interviews and walkthroughs with the people who run the process, a map of how it works today, where cases wait, and a baseline of volumes, handling time and errors.',
+          icon: 'Target',
+          link: '/products/general-ai-automation/ai-process-optimization',
         },
         {
-          title: 'Order-to-Cash',
+          title: 'Process Redesign',
           description:
-            'Orders or signed quotes become accounts, delivery tasks and invoices, with payment reminders and a clear view of what is overdue.',
-          icon: 'ShoppingCart',
-          link: '/products/ai-ecommerce-automation',
+            'Duplicate approvals, re-keyed data and steps nobody can explain are removed before anything is built, and the rules, limits and owner are agreed in writing.',
+          icon: 'Layers',
+          link: '/solutions/business-process-automation',
         },
         {
-          title: 'Employee Onboarding and Offboarding',
+          title: 'End-to-End Workflow Automation',
           description:
-            'Contracts, checks, accounts, equipment and training tasks triggered from one hire record, and access removed on the leaving date.',
-          icon: 'Users',
-          link: '/products/ai-hr-recruitment/ai-hr-automation',
-        },
-        {
-          title: 'Client Onboarding',
-          description:
-            'A signed client gets their CRM record, project, welcome pack, document requests and kickoff booking without anyone copying details between systems.',
-          icon: 'UserCheck',
-          link: '/solutions/crm-automation',
-        },
-        {
-          title: 'Approvals and Internal Requests',
-          description:
-            'Expenses, discounts, leave, access and change requests routed by rule, with reminders, escalation and a record of who approved what.',
+            'Triggers, checks, task order, approvals, handoffs and reminders built as one process, often from several connected workflows.',
           icon: 'GitBranch',
           link: '/services/ai-workflow-automation',
         },
         {
-          title: 'Document-Heavy Steps',
+          title: 'System Integration',
           description:
-            'Invoices, forms and contracts read by an AI step, checked against your records, and passed on, with anything uncertain sent to a person.',
-          icon: 'FileText',
+            'API connections, data sync and custom connectors, with one system agreed as the owner of each record so the systems do not overwrite each other.',
+          icon: 'Plug',
+          link: '/services/data-and-integration',
+        },
+        {
+          title: 'RPA for Legacy Systems',
+          description:
+            'Software bots for steps in older systems that have no API or export, used for that step only, with the rest of the process on integrations.',
+          icon: 'Bot',
+          link: '/services/robotic-process-automation',
+        },
+        {
+          title: 'AI Document Reading and AI Steps',
+          description:
+            'AI reads invoices, forms, contracts and emails, classifies requests and drafts replies. Its output is checked against your records, and uncertain cases go to a person.',
+          icon: 'Brain',
           link: '/solutions/document-automation',
+        },
+        {
+          title: 'Monitoring and Ongoing Support',
+          description:
+            'Logs, alerts, retries and an exception queue, plus reports on cycle time and stuck cases, and rule changes agreed with the process owner.',
+          icon: 'BarChart3',
+          link: '/services/ai-reporting-automation',
+        },
+      ],
+    },
+
+    // ========== PROCESSES WE AUTOMATE ==========
+    {
+      type: 'grid',
+      eyebrow: 'Processes we automate',
+      tone: 'paper',
+      heading: 'Business Processes We Automate, Step by Step',
+      subheading:
+        'Starting points by department. Each one is mapped with the people who run it and scoped to your systems and approval rules. Named systems are examples we connect through their APIs or our automation platforms, not vendor partnerships.',
+      columns: ['Process', 'Systems usually involved', 'What runs automatically', 'Where a person decides'],
+      items: [
+        {
+          title: 'Finance: [purchase-to-payment](/solutions/invoice-automation)',
+          columns: [
+            'A request form, accounting software such as Xero, QuickBooks Online, NetSuite or Business Central, email and document storage',
+            'Budget and supplier checks, routing by amount, purchase orders, invoice reading, three-way matching, reminders',
+            'Approving spend above a limit, resolving mismatches and possible duplicates, releasing the payment run',
+          ],
+        },
+        {
+          title: 'Finance: month-end and [reporting](/services/ai-reporting-automation)',
+          columns: [
+            'Accounting software, bank feeds, spreadsheets and BI or reporting tools',
+            'Collecting figures, reconciliation checklists, chasing missing items, building the standard reports',
+            'Signing off adjustments and journals, explaining variances',
+          ],
+        },
+        {
+          title: 'Sales and customer operations: [lead-to-client handoff](/solutions/crm-automation)',
+          columns: [
+            'A CRM such as HubSpot, Salesforce, Pipedrive or Zoho, e-signature, project and accounting tools',
+            'Lead capture and routing, quote approvals, the won deal creating the account, project, first invoice and kickoff booking',
+            'Approving discounts and non-standard terms, assigning the account owner where rules do not fit',
+          ],
+        },
+        {
+          title: 'Sales and customer operations: order-to-cash',
+          columns: [
+            'An online store such as Shopify, or a CRM, plus accounting, stock and shipping tools',
+            'Orders checked and entered, stock reserved, invoices raised, payment reminders, overdue accounts flagged',
+            'Credit holds, disputed invoices and write-offs',
+          ],
+        },
+        {
+          title: 'HR: [employee onboarding and offboarding](/products/ai-hr-recruitment/ai-hr-automation)',
+          columns: [
+            'An HR system such as BambooHR or Personio, Google Workspace or Microsoft 365, payroll and IT tools',
+            'Contract and document collection, account and equipment requests, training tasks, access removed on the leaving date',
+            'Hiring decisions, exceptions to access rules and anything that affects pay',
+          ],
+        },
+        {
+          title: 'Operations and procurement: requests and approvals',
+          columns: [
+            'Forms, email, Slack or Microsoft Teams, accounting and supplier records',
+            'Purchase and change requests routed by rule, supplier onboarding documents collected and checked, escalation when approvers do not respond',
+            'Approving new suppliers, spend and policy exceptions',
+          ],
+        },
+        {
+          title: 'Customer support: [case handling](/products/ai-customer-support/ai-customer-service-automation)',
+          columns: [
+            'A help desk such as Zendesk, Freshdesk or Intercom, plus the CRM and order system',
+            'Requests classified and routed, order details attached, status updates sent, overdue cases escalated',
+            'Refunds, complaints and anything outside policy',
+          ],
+        },
+        {
+          title: 'Document-heavy steps: [contract and form intake](/solutions/document-automation)',
+          columns: [
+            'Email, document storage such as SharePoint or Google Drive, and the system the data goes into',
+            'Documents classified, key fields extracted by an AI step, values checked against your records, files named and stored',
+            'Low-confidence readings, missing documents and contract terms that need a decision',
+          ],
         },
       ],
     },
@@ -189,16 +276,16 @@ export const businessProcessAutomation: ServiceContent = {
       type: 'grid',
       eyebrow: 'BPA, workflow or RPA',
       tone: 'ink',
-      heading: 'Business Process Automation, Workflow Automation or RPA?',
+      heading: 'Business Process Automation vs Workflow Automation, RPA and AI Automation',
       subheading:
-        'The three overlap, and most projects use more than one. The difference is scope and how systems are reached.',
+        'These approaches overlap, and most projects use more than one. None replaces the others: the difference is scope, how systems are reached and how decisions are made.',
       columns: ['Approach', 'What it covers', 'Use it when'],
       items: [
         {
           title: 'Business process automation',
           columns: [
             'A whole process across teams and systems, with owners, approvals, exceptions and records',
-            'Work crosses departments and the delay is in handoffs, approvals and re-keying',
+            'Work crosses departments and the delay is in handoffs, approvals and re-keying. Our guide to [BPA vs RPA vs workflow automation](/blog/bpa-vs-rpa-vs-workflow-automation) builds one process all three ways',
           ],
         },
         {
@@ -216,10 +303,79 @@ export const businessProcessAutomation: ServiceContent = {
           ],
         },
         {
+          title: 'AI-assisted automation and [AI agents](/services/ai-agent-development)',
+          columns: [
+            'AI steps that read documents and messages, classify requests or draft replies; agents that choose their own next step towards a goal',
+            'Inputs are unstructured or vary case by case. Usually a step inside the process, with rules around it and a person approving what matters',
+          ],
+        },
+        {
           title: '[Data and integration](/services/data-and-integration)',
           columns: [
             'Keeping records in sync between systems and reading documents into structured data',
             'The process keeps breaking because systems disagree about customers, products or numbers',
+          ],
+        },
+      ],
+    },
+
+    // ========== SYSTEMS WE CONNECT ==========
+    {
+      type: 'grid',
+      eyebrow: 'Systems we connect',
+      tone: 'secondary',
+      heading: 'Business Systems and Platforms We Integrate',
+      subheading:
+        'The process runs across the tools you already have. These are examples, not a complete list and not vendor partnerships. We confirm how each of your systems can be reached during discovery.',
+      columns: ['Type of system', 'Examples', 'How we usually connect'],
+      items: [
+        {
+          title: 'Automation platforms',
+          columns: [
+            '[Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services) and [n8n](/platforms/n8n-automation-services)',
+            'The process runs here, in an account you own. The choice depends on volume, steps per run and where data may be processed',
+          ],
+        },
+        {
+          title: 'CRM',
+          columns: [
+            '[HubSpot](/platforms/hubspot-automation-services), Salesforce, Pipedrive, Zoho and [GoHighLevel](/platforms/gohighlevel-automation-services)',
+            'Native connectors where they cover the step, otherwise the CRM\'s API',
+          ],
+        },
+        {
+          title: 'Accounting and ERP',
+          columns: [
+            'Xero, QuickBooks Online, NetSuite and Microsoft Dynamics 365 Business Central',
+            'APIs, with the accounting system or ERP kept as the owner of invoices, payments and stock. See [CRM and ERP integration](/blog/crm-erp-integration)',
+          ],
+        },
+        {
+          title: 'HR, help desk and commerce',
+          columns: [
+            'BambooHR and Personio; Zendesk, Freshdesk and Intercom; Shopify',
+            'Native connectors or APIs. HR data is limited to the fields each step needs',
+          ],
+        },
+        {
+          title: 'Documents and collaboration',
+          columns: [
+            'Google Workspace, Microsoft 365, SharePoint, Slack, Microsoft Teams and email',
+            'Connectors for files, approvals in chat, and notifications to named people',
+          ],
+        },
+        {
+          title: 'Databases and in-house systems',
+          columns: [
+            'SQL databases, [Airtable](/platforms/airtable-automation-services) and internal tools with an API',
+            'Custom API calls, webhooks or a small piece of code where no connector exists',
+          ],
+        },
+        {
+          title: 'Legacy systems with no API',
+          columns: [
+            'Older desktop or web applications',
+            'Scheduled exports where they exist, otherwise [robotic process automation](/services/robotic-process-automation) for that step',
           ],
         },
       ],
@@ -233,7 +389,7 @@ export const businessProcessAutomation: ServiceContent = {
       heading: 'Is This Process Ready to Automate? Five Questions',
       content: [
         'Automating a confused process makes the confusion faster. We ask these questions about each process in the audit, in this order. The first two often matter more than the technology.',
-        'Fixing the process first is part of the work, not a separate project. Where a process needs redesign before it can be automated, see [AI process optimization](/products/general-ai-automation/ai-process-optimization). For a comparison of the platforms, see [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).',
+        'Fixing the process first is part of the work, not a separate project. Where a process needs redesign before it can be automated, see [AI process optimization](/products/general-ai-automation/ai-process-optimization). For a comparison of the platforms, see [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make). If you want to try a first process yourself, our guide on [how to automate a business process](/blog/how-to-automate-a-business-process) walks one example through every step.',
       ],
       figure: fig(
         'process-decision',
@@ -249,7 +405,7 @@ export const businessProcessAutomation: ServiceContent = {
       tone: 'secondary',
       heading: 'Our Business Process Automation Process: Six Phases, Each With a Gate',
       content: [
-        'Business process automation follows the same published process as all our work, from audit to production. Two things matter most for processes that cross teams. Before building, we map the process with the people who actually run it, including the exceptions they handle from memory, and agree one owner. And before switching off the old way, we run real cases through the automated process with the team watching.',
+        'Business process automation follows the same published process as all our work, from audit to production. Two things matter most for processes that cross teams. Before building, we map the process with the people who actually run it, including the exceptions they handle from memory, and agree one owner. And before switching off the old way, we run a pilot: real cases go through the automated process alongside the manual one, with the team watching.',
         'How long each phase takes depends on the number of teams and systems, how much the process needs fixing and how quickly access is granted, so the timeline is set in your proposal rather than quoted here.',
       ],
       figure: fig(
@@ -264,50 +420,69 @@ export const businessProcessAutomation: ServiceContent = {
       tone: 'ink',
       heading: 'What Each Phase Delivers for Your Process',
       subheading: 'Nothing moves to the next phase until its gate is met.',
-      columns: ['Phase', 'What happens', 'Gate before the next phase'],
+      columns: ['Phase', 'What we do', 'What you provide or approve (the gate)', 'What you receive'],
       items: [
         {
           title: '1. Discovery',
           columns: [
-            'We talk to the people who run the process, list its steps, systems, approvers and exceptions, and check how each system can be reached',
-            'Agreement on the process to automate first and its owner',
+            'Talk to the people who run the process, list its steps, systems, approvers and exceptions, check how each system can be reached, and record a baseline',
+            'Time with the people who run the process and read access to sample cases. You agree the process to automate first and its owner',
+            'A current-state summary, the baseline, and a list of systems with how each can be reached',
           ],
         },
         {
           title: '2. Strategy and mapping',
           columns: [
-            'We map the current process, remove steps that should not exist, and write down the rules, approval limits, exceptions and records for the new one',
-            'You approve the map, rules and approvers in writing',
+            'Map the current process, remove steps that should not exist, choose the platform, and design the rules, approval limits, exceptions and records for the new one',
+            'Decisions on rules and approvers. You approve the map, rules and approvers in writing',
+            'The future-state process map, the rules and approval matrix, and the solution design',
           ],
         },
         {
           title: '3. Development',
           columns: [
-            'We build the triggers, checks, approvals, system updates, AI steps, exception queue and logging in your accounts',
+            'Build the triggers, checks, approvals, system updates, AI steps, exception queue and logging in your accounts',
+            'Access to each system through accounts with only the permissions the process needs',
             'A working build that runs on test data',
           ],
         },
         {
-          title: '4. Testing',
+          title: '4. Testing and pilot',
           columns: [
-            'Real cases run through the new process, including the awkward ones: missing data, rejected approvals, duplicates and system outages',
-            'The process owner signs off',
+            'Real cases run through the new process alongside the manual one, including the awkward ones: missing data, rejected approvals, duplicates and system outages',
+            'Real cases and the people to check them. The process owner signs off',
+            'Test results and a list of fixes made',
           ],
         },
         {
           title: '5. Deployment',
           columns: [
-            'Switched on in stages, by team, site or case type. Documentation, training and access are handed over',
-            'A named owner on your side and working alerts',
+            'Switch on in stages, by team, site or case type, and hand over documentation, training and access',
+            'A named owner on your side who receives the alerts',
+            'Documentation, a runbook for common failures, training and full access',
           ],
         },
         {
           title: '6. Monitoring and improvement',
           columns: [
-            'We watch cycle time, exceptions and stuck cases, and adjust rules with the owner. Scope and terms are agreed per project',
-            'Regular review and the next process to automate',
+            'Watch cycle time, exceptions and stuck cases, and adjust rules with the owner. Scope and terms are agreed per project',
+            'Rule changes approved by the owner',
+            'Regular reviews and a recommendation for the next process to automate',
           ],
         },
+      ],
+    },
+
+    // ========== RELIABILITY & SECURITY ==========
+    {
+      type: 'text',
+      eyebrow: 'Reliability & security',
+      tone: 'secondary',
+      heading: 'Reliability, Security and Human Oversight',
+      content: [
+        'A business process runs every day, often unattended, across systems that change and go down. Most of the engineering is about what happens when something goes wrong. These are the practices we build in:',
+        '• **Least-privilege access.** Each connection uses an account with only the permissions its steps need, created in your systems, so access can be reviewed or revoked without breaking anything else. Credentials stay in your automation platform\'s credential store, not in documents or messages.\n• **Data validation.** Required fields, formats and allowed values are checked when a case enters, so bad data is stopped at the door rather than three systems later.\n• **Duplicate prevention.** Before creating a record, the process looks for an existing one using a stable ID, so a retried step or a resent email does not create a second invoice or account.\n• **Rate limits and retries.** Calls to each system are paced within its limits. A failed call is retried after a pause, and if it keeps failing the case moves to the exception queue instead of being lost.\n• **Failure alerts and exception queues.** A failed run or a case stuck past its deadline alerts a named person, with the case and the error attached.\n• **Audit logs.** Every step, decision, approver and change records who or what did it and when.\n• **Data retention and sensitive data.** Logs and copies keep only the fields they need, for as long as you decide. Payment details, health data and personal documents are kept out of logs and notifications.\n• **Human approval and AI checks.** AI output is checked against your records before it is used, an AI step cannot approve or pay anything, and consequential actions wait for a named person.',
+        'Security is shared: the platforms and systems you use carry their own controls and terms, and we design the process to fit them. If your auditors or clients set specific security requirements, tell us during discovery and we will say plainly whether we can meet them.',
       ],
     },
 
@@ -319,11 +494,26 @@ export const businessProcessAutomation: ServiceContent = {
       heading: 'Controls, Compliance and AI Risk in Automated Processes',
       content: [
         'An automated process acts on money, records and people many times a day. Controls that were informal when people did the work have to be written into the automation. These are the ones we design in from the start:',
-        '• **Segregation of duties.** The US Government Accountability Office\'s Green Book (2025 edition), which adapts the COSO internal control framework, says incompatible duties should be segregated and, where that is not practical, alternative controls designed. In an automated process, the person who requests a payment cannot approve it, approval limits apply every time, and rule changes need the process owner.\n• **Matching before paying.** Three-way matching compares the invoice price with the purchase order and the invoice quantity with what was received, as Microsoft\'s Dynamics 365 documentation describes it. Automation runs the match on every invoice and sends mismatches to a person, instead of relying on someone noticing.\n• **Decisions about people.** Under EU GDPR Article 22, people have the right not to be subject to a decision based solely on automated processing that has legal or similarly significant effects, with safeguards that include human intervention. In the UK, the Data (Use and Access) Act 2025 replaced Article 22 with Articles 22A to 22D. In hiring, credit and similar processes we build, a person makes the decision.\n• **AI reading documents.** An AI step can misread an invoice or be steered by instructions hidden in a document. Extracted values are checked against purchase orders, supplier records and allowed values before use, the AI step cannot approve or pay anything, and uncertain cases go to a person.',
+        '• **Segregation of duties.** The US Government Accountability Office\'s Green Book (2025 edition), which adapts the COSO internal control framework, says incompatible duties should be segregated and, where that is not practical, alternative controls designed. In an automated process, the person who requests a payment cannot approve it, approval limits apply every time, and rule changes need the process owner.\n• **Matching before paying.** Three-way matching compares the invoice price with the purchase order and the invoice quantity with what was received, as Microsoft\'s Dynamics 365 documentation describes it. Automation runs the match on every invoice and sends mismatches to a person, instead of relying on someone noticing.\n• **Decisions about people.** Under EU GDPR Article 22, people have the right not to be subject to a decision based solely on automated processing that has legal or similarly significant effects, with safeguards that include human intervention. In the UK, the Data (Use and Access) Act 2025 replaced Article 22 with Articles 22A to 22D from 5 February 2026. In hiring, credit and similar processes we build, a person makes the decision.\n• **AI reading documents.** An AI step can misread an invoice or be steered by instructions hidden in a document. Extracted values are checked against purchase orders, supplier records and allowed values before use, the AI step cannot approve or pay anything, and uncertain cases go to a person.',
         'Some regulatory dates change how finance processes must run:',
-        '• **E-invoicing.** Businesses in Germany must be able to receive e-invoices since 1 January 2025. Belgium made structured B2B e-invoices mandatory from 1 January 2026, and Poland\'s KSeF system made receiving them mandatory from 1 February 2026. In France, all businesses must be able to receive e-invoices through an approved platform from 1 September 2026; large and mid-size companies must also issue them from that date, and smaller firms from 1 September 2027. Purchase-to-payment and order-to-cash automation in these countries has to read and send the required formats.\n• **Payment terms.** The EU Late Payment Directive (2011/7/EU) limits business-to-business payment terms to 60 days unless expressly agreed and not grossly unfair, and public authorities to 30 days in most cases. A proposed regulation to tighten this stalled in the Council, and in November 2026 the European Commission listed it for withdrawal. In the UK, statutory interest on late business-to-business payments is 8% above the Bank of England base rate, and a bill to cap payment terms was before Parliament in late 2026 but was not yet law. Payment-run automation can flag invoices approaching their terms.',
-        'Platforms charge differently, so running costs depend on volume. Zapier bills by task (each successful action), Make by credits (since 27 August 2025) and n8n Cloud by workflow execution, while self-hosted n8n runs under n8n\'s Sustainable Use License. Microsoft Power Automate lists Premium at $15 per user per month, paid yearly, including attended desktop automation, and unattended bots at $150 per bot per month, or $215 on a Microsoft-hosted machine. A process that runs thousands of times a month can cost very differently on each, so we estimate running costs at your volumes before choosing a platform.',
+        '• **E-invoicing.** Belgium made structured B2B e-invoices mandatory from 1 January 2026, and Poland\'s KSeF system made receiving them mandatory from 1 February 2026. In France, all businesses must be able to receive e-invoices through an approved platform from 1 September 2026; large and mid-size companies must also issue them from that date, and smaller firms from 1 September 2027. Purchase-to-payment and order-to-cash automation in these countries has to read and send the required formats.\n• **Payment terms.** The EU Late Payment Directive (2011/7/EU) limits business-to-business payment terms to 60 days unless expressly agreed and not grossly unfair, and public authorities to 30 days in most cases. A proposed regulation to tighten this stalled in the Council, and in November 2026 the European Commission listed it for withdrawal. In the UK, statutory interest on late business-to-business payments is 8% above the Bank of England base rate. Payment-run automation can flag invoices approaching their terms.',
+        'Platforms charge differently, so running costs depend on volume. Zapier bills by task (each successful action), Make by credits (since 27 August 2025) and n8n Cloud by workflow execution, while self-hosted n8n runs under n8n\'s Sustainable Use License. Microsoft Power Automate lists Premium at $15 per user per month, including attended desktop automation, the Process plan for unattended bots at $150 per bot per month, and Hosted Process, on a Microsoft-hosted virtual machine, at $215 per bot per month, all paid yearly. A process that runs thousands of times a month can cost very differently on each, so we estimate running costs at your volumes before choosing a platform.',
         'Platform prices and regulatory details above are correct as of December 2026 and change often, so check them again before you rely on them. Formal compliance is a shared responsibility that depends on your setup and is confirmed for your project. We do not provide legal, tax or accounting advice.',
+        '**Sources, checked 12 December 2026:** [GAO Green Book (GAO-25-107721)](https://www.gao.gov/products/gao-25-107721), [Microsoft: accounts payable invoice matching](https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/accounts-payable-invoice-matching), [GDPR Article 22](https://www.legislation.gov.uk/eur/2016/679/article/22/2020-01-31), [UK Data (Use and Access) Act 2025, section 80](https://www.legislation.gov.uk/ukpga/2025/18/section/80), [Belgium e-invoicing](https://einvoice.belgium.be/en), [France e-invoicing (impots.gouv.fr)](https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/fiche-1_que-va-t-il-se-passer-pour-mon-entreprise.pdf), [Poland KSeF](http://ksef.podatki.gov.pl/etapy-wdrozenia-ksef/), [Late Payment Directive 2011/7/EU](https://www.legislation.gov.uk/eudr/2011/7/adopted), [UK late payment interest](https://www.gov.uk/late-commercial-payments-interest-debt-recovery/charging-interest-commercial-debt), [Zapier task usage](https://help.zapier.com/hc/en-us/articles/8496196837261-How-is-task-usage-measured-in-Zapier), [Make credits](https://help.make.com/introducing-credits-new-billing-unit-live-in-make), [n8n pricing](https://n8n.io/pricing/), [n8n licence](https://github.com/n8n-io/n8n/blob/master/LICENSE.md) and [Power Automate pricing](https://www.microsoft.com/en-us/power-platform/products/power-automate/pricing).',
+      ],
+    },
+
+    // ========== ROI ==========
+    {
+      type: 'text',
+      eyebrow: 'ROI',
+      tone: 'secondary',
+      heading: 'How We Measure Business Process Automation ROI',
+      content: [
+        'Return is measured against a baseline taken in discovery, before anything is built. Without the "before" numbers, nobody can say later whether the automation paid for itself. We record:',
+        '• **Processing time:** from trigger to outcome, per case.\n• **Manual handling time:** the minutes people actually spend on each case, including chasing and re-keying.\n• **Cost per case:** handling time at a fully loaded hourly cost, plus platform and AI usage.\n• **Error and rework rate:** cases with wrong data, and cases sent back for more information.\n• **Approval cycle time:** how long cases wait for each approver.\n• **Exception and completion rates:** the share of cases that leave the routine path, and the share that finish without help.\n• **Running and maintenance costs:** platform fees, AI usage, and the hours spent reviewing exceptions and keeping the automation working.',
+        'The calculation is the standard one: ROI equals benefits minus costs, divided by costs. Payback in months is the build cost divided by the net monthly benefit. An illustration, with every number an assumption rather than a quote or a client result: a process handles 300 cases a month at 12 minutes each, which is 60 hours. After automation, people spend an average of 3 minutes per case, mostly on exceptions, which is 15 hours. At an assumed fully loaded cost of $45 an hour, the 45 hours saved are worth $2,025 a month. Take off an assumed $400 a month for platform fees, AI usage and maintenance, and the net benefit is $1,625 a month. With an assumed build cost of $12,000, payback is about 7 to 8 months, and first-year ROI is about 63%.',
+        'Two cautions. Hours saved are only money saved if they let you avoid a hire, overtime or outside costs; otherwise report them as capacity. And run the same sum with half the expected saving: if the case still holds, it is solid. For the full method, including AI token costs and review time, see [how to calculate automation ROI](/blog/workflow-automation-roi). We do not promise a percentage improvement, because it depends entirely on the process.',
       ],
     },
 
@@ -334,9 +524,9 @@ export const businessProcessAutomation: ServiceContent = {
       tone: 'ink',
       heading: 'After Launch: How to Tell If an Automated Process Is Working',
       content: [
-        'Teams reorganise, approval limits change, new suppliers and systems appear. These are the measures we review with clients, because each one points to a specific fix:',
+        'Teams reorganise, approval limits change, new suppliers and systems appear. These are the measures we review after launch, because each one points to a specific fix:',
         '• **Cycle time:** how long a case takes from trigger to outcome, and which step it waits in longest.\n• **Exception rate:** the share of cases that leave the routine path, and why. A rising rate usually means a rule or a source system changed.\n• **Stuck cases:** cases waiting past their deadline, and on whom.\n• **Rework:** cases sent back for missing or wrong information. Each cause is usually a form field or a check to add.\n• **Approval time:** how long approvers take, and whether limits or delegates need changing.\n• **Work outside the process:** requests that still arrive by email or chat and bypass the automation.',
-        'Monitoring and improvement after launch is part of our process, and scope and terms are agreed per project. Some clients keep us on to maintain and extend their processes. Others take full ownership after handover, using the documentation we leave. Either way, the automations, rules and records belong to you, and you pay platform and AI usage costs directly to the providers.',
+        'Monitoring and improvement after launch is part of our process, and scope and terms are agreed per project. You can keep us on to maintain and extend your processes, or take full ownership after handover, using the documentation we leave. Either way, the automations, rules and records belong to you, and you pay platform and AI usage costs directly to the providers.',
       ],
     },
 
@@ -423,9 +613,9 @@ export const businessProcessAutomation: ServiceContent = {
           ],
         },
         {
-          title: 'Mapping and advisory only',
+          title: 'Business process automation consulting',
           columns: [
-            'Process maps, rules and a build plan your own team can follow. See [AI strategy and advisory](/services/ai-strategy-advisory)',
+            'Mapping and advice only: process maps, rules and a build plan your own team can follow. See [AI strategy and advisory](/services/ai-strategy-advisory)',
             'Companies with an in-house automation or systems team',
           ],
         },
@@ -449,7 +639,7 @@ export const businessProcessAutomation: ServiceContent = {
       type: 'grid',
       eyebrow: 'Your options',
       tone: 'paper',
-      heading: 'Do It In-House, Use Built-In Tools, or Work With Clickmasters',
+      heading: 'Do It In-House, Use Built-In Tools, or Hire a Business Process Automation Company',
       subheading: 'Three common routes to an automated process, compared on the points buyers ask about most.',
       columns: ['Route', 'Strengths', 'Trade-offs'],
       items: [
@@ -470,7 +660,7 @@ export const businessProcessAutomation: ServiceContent = {
         {
           title: 'Work with Clickmasters',
           columns: [
-            'Mapping, fixes, integrations, approvals, AI steps and exception handling built around your process, in tools you own',
+            'Process-first: mapping and fixes before building, platforms chosen to fit your volumes, integrations, approvals, AI steps, exception handling and documentation, built around your process in tools you own',
             'Costs more up front than doing it yourself. Needs time from the process owner and the people who run it',
           ],
         },
@@ -484,7 +674,7 @@ export const businessProcessAutomation: ServiceContent = {
       tone: 'secondary',
       heading: 'Related Services and Guides',
       content: [
-        '• **The wider service:** [AI process automation services](/services/ai-automation), and its other parts: [AI workflow automation](/services/ai-workflow-automation), [AI reporting automation](/services/ai-reporting-automation) and [robotic process automation](/services/robotic-process-automation).\n• **Other AI services:** [data and integration services](/services/data-and-integration), [business growth automation](/services/business-growth-automation) and [AI agents and assistants](/services/ai-agents-and-assistants).\n• **Solutions:** [business process automation](/solutions/business-process-automation), [invoice automation](/solutions/invoice-automation), [document automation](/solutions/document-automation) and [CRM automation](/solutions/crm-automation).\n• **Software:** [business process automation software](/products/ai-workflow-business-process-automation/business-process-automation-software), [intelligent process automation](/products/ai-workflow-business-process-automation/intelligent-process-automation), [enterprise workflow automation](/products/ai-workflow-business-process-automation/enterprise-workflow-automation) and [AI HR automation](/products/ai-hr-recruitment/ai-hr-automation).\n• **By industry:** [finance and accounting](/industries/ai-automation-for-finance-accounting), [professional services](/industries/ai-automation-for-professional-services), [healthcare](/industries/ai-automation-for-healthcare), [e-commerce](/industries/ai-automation-for-ecommerce) and [logistics](/products/industry-specific-ai-automation/ai-logistics-automation).\n• **Guides:** [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make), [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) and [whether automation will pay back](/blog/workflow-automation-roi).',
+        '• **The wider service:** [AI process automation services](/services/ai-automation), and its other parts: [AI workflow automation](/services/ai-workflow-automation), [AI reporting automation](/services/ai-reporting-automation) and [robotic process automation](/services/robotic-process-automation).\n• **Other AI services:** [data and integration services](/services/data-and-integration), [business growth automation](/services/business-growth-automation) and [AI agents and assistants](/services/ai-agents-and-assistants).\n• **Solutions:** [business process automation](/solutions/business-process-automation), [invoice automation](/solutions/invoice-automation), [document automation](/solutions/document-automation) and [CRM automation](/solutions/crm-automation).\n• **Software:** [business process automation software](/products/ai-workflow-business-process-automation/business-process-automation-software), [intelligent process automation](/products/ai-workflow-business-process-automation/intelligent-process-automation), [enterprise workflow automation](/products/ai-workflow-business-process-automation/enterprise-workflow-automation) and [AI HR automation](/products/ai-hr-recruitment/ai-hr-automation).\n• **By industry:** [finance and accounting](/industries/ai-automation-for-finance-accounting), [professional services](/industries/ai-automation-for-professional-services), [healthcare](/industries/ai-automation-for-healthcare), [e-commerce](/industries/ai-automation-for-ecommerce) and [logistics](/products/industry-specific-ai-automation/ai-logistics-automation).\n• **Guides:** [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make), [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation), [whether automation will pay back](/blog/workflow-automation-roi), [a step-by-step guide to automating one process](/blog/how-to-automate-a-business-process) and [how BPA, RPA and workflow automation differ](/blog/bpa-vs-rpa-vs-workflow-automation).',
       ],
     },
 
@@ -504,6 +694,11 @@ export const businessProcessAutomation: ServiceContent = {
             'Workflow automation usually covers one multi-step flow between apps, owned by one team. Business process automation covers a whole process across teams and systems, with owners, approvals, exceptions and records. In practice a business process is often built from several workflows plus integrations, and sometimes a bot for a system with no API.',
         },
         {
+          title: 'What is the difference between business process automation and RPA?',
+          description:
+            'Business process automation is about the whole process: who does what, in which order, with which approvals, exceptions and records. Robotic process automation (RPA) is one technique inside it: a software bot that uses an application\'s screens the way a person would. RPA is useful for a step in an older system with no API, but it breaks when screens change, so we use integrations wherever a system offers them and keep bots for the steps that need them.',
+        },
+        {
           title: 'Which processes should we automate first?',
           description:
             'Start with a process that runs often, follows mostly the same path, crosses at least one handoff between teams or systems, and has an owner willing to agree the rules. Purchase approvals, invoice processing, client onboarding and employee onboarding are common first choices. Processes that run a few times a year, or that every team does differently, should be fixed or left manual first.',
@@ -514,14 +709,14 @@ export const businessProcessAutomation: ServiceContent = {
             'Usually, yes, and it is part of the work. Mapping often shows duplicate approvals, re-keyed data and steps nobody remembers the reason for. Removing them before building makes the automation simpler, cheaper and easier to maintain. We do not automate a process that each team runs differently until there is one agreed version.',
         },
         {
-          title: 'Which systems can you connect?',
+          title: 'Can business process automation work with our existing ERP, CRM and legacy systems?',
           description:
-            'Most systems with an API or a scheduled export: CRMs, accounting and billing tools, HR systems, e-commerce platforms, helpdesks, project tools, document storage, email and databases. We confirm access for each system during discovery. Systems with no API can sometimes be reached through exports or robotic process automation, which we discuss before promising anything.',
+            'Usually, yes. Most systems with an API or a scheduled export can be connected: CRMs, ERPs, accounting and billing tools, HR systems, e-commerce platforms, help desks, project tools, document storage, email and databases. We confirm access for each system during discovery. Legacy systems with no API can sometimes be reached through exports or robotic process automation, which we discuss before promising anything. We automate around your ERP; we do not replace it.',
         },
         {
-          title: 'Where does AI fit in business process automation?',
+          title: 'Is AI required for business process automation?',
           description:
-            'Where inputs are unstructured: reading invoices, forms, contracts and emails, classifying requests, and flagging cases that look unusual. AI output is checked against your records before it is used, and anything uncertain goes to a person. Routing, limits and calculations stay in fixed rules, and approvals of money or decisions about people stay with named people.',
+            'No. Most of a business process is rules: routing, limits, reminders and system updates. AI helps where inputs are unstructured, such as reading invoices, forms, contracts and emails, classifying requests and flagging cases that look unusual, and an AI agent can handle a step where the path varies case by case. AI output is checked against your records before it is used, anything uncertain goes to a person, and approvals of money or decisions about people stay with named people.',
         },
         {
           title: 'How do you handle exceptions?',
@@ -532,6 +727,11 @@ export const businessProcessAutomation: ServiceContent = {
           title: 'Will automation keep our approval controls and audit trail?',
           description:
             'It should make them stronger. Approval limits are applied the same way every time, the requester cannot approve their own request, and every step records who did what and when. We agree the controls with your finance or compliance lead during mapping. Formal compliance depends on your setup, and we do not provide legal or accounting advice.',
+        },
+        {
+          title: 'Is business process automation secure?',
+          description:
+            'It can be, if it is designed that way. Each connection uses an account with only the permissions it needs, credentials stay in your automation platform rather than in documents, logs keep only the fields they need, and every step is recorded. We agree where data is processed and stored, including by any AI provider, before building. The platforms you use carry their own security controls and terms, so security is shared between them, your team and us.',
         },
         {
           title: 'How much do business process automation services cost?',
@@ -561,7 +761,7 @@ export const businessProcessAutomation: ServiceContent = {
       type: 'cta',
       heading: 'Start With the Process Everyone Complains About',
       subheading:
-        'Book a free automation audit. We look at the processes that cost your team the most time, where they wait and who owns them, then send back which to fix, which to automate first, how approvals and exceptions will work, and a scoped proposal. If a process is not worth automating, we will tell you. There is no obligation to go further.',
+        'Book a free automation audit. We talk through the process that costs your team the most time, map it with you, show where the hours go and which steps could be automated, and give you a straight answer on whether automation, and Clickmasters, is the right fit, with suggested next steps. If a process is not worth automating, we will tell you. There is no obligation to go further.',
       cta: {
         text: 'Book a Free Automation Audit',
         link: '/free-automation-audit',

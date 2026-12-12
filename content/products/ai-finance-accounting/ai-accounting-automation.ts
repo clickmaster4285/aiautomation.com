@@ -64,6 +64,7 @@ export const internalLinks = [
   { anchor: 'AI bookkeeping software', href: '/products/ai-finance-accounting/ai-bookkeeping-software', section: 'What Is AI Accounting Automation?' },
   { anchor: 'AI invoice processing software', href: '/products/ai-finance-accounting/ai-invoice-processing-software', section: 'Can AI Do Accounting?' },
   { anchor: 'AI expense management software', href: '/products/ai-finance-accounting/ai-expense-management-software', section: 'Can AI Do Accounting?' },
+  { anchor: 'CRM and ERP integration', href: '/blog/crm-erp-integration', section: 'Can AI Do Accounting?' },
   { anchor: 'AI workflow automation', href: '/services/ai-workflow-automation', section: 'What We Build Around Your Ledger' },
   { anchor: 'intelligent business automation', href: '/products/general-ai-automation/intelligent-business-automation', section: 'Where AI Helps and Where Accountants Decide' },
   { anchor: 'AI data extraction software', href: '/products/ai-document-data-intelligence/ai-data-extraction-software', section: 'Account Reconciliation Automation Beyond the Bank' },
@@ -125,7 +126,7 @@ export const aiAccountingAutomation: ProductPageContent = {
     paragraphs: [
       'For matching, sorting and spotting oddities, increasingly yes. For judgment and responsibility, no. The vendors’ own documentation draws that line clearly. NetSuite’s Intelligent Transaction Matching runs four fixed rules in order, from transaction number and amount to amount within 90 previous days, and if two or more candidate transactions are still equally plausible, you must review them and select the match yourself. Business Central’s Copilot reconciliation assist runs only after the ordinary automatch, and until you choose to keep its proposals, nothing it suggests has been saved.',
       'Professional bodies say the same. In a 2024 staff Spotlight, the PCAOB reported firms saying human involvement remains essential and is needed to review AI output, and that a person who uses an AI tool is still responsible for the results. ICAEW’s guidance tells accountants to review and challenge AI outputs with professional scepticism, avoiding automation bias, and not to abdicate responsibility.',
-      'So AI reconciliation and AI journal suggestions are aids to the reviewer, not replacements. Two related stages sit on their own pages: supplier invoices arriving and being approved, covered by [AI invoice processing software](/products/ai-finance-accounting/ai-invoice-processing-software), and staff receipts and claims, covered by [AI expense management software](/products/ai-finance-accounting/ai-expense-management-software).',
+      'So AI reconciliation and AI journal suggestions are aids to the reviewer, not replacements. Two related stages sit on their own pages: supplier invoices arriving and being approved, covered by [AI invoice processing software](/products/ai-finance-accounting/ai-invoice-processing-software), and staff receipts and claims, covered by [AI expense management software](/products/ai-finance-accounting/ai-expense-management-software). Where customers and orders start in a CRM, our guide to [CRM and ERP integration](/blog/crm-erp-integration) covers getting them into the books without retyping.',
     ],
     points: [
       { title: 'Rules First', description: 'Exact and near matches on number, amount and date.' },

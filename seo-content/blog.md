@@ -1,4 +1,9 @@
+
+
+
 https://clickmastersaiautomation.com/blog/ai-agents-vs-ai-assistants
 https://clickmastersaiautomation.com/blog/sales-automation-vs-marketing-automation
 https://clickmastersaiautomation.com/blog/crm-erp-integration
 https://clickmastersaiautomation.com/blog/workflow-automation-roi
+https://clickmastersaiautomation.com/blog/how-to-automate-a-business-process
+https://clickmastersaiautomation.com/blog/bpa-vs-rpa-vs-workflow-automation

@@ -43,3 +43,7 @@ Re-check in **March 2027**:
 - Power Automate prices;
 - Germany's end-2026 paper invoice transition;
 - France's SME issuing date.
+
+## Round 2, 12 Dec 2026
+
+See `fact-check-round-2-2026-12-12.md`. The Power Automate wording was fixed and the UK DUAA date was added. Removed because they could not be re-verified: the Germany e-invoice receiving date (503) and the UK payment-terms bill (403). Re-check the EU late payment regulation withdrawal in May 2027.

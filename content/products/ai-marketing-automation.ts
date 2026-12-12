@@ -64,6 +64,7 @@ export const internalLinks = [
   { anchor: 'AI campaign management software', href: '/products/ai-marketing-automation/ai-campaign-management-software', section: 'Core Capabilities' },
   { anchor: 'reporting automation', href: '/solutions/reporting-automation', section: 'Measuring What AI Adds' },
   { anchor: 'AI Sales CRM', href: '/products/ai-sales-crm', section: 'Where AI Helps' },
+  { anchor: 'sales automation vs marketing automation', href: '/blog/sales-automation-vs-marketing-automation', section: 'Where AI Helps' },
   { anchor: 'AI Customer Support', href: '/products/ai-customer-support', section: 'Where AI Helps' },
   { anchor: 'lead generation automation', href: '/solutions/lead-generation-automation', section: 'AI Lead Nurturing' },
   { anchor: 'HubSpot automation', href: '/platforms/hubspot-automation-services', section: 'Built-In Platform AI' },
@@ -180,7 +181,7 @@ export const aiMarketingAutomation: ProductPageContent = {
     heading: 'Where AI Helps Your Marketing Team, and Where People Decide',
     paragraphs: [
       'The evidence on personalisation is real but narrower than the claims made for it. In a field experiment published in Marketing Science in 2018, Sahni, Wheeler and Chintagunta found that adding the recipient’s name to an email subject line raised the probability of opening it and of generating a sales lead, and reduced unsubscribes. That is a small, specific change with a measured effect, which is the kind of personalisation worth automating. Large claims about AI multiplying revenue rarely come with an experiment behind them, and we do not repeat them.',
-      'So the split is simple. AI reads, sorts, drafts and summarises; people set the strategy, choose the offers, approve every customer-facing word and decide what the numbers mean. When a lead is ready for a conversation, it moves to sales with its history, where the [AI Sales CRM](/products/ai-sales-crm) takes over routing and follow-up. When a customer needs help rather than another campaign, the conversation belongs in [AI Customer Support](/products/ai-customer-support), and marketing journeys pause for that contact.',
+      'So the split is simple. AI reads, sorts, drafts and summarises; people set the strategy, choose the offers, approve every customer-facing word and decide what the numbers mean. When a lead is ready for a conversation, it moves to sales with its history, where the [AI Sales CRM](/products/ai-sales-crm) takes over routing and follow-up. Where that line should sit is covered in [sales automation vs marketing automation](/blog/sales-automation-vs-marketing-automation). When a customer needs help rather than another campaign, the conversation belongs in [AI Customer Support](/products/ai-customer-support), and marketing journeys pause for that contact.',
     ],
     aiDoes: [
       'Reads and tags free-text form answers, replies and chats',

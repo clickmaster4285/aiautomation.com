@@ -56,14 +56,14 @@ function Block({ block }: { block: ArticleBlock }) {
   switch (block.type) {
     case 'p':
       return (
-        <p className="mb-5 text-base leading-relaxed text-ink/85 md:text-lg">
+        <p className="mb-5 text-base leading-relaxed text-ink/85 md:text-lg md:text-justify md:hyphens-auto">
           <RichText text={block.text} />
         </p>
       );
     case 'list': {
       const Tag = block.ordered ? 'ol' : 'ul';
       return (
-        <Tag className={`mb-6 space-y-3 pl-6 text-base leading-relaxed text-ink/85 md:text-lg ${block.ordered ? 'list-decimal' : 'list-disc'} marker:text-brand`}>
+        <Tag className={`mb-6 space-y-3 pl-6 text-base leading-relaxed text-ink/85 md:text-lg md:text-justify md:hyphens-auto ${block.ordered ? 'list-decimal' : 'list-disc'} marker:text-brand`}>
           {block.items.map((item, i) => (
             <li key={i} className="pl-1">
               <RichText text={item} />
@@ -143,7 +143,7 @@ function Block({ block }: { block: ArticleBlock }) {
       return (
         <aside className="mb-6 border-l-2 border-brand bg-brand/5 p-5 md:p-6">
           {block.title && <p className="eyebrow mb-2 text-xs text-brand">{block.title}</p>}
-          <p className="text-base leading-relaxed text-ink/85 md:text-lg">
+          <p className="text-base leading-relaxed text-ink/85 md:text-lg md:text-justify md:hyphens-auto">
             <RichText text={block.text} />
           </p>
         </aside>
@@ -243,10 +243,10 @@ export default async function Page({ params }: Props) {
           </div>
         </header>
 
-        <div className="mx-auto grid w-full max-w-[84vw] gap-10 px-6 py-12 md:py-16 lg:grid-cols-[minmax(0,1fr)_260px] lg:gap-16">
-          <div className="min-w-0 max-w-3xl">
+        <div className="mx-auto grid w-full max-w-[84vw] gap-10 px-6 py-12 md:py-16 lg:grid-cols-[minmax(0,52rem)_260px] lg:gap-14 2xl:grid-cols-[minmax(0,60rem)_280px] 2xl:gap-16">
+          <div className="min-w-0">
             {article.intro.map((p, i) => (
-              <p key={i} className="mb-5 text-lg leading-relaxed text-ink/85 md:text-xl">
+              <p key={i} className="mb-5 text-lg leading-relaxed text-ink/85 md:text-xl md:text-justify md:hyphens-auto">
                 <RichText text={p} />
               </p>
             ))}
@@ -254,7 +254,7 @@ export default async function Page({ params }: Props) {
             {article.keyTakeaways && (
               <aside className="my-8 border border-border bg-secondary p-6 md:p-8">
                 <p className="eyebrow mb-4 text-xs text-brand">Key takeaways</p>
-                <ul className="list-disc space-y-3 pl-6 text-base leading-relaxed text-ink/85 marker:text-brand md:text-lg">
+                <ul className="list-disc space-y-3 pl-6 text-base leading-relaxed text-ink/85 marker:text-brand md:text-lg md:text-justify md:hyphens-auto">
                   {article.keyTakeaways.map((t, i) => (
                     <li key={i}>
                       <RichText text={t} />
@@ -291,7 +291,7 @@ export default async function Page({ params }: Props) {
                         {f.question}
                         <span aria-hidden="true" className="text-brand transition-transform group-open:rotate-45">+</span>
                       </summary>
-                      <p className="mt-3 text-base leading-relaxed text-ink/80 md:text-lg">
+                      <p className="mt-3 text-base leading-relaxed text-ink/80 md:text-lg md:text-justify md:hyphens-auto">
                         <RichText text={f.answer} />
                       </p>
                     </details>

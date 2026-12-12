@@ -31,7 +31,7 @@ export const aiAgentDevelopment: ServiceContent = {
   metaDescription:
     'AI agent development services: custom agents that read, decide and act in your CRM, inbox and help desk, with narrow access and approval on risky steps.',
   keywords:
-    'ai agent development services, ai agent development company, custom ai agent development, agentic ai development services, build ai agents for business, ai agent developers, ai agent vs workflow automation, ai agent guardrails, human in the loop ai agent, mcp integration',
+    'ai agent development services, ai agent development company, custom ai agent development, agentic ai development services, build ai agents for business, ai agent developers, ai agent guardrails, human in the loop ai agent, mcp integration',
   sections: [
     // ========== HERO ==========
     {
@@ -476,7 +476,7 @@ export const aiAgentDevelopment: ServiceContent = {
       tone: 'secondary',
       heading: 'Related Services and Guides',
       content: [
-        '• **The wider service:** [AI agents and assistants](/services/ai-agents-and-assistants), and its other parts: [AI chatbot development](/services/ai-chatbots), [AI knowledge assistants](/services/ai-knowledge-assistants), [AI voice agents](/services/ai-voice-agents) and [AI lead generation](/services/ai-lead-generation).\n• **When an agent is not the answer:** [AI workflow automation](/services/ai-workflow-automation), [business process automation](/services/business-process-automation), [robotic process automation](/services/robotic-process-automation) and [custom AI development](/services/custom-ai-development).\n• **Agent topics in depth:** [AI agents](/solutions/ai-agents), [autonomous AI agents](/products/ai-agents-platforms/autonomous-ai-agents) and [AI agents and platforms](/products/ai-agents-platforms).\n• **Platforms:** [n8n](/platforms/n8n-automation-services), [Make](/platforms/make-automation-services), [Zapier](/platforms/zapier-automation-services) and [HubSpot](/platforms/hubspot-automation-services) automation services, and [CRM automation](/solutions/crm-automation).\n• **Guides:** [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation).',
+        '• **The wider service:** [AI agents and assistants](/services/ai-agents-and-assistants), and its other parts: [AI chatbot development](/services/ai-chatbots), [AI knowledge assistants](/services/ai-knowledge-assistants), [AI voice agents](/services/ai-voice-agents) and [AI lead generation](/services/ai-lead-generation).\n• **When an agent is not the answer:** [AI workflow automation](/services/ai-workflow-automation), [business process automation services](/services/business-process-automation), [robotic process automation](/services/robotic-process-automation) and [custom AI development](/services/custom-ai-development).\n• **Agent topics in depth:** [AI agents](/solutions/ai-agents), [autonomous AI agents](/products/ai-agents-platforms/autonomous-ai-agents) and [AI agents and platforms](/products/ai-agents-platforms).\n• **Platforms:** [n8n](/platforms/n8n-automation-services), [Make](/platforms/make-automation-services), [Zapier](/platforms/zapier-automation-services) and [HubSpot](/platforms/hubspot-automation-services) automation services, and [CRM automation](/solutions/crm-automation).\n• **Guides:** [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) and [AI agents vs AI assistants](/blog/ai-agents-vs-ai-assistants).',
       ],
     },
 
