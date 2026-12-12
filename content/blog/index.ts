@@ -13,8 +13,11 @@ import { processesSuitableForRpa } from './processes-suitable-for-rpa';
 import { howToAutomateBusinessReporting } from './how-to-automate-business-reporting';
 import { aiAgentEvaluationChecklist } from './ai-agent-evaluation-checklist';
 import { aiChatbotTesting } from './ai-chatbot-testing';
+import { aiVoiceAgentTesting } from './ai-voice-agent-testing';
+import { inboundLeadFunnelAudit } from './inbound-lead-funnel-audit';
+import { ragEvaluation } from './rag-evaluation';
 
-export const blogArticles: BlogArticle[] = [n8nVsZapierVsMake, aiAgentsVsWorkflowAutomation, aiAgentsVsAiAssistants, salesAutomationVsMarketingAutomation, crmErpIntegration, workflowAutomationRoi, howToAutomateABusinessProcess, bpaVsRpaVsWorkflowAutomation, processesSuitableForRpa, howToAutomateBusinessReporting, aiAgentEvaluationChecklist, aiChatbotTesting].sort((a, b) =>
+export const blogArticles: BlogArticle[] = [n8nVsZapierVsMake, aiAgentsVsWorkflowAutomation, aiAgentsVsAiAssistants, salesAutomationVsMarketingAutomation, crmErpIntegration, workflowAutomationRoi, howToAutomateABusinessProcess, bpaVsRpaVsWorkflowAutomation, processesSuitableForRpa, howToAutomateBusinessReporting, aiAgentEvaluationChecklist, aiChatbotTesting, aiVoiceAgentTesting, inboundLeadFunnelAudit, ragEvaluation].sort((a, b) =>
   b.datePublished.localeCompare(a.datePublished),
 );
 

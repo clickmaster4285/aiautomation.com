@@ -264,7 +264,7 @@ const pillar: ServiceContent = {
       content: [
         'The best first project is rarely "automate lead generation". It is fixing the one place where most leads go missing. We run these six checks on the last few months of leads with every client, because each one points to a different fix:',
         '• **Arrival.** Compare the leads each source says it sent with the leads in your CRM. Any gap means a broken or manual import.\n• **Duplicates.** Count leads that already existed as contacts or customers. A high share means matching rules are missing, and two people may be calling the same person.\n• **Ownership.** Count leads with no owner, or owned by someone who has left or is away.\n• **First contact.** Measure the time from arrival to the first real contact, by source and by hour of the day. Nights, weekends and busy weeks are where most delays hide.\n• **Follow-up.** Count leads that had one attempt and nothing after it.\n• **Outcome.** Check whether the result of each lead, won, lost or not a fit, is recorded and sent back to the channel that produced it.',
-        'Start where the most leads are lost and the fix is simplest. Our [AI lead generation](/services/ai-lead-generation) page explains why speed of first contact matters so much.',
+        'Start where the most leads are lost and the fix is simplest. Our [AI lead generation](/services/ai-lead-generation) page explains why speed of first contact matters so much. For a step-by-step version of these checks with a scorecard, see our [inbound lead funnel audit guide](/blog/inbound-lead-funnel-audit).',
       ],
       figure: fig(
         'leak-checks',

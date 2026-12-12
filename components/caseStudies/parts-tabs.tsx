@@ -419,7 +419,7 @@ export function PartsTabs({ parts }: { parts: Part[] }) {
             className="max-w-md md:self-end text-sm md:text-base leading-relaxed"
             style={{ color: 'rgba(0,0,0,0.55)' }}
           >
-            Twelve parts behind the case study, from the opportunity to the sources.
+            Ten parts behind the case study, from the opportunity to the sources.
             Pick a tab.
           </motion.p>
         </div>

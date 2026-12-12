@@ -433,7 +433,8 @@ export const aiChatbotTesting: BlogArticle = {
           items: [
             'Want the chatbot built and tested with you? Our [AI chatbot development services](/services/ai-chatbots) start with your real questions and a test set your team agrees.',
             'Will the chatbot also change records or issue refunds? Add the action checks in the [AI agent evaluation checklist](/blog/ai-agent-evaluation-checklist).',
-            'Is the assistant for your own staff rather than customers? See [AI knowledge assistants](/services/ai-knowledge-assistants).',
+            'Taking calls on the phone rather than chat? Add the checks for [testing a voice agent on real phone lines](/blog/ai-voice-agent-testing).',
+            'Is the assistant for your own staff rather than customers? See [AI knowledge assistants](/services/ai-knowledge-assistants), and for testing its search step and permissions, our [RAG evaluation guide](/blog/rag-evaluation).',
             'Not sure a chatbot is the answer? A [free automation audit](/free-automation-audit) looks at the questions your team answers and says whether a chatbot, better content or neither would help.',
           ],
         },

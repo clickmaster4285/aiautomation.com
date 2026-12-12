@@ -9,6 +9,8 @@
 //   the platforms and AI we build on (/platforms, agent products). Don't add the same page twice.
 // - /solutions/<type>/for-<industry> pages are noindexed (lib/solution-indexing.ts); never link them here.
 import {
+  SearchCheck,
+  FileSearch,
   Workflow,
   RefreshCw,
   Bot,
@@ -290,6 +292,9 @@ export const NAV_MENUS: NavMenu[] = [
           { label: 'How to Automate Business Reporting', href: '/blog/how-to-automate-business-reporting', description: 'Sources, checks, delivery and AI', icon: BarChart3 },
           { label: 'AI Agent Evaluation Checklist', href: '/blog/ai-agent-evaluation-checklist', description: 'Twelve checks before go-live', icon: ListChecks },
           { label: 'AI Chatbot Testing', href: '/blog/ai-chatbot-testing', description: 'Check every answer before launch', icon: MessageSquareText },
+          { label: 'AI Voice Agent Testing', href: '/blog/ai-voice-agent-testing', description: 'Seven tests on real phone lines', icon: PhoneCall },
+          { label: 'Inbound Lead Funnel Audit', href: '/blog/inbound-lead-funnel-audit', description: 'Find lost leads and slow replies', icon: SearchCheck },
+          { label: 'RAG Evaluation', href: '/blog/rag-evaluation', description: 'Test retrieval, citations and access', icon: FileSearch },
         ],
       },
       {

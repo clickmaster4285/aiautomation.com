@@ -78,6 +78,7 @@ export const internalLinks = [
   { anchor: 'n8n', href: '/platforms/n8n-automation-services', section: 'Where the Voice Agent Connects' },
   { anchor: 'free automation audit', href: '/free-automation-audit', section: 'How We Set Up a Voice Agent' },
   { anchor: 'AI process automation services', href: '/services/ai-automation', section: 'How We Set Up a Voice Agent' },
+  { anchor: 'AI voice agent testing', href: '/blog/ai-voice-agent-testing', section: 'Testing Tools to Look For in Voice Agent Software' },
 ] as const;
 
 export const aiVoiceAgent: ProductPageContent = {
@@ -268,11 +269,11 @@ export const aiVoiceAgent: ProductPageContent = {
     },
     {
       eyebrow: 'Testing',
-      heading: 'AI Voice Agent Testing',
-      accentWords: 4,
+      heading: 'Testing Tools to Look For in Voice Agent Software',
+      accentWords: 3,
       paragraphs: [
         'AI voice agent testing needs more than a few friendly calls. Vapi’s simulations run an AI tester through a real conversation, and Retell’s simulation tests grade each run pass or fail, though Retell notes that because the caller and grader are both AI, the same test can pass one run and fail the next. Amazon Connect offers constant tools that return a fixed value, so you can simulate system responses without connecting to back-end systems. Aircall’s test calls do not cover real inbound call flows, real transfers or intake logging. Intercom suggests testing with a number you don’t publish, and Zendesk says to test every configured language.',
-        'So we test in three layers. Simulated conversations cover the call flows, including unusual and difficult callers. Real calls over the phone line check timing, accents, background noise and transfers. And a limited launch on one number or one time window lets the team listen to real calls before the agent takes them all. Simulated results are repeated several times rather than trusted on a single pass.',
+        'So we test in three layers. Simulated conversations cover the call flows, including unusual and difficult callers. Real calls over the phone line check timing, accents, background noise and transfers. And a limited launch on one number or one time window lets the team listen to real calls before the agent takes them all. Simulated results are repeated several times rather than trusted on a single pass. For the full test plan, from response delay to cost per completed call, see our [AI voice agent testing](/blog/ai-voice-agent-testing) checklist.',
       ],
       points: [
         { title: 'Simulated Callers', description: 'Many scenarios, run more than once.' },

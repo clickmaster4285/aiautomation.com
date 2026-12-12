@@ -508,7 +508,7 @@ const pillar: ServiceContent = {
           title: 'Testing only on clean, scripted calls',
           columns: [
             'Real callers with accents, noise and interruptions are misheard or talked over',
-            'Test with real call recordings and staff calling in, then go live on one call type',
+            'Test with real call recordings and staff calling in, then go live on one call type. See our [AI voice agent testing](/blog/ai-voice-agent-testing) checklist',
           ],
         },
       ],

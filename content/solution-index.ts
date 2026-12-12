@@ -82,7 +82,7 @@ export const SERVICE_PAGES: ServicePage[] = [
   // ── AI Lead Generation ──
   {
     url: '/services/ai-lead-generation',
-    title: 'AI Lead Generation & Qualification Services | Clickmasters',
+    title: 'AI Lead Generation Services & Qualification | Clickmasters',
     description:
       'Clickmasters builds AI lead generation systems that reply to every inbound enquiry within seconds, qualify and score it, and route it to the right rep, inside your own CRM.',
     metaDescription:
