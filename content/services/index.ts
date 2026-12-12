@@ -100,7 +100,7 @@ export const serviceCategories: ServiceCategory[] = [
     slug: 'core-automation',
     description: 'Automate your core business processes with AI-driven workflows and robotics.',
     heroTitle: 'Core Automation Solutions',
-    heroDescription: 'Streamline operations, reduce errors, and scale effortlessly with our core automation services.',
+    heroDescription: 'Streamline operations and reduce manual errors with our core automation services.',
     services: [
       { title: 'AI Automation', slug: 'ai-automation', description: 'Overview: workflows, processes, RPA, reporting, custom AI and strategy, and which one you need.' },
       { title: 'AI Workflow Automation', slug: 'ai-workflow-automation', description: 'Automate repetitive tasks and complex workflows with AI.' },

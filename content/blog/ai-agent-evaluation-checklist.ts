@@ -439,6 +439,7 @@ export const aiAgentEvaluationChecklist: BlogArticle = {
             'Building in-house and want an outside view of your test plan? See [AI strategy and advisory](/services/ai-strategy-advisory).',
             'Still choosing a first task? See [AI agent examples](/solutions/ai-agents) and what to prepare before one starts work.',
             'Support triage is a common first agent: see [customer support automation](/solutions/customer-support-automation).',
+            'Launching a customer-facing chatbot that answers questions rather than an agent? See [AI chatbot testing](/blog/ai-chatbot-testing).',
             'Not sure an agent is the right tool? A [free automation audit](/free-automation-audit) looks at the task and says agent, workflow or neither.',
           ],
         },

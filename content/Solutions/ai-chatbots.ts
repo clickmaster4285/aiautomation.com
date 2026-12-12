@@ -402,7 +402,7 @@ const pillar: ServiceContent = {
       content: [
         'A chatbot that answers a demo question well can still fail on the hundredth real one. Before launch we test it against a written set of questions, agreed with your team:',
         '• **Real questions.** Taken from your own chats and emails, worded the way customers write, with typos and two questions in one.\n• **Questions it should not answer.** Advice, questions outside your business and anything the content does not cover. The right result is "I don\'t know" and a route to a person.\n• **Attempts to misuse it.** Messages that try to change its instructions, get a discount, reveal other customers\' data or make it say something offensive. Its permissions are limited so that a clever message cannot unlock an action.\n• **Every hand-over.** In hours and out of hours, so a person really receives the chat with its history.\n• **Every action.** Bookings, look-ups and tickets, including wrong details and system outages.\n• **Every device.** Mobile, desktop, keyboard only and a screen reader.',
-        'The test set is kept and run again whenever the content, the model or the platform changes, so a fix in one place does not quietly break another.',
+        'The test set is kept and run again whenever the content, the model or the platform changes, so a fix in one place does not quietly break another. For a full test plan with an answer rubric and a worked example, see our guide to [AI chatbot testing](/blog/ai-chatbot-testing).',
       ],
     },
 

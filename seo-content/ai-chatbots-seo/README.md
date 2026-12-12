@@ -37,3 +37,11 @@
 1. Approve the [CONFIRM] items in file 08, especially platforms and the "fix an existing chatbot" offer.
 2. Decide on published prices.
 3. Re-check AB 1609 and OWASP in January 2027, and platform prices in March 2027.
+
+## Round 2 (12 December 2026)
+
+- Research: research-round-2-2026-12-12.md. Fact-check: fact-check-round-2-2026-12-12.md (nothing wrong; Anthropic retention source and WhatsApp wording tightened).
+- Added: types grid, RAG pipeline, integrations grid, action safeguards and capacity, security controls and handover, deliverables and ownership, running costs, 2 FAQs. H1 shortened to 64 characters.
+- Removed: Moffatt quote (CanLII 403), California B&P 17941, European Accessibility Act, "No sale took place".
+- Supporting post: /blog/ai-chatbot-testing (seo-content/blog-chatbot-evaluation-seo).
+- Owner to confirm: integrations and stack, deliverables list, ownership wording against contracts. AB 1609 effective date not confirmed on a primary source; re-check January 2027.

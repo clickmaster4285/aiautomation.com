@@ -57,6 +57,7 @@ import {
   Send,
   PhoneIncoming,
   ListChecks,
+  MessageSquareText,
   type LucideIcon,
 } from 'lucide-react';
 
@@ -288,6 +289,7 @@ export const NAV_MENUS: NavMenu[] = [
           { label: 'Processes Suitable for RPA', href: '/blog/processes-suitable-for-rpa', description: 'Score which tasks fit a bot', icon: ClipboardCheck },
           { label: 'How to Automate Business Reporting', href: '/blog/how-to-automate-business-reporting', description: 'Sources, checks, delivery and AI', icon: BarChart3 },
           { label: 'AI Agent Evaluation Checklist', href: '/blog/ai-agent-evaluation-checklist', description: 'Twelve checks before go-live', icon: ListChecks },
+          { label: 'AI Chatbot Testing', href: '/blog/ai-chatbot-testing', description: 'Check every answer before launch', icon: MessageSquareText },
         ],
       },
       {

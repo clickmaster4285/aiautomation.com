@@ -7,6 +7,11 @@
 // Source package: seo-content/ai-chatbots-seo/. Diagrams: scripts/content-images/pages/ai-chatbots.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or
 // resolution-rate promises. Legal and platform facts are dated and sourced in file 06; re-check them before relying on them.
+// Round 2 (12 Dec 2026): research-round-2-2026-12-12.md. Moffatt decision text unreachable (403): Air Canada only via
+// OWASP LLM09:2025. California B&P 17941 and the European Accessibility Act removed (primary sources not opened). OWASP
+// 2026 date written "August 2026". The deep RAG and permission material belongs to /services/ai-knowledge-assistants;
+// answer testing in depth to /blog/ai-chatbot-testing. Integrations named as examples; scope confirmed per project.
+// Ownership limited to what we write; owner to confirm contracts match. No capacity or load-test figures.
 import { ServiceContent } from '../type';
 
 const IMG = '/images/services/ai-chatbots';
@@ -34,7 +39,7 @@ export const aiChatbotAutomation: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Chatbot Development Services: Custom Chatbots That Answer From Your Own Content',
+      heading: 'AI Chatbot Development Services: Custom Chatbots on Your Content',
       subheading:
         'AI chatbot development services design, build and run chatbots that answer customers in writing on your website and messaging apps. Clickmasters builds chatbots that answer only from your approved content, can look up orders or book appointments where you allow it, say when they do not know, and hand the conversation to a person with the full history attached.',
       stats: [
@@ -78,6 +83,46 @@ export const aiChatbotAutomation: ServiceContent = {
         1117,
         'Grounded answers, narrow actions and a route to a person: the three things that make a chatbot safe to put in front of customers.'
       ),
+    },
+
+    // ========== WHICH KIND ==========
+    {
+      type: 'grid',
+      eyebrow: 'Which kind',
+      tone: 'ink',
+      heading: 'Chatbot, Knowledge Assistant, AI Agent or Workflow?',
+      subheading: 'A chatbot talks with your customers. If the job is for your staff, spans several systems or never needs a conversation, another service fits better.',
+      columns: ['Type', 'What it does', 'Where it fits'],
+      items: [
+        {
+          title: 'Customer chatbot',
+          columns: [
+            'Answers customers in writing from your approved content, with a few narrow actions such as a lookup or a booking',
+            'This page. For examples by use case, and rule-based versus AI chatbots, see [AI chatbots for business](/solutions/ai-chatbots)',
+          ],
+        },
+        {
+          title: 'Knowledge assistant',
+          columns: [
+            'Helps your staff find answers in internal documents, respecting who may see what',
+            'See [AI knowledge assistants](/services/ai-knowledge-assistants)',
+          ],
+        },
+        {
+          title: 'AI agent',
+          columns: [
+            'Works towards a goal over several steps, choosing which tools to use across your systems',
+            'See [AI agent development](/services/ai-agent-development)',
+          ],
+        },
+        {
+          title: 'Workflow automation',
+          columns: [
+            'Follows fixed steps you define, with no conversation, such as routing a form or syncing records',
+            'See [AI workflow automation](/services/ai-workflow-automation)',
+          ],
+        },
+      ],
     },
 
     // ========== WHAT WE BUILD ==========
@@ -153,8 +198,93 @@ export const aiChatbotAutomation: ServiceContent = {
       heading: 'How We Keep Chatbot Answers Accurate: RAG, Limits and Testing',
       content: [
         'The biggest risk with a customer chatbot is a confident wrong answer about your prices, policies or products. Language models produce fluent text whether or not it is true, so accuracy has to be designed in. We use five controls:',
-        '• **Grounding (RAG).** For each question the chatbot searches your approved content and answers only from the passages it finds. It does not answer from the model\'s general knowledge about your business.\n• **Clean sources.** We find contradictions and outdated pages before launch. A chatbot reading two different returns policies will eventually quote the wrong one.\n• **Permission to say "I don\'t know".** When the content does not cover a question, the chatbot says so and offers a person. We treat that as a correct answer, not a failure.\n• **Limits on promises.** It cannot offer discounts, change prices or agree exceptions. Those go to a person.\n• **A test set.** Before launch we agree a list of real customer questions and the right answer to each, including awkward ones and attempts to make it go off topic. The chatbot must pass it before going live, and again after every change to content, prompts or model.',
+        '• **Grounding (RAG).** For each question the chatbot searches your approved content and answers only from the passages it finds. It does not answer from the model\'s general knowledge about your business.\n• **Clean sources.** We find contradictions and outdated pages before launch. A chatbot reading two different returns policies will eventually quote the wrong one.\n• **Permission to say "I don\'t know".** When the content does not cover a question, the chatbot says so and offers a person. We treat that as a correct answer, not a failure.\n• **Limits on promises.** It cannot offer discounts, change prices or agree exceptions. Those go to a person.\n• **A test set.** Before launch we agree a list of real customer questions and the right answer to each, including awkward ones and attempts to make it go off topic. The chatbot must pass it before going live, and again after every change to content, prompts or model. Each answer is judged on whether it is correct, supported by the page it cites and current; whether it declines or hands over when the content is silent; whether any lookup or booking really happened; and on speed and cost per conversation. Pass marks are agreed with you before testing.',
         'A useful side effect: building a grounded chatbot shows where your own help content is thin or contradictory, which helps your human support team too.',
+      ],
+    },
+
+    // ========== RAG PIPELINE ==========
+    {
+      type: 'text',
+      eyebrow: 'How RAG works',
+      tone: 'secondary',
+      heading: 'How a RAG Chatbot Finds Answers in Your Content',
+      content: [
+        'Grounding only works if the chatbot can find the right passage. Behind each answer is a pipeline we build and keep up to date with you:',
+        '• **Approved sources only.** Your help centre, policy pages, product catalogue or feed, and the documents you choose. Which formats and systems can be read directly is checked in discovery.\n• **Clean text.** Pages, PDFs and feeds are converted to text, with menus, footers and duplicates removed.\n• **Labelled passages.** Content is split into passages, each tagged with its page, product, language and the date it applies from.\n• **Search by meaning and by words.** Paraphrased questions need search by meaning, using embeddings in a vector index. Product codes, order numbers and names need exact keyword matching. We combine the two where it helps, and re-rank the results where the platform supports it.\n• **Answers with sources.** The answer is written only from the passages found, with a link to the public page it came from.\n• **Not enough evidence.** When no passage answers the question, the chatbot says so and offers a person.\n• **Refresh and versions.** The index is updated on a schedule and whenever your help centre, catalogue or policies change. An old policy is removed when the new one goes live, and the test set runs again.\n• **Live data from lookups.** Stock, prices that change often and order status come from your systems at the moment of asking, not from the index.',
+        'A public chatbot indexes only public content, and anything specific to a customer comes through a lookup after they are verified. For staff assistants that must respect document permissions, see [permission-aware RAG for internal documents](/services/ai-knowledge-assistants). RAG reduces unsupported answers but does not guarantee correct ones: reliability also depends on the quality of your content, how well the search finds it, how current it is and who can access what. That is why every chatbot is tested on real questions, as our guide to [AI chatbot testing](/blog/ai-chatbot-testing) explains.',
+      ],
+    },
+
+    // ========== INTEGRATIONS ==========
+    {
+      type: 'grid',
+      eyebrow: 'Integrations',
+      tone: 'paper',
+      heading: 'Chatbot Integrations: What It Can Do in Your Systems',
+      subheading: 'Examples of the systems a chatbot commonly connects to. What is possible in yours depends on its API, the access it allows and your setup, and is confirmed in discovery.',
+      columns: ['System', 'What the chatbot may do', 'Safeguards'],
+      items: [
+        {
+          title: 'CRM, such as HubSpot or Salesforce',
+          columns: [
+            'Create or update a contact or lead, log the conversation and route it to the right owner',
+            'Access to only the objects and fields it needs; existing contacts checked first. See [Salesforce chatbot integration](/solutions/ai-chatbots/with-salesforce)',
+          ],
+        },
+        {
+          title: 'Online store or order system',
+          columns: [
+            'Order status, delivery and returns information, and product data',
+            'Order number and email, or a logged-in session, checked before any order detail is shown',
+          ],
+        },
+        {
+          title: 'Calendar or booking system',
+          columns: [
+            'Check availability, and book, move or cancel a slot',
+            '"Booked" only after the system returns the confirmed slot; a retry cannot book twice',
+          ],
+        },
+        {
+          title: 'Help desk, such as Zendesk, Intercom or Freshdesk',
+          columns: [
+            'Create a ticket and hand the conversation to your team',
+            'The ticket carries the transcript, details and reason for the handover',
+          ],
+        },
+        {
+          title: 'WhatsApp, Messenger and Instagram',
+          columns: [
+            'Run the same chatbot and handover on each channel',
+            'Each platform\'s own rules, such as WhatsApp\'s 24-hour reply window',
+          ],
+        },
+        {
+          title: 'Slack or Microsoft Teams',
+          columns: [
+            'Alert your team to a handover or an urgent case',
+            'Alerts only. An assistant your staff talk to is a knowledge assistant, a separate service',
+          ],
+        },
+        {
+          title: 'Your own APIs and databases, or Zapier, Make and n8n',
+          columns: [
+            'Lookups and simple actions in systems without a ready-made connector',
+            'Read-only first, every call logged. See [chatbots connected through Zapier](/solutions/ai-chatbots/with-zapier)',
+          ],
+        },
+      ],
+    },
+    {
+      type: 'text',
+      eyebrow: 'Actions',
+      tone: 'secondary',
+      heading: 'How Every Chatbot Action Is Checked',
+      content: [
+        'An answer can be corrected in the next message. A wrong booking or a duplicate ticket cannot. So every action the chatbot takes is built with these checks:',
+        '• **Its own credentials.** A separate account or API key with only the permissions the task needs, never an admin key or a person\'s login.\n• **The customer is verified first.** An order number and email, or a logged-in session, before any personal or order detail is shown.\n• **Inputs checked.** Dates, email addresses and order numbers are validated before any call is made.\n• **Limits, timeouts and retries.** Calls respect each system\'s rate limits, time out instead of hanging, and retry temporary errors a set number of times.\n• **No duplicates.** Where the system supports it, each booking or ticket carries a unique request key, so a retry or a double click does not create two.\n• **Confirmed before it is announced.** The chatbot says "booked", "cancelled" or "ticket created" only after the system confirms it, and quotes the confirmed time or reference. A booking request is not a booking.\n• **Failures go to a person.** If a system is down or an action fails, the chatbot says so and hands over with the details, instead of guessing.\n• **Money stays with people.** Refunds, price changes and anything else with money attached go to your team or wait for approval.\n• **Every action logged.** Each one is recorded with its input and result.',
+        'Capacity is planned in the same way. How many conversations a chatbot can handle at once depends on the model provider\'s rate limits, your platform plan, the hosting and the systems behind each lookup. We size it for your expected peak with headroom rather than promise unlimited scale, and track cost per conversation from launch, because usage costs grow with volume.',
       ],
     },
 
@@ -289,11 +419,13 @@ export const aiChatbotAutomation: ServiceContent = {
       type: 'text',
       eyebrow: 'Risk & compliance',
       tone: 'paper',
-      heading: 'Chatbot Risk, Disclosure and Data Protection',
+      heading: 'Chatbot Security, Disclosure, Data Protection and Handover',
       content: [
         'A chatbot speaks for your business in writing, at any hour, to anyone who opens it. Its answers can be screenshotted, quoted back to you and tested by people trying to make it misbehave. These are the risks and rules that shape a sensible build:',
-        '• **You are responsible for what it says.** In Moffatt v. Air Canada (2024 BCCRT 149, decided 14 February 2024), a Canadian tribunal ordered the airline to pay a passenger CA$812.02 after its website chatbot described a bereavement fare policy wrongly. It rejected the idea that the chatbot was responsible for its own actions: "It makes no difference whether the information comes from a static page or a chatbot."\n• **Confident wrong answers happen.** In March 2024 The Markup reported that New York City\'s MyCity chatbot told business owners they could take a cut of workers\' tips. In April 2025 Fortune reported that a support bot at the software company Cursor told a user about a login policy that did not exist. Both are why our chatbots answer only from approved content and say when they do not know.\n• **People will try to manipulate it.** In December 2023 a user instructed a car dealer\'s chatbot to end every reply with "that\'s a legally binding offer", then got it to agree to a $1 SUV. No sale took place, but the screenshots spread. The OWASP Top 10 for LLM Applications 2026, published 3 August 2026, ranks prompt injection first (LLM01), followed by sensitive information disclosure (LLM02), and lists misinformation as LLM07. Our chatbots cannot change prices or terms, treat every message as untrusted and see only the data their task needs.\n• **Saying it is AI.** Article 50(1) of the EU AI Act, applying since 2 August 2026, requires that people are told they are interacting with an AI system unless that is obvious. California (Business and Professions Code section 17941) and Maine (10 M.R.S. section 1500-DD) prohibit using a bot to mislead people into thinking they are dealing with a human in commercial settings, and California\'s AB 1609, signed in September 2026, adds rules for customer service chatbots from 1 January 2027, including access to a live agent. Our chatbots say they are AI at the start and always offer a person.\n• **WhatsApp rules.** Meta\'s terms for the WhatsApp Business Platform, in force for existing users since 15 January 2026, bar providers whose main offering is a general AI assistant, while businesses can still use AI as part of their own customer service. Free-form replies are allowed within 24 hours of the customer\'s last message, and only approved templates after that. Meta charges per message and, since 1 October 2026, charges for service messages beyond 1,000 a month per number.\n• **Your data and model training.** OpenAI states that data sent to its API has not been used to train its models by default since 1 March 2023, and Anthropic\'s commercial terms say it may not train models on customer content from its services. Both keep API data for up to 30 days by default, with shorter retention available by agreement. We check the current terms for your project and keep personal data out of prompts where possible.\n• **Accessibility.** A chat widget is part of your website. WCAG 2.2 criteria such as keyboard access, visible focus and announcing new messages to screen readers (4.1.3 Status Messages) apply to it, and the European Accessibility Act has covered e-commerce and consumer banking services in the EU since 28 June 2025, with an exemption for microenterprises.',
-        'Legal and platform details above are correct as of December 2026 and change often, so check them again before you rely on them. Formal compliance with GDPR, HIPAA or accessibility law is a shared responsibility that depends on your setup and is confirmed for your project. We do not provide legal advice. Your legal or compliance lead should review disclosure wording, data agreements and any chatbot that handles regulated data.',
+        '• **You are responsible for what it says.** OWASP\'s guidance on misinformation gives the best-known example: "Air Canada\'s chatbot provided misinformation to travelers, leading to operational disruptions and legal complications. The airline was successfully sued as a result."\n• **Confident wrong answers happen.** In March 2024 The Markup reported that New York City\'s MyCity chatbot told business owners they could take a cut of workers\' tips. In April 2025 Fortune reported that a support bot at the software company Cursor told a user about a login policy that did not exist. Both are why our chatbots answer only from approved content and say when they do not know.\n• **People will try to manipulate it.** In December 2023 a user instructed a car dealer\'s chatbot to end every reply with "that\'s a legally binding offer", then got it to agree to sell an SUV for $1. The screenshots spread, and dealerships began switching such chatbots off. The OWASP Top 10 for LLM Applications 2026, published in August 2026, ranks prompt injection first (LLM01), followed by sensitive information disclosure (LLM02), and lists misinformation as LLM07. Our chatbots cannot change prices or terms, treat every message as untrusted and see only the data their task needs.\n• **Saying it is AI.** Article 50 of the EU AI Act, applying since 2 August 2026, requires that people are "informed that they are interacting with an AI system" unless that is obvious, at the latest at the first interaction. Maine (10 M.R.S. section 1500-DD) bars using an AI chatbot in trade and commerce with a consumer in a way that may mislead or deceive a reasonable consumer into believing they are dealing with a person, unless the consumer is told clearly and conspicuously. California\'s AB 1609 on customer service chatbots was signed on 28 September 2026. Our chatbots say they are AI at the start and always offer a person.\n• **WhatsApp rules.** Meta\'s terms for the WhatsApp Business Platform bar providers of AI, such as general-purpose AI assistants, when AI is the primary rather than incidental or ancillary functionality on offer, and bar using business data from WhatsApp to train AI models. AI that is incidental to a business\'s own service is not the target of that ban, but Meta decides what counts as primary. Free-form replies are allowed within 24 hours of the customer\'s last message, and only approved templates after that. Meta charges per message and, since 1 October 2026, charges for service messages beyond 1,000 a month per number.\n• **Your data and model training.** OpenAI states that data sent to its API has not been used to train its models by default since 1 March 2023, and Anthropic\'s commercial terms say it may not train models on customer content from its services. Both keep API data for up to 30 days by default, with zero data retention available for eligible uses with the provider\'s approval. We check the current terms for your project and keep personal data out of prompts where possible.\n• **Accessibility.** A chat widget is part of your website. WCAG 2.2 criteria such as keyboard access, visible focus and announcing new messages to screen readers (4.1.3 Status Messages) apply to it.',
+        '**In the build itself,** these controls apply: personal data is kept out of prompts and logs where possible, and masked where it is not; how long conversation logs are kept is agreed with you; customer messages and retrieved pages are treated as untrusted, so instructions inside them are not followed as commands; admin access to the chatbot is limited to named people with their own logins; and every connection uses encrypted HTTPS. These controls reduce risk; they do not remove it.',
+        '**Handing over to a person.** The chatbot hands over when the customer asks, when your content cannot answer, when the customer is frustrated and for topics you rule out, such as complaints, refunds and damage. Your team receives the full conversation, the customer details already collected and verified, the topic and the reason for the handover, the sources the chatbot used, and any action it tried with the result. Out of hours, it tells the customer when someone will reply and creates the ticket, so the conversation is waiting in the morning.',
+        'Legal and platform details above are correct as of December 2026 and change often, so check them again before you rely on them. Formal compliance with GDPR, HIPAA or accessibility law is a shared responsibility that depends on your setup and is confirmed for your project. We do not provide legal advice. Your legal or compliance lead should review disclosure wording, data agreements and any chatbot that handles regulated data. **Sources, checked 12 December 2026:** [OWASP LLM09:2025 Misinformation](https://genai.owasp.org/llmrisk/llm092025-misinformation/), [OWASP Top 10 for LLM Applications 2026](https://raw.githubusercontent.com/GenAI-Security-Project/GenAI-LLM-Top10/main/README.md), [The Markup on MyCity](https://themarkup.org/news/2024/03/29/nycs-ai-chatbot-tells-businesses-to-break-the-law), [Fortune on Cursor](https://fortune.com/article/customer-support-ai-cursor-went-rogue/), [VentureBeat on the $1 SUV](https://venturebeat.com/ai/a-chevy-for-1-car-dealer-chatbots-show-perils-of-ai-for-customer-service), [EU AI Act Article 50](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50), [Maine 10 M.R.S. 1500-DD](https://legislature.maine.gov/statutes/10/title10sec1500-DD-1.html), [California Governor, 28 September 2026](https://www.gov.ca.gov/2026/09/28/governor-newsom-signs-commonsense-legislation-to-make-your-life-easier/), [Meta WhatsApp Business Platform terms](https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform), [WhatsApp pricing](https://developers.facebook.com/docs/whatsapp/pricing/), [OpenAI: your data](https://developers.openai.com/api/docs/guides/your-data), [Anthropic commercial terms](https://www.anthropic.com/legal/commercial-terms), [Anthropic: how long data is stored](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data) and [WCAG 2.2](https://www.w3.org/TR/WCAG22/).',
       ],
     },
 
@@ -306,7 +438,7 @@ export const aiChatbotAutomation: ServiceContent = {
       content: [
         'Your products, prices and policies change, and customers find new ways to ask. A chatbot nobody reviews drifts out of date. These are the measures we review with clients, because each one points to a specific fix:',
         '• **Resolved, confirmed:** conversations the customer confirmed were answered, not just those that ended without a handover. A customer who gives up is not a resolution.\n• **Wrong answers:** found in reviewed conversations and test-set runs. Each one traces to missing content, a confusing page or an instruction to fix.\n• **Handovers and why:** how often the chatbot passed a conversation to a person, the reasons, and how fast a person picked it up.\n• **Unanswered questions:** what customers asked that the content does not cover. This is your list of help pages to write.\n• **Customer feedback:** ratings and comments after conversations, read alongside the transcripts.\n• **Cost per conversation:** model and platform usage, so a change in volume or model does not surprise you.',
-        'Monitoring and improvement after launch are part of our process, and scope and terms are agreed per project. The content, instructions, test set and logs belong to you, and you pay platform and AI providers directly.',
+        'Monitoring and improvement after launch are part of our process, and scope and terms are agreed per project.',
       ],
     },
 
@@ -358,6 +490,7 @@ export const aiChatbotAutomation: ServiceContent = {
         'We do not publish fixed prices, because one project is a support chatbot on a single website and another is an assistant across three channels with order lookups and bookings. Every proposal ties the fee to concrete deliverables: the audit, the design, the build and any ongoing support. Platform, messaging and AI usage are paid by you directly to each provider, so there is no mark-up hidden in a per-message fee.',
         'What moves the cost:',
         '• **State of your content.** Clean, current help pages are quick to use; scattered or contradictory ones need work first.\n• **Actions.** Each lookup or booking needs a connection, access rules and tests. Answer-only chatbots are simpler.\n• **Channels.** Each extra channel, such as WhatsApp, adds set-up, platform rules and testing.\n• **Languages.** Each language needs its own test questions and review.\n• **Platform or custom.** Configuring your help desk\'s AI costs less than a custom build, but limits what it can do.\n• **Regulated data.** Health, financial or children\'s data adds privacy design, contracts and review.',
+        'Running costs, paid by you directly to each provider: model usage per message; platform or help desk AI fees, which are charged per outcome, resolution or session depending on the product; WhatsApp per-message charges; hosting, database and vector index for a custom build; and any monitoring and support scope you choose. Platform prices on this page were checked on 12 December 2026 against the [Intercom](https://www.intercom.com/pricing), [Zendesk](https://www.zendesk.com/pricing/), [Botpress](https://botpress.com/pricing) and [Voiceflow](https://www.voiceflow.com/pricing) pricing pages and change often.',
         'The cheapest way to find out is the [free automation audit](/free-automation-audit). We look at the questions your team answers, your help content and your systems, tell you whether a chatbot is worth it and which route fits, and give you a scoped proposal if there is a fit.',
       ],
     },
@@ -406,6 +539,19 @@ export const aiChatbotAutomation: ServiceContent = {
             'Companies with in-house developers',
           ],
         },
+      ],
+    },
+
+    // ========== DELIVERABLES ==========
+    {
+      type: 'text',
+      eyebrow: 'Deliverables',
+      tone: 'secondary',
+      heading: 'What You Receive and What You Own',
+      content: [
+        'What a project delivers depends on its scope, and the list is fixed in your proposal. A full chatbot build typically includes:',
+        '• **A scope and design document:** the questions it handles, what it hands over, tone, actions and handover rules.\n• **A content fix list:** the gaps and contradictions found in your help content.\n• **The configured chatbot** on the agreed channels, with its instructions.\n• **The integrations,** with the access each one uses written down.\n• **The test set** and the results of the final run before launch.\n• **Documentation:** an admin guide covering how to update content, re-run the tests and pause the chatbot.\n• **Monitoring:** alerts and the review routine agreed with your team.',
+        'You own what we write for you: integration code, instructions and configuration, the test set and the documentation. Your content stays yours, and the chatbot runs in accounts you own or control, so conversation and analytics data sit in those accounts, subject to each platform\'s terms. Language models, chatbot platforms and help desks remain under their providers\' licenses and terms.',
       ],
     },
 
@@ -461,7 +607,7 @@ export const aiChatbotAutomation: ServiceContent = {
       tone: 'secondary',
       heading: 'Related Services and Guides',
       content: [
-        '• **The wider service:** [AI agents and assistants](/services/ai-agents-and-assistants), and its other parts: [AI voice agents](/services/ai-voice-agents), [AI knowledge assistants](/services/ai-knowledge-assistants), [AI agent development](/services/ai-agent-development) and [customer support automation](/solutions/customer-support-automation).\n• **Growth:** [AI lead generation services](/services/ai-lead-generation) and [appointment booking automation](/solutions/appointment-booking-automation).\n• **Software:** [AI chatbot software](/products/ai-customer-support/ai-chatbot-software), [AI customer service automation](/products/ai-customer-support/ai-customer-service-automation), [AI virtual assistant](/products/ai-customer-support/ai-virtual-assistant) and [AI shopping assistant](/products/ai-ecommerce-automation/ai-shopping-assistant).\n• **Ready-made workflows:** [AI chatbots](/solutions/ai-chatbots).\n• **Proof and guides:** [AI receptionist case study](/case-studies/ai-receptionist-lead-response-automation), [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation), [AI agents vs AI assistants](/blog/ai-agents-vs-ai-assistants) and [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).',
+        '• **The wider service:** [AI agents and assistants](/services/ai-agents-and-assistants), and its other parts: [AI voice agents](/services/ai-voice-agents), [AI knowledge assistants](/services/ai-knowledge-assistants), [AI agent development](/services/ai-agent-development) and [customer support automation](/solutions/customer-support-automation).\n• **Growth:** [AI lead generation services](/services/ai-lead-generation) and [appointment booking automation](/solutions/appointment-booking-automation).\n• **Software:** [AI chatbot software](/products/ai-customer-support/ai-chatbot-software), [AI customer service automation](/products/ai-customer-support/ai-customer-service-automation), [AI virtual assistant](/products/ai-customer-support/ai-virtual-assistant) and [AI shopping assistant](/products/ai-ecommerce-automation/ai-shopping-assistant).\n• **Ready-made workflows:** [AI chatbots](/solutions/ai-chatbots).\n• **Proof and guides:** [AI receptionist case study](/case-studies/ai-receptionist-lead-response-automation), [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation), [AI agents vs AI assistants](/blog/ai-agents-vs-ai-assistants), [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make) and [AI chatbot testing](/blog/ai-chatbot-testing).',
       ],
     },
 
@@ -493,12 +639,12 @@ export const aiChatbotAutomation: ServiceContent = {
         {
           title: 'Will customers know they are talking to a chatbot?',
           description:
-            'Yes. Our chatbots say they are AI at the start of the conversation. Disclosure is required in some places, such as under the EU AI Act for systems that interact with people and in California for bots used to sell, and customers trust a chatbot more when they know what it is.',
+            'Yes. Our chatbots say they are AI at the start of the conversation. Disclosure is required in some places, such as under the EU AI Act for systems that interact with people and in Maine for chatbots used in trade, and customers trust a chatbot more when they know what it is.',
         },
         {
           title: 'Which platforms and tools do you build on?',
           description:
-            'We choose by fit. If your help desk, such as Zendesk or Intercom, already includes an AI agent, we often start there. Otherwise we use chatbot platforms or build on language models from providers such as OpenAI or Anthropic, connected to your help desk, CRM, calendar and store. Platform and usage fees are paid by you directly.',
+            'We choose by fit. If your help desk, such as Zendesk or Intercom, already includes an AI agent, we often start there. Otherwise we use chatbot platforms or build on language models from providers such as OpenAI or Anthropic, connected to your help desk, CRM, calendar and store. Which systems can be connected depends on their APIs and access, and is confirmed in discovery. Platform and usage fees are paid by you directly.',
         },
         {
           title: 'Can the chatbot work on WhatsApp?',
@@ -508,7 +654,7 @@ export const aiChatbotAutomation: ServiceContent = {
         {
           title: 'Is our data used to train AI models?',
           description:
-            'Not by default on the business APIs we use. OpenAI and Anthropic both state that they do not train on API customer data unless you opt in, and both keep it for up to 30 days by default, as of December 2026. We check the current terms for your project, send the chatbot only the content it needs, and keep personal data out of prompts where possible.',
+            'Not by default on the business APIs we use. OpenAI and Anthropic both state that they do not train on API customer data by default, and both keep it for up to 30 days by default, as of December 2026. We check the current terms for your project, send the chatbot only the content it needs, and keep personal data out of prompts where possible.',
         },
         {
           title: 'How much does AI chatbot development cost?',
@@ -524,6 +670,16 @@ export const aiChatbotAutomation: ServiceContent = {
           title: 'What is the difference between a chatbot and an AI agent?',
           description:
             'A chatbot mainly answers questions and may take one or two simple actions, such as a booking. An AI agent carries out multi-step work across systems, such as checking an order, issuing a return label and updating the CRM. Many projects start as a chatbot and add agent steps once the answers are trusted.',
+        },
+        {
+          title: 'Who owns the chatbot and its data?',
+          description:
+            'You own what we write for you: integration code, instructions and configuration, the test set and the documentation. Your content stays yours, and conversation and analytics data sit in accounts you own or control, subject to each platform\'s terms. Language models, chatbot platforms and help desks remain under their providers\' licenses and terms, and you pay those providers directly.',
+        },
+        {
+          title: 'How many conversations can the chatbot handle?',
+          description:
+            'It is sized for your expected peak, with headroom. The limits come from the model provider\'s rate limits, your platform plan, the hosting and the systems behind each lookup, so we check those in discovery rather than promise unlimited scale. Usage costs grow with volume, so cost per conversation is tracked from launch.',
         },
         {
           title: 'Will a chatbot replace our support team?',
