@@ -437,6 +437,7 @@ export const aiAgentEvaluationChecklist: BlogArticle = {
           items: [
             'Want the agent built with you? Our [AI agent development services](/services/ai-agent-development) start in draft-only or approval mode, tested on your real cases.',
             'Building in-house and want an outside view of your test plan? See [AI strategy and advisory](/services/ai-strategy-advisory).',
+            'Does the agent answer from company documents? Test its search and access separately: [evaluating retrieval and permissions](/blog/rag-evaluation).',
             'Still choosing a first task? See [AI agent examples](/solutions/ai-agents) and what to prepare before one starts work.',
             'Support triage is a common first agent: see [customer support automation](/solutions/customer-support-automation).',
             'Launching a customer-facing chatbot that answers questions rather than an agent? See [AI chatbot testing](/blog/ai-chatbot-testing).',

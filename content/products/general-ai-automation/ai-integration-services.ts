@@ -82,6 +82,7 @@ export const internalLinks = [
   { anchor: 'AI agent development', href: '/products/ai-agents-platforms/ai-agent-development', section: 'Function Calling and MCP Integration' },
   { anchor: 'AI knowledge assistants', href: '/services/ai-knowledge-assistants', section: 'RAG Integration With Company Data' },
   { anchor: 'AI document and data intelligence', href: '/products/ai-document-data-intelligence', section: 'RAG Integration With Company Data' },
+  { anchor: 'RAG evaluation', href: '/blog/rag-evaluation', section: 'RAG Integration With Company Data' },
   { anchor: 'AI agents', href: '/products/ai-agents-platforms', section: 'AI Integration Security: Prompt Injection Through Your Own Data' },
   { anchor: 'enterprise AI automation', href: '/products/general-ai-automation/enterprise-ai-automation-solutions', section: 'Where Your Data Goes: Training, Retention and Residency' },
   { anchor: 'n8n', href: '/platforms/n8n-automation-services', section: 'Rate Limits, Retries and Costs' },
@@ -275,7 +276,7 @@ export const aiIntegrationServices: ProductPageContent = {
       paragraphs: [
         'Retrieval-augmented generation (RAG) means finding the relevant pieces of your documents or records and giving them to the model with the question. A RAG integration with company data has two hard parts: finding the right pieces, and making sure the search only returns what the person asking is allowed to see.',
         'Permissions are the part most often missed. OWASP’s 2025 list of risks for AI applications warns that inadequate or misaligned access controls on embeddings can expose sensitive information, and recommends permission-aware vector stores. Microsoft makes the same point about Copilot: it only surfaces data a user has at least view permission for, and SharePoint’s default sharing settings are the most permissive option, so Microsoft advises fixing oversharing before rollout. Permission-aware retrieval inherits whatever your permissions are, good or bad. We check them first.',
-        'Finding the right pieces matters too. Research known as “Lost in the Middle” (Liu and colleagues, 2023) found that models use information best when it sits at the start or end of a long input and often miss it in the middle, so sending more documents is not the same as sending better ones. For staff question-answering over policies and manuals, see our [AI knowledge assistants](/services/ai-knowledge-assistants) service; for pulling data out of documents, see [AI document and data intelligence](/products/ai-document-data-intelligence).',
+        'Finding the right pieces matters too. Research known as “Lost in the Middle” (Liu and colleagues, 2023) found that models use information best when it sits at the start or end of a long input and often miss it in the middle, so sending more documents is not the same as sending better ones. To check both parts before launch, see our guide to [RAG evaluation](/blog/rag-evaluation). For staff question-answering over policies and manuals, see our [AI knowledge assistants](/services/ai-knowledge-assistants) service; for pulling data out of documents, see [AI document and data intelligence](/products/ai-document-data-intelligence).',
       ],
       points: [
         { title: 'Permissions Checked First', description: 'Oversharing fixed in the source before anything is indexed.' },

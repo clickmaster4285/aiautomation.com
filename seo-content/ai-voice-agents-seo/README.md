@@ -38,3 +38,13 @@
 1. Approve the [CONFIRM] items in file 08, especially the outbound policy and the removed reviews.
 2. Decide on published prices.
 3. Re-check AB 1609 and ICO guidance in January 2027, prices in March 2027.
+
+## Round 2 (12 December 2026)
+
+- Research: research-round-2-2026-12-12.md. Fact-check: fact-check-round-2-2026-12-12.md.
+- Live page already matched the code (title, H1, canonical, 200; trailing slash 308; query strings canonicalise). The route is code-owned (no CMS fallback), so an older snippet in search results is a stale index entry; confirm with Search Console URL Inspection.
+- Corrected: FCC identification applies to all AI-voice calls; New Hampshire calls told voters to skip the primary; PECR contact details are regulation 24; AI Act 50(1) and (5); BAA wording (Retell self-signed); Bland includes model costs; OWASP 2026 without a day.
+- Added: IVR / answering service distinction; four phone set-up options; retention defaults; turn-taking tuning and lookup holding line; "When Something Fails" section; AB 1609 line (Governor release only); cost per completed call with one dated list-price illustration; "What You Receive and What You Own"; company-choice framing on the comparison grid; 5 FAQs (ownership, CRM down, accents, languages, testing).
+- Case study link relabelled "How we build": the live case study shows placeholder text and unpublished threshold values (owner to finish).
+- Supporting post: /blog/ai-voice-agent-testing (seo-content/blog-voice-agent-testing-seo).
+- Owner to confirm: ownership wording against contracts; failure-fallback behaviour as standard; languages offered.

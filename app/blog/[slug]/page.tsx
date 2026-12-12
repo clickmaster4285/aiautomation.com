@@ -300,21 +300,6 @@ export default async function Page({ params }: Props) {
               </section>
             )}
 
-            {article.sources && article.sources.length > 0 && (
-              <section className="mt-12 border-t border-border pt-8">
-                <h2 className="eyebrow mb-4 text-sm text-muted-foreground">Sources</h2>
-                <ul className="space-y-2 text-sm text-muted-foreground">
-                  {article.sources.map((src) => (
-                    <li key={src.url}>
-                      <a href={src.url} target="_blank" rel="noopener noreferrer" className="underline decoration-border underline-offset-4 hover:text-brand">
-                        {src.label}
-                      </a>{' '}
-                      (checked {formatDate(src.checked)})
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            )}
           </div>
 
           <aside className="hidden lg:block">
