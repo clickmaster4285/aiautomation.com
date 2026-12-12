@@ -66,6 +66,7 @@ export const internalLinks = [
   { anchor: 'reporting automation', href: '/solutions/reporting-automation', section: 'Automate Daily Reports and Recurring Summaries' },
   { anchor: 'robotic process automation', href: '/services/robotic-process-automation', section: 'Desktop Task Automation for Older Systems' },
   { anchor: 'intelligent process automation', href: '/products/ai-workflow-business-process-automation/intelligent-process-automation', section: 'Desktop Task Automation for Older Systems' },
+  { anchor: 'processes suitable for RPA', href: '/blog/processes-suitable-for-rpa', section: 'Desktop Task Automation for Older Systems' },
   { anchor: 'AI automation tools for business', href: '/products/general-ai-automation/ai-automation-tools-for-businesses', section: 'Scheduled AI Tasks in ChatGPT, Gemini and Copilot' },
   { anchor: 'end-to-end AI automation', href: '/products/general-ai-automation/end-to-end-ai-automation', section: 'Automation Ownership: When the Builder Leaves' },
   { anchor: 'enterprise workflow automation', href: '/products/ai-workflow-business-process-automation/enterprise-workflow-automation', section: 'App Connections, Permissions and Personal Data' },
@@ -302,7 +303,7 @@ export const aiTaskAutomation: ProductPageContent = {
       accentWords: 3,
       paragraphs: [
         'Some tasks live in software with no API, such as an old accounts package or a supplier portal that only works in a browser. Desktop task automation clicks and types through the screens instead. Power Automate for desktop is Microsoft’s tool for this. On Windows 10 Home or Windows 11 Home you can build and run desktop flows on the machine, but you cannot trigger them from the cloud. Scheduling them from cloud flows needs an organisation premium account, unattended runs need an add-on, and devices with ARM processors are not supported.',
-        'Screen automation breaks when screens change, so it is our last resort for a single task. Where it is the only route, we keep each bot small, log what it did and alert someone when a screen looks different. Larger desktop automation is covered by our [robotic process automation](/services/robotic-process-automation) service, and tasks that combine bots with AI reading documents are covered on our [intelligent process automation](/products/ai-workflow-business-process-automation/intelligent-process-automation) page.',
+        'Screen automation breaks when screens change, so it is our last resort for a single task. Where it is the only route, we keep each bot small, log what it did and alert someone when a screen looks different. Larger desktop automation is covered by our [robotic process automation](/services/robotic-process-automation) service, and tasks that combine bots with AI reading documents are covered on our [intelligent process automation](/products/ai-workflow-business-process-automation/intelligent-process-automation) page. To check whether a task suits a bot at all, see our guide to [processes suitable for RPA](/blog/processes-suitable-for-rpa).',
       ],
       points: [
         { title: 'No API Needed', description: 'Clicks and keystrokes on screen.' },

@@ -146,7 +146,7 @@ export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'Some systems cannot be connected: an old desktop accounting package, a supplier or government portal with no API, a terminal application. If the data cannot be exported either, a person currently types it in, and RPA is the way to take that step over. Use it for that step only. If the same process also touches modern apps, connect those through their APIs rather than having the bot click through them too.',
+              text: 'Some systems cannot be connected: an old desktop accounting package, a supplier or government portal with no API, a terminal application. If the data cannot be exported either, a person currently types it in, and RPA is the way to take that step over. Use it for that step only. If the same process also touches modern apps, connect those through their APIs rather than having the bot click through them too. To decide which of those screen tasks deserve a bot, see [processes suitable for RPA](/blog/processes-suitable-for-rpa).',
             },
           ],
         },
@@ -235,7 +235,7 @@ export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Start from your situation, not from the technology. The table covers the cases small and mid-sized businesses meet most; for a step-by-step choice between RPA, APIs, AI and document reading, see [which approach fits each step](/services/robotic-process-automation).',
+          text: 'Start from your situation, not from the technology. The table covers the cases small and mid-sized businesses meet most; for a task-by-task check of whether RPA is the right tool, see [the questions we ask before building a bot](/services/robotic-process-automation).',
         },
         {
           type: 'table',

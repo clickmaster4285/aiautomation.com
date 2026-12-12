@@ -531,7 +531,7 @@ const pillar: ServiceContent = {
           title: 'Robotic process automation (RPA)',
           columns: [
             'Steps in systems with no API, where the only way in is the screen',
-            'Breaks when screens change; best kept to the steps that need it. See [RPA vs workflow automation](/blog/bpa-vs-rpa-vs-workflow-automation) for one process built both ways',
+            'Breaks when screens change; best kept to the steps that need it. See [RPA vs workflow automation](/blog/bpa-vs-rpa-vs-workflow-automation) for one process built both ways, and [processes suitable for RPA](/blog/processes-suitable-for-rpa) to score your own screen tasks',
           ],
         },
       ],

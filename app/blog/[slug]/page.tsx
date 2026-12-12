@@ -243,7 +243,7 @@ export default async function Page({ params }: Props) {
           </div>
         </header>
 
-        <div className="mx-auto grid w-full max-w-[84vw] gap-10 px-6 py-12 md:py-16 lg:grid-cols-[minmax(0,52rem)_260px] lg:gap-14 2xl:grid-cols-[minmax(0,60rem)_280px] 2xl:gap-16">
+        <div className="mx-auto grid w-full max-w-[84vw] gap-10 px-6 py-12 md:py-16 lg:grid-cols-[minmax(0,1fr)_280px] lg:gap-14 xl:grid-cols-[minmax(0,1fr)_340px] 2xl:grid-cols-[minmax(0,1fr)_400px] 2xl:gap-16">
           <div className="min-w-0">
             {article.intro.map((p, i) => (
               <p key={i} className="mb-5 text-lg leading-relaxed text-ink/85 md:text-xl md:text-justify md:hyphens-auto">
