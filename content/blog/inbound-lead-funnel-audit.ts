@@ -235,7 +235,7 @@ export const inboundLeadFunnelAudit: BlogArticle = {
           items: [
             '**Outcome coverage:** what share of closed leads has a reason from a fixed list? Free-text reasons, or none, make this audit impossible to repeat. HubSpot’s lead object has a Disqualification Reason property for this.',
             '**What separates won from lost:** which answers or fields differ between the two groups, such as timing, location, size or the service asked for?',
-            '**Whether you ask for it:** do your current forms and first replies ask for those things, early enough to act on them?',
+            '**Whether you ask for it:** do your current forms and first replies ask for those things, early enough to act on them? If not, our guide to [lead qualification questions](/blog/lead-qualification-questions) covers what to ask and on which channel.',
           ],
         },
       ],

@@ -30,7 +30,7 @@ export const aiStrategyAdvisory: ServiceContent = {
   metaDescription:
     'AI consulting services for small and mid-sized businesses: where AI pays off, which tools fit, an AI use policy and one measured first project.',
   keywords:
-    'ai strategy consulting, ai strategy advisory, ai consulting services, ai consultant, ai consulting companies, ai consulting for small business, ai readiness assessment, ai roadmap, ai use policy, ai governance for small business',
+    'ai strategy consulting, ai strategy advisory, ai consulting services, ai consultant, ai consulting companies, ai consulting for small business, ai roadmap, ai use policy, ai governance for small business',
   sections: [
     // ========== HERO ==========
     {
@@ -223,6 +223,7 @@ export const aiStrategyAdvisory: ServiceContent = {
       content: [
         'Every idea goes through the same five questions, in this order. Most ideas leave the list at the first two, and that is a good result: it saves money and keeps attention on the few that matter. The ones that remain are scored on value, feasibility, risk and effort, with your own volumes and costs.',
         'Two questions often surprise clients. "Could a rule do it?" sends many ideas to plain [workflow automation](/services/ai-workflow-automation), which is cheaper and more predictable than AI. And "Does a tool you already pay for do it?" often finds AI features already included in licences you hold.',
+        'If you want to score your own processes first, our [AI readiness assessment checklist](/blog/ai-readiness-assessment-checklist) sets out 25 questions, the scoring and the four gates we use.',
       ],
       figure: fig(
         'readiness-questions',
@@ -565,9 +566,9 @@ export const aiStrategyAdvisory: ServiceContent = {
             'They need a short one. Without it, small businesses tend to buy tools before knowing what to use them for, or staff use free tools with company data. A focused engagement gives a few clear decisions and a policy, and often shows that some ideas need a simple rule or a feature you already pay for, not AI.',
         },
         {
-          title: 'What is an AI readiness assessment?',
+          title: 'Do you run AI readiness assessments?',
           description:
-            'It checks whether a business is ready to use AI for specific processes: whether the work is frequent enough, whether the data exists and is reachable, whether systems can be connected, whether staff and policies are in place, and what could go wrong. We do it process by process rather than as a single company-wide score.',
+            'Yes, as part of a strategy engagement. We score each process you are considering with your team, using evidence rather than opinion, and the result is an order of work: one measured pilot, the fix that unblocks the next idea, and the policy you need. You can also run the checklist yourself first and bring the results to the free audit.',
         },
         {
           title: 'How do you decide which AI ideas to pursue?',

@@ -326,6 +326,7 @@ export const aiKnowledgeAssistants: ServiceContent = {
       heading: 'Is Your Company Ready for an AI Knowledge Assistant? Five Questions',
       content: [
         'An assistant on top of outdated, contradictory or over-shared documents will repeat their problems quickly and confidently. We ask these questions in the audit, in this order, before recommending a build. The first one stops more projects than any other.',
+        'If the second or third answer is no, our guide on [how to prepare documents for an AI knowledge base](/blog/prepare-documents-for-ai-knowledge-base) walks through the clean-up step by step: versions, scans and tables, owners and review dates, and sharing.',
         'For how assistants and agents differ from fixed workflows, see [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation).',
       ],
       figure: fig(

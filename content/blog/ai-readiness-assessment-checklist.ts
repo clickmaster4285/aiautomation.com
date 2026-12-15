@@ -1,16 +1,18 @@
 // content/blog/ai-readiness-assessment-checklist.ts
-// Research, keyword ownership and sources: seo-content/blog-ai-readiness-assessment-checklist-seo/README.md (12 Dec 2026).
+// Research, keyword ownership and sources: seo-content/blog-ai-readiness-assessment-checklist-seo/README.md and fact-check-2026-12-15.md (15 Dec 2026).
 // Primary keyword: "AI readiness assessment" (with "AI readiness checklist for business", "business AI readiness
 // assessment", "AI adoption readiness", "AI implementation readiness", "AI data readiness assessment",
 // "preparing a business for AI adoption").
 // Supports /services/ai-strategy-advisory, the commercial owner of "AI strategy consulting services". This post owns
 // the informational "AI readiness assessment" query; the service page links here instead of targeting it.
+// ISO/IEC 42001 is deliberately not cited (iso.org could not be opened to verify). UK and EU references are kept as
+// named examples with US context; the EU AI Act scope sentence (Art. 2) explains when Art. 4 reaches US businesses.
 // Do not re-target: ROI maths (/blog/workflow-automation-roi), pre-launch testing (/blog/ai-agent-evaluation-checklist),
 // rule-based task scoring (/blog/processes-suitable-for-rpa), process steps (/blog/how-to-automate-a-business-process).
 // The scoring bands are Clickmasters' working method, not a validated industry benchmark; the page says so.
 // The worked example (Fenwick Supplies) is fictional and labelled as such.
 // Rules: no prices, durations, statistics, client names or results for Clickmasters. No legal advice. No links in FAQs.
-// Third-party facts are in `sources`, opened 12 Dec 2026.
+// Third-party facts are in `sources`, re-verified 15 Dec 2026.
 import type { BlogArticle } from './types';
 
 const IMG = '/images/blog/ai-readiness-assessment-checklist';
@@ -28,11 +30,11 @@ export const aiReadinessAssessmentChecklist: BlogArticle = {
     'A practical AI readiness assessment: 25 questions in five areas, scored per process, with four blocking checks, plain readiness levels and a fully worked example.',
   ogImage: `${IMG}/og.webp`,
   category: 'AI Strategy',
-  datePublished: '2026-12-12',
-  dateModified: '2026-12-12',
+  datePublished: '2026-12-15',
+  dateModified: '2026-12-15',
   readMinutes: 14,
   intro: [
-    'Most AI money is lost before anything is built. A business buys licences before it knows what they are for, starts a pilot on data nobody can reach, or puts a chatbot in front of customers before anyone has decided who checks its answers. None of these is a technology problem. Each one would have shown up in an hour of honest questions.',
+    'AI money is often lost before anything is built. A business buys licenses before it knows what they are for, starts a pilot on data nobody can reach, or puts a chatbot in front of customers before anyone has decided who checks its answers. None of these is a technology problem. Each one would have shown up in an hour of honest questions.',
     'This guide gives you those questions. It explains what an AI readiness assessment is, the eight things it has to look at, a checklist of 25 questions in five areas, a simple way to score them, what the scores mean, and a fully worked example. It is written for owners and operations leads of businesses with roughly 10 to 500 staff, without an in-house AI team.',
   ],
   keyTakeaways: [
@@ -53,11 +55,11 @@ export const aiReadinessAssessmentChecklist: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'It is not the same as an AI maturity model. A maturity model gives the whole organisation a level, which is useful for a board report and of little use on Monday morning. A business AI readiness assessment done well is narrower and more practical: it scores the processes you are actually considering, so the low scores point straight at the work to do.',
+          text: 'It is not the same as an AI maturity model. A maturity model gives the whole organization a level, which is useful for a board report and of little use on Monday morning. A business AI readiness assessment done well is narrower and more practical: it scores the processes you are actually considering, so the low scores point straight at the work to do.',
         },
         {
           type: 'p',
-          text: 'The idea of checking context before building is not new. The NIST AI Risk Management Framework, a voluntary US framework published in January 2023, organises AI risk work into four functions, Govern, Map, Measure and Manage, and notes that "most users of the AI RMF would start with the MAP function", the step that "establishes the context to frame risks related to an AI system". A readiness assessment is that first step, sized for a smaller business.',
+          text: 'The idea of checking context before building is not new. The NIST AI Risk Management Framework (AI RMF 1.0), a voluntary US framework published in January 2023, organizes AI risk work into four functions: Govern, Map, Measure and Manage. NIST released a draft update for public comment in December 2026; version 1.0 remains the published framework. It notes that, once the Govern outcomes are in place, "most users of the AI RMF would start with the MAP function", the step that "establishes the context to frame risks related to an AI system". NIST adds that after Map, users "should have sufficient contextual knowledge about AI system impacts to inform an initial go/no-go decision". A readiness assessment does the same job, sized for a smaller business.',
         },
         {
           type: 'figure',
@@ -65,7 +67,7 @@ export const aiReadinessAssessmentChecklist: BlogArticle = {
           srcSet: srcSet('model'),
           alt: 'How the AI readiness assessment works: for each process, 25 questions in five areas (business and strategy, data and technology, operations, people and skills, security and governance) are each scored 0, 1 or 2, giving up to 10 per area and 50 in total. Four gate questions are checked separately: a named owner, data you can reach, a person checking risky output, and a lawful basis for personal data. A zero on any gate means blocked. Otherwise the total gives one of three levels: below 25 build the foundations, 25 to 37 fix the weakest area then pilot, 38 or more ready for a measured pilot.',
           width: 1920,
-          height: 2000,
+          height: 2720,
         },
       ],
     },
@@ -74,11 +76,11 @@ export const aiReadinessAssessmentChecklist: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Start with the problem, not the technology. The UK Government’s AI Playbook, published in February 2025, puts it plainly: identifying uses for AI "must be led by business and user needs, pain points and inefficiencies, not what the technology can do." If you cannot describe the problem in one sentence, with the process it sits in and the people who feel it, the assessment stops here.',
+          text: 'Start with the problem, not the technology. The UK Government’s AI Playbook, published in February 2025 and written for the public sector, puts it plainly for any organization: identifying uses for AI "must be led by business and user needs, pain points and inefficiencies, not what the technology can do." If you cannot describe the problem in one sentence, with the process it sits in and the people who feel it, the assessment stops here.',
         },
         {
           type: 'p',
-          text: 'Then ask what success would be worth. You do not need a full business case yet, but you need a baseline: how often the work happens, how long it takes and how often it goes wrong today. Our guide to [workflow automation ROI](/blog/workflow-automation-roi) shows how to measure that baseline and test a value estimate. Two more points belong here: someone with the authority to change the process must own the project, and someone must have checked whether a simpler, non-AI route would do. NIST’s framework asks the same, telling teams to consider "viable non-AI alternative systems, approaches, or methods".',
+          text: 'Then ask what success would be worth. You do not need a full business case yet, but you need a baseline: how often the work happens, how long it takes and how often it goes wrong today. Our guide to [workflow automation ROI](/blog/workflow-automation-roi) shows how to measure that baseline and test a value estimate. Two more points belong here: someone with the authority to change the process must own the project, and someone must have checked whether a simpler, non-AI route would do. NIST’s framework makes a similar point when it discusses how to reduce an AI system’s potential impacts, listing "viable non-AI alternative systems, approaches, or methods" alongside the resources needed to manage AI risks.',
         },
       ],
     },
@@ -100,12 +102,12 @@ export const aiReadinessAssessmentChecklist: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'This is where most AI ideas stall, and it is the heart of an AI data readiness assessment. The UK AI Playbook notes that "AI systems heavily rely on the quality and quantity of data to drive accuracy." Four separate questions hide inside "is our data ready?":',
+          text: 'This is where many AI ideas stall, and it is the heart of an AI data readiness assessment. The UK AI Playbook notes that "AI systems heavily rely on the quality and quantity of data to drive accuracy." Four separate questions hide inside "is our data ready?":',
         },
         {
           type: 'list',
           items: [
-            '**Does it exist** in a form a system can read? Knowledge that lives only in someone’s head, or in scanned paper with no index, does not count yet.',
+            '**Does it exist** in a form a system can read? Knowledge that lives only in someone’s head, or in scanned paper with no index, does not count yet. Our guide on [how to prepare documents for an AI knowledge base](/blog/prepare-documents-for-ai-knowledge-base) covers fixing that for document-heavy processes.',
             '**Can it be reached?** Through an API, a scheduled export or a database connection, with the system owner’s permission. Data locked in an old system with no export is a blocker, not a detail.',
             '**Is it good enough?** Accurate, complete and current enough for the task. You should know roughly how often the source is wrong.',
             '**Who owns it, and who may see what?** Each source needs an owner, and the AI must respect the same access rules as the people using it.',
@@ -126,20 +128,20 @@ export const aiReadinessAssessmentChecklist: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Check what you already pay for as well. Many business software licences now include AI features. Switching one on and measuring it can be a better first step than building anything, and it belongs in the assessment before any new purchase.',
+          text: 'Check what you already pay for as well. Some of the software you already license may include AI features. Switching one on and measuring it can be a better first step than building anything, and it belongs in the assessment before any new purchase.',
         },
       ],
     },
     {
-      heading: 'Team skills and organisational readiness',
+      heading: 'Team skills and organizational readiness',
       blocks: [
         {
           type: 'p',
-          text: 'AI projects succeed or fail with the people who use them. The Office for National Statistics reported in July 2026 that a lack of expertise is "one of the most cited barriers" to AI adoption among UK businesses with 10 or more employees. Three things matter: the people who do the work today are involved early, staff understand what the tools do well and where they fail, and someone will run the system after launch.',
+          text: 'AI projects succeed or fail with the people who use them. Skills are a common blocker. In the UK, the Office for National Statistics reported in July 2026 that, among businesses with 10 or more employees that report barriers to AI adoption, a lack of expertise is "one of the most cited barriers". For AI adoption readiness, three things matter: the people who do the work today are involved early, staff understand what the tools do well and where they fail, and someone will run the system after launch.',
         },
         {
           type: 'p',
-          text: 'In the EU this is also a legal duty. Article 4 of the EU AI Act, as amended in 2026, requires providers and deployers of AI systems to "take measures to support the development of AI literacy" of their staff and others using AI systems on their behalf. It applies to businesses that use AI, not only to those that build it. Find out, too, which AI tools staff already use. Informal use with company data is common, and the assessment is the moment to bring it into the open.',
+          text: 'Training can also be a legal duty. Under Article 4 of the EU AI Act, as amended in 2026, deployers as well as providers must "take measures to support the development of AI literacy" of staff who operate or use AI systems on their behalf. The Act can reach US businesses too: Article 2 covers deployers located in the EU, and providers and deployers elsewhere "where the output produced by the AI system is used in the Union". Find out, too, which AI tools staff already use. Informal use with company data happens in many businesses, and the assessment is the moment to bring it into the open.',
         },
       ],
     },
@@ -148,11 +150,11 @@ export const aiReadinessAssessmentChecklist: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Governance for a business of this size does not need a committee. It needs a short AI use policy that names approved tools and the data that must not go into them, a clear view of where data goes when an AI tool processes it, and a simple register of the AI systems in use. NIST’s framework asks for exactly this kind of record: "Mechanisms are in place to inventory AI systems".',
+          text: 'At this stage, governance means three documents you can point to: an AI use policy that lists approved tools and the data staff must keep out of them, a note of where data goes when each AI tool processes it, and a register of AI systems with an owner for each. NIST’s framework asks for a similar record: "Mechanisms are in place to inventory AI systems".',
         },
         {
           type: 'p',
-          text: 'Personal data needs particular care. Under Article 35 of the GDPR and UK GDPR, processing that uses new technologies and is likely to result in a high risk to people’s rights needs a data protection impact assessment before it starts. Many AI uses involving customer or staff data meet that test, so flag them early and take advice. For a management-system view, ISO/IEC 42001 is the international standard for AI management systems. Most small businesses will not seek certification, but its structure is a useful checklist. Nothing in this guide is legal advice.',
+          text: 'Personal data needs particular care, and the rules depend on where your customers and staff are. In the US, sector laws such as HIPAA for health data set their own conditions. If you handle data on people in the EU or the UK, Article 35 of the GDPR requires the controller to assess the impact on personal data before processing that is "likely to result in a high risk to the rights and freedoms of natural persons", in particular when it uses new technologies. AI uses involving customer or staff data may meet that test, so flag them early and take advice. Nothing in this guide is legal advice.',
         },
       ],
     },
@@ -161,11 +163,11 @@ export const aiReadinessAssessmentChecklist: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Feasibility asks whether AI can do this task well enough, with this data, at an acceptable risk. The most important question is what a wrong answer would cost. A wrong draft that a person reviews costs a minute. A wrong figure sent to a customer, or a wrong decision about a person, can cost far more. NIST’s framework asks organisations to define "processes for human oversight", and the UK AI Playbook calls for "ensuring that humans validate any high-risk decisions influenced by AI".',
+          text: 'Feasibility asks whether AI can do this task well enough, with this data, at an acceptable risk. The most important question is what a wrong answer would cost. A wrong draft that a person reviews costs a minute. A wrong figure sent to a customer, or a wrong decision about a person, can cost far more. NIST’s framework asks organizations to define "processes for human oversight", and the UK AI Playbook calls for "ensuring that humans validate any high-risk decisions influenced by AI".',
         },
         {
           type: 'p',
-          text: 'Decide too how you will test it. A readiness assessment does not test anything, but it should confirm that you can build a set of real examples with known right answers before launch. When you get there, our [AI agent evaluation checklist](/blog/ai-agent-evaluation-checklist) covers the pre-launch tests in detail.',
+          text: 'Decide too how you will test it. A readiness assessment does not test anything, but it should confirm that you can build a set of real examples with known right answers before launch. If the AI will take actions on its own, such as updating records or sending messages (the line between [AI agents and workflow automation](/blog/ai-agents-vs-workflow-automation)), decide now which actions it may take without approval and how a mistake would be undone. When you get there, our [AI agent evaluation checklist](/blog/ai-agent-evaluation-checklist) covers the pre-launch tests in detail.',
         },
       ],
     },
@@ -220,7 +222,7 @@ export const aiReadinessAssessmentChecklist: BlogArticle = {
                 ['7 (gate)', 'Can that data be reached by API, export or connection, with the system owner’s permission?', 'A working export or API call, and the owner’s agreement'],
                 ['8', 'Do you know how accurate, complete and current the data is?', 'A spot check of a sample, with the error rate written down'],
                 ['9', 'Does every data source have an owner, and do you know who is allowed to see what?', 'A list of sources, owners and access rules'],
-                ['10', 'Do the systems involved have usable integrations, and does your plan include them?', 'API or webhook documentation, checked against your licence'],
+                ['10', 'Do the systems involved have usable integrations, and does your plan include them?', 'API or webhook documentation, checked against your license'],
               ],
             },
           ],
@@ -279,7 +281,7 @@ export const aiReadinessAssessmentChecklist: BlogArticle = {
       ],
     },
     {
-      heading: 'How to score and interpret the assessment',
+      heading: 'How to score an AI readiness assessment',
       blocks: [
         {
           type: 'p',
@@ -314,7 +316,7 @@ export const aiReadinessAssessmentChecklist: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'These bands are the working thresholds we use to sort processes into an order of work. They are not a validated industry benchmark, and two processes with the same total can need very different next steps. Read the area scores as well as the total: the lowest area usually tells you what to do next.',
+          text: 'These bands are a working method for sorting processes into an order of work, not a validated industry benchmark, and two processes with the same total can need very different next steps. Read the area scores as well as the total: the lowest area usually tells you what to do next.',
         },
       ],
       subsections: [
@@ -343,9 +345,9 @@ export const aiReadinessAssessmentChecklist: BlogArticle = {
             {
               type: 'list',
               items: [
-                '**Invoice extraction (39):** the accounts team counts invoices every month, a supplier-invoice sample is easy to pull, and the accounting system has an API. People scores lowest because training has not been booked yet. It goes first, as a pilot with the current hours per month-end as its baseline.',
-                '**Email drafts (29):** a good idea with a governance gap. Several staff already paste customer emails into a free chat tool (question 18), there is no AI use policy (question 21), and the need for a data protection impact assessment has been noted but not decided (question 22 scores 1). The policy and that decision come before any pilot.',
-                '**Demand forecasting (26):** two years of sales history sit in an old order system with no export (question 7 scores 0). Whatever the total, this is blocked. The useful next project is getting the data out, which is integration work, not AI.',
+                '**Invoice extraction (39):** the accounts team counts invoices every month, a supplier-invoice sample is easy to pull, and the accounting system has an API. People scores lowest because training has not been booked yet. It goes first, as a pilot whose baseline is the number of invoices keyed each week and the share that need correcting after entry.',
+                '**Email drafts (29):** a good idea with a governance gap. The sales desk has been trying an AI writing add-on in their browsers without anyone approving it (question 18), there is no AI use policy (question 21), and the need for a data protection impact assessment has been noted but not decided (question 22 scores 1). The policy and that decision come before any pilot.',
+                '**Demand forecasting (26):** two years of sales history sit in an old order system with no export (question 7 scores 0). Whatever the total, this is blocked. The useful next project is getting the data out, which is [data and integration](/services/data-and-integration) work, not AI.',
               ],
             },
             {
@@ -354,11 +356,11 @@ export const aiReadinessAssessmentChecklist: BlogArticle = {
               srcSet: srcSet('example'),
               alt: 'Fictional worked example, Fenwick Supplies, scores out of 50: supplier invoice extraction scores 39 with all gates passed and is ready for a measured pilot; order-status email drafts score 29 with all gates passed but a weak governance area of 4 out of 10, so governance is fixed first and then piloted; stock demand forecasting scores 26 but question 7, data access, scores 0, so it is blocked until the data can be exported.',
               width: 1920,
-              height: 1400,
+              height: 1790,
             },
             {
               type: 'p',
-              text: 'Notice that the forecasting idea, the one the managing director was most excited about, ends up third. That is a normal result. The assessment does not say the idea is bad; it says what has to happen before it can work.',
+              text: 'Notice that the forecasting idea, the one the managing director was most excited about, ends up third. That is a common pattern. The assessment does not say the idea is bad; it says what has to happen before it can work.',
             },
           ],
         },
@@ -375,7 +377,7 @@ export const aiReadinessAssessmentChecklist: BlogArticle = {
           type: 'list',
           ordered: true,
           items: [
-            '**One pilot.** The highest-scoring process with no blocked gates. Give it a baseline, a target, an owner and a stop rule before work starts.',
+            '**One pilot.** The highest-scoring process with no blocked gates. Give it a baseline, a target, an owner and a stop rule before work starts; our guide on [how to scope an AI project](/blog/how-to-scope-an-ai-project) turns these into a one-page brief.',
             '**One fix.** The most valuable blocked or low-scoring process, and the single thing holding it back: an export, a process map, a policy or a decision.',
             '**One policy.** An AI use policy, approved tools and short training for everyone, because informal AI use does not wait for the roadmap.',
           ],
@@ -395,7 +397,7 @@ export const aiReadinessAssessmentChecklist: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'An AI readiness assessment is worth doing because it is cheap compared with a failed pilot. Score each process you are considering, take the gates seriously, and let the lowest area tell you what to do next. Most businesses find one idea that is ready now, one that needs a fix, and a policy they should have written already.',
+          text: 'An AI readiness assessment is worth doing because it is cheap compared with a failed pilot. Score each process you are considering, take the gates seriously, and let the lowest area tell you what to do next. Often the result is one idea that is ready now, one that needs a fix, and a policy you should have written already.',
         },
         {
           type: 'p',
@@ -413,12 +415,12 @@ export const aiReadinessAssessmentChecklist: BlogArticle = {
     {
       question: 'Is an AI readiness assessment the same as an AI maturity model?',
       answer:
-        'No. A maturity model gives the whole organisation a level. A readiness assessment scores specific processes so that the low scores point to the work needed. The two can be used together, but the assessment is the one that tells you what to do next.',
+        'No. A maturity model gives the whole organization a level. A readiness assessment scores specific processes so that the low scores point to the work needed. The two can be used together, but the assessment is the one that tells you what to do next.',
     },
     {
       question: 'Does a small business need an AI readiness assessment?',
       answer:
-        'A short one, yes. Small businesses have less room for a failed pilot, and staff often use free AI tools with company data before anyone has written a policy. Scoring two or three processes with a checklist like this one can be done in a few working sessions.',
+        'A short one, yes. Small businesses have less room for a failed pilot, and staff often use free AI tools with company data before anyone has written a policy. Scoring two or three processes with a checklist like this one does not need a large project.',
     },
     {
       question: 'How long does an AI readiness assessment take?',
@@ -455,11 +457,12 @@ export const aiReadinessAssessmentChecklist: BlogArticle = {
     { href: '/free-automation-audit', label: 'Free automation audit' },
   ],
   sources: [
-    { label: 'NIST: Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST AI 100-1', url: 'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf', checked: '2026-12-12' },
-    { label: 'NIST: AI Risk Management Framework', url: 'https://www.nist.gov/itl/ai-risk-management-framework', checked: '2026-12-12' },
-    { label: 'ISO: ISO/IEC 42001:2023 Artificial intelligence, Management system', url: 'https://www.iso.org/standard/42001', checked: '2026-12-12' },
-    { label: 'UK Government: AI Playbook for the UK Government', url: 'https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html', checked: '2026-12-12' },
-    { label: 'European Commission AI Act Service Desk: Article 4, AI literacy', url: 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4', checked: '2026-12-12' },
-    { label: 'Office for National Statistics: Artificial intelligence in UK businesses, 2023 to 2026', url: 'https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026', checked: '2026-12-12' },
+    { label: 'NIST: Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST AI 100-1', url: 'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf', checked: '2026-12-15' },
+    { label: 'NIST: AI Risk Management Framework', url: 'https://www.nist.gov/itl/ai-risk-management-framework', checked: '2026-12-15' },
+    { label: 'UK Government: AI Playbook for the UK Government', url: 'https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html', checked: '2026-12-15' },
+    { label: 'European Commission AI Act Service Desk: Article 4, AI literacy', url: 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4', checked: '2026-12-15' },
+    { label: 'European Commission AI Act Service Desk: Article 2, Scope', url: 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-2', checked: '2026-12-15' },
+    { label: 'legislation.gov.uk: GDPR Article 35, Data protection impact assessment', url: 'https://www.legislation.gov.uk/eur/2016/679/article/35', checked: '2026-12-15' },
+    { label: 'Office for National Statistics: Artificial intelligence in UK businesses, 2023 to 2026', url: 'https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026', checked: '2026-12-15' },
   ],
 };

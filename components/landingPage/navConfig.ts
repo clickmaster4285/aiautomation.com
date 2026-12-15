@@ -11,6 +11,7 @@
 import {
   SearchCheck,
   FileSearch,
+  FolderCheck,
   Workflow,
   RefreshCw,
   Bot,
@@ -31,6 +32,9 @@ import {
   Plug,
   Mail,
   Receipt,
+  Calculator,
+  ClipboardPen,
+  Gauge,
   Users,
   ScanText,
   ShoppingBag,
@@ -60,6 +64,7 @@ import {
   PhoneIncoming,
   ListChecks,
   MessageSquareText,
+  MessageCircleQuestion,
   type LucideIcon,
 } from 'lucide-react';
 
@@ -293,8 +298,13 @@ export const NAV_MENUS: NavMenu[] = [
           { label: 'AI Agent Evaluation Checklist', href: '/blog/ai-agent-evaluation-checklist', description: 'Twelve checks before go-live', icon: ListChecks },
           { label: 'AI Chatbot Testing', href: '/blog/ai-chatbot-testing', description: 'Check every answer before launch', icon: MessageSquareText },
           { label: 'AI Voice Agent Testing', href: '/blog/ai-voice-agent-testing', description: 'Seven tests on real phone lines', icon: PhoneCall },
+          { label: 'AI Voice Agent Cost', href: '/blog/ai-voice-agent-cost', description: 'Every line on the bill, with prices', icon: Calculator },
           { label: 'Inbound Lead Funnel Audit', href: '/blog/inbound-lead-funnel-audit', description: 'Find lost leads and slow replies', icon: SearchCheck },
+          { label: 'Lead Qualification Questions', href: '/blog/lead-qualification-questions', description: 'What to ask inbound leads, and where', icon: MessageCircleQuestion },
+          { label: 'How to Scope an AI Project', href: '/blog/how-to-scope-an-ai-project', description: 'A one-page brief template', icon: ClipboardPen },
+          { label: 'AI Readiness Assessment', href: '/blog/ai-readiness-assessment-checklist', description: '25 questions, scored per process', icon: Gauge },
           { label: 'RAG Evaluation', href: '/blog/rag-evaluation', description: 'Test retrieval, citations and access', icon: FileSearch },
+          { label: 'Prepare Documents for AI', href: '/blog/prepare-documents-for-ai-knowledge-base', description: 'Ten steps before an assistant reads them', icon: FolderCheck },
         ],
       },
       {

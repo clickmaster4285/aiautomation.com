@@ -256,7 +256,7 @@ export const aiVoiceAgentTesting: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Count testing too. Retell notes that in its simulated audio tests both the agent and the AI caller "bill a full voice minute", and that in batch tests "every run of every test case bills, with no discount". A large test set run several times after every change is a real line in the budget. For the wider business case, see [how to measure workflow automation ROI](/blog/workflow-automation-roi).',
+          text: 'Count testing too. Retell notes that in its simulated audio tests both the agent and the AI caller "bill a full voice minute", and that in batch tests "every run of every test case bills, with no discount". A large test set run several times after every change is a real line in the budget. For the full monthly bill, line by line and priced on five platforms, see our guide to [AI voice agent cost](/blog/ai-voice-agent-cost). For the wider business case, see [how to measure workflow automation ROI](/blog/workflow-automation-roi).',
         },
       ],
     },
