@@ -30,7 +30,26 @@ export function isIndexableSolutionPath(path: string): boolean {
 }
 
 /**
- * True for an internal link to a page that is not offered for indexing (a for-<industry> or with-<platform> page).
+ * Old-template /products guides kept live for visitors but left out of the index (group B2, approved
+ * 15 Dec 2026; see STRUCTURAL_CHANGE_LOG.md and CANNIBALIZATION_RESOLUTION_REPORT.md). Each one is thin or
+ * duplicates a stronger page. To put one back, rewrite it first, then remove its path here.
+ */
+export const NOINDEX_PRODUCT_PAGES = new Set<string>([
+  '/products/ai-agents-platforms/ai-agent-platform',
+  '/products/ai-customer-support/ai-virtual-assistant',
+  '/products/ai-document-data-intelligence/ai-contract-analysis',
+  '/products/ai-finance-accounting/ai-expense-management-software',
+  '/products/ai-marketing-automation/ai-seo-automation-tools',
+  '/products/ai-sales-crm/ai-lead-generation-tools',
+]);
+
+/** `path` is a full product path, e.g. "/products/ai-sales-crm/ai-lead-generation-tools". */
+export function isIndexableProductPath(path: string): boolean {
+  return !NOINDEX_PRODUCT_PAGES.has(path.replace(/\/$/, ''));
+}
+
+/**
+ * True for an internal link to a page that is not offered for indexing (a for-<industry> or with-<platform> page, or a NOINDEX_PRODUCT_PAGES guide).
  * Link renderers use it to show the link text as plain text instead, so no internal link points at a
  * noindex URL (SEO ticket AIA-03). Reversible: re-indexing a page above makes its links come back.
  */
@@ -39,6 +58,7 @@ export function isNoindexHref(href: string | undefined | null): boolean {
   const path = href
     .replace(/^https?:\/\/(www\.)?clickmastersaiautomation\.com/, '')
     .split(/[?#]/)[0];
+  if (path.startsWith('/products/')) return !isIndexableProductPath(path);
   if (!path.startsWith('/solutions/')) return false;
   return !isIndexableSolutionPath(path);
 }

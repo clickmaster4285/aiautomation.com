@@ -19,7 +19,8 @@
 //
 // Keyword ownership (seo-content/products-ai-document-data-intelligence-seo/05): this page owns "AI document
 // and data intelligence", "document AI solutions", "document and data automation", "types of document AI
-// software (how to choose / how they bill)", "document AI accuracy" and "document AI security". The children
+// software (how to choose / how they bill)" and "document AI security". "Document extraction accuracy" (and the
+// keyword "document AI accuracy", dropped here 15 Dec 2026) belongs to /blog/document-extraction-accuracy. The children
 // own AI document processing software, AI data extraction software, AI OCR software, intelligent document
 // processing (IDP) and AI contract analysis. "Document automation" (generation) belongs to the hub.
 //
@@ -51,7 +52,6 @@ export const aiDocumentDataIntelligenceKeywords = [
   'types of document AI software',
   'how to choose document AI',
   'document AI pricing per page',
-  'document AI accuracy',
   'document AI security',
   'prompt injection in documents',
   'what can AI do with business documents',
@@ -68,6 +68,7 @@ export const internalLinks = [
   { anchor: 'invoice automation', href: '/solutions/invoice-automation', section: 'Choosing the Reading Method' },
   { anchor: 'custom AI development', href: '/services/custom-ai-development', section: 'Choosing the Reading Method' },
   { anchor: 'AI finance and accounting automation', href: '/products/ai-finance-accounting', section: 'Measuring Accuracy' },
+  { anchor: 'document extraction accuracy', href: '/blog/document-extraction-accuracy', section: 'Measuring Accuracy' },
   { anchor: 'n8n', href: '/platforms/n8n-automation-services', section: 'Security' },
   { anchor: 'AI automation for healthcare', href: '/industries/ai-automation-for-healthcare', section: 'Security' },
   { anchor: 'AI strategy and advisory', href: '/services/ai-strategy-advisory', section: 'Security' },
@@ -244,7 +245,7 @@ export const aiDocumentDataIntelligence: ProductPageContent = {
       accentWords: 4,
       paragraphs: [
         'Vendors quote accuracy figures measured on their own test documents. The only figure that matters is accuracy on yours. Before launch, we build a test set of your real past documents, including faint scans and awkward layouts, with the correct values typed in by your team. The workflow runs on that set and every field is compared: how often the invoice number is right, how often the total is right, how often a document is classified correctly. The result tells you which fields can flow straight through and which always need a second look.',
-        'After launch, two numbers are watched. The first is the share of documents that pass every check without a person touching them. The second is how often a reviewer corrects a value the AI supplied, by field and by sender. A sample of documents that passed every check is also reviewed by a person each month, because a value can be wrong and still pass. Accuracy drifts when a sender changes its layout or a new document type starts arriving, and these numbers show it within weeks. Our [AI finance and accounting automation](/products/ai-finance-accounting) page applies the same method to invoices, receipts and other documents where numbers carry money.',
+        'After launch, two numbers are watched. The first is the share of documents that pass every check without a person touching them. The second is how often a reviewer corrects a value the AI supplied, by field and by sender. A sample of documents that passed every check is also reviewed by a person each month, because a value can be wrong and still pass. Accuracy drifts when a sender changes its layout or a new document type starts arriving, and these numbers show it within weeks. Our [AI finance and accounting automation](/products/ai-finance-accounting) page applies the same method to invoices, receipts and other documents where numbers carry money. For the full method, including a human baseline, a check on confidence scores and a pilot scorecard, see our guide to [document extraction accuracy](/blog/document-extraction-accuracy).',
       ],
       points: [
         { title: 'Your Test Set', description: 'Real past documents with correct values entered by your team, hard cases included.' },

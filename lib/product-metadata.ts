@@ -6,6 +6,7 @@ import { canonicalUrl } from '@/lib/canonical';
 import { withSocialDefaults } from '@/lib/seo';
 import type { HubSeo } from '@/lib/hub-seo';
 import type { ProductPageContent } from '@/content/products/types';
+import { isIndexableProductPath } from '@/lib/solution-indexing';
 
 export function productMetadata(seo: HubSeo, keywords: string[], content: ProductPageContent): Metadata {
   const url = canonicalUrl(seo.path);
@@ -15,7 +16,7 @@ export function productMetadata(seo: HubSeo, keywords: string[], content: Produc
     description: seo.description,
     keywords,
     alternates: { canonical: url },
-    robots: { index: true, follow: true },
+    robots: { index: isIndexableProductPath(seo.path), follow: true },
     openGraph: {
       title: seo.title,
       description: seo.description,

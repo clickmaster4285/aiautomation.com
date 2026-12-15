@@ -41,7 +41,7 @@ const pillar: ServiceContent = {
       type: 'hero',
       heading: 'Appointment Booking Automation That Fills Your Calendar and Keeps It Full',
       subheading:
-        'Appointment booking automation is the use of booking rules, calendar connections and messaging to schedule appointments without staff doing each step by hand: offering real open slots on your website, in chat or by phone, writing the booking to your calendar and CRM, sending confirmations and reminders, handling reschedules and cancellations, and offering freed slots to people who are waiting. Clickmasters builds it on the tools you already use.',
+        'Appointment booking automation is the use of booking rules, calendar connections and messaging to schedule appointments without staff doing each step by hand: offering real open slots on your website, in chat or by phone, writing the booking to your calendar and CRM, sending confirmations and reminders, handling reschedules and cancellations, and offering freed slots to people who are waiting. Clickmasters builds it on the tools you already use, such as Calendly, Cal.com, Microsoft Bookings, Google Calendar and Outlook.',
       stats: [
         { label: 'WHAT', value: 'Booking, reminders, rescheduling, waitlists, intake and follow-up' },
         { label: 'TOOLS', value: 'Google Calendar, Outlook and Bookings, Calendly, Cal.com, your CRM' },

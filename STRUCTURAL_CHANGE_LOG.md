@@ -4,7 +4,9 @@
 
 This log records every structural change (URL, redirect, robots, sitemap, navigation, internal-link rule) proposed by the keyword ownership and URL architecture work, its approval status, and how it was validated.
 
-**Current state: nothing structural has been applied.** The only files created for this brief are the five deliverables:
+**Current state (15 Dec 2026, after owner approval):** B2, E, part of D and F1–F13 are applied on the branch and build-validated; see "Applied changes". A is waiting for deploy. B1 is waiting for the GSC export. G is not applied. The paragraph below describes the state before approval.
+
+**State before approval: nothing structural had been applied.** The only files created for this brief are the five deliverables:
 - `KEYWORD_OWNERSHIP_MAP.csv`
 - `URL_ARCHITECTURE_REPORT.md`
 - `CANNIBALIZATION_RESOLUTION_REPORT.md`
@@ -100,7 +102,11 @@ Status values: `PROPOSED – awaiting approval` → `APPROVED` → `APPLIED (bra
 
 | Date | Group | Change | Files | Build validation | Deployed | Production verified |
 |---|---|---|---|---|---|---|
-| — | — | Nothing applied yet | — | — | — | — |
+| 15 Dec 2026 | B2 | 6 old-template product guides set to noindex, follow; removed from sitemap_products.xml (71 → 65 entries) and from the /products grid; links to them render as plain text (isNoindexHref); their linker phrases removed; contract card link on /solutions/document-automation removed | lib/solution-indexing.ts (NOINDEX_PRODUCT_PAGES, isIndexableProductPath), lib/product-metadata.ts, app/sitemap_utils.ts, app/products/page.tsx, lib/inline-links-core.ts, content/Solutions/document-automation.ts | tsc, eslint (0 errors), next build: 6 × noindex, control page index; 0 &lt;a&gt; links to the 6 across all built pages | No | — |
+| 15 Dec 2026 | D | D2 and D3 already met (e-commerce software page opens on choosing tools; industry product hub titled "Industry-Specific AI Solutions" and names its five guides). D1 (finance H1) NOT applied: the page is built for both audiences with about 15 sections labelled "Finance teams", so dropping it from the H1 alone would contradict the page. Needs a page re-scope | — | — | — | — |
+| 15 Dec 2026 | E | Four solution pages already open definition-first. Appointment booking opening now names Calendly, Cal.com, Microsoft Bookings, Google Calendar and Outlook (all already named in its body). Removed "ai automation services overview" (ai-automation) and "rag development" (custom-ai-development) from meta keywords | content/Solutions/appointment-booking-automation.ts, content/services/ai-automation.ts, content/services/custom-ai-development.ts | build | No | — |
+| 15 Dec 2026 | F | F1, F2, F4–F13 added (one contextual link each, verified in built HTML). F3 not applied: homepage case-study link is gated by signOff.caseStudyReady (owner flag). F14 not applied: the 48 bare-phrase links are hand-written in 40 content files, mostly in service lists where the service is the right target, not a linker rule. F15 not applied: every page with the conflicting anchors is a noindexed for-*/with-* page | content/Solutions/ai-voice-agents.ts, content/services/ai-strategy-advisory.ts, app/industries/page.tsx, content/Industries/{ecommerce,healthcare,law-firms,marketing-agencies,real-estate,saas}.ts | build; link counts checked | No | — |
+| 15 Dec 2026 | Blog owner decisions | Hub dropped keyword "document AI accuracy" and links its accuracy section to /blog/document-extraction-accuracy; the post is also linked from ai-data-extraction-software, ai-document-processing-software, /services/data-and-integration and the roadmap post. /blog/ai-implementation-roadmap linked from the strategy, data-and-integration, custom AI and workflow services. Strategy keyword "ai roadmap" → "ai roadmap consulting" | content/products/ai-document-data-intelligence.ts (+2 children, internalLinks updated), content/services/{ai-strategy-advisory,data-and-integration,custom-ai-development,ai-workflow-automation}.ts, content/blog/ai-implementation-roadmap.ts | build; one in-text link each | No | — |
 
 ## Measurement after deploy
 

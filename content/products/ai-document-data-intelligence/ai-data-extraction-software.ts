@@ -68,6 +68,7 @@ export const aiDataExtractionSoftwareKeywords = [
 
 // Contextual internal links used in the copy below (all indexable).
 export const internalLinks = [
+  { anchor: 'document extraction accuracy', href: '/blog/document-extraction-accuracy', section: 'Why Extracted Values Are Never Trusted Automatically' },
   { anchor: 'AI document and data intelligence', href: '/products/ai-document-data-intelligence', section: 'What Is AI Data Extraction Software?' },
   { anchor: 'intelligent document processing', href: '/products/ai-document-data-intelligence/intelligent-document-processing', section: 'What Is AI Data Extraction Software?' },
   { anchor: 'AI OCR software', href: '/products/ai-document-data-intelligence/ai-ocr-software', section: 'From Document to Data Model (explainer); PDF Data Extraction (extras)' },
@@ -361,7 +362,7 @@ export const aiDataExtractionSoftware: ProductPageContent = {
       accentWords: 3,
       paragraphs: [
         'An extracted value is a claim about a document, not a fact. A model can misread a digit, pick the wrong date when a page has three, or fill a field with something plausible that the document does not contain. Schema-constrained output only guarantees the shape of the answer. So every workflow we build checks values before they are written anywhere, and the checks are rules you can read, not more AI.',
-        'Confidence scores help decide what a person sees. Document AI services return them per field. Microsoft describes field confidence as an estimated probability between 0 and 1 and suggests using it to accept a prediction automatically or flag it for human review, and Google’s Custom Extractor gives a confidence score per extracted value that can trigger manual review when it is low. When a language model is called directly, the workflow has to establish confidence itself, through rules, cross-checks against your records or a second extraction pass. Either way, the threshold is a business decision: lower for a mailing list, higher for anything that pays a supplier.',
+        'Confidence scores help decide what a person sees. Document AI services return them per field. Microsoft describes field confidence as an estimated probability between 0 and 1 and suggests using it to accept a prediction automatically or flag it for human review, and Google’s Custom Extractor gives a confidence score per extracted value that can trigger manual review when it is low. When a language model is called directly, the workflow has to establish confidence itself, through rules, cross-checks against your records or a second extraction pass. Either way, the threshold is a business decision: lower for a mailing list, higher for anything that pays a supplier. A confidence score is not proof of accuracy, so test it on your own documents first; our guide to [document extraction accuracy](/blog/document-extraction-accuracy) shows how.',
         'Review needs its own home, too. Amazon’s built-in human review service, Augmented AI, entered maintenance mode in July 2026 and no longer accepts new customers. We build review into tools your team already uses, so it does not depend on one vendor’s queue, and every correction is logged with who made it and when.',
       ],
       points: [

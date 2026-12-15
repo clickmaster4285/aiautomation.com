@@ -257,6 +257,14 @@ export default function IndustriesClient() {
               );
             })}
           </div>
+
+          <p className="mt-6 text-sm leading-relaxed text-muted-foreground md:text-base">
+            Not listed here? We also publish{' '}
+            <Link href="/products/industry-specific-ai-automation" className="text-brand underline underline-offset-4 hover:text-ink">
+              industry-specific guides for education, logistics and medical practices
+            </Link>
+            .
+          </p>
         </div>
       </motion.section>
 

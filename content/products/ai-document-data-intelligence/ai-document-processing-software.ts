@@ -77,6 +77,7 @@ export const aiDocumentProcessingSoftwareKeywords = [
 
 // Contextual internal links used in the copy below (all indexable; checked 10 Dec 2026).
 export const internalLinks = [
+  { anchor: 'document extraction accuracy', href: '/blog/document-extraction-accuracy', section: 'Document Processing Metrics That Show Whether It Works' },
   { anchor: 'AI document and data intelligence', href: '/products/ai-document-data-intelligence', section: 'What Does Document Processing Software Do?' },
   { anchor: 'document automation', href: '/solutions/document-automation', section: 'What Does Document Processing Software Do?' },
   { anchor: 'AI data extraction software', href: '/products/ai-document-data-intelligence/ai-data-extraction-software', section: 'The Eight Stages of Automated Document Processing' },
@@ -346,7 +347,7 @@ export const aiDocumentProcessingSoftware: ProductPageContent = {
       heading: 'Document Processing Metrics That Show Whether It Works',
       accentWords: 4,
       paragraphs: [
-        'A reading accuracy figure says little about whether the workflow is doing its job. The document processing metrics that matter are about flow: how long a document takes from arrival to done, how long items wait in each queue, how many pass with no person touching them, and why the others stopped. Measure them before launch, using a few weeks of the manual process, so there is something to compare with.',
+        'A reading accuracy figure says little about whether the workflow is doing its job. The document processing metrics that matter are about flow: how long a document takes from arrival to done, how long items wait in each queue, how many pass with no person touching them, and why the others stopped. Measure them before launch, using a few weeks of the manual process, so there is something to compare with. Flow numbers only mean something if the data is right, so measure [document extraction accuracy](/blog/document-extraction-accuracy) field by field as well.',
         'Cost belongs here too, because document services count usage in ways that are easy to misread. In Document processing for Microsoft 365, for example, Microsoft counts pages again for each model applied: two models on a library and a five-page upload count as ten pages processed. Count pages, models and steps per document, and check the bill against your own count in the first month. The same habits apply to any process; our overview of [AI workflow and business process automation](/products/ai-workflow-business-process-automation) sets out how we baseline and measure them.',
       ],
       points: [

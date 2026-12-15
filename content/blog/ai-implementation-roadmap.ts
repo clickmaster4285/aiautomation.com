@@ -359,7 +359,7 @@ export const aiImplementationRoadmap: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Watch for drift. Inputs change, suppliers change their document layouts and models are updated. Google’s MLOps guidance recommends that you "monitor the online performance of your model to send notifications or roll back when values deviate from your expectations", and NIST notes that "AI systems should be tested before their deployment and regularly while in operation." Re-run the test set on a schedule as well as after changes. To turn the measures into a payback figure, use our guide to [workflow automation ROI](/blog/workflow-automation-roi).',
+          text: 'Watch for drift. Inputs change, suppliers change their document layouts and models are updated. Where the work is reading documents, see how to measure [document extraction accuracy](/blog/document-extraction-accuracy) field by field. Google’s MLOps guidance recommends that you "monitor the online performance of your model to send notifications or roll back when values deviate from your expectations", and NIST notes that "AI systems should be tested before their deployment and regularly while in operation." Re-run the test set on a schedule as well as after changes. To turn the measures into a payback figure, use our guide to [workflow automation ROI](/blog/workflow-automation-roi).',
         },
       ],
     },

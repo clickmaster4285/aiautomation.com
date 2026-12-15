@@ -106,7 +106,6 @@ const pillar: ServiceContent = {
           description:
             'Contracts assembled from approved clauses, with conditional sections by service, region or deal size, and changes outside the template flagged for review.',
           icon: 'FileText',
-          link: '/products/ai-document-data-intelligence/ai-contract-analysis',
         },
         {
           title: 'HR Letters and Onboarding Packs',

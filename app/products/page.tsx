@@ -10,6 +10,7 @@ import { canonicalUrl } from '@/lib/canonical';
 import { withSocialDefaults } from '@/lib/seo';
 import { productCategories, PRODUCTS_PATH } from '@/content/products';
 import HeroBreadcrumb from '@/components/shared/HeroBreadcrumb';
+import { isIndexableProductPath } from '@/lib/solution-indexing';
 import HeroCta from '@/components/shared/HeroCta';
 import Marquee from '@/components/landingPage/Marquee';
 
@@ -91,7 +92,8 @@ export default function ProductsPage() {
               </div>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-border border border-border">
-              {cat.products.map((p) =>
+              {/* Noindexed guides (NOINDEX_PRODUCT_PAGES) are left out of the catalog grid. */}
+              {cat.products.filter((p) => isIndexableProductPath(p.path)).map((p) =>
                 p.live ? (
                   <Link key={p.slug} href={p.path} className="block bg-paper p-6 md:p-8 group hover:bg-ink hover:text-white transition-colors duration-500">
                     <h3 className="display text-xl md:text-2xl mb-2">{p.title}</h3>

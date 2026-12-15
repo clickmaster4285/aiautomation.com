@@ -31,7 +31,7 @@ export const customAiDevelopment: ServiceContent = {
   metaDescription:
     'Custom AI development for small and mid-sized businesses: AI applications built on your data and systems, tested on real cases and owned by you.',
   keywords:
-    'custom ai development, custom ai development services, ai development services, ai development company, custom ai solutions, ai application development, custom llm application development, rag development, build vs buy ai',
+    'custom ai development, custom ai development services, ai development services, ai development company, custom ai solutions, ai application development, custom llm application development, build vs buy ai',
   sections: [
     // ========== HERO ==========
     {
@@ -487,7 +487,7 @@ export const customAiDevelopment: ServiceContent = {
       tone: 'secondary',
       heading: 'Related Services and Guides',
       content: [
-        '• **Before you build:** [AI strategy consulting](/services/ai-strategy-advisory) and the [free automation audit](/free-automation-audit).\n• **AI agents and assistants:** [AI agents and assistants](/services/ai-agents-and-assistants), [AI agent development](/services/ai-agent-development), [AI knowledge assistants](/services/ai-knowledge-assistants), [AI chatbot development](/services/ai-chatbots) and [AI voice agents](/services/ai-voice-agents).\n• **Automation:** [AI automation](/services/ai-automation), [AI workflow automation](/services/ai-workflow-automation), [business process automation services](/services/business-process-automation) and [custom AI automation software](/products/general-ai-automation/custom-ai-automation-software).\n• **Data and integration:** [data and integration](/services/data-and-integration), [AI integration services](/products/general-ai-automation/ai-integration-services) and [AI document and data intelligence](/products/ai-document-data-intelligence).\n• **Guides:** [how to scope an AI project](/blog/how-to-scope-an-ai-project) and [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation).',
+        '• **Before you build:** [AI strategy consulting](/services/ai-strategy-advisory) and the [free automation audit](/free-automation-audit).\n• **AI agents and assistants:** [AI agents and assistants](/services/ai-agents-and-assistants), [AI agent development](/services/ai-agent-development), [AI knowledge assistants](/services/ai-knowledge-assistants), [AI chatbot development](/services/ai-chatbots) and [AI voice agents](/services/ai-voice-agents).\n• **Automation:** [AI automation](/services/ai-automation), [AI workflow automation](/services/ai-workflow-automation), [business process automation services](/services/business-process-automation) and [custom AI automation software](/products/general-ai-automation/custom-ai-automation-software).\n• **Data and integration:** [data and integration](/services/data-and-integration), [AI integration services](/products/general-ai-automation/ai-integration-services) and [AI document and data intelligence](/products/ai-document-data-intelligence).\n• **Guides:** [how to scope an AI project](/blog/how-to-scope-an-ai-project), the [AI implementation roadmap](/blog/ai-implementation-roadmap) and [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation).',
       ],
     },
 
