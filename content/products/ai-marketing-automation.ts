@@ -72,7 +72,7 @@ export const internalLinks = [
   { anchor: 'document automation', href: '/solutions/document-automation', section: 'AI Content and Search' },
   { anchor: 'marketing agencies', href: '/industries/ai-automation-for-marketing-agencies', section: 'The Rules' },
   { anchor: 'online stores', href: '/industries/ai-automation-for-ecommerce', section: 'Worked Example' },
-  { anchor: 'marketing automation built on HubSpot', href: '/solutions/marketing-automation/with-hubspot', section: 'Integrations' },
+  { anchor: 'marketing automation built on HubSpot', href: '/platforms/hubspot-automation-services', section: 'Integrations' },
   { anchor: 'n8n', href: '/platforms/n8n-automation-services', section: 'Integrations' },
   { anchor: 'CRM automation', href: '/solutions/crm-automation', section: 'Integrations' },
   { anchor: 'AI strategy and advisory', href: '/services/ai-strategy-advisory', section: 'Not a Fit' },
@@ -268,7 +268,7 @@ export const aiMarketingAutomation: ProductPageContent = {
       accentWords: 4,
       paragraphs: [
         'AI must never write fake reviews or testimonials. The US Federal Trade Commission’s rule on consumer reviews and testimonials took effect on 21 October 2024; it bans fake reviews, including ones attributed to people who do not exist, and the FTC named AI-generated reviews as a concern when it made the rule. The FTC also updated its Endorsement Guides in June 2023, covering how endorsements and influencer posts must disclose their connection to a brand. Our builds draft review requests to real customers; they never draft reviews.',
-        'Disclosure rules for AI-generated media are arriving. From 2 August 2026, the EU AI Act requires anyone using AI to generate or manipulate image, audio or video content that looks like real people, places or events to disclose that it is artificial. In the US, the Copyright Office’s report of 29 January 2025 concluded that purely AI-generated material is not protected by copyright, though human selection, arrangement and changes can be. If owning your marketing assets matters, people need to shape them, which is one more reason the review step exists. This is especially relevant for [marketing agencies](/industries/ai-automation-for-marketing-agencies) producing work for clients.',
+        'Disclosure rules for AI-generated media are arriving. From 2 August 2026, the EU AI Act requires businesses that use AI to generate or manipulate image, audio or video content that looks like real people, places or events (deep fakes) to disclose that it is artificial, with lighter rules for clearly artistic, satirical or fictional work. In the US, the Copyright Office’s report of 29 January 2025 concluded that purely AI-generated material is not protected by copyright, though human selection, arrangement and changes can be. If owning your marketing assets matters, people need to shape them, which is one more reason the review step exists. This is especially relevant for [marketing agencies](/industries/ai-automation-for-marketing-agencies) producing work for clients.',
         'Segmentation is profiling. Under the GDPR, people have an absolute right to object to direct marketing, including profiling for that purpose, and once they object their data must not be used for it. Consent, unsubscribes and objections are therefore handled by rules, logged, and respected by every AI step that reads contact data. This is general information, not legal advice; your counsel should confirm the rules for your markets.',
       ],
       points: [
@@ -343,7 +343,7 @@ export const aiMarketingAutomation: ProductPageContent = {
     eyebrow: 'Integrations',
     heading: 'Marketing Platforms and Integrations',
     paragraphs: [
-      'AI marketing automation is built on the platforms you already run: HubSpot, Salesforce, Zoho CRM and GoHighLevel for CRM and marketing, and Klaviyo, Mailchimp, ActiveCampaign, Brevo and Marketo for email. If HubSpot is your system of record, see how we approach [marketing automation built on HubSpot](/solutions/marketing-automation/with-hubspot). Keeping lifecycle stages and contact data clean in the CRM underneath is part of our [CRM automation](/solutions/crm-automation) work.',
+      'AI marketing automation is built on the platforms you already run: HubSpot, Salesforce, Zoho CRM and GoHighLevel for CRM and marketing, and Klaviyo, Mailchimp, ActiveCampaign, Brevo and Marketo for email. If HubSpot is your system of record, see how we approach [marketing automation built on HubSpot](/platforms/hubspot-automation-services). Keeping lifecycle stages and contact data clean in the CRM underneath is part of our [CRM automation](/solutions/crm-automation) work.',
       'Websites and stores such as WordPress, Webflow and Shopify connect through the platforms’ own integrations or through Make, Zapier or [n8n](/platforms/n8n-automation-services), which can be self-hosted where contact data must stay on your servers. AI steps use the platform’s built-in AI where it does the job, or a model you choose with data-use settings agreed during design. What can be connected depends on each tool’s API and plan, and we confirm it during the audit rather than promising it up front.',
     ],
     groups: [

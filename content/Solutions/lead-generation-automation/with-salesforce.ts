@@ -20,11 +20,11 @@ export const leadGenerationAutomationWithSalesforce: SolutionData = {
   heroHeading: 'Automated Salesforce Lead Generation Systems',
   heroSubheading: 'An enterprise-grade Salesforce lead generation system that captures, qualifies, and routes leads with AI inside the CRM your revenue team already uses.',
   heroBadge: 'Lead Generation × Salesforce',
-  description: 'Clickmasters builds lead generation system on Salesforce. Salesforce is the enterprise CRM standard, with enormous capability that most orgs use a fraction of, and it\'s an excellent fit for organizations with Salesforce at the core of revenue operations. Combined with lead generation system, which captures, qualifies, and works leads automatically — instant response the moment interest shows, conversational qualification, enrichment and scoring, and routing that puts sales-ready leads in front of the right person with context. Speed and consistency are what convert leads, and both are exactly what automation delivers, the result is automation that runs on a platform matched to the job.',
+  description: 'Clickmasters builds lead generation systems on Salesforce. Salesforce is a CRM platform that its maker describes as built for the needs of complex organizations, and it\'s an excellent fit for organizations with Salesforce at the core of revenue operations. A lead generation system captures, qualifies, and works leads automatically — instant response the moment interest shows, conversational qualification, enrichment and scoring, and routing that puts sales-ready leads in front of the right person with context. Speed and consistency are what convert leads, and both are exactly what automation delivers. The result is automation that runs on a platform matched to the job.',
   sections: {
-    'Why Salesforce for Lead Generation Automation': 'Salesforce is the enterprise CRM standard, with enormous capability that most orgs use a fraction of. Automation and ai extend what admins can build natively. For lead generation system specifically, that means your automation gets the platform strengths, while we handle the design, build, and reliability engineering that separates a production system from a fragile prototype.\n\nWe\'re platform-honest: if your volume, data requirements, or complexity actually point to a different platform, we\'ll say so. Salesforce is the right home for this work when it matches organizations with Salesforce at the core of revenue operations, and when it does, this combination is hard to beat.\n\nA Salesforce build rarely stops at capture. The same flows can feed lead scoring into assignment rules, extend into CRM automation for opportunity and account updates, and roll activity into the reporting your revenue leaders already review. Each connection is documented so your admins can see exactly where data moves between objects.',
-    'What a Production Build Includes': 'The gap between a prototype and a system you can rely on is everything that happens when things go wrong. Every lead generation system build we ship on Salesforce includes error handling on every step (failures caught and retried or escalated, never silent), monitoring and alerting (you know the system is running without checking), documentation (your team can understand and modify the build), and staged rollout (the automation proves itself on real cases with human oversight before it runs unattended).\n\nThis is the difference between automation that saves hours and automation that quietly breaks and costs trust.',
-    'Typical Workflows on Salesforce': 'The lead generation system workflows we most often build on Salesforce follow a consistent pattern: an event triggers (a form fill, an inbound message, a record change, a schedule), the workflow gathers context from your systems, AI handles the judgment step where one is needed — classification, extraction, drafting, and the result is executed and logged. Salesforce\'s strengths make it particularly suited to organizations with Salesforce at the core of revenue operations, and the platform\'s ecosystem means your existing tools almost certainly connect without custom code.',
+    'Why Salesforce for Lead Generation Automation': 'Salesforce is a CRM platform that its maker describes as built for the needs of complex organizations. Automation and AI extend what admins can build natively. On Salesforce, we handle the design, build, and reliability engineering that separates a production system from a fragile prototype.\n\nWe\'re platform-honest: if your volume, data requirements, or complexity actually point to a different platform, we\'ll say so. Salesforce suits this work best for organizations with Salesforce at the core of revenue operations.\n\nA Salesforce build rarely stops at capture. The same flows can feed lead scoring into assignment rules, extend into CRM automation for opportunity and account updates, and roll activity into the reporting your revenue leaders already review. Each connection is documented so your admins can see exactly where data moves between objects.',
+    'What a Production Build Includes': 'The gap between a prototype and a system you can rely on is everything that happens when things go wrong. Our lead generation system builds on Salesforce include error handling on each step (failures are retried or escalated to a person, not left to fail silently), monitoring and alerting (you know the system is running without checking), documentation (your team can understand and modify the build), and staged rollout (the automation proves itself on real cases with human oversight before it runs unattended).\n\nThis is the difference between automation that saves hours and automation that quietly breaks and costs trust.',
+    'Typical Workflows on Salesforce': 'The lead generation system workflows we most often build on Salesforce follow a consistent pattern: an event triggers (a form fill, an inbound message, a record change, a schedule), the workflow gathers context from your systems, AI handles the judgment step where one is needed (classification, extraction or drafting), and the result is executed and logged. Salesforce is particularly suited to organizations with Salesforce at the core of revenue operations. Before the build starts, we check that each of your tools has a connector or an API.',
   },
   features: [
     {
@@ -117,23 +117,23 @@ export const leadGenerationAutomationWithSalesforce: SolutionData = {
   ],
   faqQuestions: [
     {
-      question: 'Can Salesforce handle lead generation system?',
-      answer: 'Yes — Salesforce is the enterprise CRM standard, with enormous capability that most orgs use a fraction of, and it\'s well suited to organizations with Salesforce at the core of revenue operations. The build quality determines reliability, which is where an experienced partner matters.',
+      question: 'Can Salesforce run a lead generation system?',
+      answer: 'Yes. Salesforce is a CRM platform that its maker describes as built for the needs of complex organizations, and it\'s well suited to organizations with Salesforce at the core of revenue operations.',
     },
     {
       question: 'What does this cost to run?',
-      answer: 'Automation and ai extend what admins can build natively. We design builds to be efficient on the platform\'s pricing model, and we\'ll tell you honestly if your volume points to a cheaper platform.',
+      answer: 'Running costs are the Salesforce licences you already hold, plus usage for any AI model, connector or middleware the build calls. We estimate these from your volumes during the free audit, and we will tell you if your volume points to a cheaper platform.',
     },
     {
       question: 'Do we own the build?',
-      answer: 'Completely. Everything is documented and transparent, in your own accounts, with no dependency on us for changes.',
+      answer: 'Yes. The build runs in your own accounts and comes with documentation, so your team, or any developer you choose, can change it without depending on us.',
     },
     {
-      question: 'Lead generation automation captures and responds to leads instantly and routes sales-ready prospects to the right person — is that what this does?',
-      answer: 'Lead generation automation captures and responds to leads instantly, qualifies them conversationally, enriches and scores them, and routes sales-ready prospects to the right person — while nurturing the rest until they\'re ready. Built on Salesforce, it runs with the platform\'s strengths: organizations with Salesforce at the core of revenue operations.',
+      question: 'What does lead generation automation on Salesforce do?',
+      answer: 'Lead generation automation captures and responds to leads instantly, qualifies them conversationally, enriches and scores them, and routes sales-ready prospects to the right person — while nurturing the rest until they\'re ready. Built on Salesforce, it is the best fit for organizations with Salesforce at the core of revenue operations.',
     },
   ],
-  cta: 'Want lead generation system running on Salesforce?',
+  cta: 'Want a lead generation system running on Salesforce?',
   bookingLink: '/free-automation-audit',
 
   // Page layout for app/solutions/[service]/[slug]: section order, titles and page-specific props.
@@ -161,7 +161,7 @@ export const leadGenerationAutomationWithSalesforce: SolutionData = {
       {
         type: 'ContentSection',
         section: 'Why Salesforce for Lead Generation Automation',
-        props: {
+        props: { eyebrow: 'Why this platform',
           id: 'why-salesforce',
           title: 'Why Salesforce for Lead Generation Automation',
           stats: [
@@ -176,7 +176,7 @@ export const leadGenerationAutomationWithSalesforce: SolutionData = {
       },
       { type: 'FeatureGrid', props: {
   title: 'What We Build',
-  subtitle: 'Comprehensive lead generation solutions on Salesforce',
+  subtitle: 'What we build for lead generation on Salesforce',
   eyebrow: 'Capabilities',
   columns: 3,
   background: 'dark',
@@ -184,7 +184,7 @@ export const leadGenerationAutomationWithSalesforce: SolutionData = {
       {
         type: 'ContentSection',
         section: 'What a Production Build Includes',
-        props: {
+        props: { eyebrow: 'Production build',
           id: 'production-build',
           title: 'What a Production Build Includes',
           cta: { text: 'See Our Process', href: '#how-we-work' },
@@ -194,15 +194,15 @@ export const leadGenerationAutomationWithSalesforce: SolutionData = {
       {
         type: 'ContentSection',
         section: 'Typical Workflows on Salesforce',
-        props: { id: 'workflows', title: 'Typical Workflows on Salesforce' },
+        props: { eyebrow: 'Typical workflows', id: 'workflows', title: 'Typical Workflows on Salesforce' },
       },
       { type: 'ProcessSteps', props: {
   title: 'How We Work',
-  subtitle: 'Our proven methodology for building lead generation on Salesforce',
+  subtitle: 'Four steps from free audit to hand-over for lead generation on Salesforce',
   background: 'muted',
 } },
       { type: 'PlatformComparison', props: { title: 'Is Salesforce Right for You?', subtitle: 'We\'ll tell you honestly if Salesforce is the right platform for your lead generation needs.' } },
-      { type: 'StatsSection', props: { title: 'Why Choose Clickmasters for Salesforce Lead Generation' } },
+      { type: 'StatsSection', props: { eyebrow: 'How we work with you', title: 'Why Choose Clickmasters for Salesforce Lead Generation' } },
       { type: 'FAQSection', props: {
   title: 'Salesforce Lead Generation System FAQs',
   subtitle: 'Common questions about lead generation on Salesforce',

@@ -17,10 +17,7 @@ export const aiDataDocumentAutomation: ServiceContent = {
         'Clickmasters automates the data and document work where hours quietly disappear. Reading invoices and copying the numbers. Pulling fields off PDFs and forms. Cleaning messy spreadsheets. Validating entries and re-keying data between systems. None of it requires skill, all of it requires attention, and all of it is a poor use of the people doing it. AI data and document automation extracts, validates, and routes this work automatically combining OCR to read documents with AI to understand them.',
         'This page explains what AI document processing actually does, how modern extraction differs from the old OCR that everyone found unreliable, what we build, how accurate it really is, and where it delivers the most value.',
       ],
-      stats: [
-        { label: 'PROJECTS', value: '160+' },
-        { label: 'CLIENTS', value: '75+' },
-      ],
+      // Unconfirmed per-service PROJECTS/CLIENTS stats removed (15 Dec 2026); company facts live in lib/company-facts.ts.
       ctas: [
         { text: 'Book a Free Audit', link: '/free-automation-audit', primary: true },
         { text: 'View Work', link: '/work', primary: false },

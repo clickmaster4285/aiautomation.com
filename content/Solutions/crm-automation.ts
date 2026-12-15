@@ -195,7 +195,7 @@ const pillar: ServiceContent = {
           columns: [
             'Workflows, on Professional and Enterprise plans',
             'Up to 300 workflows on Marketing, Sales or Service Hub Professional and 1,000 on Enterprise. AI actions in workflows use HubSpot Credits',
-            'Systems without a HubSpot app, complex two-way syncs, or when the workflow cap is close. See [HubSpot CRM automation](/solutions/crm-automation/with-hubspot)',
+            'Systems without a HubSpot app, complex two-way syncs, or when the workflow cap is close. See [HubSpot CRM automation](/platforms/hubspot-automation-services)',
           ],
         },
         {
@@ -203,7 +203,7 @@ const pillar: ServiceContent = {
           columns: [
             'Flow. Workflow Rules and Process Builder are no longer supported since the end of 2025',
             'API allowances depend on edition and licences. Old rules and new flows on the same object can conflict',
-            'Connections to tools outside Salesforce. See [Salesforce CRM automation](/solutions/crm-automation/with-salesforce)',
+            'Connections to tools outside Salesforce. See Salesforce CRM automation',
           ],
         },
         {
@@ -235,7 +235,7 @@ const pillar: ServiceContent = {
           columns: [
             'Automations with triggers, actions and scripts',
             'Run limits depend on the plan',
-            'Email, calendar and phone integrations. See [Airtable CRM automation](/solutions/crm-automation/with-airtable)',
+            'Email, calendar and phone integrations. See [Airtable CRM automation](/platforms/airtable-automation-services)',
           ],
         },
       ],
@@ -263,7 +263,7 @@ const pillar: ServiceContent = {
       content: [
         'Take a business services firm with six salespeople on HubSpot Sales Hub Professional. Leads come from the website, a partner referral form and inbound email. Each rep types in their own leads, the same company often appears three times, and nobody is sure which deals are still alive.',
         '1. **Capture:** every form and inbound email creates or updates one contact and company, matched on email domain and company name, with the source and campaign stored.\n2. **Route:** companies in existing accounts go to the account owner; new ones are assigned by region, then round robin within the region.\n3. **Escalate:** if a new lead has no logged call or email within the firm\'s target time, the owner is reminded, then the sales manager is alerted.\n4. **Move stages:** a booked meeting moves the deal to "Meeting booked"; a sent proposal moves it on and creates a follow-up task.\n5. **Approve:** discounts above the firm\'s threshold pause for the sales manager\'s approval before the quote goes out.\n6. **Hand off:** closed-won creates an onboarding project, notifies delivery and sends billing details to the accounting system through a workflow tool.\n7. **Report:** every Monday the manager gets a digest of deals with no activity, contacts with no owner and new duplicates found.',
-        'Reps stop retyping and chasing, and the manager reviews a pipeline that matches reality. For the platform side, see [HubSpot CRM automation](/solutions/crm-automation/with-hubspot) and our [HubSpot automation services](/platforms/hubspot-automation-services). The same pattern suits [professional services](/industries/ai-automation-for-professional-services), [SaaS](/industries/ai-automation-for-saas) and [real estate](/industries/ai-automation-for-real-estate) teams. This example is an illustration, not a client case.',
+        'Reps stop retyping and chasing, and the manager reviews a pipeline that matches reality. For the platform side, see HubSpot CRM automation and our [HubSpot automation services](/platforms/hubspot-automation-services). The same pattern suits [professional services](/industries/ai-automation-for-professional-services), [SaaS](/industries/ai-automation-for-saas) and [real estate](/industries/ai-automation-for-real-estate) teams. This example is an illustration, not a client case.',
       ],
     },
 
@@ -564,7 +564,7 @@ const pillar: ServiceContent = {
       tone: 'secondary',
       heading: 'Related Solutions and Guides',
       content: [
-        '• **CRM automation by platform:** [HubSpot](/solutions/crm-automation/with-hubspot), [Salesforce](/solutions/crm-automation/with-salesforce) and [Airtable](/solutions/crm-automation/with-airtable).\n• **The wider service:** [business growth automation](/services/business-growth-automation) and [AI workflow automation](/services/ai-workflow-automation).\n• **Next to CRM automation:** [sales automation](/solutions/sales-automation), [lead generation automation](/solutions/lead-generation-automation), [marketing automation](/solutions/marketing-automation), [appointment booking automation](/solutions/appointment-booking-automation) and [customer support automation](/solutions/customer-support-automation).\n• **Software:** [AI CRM software](/products/ai-sales-crm/ai-crm-software), [AI lead management software](/products/ai-sales-crm/ai-lead-management-software) and the [AI sales CRM](/products/ai-sales-crm) range.\n• **Platforms and guides:** [HubSpot automation services](/platforms/hubspot-automation-services), [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make), [connecting your CRM to an ERP](/blog/crm-erp-integration), [sales automation vs marketing automation](/blog/sales-automation-vs-marketing-automation) and the [AI receptionist case study](/case-studies/ai-receptionist-lead-response-automation).',
+        '• **CRM automation by platform:** HubSpot, Salesforce and [Airtable](/platforms/airtable-automation-services).\n• **The wider service:** [business growth automation](/services/business-growth-automation) and [AI workflow automation](/services/ai-workflow-automation).\n• **Next to CRM automation:** [sales automation](/solutions/sales-automation), [lead generation automation](/solutions/lead-generation-automation), [marketing automation](/solutions/marketing-automation), [appointment booking automation](/solutions/appointment-booking-automation) and [customer support automation](/solutions/customer-support-automation).\n• **Software:** [AI CRM software](/products/ai-sales-crm/ai-crm-software), [AI lead management software](/products/ai-sales-crm/ai-lead-management-software) and the [AI sales CRM](/products/ai-sales-crm) range.\n• **Platforms and guides:** [HubSpot automation services](/platforms/hubspot-automation-services), [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make), [connecting your CRM to an ERP](/blog/crm-erp-integration), [sales automation vs marketing automation](/blog/sales-automation-vs-marketing-automation) and the [AI receptionist case study](/case-studies/ai-receptionist-lead-response-automation).',
       ],
     },
 

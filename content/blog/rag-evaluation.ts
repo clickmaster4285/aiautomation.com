@@ -165,7 +165,7 @@ export const ragEvaluation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Many wrong answers start before the search, when documents are turned into text and cut into passages. Run these checks on a sample of documents of every type you index.',
+          text: 'Many wrong answers start before the search, when documents are turned into text and cut into passages. Run these checks on a sample of documents of every type you index. Fixing the source documents themselves before they are indexed is a separate job, covered in [how to prepare documents for an AI knowledge base](/blog/prepare-documents-for-ai-knowledge-base).',
         },
       ],
       subsections: [

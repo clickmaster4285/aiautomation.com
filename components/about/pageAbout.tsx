@@ -14,13 +14,15 @@ import {
 import Image from 'next/image';
 import ProductLeadForm from '@/components/products/ProductLeadForm';
 import { PHONES, SALES_EMAIL, SERVICE_AREA } from '@/lib/site-contact';
+import { COMPANY_FACTS } from '@/lib/company-facts';
 import HeroBreadcrumb from '@/components/shared/HeroBreadcrumb';
 import HeroCta from '@/components/shared/HeroCta';
 
 // Copy rules for this page (About brief, Dec 2026):
 // - One visible brand name: "Clickmasters" (the practice is "Clickmasters AI Automation").
 // - The relationship to the parent agency uses the wording already approved on the
-//   homepage FAQ and in the footer. Do not add years, team size, clients or results.
+//   homepage FAQ and in the footer. Founding year (2022) and projects delivered (1,000+) come from
+//   lib/company-facts.ts (owner-confirmed 15 Dec 2026). Do not add years in business, team size, clients or results.
 // - Founder copy states only what the site already publishes (lib/organization.ts).
 // - Organization and founder schema come from lib/organization.ts; the AboutPage
 //   node comes from PageJsonLd in app/about/page.tsx. Do not add a second copy here.
@@ -141,7 +143,7 @@ export default function AboutPage({ showCaseStudy = false }: { showCaseStudy?: b
             <motion.div variants={fadeInUp} className="space-y-4 text-base leading-relaxed text-white/70 sm:text-lg">
               <p>
                 Clickmasters AI Automation is the AI automation practice of{' '}
-                <a href="https://clickmasters.pk/" className={darkLinkClass}>Clickmasters</a>, a digital marketing and software agency founded by Amjad Khan and based in Pakistan. We work remotely with businesses in the United States and the United Kingdom, as well as in Pakistan.
+                <a href="https://clickmasters.pk/" className={darkLinkClass}>Clickmasters</a>, a {COMPANY_FACTS.agencyType} founded by Amjad Khan in {COMPANY_FACTS.foundingYear} and based in Pakistan, with {COMPANY_FACTS.projectsDeliveredText}. We work remotely with businesses in the United States and the United Kingdom, as well as in Pakistan.
               </p>
               <p className="border-l-2 border-brand pl-5 text-white/60">
                 We started it because too many businesses were sold AI strategy and slide decks that never became working systems, and too many automation projects broke the moment they met real data, real customers and real staff.
@@ -310,7 +312,7 @@ export default function AboutPage({ showCaseStudy = false }: { showCaseStudy?: b
               </motion.h2>
 
               <motion.p variants={fadeInUp} className="mb-4 text-base leading-relaxed text-white/70">
-                Amjad Khan is the founder and CEO. He founded Clickmasters, the digital marketing and software agency, and set up Clickmasters AI Automation as its AI automation practice.
+                Amjad Khan is the founder and CEO. He founded Clickmasters, the {COMPANY_FACTS.agencyType}, in {COMPANY_FACTS.foundingYear}, and set up Clickmasters AI Automation as its AI automation practice.
               </motion.p>
               <motion.p variants={fadeInUp} className="mb-4 text-base leading-relaxed text-white/70">
                 He built the practice on one belief: automation should be owned by the businesses it serves, not locked inside an agency&rsquo;s black box. That belief is why every system we build is documented and handed over.

@@ -3,7 +3,7 @@ import path from 'path';
 import { LIVE_PRODUCT_PATH_LIST } from '@/content/products/routes';
 import { allSolutionPaths } from '@/content/Solutions/pages';
 import { blogArticles } from '@/content/blog';
-import { isIndexableSolutionPath } from '@/lib/solution-indexing';
+import { isIndexableSolutionPath, isIndexableProductPath } from '@/lib/solution-indexing';
 
 // Get all routes from the app directory
 export function getAllRoutes(): string[] {
@@ -132,7 +132,8 @@ export function getStaticPages(): string[] {
 // Get products: /products, the category pages and every child page. They come from dynamic routes
 // (app/products/[service] and [service]/[slug]), so they are listed from the route registry, not a folder scan.
 export function getProducts(): string[] {
-  return LIVE_PRODUCT_PATH_LIST;
+  // Guides in NOINDEX_PRODUCT_PAGES (lib/solution-indexing.ts) stay live but are left out of the sitemap.
+  return LIVE_PRODUCT_PATH_LIST.filter(isIndexableProductPath);
 }
 
 // Get services

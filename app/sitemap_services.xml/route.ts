@@ -1,12 +1,12 @@
 import { getServices } from '../sitemap_utils';
 import { canonicalUrl } from '@/lib/canonical';
 
-// Generated once at build time: the URL list only changes with a deploy, so lastmod is the build time
-// (not the request time, which told crawlers every URL changed on every fetch).
+// Generated once at build time. No <lastmod>: the only date available here is the build time, which marks
+// every URL as changed on every deploy and teaches Google to ignore lastmod. Add it back per URL only
+// from a real content-change date (as sitemap_blogs.xml does).
 export const dynamic = 'force-static';
 
 export async function GET() {
-  const lastModified = new Date().toISOString();
   
   // Get all services and their sub-pages from the app directory
   const services = getServices();
@@ -33,7 +33,6 @@ export async function GET() {
     sitemap += `
   <url>
     <loc>${canonicalUrl(service.path)}</loc>
-    <lastmod>${lastModified}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>`;
@@ -45,7 +44,6 @@ export async function GET() {
         sitemap += `
   <url>
     <loc>${canonicalUrl(cleanSubPage)}</loc>
-    <lastmod>${lastModified}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>`;

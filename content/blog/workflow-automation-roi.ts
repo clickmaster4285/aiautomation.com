@@ -399,7 +399,7 @@ export const workflowAutomationRoi: BlogArticle = {
   ],
   sources: [
     { label: 'U.S. Bureau of Labor Statistics: Employer Costs for Employee Compensation, June 2026', url: 'https://www.bls.gov/news.release/ecec.nr0.htm', checked: '2026-12-11' },
-    { label: 'Zapier Help Center: How is task usage measured in Zapier?', url: 'https://help.zapier.com/hc/en-us/articles/8496196837261', checked: '2026-12-11' },
+    { label: 'Zapier Help Center: How is task usage measured in Zapier?', url: 'https://help.zapier.com/hc/en-us/articles/8496196837261-How-is-task-usage-measured-in-Zapier', checked: '2026-12-11' },
     { label: 'Make Help Center: Operations', url: 'https://help.make.com/operations', checked: '2026-12-11' },
     { label: 'Make Help Center: Credits', url: 'https://help.make.com/credits', checked: '2026-12-11' },
     { label: 'n8n: Pricing', url: 'https://n8n.io/pricing/', checked: '2026-12-11' },

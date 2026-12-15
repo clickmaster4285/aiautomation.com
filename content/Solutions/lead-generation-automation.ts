@@ -46,7 +46,7 @@ const pillar: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'Lead Generation Automation: Real Examples and How to Find Where Your Leads Leak',
+      heading: 'Lead Generation Automation: Worked Examples and How to Find Where Your Leads Leak',
       subheading:
         'Lead generation automation moves every new enquiry from the place it arrives to the person who should answer it, without anyone copying, chasing or guessing. It captures the lead, matches it to records you already have, fills in the gaps, sends it to the right owner and reports the result back to the channel that produced it. This page shows how that works for each lead source and type of business, where leads usually go missing, and how to fix the first leak.',
       stats: [
@@ -374,7 +374,7 @@ const pillar: ServiceContent = {
       content: [
         'Imagine an industrial packaging supplier with three sales regions and an inside sales team. Leads arrive from quote forms on the website, LinkedIn and Google ads, two trade shows a year, distributor referrals and phone calls. Quote forms go to a shared inbox, trade-show scans sit in a spreadsheet for weeks, and ad platforms are optimised for form fills. Here is how the pipeline could work:',
         '• **Capture.** Every source feeds the CRM directly: forms and ad leads within seconds, badge scans uploaded at the end of each show day, distributor referrals through a short partner form, and calls logged by the phone system.\n• **Match.** Each lead is matched on email and company domain. Leads from existing customers go to their account manager with an alert; known prospects are linked to their company instead of duplicated.\n• **Enrich and route.** New companies are enriched with size and location. Leads are routed by region, and large-volume enquiries go to a senior account manager. If the owner is away, the region\'s backup receives it.\n• **Follow up.** The owner gets a task with the enquiry, source and company details. Unanswered leads trigger further tasks, then a manager alert. Trade-show leads get a same-week follow-up task.\n• **Report back.** When a quote is sent or an order is won, the CRM sends that result to Google and LinkedIn with the click ID, so the ads start finding buyers rather than form fillers.',
-        'The sales team spends its time on conversations instead of inbox triage, managers can see which sources produce orders, and nothing about pricing or delivery is promised without a person. This example is an illustration, not a client case. Similar pipelines suit [HubSpot](/solutions/lead-generation-automation/with-hubspot) and [Salesforce](/solutions/lead-generation-automation/with-salesforce).',
+        'The sales team spends its time on conversations instead of inbox triage, managers can see which sources produce orders, and nothing about pricing or delivery is promised without a person. This example is an illustration, not a client case. Similar pipelines suit [HubSpot](/platforms/hubspot-automation-services) and Salesforce.',
       ],
     },
 
@@ -611,7 +611,7 @@ const pillar: ServiceContent = {
       tone: 'secondary',
       heading: 'Related Solutions and Guides',
       content: [
-        '• **AI replies and qualification:** [AI lead generation](/services/ai-lead-generation), [AI chatbots](/solutions/ai-chatbots) and [AI voice agents](/solutions/ai-voice-agents).\n• **Software:** [AI lead generation tools](/products/ai-sales-crm/ai-lead-generation-tools), [AI lead management software](/products/ai-sales-crm/ai-lead-management-software) and [AI sales CRM](/products/ai-sales-crm).\n• **By CRM:** [lead generation automation with HubSpot](/solutions/lead-generation-automation/with-hubspot) and [with Salesforce](/solutions/lead-generation-automation/with-salesforce).\n• **Related solutions:** [sales automation](/solutions/sales-automation), [marketing automation](/solutions/marketing-automation), [CRM automation](/solutions/crm-automation) and [appointment booking automation](/solutions/appointment-booking-automation).\n• **Guides:** [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make) and [sales automation vs marketing automation](/blog/sales-automation-vs-marketing-automation).',
+        '• **AI replies and qualification:** [AI lead generation](/services/ai-lead-generation), [AI chatbots](/solutions/ai-chatbots) and [AI voice agents](/solutions/ai-voice-agents).\n• **Software:** [AI lead generation tools](/products/ai-sales-crm/ai-lead-generation-tools), [AI lead management software](/products/ai-sales-crm/ai-lead-management-software) and [AI sales CRM](/products/ai-sales-crm).\n• **By CRM:** [lead generation automation with HubSpot](/platforms/hubspot-automation-services) and with Salesforce.\n• **Related solutions:** [sales automation](/solutions/sales-automation), [marketing automation](/solutions/marketing-automation), [CRM automation](/solutions/crm-automation) and [appointment booking automation](/solutions/appointment-booking-automation).\n• **Guides:** [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make) and [sales automation vs marketing automation](/blog/sales-automation-vs-marketing-automation).',
       ],
     },
 

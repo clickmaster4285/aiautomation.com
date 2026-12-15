@@ -491,7 +491,7 @@ export const aiFinanceAccounting: ProductPageContent = {
     {
       question: 'Is our financial data kept secure?',
       answer:
-        'Workflows run in accounts you control, use only the access they need and log what they do. Where sensitivity requires it, they can be designed so financial data stays within your own environment. We agree these requirements with you during scoping.',
+        'Workflows run in accounts you control, use only the access they need and log what they do. Where sensitivity requires it, they can be designed so financial data stays within your own environment, which means a self-hosted platform and a self-hosted AI model rather than a cloud model. We agree these requirements with you during scoping.',
     },
     {
       question: 'Where should a small business start?',

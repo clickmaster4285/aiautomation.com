@@ -47,7 +47,7 @@ export const airtableAutomationService: ServiceContent = {
       ],
       ctas: [
         { text: 'Book a Free Automation Audit', link: '/free-automation-audit', primary: true },
-        { text: 'See Airtable CRM Automation', link: '/solutions/crm-automation/with-airtable' },
+        { text: 'See CRM Automation', link: '/solutions/crm-automation' },
       ],
     },
 
@@ -72,7 +72,7 @@ export const airtableAutomationService: ServiceContent = {
         'Airtable automations are simple to start: a trigger such as a record being created, a field changing or a form being submitted, then actions such as updating a record, sending an email or posting to Slack. The problems come from underneath. A base built as one wide table, with client names typed into every project row and statuses kept in three places, cannot be automated cleanly however good the automations are.',
         'An Airtable consultant earns their fee on the parts a template skips:',
         '• **The data model first.** Separate tables for the things your business tracks, connected with linked records instead of copied text, so a change in one place shows everywhere.\n• **The right tool for each job.** Native automations for simple steps inside Airtable, scripts for logic the built-in actions cannot express, and an outside platform when the work spans several systems.\n• **Limits counted, not discovered.** Record limits per base, automation runs per month and API calls per second decide what will still work next year.\n• **Interfaces for the people doing the work.** Each team sees the records and fields it needs, and edits only what it should.\n• **A base you can maintain.** Clear names, descriptions on fields and automations, and a written note of what each automation does and who owns it.',
-        'If you want to understand the job rather than hire help with Airtable itself, start with [Airtable CRM automation](/solutions/crm-automation/with-airtable), [Airtable document automation](/solutions/document-automation/with-airtable) or [business process automation](/solutions/business-process-automation).',
+        'If you want to understand the job rather than hire help with Airtable itself, start with [Airtable CRM automation](/solutions/crm-automation), [Airtable document automation](/solutions/document-automation) or [business process automation](/solutions/business-process-automation).',
       ],
       figure: fig(
         'base-anatomy',
@@ -116,7 +116,7 @@ export const airtableAutomationService: ServiceContent = {
           description:
             'Quotes, briefs, contracts and reports generated from Airtable data, stored against the record and sent for review or signature.',
           icon: 'FileText',
-          link: '/solutions/document-automation/with-airtable',
+          link: '/solutions/document-automation',
         },
         {
           title: 'Scheduled Reports',
@@ -214,7 +214,7 @@ export const airtableAutomationService: ServiceContent = {
           title: '"Run a script" action',
           columns: [
             'Logic the built-in actions cannot express: matching, de-duplicating, calculating across tables, or calling another system\'s API',
-            'Not on Free. Airtable limits memory to 512 MB, a run to 50 outside requests and 30 record queries, and writes to 15 batches a second of up to 50 records each, with a run-time cap it has been adjusting',
+            'Not on Free. Airtable limits memory to 512 MB, a run to 50 outside requests and 30 record queries, and writes to 15 batches a second of up to 50 records each, and caps a run at 240 seconds on Business and Enterprise Scale plans and 180 seconds on Team',
           ],
         },
         {
@@ -534,7 +534,7 @@ export const airtableAutomationService: ServiceContent = {
       tone: 'paper',
       heading: 'Related Services, Solutions and Guides',
       content: [
-        '• **Other platforms:** [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services), [n8n](/platforms/n8n-automation-services), [HubSpot](/platforms/hubspot-automation-services) and [GoHighLevel](/platforms/gohighlevel-automation-services).\n• **Jobs on Airtable:** [Airtable CRM automation](/solutions/crm-automation/with-airtable) and [Airtable document automation](/solutions/document-automation/with-airtable).\n• **The work Airtable supports:** [business process automation](/solutions/business-process-automation), [reporting automation](/solutions/reporting-automation), [CRM automation](/solutions/crm-automation) and [AI workflow automation](/solutions/ai-workflow-automation).\n• **Choosing a platform:** our guide to [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).\n• **Integrations:** [data and integration services](/services/data-and-integration).',
+        '• **Other platforms:** [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services), [n8n](/platforms/n8n-automation-services), [HubSpot](/platforms/hubspot-automation-services) and [GoHighLevel](/platforms/gohighlevel-automation-services).\n• **Jobs on Airtable:** Airtable CRM automation and [Airtable document automation](/solutions/document-automation).\n• **The work Airtable supports:** [business process automation](/solutions/business-process-automation), [reporting automation](/solutions/reporting-automation), [CRM automation](/solutions/crm-automation) and [AI workflow automation](/solutions/ai-workflow-automation).\n• **Choosing a platform:** our guide to [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).\n• **Integrations:** [data and integration services](/services/data-and-integration).',
       ],
     },
 

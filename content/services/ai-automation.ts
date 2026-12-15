@@ -26,7 +26,7 @@ export const aiAutomation: ServiceContent = {
   metaDescription:
     'AI process automation: workflows, RPA bots, reporting, custom AI and strategy, built in your own tools, with a person approving judgment calls.',
   keywords:
-    'ai process automation, ai process automation services, ai automation, ai automation services overview, ai workflow automation vs rpa, automate business processes with ai, process automation with ai, ai automation consulting',
+    'ai process automation, ai process automation services, ai automation, ai workflow automation vs rpa, automate business processes with ai, process automation with ai, ai automation consulting',
   sections: [
     // ========== HERO ==========
     {

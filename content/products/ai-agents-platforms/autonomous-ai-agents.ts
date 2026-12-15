@@ -12,7 +12,7 @@
 // - The autonomy "levels" described here are design options agreed per task in scoping, not a product setting.
 // - Systems named are the ones named in site sources (Salesforce, HubSpot, Zoho, SAP, NetSuite, Oracle, email,
 //   Slack, Microsoft Teams, helpdesks, cloud storage; REST APIs, webhooks, MCP connectors; GPT, Claude, Gemini,
-//   open-source models; LangChain, LlamaIndex, CrewAI, AutoGen).
+//   open-source models; LangChain, LlamaIndex, CrewAI, Microsoft Agent Framework).
 // - No statistics, percentages, time-saved figures, prices, testimonials, customer names, guarantees,
 //   certifications, uptime or ongoing-support promises beyond monitoring and iteration scoped in the quote.
 // - Clickmasters builds agents in the client’s environment on platforms the client owns — not a SaaS product.
@@ -251,7 +251,7 @@ export const autonomousAiAgents: ProductPageContent = {
     heading: 'Systems an Autonomous Agent Can Work Across',
     paragraphs: [
       'An agent is only as useful as the systems it can reach. We connect agents to CRMs, ERPs, helpdesks, internal databases, email, team chat and cloud storage where those systems offer APIs, using REST APIs, webhooks and MCP connectors. Each connection is given only the permissions the agent’s scope requires.',
-      'We are model-agnostic. GPT, Claude, Gemini or an open-source model is chosen per task based on what it needs to do and what it costs to run, and frameworks such as LangChain, LlamaIndex, CrewAI or AutoGen are used where they suit the build. Exactly what can be connected in your stack is confirmed in the audit.',
+      'We are model-agnostic. GPT, Claude, Gemini or an open-source model is chosen per task based on what it needs to do and what it costs to run, and frameworks such as LangChain, LlamaIndex, CrewAI or Microsoft Agent Framework are used where they suit the build. Exactly what can be connected in your stack is confirmed in the audit.',
     ],
     groups: [
       { label: 'CRMs', items: ['Salesforce', 'HubSpot', 'Zoho'] },

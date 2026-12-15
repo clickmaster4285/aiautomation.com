@@ -16,8 +16,19 @@ import { aiChatbotTesting } from './ai-chatbot-testing';
 import { aiVoiceAgentTesting } from './ai-voice-agent-testing';
 import { inboundLeadFunnelAudit } from './inbound-lead-funnel-audit';
 import { ragEvaluation } from './rag-evaluation';
+import { prepareDocumentsForAiKnowledgeBase } from './prepare-documents-for-ai-knowledge-base';
+import { aiVoiceAgentCost } from './ai-voice-agent-cost';
+import { leadQualificationQuestions } from './lead-qualification-questions';
+import { howToScopeAnAiProject } from './how-to-scope-an-ai-project';
+import { aiReadinessAssessmentChecklist } from './ai-readiness-assessment-checklist';
+import { aiImplementationRoadmap } from './ai-implementation-roadmap';
+import { documentExtractionAccuracy } from './document-extraction-accuracy';
+import { aiGovernanceFramework } from './ai-governance-framework-growing-businesses';
+import { customerOnboardingAutomation } from './customer-onboarding-automation';
+import { aiAutomationMonitoring } from './ai-automation-monitoring';
+import { aiDemandForecasting } from './ai-demand-forecasting';
 
-export const blogArticles: BlogArticle[] = [n8nVsZapierVsMake, aiAgentsVsWorkflowAutomation, aiAgentsVsAiAssistants, salesAutomationVsMarketingAutomation, crmErpIntegration, workflowAutomationRoi, howToAutomateABusinessProcess, bpaVsRpaVsWorkflowAutomation, processesSuitableForRpa, howToAutomateBusinessReporting, aiAgentEvaluationChecklist, aiChatbotTesting, aiVoiceAgentTesting, inboundLeadFunnelAudit, ragEvaluation].sort((a, b) =>
+export const blogArticles: BlogArticle[] = [n8nVsZapierVsMake, aiAgentsVsWorkflowAutomation, aiAgentsVsAiAssistants, salesAutomationVsMarketingAutomation, crmErpIntegration, workflowAutomationRoi, howToAutomateABusinessProcess, bpaVsRpaVsWorkflowAutomation, processesSuitableForRpa, howToAutomateBusinessReporting, aiAgentEvaluationChecklist, aiChatbotTesting, aiVoiceAgentTesting, inboundLeadFunnelAudit, ragEvaluation, prepareDocumentsForAiKnowledgeBase, aiVoiceAgentCost, leadQualificationQuestions, howToScopeAnAiProject, aiReadinessAssessmentChecklist, aiImplementationRoadmap, documentExtractionAccuracy, aiGovernanceFramework, customerOnboardingAutomation, aiAutomationMonitoring, aiDemandForecasting].sort((a, b) =>
   b.datePublished.localeCompare(a.datePublished),
 );
 

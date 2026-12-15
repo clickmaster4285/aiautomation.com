@@ -494,7 +494,7 @@ export const aiAgentEvaluationChecklist: BlogArticle = {
   ],
   sources: [
     { label: 'Anthropic: Demystifying evals for AI agents', url: 'https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents', checked: '2026-12-12' },
-    { label: 'Anthropic: Building effective agents', url: 'https://www.anthropic.com/engineering/building-effective-agents', checked: '2026-12-12' },
+    { label: 'Anthropic: Building effective agents', url: 'https://www.anthropic.com/research/building-effective-agents', checked: '2026-12-12' },
     { label: 'Anthropic docs: Define success criteria and build evaluations', url: 'https://platform.claude.com/docs/en/test-and-evaluate/define-success', checked: '2026-12-12' },
     { label: 'OpenAI: Evaluation best practices', url: 'https://developers.openai.com/api/docs/guides/evaluation-best-practices', checked: '2026-12-12' },
     { label: 'OpenAI: Evaluate agent workflows', url: 'https://developers.openai.com/api/docs/guides/agent-evals', checked: '2026-12-12' },

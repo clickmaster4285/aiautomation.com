@@ -234,7 +234,7 @@ const pillar: ServiceContent = {
           columns: [
             'Service Cloud has omni-channel routing, entitlements and Agentforce; smaller teams often start from a shared inbox',
             'Agentforce is billed in Flex Credits per action, per conversation or per user',
-            'For a shared inbox or a help desk that cannot reach your systems, workflows in Zapier, Make or n8n. See [support automation with Zapier](/solutions/customer-support-automation/with-zapier)',
+            'For a shared inbox or a help desk that cannot reach your systems, workflows in Zapier, Make or n8n. See [support automation with Zapier](/platforms/zapier-automation-services)',
           ],
         },
       ],
@@ -564,7 +564,7 @@ const pillar: ServiceContent = {
       tone: 'secondary',
       heading: 'Related Solutions and Guides',
       content: [
-        '• **AI support software:** [AI customer support](/products/ai-customer-support), [AI customer support software](/products/ai-customer-support/ai-customer-support-software), [AI customer service automation](/products/ai-customer-support/ai-customer-service-automation), [AI chatbot software](/products/ai-customer-support/ai-chatbot-software) and [AI voice agent](/products/ai-customer-support/ai-voice-agent).\n• **Channels and assistants:** [AI chatbot development](/services/ai-chatbots), [AI voice agent development](/services/ai-voice-agents) and [AI knowledge assistants](/services/ai-knowledge-assistants).\n• **By platform:** [support automation with Zapier](/solutions/customer-support-automation/with-zapier), [Zapier automation](/platforms/zapier-automation-services), [HubSpot automation](/platforms/hubspot-automation-services) and [n8n automation](/platforms/n8n-automation-services).\n• **Next to support:** [CRM automation](/solutions/crm-automation), [appointment booking automation](/solutions/appointment-booking-automation) and [AI workflow automation](/services/ai-workflow-automation).\n• **Guides:** [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) and [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).',
+        '• **AI support software:** [AI customer support](/products/ai-customer-support), [AI customer support software](/products/ai-customer-support/ai-customer-support-software), [AI customer service automation](/products/ai-customer-support/ai-customer-service-automation), [AI chatbot software](/products/ai-customer-support/ai-chatbot-software) and [AI voice agent](/products/ai-customer-support/ai-voice-agent).\n• **Channels and assistants:** [AI chatbot development](/services/ai-chatbots), [AI voice agent development](/services/ai-voice-agents) and [AI knowledge assistants](/services/ai-knowledge-assistants).\n• **By platform:** support automation with Zapier, [Zapier automation](/platforms/zapier-automation-services), [HubSpot automation](/platforms/hubspot-automation-services) and [n8n automation](/platforms/n8n-automation-services).\n• **Next to support:** [CRM automation](/solutions/crm-automation), [appointment booking automation](/solutions/appointment-booking-automation) and [AI workflow automation](/services/ai-workflow-automation).\n• **Guides:** [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) and [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).',
       ],
     },
 

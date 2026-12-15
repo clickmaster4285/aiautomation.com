@@ -210,7 +210,18 @@ export function ChildPages({ url }: { url: string }) {
     .filter((k) => k.split('/')[1].startsWith('for-'))
     .map(industryCard)
     .filter((c): c is { title: string; href: string } => c !== null);
-  const platforms = keys.filter((k) => k.split('/')[1].startsWith('with-')).map(card);
+  // with-<platform> pages are noindex too (lib/solution-indexing.ts): their cards link to the platform's
+  // /platforms/* service page instead, and platforms without one (Salesforce) are left out.
+  const platformCard = (key: string) => {
+    const c = card(key);
+    if (!isNoindexHref(c.href)) return c;
+    const page = PLATFORMS[key.split('/')[1].slice(5)]?.page;
+    return page ? { ...c, href: `/platforms/${page}` } : null;
+  };
+  const platforms = keys
+    .filter((k) => k.split('/')[1].startsWith('with-'))
+    .map(platformCard)
+    .filter((c): c is { title: string; href: string } => c !== null);
   const name = TOPICS[topic]?.title ?? 'Automation';
   return (
     <>

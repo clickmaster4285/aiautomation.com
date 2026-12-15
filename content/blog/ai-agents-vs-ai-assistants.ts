@@ -351,7 +351,7 @@ export const aiAgentsVsAiAssistants: BlogArticle = {
     { label: 'OpenAI: A practical guide to building agents (15 Jan 2026)', url: 'https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/', checked: '2026-12-11' },
     { label: 'Anthropic: Building effective agents (19 Dec 2024)', url: 'https://www.anthropic.com/research/building-effective-agents', checked: '2026-12-11' },
     { label: 'OpenAI API docs: Function calling', url: 'https://developers.openai.com/api/docs/guides/function-calling', checked: '2026-12-11' },
-    { label: 'Model Context Protocol: What is MCP?', url: 'https://modelcontextprotocol.io/docs/getting-started/intro', checked: '2026-12-11' },
+    { label: 'Model Context Protocol: What is MCP?', url: 'https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro', checked: '2026-12-11' },
     { label: 'OWASP Top 10 for LLM Applications 2025: LLM01 Prompt Injection', url: 'https://genai.owasp.org/llmrisk/llm01-prompt-injection/', checked: '2026-12-11' },
     { label: 'OWASP Top 10 for LLM Applications 2025: LLM06 Excessive Agency', url: 'https://genai.owasp.org/llmrisk/llm062025-excessive-agency/', checked: '2026-12-11' },
     { label: 'EU AI Act, Article 50: Transparency obligations', url: 'https://artificialintelligenceact.eu/article/50/', checked: '2026-12-11' },

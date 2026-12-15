@@ -20,7 +20,7 @@ export const salesAutomationWithSalesforce = {
     ],
     'The Problems This Solves for Salesforce Users': [
       '**Keep Salesforce records accurate without manual entry from reps** Details from forms, email, and calls are written into the right fields automatically, so reps can trust what they see in each record.',
-      '**Capture every lead from every source into Salesforce in real time** Form fills, ad responses, inbound calls, and event signups flow straight into your org the moment they happen, with nothing left in inboxes.',
+      '**Capture every lead from every source into Salesforce as it arrives** Form fills, ad responses, inbound calls, and event signups flow straight into your org, with nothing left sitting in inboxes.',
       '**Enrich records with company and contact data automatically** We add firmographics, job titles, and other useful details to each record before it reaches a rep, so outreach starts informed.',
       '**Route new leads and opportunities to the right rep based on clear criteria** Territory, segment, and ownership rules decide who gets each record, and the assigned rep is notified as soon as it lands.',
       '**Log activities and follow-ups without relying on rep discipline** Emails, calls, and meetings are recorded against the correct contact and opportunity automatically, giving managers a complete activity history.',
@@ -37,24 +37,24 @@ export const salesAutomationWithSalesforce = {
     ],
     'Where to Start: Your First Automation': [
       'Start with the flow that produces the most data-entry pain: usually inbound lead capture, activity logging, or the manual sync between Salesforce and another core system (marketing automation, accounting, or support).',
-      'A single well-scoped Salesforce automation typically produces visible time savings in weeks and becomes the foundation for expanding to adjacent workflows.',
+      'Starting with one well-scoped Salesforce automation lets you see whether it saves time before you commit to more, and it becomes the foundation for expanding to adjacent workflows.',
     ],
     'A Worked Example': [
-      'A B2B sales team captures leads from four sources: web forms, paid ads, inbound calls, and events. Previously, reps entered them into Salesforce manually — with delays, duplicates, and inconsistent fields. After automation: every lead is captured in real time, enriched, deduplicated, scored against fit criteria, routed to the right rep, and logged in Salesforce — with a follow-up task created automatically. Manual entry drops by ~80%, Salesforce reports become trustworthy, and reps get to first contact faster.',
+      'An illustrative example, not a client result: a B2B sales team captures leads from four sources: web forms, paid ads, inbound calls, and events. Reps enter them into Salesforce by hand, with delays, duplicates, and inconsistent fields. With automation, each lead is captured as it arrives, enriched, deduplicated, scored against fit criteria, routed to the right rep, and logged in Salesforce, with a follow-up task created automatically. The aim is that reps stop re-keying leads, reports reflect every source, and first contact happens sooner. How much time that saves depends on your lead volume, which we estimate with you in the audit.',
     ],
     "What This Is and Isn't": [
       'This is automation built around Salesforce as the system of record. It makes sure the right data reaches Salesforce at the right time, from the right sources, without relying on reps to enter it manually.',
       'This is not a replacement for Salesforce or for your sales process. It is the automation layer that keeps Salesforce accurate and your process consistent.',
     ],
 "Built for Salesforce's Realities": [
-      'Real Salesforce orgs have custom objects, validation rules, assignment rules, and integrations that must all be respected. We build automation that works with your org — matching custom fields, respecting validation, and syncing without triggering false errors or duplicate records.',
+      'Real Salesforce orgs have custom objects, validation rules, assignment rules, and integrations that must all be respected. We build automation that works with your org: matching custom fields, respecting validation, and syncing in a way designed to avoid false errors and duplicate records.',
     ],
     'What the Return Looks Like': [
-      'Salesforce users typically see less manual data entry, cleaner reports, faster routing to first contact, better data quality, and more consistent activity logging. The return compounds as more workflows are connected to Salesforce.',
+      'The aims are less manual data entry, cleaner reports, faster routing to first contact, better data quality, and more consistent activity logging. How much of each you see depends on where your data starts, and the return can grow as more workflows are connected to Salesforce.',
     ],
     'Why Clickmasters': [
       '**Custom Salesforce automation designed around your actual objects, fields, and process** We map your org\'s structure and sales stages first, then build workflows that fit the way your team already sells.',
-      '**Respect for your validation rules, assignment rules, and existing configuration** Our automations work within the guardrails your admins have set, so records save cleanly without errors, overrides, or duplicate entries.',
+      '**Respect for your validation rules, assignment rules, and existing configuration** Our automations work within the guardrails your admins have set, so records save within the rules your admins already enforce, without overrides or duplicate entries.',
       '**Integration with marketing, ERP, helpdesk, calendar, email, and custom apps** We connect the platforms around your org through APIs and native connectors, so sales data moves without exports or manual uploads.',
       '**Enrichment, scoring, and routing that reflect how your team sells** Qualification and assignment logic mirrors your territories, segments, and priorities, so reps receive prospects they are well placed to close.',
       '**Monitoring and iteration so automations stay reliable as your Salesforce org evolves** We watch for failed syncs and rule conflicts after launch, then adjust workflows as fields, objects, and processes change.',
@@ -92,7 +92,7 @@ export const salesAutomationWithSalesforce = {
     {
       question: 'How long does a Salesforce automation project take?',
       answer:
-        'A single well-scoped workflow can often go live in 1–2 weeks. Multi-system automations with several integrations typically take 3–6 weeks depending on complexity.',
+        'It depends on how many systems are involved and how clean the existing data is. A single workflow is quicker than a multi-system build, and the written quote after the free audit gives the timeline for your specific scope.',
     },
     {
       question: 'What affects Salesforce automation cost?',
@@ -103,22 +103,19 @@ export const salesAutomationWithSalesforce = {
 
   relatedSolutions: [
     {
-      slug: 'sales-automation/for-accounting-firms',
-      title: 'Sales Automation for Accounting Firms',
-      description:
-        'Automate client acquisition and proposal follow-ups for accounting firms.',
+      slug: 'crm-automation/with-salesforce',
+      title: 'CRM Automation with Salesforce',
+      description: 'Keep Salesforce records accurate, enriched and in sync with the tools around it.',
     },
     {
-      slug: 'sales-automation/for-construction',
-      title: 'Sales Automation for Construction',
-      description:
-        'Automate bid requests, quote follow-ups, and pipeline updates for construction firms.',
+      slug: 'lead-generation-automation/with-salesforce',
+      title: 'Lead Generation Automation with Salesforce',
+      description: 'Capture, qualify and route leads inside the Salesforce org your team already uses.',
     },
     {
-      slug: 'sales-automation/for-ecommerce',
-      title: 'Sales Automation for Ecommerce',
-      description:
-        'Automate lead capture, order follow-ups, and customer outreach for ecommerce.',
+      slug: 'marketing-automation/with-salesforce',
+      title: 'Marketing Automation with Salesforce',
+      description: 'Behavior-driven campaigns and reporting connected to your Salesforce data.',
     },
   ],
 
@@ -139,9 +136,9 @@ export const salesAutomationWithSalesforce = {
               industry: 'Sales + Salesforce',
               triggerLabel: 'New Sales Lead',
               actionLabels: ['Enrich & Qualify', 'Create Opportunity', 'Assign to Rep'],
-              metricValue: '1,200',
-              metricLabel: 'sales events synced to Salesforce this month',
-              submetric: '60% less manual data entry',
+              metricValue: 'Live',
+              metricLabel: 'sales events synced to Salesforce',
+              submetric: 'Illustrative mock-up',
               platform: 'Sales Automation + Salesforce',
               accent: '#00A1E0',
             },

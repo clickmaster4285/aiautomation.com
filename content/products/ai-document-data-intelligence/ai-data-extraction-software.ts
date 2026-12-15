@@ -68,12 +68,13 @@ export const aiDataExtractionSoftwareKeywords = [
 
 // Contextual internal links used in the copy below (all indexable).
 export const internalLinks = [
+  { anchor: 'document extraction accuracy', href: '/blog/document-extraction-accuracy', section: 'Why Extracted Values Are Never Trusted Automatically' },
   { anchor: 'AI document and data intelligence', href: '/products/ai-document-data-intelligence', section: 'What Is AI Data Extraction Software?' },
   { anchor: 'intelligent document processing', href: '/products/ai-document-data-intelligence/intelligent-document-processing', section: 'What Is AI Data Extraction Software?' },
   { anchor: 'AI OCR software', href: '/products/ai-document-data-intelligence/ai-ocr-software', section: 'From Document to Data Model (explainer); PDF Data Extraction (extras)' },
   { anchor: 'AI workflow automation', href: '/services/ai-workflow-automation', section: 'What Our Automated Data Extraction Software Does (features intro)' },
   { anchor: 'supplier invoice processing workflow', href: '/products/ai-finance-accounting/ai-invoice-processing-software', section: 'Where the Model Reads and Where Rules Check; Invoices and Bank Statements' },
-  { anchor: 'document automation with Airtable', href: '/solutions/document-automation/with-airtable', section: 'Spreadsheet Data Extraction and Normalization (spotlight)' },
+  { anchor: 'document automation with Airtable', href: '/platforms/airtable-automation-services', section: 'Spreadsheet Data Extraction and Normalization (spotlight)' },
   { anchor: 'AI order processing automation', href: '/products/ai-ecommerce-automation/ai-order-processing-automation', section: 'Purchase Order Data Extraction Into Your ERP' },
   { anchor: 'AI bookkeeping software', href: '/products/ai-finance-accounting/ai-bookkeeping-software', section: 'Invoice and Bank Statement Extraction' },
   { anchor: 'AI contract analysis', href: '/products/ai-document-data-intelligence/ai-contract-analysis', section: 'Contracts, Shipping Documents and Forms' },
@@ -277,7 +278,7 @@ export const aiDataExtractionSoftware: ProductPageContent = {
     heading: 'Spreadsheet Data Extraction and Normalization',
     paragraphs: [
       'Not all extraction starts with a PDF. Many teams receive their data as spreadsheets: a weekly stock count from each warehouse, a price list from a supplier, a partner’s monthly sales export. Every file uses its own column names, date formats and spellings, and someone spends hours reshaping them before they can be imported anywhere.',
-      'We build workflows that map each incoming layout to your standard, clean the values, remove duplicates and flag rows that fail validation, then load the result into the destination system. Before a database import, column types are checked and codes are standardized to your own lists, and the import runs only when the file passes, so a bad row never half-loads a batch. Where a team prefers to check records in a shared base before they move on, [document automation with Airtable](/solutions/document-automation/with-airtable) gives them a structured place to review and approve them.',
+      'We build workflows that map each incoming layout to your standard, clean the values, remove duplicates and flag rows that fail validation, then load the result into the destination system. Before a database import, column types are checked and codes are standardized to your own lists, and the import runs only when the file passes, so a bad row never half-loads a batch. Where a team prefers to check records in a shared base before they move on, [document automation with Airtable](/platforms/airtable-automation-services) gives them a structured place to review and approve them.',
     ],
     points: [
       { title: 'Column Mapping', description: '“Qty on hand”, “Stock” and “Units” from different senders are mapped to one field, and unfamiliar columns are flagged.' },
@@ -361,7 +362,7 @@ export const aiDataExtractionSoftware: ProductPageContent = {
       accentWords: 3,
       paragraphs: [
         'An extracted value is a claim about a document, not a fact. A model can misread a digit, pick the wrong date when a page has three, or fill a field with something plausible that the document does not contain. Schema-constrained output only guarantees the shape of the answer. So every workflow we build checks values before they are written anywhere, and the checks are rules you can read, not more AI.',
-        'Confidence scores help decide what a person sees. Document AI services return them per field. Microsoft describes field confidence as an estimated probability between 0 and 1 and suggests using it to accept a prediction automatically or flag it for human review, and Google’s Custom Extractor gives a confidence score per extracted value that can trigger manual review when it is low. When a language model is called directly, the workflow has to establish confidence itself, through rules, cross-checks against your records or a second extraction pass. Either way, the threshold is a business decision: lower for a mailing list, higher for anything that pays a supplier.',
+        'Confidence scores help decide what a person sees. Document AI services return them per field. Microsoft describes field confidence as an estimated probability between 0 and 1 and suggests using it to accept a prediction automatically or flag it for human review, and Google’s Custom Extractor gives a confidence score per extracted value that can trigger manual review when it is low. When a language model is called directly, the workflow has to establish confidence itself, through rules, cross-checks against your records or a second extraction pass. Either way, the threshold is a business decision: lower for a mailing list, higher for anything that pays a supplier. A confidence score is not proof of accuracy, so test it on your own documents first; our guide to [document extraction accuracy](/blog/document-extraction-accuracy) shows how.',
         'Review needs its own home, too. Amazon’s built-in human review service, Augmented AI, entered maintenance mode in July 2026 and no longer accepts new customers. We build review into tools your team already uses, so it does not depend on one vendor’s queue, and every correction is logged with who made it and when.',
       ],
       points: [

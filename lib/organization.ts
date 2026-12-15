@@ -1,4 +1,5 @@
 import { PHONES, SALES_EMAIL, SITE_NAME, SITE_URL } from "@/lib/site-contact";
+import { COMPANY_FACTS } from "@/lib/company-facts";
 
 // One Organization entity for the whole site. Other JSON-LD nodes point at
 // ORGANIZATION_ID instead of repeating a second Organization.
@@ -8,7 +9,7 @@ import { PHONES, SALES_EMAIL, SITE_NAME, SITE_URL } from "@/lib/site-contact";
 
 // Brand name in structured data (SEO ticket PF-02). SITE_NAME ("Clickmasters AI Automation") stays the
 // visible site name elsewhere and is listed as an alternate name.
-export const BRAND_NAME = "ClickMasters";
+export const BRAND_NAME = COMPANY_FACTS.brandName;
 
 export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
@@ -34,18 +35,19 @@ export function organizationNode() {
       "@id": `${SITE_URL}/#logo`,
       url: `${SITE_URL}/images/logo.png`,
     },
-    description:
-      "Clickmasters AI Automation is an AI automation agency that designs, builds and maintains AI agents, workflow automations and system integrations for businesses.",
+    description: COMPANY_FACTS.description,
     email: SALES_EMAIL,
+    // Confirmed by the owner (15 Dec 2026), see lib/company-facts.ts.
+    foundingDate: COMPANY_FACTS.foundingYear,
     founder: {
       "@type": "Person",
-      name: "Amjad Khan",
-      jobTitle: "Founder and CEO",
+      name: COMPANY_FACTS.founder.name,
+      jobTitle: COMPANY_FACTS.founder.jobTitle,
     },
     parentOrganization: {
       "@type": "Organization",
-      name: "Clickmasters",
-      url: "https://clickmasters.pk/",
+      name: COMPANY_FACTS.parentName,
+      url: COMPANY_FACTS.parentUrl,
     },
     contactPoint: PHONES.map((phone) => ({
       "@type": "ContactPoint",

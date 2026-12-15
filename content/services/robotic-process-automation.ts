@@ -390,7 +390,7 @@ export const roboticProcessAutomation: ServiceContent = {
           title: 'SS&C Blue Prism',
           columns: [
             'Large organizations wanting governed "digital workers", deployed on-premises, in the cloud or as a managed service.',
-            'Built for enterprise programmes; no published price. Its Next Generation product has been renamed WorkHQ.',
+            'Built for enterprise programs; no published price. Its Next Generation product has been renamed WorkHQ.',
           ],
         },
         {
@@ -670,7 +670,7 @@ export const roboticProcessAutomation: ServiceContent = {
       heading: 'When We Are Not the Right Fit',
       content: [
         'We would rather say no early than build a bot that breaks every week. We are probably not the right partner if:',
-        '• **The systems already have APIs.** We will build an [integration](/services/data-and-integration) instead, and tell you why.\n• **You want a bot to get around a site\'s terms.** We do not automate access that a portal or platform prohibits, or scrape data you are not entitled to.\n• **You need an enterprise automation center of excellence.** Programmes with hundreds of bots and their own governance teams need a large RPA partner.\n• **The screens change every few weeks.** The bot would cost more to maintain than the work it saves.\n• **You want bots to make decisions about customers or staff.** Bots prepare and record the work; people decide.',
+        '• **The systems already have APIs.** We will build an [integration](/services/data-and-integration) instead, and tell you why.\n• **You want a bot to get around a site\'s terms.** We do not automate access that a portal or platform prohibits, or scrape data you are not entitled to.\n• **You need an enterprise automation center of excellence.** Programs with hundreds of bots and their own governance teams need a large RPA partner.\n• **The screens change every few weeks.** The bot would cost more to maintain than the work it saves.\n• **You want bots to make decisions about customers or staff.** Bots prepare and record the work; people decide.',
       ],
     },
 
@@ -791,7 +791,7 @@ export const roboticProcessAutomation: ServiceContent = {
         {
           title: 'Which RPA platform should a business choose?',
           description:
-            'The one that fits your systems, volumes, security rules and team. Power Automate is often natural for Microsoft 365 businesses; UiPath, Automation Anywhere and Blue Prism suit larger programmes; coded automation suits developer teams. If you already pay for a platform, start there.',
+            'The one that fits your systems, volumes, security rules and team. Power Automate is often natural for Microsoft 365 businesses; UiPath, Automation Anywhere and Blue Prism suit larger programs; coded automation suits developer teams. If you already pay for a platform, start there.',
         },
         {
           title: 'When should a business use API integration instead of RPA?',

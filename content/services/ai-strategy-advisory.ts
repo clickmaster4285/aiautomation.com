@@ -28,9 +28,9 @@ export const aiStrategyAdvisory: ServiceContent = {
   ogImage: `${IMG}/og.webp`,
   title: 'AI Strategy Consulting & Advisory Services | Clickmasters',
   metaDescription:
-    'AI strategy consulting for small and mid-sized businesses: where AI pays off, which tools fit, an AI use policy and one measured first project.',
+    'AI consulting services for small and mid-sized businesses: where AI pays off, which tools fit, an AI use policy and one measured first project.',
   keywords:
-    'ai strategy consulting, ai strategy advisory, ai consulting services, ai consultant, ai consulting companies, ai consulting for small business, ai readiness assessment, ai roadmap, ai use policy, ai governance for small business',
+    'ai strategy consulting, ai strategy advisory, ai consulting services, ai consultant, ai consulting companies, ai consulting for small business, ai roadmap consulting, ai use policy, ai governance for small business',
   sections: [
     // ========== HERO ==========
     {
@@ -223,6 +223,7 @@ export const aiStrategyAdvisory: ServiceContent = {
       content: [
         'Every idea goes through the same five questions, in this order. Most ideas leave the list at the first two, and that is a good result: it saves money and keeps attention on the few that matter. The ones that remain are scored on value, feasibility, risk and effort, with your own volumes and costs.',
         'Two questions often surprise clients. "Could a rule do it?" sends many ideas to plain [workflow automation](/services/ai-workflow-automation), which is cheaper and more predictable than AI. And "Does a tool you already pay for do it?" often finds AI features already included in licences you hold.',
+        'If you want to score your own processes first, our [AI readiness assessment checklist](/blog/ai-readiness-assessment-checklist) sets out 25 questions, the scoring and the four gates we use.',
       ],
       figure: fig(
         'readiness-questions',
@@ -361,7 +362,7 @@ export const aiStrategyAdvisory: ServiceContent = {
       tone: 'ink',
       heading: 'AI Governance, Policy and Training for Small Businesses',
       content: [
-        'Governance for a small business does not need a committee. It needs a short policy people follow, a list of approved tools, clear rules about data, and training. We build these with you and keep them proportionate to your size and risk.',
+        'Governance for a small business does not need a committee. It needs a short policy people follow, a list of approved tools, clear rules about data, and training. We build these with you and keep them proportionate to your size and risk. For the full method, with a register template, risk tiers and a 30-day starting plan, see our guide to building an [AI governance framework](/blog/ai-governance-framework-growing-businesses).',
         '• **AI use policy:** one or two pages. It covers which tools are approved, what data must never go into them, when a person must review AI output before it is used, and who to ask.\n• **Approved tools and accounts:** business accounts with suitable data terms instead of personal free accounts, set up and owned by the business.\n• **Data rules:** which customer, staff and financial data may be processed, where, and for how long, aligned with your existing [data and integration](/services/data-and-integration) set-up.\n• **Training (AI literacy):** a practical session for the people affected, covering what the tools do well, where they fail, how to check output and what the policy says.\n• **A register:** a simple list of the AI systems in use, their owner, the data they touch and when they were last reviewed.',
         'Several frameworks and rules shape this work. We use them as references and do not claim certification:',
         '• **NIST AI Risk Management Framework:** a voluntary US framework (version 1.0, January 2023) organised into four functions, Govern, Map, Measure and Manage, with a Generative AI Profile (NIST AI 600-1, July 2024). NIST says version 1.0 is being revised.\n• **ISO/IEC 42001:** the international standard for an AI management system, which organisations can be certified against. Most small businesses do not need certification, but its structure is a useful checklist.\n• **EU AI Act, Article 4 (AI literacy):** as amended by Regulation (EU) 2026/1744 (in force 27 July 2026), providers and deployers of AI systems must "take measures to support the development of AI literacy" of their staff and others using AI systems on their behalf. The amendment softened the duty but did not remove it, and it applies to businesses that use AI, not only to those that build it.\n• **GDPR and UK GDPR, Article 35:** processing that uses new technologies and is likely to result in a high risk to people\'s rights needs a data protection impact assessment before it starts. Many AI uses involving personal data meet that test, so we flag them for an assessment early.\n• **AI in hiring:** New York City\'s Local Law 144 requires a bias audit and candidate notice before automated employment decision tools are used. Colorado\'s new automated decision-making law (SB 26-189) is due to take most effect on 1 January 2027, subject to a pending court challenge. If AI touches hiring or other consequential decisions, we recommend legal advice.',
@@ -540,7 +541,7 @@ export const aiStrategyAdvisory: ServiceContent = {
       tone: 'secondary',
       heading: 'Related Services and Guides',
       content: [
-        '• **Building what the strategy recommends:** [AI automation](/services/ai-automation), [AI workflow automation](/services/ai-workflow-automation), [business process automation services](/services/business-process-automation), [robotic process automation](/services/robotic-process-automation) and [AI reporting automation](/services/ai-reporting-automation).\n• **AI agents and assistants:** [AI agents and assistants](/services/ai-agents-and-assistants), [AI agent development](/services/ai-agent-development), [AI knowledge assistants](/services/ai-knowledge-assistants) and [AI chatbot development](/services/ai-chatbots).\n• **Custom and data work:** [custom AI development](/services/custom-ai-development), [data and integration](/services/data-and-integration), [AI integration services](/products/general-ai-automation/ai-integration-services) and [AI process optimization](/products/general-ai-automation/ai-process-optimization).\n• **Guides:** [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) and [workflow automation ROI](/blog/workflow-automation-roi).',
+        '• **Building what the strategy recommends:** [AI automation](/services/ai-automation), [AI workflow automation](/services/ai-workflow-automation), [business process automation services](/services/business-process-automation), [robotic process automation](/services/robotic-process-automation) and [AI reporting automation](/services/ai-reporting-automation).\n• **AI agents and assistants:** [AI agents and assistants](/services/ai-agents-and-assistants), [AI agent development](/services/ai-agent-development), [AI knowledge assistants](/services/ai-knowledge-assistants) and [AI chatbot development](/services/ai-chatbots).\n• **Custom and data work:** [custom AI development](/services/custom-ai-development), [data and integration](/services/data-and-integration), [AI integration services](/products/general-ai-automation/ai-integration-services) and [AI process optimization](/products/general-ai-automation/ai-process-optimization).\n• **Guides:** [AI implementation roadmap](/blog/ai-implementation-roadmap), how to write [a one-page AI project brief](/blog/how-to-scope-an-ai-project), [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) and [workflow automation ROI](/blog/workflow-automation-roi).',
       ],
     },
 
@@ -565,9 +566,9 @@ export const aiStrategyAdvisory: ServiceContent = {
             'They need a short one. Without it, small businesses tend to buy tools before knowing what to use them for, or staff use free tools with company data. A focused engagement gives a few clear decisions and a policy, and often shows that some ideas need a simple rule or a feature you already pay for, not AI.',
         },
         {
-          title: 'What is an AI readiness assessment?',
+          title: 'Do you run AI readiness assessments?',
           description:
-            'It checks whether a business is ready to use AI for specific processes: whether the work is frequent enough, whether the data exists and is reachable, whether systems can be connected, whether staff and policies are in place, and what could go wrong. We do it process by process rather than as a single company-wide score.',
+            'Yes, as part of a strategy engagement. We score each process you are considering with your team, using evidence rather than opinion, and the result is an order of work: one measured pilot, the fix that unblocks the next idea, and the policy you need. You can also run the checklist yourself first and bring the results to the free audit.',
         },
         {
           title: 'How do you decide which AI ideas to pursue?',

@@ -42,7 +42,7 @@ const pillar: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Agents: Real Examples, Use Cases and How to Choose the First Task',
+      heading: 'AI Agents: Worked Examples, Use Cases and How to Choose the First Task',
       subheading:
         'An AI agent is given a goal and a set of tools, and decides its own next step until the task is finished or it needs a person. That is what separates it from a chatbot, which answers, and a workflow, which follows the path you drew. This page shows what AI agents do well in each department and industry, how to tell a real agent from a relabelled one, how to choose the first task, and what the research says about how reliable they are.',
       stats: [
@@ -50,7 +50,7 @@ const pillar: ServiceContent = {
         { label: 'BEST FOR', value: 'Varied tasks across a few systems' },
         { label: 'CONTROL', value: 'Approval on anything risky' },
         { label: 'START', value: 'Free audit before anything is built' },
-      ],
+      ],                                                                                                                                                                     
       ctas: [
         { text: 'Book a Free Automation Audit', link: '/free-automation-audit', primary: true },
         { text: 'See AI agent development', link: '/services/ai-agent-development' },

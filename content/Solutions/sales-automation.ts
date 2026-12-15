@@ -194,7 +194,7 @@ const pillar: ServiceContent = {
           columns: [
             'Deal workflows, tasks and sequences; quotes from deals, including a "create quote" workflow action',
             'Sequences need Sales Hub or Service Hub Professional or Enterprise, with daily send limits per seat. The newer quotes tool sits in Revenue Hub; Sales Hub keeps legacy quotes',
-            'Approvals with context, handoff to finance and delivery, data from other systems. See [HubSpot sales automation](/solutions/sales-automation/with-hubspot)',
+            'Approvals with context, handoff to finance and delivery, data from other systems. See [HubSpot sales automation](/platforms/hubspot-automation-services)',
           ],
         },
         {
@@ -202,7 +202,7 @@ const pillar: ServiceContent = {
           columns: [
             'Flow for record-triggered and scheduled automation, approval processes, and quoting',
             'Support for Workflow Rules and Process Builder ended on 31 December 2025, so older automations should move to Flow. Salesforce CPQ is no longer sold to new customers; Revenue Cloud Advanced is its successor, and existing CPQ customers are supported',
-            'Migrating old rules to Flow, ERP handoff, renewal and approval logic. See [sales automation with Salesforce](/solutions/sales-automation/with-salesforce)',
+            'Migrating old rules to Flow, ERP handoff, renewal and approval logic. See sales automation with Salesforce',
           ],
         },
         {
@@ -262,7 +262,7 @@ const pillar: ServiceContent = {
       content: [
         'Take an equipment distributor with twelve reps on Salesforce, a price list in a spreadsheet and an ERP for orders. Quotes are built by copying old ones, discounts are approved by text message, and the warehouse often hears about a large order after the customer has started asking where it is.',
         '1. **Meeting brief:** before each customer meeting, the rep gets the account\'s open quotes, last orders and open service cases.\n2. **Follow-up:** after the meeting, a recap with the agreed next steps is drafted for the rep to edit and send, and the follow-up task is set.\n3. **Quote:** the quote is built in Salesforce from the current price book, with freight and lead times added from the ERP.\n4. **Approval:** discounts above each rep\'s limit go to the sales manager with the margin and the customer\'s history; above a second limit, to the director. Approvals and reasons are recorded on the deal.\n5. **Signature:** the approved quote goes for e-signature; reminders go out if it is not signed.\n6. **Handoff:** when it is signed, the order is created in the ERP, the warehouse is alerted for large orders, and the first invoice is raised from the same data.\n7. **Renewal:** service contracts get a renewal reminder to the account owner 90 days before they end.',
-        'Reps quote from one price book, managers approve with the facts in front of them, and the warehouse hears about orders as soon as they are signed. The same pattern suits [SaaS companies](/industries/ai-automation-for-saas) and [professional services firms](/industries/ai-automation-for-professional-services). This example is an illustration, not a client case. For Salesforce specifics, see [sales automation with Salesforce](/solutions/sales-automation/with-salesforce).',
+        'Reps quote from one price book, managers approve with the facts in front of them, and the warehouse hears about orders as soon as they are signed. The same pattern suits [SaaS companies](/industries/ai-automation-for-saas) and [professional services firms](/industries/ai-automation-for-professional-services). This example is an illustration, not a client case. For Salesforce specifics, see sales automation with Salesforce.',
       ],
     },
 
@@ -287,7 +287,7 @@ const pillar: ServiceContent = {
       tone: 'ink',
       heading: 'Automated Sales Email and LinkedIn: Sending Rules You Cannot Ignore',
       content: [
-        'Automated follow-up is only useful if it reaches the inbox and does not put your domain or accounts at risk. The rules most of our clients meet, as of December 2026:',
+        'Automated follow-up is only useful if it reaches the inbox and does not put your domain or accounts at risk. The rules most businesses doing this meet, as of December 2026:',
         '• **Gmail and Yahoo.** Since February 2024, every sender needs SPF or DKIM authentication and must keep spam complaints below 0.3%. Bulk senders also need DMARC and one-click unsubscribe for marketing messages, and Yahoo expects unsubscribes honoured within two days. Google stepped up enforcement in November 2025, including rejecting non-compliant mail.\n• **Microsoft Outlook.** Since 5 May 2025, domains sending more than 5,000 emails a day to Outlook.com addresses must pass SPF, DKIM and DMARC, or their mail goes to junk and may be rejected.\n• **United States.** The FTC says CAN-SPAM makes no exception for business-to-business email: no misleading headers or subject lines, a physical address, a clear way to opt out, and opt-outs honoured within ten business days.\n• **United Kingdom.** The ICO says the PECR email marketing consent rules do not apply to limited companies, but they do apply to sole traders and some partnerships, every email must identify you and offer an opt-out, and UK GDPR still covers named people\'s data.\n• **Germany.** Under section 7 of the Unfair Competition Act (UWG), email advertising needs prior express consent, with no general business-to-business exception.\n• **LinkedIn.** LinkedIn\'s User Agreement, effective 3 November 2025, prohibits bots and other unauthorised automated methods to add contacts, send messages or drive engagement, and tools that scrape the service.',
         'Our defaults: automated emails go to people in an active conversation or who asked to hear from you, follow-ups stop on reply, meeting or opt-out, sending volumes stay within limits, and we do not automate LinkedIn. Your legal adviser confirms the rules for your markets. We do not provide legal advice.',
       ],
@@ -563,7 +563,7 @@ const pillar: ServiceContent = {
       tone: 'secondary',
       heading: 'Related Solutions and Guides',
       content: [
-        '• **Sales automation by CRM:** [HubSpot](/solutions/sales-automation/with-hubspot) and [Salesforce](/solutions/sales-automation/with-salesforce).\n• **AI sales software:** [AI sales CRM](/products/ai-sales-crm), [AI sales automation software](/products/ai-sales-crm/ai-sales-automation-software), [AI sales assistant](/products/ai-sales-crm/ai-sales-assistant) and [AI lead management software](/products/ai-sales-crm/ai-lead-management-software).\n• **Before and after the deal:** [lead generation automation](/solutions/lead-generation-automation), [CRM automation](/solutions/crm-automation), [appointment booking automation](/solutions/appointment-booking-automation), [document automation](/solutions/document-automation), [invoice automation](/solutions/invoice-automation) and [marketing automation](/solutions/marketing-automation).\n• **The wider service:** [business growth automation](/services/business-growth-automation) and [AI lead generation](/services/ai-lead-generation).\n• **Platforms and guides:** [HubSpot automation](/platforms/hubspot-automation-services), [GoHighLevel automation](/platforms/gohighlevel-automation-services), [n8n automation](/platforms/n8n-automation-services), [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make) and [sales automation vs marketing automation](/blog/sales-automation-vs-marketing-automation).',
+        '• **Sales automation by CRM:** HubSpot and Salesforce.\n• **AI sales software:** [AI sales CRM](/products/ai-sales-crm), [AI sales automation software](/products/ai-sales-crm/ai-sales-automation-software), [AI sales assistant](/products/ai-sales-crm/ai-sales-assistant) and [AI lead management software](/products/ai-sales-crm/ai-lead-management-software).\n• **Before and after the deal:** [lead generation automation](/solutions/lead-generation-automation), [CRM automation](/solutions/crm-automation), [appointment booking automation](/solutions/appointment-booking-automation), [document automation](/solutions/document-automation), [invoice automation](/solutions/invoice-automation) and [marketing automation](/solutions/marketing-automation).\n• **The wider service:** [business growth automation](/services/business-growth-automation) and [AI lead generation](/services/ai-lead-generation).\n• **Platforms and guides:** [HubSpot automation](/platforms/hubspot-automation-services), [GoHighLevel automation](/platforms/gohighlevel-automation-services), [n8n automation](/platforms/n8n-automation-services), [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make) and [sales automation vs marketing automation](/blog/sales-automation-vs-marketing-automation).',
       ],
     },
 

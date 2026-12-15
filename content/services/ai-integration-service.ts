@@ -15,10 +15,7 @@ export const aiIntegrationServices: ServiceContent = {
       content: [
         'Clickmasters integrates AI directly into the tools your business already runs on. Most companies have AI sitting in a separate browser tab used manually, disconnected from where work actually happens. Real AI integration wires the model into your CRM, help desk, email, and workflows so it reads context and takes action automatically: no copy-paste, no separate tool to remember to open. This page explains what AI integration really means, why it is where the return lives, what we connect, and how we keep it secure and accurate.'
       ],
-      stats: [
-        { label: 'PROJECTS', value: '100+' },
-        { label: 'CLIENTS', value: '50+' }
-      ],
+      // Unconfirmed per-service PROJECTS/CLIENTS stats removed (15 Dec 2026); company facts live in lib/company-facts.ts.
       ctas: [
         { text: 'Book a Free Audit', link: '/free-automation-audit', primary: true },
         { text: 'View Work', link: '/work', primary: false }

@@ -3,15 +3,17 @@
 // Source: "Homepage Developer Handover — clickmastersaiautomation.com" (11 Nov 2026), section 4.
 // Use the copy exactly as written. Do not add superlatives ("best", "trusted", "expert"),
 // counters, statistics, case studies or testimonials that are not approved in `signOff`.
+// Company facts (founding year, projects delivered) come from lib/company-facts.ts.
+
+import { COMPANY_FACTS, COMPANY_FACTS_LINE } from '@/lib/company-facts';
 
 // ── OWNER SIGN-OFF (handover section 5) ──
 // Each flag stays `false` until the business owner confirms the item.
 // While a flag is `false`, the statement that depends on it is left out of the page.
 export const signOff = {
-  // S-3: "Part of Clickmasters, a digital agency operating for 13 years" and the
-  // relationship between the two businesses. Controls the hero trust line.
-  // (The "part of Clickmasters" FAQ was approved separately and is always shown.)
-  parentAgencyYears: false,
+  // S-3 was "Part of Clickmasters, a digital agency operating for 13 years". Replaced on 15 Dec 2026
+  // by the owner-confirmed facts in lib/company-facts.ts (founded in 2022, 1,000+ projects delivered),
+  // which the hero trust line now always shows. Do not reintroduce a years-in-business figure.
   // S-7: "You own every system we build". Controls the hero intro clause.
   // (The "Who owns the automation" FAQ was approved separately and is always shown.)
   ownershipTerms: false,
@@ -45,13 +47,11 @@ export const homepageData = {
     headline: 'AI Automation Agency',
     headlineAccent: 'for Sales, Support and Operations Teams',
     subheading: signOff.ownershipTerms
-      ? 'Clickmasters AI Automation is an AI automation agency for growing businesses in the USA, the UK and Pakistan. Through our AI automation services, we design, build and maintain AI agents, workflow automations and system integrations on n8n, Make, Zapier, HubSpot and Salesforce, and you own every system we build.'
-      : 'Clickmasters AI Automation is an AI automation agency for growing businesses in the USA, the UK and Pakistan. Through our AI automation services, we design, build and maintain AI agents, workflow automations and system integrations on n8n, Make, Zapier, HubSpot and Salesforce, and you own every system we build.',
+      ? 'Clickmasters AI Automation is an AI automation agency for growing businesses in the USA, the UK and Pakistan. We design, build and maintain AI agents, workflow automations and system integrations on n8n, Make, Zapier, HubSpot and Salesforce, and you own every system we build.'
+      : 'Clickmasters AI Automation is an AI automation agency for growing businesses in the USA, the UK and Pakistan. We design, build and maintain AI agents, workflow automations and system integrations on n8n, Make, Zapier, HubSpot and Salesforce, and you own every system we build.',
     cta: { text: 'Book a Free Automation Audit', link: AUDIT_URL, primary: true },
     secondaryCta: { text: 'See Our Services', link: '/services', primary: false },
-    note: signOff.parentAgencyYears
-      ? 'Part of Clickmasters, a digital agency operating for 13 years.'
-      : undefined,
+    note: COMPANY_FACTS_LINE,
   },
 
   // ── 4.2 MARQUEE ──
@@ -83,7 +83,7 @@ export const homepageData = {
     label: 'What We Build',
     heading: 'AI automation services',
     subheading:
-      'Our AI automation agency services cover the full cycle: finding the right processes, building the automation, connecting it to your systems and maintaining it after launch. They are AI automation services for businesses of any size, from one workflow to work across several departments.',
+      'We cover the full cycle: finding the right processes, building the automation, connecting it to your systems and maintaining it after launch, for businesses of any size, from one workflow to work across several departments.',
     items: [
       {
         title: 'AI Workflow Automation',
@@ -106,7 +106,7 @@ export const homepageData = {
       {
         title: 'AI Chatbots and Customer Support',
         description:
-          'Our AI automation agency chatbot builds answer common questions, resolve routine issues and route complex tickets to the right person.',
+          'The chatbots we build answer common questions, resolve routine issues and route complex tickets to the right person.',
         link: '/services/ai-chatbots',
       },
       {
@@ -412,7 +412,7 @@ export const homepageData = {
       {
         question: 'How much do AI automation services cost?',
         answer:
-          'AI automation agency pricing depends on the number of workflows, the systems involved and how much AI decision-making is needed. After the free audit you receive a written quote that lists the scope, deliverables, platform and usage costs, and support terms.',
+          'Pricing depends on the number of workflows, the systems involved and how much AI decision-making is needed. After the free audit you receive a written quote that lists the scope, deliverables, platform and usage costs, and support terms.',
       },
       {
         question: 'Do you offer AI automation services for small businesses?',
@@ -442,7 +442,7 @@ export const homepageData = {
       {
         question: 'Is Clickmasters AI Automation part of Clickmasters?',
         answer:
-          'Yes. Clickmasters AI Automation is the AI automation practice of Clickmasters, a digital marketing and software agency founded by Amjad Khan and based in Pakistan. We work remotely with businesses in the United States and United Kingdom.',
+          `Yes. Clickmasters AI Automation is the AI automation practice of Clickmasters, a ${COMPANY_FACTS.agencyType} founded by Amjad Khan in ${COMPANY_FACTS.foundingYear} and based in Pakistan, with ${COMPANY_FACTS.projectsDeliveredText}. We work remotely with businesses in the United States and United Kingdom.`,
       },
     ],
   },

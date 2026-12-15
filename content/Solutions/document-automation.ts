@@ -106,7 +106,6 @@ const pillar: ServiceContent = {
           description:
             'Contracts assembled from approved clauses, with conditional sections by service, region or deal size, and changes outside the template flagged for review.',
           icon: 'FileText',
-          link: '/products/ai-document-data-intelligence/ai-contract-analysis',
         },
         {
           title: 'HR Letters and Onboarding Packs',
@@ -226,7 +225,7 @@ const pillar: ServiceContent = {
           columns: [
             'HubSpot quotes from deals, with signatures and payments on Revenue Hub Professional or Enterprise; Salesforce Document Generation from Word and PowerPoint templates',
             'Templates live inside the CRM and suit sales documents best',
-            'Non-sales documents, approvals outside the CRM and filing. See [Salesforce document automation](/solutions/document-automation/with-salesforce)',
+            'Non-sales documents, approvals outside the CRM and filing. See Salesforce document automation',
           ],
         },
       ],
@@ -567,7 +566,7 @@ const pillar: ServiceContent = {
       tone: 'secondary',
       heading: 'Related Solutions and Guides',
       content: [
-        '• **Document automation by platform:** [Salesforce](/solutions/document-automation/with-salesforce), [Airtable](/solutions/document-automation/with-airtable) and [self-hosted n8n](/solutions/document-automation/with-n8n).\n• **Reading documents:** [AI document processing software](/products/ai-document-data-intelligence/ai-document-processing-software), [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing), [AI OCR software](/products/ai-document-data-intelligence/ai-ocr-software), [AI contract analysis](/products/ai-document-data-intelligence/ai-contract-analysis) and the [document and data intelligence](/products/ai-document-data-intelligence) range.\n• **Next to document automation:** [invoice automation](/solutions/invoice-automation), [CRM automation](/solutions/crm-automation), [reporting automation](/solutions/reporting-automation) and [business process automation](/solutions/business-process-automation).\n• **Services:** [robotic process automation](/services/robotic-process-automation), [AI workflow automation](/services/ai-workflow-automation) and [data and integration](/services/data-and-integration).\n• **Platforms and guides:** [n8n automation](/platforms/n8n-automation-services), [Airtable automation](/platforms/airtable-automation-services) and [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).',
+        '• **Document automation by platform:** Salesforce, Airtable and self-hosted n8n.\n• **Reading documents:** [AI document processing software](/products/ai-document-data-intelligence/ai-document-processing-software), [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing), [AI OCR software](/products/ai-document-data-intelligence/ai-ocr-software), [AI contract analysis](/products/ai-document-data-intelligence/ai-contract-analysis) and the [document and data intelligence](/products/ai-document-data-intelligence) range.\n• **Next to document automation:** [invoice automation](/solutions/invoice-automation), [CRM automation](/solutions/crm-automation), [reporting automation](/solutions/reporting-automation) and [business process automation](/solutions/business-process-automation).\n• **Services:** [robotic process automation](/services/robotic-process-automation), [AI workflow automation](/services/ai-workflow-automation) and [data and integration](/services/data-and-integration).\n• **Platforms and guides:** [n8n automation](/platforms/n8n-automation-services), [Airtable automation](/platforms/airtable-automation-services) and [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).',
       ],
     },
 

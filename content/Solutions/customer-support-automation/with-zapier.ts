@@ -20,11 +20,11 @@ export const customerSupportAutomationWithZapier: SolutionData = {
   heroHeading: 'Zapier Support Automation for Customer Service Teams',
   heroSubheading: 'Zapier support automation that resolves, routes, and escalates tickets, with AI agents answering from your documentation around the clock.',
   heroBadge: 'Support Automation × Zapier',
-  description: 'Clickmasters builds support automation on Zapier. Zapier is the most accessible automation platform, with the largest app library and the fastest path from idea to running Zap  and it\'s an excellent fit for straightforward workflows and teams that want to self-serve simple changes later. Combined with support automation, which resolves the repetitive tickets and escalates the rest  AI agents answering from your documentation around the clock, triaging and routing what needs a human, and drafting replies your team approves in one click. The volume gets absorbed; your people handle the cases that genuinely need them, the result is automation that runs on a platform matched to the job.',
+  description: 'Clickmasters builds support automation on Zapier. Zapier is a no-code automation platform that, by Zapier\'s count, connects to more than 10,000 apps, and it\'s an excellent fit for straightforward workflows and teams that want to self-serve simple changes later. Support automation resolves the repetitive tickets and escalates the rest  AI agents answering from your documentation around the clock, triaging and routing what needs a human, and drafting replies your team approves in one click. The volume gets absorbed; your people handle the cases that genuinely need them. The result is automation that runs on a platform matched to the job.',
   sections: {
-    'Why Zapier for Customer Support Automation': 'Zapier is the most accessible automation platform, with the largest app library and the fastest path from idea to running Zap. Per-task pricing that\'s friendly at low volume and worth watching as volume grows. For support automation specifically, that means your automation gets the platform strengths  while we handle the design, build, and reliability engineering that separates a production system from a fragile prototype.\n\nWe\'re platform-honest: if your volume, data requirements, or complexity actually point to a different platform, we\'ll say so. Zapier is the right home for this work when it matches straightforward workflows and teams that want to self-serve simple changes later  and when it does, this combination is hard to beat.\n\nZapier also makes it simple to connect customer support to the workflows around it. A resolved ticket can update the customer record through CRM automation, billing questions can pull the latest invoices from your accounting tool, and booking requests can hand off to appointment booking without anyone copying details between apps.',
-    'What a Production Build Includes': 'The gap between a prototype and a system you can rely on is everything that happens when things go wrong. Every support automation build we ship on Zapier includes error handling on every step (failures caught and retried or escalated, never silent), monitoring and alerting (you know the system is running without checking), documentation (your team can understand and modify the build), and staged rollout (the automation proves itself on real cases with human oversight before it runs unattended).\n\nThis is the difference between automation that saves hours and automation that quietly breaks and costs trust.',
-    'Typical Workflows on Zapier': 'The support automation workflows we most often build on Zapier follow a consistent pattern: an event triggers (a form fill, an inbound message, a record change, a schedule), the workflow gathers context from your systems, AI handles the judgment step where one is needed  classification, extraction, drafting  and the result is executed and logged. Zapier\'s strengths make it particularly suited to straightforward workflows and teams that want to self-serve simple changes later, and the platform\'s ecosystem means your existing tools almost certainly connect without custom code.',
+    'Why Zapier for Customer Support Automation': 'Zapier is a no-code automation platform that, by Zapier\'s count, connects to more than 10,000 apps. Per-task pricing that\'s friendly at low volume and worth watching as volume grows. On Zapier, we handle the design, build, and reliability engineering that separates a production system from a fragile prototype.\n\nWe\'re platform-honest: if your volume, data requirements, or complexity actually point to a different platform, we\'ll say so. Zapier suits this work best for straightforward workflows and teams that want to self-serve simple changes later.\n\nZapier also makes it simple to connect customer support to the workflows around it. A resolved ticket can update the customer record through CRM automation, billing questions can pull the latest invoices from your accounting tool, and booking requests can hand off to appointment booking without anyone copying details between apps.',
+    'What a Production Build Includes': 'The gap between a prototype and a system you can rely on is everything that happens when things go wrong. Our support automation builds on Zapier include error handling on each step (failures are retried or escalated to a person, not left to fail silently), monitoring and alerting (you know the system is running without checking), documentation (your team can understand and modify the build), and staged rollout (the automation proves itself on real cases with human oversight before it runs unattended).\n\nThis is the difference between automation that saves hours and automation that quietly breaks and costs trust.',
+    'Typical Workflows on Zapier': 'The support automation workflows we most often build on Zapier follow a consistent pattern: an event triggers (a form fill, an inbound message, a record change, a schedule), the workflow gathers context from your systems, AI handles the judgment step where one is needed (classification, extraction or drafting), and the result is executed and logged. Zapier is particularly suited to straightforward workflows and teams that want to self-serve simple changes later. Before the build starts, we check that each of your tools has a connector or an API.',
   },
   features: [
     {
@@ -118,19 +118,19 @@ export const customerSupportAutomationWithZapier: SolutionData = {
   faqQuestions: [
     {
       question: 'Can Zapier handle support automation?',
-      answer: 'Yes  Zapier is the most accessible automation platform, with the largest app library and the fastest path from idea to running Zap, and it\'s well suited to straightforward workflows and teams that want to self-serve simple changes later. The build quality determines reliability, which is where an experienced partner matters.',
+      answer: 'Yes. Zapier is a no-code automation platform that, by Zapier\'s count, connects to more than 10,000 apps, and it\'s well suited to straightforward workflows and teams that want to self-serve simple changes later.',
     },
     {
       question: 'What does this cost to run?',
-      answer: 'Per-task pricing that\'s friendly at low volume and worth watching as volume grows. We design builds to be efficient on the platform\'s pricing model, and we\'ll tell you honestly if your volume points to a cheaper platform.',
+      answer: 'Zapier bills per task: each successful action step uses one task, while triggers and built-in tools such as Filter and Formatter do not. The free plan includes 100 tasks a month and two-step Zaps only, so most production builds need a paid plan. Any AI model the workflow calls adds its own usage cost. We estimate these from your volumes during the free audit, and we will tell you if your volume points to a cheaper platform.',
     },
     {
       question: 'Do we own the build?',
-      answer: 'Completely. Everything is documented and transparent, in your own accounts, with no dependency on us for changes.',
+      answer: 'Yes. The build runs in your own accounts and comes with documentation, so your team, or any developer you choose, can change it without depending on us.',
     },
     {
-      question: 'Questions from your documentation, triage and route tickets, and draft replies  is that what this does?',
-      answer: 'Customer support automation uses AI agents and workflows to answer common questions from your documentation, triage and route tickets, and draft replies  while escalating complex cases to human agents with context. Built on Zapier, it runs with the platform\'s strengths: straightforward workflows and teams that want to self-serve simple changes later.',
+      question: 'What does customer support automation on Zapier do?',
+      answer: 'Customer support automation uses AI agents and workflows to answer common questions from your documentation, triage and route tickets, and draft replies, while escalating complex cases to human agents with context. Built on Zapier, it is the best fit for straightforward workflows and teams that want to self-serve simple changes later.',
     },
   ],
   cta: 'Want support automation running on Zapier?',
@@ -161,7 +161,7 @@ export const customerSupportAutomationWithZapier: SolutionData = {
       {
         type: 'ContentSection',
         section: 'Why Zapier for Customer Support Automation',
-        props: {
+        props: { eyebrow: 'Why this platform',
           id: 'why-zapier',
           title: 'Why Zapier for Customer Support Automation',
           stats: [
@@ -176,7 +176,7 @@ export const customerSupportAutomationWithZapier: SolutionData = {
       },
       { type: 'FeatureGrid', props: {
   title: 'What We Build',
-  subtitle: 'Comprehensive support automation solutions on Zapier',
+  subtitle: 'What we build for support automation on Zapier',
   eyebrow: 'Capabilities',
   columns: 3,
   background: 'dark',
@@ -184,7 +184,7 @@ export const customerSupportAutomationWithZapier: SolutionData = {
       {
         type: 'ContentSection',
         section: 'What a Production Build Includes',
-        props: {
+        props: { eyebrow: 'Production build',
           id: 'production-build',
           title: 'What a Production Build Includes',
           cta: { text: 'See Our Process', href: '#how-we-work' },
@@ -194,7 +194,7 @@ export const customerSupportAutomationWithZapier: SolutionData = {
       {
         type: 'ContentSection',
         section: 'Typical Workflows on Zapier',
-        props: {
+        props: { eyebrow: 'Typical workflows',
           id: 'workflows',
           title: 'Typical Workflows on Zapier',
           subtitle: 'Patterns that drive results',
@@ -202,11 +202,11 @@ export const customerSupportAutomationWithZapier: SolutionData = {
       },
       { type: 'ProcessSteps', props: {
   title: 'How We Work',
-  subtitle: 'Our proven methodology for building support automation on Zapier',
+  subtitle: 'Four steps from free audit to hand-over for support automation on Zapier',
   background: 'muted',
 } },
       { type: 'PlatformComparison', props: { title: 'Is Zapier Right for You?', subtitle: 'We\'ll tell you honestly if Zapier is the right platform for your support automation needs.' } },
-      { type: 'StatsSection', props: { title: 'Why Choose Clickmasters for Zapier Support Automation' } },
+      { type: 'StatsSection', props: { eyebrow: 'How we work with you', title: 'Why Choose Clickmasters for Zapier Support Automation' } },
       { type: 'FAQSection', props: {
   title: 'Zapier Support Automation FAQs',
   subtitle: 'Common questions about support automation on Zapier',

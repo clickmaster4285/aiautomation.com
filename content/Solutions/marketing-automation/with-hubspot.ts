@@ -18,13 +18,13 @@ export const marketingAutomationWithHubspot: SolutionData = {
     'AI Automation Agency pillar',
   ],
   heroHeading: 'HubSpot Marketing Automation, Built with AI',
-  heroSubheading: 'HubSpot marketing automation with AI content generation, behavior-driven sequences, and dashboards that assemble themselves.',
+  heroSubheading: 'HubSpot marketing automation with AI-assisted content drafts, behavior-driven sequences, and dashboards that refresh automatically.',
   heroBadge: 'Marketing Automation × HubSpot',
-  description: 'Clickmasters builds marketing automation on HubSpot. HubSpot is a leading CRM and marketing platform whose real power emerges when its workflows are extended with AI and connected to your wider stack, and it\'s an excellent fit for teams already running sales and marketing on HubSpot. Combined with marketing automation, which runs the production and follow-through that consumes marketing teams — content drafted at scale with human review, nurture sequences that adapt to behavior, campaigns that trigger and segment themselves, and reporting that assembles automatically. The strategy stays human; the relentless execution becomes automatic, the result is automation that runs on a platform matched to the job.',
+  description: 'Clickmasters builds marketing automation on HubSpot. HubSpot is a CRM and marketing platform with more than 311,000 customers (per HubSpot), whose built-in workflows we extend with AI steps and connect to your wider stack, and it\'s an excellent fit for teams already running sales and marketing on HubSpot. Marketing automation runs the production and follow-through that consumes marketing teams — content drafted at scale with human review, nurture sequences that adapt to behavior, campaigns that trigger and segment themselves, and reporting that assembles automatically. The strategy stays human; the relentless execution becomes automatic. The result is automation that runs on a platform matched to the job.',
   sections: {
-    'Why HubSpot for AI Marketing Automation': 'HubSpot is a leading CRM and marketing platform whose real power emerges when its workflows are extended with AI and connected to your wider stack. We build inside your existing instance, transparent, documented, yours. For marketing automation specifically, that means your automation gets the platform strengths, while we handle the design, build, and reliability engineering that separates a production system from a fragile prototype.\n\nWe\'re platform-honest: if your volume, data requirements, or complexity actually point to a different platform, we\'ll say so. HubSpot is the right home for this work when it matches teams already running sales and marketing on HubSpot, and when it does, this combination is hard to beat.\n\nThis build rarely stands alone. Nurture activity feeds lead scoring so sales knows who is ready to talk, CRM automation keeps contact records and lifecycle stages accurate, and campaign reporting draws on the same HubSpot data your sales team already trusts.',
-    'What a Production Build Includes': 'The gap between a prototype and a system you can rely on is everything that happens when things go wrong. Every marketing automation build we ship on HubSpot includes error handling on every step (failures caught and retried or escalated, never silent), monitoring and alerting (you know the system is running without checking), documentation (your team can understand and modify the build), and staged rollout (the automation proves itself on real cases with human oversight before it runs unattended).\n\nThis is the difference between automation that saves hours and automation that quietly breaks and costs trust.',
-    'Typical Workflows on HubSpot': 'The marketing automation workflows we most often build on HubSpot follow a consistent pattern: an event triggers (a form fill, an inbound message, a record change, a schedule), the workflow gathers context from your systems, AI handles the judgment step where one is needed — classification, extraction, drafting, and the result is executed and logged. HubSpot\'s strengths make it particularly suited to teams already running sales and marketing on HubSpot, and the platform\'s ecosystem means your existing tools almost certainly connect without custom code.',
+    'Why HubSpot for AI Marketing Automation': 'HubSpot is a CRM and marketing platform with more than 311,000 customers (per HubSpot), whose built-in workflows we extend with AI steps and connect to your wider stack. We build inside your existing instance, transparent, documented, yours. On HubSpot, we handle the design, build, and reliability engineering that separates a production system from a fragile prototype.\n\nWe\'re platform-honest: if your volume, data requirements, or complexity actually point to a different platform, we\'ll say so. HubSpot suits this work best for teams already running sales and marketing on HubSpot.\n\nThis build rarely stands alone. Nurture activity feeds lead scoring so sales knows who is ready to talk, CRM automation keeps contact records and lifecycle stages accurate, and campaign reporting draws on the same HubSpot data your sales team already trusts.',
+    'What a Production Build Includes': 'The gap between a prototype and a system you can rely on is everything that happens when things go wrong. Our marketing automation builds on HubSpot include error handling on each step (failures are retried or escalated to a person, not left to fail silently), monitoring and alerting (you know the system is running without checking), documentation (your team can understand and modify the build), and staged rollout (the automation proves itself on real cases with human oversight before it runs unattended).\n\nThis is the difference between automation that saves hours and automation that quietly breaks and costs trust.',
+    'Typical Workflows on HubSpot': 'The marketing automation workflows we most often build on HubSpot follow a consistent pattern: an event triggers (a form fill, an inbound message, a record change, a schedule), the workflow gathers context from your systems, AI handles the judgment step where one is needed (classification, extraction or drafting), and the result is executed and logged. HubSpot is particularly suited to teams already running sales and marketing on HubSpot. Before the build starts, we check that each of your tools has a connector or an API.',
   },
   features: [
     {
@@ -35,7 +35,7 @@ export const marketingAutomationWithHubspot: SolutionData = {
     {
       icon: 'Users',
       title: 'Lead Nurturing Systems',
-      description: 'Behavior-driven sequences that never slip, built on HubSpot.',
+      description: 'Behavior-driven sequences triggered by what each contact does, built on HubSpot.',
     },
     {
       icon: 'GitBranch',
@@ -50,7 +50,7 @@ export const marketingAutomationWithHubspot: SolutionData = {
     {
       icon: 'BarChart3',
       title: 'Marketing Reporting',
-      description: 'Performance dashboards that build themselves, built on HubSpot.',
+      description: 'Performance dashboards that refresh automatically, built on HubSpot.',
     },
     {
       icon: 'BrainCircuit',
@@ -118,19 +118,19 @@ export const marketingAutomationWithHubspot: SolutionData = {
   faqQuestions: [
     {
       question: 'Can HubSpot handle marketing automation?',
-      answer: 'Yes — HubSpot is a leading CRM and marketing platform whose real power emerges when its workflows are extended with AI and connected to your wider stack, and it\'s well suited to teams already running sales and marketing on HubSpot. The build quality determines reliability, which is where an experienced partner matters.',
+      answer: 'Yes. HubSpot is a CRM and marketing platform with more than 311,000 customers (per HubSpot), whose built-in workflows we extend with AI steps and connect to your wider stack, and it\'s well suited to teams already running sales and marketing on HubSpot.',
     },
     {
       question: 'What does this cost to run?',
-      answer: 'We build inside your existing instance, transparent, documented, yours. We design builds to be efficient on the platform\'s pricing model, and we\'ll tell you honestly if your volume points to a cheaper platform.',
+      answer: 'Running costs are your HubSpot subscription, plus usage for any AI model or connector the build calls. We estimate these from your volumes during the free audit, and we will tell you if your volume points to a cheaper platform.',
     },
     {
       question: 'Do we own the build?',
-      answer: 'Completely. Everything is documented and transparent, in your own accounts, with no dependency on us for changes.',
+      answer: 'Yes. The build runs in your own accounts and comes with documentation, so your team, or any developer you choose, can change it without depending on us.',
     },
     {
-      question: 'AI marketing automation uses AI and workflows to run marketing tasks automatically — is that what this does?',
-      answer: 'AI marketing automation uses AI and workflows to run marketing tasks automatically — generating content, personalizing nurture sequences, managing campaigns, and reporting, so teams produce more without proportionally more staff. Built on HubSpot, it runs with the platform\'s strengths: teams already running sales and marketing on HubSpot.',
+      question: 'What does AI marketing automation on HubSpot do?',
+      answer: 'AI marketing automation uses AI and workflows to run marketing tasks automatically — generating content, personalizing nurture sequences, managing campaigns, and reporting, so teams produce more without proportionally more staff. Built on HubSpot, it is the best fit for teams already running sales and marketing on HubSpot.',
     },
   ],
   cta: 'Want marketing automation running on HubSpot?',
@@ -161,7 +161,7 @@ export const marketingAutomationWithHubspot: SolutionData = {
       {
         type: 'ContentSection',
         section: 'Why HubSpot for AI Marketing Automation',
-        props: {
+        props: { eyebrow: 'Why this platform',
           id: 'why-hubspot',
           title: 'Why HubSpot for AI Marketing Automation',
           stats: [
@@ -176,7 +176,7 @@ export const marketingAutomationWithHubspot: SolutionData = {
       },
       { type: 'FeatureGrid', props: {
   title: 'What We Build',
-  subtitle: 'Comprehensive marketing automation solutions on HubSpot',
+  subtitle: 'What we build for marketing automation on HubSpot',
   eyebrow: 'Capabilities',
   columns: 3,
   background: 'dark',
@@ -184,7 +184,7 @@ export const marketingAutomationWithHubspot: SolutionData = {
       {
         type: 'ContentSection',
         section: 'What a Production Build Includes',
-        props: {
+        props: { eyebrow: 'Production build',
           id: 'production-build',
           title: 'What a Production Build Includes',
           cta: { text: 'See Our Process', href: '#how-we-work' },
@@ -194,15 +194,15 @@ export const marketingAutomationWithHubspot: SolutionData = {
       {
         type: 'ContentSection',
         section: 'Typical Workflows on HubSpot',
-        props: { id: 'workflows', title: 'Typical Workflows on HubSpot' },
+        props: { eyebrow: 'Typical workflows', id: 'workflows', title: 'Typical Workflows on HubSpot' },
       },
       { type: 'ProcessSteps', props: {
   title: 'How We Work',
-  subtitle: 'Our proven methodology for building marketing automation on HubSpot',
+  subtitle: 'Four steps from free audit to hand-over for marketing automation on HubSpot',
   background: 'muted',
 } },
       { type: 'PlatformComparison', props: { title: 'Is HubSpot Right for You?', subtitle: 'We\'ll tell you honestly if HubSpot is the right platform for your marketing automation needs.' } },
-      { type: 'StatsSection', props: { title: 'Why Choose Clickmasters for HubSpot Marketing Automation' } },
+      { type: 'StatsSection', props: { eyebrow: 'How we work with you', title: 'Why Choose Clickmasters for HubSpot Marketing Automation' } },
       { type: 'FAQSection', props: {
   title: 'HubSpot Marketing Automation FAQs',
   subtitle: 'Common questions about marketing automation on HubSpot',

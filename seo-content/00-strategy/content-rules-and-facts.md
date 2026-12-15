@@ -11,7 +11,7 @@ Every page in this project must follow these rules. They mirror the accuracy rul
 
 ## Hard accuracy rules (do not break)
 
-1. **No statistics, percentages, time-saved figures, ROI numbers, prices, client counts, ratings, testimonials, client names, or case-study results.** Third-party statistics are also out unless already used on the site.
+1. **No statistics, percentages, time-saved figures, ROI numbers, prices, client counts, ratings, testimonials, client names, or case-study results.** Third-party statistics are also out unless already used on the site. The only company figures allowed are the confirmed company facts below.
 2. **No certifications or compliance claims.** No "HIPAA-compliant", "SOC 2", "GDPR-certified", "FERPA-compliant". The approved phrasing (from the healthcare industry page): *we design with privacy in mind; formal compliance such as HIPAA is a shared responsibility that depends on your specific setup and is confirmed for your project.* Use the same pattern for FERPA, legal confidentiality rules and similar.
 3. **No guarantees, uptime figures, SLAs or ongoing-support promises.** Monitoring and improvement after launch is step 6 of the published process. Phrase it as "monitoring and improvement after launch is part of our process; scope and terms are agreed per project."
 4. **Integrations are always conditional:** "where the system offers an API or integration, confirmed during discovery". Never promise a named EHR, TMS, SIS or practice-management integration as standard.
@@ -20,6 +20,13 @@ Every page in this project must follow these rules. They mirror the accuracy rul
 7. **Do not claim** route optimization engines, warehouse robotics, predictive maintenance, process-mining software, model training from scratch, medical diagnosis, legal advice, or grading/teaching tools. If relevant, say clearly that the page is about administrative and operational workflows.
 8. **Ownership:** you may say the client owns the automations, accounts and documentation, and pays platform and AI usage costs directly. This phrasing is already used on published product pages.
 9. **Do not link to the case study** (`/case-studies/ai-receptionist-lead-response-automation`). It still contains unapproved placeholders.
+
+## Confirmed company facts (owner, 15 Dec 2026)
+
+Source of truth in code: `lib/company-facts.ts`.
+
+- **Founded in 2022.** No other year may be given as the founding or start year. Do not write "N years of experience", "over a decade" or similar.
+- **1,000+ projects delivered**, company-wide. Use "1,000+ projects delivered" (or "1,000+ projects" in a stat tile). Never "1,000+ <service> projects" (e.g. "1,000+ AI projects") and no per-service project or client counts.
 
 ## Verified capabilities (safe to state)
 

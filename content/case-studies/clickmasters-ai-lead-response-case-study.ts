@@ -3,6 +3,16 @@
 // HAND EDITS 12 Dec 2026 (update doc/Clickmasters-AI-Lead-Response-Case-Study.docx before re-running, or they are lost):
 // no measured test results exist yet, so blank "[ ]" result fields, the "[15]" and "[40]" placeholders and the
 // internal "Website page" and "SEO pack" parts were removed, and the timeline and thresholds are labelled honestly.
+// 15 Dec 2026: "13-year-old digital agency" replaced with the owner-confirmed facts (founded in 2022, 1,000+ projects delivered); the source docx files were updated too.
+// 15 Dec 2026 (later): company line made identical to lib/company-facts.ts in both places ("Clickmasters is a digital marketing and software agency, founded in 2022, with 1,000+ projects delivered.").
+// Also hand-edited, NOT yet in the docx: "built" -> "designed" (meta, OG title, intro), project type = reference design for a
+// prospective client's brief, "Results" H2 -> "Pass thresholds", FAQ "measured figure" and "replies within seconds",
+// "Illustrative mock-up" image alts, "seven gaps", HBR "2011 study / those that did respond", NZ "mobile operators require",
+// Live API preview line. Copy these into the docx before re-running scripts/build_case_study.py.
+// 15 Dec 2026 (content audit): internal rows "Upwork brief", "Website page" and "SEO pack" removed from the published
+// document map. Row 2 now names the "Project brief" tab it links to; Sources is part 10 ("Ten parts"), matching the
+// tabs. Cross-reference "Part 12 lists sources" changed to "Part 10". Metrics 5 and 6 "+" corrected to "÷" to match
+// the pass-threshold table. NOT yet in the docx.
 
 export type Block =
   | { kind: "page"; number: number }
@@ -55,18 +65,18 @@ seo: {
   url: "https://clickmastersaiautomation.com/case-studies/ai-receptionist-lead-response-automation",
   canonical: "https://clickmastersaiautomation.com/case-studies/ai-receptionist-lead-response-automation",
    title: "AI Receptionist for Small Business | Clickmasters Case Study",
-    description: "How Clickmasters built an AI receptionist that answers calls, texts back missed calls, replies to emails and books jobs for trades. Book a free audit.",
+    description: "How Clickmasters designed an AI receptionist that answers calls, texts back missed calls, replies to emails and books jobs for trades. Book a free audit.",
     h1: "Small Business AI Receptionist: Every Call, Text and Email Answered",
     robots: "index, follow",
   og: {
     type: "article",
     title:
-      "We built an AI receptionist that answers every call, text and email in seconds",
+      "How we designed an AI receptionist to answer every call, text and email in seconds",
     description:
       "An AI phone agent, missed-call text-back and instant replies for trades businesses, with the architecture and test method. See how the build works.",
     image:
       "/case-study/ai-reception.jpeg",
-    imageAlt: "AI receptionist dashboard of handled calls, qualified leads and booked appointments",
+    imageAlt: "Illustrative mock-up of an AI receptionist dashboard showing handled calls, qualified leads and booked appointments",
     imageWidth: 1408,
     imageHeight: 768,
   },
@@ -172,12 +182,12 @@ seo: {
     hero: {
     eyebrow: "Case study",
     h1: "Small Business AI Receptionist: Every Call, Text and Email Answered",
-    intro: "Clickmasters built an AI receptionist and lead response system for trades and service businesses such as plumbers, electricians and HVAC contractors. It answers the phone when the owner cannot, texts back missed calls, replies to texts and emails within seconds, qualifies the job and books it into the calendar. Emergencies go straight to a person, and every lead lands in one record with the recording, the transcript and a summary.",
+    intro: "Clickmasters designed an AI receptionist and lead response system for trades and service businesses such as plumbers, electricians and HVAC contractors. It is designed to answer the phone when the owner cannot, text back missed calls, reply to texts and emails within seconds, qualify the job and book it into the calendar. Emergencies go straight to a person, and every lead lands in one record with the recording, the transcript and a summary.",
     disclaimer: "",
     atAGlance: [
       {
         label: "Project type",
-        value: "AI receptionist and lead response system by Clickmasters"
+        value: "Reference design for an AI receptionist and lead response system, written in response to a prospective client's brief"
       },
       {
         label: "Problem",
@@ -213,7 +223,7 @@ seo: {
 challenge: {
     h2: "The challenge: the job goes to whoever answers first",
     lead: "A plumber on a roof cannot answer the phone. An electrician under a house does not see the text. By the time they call back, the customer has rung the next name on the list.",
-    research: "A Harvard Business Review audit of 2,241 US companies found that 23% never responded to a web lead at all, and the rest took 42 hours on average. A companion study of 1.25 million leads found that firms that tried to make contact within an hour were nearly seven times as likely to qualify the lead as firms that waited one hour longer.",
+    research: "A 2011 Harvard Business Review study of 2,241 US companies found that 23% never responded to a web lead at all, and those that did respond took 42 hours on average. A companion study of 1.25 million leads found that firms that tried to make contact within an hour were nearly seven times as likely to qualify the lead as firms that waited one hour longer.",
     h3WhyHard: {
       h3: "Why speed to lead is hard for a small business",
       bullets: [
@@ -234,14 +244,14 @@ challenge: {
     },
     image: {
       src: "/case-study/ai-reception.jpeg",
-      alt: "AI receptionist dashboard: handled calls, qualified leads, booked appointments and response times",
+      alt: "Illustrative mock-up of an AI receptionist dashboard: handled calls, qualified leads, booked appointments and response times",
       width: 1408,
       height: 768
     }
   },
   gaps: {
-    h2: "What the brief left out: nine gaps we closed",
-    intro: "The brief described the goal: answer leads before they go elsewhere. A product that small businesses can trust with their phone line needs nine more things, and we added each one to the scope.",
+    h2: "What the brief left out: seven gaps we closed",
+    intro: "The brief described the goal: answer leads before they go elsewhere. A product that small businesses can trust with their phone line needs seven more things, and we added each one to the scope.",
     rows: [
       {
         gap: "No definition of a \"captured\" lead",
@@ -334,7 +344,7 @@ challenge: {
   },
   testLab: {
     h3: "The Test Lab: proof before a customer calls",
-    intro: "Forty test leads, 15 calls, 12 texts, 8 emails and 5 web forms, cover routine jobs, emergencies, price shoppers, out-of-area requests, wrong numbers and spam. Each script has an expected outcome. A test run plays them all and reports the nine measures in the results table below."
+    intro: "Forty test leads, 15 calls, 12 texts, 8 emails and 5 web forms, cover routine jobs, emergencies, price shoppers, out-of-area requests, wrong numbers and spam. Each script has an expected outcome. A test run plays them all and reports the nine measures against the pass thresholds in the table below."
   },
   timeline: {
     h3: "What a handled lead looks like",
@@ -363,7 +373,7 @@ challenge: {
     ],
      image: {
       src: "/case-study/dashboard.jpeg",
-      alt: "AI receptionist dashboard: 30-day answered calls, response time, leads, bookings and call outcomes",
+      alt: "Illustrative mock-up of an AI receptionist dashboard: 30-day answered calls, response time, leads, bookings and call outcomes",
       width: 1408,
       height: 768
     }
@@ -436,7 +446,7 @@ challenge: {
     }
   },
   results: {
-    h2: "Results: how fast and how accurately the AI handled test leads",
+    h2: "Pass thresholds: how fast and how accurately the AI must handle test leads",
     intro: "We fixed the pass thresholds before writing any code. The test plan tunes the system on 20 practice leads, then runs it on 40 test leads it has never seen.",
     note: "These are the pass thresholds set before testing, not measured results. Measured results will be published once the test run is documented.",
     rows: [
@@ -467,13 +477,13 @@ challenge: {
       {
         n: 5,
         measure: "Lead details captured",
-        how: "Matched fields + expected fields",
+        how: "Matched fields \u00f7 expected fields",
         target: "90% or more"
       },
       {
         n: 6,
         measure: "Bookings made",
-        how: "Booked + scenarios that should book; double bookings must be zero",
+        how: "Booked \u00f7 scenarios that should book; double bookings must be zero",
         target: "85% or more"
       },
       {
@@ -511,7 +521,7 @@ challenge: {
       },
       {
         q: "How fast should a small business respond to a new lead?",
-        a: "As fast as it can. Harvard Business Review research found that firms that tried to contact a web lead within an hour were nearly seven times as likely to qualify it as firms that waited one hour longer. This system replies to texts within seconds."
+        a: "As fast as it can. Harvard Business Review research found that firms that tried to contact a web lead within an hour were nearly seven times as likely to qualify it as firms that waited one hour longer. This system is designed to reply to texts within seconds."
       },
       {
         q: "What is missed-call text-back?",
@@ -527,7 +537,7 @@ challenge: {
       },
       {
         q: "How much does an AI phone agent cost per call?",
-        a: "By our estimate, a three-minute call costs roughly 15 to 20 US cents in AI and carrier fees on a US number at October 2026 rates. Texts and emails cost less. The measured figure from our test run is in the results table."
+        a: "By our estimate, a three-minute call costs roughly 15 to 20 US cents in AI and carrier fees on a US number at October 2026 rates. Texts and emails cost less. Our target is $0.30 or less per lead; the measured figure will be published after the test run."
       },
       {
         q: "Does it work with my existing phone number and calendar?",
@@ -535,7 +545,7 @@ challenge: {
       },
       {
         q: "Does an AI receptionist work outside the United States?",
-        a: "Calls work on local numbers in many countries. Texting rules differ: the US requires carrier registration, and New Zealand requires a dedicated short code that takes five to six weeks to set up. We plan the sender setup for each country before launch."
+        a: "Calls work on local numbers in many countries. Texting rules differ: the US requires carrier registration, and New Zealand mobile operators require a dedicated short code that takes five to six weeks to set up. We plan the sender setup for each country before launch."
       }
     ]
   },
@@ -576,14 +586,14 @@ challenge: {
         },
         {
           kind: "para",
-          text: "Twelve parts, ordered from what a buyer reads first to what an engineer builds from."
+          text: "Ten parts, ordered from what a buyer reads first to what an engineer builds from."
         },
         {
           kind: "table",
           rows: [
             ["Part", "What it holds", "Status"],
             ["1. Case study", "Executive summary, business challenge, architecture, lead lifecycle, before and after, roadmap, deliverables", "Complete"],
-            ["2. Upwork brief", "The short version that accompanies a proposal", "Complete"],
+            ["2. Project brief", "The short version of the design, written to the original brief", "Complete"],
             ["3. Solution design", "Capture, voice agent, missed-call recovery, SMS, email and web agents, qualification, scoring, routing, booking, CRM, follow-up, human hand-off, knowledge base", "Complete"],
             ["4. Architecture", "Stack, build vs buy, data model, failure handling, monitoring, analytics, attribution, compliance and security, multi-tenant design", "Complete"],
             ["5. Workflow library", "32 workflows", "Complete"],
@@ -591,9 +601,7 @@ challenge: {
             ["7. Industry playbooks", "Qualification flows for 14 trades", "Complete"],
             ["8. Scenarios, ROI and QA", "Three scenarios, the ROI model, 48 test cases, final quality audit", "Complete"],
             ["9. Build spec", "The build: scope, stack, data model, workflows, prompts, tests, plan, costs", "Complete"],
-            ["10. Website page", "Public, shorter version of the case study for the Clickmasters site", "Draft, needs the test numbers"],
-            ["11. SEO pack", "Metadata, keywords, links and schema for the website page", "Complete"],
-            ["12. Sources", "Every page opened for this document", "Complete"]
+            ["10. Sources", "Every page opened for this document", "Complete"]
           ]
         },
         {
@@ -632,7 +640,7 @@ challenge: {
         },
         {
           kind: "para",
-          text: "The case for speed is well documented. A Harvard Business Review audit of 2,241 US companies found that 23% never responded to a web lead and the rest averaged 42 hours. Its companion study of 1.25 million leads found that firms that tried to make contact within an hour were nearly seven times as likely to qualify the lead as firms that waited one hour longer."
+          text: "The case for speed is well documented. A 2011 Harvard Business Review study of 2,241 US companies found that 23% never responded to a web lead and those that did respond averaged 42 hours. Its companion study of 1.25 million leads found that firms that tried to make contact within an hour were nearly seven times as likely to qualify the lead as firms that waited one hour longer."
         },
 
 
@@ -712,7 +720,7 @@ challenge: {
         },
         {
           kind: "para",
-          text: "The HBR figures above measured web leads at larger companies in 2011. The mechanism has not changed and applies even more sharply to a trade: the first business to hold a real conversation is in the strongest position to win the job."
+          text: "The HBR figures above measured web leads in 2011. The mechanism has not changed and applies even more sharply to a trade: the first business to hold a real conversation is in the strongest position to win the job."
         },
         {
           kind: "heading",
@@ -833,7 +841,7 @@ challenge: {
         {
           kind: "list",
           items: [
-            "One team for the whole funnel. Clickmasters is a 13-year-old digital agency and software house. The people who build the automation also run the SEO, paid media and CRM work that produces the leads."
+            "One team for the whole funnel. Clickmasters is a digital marketing and software agency, founded in 2022, with 1,000+ projects delivered. The people who build the automation also run the SEO, paid media and CRM work that produces the leads."
           ]
         },
         {
@@ -1166,7 +1174,7 @@ challenge: {
         },
         {
           kind: "para",
-          text: "Clickmasters is a 13-year-old digital agency and software house. Nothing in this document is a claimed past result; it is the design we would build, and the next eight parts show the working."
+          text: "Clickmasters is a digital marketing and software agency, founded in 2022, with 1,000+ projects delivered. Nothing in this document is a claimed past result; it is the design we would build, and the next eight parts show the working."
         }
       ]
     },
@@ -2687,7 +2695,7 @@ challenge: {
             ["Human fallback is clear", "Yes", "Part 3, human-in-the-loop; every workflow has an escalation column"],
             ["Failure states are documented", "Yes", "Part 4 failure table; part 5 per workflow"],
             ["KPIs are measurable", "Yes", "Each KPI is defined from the event log in part 4"],
-            ["Claims are sourced", "Mostly", "Part 12 lists sources; comparisons such as build vs buy are marked as our assessment"],
+            ["Claims are sourced", "Mostly", "Part 10 lists sources; comparisons such as build vs buy are marked as our assessment"],
             ["No fabricated results", "Yes", "Every figure is a target, an estimate or an illustration, and is labelled"],
             ["The system can be built", "Yes, on paper", "Part 9 is complete; nothing has been built or measured yet"],
             ["An engineer can start from it", "Yes", "Data model, routes, prompts, schema, guards and test plan"],
@@ -3696,7 +3704,7 @@ Business profile
 {
   kind: "list",
   items: [
-    "Google's capabilities guide still labels the Live API a preview, which is one reason the voice layer sits behind an adapter."
+    "Some Gemini Live models are still released as previews, and new Live models replace older ones, which is one reason the voice layer sits behind an adapter."
   ]
 },
 

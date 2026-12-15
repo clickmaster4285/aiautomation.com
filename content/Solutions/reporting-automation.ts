@@ -4,8 +4,10 @@
 // /with-n8n, /with-salesforce.
 // Primary keyword: "reporting automation" (bare), angled on examples by department, how to automate a report,
 // the reporting stack, report inventory, metric definitions and why marketing numbers differ between tools:
-// "reporting automation examples", "automated reporting", "automated reports", "how to automate reports",
+// "reporting automation examples", "automated reporting", "automated reports",
 // "report automation", "automated dashboards", "automated reporting tools".
+// 15 Dec 2026 (content audit): "how to automate reports" handed to /blog/how-to-automate-business-reporting, which owns
+// the how-to; H1 and the eight-steps H2 reworded so this page owns examples and choosing the first report.
 // Not targeted here (link, do not target): "AI reporting automation (services)", "automated management reporting",
 // "automated client reporting", "board report automation" (/services/ai-reporting-automation); "automated financial
 // reporting" (/products/ai-finance-accounting/ai-financial-automation); data pipelines and integration
@@ -30,7 +32,7 @@ const fig = (file: string, alt: string, height: number, caption?: string) => ({
 
 const TITLE = 'Reporting Automation Examples | Clickmasters';
 const DESCRIPTION =
-  'Reporting automation explained with examples by department, the five layers behind every automated report, and how to choose and automate your first one.';
+  'Reporting automation explained with examples by department, the five layers behind every automated report, and how to choose the first one to automate.';
 
 const pillar: ServiceContent = {
   slug: 'reporting-automation',
@@ -40,14 +42,14 @@ const pillar: ServiceContent = {
   title: TITLE,
   metaDescription: DESCRIPTION,
   keywords:
-    'reporting automation, reporting automation examples, automated reporting, automated reports, how to automate reports, report automation, automated dashboards, automated reporting tools, automated business reporting, recurring report automation',
+    'reporting automation, reporting automation examples, automated reporting, automated reports, report automation, automated dashboards, automated reporting tools, automated business reporting, recurring report automation',
   sections: [
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'Reporting Automation: Examples by Department and How to Automate Your First Report',
+      heading: 'Reporting Automation: Examples by Department and How to Choose Your First Report',
       subheading:
-        'Reporting automation replaces the weekly ritual of exporting files, pasting them into a spreadsheet and emailing the result. The figures are pulled from the systems they live in, calculated the same way every time, checked against their source and delivered to the people who need them on schedule. This page shows what that looks like in each department, the five layers behind every automated report, and how to choose and automate your first one.',
+        'Reporting automation replaces the weekly ritual of exporting files, pasting them into a spreadsheet and emailing the result. The figures are pulled from the systems they live in, calculated the same way every time, checked against their source and delivered to the people who need them on schedule. This page shows what that looks like in each department, the five layers behind every automated report, and how to choose the first one to automate.',
       stats: [
         { label: 'WHAT', value: 'Recurring reports built from your systems' },
         { label: 'COVERS', value: 'Connect, store, define, check, deliver' },
@@ -244,7 +246,7 @@ const pillar: ServiceContent = {
       type: 'text',
       eyebrow: 'Step by step',
       tone: 'paper',
-      heading: 'How to Automate a Report: Eight Steps',
+      heading: 'From Chosen Report to Live Report: Eight Steps in Brief',
       content: [
         'Once you have chosen the report, the work follows the same order every time. Skipping a step is where most automated reports go wrong. For how to set up each layer in Power BI, Data Studio, Tableau or Sheets, including the checks that hold a report back, see our guide on [how to automate business reporting](/blog/how-to-automate-business-reporting).',
         '• **1. Collect the last few versions.** Take three or four recent copies of the report as it is built today. They become the test: the automated version must reproduce them, or explain every difference.\n• **2. Agree the definitions.** Write down each metric as described above, and settle disagreements before building.\n• **3. List the sources and check access.** For each figure, confirm the system, the field and whether it can be reached by API or connector, and with which account.\n• **4. Connect and store.** Build the connections and land the data in one place on a schedule that matches how fresh readers need it. Most monthly reports do not need hourly data.\n• **5. Build the calculations once.** Every metric is calculated in one place, from the definitions, and reused by every page and chart.\n• **6. Add checks.** Compare totals with each source, check row counts and dates, and flag figures outside a sensible range. If a check fails, the report is held and the owner is told.\n• **7. Design for the reader.** Put the few figures that drive decisions first, with comparison to the previous period or target, and the detail below.\n• **8. Run it alongside the manual version.** For at least one cycle, produce both and compare. Switch off the manual version only when the owner is satisfied.',
@@ -273,7 +275,7 @@ const pillar: ServiceContent = {
       content: [
         'Imagine a wholesale distributor with two warehouses and a sales team selling to trade customers. Every Monday, an operations analyst exports orders from the order system, dispatches from the warehouse system, stock from each warehouse and overdue invoices from the accounting software, pastes them into a spreadsheet and emails it to the managers by midday. When the analyst is away, the report does not go out. Here is how it could be automated:',
         '• **Inventory first.** Listing the reports shows that two other weekly spreadsheets repeat half of the same figures. They are merged into this one, and one is retired.\n• **Definitions.** "Order" means a confirmed order, not a quote. "Late" means dispatched after the promised date in the order system, not the date the customer asked for. "Stock" excludes goods on hold for quality checks. The operations manager approves each one.\n• **Connect and store.** Orders, dispatches, stock and overdue invoices are pulled every night into one store, so the report keeps a full history even where a system only holds recent data.\n• **Checks.** Each night, order and dispatch totals are compared with the source systems. If a connection fails or a total does not match, the report is held and the analyst is alerted instead of managers receiving wrong figures.\n• **Deliver.** On Monday at 7 a.m., managers receive a one-page summary by email with a link to the dashboard. Each warehouse manager sees their own site first. Late dispatches above an agreed level also send an alert during the week.',
-        'The analyst now spends Monday morning on why dispatches were late, not on building the spreadsheet. This example is an illustration, not a client case. Similar reports can be built with [n8n](/solutions/reporting-automation/with-n8n) or on top of [Salesforce](/solutions/reporting-automation/with-salesforce).',
+        'The analyst now spends Monday morning on why dispatches were late, not on building the spreadsheet. This example is an illustration, not a client case. Similar reports can be built with [n8n](/platforms/n8n-automation-services) or on top of Salesforce.',
       ],
     },
 
@@ -517,7 +519,7 @@ const pillar: ServiceContent = {
       tone: 'secondary',
       heading: 'Related Solutions and Guides',
       content: [
-        '• **AI summaries and management reporting:** [AI reporting automation services](/services/ai-reporting-automation) and [data and integration](/services/data-and-integration).\n• **Finance:** [AI financial automation](/products/ai-finance-accounting/ai-financial-automation) and [reporting for accounting firms](/solutions/reporting-automation/for-accounting-firms).\n• **By tool:** [reporting automation with n8n](/solutions/reporting-automation/with-n8n) and [with Salesforce](/solutions/reporting-automation/with-salesforce).\n• **Related solutions:** [sales automation](/solutions/sales-automation), [marketing automation](/solutions/marketing-automation), [CRM automation](/solutions/crm-automation), [customer support automation](/solutions/customer-support-automation) and [business process automation](/solutions/business-process-automation).\n• **Guides:** [how to automate business reporting](/blog/how-to-automate-business-reporting) and [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).',
+        '• **AI summaries and management reporting:** [AI reporting automation services](/services/ai-reporting-automation) and [data and integration](/services/data-and-integration).\n• **Finance:** [AI financial automation](/products/ai-finance-accounting/ai-financial-automation) and [reporting for accounting firms](/solutions/reporting-automation/for-accounting-firms).\n• **By tool:** [reporting automation with n8n](/platforms/n8n-automation-services) and with Salesforce.\n• **Related solutions:** [sales automation](/solutions/sales-automation), [marketing automation](/solutions/marketing-automation), [CRM automation](/solutions/crm-automation), [customer support automation](/solutions/customer-support-automation) and [business process automation](/solutions/business-process-automation).\n• **Guides:** [how to automate business reporting](/blog/how-to-automate-business-reporting) and [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).',
       ],
     },
 

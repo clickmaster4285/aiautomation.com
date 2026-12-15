@@ -16,10 +16,7 @@ export const aiWorkflowAutomationService: ServiceContent = {
         'Clickmasters builds AI workflow automation that connects the tools you already use and runs the multi-step work between them automatically. A lead arrives, gets enriched, scored, routed, and followed up without anyone copying data from one tab to another. That is a workflow, and when it runs by hand it is slow, inconsistent, and quietly expensive in ways most businesses never measure.',
         'This page covers what AI workflow automation actually is, how it differs from the basic automation you may already use, the specific kinds of workflows we build, the platforms we build them on and why we choose between them, a set of worked examples so you can see the shape of the work, and an honest guide to deciding which of your processes is worth automating first. By the end you should be able to look at your own operation and spot the workflows that are costing you the most.'
       ],
-      stats: [
-        { label: 'PROJECTS', value: '500+' },
-        { label: 'CLIENTS', value: '120+' }
-      ],
+      // Unconfirmed per-service PROJECTS/CLIENTS stats removed (15 Dec 2026); company facts live in lib/company-facts.ts.
       ctas: [
         { text: 'Book a Free Audit', link: '/free-automation-audit', primary: true },
         { text: 'View Work', link: '/work', primary: false }
@@ -147,7 +144,7 @@ export const aiWorkflowAutomationService: ServiceContent = {
         },
         {
           title: 'n8n',
-          description: 'Self-hosted, deep AI/LLM nodes, no per-run fees, full data control best for high volume, data-sensitive, or AI-heavy production workflows.',
+          description: 'Self-hostable, with AI/LLM nodes and pricing per workflow run rather than per step; best for high volume, data-sensitive, or AI-heavy production workflows.',
           icon: 'Database'
         }
       ]

@@ -19,8 +19,8 @@ const industries = [
     title: 'Finance & Accounting',
     slug: 'ai-automation-for-finance-accounting',
     description:
-      'Automate invoice processing, expense approvals, financial reporting, and reconciliation across your accounting stack with AI-powered accuracy.',
-    outcomes: ['Auto invoice capture & processing', 'Expense approval flows', 'Financial reporting automation'],
+      'For accounting firms and in-house finance teams: client onboarding, document chasing, payables and receivables, reconciliation and month-end close, with a person approving anything that posts or pays.',
+    outcomes: ['Client onboarding and document chasing', 'Payables, receivables and reconciliation', 'Month-end close and reporting'],
     color: 'from-green-50 to-transparent',
   },
   {
@@ -28,8 +28,8 @@ const industries = [
     title: 'Healthcare',
     slug: 'ai-automation-for-healthcare',
     description:
-      'Streamline patient scheduling, medical records management, insurance claims processing, and HIPAA-compliant communication workflows.',
-    outcomes: ['Patient appointment automation', 'Medical records sync', 'Insurance claims processing'],
+      'Administrative work only: intake, scheduling, reminders, records requests and prior authorization paperwork. Clinical decisions stay with clinicians, and HIPAA duties depend on the tools you use and the agreements you sign.',
+    outcomes: ['Intake, scheduling and reminders', 'Records requests and information sharing', 'Prior authorization preparation'],
     color: 'from-red-50 to-transparent',
   },
   {
@@ -37,8 +37,8 @@ const industries = [
     title: 'Law Firms',
     slug: 'ai-automation-for-law-firms',
     description:
-      'Automate document review, case management, client intake, billing, and legal research workflows while maintaining strict confidentiality.',
-    outcomes: ['Document automation', 'Case management workflows', 'Client intake automation'],
+      'Intake, conflict-check preparation, engagement letters, deadline reminders and billing admin, built around confidentiality. Legal research and legal judgment stay with lawyers.',
+    outcomes: ['Intake and conflict-check preparation', 'Engagement letters and deadline reminders', 'Time capture and billing admin'],
     color: 'from-purple-50 to-transparent',
   },
   {
@@ -46,7 +46,7 @@ const industries = [
     title: 'E-commerce',
     slug: 'ai-automation-for-ecommerce',
     description:
-      'Streamline order management, inventory sync, customer support, returns processing, and supplier communication across your e-commerce ecosystem.',
+      'Orders, delays, returns, customer questions and listings across your store platform and the tools around it.',
     outcomes: ['Order processing automation', 'Inventory sync', 'Returns management'],
     color: 'from-orange-50 to-transparent',
   },
@@ -55,8 +55,8 @@ const industries = [
     title: 'SaaS',
     slug: 'ai-automation-for-saas',
     description:
-      'Automate customer onboarding, subscription management, support ticket routing, product analytics, and customer success workflows.',
-    outcomes: ['Customer onboarding automation', 'Subscription management', 'Support ticket routing'],
+      'Trial-to-renewal hand-offs: product usage into the CRM, failed payments, renewals and cancellations, and support answers drawn from your docs.',
+    outcomes: ['Product usage into the CRM', 'Failed payments and renewals', 'Support answers from your docs'],
     color: 'from-blue-50 to-transparent',
   },
   {
@@ -64,8 +64,8 @@ const industries = [
     title: 'Professional Services',
     slug: 'ai-automation-for-professional-services',
     description:
-      'Automate project management, resource allocation, client reporting, time tracking, and billing across consulting and professional service firms.',
-    outcomes: ['Project management automation', 'Resource allocation', 'Client reporting'],
+      'Proposals, statements of work, onboarding, time capture, change requests and invoicing for consultancies and other services firms.',
+    outcomes: ['Proposals and statements of work', 'Time capture and change requests', 'Invoicing'],
     color: 'from-teal-50 to-transparent',
   },
   {
@@ -91,8 +91,8 @@ const industries = [
     title: 'Real Estate',
     slug: 'ai-automation-for-real-estate',
     description:
-      'Automate lead qualification, property listings, appointment scheduling, document processing, and client communication for real estate professionals.',
-    outcomes: ['Lead qualification automation', 'Property listing sync', 'Appointment scheduling'],
+      'Speed to lead within consent rules, showings, transaction paperwork and property management requests. Automation never sends payment instructions.',
+    outcomes: ['Lead response within consent rules', 'Showings and transaction checklists', 'Property management requests'],
     color: 'from-yellow-50 to-transparent',
   },
   // {
@@ -118,11 +118,11 @@ const howItWorks = [
   },
   {
     title: 'Build & deploy',
-    desc: 'We build tailored automation solutions using your existing tools and systems. No rip-and-replace. Just smart, integrated workflows.',
+    desc: 'We build inside the tools you already use, with error handling and a person reviewing the steps that carry risk.',
   },
   {
     title: 'Monitor & optimize',
-    desc: 'We track performance, gather feedback, and continuously optimize your automation to ensure maximum efficiency and ROI.',
+    desc: 'After launch we monitor runs and errors and adjust what needs changing. Scope and terms for ongoing support are agreed per project.',
   },
 ];
 
@@ -257,6 +257,14 @@ export default function IndustriesClient() {
               );
             })}
           </div>
+
+          <p className="mt-6 text-sm leading-relaxed text-muted-foreground md:text-base">
+            Not listed here? We also publish{' '}
+            <Link href="/products/industry-specific-ai-automation" className="text-brand underline underline-offset-4 hover:text-ink">
+              industry-specific guides for education, logistics and medical practices
+            </Link>
+            .
+          </p>
         </div>
       </motion.section>
 
@@ -313,7 +321,7 @@ export default function IndustriesClient() {
             <div className="relative">
               <p className="eyebrow mb-4 flex items-center justify-center gap-3 text-brand">
                 <span className="inline-block h-2 w-2 bg-brand" />
-                READY TO TRANSFORM YOUR INDUSTRY?
+                START WITH ONE WORKFLOW
                 <span className="inline-block h-2 w-2 bg-brand" />
               </p>
 
@@ -326,7 +334,7 @@ export default function IndustriesClient() {
               </h2>
 
               <p className="mx-auto mb-8 max-w-xl text-base leading-relaxed text-muted-foreground sm:mb-10 sm:text-lg">
-                In 30 minutes we&apos;ll map your biggest industry-specific bottlenecks and show you what automation would look like for your business.
+                In a 30-minute call we map one workflow in your business and tell you plainly whether automation fits. If it does, we follow up with a proposal.
               </p>
 
               <Link

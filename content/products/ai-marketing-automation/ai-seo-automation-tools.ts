@@ -180,7 +180,7 @@ export const aiSeoAutomationTools: ProductPageContent = {
     eyebrow: 'Automated SEO Reporting',
     heading: 'SEO Reporting That Builds Itself',
     paragraphs: [
-      'Many SEO teams lose a day each month to reporting. They export numbers, paste them into slides and write the same commentary again. Automated SEO reporting replaces that with a dashboard that refreshes from your data sources on its own.',
+      'Monthly SEO reporting can take hours of a specialist\'s time. They export numbers, paste them into slides and write the same commentary again. Automated SEO reporting replaces that with a dashboard that refreshes from your data sources on its own.',
       'AI then adds a short written summary that points out what changed and where to look next. It draws on our wider [automated reporting](/solutions/reporting-automation) work, shaped around the metrics your SEO team actually tracks. Which sources can feed the report is confirmed in the audit.',
     ],
     points: [
