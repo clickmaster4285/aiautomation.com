@@ -20,11 +20,11 @@ export const salesAutomationWithHubspot: SolutionData = {
   heroHeading: 'AI-Powered HubSpot Sales Automation',
   heroSubheading: 'HubSpot sales automation that enriches, follows up, and logs activity automatically, with AI-powered sequences and CRM hygiene that let reps focus on closing.',
   heroBadge: 'Sales Automation × HubSpot',
-  description: 'Clickmasters builds sales automation on HubSpot. HubSpot is a leading CRM and marketing platform whose real power emerges when its workflows are extended with AI and connected to your wider stack, and it\'s an excellent fit for teams already running sales and marketing on HubSpot. Combined with sales automation, which removes the administrative grind around selling — leads enriched and scored the moment they arrive, follow-up sequences that never slip, CRM records that update themselves, and reports that assemble automatically. Your reps spend their time on conversations that close, not on data entry, the result is automation that runs on a platform matched to the job.',
+  description: 'Clickmasters builds sales automation on HubSpot. HubSpot is a CRM and marketing platform with more than 311,000 customers (per HubSpot), whose built-in workflows we extend with AI steps and connect to your wider stack, and it\'s an excellent fit for teams already running sales and marketing on HubSpot. Sales automation removes the administrative grind around selling — leads enriched and scored the moment they arrive, follow-up sequences triggered by what each contact does, CRM records that update themselves, and reports that assemble automatically. Your reps spend their time on conversations that close, not on data entry. The result is automation that runs on a platform matched to the job.',
   sections: {
-    'Why HubSpot for AI Sales Automation': 'HubSpot is a leading CRM and marketing platform whose real power emerges when its workflows are extended with AI and connected to your wider stack. We build inside your existing instance, transparent, documented, yours. For sales automation specifically, that means your automation gets the platform strengths, while we handle the design, build, and reliability engineering that separates a production system from a fragile prototype.\n\nWe\'re platform-honest: if your volume, data requirements, or complexity actually point to a different platform, we\'ll say so. HubSpot is the right home for this work when it matches teams already running sales and marketing on HubSpot, and when it does, this combination is hard to beat.\n\nBecause HubSpot already holds your contacts and deals, the same build can feed the workflows around sales. We apply lead scoring to decide which prospects enter email sequences, closed deals can trigger invoices in your billing tool, and pipeline reporting stays current without manual exports.',
-    'What a Production Build Includes': 'The gap between a prototype and a system you can rely on is everything that happens when things go wrong. Every sales automation build we ship on HubSpot includes error handling on every step (failures caught and retried or escalated, never silent), monitoring and alerting (you know the system is running without checking), documentation (your team can understand and modify the build), and staged rollout (the automation proves itself on real cases with human oversight before it runs unattended).\n\nThis is the difference between automation that saves hours and automation that quietly breaks and costs trust.',
-    'Typical Workflows on HubSpot': 'The sales automation workflows we most often build on HubSpot follow a consistent pattern: an event triggers (a form fill, an inbound message, a record change, a schedule), the workflow gathers context from your systems, AI handles the judgment step where one is needed — classification, extraction, drafting, and the result is executed and logged. HubSpot\'s strengths make it particularly suited to teams already running sales and marketing on HubSpot, and the platform\'s ecosystem means your existing tools almost certainly connect without custom code.',
+    'Why HubSpot for AI Sales Automation': 'HubSpot is a CRM and marketing platform with more than 311,000 customers (per HubSpot), whose built-in workflows we extend with AI steps and connect to your wider stack. We build inside your existing instance, transparent, documented, yours. On HubSpot, we handle the design, build, and reliability engineering that separates a production system from a fragile prototype.\n\nWe\'re platform-honest: if your volume, data requirements, or complexity actually point to a different platform, we\'ll say so. HubSpot suits this work best for teams already running sales and marketing on HubSpot.\n\nBecause HubSpot already holds your contacts and deals, the same build can feed the workflows around sales. We apply lead scoring to decide which prospects enter email sequences, closed deals can trigger invoices in your billing tool, and pipeline reporting stays current without manual exports.',
+    'What a Production Build Includes': 'The gap between a prototype and a system you can rely on is everything that happens when things go wrong. Our sales automation builds on HubSpot include error handling on each step (failures are retried or escalated to a person, not left to fail silently), monitoring and alerting (you know the system is running without checking), documentation (your team can understand and modify the build), and staged rollout (the automation proves itself on real cases with human oversight before it runs unattended).\n\nThis is the difference between automation that saves hours and automation that quietly breaks and costs trust.',
+    'Typical Workflows on HubSpot': 'The sales automation workflows we most often build on HubSpot follow a consistent pattern: an event triggers (a form fill, an inbound message, a record change, a schedule), the workflow gathers context from your systems, AI handles the judgment step where one is needed (classification, extraction or drafting), and the result is executed and logged. HubSpot is particularly suited to teams already running sales and marketing on HubSpot. Before the build starts, we check that each of your tools has a connector or an API.',
   },
   features: [
     {
@@ -50,7 +50,7 @@ export const salesAutomationWithHubspot: SolutionData = {
     {
       icon: 'BarChart3',
       title: 'Pipeline Reporting',
-      description: 'Forecasts and reports that build themselves, built on HubSpot.',
+      description: 'Forecasts and reports that refresh automatically, built on HubSpot.',
     },
     {
       icon: 'BrainCircuit',
@@ -118,19 +118,19 @@ export const salesAutomationWithHubspot: SolutionData = {
   faqQuestions: [
     {
       question: 'Can HubSpot handle sales automation?',
-      answer: 'Yes — HubSpot is a leading CRM and marketing platform whose real power emerges when its workflows are extended with AI and connected to your wider stack, and it\'s well suited to teams already running sales and marketing on HubSpot. The build quality determines reliability, which is where an experienced partner matters.',
+      answer: 'Yes. HubSpot is a CRM and marketing platform with more than 311,000 customers (per HubSpot), whose built-in workflows we extend with AI steps and connect to your wider stack, and it\'s well suited to teams already running sales and marketing on HubSpot.',
     },
     {
       question: 'What does this cost to run?',
-      answer: 'We build inside your existing instance, transparent, documented, yours. We design builds to be efficient on the platform\'s pricing model, and we\'ll tell you honestly if your volume points to a cheaper platform.',
+      answer: 'Running costs are your HubSpot subscription, plus usage for any AI model or connector the build calls. We estimate these from your volumes during the free audit, and we will tell you if your volume points to a cheaper platform.',
     },
     {
       question: 'Do we own the build?',
-      answer: 'Completely. Everything is documented and transparent, in your own accounts, with no dependency on us for changes.',
+      answer: 'Yes. The build runs in your own accounts and comes with documentation, so your team, or any developer you choose, can change it without depending on us.',
     },
     {
-      question: 'AI sales automation handles repetitive sales tasks — is that what this does?',
-      answer: 'AI sales automation handles repetitive sales tasks — lead enrichment, scoring, follow-up, CRM updates, proposals, and reporting, so reps spend their time selling rather than on administration. Built on HubSpot, it runs with the platform\'s strengths: teams already running sales and marketing on HubSpot.',
+      question: 'What does AI sales automation on HubSpot do?',
+      answer: 'AI sales automation handles repetitive sales tasks — lead enrichment, scoring, follow-up, CRM updates, proposals, and reporting, so reps spend their time selling rather than on administration. Built on HubSpot, it is the best fit for teams already running sales and marketing on HubSpot.',
     },
   ],
   cta: 'Want sales automation running on HubSpot?',
@@ -161,7 +161,7 @@ export const salesAutomationWithHubspot: SolutionData = {
       {
         type: 'ContentSection',
         section: 'Why HubSpot for AI Sales Automation',
-        props: {
+        props: { eyebrow: 'Why this platform',
           id: 'why-hubspot',
           title: 'Why HubSpot for AI Sales Automation',
           stats: [
@@ -176,7 +176,7 @@ export const salesAutomationWithHubspot: SolutionData = {
       },
       { type: 'FeatureGrid', props: {
   title: 'What We Build',
-  subtitle: 'Comprehensive sales automation solutions on HubSpot',
+  subtitle: 'What we build for sales automation on HubSpot',
   eyebrow: 'Capabilities',
   columns: 3,
   background: 'dark',
@@ -184,7 +184,7 @@ export const salesAutomationWithHubspot: SolutionData = {
       {
         type: 'ContentSection',
         section: 'What a Production Build Includes',
-        props: {
+        props: { eyebrow: 'Production build',
           id: 'production-build',
           title: 'What a Production Build Includes',
           cta: { text: 'See Our Process', href: '#how-we-work' },
@@ -194,15 +194,15 @@ export const salesAutomationWithHubspot: SolutionData = {
       {
         type: 'ContentSection',
         section: 'Typical Workflows on HubSpot',
-        props: { id: 'workflows', title: 'Typical Workflows on HubSpot' },
+        props: { eyebrow: 'Typical workflows', id: 'workflows', title: 'Typical Workflows on HubSpot' },
       },
       { type: 'ProcessSteps', props: {
   title: 'How We Work',
-  subtitle: 'Our proven methodology for building sales automation on HubSpot',
+  subtitle: 'Four steps from free audit to hand-over for sales automation on HubSpot',
   background: 'muted',
 } },
       { type: 'PlatformComparison', props: { title: 'Is HubSpot Right for You?', subtitle: 'We\'ll tell you honestly if HubSpot is the right platform for your sales automation needs.' } },
-      { type: 'StatsSection', props: { title: 'Why Choose Clickmasters for HubSpot Sales Automation' } },
+      { type: 'StatsSection', props: { eyebrow: 'How we work with you', title: 'Why Choose Clickmasters for HubSpot Sales Automation' } },
       { type: 'FAQSection', props: {
   title: 'HubSpot Sales Automation FAQs',
   subtitle: 'Common questions about sales automation on HubSpot',

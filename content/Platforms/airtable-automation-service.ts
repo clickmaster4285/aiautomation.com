@@ -214,7 +214,7 @@ export const airtableAutomationService: ServiceContent = {
           title: '"Run a script" action',
           columns: [
             'Logic the built-in actions cannot express: matching, de-duplicating, calculating across tables, or calling another system\'s API',
-            'Not on Free. Airtable limits memory to 512 MB, a run to 50 outside requests and 30 record queries, and writes to 15 batches a second of up to 50 records each, with a run-time cap it has been adjusting',
+            'Not on Free. Airtable limits memory to 512 MB, a run to 50 outside requests and 30 record queries, and writes to 15 batches a second of up to 50 records each, and caps a run at 240 seconds on Business and Enterprise Scale plans and 180 seconds on Team',
           ],
         },
         {

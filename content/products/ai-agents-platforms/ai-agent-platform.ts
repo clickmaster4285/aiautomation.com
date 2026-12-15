@@ -8,7 +8,7 @@
 //   to the AI Agent Development sibling; coordinated specialist agents to Multi-Agent Systems; autonomy levels to
 //   Autonomous AI Agents; governance at scale to Enterprise AI Agents.
 // - This is NOT a licensable product. Clickmasters has no platform of its own to sell or subscribe to; say so.
-// - Frameworks named are only the ones on the site: LangChain, LlamaIndex, CrewAI, AutoGen. Integration layer:
+// - Frameworks named: LangChain, LlamaIndex, CrewAI, Microsoft Agent Framework (AutoGen's successor; AutoGen is archived, checked 15 Dec 2026). Integration layer:
 //   REST APIs, webhooks, MCP connectors. Models: GPT (OpenAI), Claude, Gemini, open-source. Cloud: AWS, Azure, GCP.
 //   Systems: Salesforce, HubSpot, Zoho, SAP, NetSuite, Oracle, email, Slack, Microsoft Teams, helpdesks, storage.
 // - Multi-agent designs are scoped per project in discovery, not an established product.
@@ -190,13 +190,13 @@ export const aiAgentPlatform: ProductPageContent = {
     heading: 'Agent Frameworks We Build With',
     paragraphs: [
       'Frameworks save time by handling the plumbing between a model, its tools and its data. We use the ones that suit the job rather than one for everything. LangChain and LlamaIndex cover most single-agent builds: the first is a general toolkit for connecting models to tools and steps, the second is focused on indexing and retrieving information from your documents.',
-      'CrewAI and AutoGen are designed for setups where several agents with different roles work on one process. Most first agents do not need that, and we would only propose it after discovery shows a real reason. If your process does call for [coordinating several specialized agents](/products/ai-agents-platforms/multi-agent-systems), that design is scoped per project.',
+      'CrewAI and Microsoft Agent Framework support setups where several agents with different roles work on one process. (Microsoft Agent Framework is Microsoft\'s successor to AutoGen, which Microsoft has archived.) Most first agents do not need that, and we would only propose it after discovery shows a real reason. If your process does call for [coordinating several specialized agents](/products/ai-agents-platforms/multi-agent-systems), that design is scoped per project.',
     ],
     points: [
       { title: 'LangChain', description: 'A general framework for chaining model calls, tools and logic, used for many single-agent builds.' },
       { title: 'LlamaIndex', description: 'A data framework for indexing documents and retrieving the right passages for the agent to use.' },
       { title: 'CrewAI', description: 'A framework for agents with defined roles working together, considered only when one agent is not enough.' },
-      { title: 'AutoGen', description: 'A framework for agents that coordinate through structured exchanges, scoped per project where it fits.' },
+      { title: 'Microsoft Agent Framework', description: 'Microsoft\'s successor to AutoGen and Semantic Kernel, with graph-based workflows for multi-agent orchestration, scoped per project where it fits.' },
     ],
   },
 
@@ -270,7 +270,7 @@ export const aiAgentPlatform: ProductPageContent = {
     ],
     groups: [
       { label: 'Models', items: ['OpenAI GPT', 'Claude', 'Gemini', 'Open-source models'] },
-      { label: 'Frameworks', items: ['LangChain', 'LlamaIndex', 'CrewAI', 'AutoGen'] },
+      { label: 'Frameworks', items: ['LangChain', 'LlamaIndex', 'CrewAI', 'Microsoft Agent Framework'] },
       { label: 'Connectors', items: ['REST APIs', 'Webhooks', 'MCP connectors'] },
       { label: 'Business Systems', items: ['Salesforce', 'HubSpot', 'Zoho', 'SAP', 'NetSuite', 'Oracle'] },
       { label: 'Communication', items: ['Email', 'Slack', 'Microsoft Teams', 'Helpdesks'] },
@@ -349,7 +349,7 @@ export const aiAgentPlatform: ProductPageContent = {
     {
       question: 'Which frameworks do you use?',
       answer:
-        'We build with LangChain and LlamaIndex for most single-agent work, and consider CrewAI or AutoGen only where a process needs several coordinated agents, which is scoped per project in discovery.',
+        'We build with LangChain and LlamaIndex for most single-agent work, and consider CrewAI or Microsoft Agent Framework only where a process needs several coordinated agents, which is scoped per project in discovery.',
     },
     {
       question: 'Which AI models can the platform use?',

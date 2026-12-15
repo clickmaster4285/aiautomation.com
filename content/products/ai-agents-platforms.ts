@@ -362,7 +362,7 @@ export const aiAgentsPlatforms: ProductPageContent = {
       { label: 'ERPs and Data', items: ['SAP', 'NetSuite', 'Oracle', 'Internal APIs', 'Databases'] },
       { label: 'Communication', items: ['Email', 'Slack', 'Microsoft Teams', 'Help desks', 'Cloud storage'] },
       { label: 'AI Models', items: ['OpenAI GPT', 'Anthropic Claude', 'Google Gemini', 'Open-source models'] },
-      { label: 'Frameworks and Connectors', items: ['n8n', 'LangChain', 'LlamaIndex', 'CrewAI', 'AutoGen', 'MCP', 'REST APIs', 'Webhooks'] },
+      { label: 'Frameworks and Connectors', items: ['n8n', 'LangChain', 'LlamaIndex', 'CrewAI', 'Microsoft Agent Framework', 'MCP', 'REST APIs', 'Webhooks'] },
       { label: 'Cloud', items: ['AWS', 'Azure', 'GCP'] },
     ],
   },

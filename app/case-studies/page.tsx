@@ -71,7 +71,7 @@ const heroData = {
   badge: 'Case studies',
   heading: 'AI Automation Case Studies, Fully Documented',
   subheading:
-    'Every build we ship is written up the same way: the brief, the gaps we found, the rules we set, the test results and the limits. No marketing gloss, just how the system actually works.',
+    'Our case studies are written up the same way: the brief, the gaps we found, the rules we set, the test method, the results once they are measured, and the limits. No marketing gloss, just how the system actually works.',
   primaryCta: {
     text: 'Book a Free Audit',
     href: '/free-automation-audit',

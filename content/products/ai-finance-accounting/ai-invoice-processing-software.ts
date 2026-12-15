@@ -251,7 +251,7 @@ export const aiInvoiceProcessingSoftware: ProductPageContent = {
     heading: 'Accounting Systems and Intake Channels We Connect',
     paragraphs: [
       'Invoice workflows connect your intake channels, your accounting system and the places approvers already work. We connect to QuickBooks, Xero, NetSuite and Bill.com where they offer access, and to spreadsheets where purchase orders or vendor lists are still kept. What can be connected in your stack, and how, is confirmed in the audit.',
-      'Workflows run on platforms such as n8n, Make or Zapier, with models such as OpenAI, Claude or Gemini handling extraction and classification. Where invoices contain sensitive data, the workflow can be set up so that data stays within your own environment.',
+      'Workflows run on platforms such as n8n, Make or Zapier, with models such as OpenAI, Claude or Gemini handling extraction and classification. Where invoices contain sensitive data, the workflow can run on a self-hosted platform with a self-hosted model so that data stays within your own environment; with a cloud model, the invoice content is sent to that provider.',
     ],
     groups: [
       { label: 'Accounting Systems', items: ['QuickBooks', 'Xero', 'NetSuite', 'Bill.com'] },

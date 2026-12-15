@@ -167,7 +167,7 @@ export const intelligentDocumentProcessing: ProductPageContent = {
     heading: 'Why Human Review Is Part of IDP, Not a Workaround',
     paragraphs: [
       'Language models will usually return an answer, even when the page is unclear. That makes a confidence layer essential. In the systems we build, confidence is not only the model’s own view; it also reflects OCR quality, whether the value passes format rules and whether it agrees with your records. A value that fails any of those goes to a person rather than through.',
-      'Human review is designed, not bolted on. The reviewer sees the source page, the extracted value and the reason it was flagged, makes a decision and moves on. Those corrections are logged and used to refine the system. Access is restricted to what each part needs, and where documents are sensitive, the whole pipeline can run on self-hosted infrastructure.',
+      'Human review is designed, not bolted on. The reviewer sees the source page, the extracted value and the reason it was flagged, makes a decision and moves on. Those corrections are logged and used to refine the system. Access is restricted to what each part needs, and where documents are sensitive, the whole pipeline can run on self-hosted infrastructure, provided the AI model is self-hosted too; a cloud model such as GPT, Claude or Gemini receives the pages it reads.',
     ],
     aiDoes: [
       'Classifies documents and splits mixed batches',

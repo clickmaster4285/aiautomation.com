@@ -204,7 +204,7 @@ export const aiWorkflowAutomationSoftware: ProductPageContent = {
       points: [
         { title: 'Zapier', description: 'Quickest to set up, with a large app library. Best for linear, lower-volume flows. Less suited to complex logic or high volume.' },
         { title: 'Make', description: 'A visual canvas with strong branching. Best for complex multi-step workflows with real conditions. Steeper to learn than Zapier.' },
-        { title: 'n8n', description: 'Developer-friendly, can be self-hosted, with AI nodes and no per-run fees. Best for high-volume or data-sensitive work. Needs more technical setup.' },
+        { title: 'n8n', description: 'Developer-friendly, can be self-hosted on the free Community edition, with AI nodes; n8n Cloud charges per workflow run rather than per step. Best for high-volume or data-sensitive work. Needs more technical setup.' },
         { title: 'Inside Your CRM', description: 'HubSpot or GoHighLevel workflows suit automation that stays within the CRM.' },
         { title: 'Custom Code and APIs', description: 'Full control where no platform fits, with a higher upfront investment.' },
       ],

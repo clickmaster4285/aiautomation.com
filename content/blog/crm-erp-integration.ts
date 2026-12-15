@@ -297,7 +297,7 @@ export const crmErpIntegration: BlogArticle = {
   sources: [
     { label: 'IBM: What is data integration?', url: 'https://www.ibm.com/think/topics/data-integration', checked: '2026-12-11' },
     { label: 'HubSpot Knowledge Base: Connect and use HubSpot data sync', url: 'https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync', checked: '2026-12-11' },
-    { label: 'HubSpot Developers: API usage guidelines and limits', url: 'https://developers.hubspot.com/docs/api/usage-details', checked: '2026-12-11' },
+    { label: 'HubSpot Developers: API usage guidelines and limits', url: 'https://developers.hubspot.com/docs/developer-tooling/platform/usage-guidelines', checked: '2026-12-11' },
     { label: 'Shopify Dev: About webhooks', url: 'https://shopify.dev/docs/apps/build/webhooks', checked: '2026-12-11' },
     { label: 'Shopify Dev: Verify webhook deliveries', url: 'https://shopify.dev/docs/apps/build/webhooks/verify-deliveries', checked: '2026-12-11' },
     { label: 'Stripe API: Idempotent requests', url: 'https://docs.stripe.com/api/idempotent_requests', checked: '2026-12-11' },

@@ -286,7 +286,7 @@ export const aiOcrSoftware: ProductPageContent = {
       heading: 'Multilingual OCR: Counts Are Not Quality',
       accentWords: 4,
       paragraphs: [
-        'Multilingual OCR is easy to advertise and harder to judge. Google says its Enterprise Document OCR handles more than 200 languages; ABBYY lists 198 recognition languages for FineReader PDF; Tesseract reads more than 100; Amazon Textract more than 40 for printed text; Mistral says its OCR performs strongly across more than 40. Microsoft says its models extract text in mixed languages without needing a language code. A count tells you a language is supported, not how well it reads your documents.',
+        'Multilingual OCR is easy to advertise and harder to judge. Google says its Enterprise Document OCR handles more than 200 languages; ABBYY lists 198 recognition languages for FineReader PDF; Tesseract reads more than 100; Amazon Textract more than 40 for printed text; Mistral says its OCR 4 model supports 170 languages across 10 language groups. Microsoft says its models extract text in mixed languages without needing a language code. A count tells you a language is supported, not how well it reads your documents.',
         'Language support also varies by feature. Textract’s plain text detection, tables and layout cover its widest set of languages; its forms feature covers six; its queries cover English only. Its newer generative Insights capability works in six languages and two US regions. Test each language you receive on real pages, especially non-Latin scripts, right-to-left text and pages that mix two languages.',
       ],
       points: [

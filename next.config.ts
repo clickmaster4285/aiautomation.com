@@ -270,7 +270,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/automation-by-function/ai-integration-services',
-        destination: '/solutions',
+        destination: '/products/general-ai-automation/ai-integration-services',
         permanent: true,
       },
 
@@ -297,7 +297,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/ai-integration-services',
-        destination: '/solutions',
+        destination: '/products/general-ai-automation/ai-integration-services',
         permanent: true,
       },
       {

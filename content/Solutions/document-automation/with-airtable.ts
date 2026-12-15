@@ -18,13 +18,13 @@ export const documentAutomationWithAirtable: SolutionData = {
     'AI Automation Agency pillar',
   ],
   heroHeading: 'Airtable Document Automation for Operations Teams',
-  heroSubheading: 'Airtable document automation that reads, validates, and files documents, with the flexibility of Airtable\'s database-meets-spreadsheet platform.',
+  heroSubheading: 'Airtable document automation that reads, validates, and files documents into the Airtable bases your team already uses.',
   heroBadge: 'Document Automation × Airtable',
-  description: 'Clickmasters builds document automation on Airtable. Airtable is the flexible database-meets-spreadsheet platform that many operations teams quietly run their business onand it\'s an excellent fit for custom operational tools and data workflows without full custom development. Combined with document automation, which reads documents and moves data so nobody keys it by handAI extraction that understands invoices, forms, and PDFs across varied layouts, validation that catches what doesn\'t look right, and routing that puts clean data into your systems automatically. The manual entry disappears; the exceptions get exactly the human attention they need, the result is automation that runs on a platform matched to the job.',
+  description: 'Clickmasters builds document automation on Airtable. Airtable is an app-building platform built on relational databases, and its bases often serve as a team\'s operations hub, and it\'s an excellent fit for custom operational tools and data workflows without full custom development. Document automation reads documents and moves data so nobody keys it by handAI extraction that understands invoices, forms, and PDFs across varied layouts, validation that catches what doesn\'t look right, and routing that puts clean data into your systems automatically. The manual entry disappears; the exceptions get exactly the human attention they need. The result is automation that runs on a platform matched to the job.',
   sections: {
-    'Why Airtable for Document & Data Automation': 'Airtable is the flexible database-meets-spreadsheet platform that many operations teams quietly run their business on. Automation turns airtable bases from records into running systems. For document automation specifically, that means your automation gets the platform strengths, while we handle the design, build, and reliability engineering that separates a production system from a fragile prototype.\n\nWe\'re platform-honest: if your volume, data requirements, or complexity actually point to a different platform, we\'ll say so. Airtable is the right home for this work when it matches custom operational tools and data workflows without full custom development, and when it does, this combination is hard to beat.\n\nOnce documents land in Airtable cleanly, the same base can drive what happens next. We connect document processing to invoices awaiting approval, client records that feed CRM automation, and the reporting views your team checks each morning, so data entry stops being a separate job.',
-    'What a Production Build Includes': 'The gap between a prototype and a system you can rely on is everything that happens when things go wrong. Every document automation build we ship on Airtable includes error handling on every step (failures caught and retried or escalated, never silent), monitoring and alerting (you know the system is running without checking), documentation (your team can understand and modify the build), and staged rollout (the automation proves itself on real cases with human oversight before it runs unattended).\n\nThis is the difference between automation that saves hours and automation that quietly breaks and costs trust.',
-    'Typical Workflows on Airtable': 'The document automation workflows we most often build on Airtable follow a consistent pattern: an event triggers (a form fill, an inbound message, a record change, a schedule), the workflow gathers context from your systems, AI handles the judgment step where one is needed — classification, extraction, drafting, and the result is executed and logged. Airtable\'s strengths make it particularly suited to custom operational tools and data workflows without full custom development, and the platform\'s ecosystem means your existing tools almost certainly connect without custom code.',
+    'Why Airtable for Document & Data Automation': 'Airtable is an app-building platform built on relational databases, and its bases often serve as a team\'s operations hub. Automation turns Airtable bases from records into running systems. On Airtable, we handle the design, build, and reliability engineering that separates a production system from a fragile prototype.\n\nWe\'re platform-honest: if your volume, data requirements, or complexity actually point to a different platform, we\'ll say so. Airtable suits this work best for custom operational tools and data workflows without full custom development.\n\nOnce documents land in Airtable cleanly, the same base can drive what happens next. We connect document processing to invoices awaiting approval, client records that feed CRM automation, and the reporting views your team checks each morning, so data entry stops being a separate job.',
+    'What a Production Build Includes': 'The gap between a prototype and a system you can rely on is everything that happens when things go wrong. Our document automation builds on Airtable include error handling on each step (failures are retried or escalated to a person, not left to fail silently), monitoring and alerting (you know the system is running without checking), documentation (your team can understand and modify the build), and staged rollout (the automation proves itself on real cases with human oversight before it runs unattended).\n\nThis is the difference between automation that saves hours and automation that quietly breaks and costs trust.',
+    'Typical Workflows on Airtable': 'The document automation workflows we most often build on Airtable follow a consistent pattern: an event triggers (a form fill, an inbound message, a record change, a schedule), the workflow gathers context from your systems, AI handles the judgment step where one is needed (classification, extraction or drafting), and the result is executed and logged. Airtable is particularly suited to custom operational tools and data workflows without full custom development. Before the build starts, we check that each of your tools has a connector or an API.',
   },
   features: [
     {
@@ -118,19 +118,19 @@ export const documentAutomationWithAirtable: SolutionData = {
   faqQuestions: [
     {
       question: 'Can Airtable handle document automation?',
-      answer: 'Yes — Airtable is the flexible database-meets-spreadsheet platform that many operations teams quietly run their business on, and it\'s well suited to custom operational tools and data workflows without full custom development. The build quality determines reliability, which is where an experienced partner matters.',
+      answer: 'Yes. Airtable is an app-building platform built on relational databases, and its bases often serve as a team\'s operations hub, and it\'s well suited to custom operational tools and data workflows without full custom development.',
     },
     {
       question: 'What does this cost to run?',
-      answer: 'Automation turns airtable bases from records into running systems. We design builds to be efficient on the platform\'s pricing model, and we\'ll tell you honestly if your volume points to a cheaper platform.',
+      answer: 'Running costs are your Airtable plan, plus usage for any AI model or connector the build calls. We estimate these from your volumes during the free audit, and we will tell you if your volume points to a cheaper platform.',
     },
     {
       question: 'Do we own the build?',
-      answer: 'Completely. Everything is documented and transparent, in your own accounts, with no dependency on us for changes.',
+      answer: 'Yes. The build runs in your own accounts and comes with documentation, so your team, or any developer you choose, can change it without depending on us.',
     },
     {
-      question: 'Document and data automation uses OCR and AI to read documents, route it into business systems automatically — is that what this does?',
-      answer: 'Document and data automation uses OCR and AI to read documents, extract and validate structured data, and route it into business systems automatically — replacing manual reading and data entry. Built on Airtable, it runs with the platform\'s strengths: custom operational tools and data workflows without full custom development.',
+      question: 'What does document & data automation on Airtable do?',
+      answer: 'Document and data automation uses OCR and AI to read documents, extract and validate structured data, and route it into business systems automatically — replacing manual reading and data entry. Built on Airtable, it is the best fit for custom operational tools and data workflows without full custom development.',
     },
   ],
   cta: 'Want document automation running on Airtable?',
@@ -161,7 +161,7 @@ export const documentAutomationWithAirtable: SolutionData = {
       {
         type: 'ContentSection',
         section: 'Why Airtable for Document & Data Automation',
-        props: {
+        props: { eyebrow: 'Why this platform',
           id: 'why-airtable',
           title: 'Why Airtable for Document & Data Automation',
           stats: [
@@ -176,7 +176,7 @@ export const documentAutomationWithAirtable: SolutionData = {
       },
       { type: 'FeatureGrid', props: {
   title: 'What We Build',
-  subtitle: 'Comprehensive document automation solutions on Airtable',
+  subtitle: 'What we build for document automation on Airtable',
   eyebrow: 'Capabilities',
   columns: 3,
   background: 'dark',
@@ -184,7 +184,7 @@ export const documentAutomationWithAirtable: SolutionData = {
       {
         type: 'ContentSection',
         section: 'What a Production Build Includes',
-        props: {
+        props: { eyebrow: 'Production build',
           id: 'production-build',
           title: 'What a Production Build Includes',
           cta: { text: 'See Our Process', href: '#how-we-work' },
@@ -194,15 +194,15 @@ export const documentAutomationWithAirtable: SolutionData = {
       {
         type: 'ContentSection',
         section: 'Typical Workflows on Airtable',
-        props: { id: 'workflows', title: 'Typical Workflows on Airtable' },
+        props: { eyebrow: 'Typical workflows', id: 'workflows', title: 'Typical Workflows on Airtable' },
       },
       { type: 'ProcessSteps', props: {
   title: 'How We Work',
-  subtitle: 'Our proven methodology for building document automation on Airtable',
+  subtitle: 'Four steps from free audit to hand-over for document automation on Airtable',
   background: 'muted',
 } },
       { type: 'PlatformComparison', props: { title: 'Is Airtable Right for You?', subtitle: 'We\'ll tell you honestly if Airtable is the right platform for your document automation needs.' } },
-      { type: 'StatsSection', props: { title: 'Why Choose Clickmasters for Airtable Document Automation' } },
+      { type: 'StatsSection', props: { eyebrow: 'How we work with you', title: 'Why Choose Clickmasters for Airtable Document Automation' } },
       { type: 'FAQSection', props: {
   title: 'Airtable Document Automation FAQs',
   subtitle: 'Common questions about document automation on Airtable',

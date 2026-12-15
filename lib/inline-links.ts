@@ -125,8 +125,10 @@ export function relatedHeading(content: LinkableContent) {
     if (name) return { title: `More AI Automation for ${name}`, subtitle: `Other ${name.toLowerCase()} workflows we automate` };
   }
   if (child.startsWith('with-')) {
+    // The cards mix the same work on other platforms with other work on this one, so the heading
+    // must not claim they are all built on this page's platform.
     const name = PLATFORMS[child.slice(5)]?.name;
-    if (name) return { title: `More ${name} Automation Solutions`, subtitle: `Other solutions we build on ${name}` };
+    if (name) return { title: 'Related Automation Solutions', subtitle: `The same work on other platforms, and other builds alongside ${name}` };
   }
   return { title: 'Related AI Automation Solutions', subtitle: 'Solutions that work alongside this one' };
 }

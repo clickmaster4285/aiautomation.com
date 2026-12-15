@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { Mail, Phone, ArrowRight } from 'lucide-react';
 import { Gb, Us, Pk } from 'react-flag-icons';
 import { SALES_EMAIL } from '@/lib/site-contact';
+import { COMPANY_FACTS_LINE } from '@/lib/company-facts';
 
 export default function Footer() {
   return (
@@ -38,6 +39,7 @@ export default function Footer() {
               </a>
               .
             </p>
+            <p className="text-sm text-muted-foreground leading-relaxed">{COMPANY_FACTS_LINE}</p>
           </div>
 
           {/* Services - Column 2 */}

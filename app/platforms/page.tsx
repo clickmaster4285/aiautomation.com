@@ -38,10 +38,10 @@ const platforms = [
     title: 'n8n',
     slug: 'n8n',
     description:
-      'Open-source workflow automation with full control. Self-hosted or cloud, n8n gives you complete flexibility for your automations.',
-    capabilities: ['Open-source', 'Self-hosted option', 'Fair-code license'],
+      'Source-available (fair-code) workflow automation you can self-host or run on n8n Cloud, with built-in AI nodes and pricing per workflow run.',
+    capabilities: ['Source-available', 'Self-hosted option', 'Fair-code license'],
     color: 'from-green-50 to-transparent',
-    badge: 'Open Source',
+    badge: 'Self-Hostable',
   },
   {
     icon: Mail,

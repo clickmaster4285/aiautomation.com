@@ -4,7 +4,7 @@
 // Accuracy rules for this page (keep them when editing):
 // - Multi-agent systems are NOT an established Clickmasters product. Present them honestly: we build single,
 //   well-scoped agents first; where a process genuinely needs coordinated specialized agents, a multi-agent
-//   design (for example with CrewAI or AutoGen, the frameworks named on the site) is scoped per project in
+//   design (for example with CrewAI or Microsoft Agent Framework, AutoGen's successor) is scoped per project in
 //   discovery. Architecture patterns on this page are general industry patterns, not standard deliverables.
 // - Focus is architecture and fit: orchestrator + specialists, pipeline, reviewer/checker; when multi-agent beats
 //   a single agent and when it does not. Autonomy levels belong to the Autonomous AI Agents sibling; platform
@@ -43,7 +43,6 @@ export const multiAgentSystemsKeywords = [
   'multi-agent architecture',
   'orchestrator and specialist agents',
   'CrewAI multi-agent development',
-  'AutoGen multi-agent systems',
   'single agent vs multi-agent',
   'multi-agent system development for business',
   'when to use a multi-agent system',
@@ -204,7 +203,7 @@ export const multiAgentSystems: ProductPageContent = {
       accentWords: 2,
       paragraphs: [
         'Our default is one agent with a narrow job, the tools it needs and clear approval points. Building it first tells us a lot: which parts of the task it handles well, where it struggles and whether the struggle comes from too many responsibilities or from something else, such as missing data or unclear rules.',
-        'If the single agent shows that a role should be separated, for example because its drafts need an independent check, we scope a multi-agent design with that evidence in hand, using frameworks such as CrewAI or AutoGen where they suit the job. The single agent is rarely wasted work; it often becomes one of the specialists.',
+        'If the single agent shows that a role should be separated, for example because its drafts need an independent check, we scope a multi-agent design with that evidence in hand, using frameworks such as CrewAI or Microsoft Agent Framework where they suit the job. The single agent is rarely wasted work; it often becomes one of the specialists.',
       ],
       points: [
         { title: 'Prove the Task First', description: 'A single agent shows whether the work can be automated reliably at all.' },
@@ -246,11 +245,11 @@ export const multiAgentSystems: ProductPageContent = {
     eyebrow: 'Integrations',
     heading: 'Frameworks and Systems for Multi-Agent Designs',
     paragraphs: [
-      'Where a project calls for coordinated agents, frameworks such as CrewAI and AutoGen help define roles and hand-offs, while LangChain and LlamaIndex are used for tool calling and retrieval. The choice is made per project. Agents connect to your CRM, ERP, helpdesk, internal databases, email and team chat through REST APIs, webhooks and MCP connectors where those systems allow it.',
+      'Where a project calls for coordinated agents, frameworks such as CrewAI and Microsoft Agent Framework (the successor to AutoGen, which Microsoft has archived) help define roles and hand-offs, while LangChain and LlamaIndex are used for tool calling and retrieval. The choice is made per project. Agents connect to your CRM, ERP, helpdesk, internal databases, email and team chat through REST APIs, webhooks and MCP connectors where those systems allow it.',
       'Models are chosen per role, mixing GPT, Claude, Gemini and open-source options based on task and cost. For how models, tools, context, guardrails and monitoring fit together underneath any agent setup, see the [components of an AI agent platform](/products/ai-agents-platforms/ai-agent-platform).',
     ],
     groups: [
-      { label: 'Agent Frameworks', items: ['CrewAI', 'AutoGen', 'LangChain', 'LlamaIndex'] },
+      { label: 'Agent Frameworks', items: ['CrewAI', 'Microsoft Agent Framework', 'LangChain', 'LlamaIndex'] },
       { label: 'AI Models', items: ['GPT (OpenAI)', 'Claude', 'Gemini', 'Open-source models'] },
       { label: 'Business Systems', items: ['Salesforce', 'HubSpot', 'Zoho', 'SAP', 'NetSuite', 'Oracle'] },
       { label: 'Communication', items: ['Email', 'Slack', 'Microsoft Teams', 'Helpdesks'] },
@@ -339,7 +338,7 @@ export const multiAgentSystems: ProductPageContent = {
     {
       question: 'Which frameworks do you use for multi-agent systems?',
       answer:
-        'CrewAI and AutoGen are the frameworks we name for coordinated agents, alongside LangChain and LlamaIndex for tools and retrieval. The choice is made per project in discovery.',
+        'CrewAI and Microsoft Agent Framework are the frameworks we name for coordinated agents, alongside LangChain and LlamaIndex for tools and retrieval. The choice is made per project in discovery.',
     },
     {
       question: 'Can our existing agent become part of a multi-agent system?',

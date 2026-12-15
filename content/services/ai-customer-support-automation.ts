@@ -16,10 +16,7 @@ export const aiCustomerSupportAutomation: ServiceContent = {
         'Clickmasters builds AI customer support automation that resolves the repetitive work and escalates the rest. Not a scripted chatbot that frustrates people and dead-ends in "I didn\'t understand that," but AI support agents that answer from your own documentation, handle the high-volume questions around the clock, take action in your systems, and route the genuinely complex cases to your team with full context attached.',
         'This page explains the support bottleneck every growing business hits, what modern AI support automation actually does differently from the old chatbots, what we build, how we keep answers accurate and on-brand, and the returns you can realistically expect. It is written for a support or operations leader weighing whether AI can take real load off the team without damaging the customer experience.'
       ],
-      stats: [
-        { label: 'PROJECTS', value: '220+' },
-        { label: 'CLIENTS', value: '95+' }
-      ],
+      // Unconfirmed per-service PROJECTS/CLIENTS stats removed (15 Dec 2026); company facts live in lib/company-facts.ts.
       ctas: [
         { text: 'Book a Free Audit', link: '/free-automation-audit', primary: true },
         { text: 'View Work', link: '/work', primary: false }

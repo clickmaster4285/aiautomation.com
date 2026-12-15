@@ -1,7 +1,7 @@
 'use client';
 
 import { m as motion } from 'framer-motion';
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import { fadeInUp, staggerContainer } from '../services/Shared/animation';
 import { Button } from '@/components/ui/button';
 import Image from 'next/image';
@@ -30,12 +30,15 @@ type ContactPageProps = {
   intro?: string;
   /** Last breadcrumb item; defaults to Contact. */
   crumb?: { label: string; href: string };
+  /** Server-rendered content shown between the hero and the contact options (a children slot). */
+  children?: ReactNode;
 };
 
 export default function ContactPage({
   heading = { lead: "Let's talk", accent: 'automation.' },
   intro = "Whether you're ready to automate something specific or just want to know if it's worth it we're easy to reach and we'll give you a straight answer either way.",
   crumb = { label: 'Contact', href: '/contact' },
+  children,
 }: ContactPageProps) {
   // State for the main (middle) form
   const [formData, setFormData] = useState({
@@ -410,6 +413,8 @@ export default function ContactPage({
           </div>
         </div>
       </section>
+
+      {children}
 
       {/* ====== MIDDLE SECTION – WHITE ====== */}
       <section className="relative bg-paper py-12 md:py-16 lg:py-20">
