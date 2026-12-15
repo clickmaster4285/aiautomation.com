@@ -28,7 +28,7 @@ export const aiStrategyAdvisory: ServiceContent = {
   ogImage: `${IMG}/og.webp`,
   title: 'AI Strategy Consulting & Advisory Services | Clickmasters',
   metaDescription:
-    'AI strategy consulting for small and mid-sized businesses: where AI pays off, which tools fit, an AI use policy and one measured first project.',
+    'AI consulting services for small and mid-sized businesses: where AI pays off, which tools fit, an AI use policy and one measured first project.',
   keywords:
     'ai strategy consulting, ai strategy advisory, ai consulting services, ai consultant, ai consulting companies, ai consulting for small business, ai readiness assessment, ai roadmap, ai use policy, ai governance for small business',
   sections: [

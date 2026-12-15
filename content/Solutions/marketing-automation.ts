@@ -194,7 +194,7 @@ const pillar: ServiceContent = {
           columns: [
             'B2B firms whose sales team also works in HubSpot',
             'Workflows start at the Professional tier. Billing is by marketing contacts, while other contacts are stored free, so which contacts are marked for marketing affects cost',
-            'Scoring, handoff and feedback with sales, data from other systems. See [HubSpot marketing automation](/solutions/marketing-automation/with-hubspot)',
+            'Scoring, handoff and feedback with sales, data from other systems. See [HubSpot marketing automation](/platforms/hubspot-automation-services)',
           ],
         },
         {
@@ -233,7 +233,7 @@ const pillar: ServiceContent = {
           title: 'Salesforce',
           columns: [
             'Companies on Salesforce CRM, through Account Engagement (formerly Pardot) or Marketing Cloud',
-            'Salesforce changed its marketing editions in 2025 with Marketing Cloud Next and now also brands them Agentforce Marketing, so check which edition you own before scoping. See [Salesforce marketing automation](/solutions/marketing-automation/with-salesforce)',
+            'Salesforce changed its marketing editions in 2025 with Marketing Cloud Next and now also brands them Agentforce Marketing, so check which edition you own before scoping. See Salesforce marketing automation',
             'Scoring and handoff into Sales Cloud, consent records and reporting',
           ],
         },
@@ -270,7 +270,7 @@ const pillar: ServiceContent = {
       content: [
         'Take an IT services firm with forty staff, HubSpot for marketing and sales, a monthly webinar and three downloadable guides. Every sign-up gets the same newsletter. Sales receives every form fill as a "lead", calls a few, and complains that marketing sends students and competitors.',
         '1. **Data:** contacts are merged and deduplicated, each with their source, consent and company size; free-email sign-ups are flagged.\n2. **Segments:** contacts are grouped by role (IT lead, finance, operations), company size and topic of interest.\n3. **Nurture:** each guide and webinar starts a short journey on its topic, with content for the person\'s role and a case for talking to the firm. Journeys stop on a booked meeting or a reply.\n4. **Handoff:** marketing and sales agree that a lead is sales-ready when the company fits, the person has a relevant role and they have viewed pricing or asked a question. Those leads go to the right rep with the pages and content they looked at.\n5. **Feedback:** reps accept or return each lead with a reason; returned leads go back into nurture, and the reasons shape the next change to the definition.\n6. **Measure:** a small share of each segment is held out of the nurture journeys, so the firm can compare meetings and pipeline with and without them.',
-        'Sales gets fewer, better leads and marketing can show which journeys produce meetings. The same pattern suits [SaaS companies](/industries/ai-automation-for-saas), [professional services firms](/industries/ai-automation-for-professional-services) and [marketing agencies](/industries/ai-automation-for-marketing-agencies). This example is an illustration, not a client case. For HubSpot specifics, see [HubSpot marketing automation](/solutions/marketing-automation/with-hubspot).',
+        'Sales gets fewer, better leads and marketing can show which journeys produce meetings. The same pattern suits [SaaS companies](/industries/ai-automation-for-saas), [professional services firms](/industries/ai-automation-for-professional-services) and [marketing agencies](/industries/ai-automation-for-marketing-agencies). This example is an illustration, not a client case. For HubSpot specifics, see [HubSpot marketing automation](/platforms/hubspot-automation-services).',
       ],
     },
 
@@ -571,7 +571,7 @@ const pillar: ServiceContent = {
       tone: 'secondary',
       heading: 'Related Solutions and Guides',
       content: [
-        '• **Marketing automation by platform:** [HubSpot](/solutions/marketing-automation/with-hubspot) and [Salesforce](/solutions/marketing-automation/with-salesforce).\n• **AI marketing software:** [AI marketing automation](/products/ai-marketing-automation), [AI marketing automation software](/products/ai-marketing-automation/ai-marketing-automation-software), [AI email automation](/products/ai-marketing-automation/ai-email-automation), [AI campaign management software](/products/ai-marketing-automation/ai-campaign-management-software), [AI social media automation](/products/ai-marketing-automation/ai-social-media-automation) and [AI SEO automation tools](/products/ai-marketing-automation/ai-seo-automation-tools).\n• **Before and after marketing:** [lead generation automation](/solutions/lead-generation-automation), [CRM automation](/solutions/crm-automation), [sales automation](/solutions/sales-automation) and [reporting automation](/solutions/reporting-automation).\n• **The wider service:** [business growth automation](/services/business-growth-automation) and [AI lead generation](/services/ai-lead-generation).\n• **Platforms and guides:** [HubSpot automation](/platforms/hubspot-automation-services), [GoHighLevel automation](/platforms/gohighlevel-automation-services), [Zapier automation](/platforms/zapier-automation-services), [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make) and [marketing automation vs sales automation](/blog/sales-automation-vs-marketing-automation).',
+        '• **Marketing automation by platform:** HubSpot and Salesforce.\n• **AI marketing software:** [AI marketing automation](/products/ai-marketing-automation), [AI marketing automation software](/products/ai-marketing-automation/ai-marketing-automation-software), [AI email automation](/products/ai-marketing-automation/ai-email-automation), [AI campaign management software](/products/ai-marketing-automation/ai-campaign-management-software), [AI social media automation](/products/ai-marketing-automation/ai-social-media-automation) and [AI SEO automation tools](/products/ai-marketing-automation/ai-seo-automation-tools).\n• **Before and after marketing:** [lead generation automation](/solutions/lead-generation-automation), [CRM automation](/solutions/crm-automation), [sales automation](/solutions/sales-automation) and [reporting automation](/solutions/reporting-automation).\n• **The wider service:** [business growth automation](/services/business-growth-automation) and [AI lead generation](/services/ai-lead-generation).\n• **Platforms and guides:** [HubSpot automation](/platforms/hubspot-automation-services), [GoHighLevel automation](/platforms/gohighlevel-automation-services), [Zapier automation](/platforms/zapier-automation-services), [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make) and [marketing automation vs sales automation](/blog/sales-automation-vs-marketing-automation).',
       ],
     },
 

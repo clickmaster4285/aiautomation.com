@@ -261,7 +261,7 @@ export const PRODUCT_SOURCES: Record<string, ProductSource[]> = {
     { label: 'Amazon Bedrock data protection', publisher: 'AWS', href: 'https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html' },
     { label: 'Amazon Bedrock data retention', publisher: 'AWS', href: 'https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html' },
     { label: 'Amazon Bedrock FAQs', publisher: 'AWS', href: 'https://aws.amazon.com/bedrock/faqs/' },
-    { label: 'Vertex AI generative AI data governance', publisher: 'Google Cloud', href: 'https://docs.cloud.google.com/gemini/platform/resources/zero-data-retention' },
+    { label: 'Zero data retention (Gemini platform)', publisher: 'Google Cloud', href: 'https://docs.cloud.google.com/gemini/platform/resources/zero-data-retention' },
     { label: 'SAP Licensing Guide 2.2', publisher: 'SAP', href: 'https://d.dam.sap.com/x/3dQLvdj/SAP_Licensing_Guide_2.2.pdf' },
     { label: 'How do I use AI Agent Studio', publisher: 'Oracle', href: 'https://docs.oracle.com/cd/G55130_01/trans/G36251-26/how-do-i-use-ai-agent-studio.pdf' },
     { label: 'NetSuite Next', publisher: 'Oracle NetSuite', href: 'https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_8155834768.html' },

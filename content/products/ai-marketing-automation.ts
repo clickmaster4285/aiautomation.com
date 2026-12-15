@@ -72,7 +72,7 @@ export const internalLinks = [
   { anchor: 'document automation', href: '/solutions/document-automation', section: 'AI Content and Search' },
   { anchor: 'marketing agencies', href: '/industries/ai-automation-for-marketing-agencies', section: 'The Rules' },
   { anchor: 'online stores', href: '/industries/ai-automation-for-ecommerce', section: 'Worked Example' },
-  { anchor: 'marketing automation built on HubSpot', href: '/solutions/marketing-automation/with-hubspot', section: 'Integrations' },
+  { anchor: 'marketing automation built on HubSpot', href: '/platforms/hubspot-automation-services', section: 'Integrations' },
   { anchor: 'n8n', href: '/platforms/n8n-automation-services', section: 'Integrations' },
   { anchor: 'CRM automation', href: '/solutions/crm-automation', section: 'Integrations' },
   { anchor: 'AI strategy and advisory', href: '/services/ai-strategy-advisory', section: 'Not a Fit' },
@@ -343,7 +343,7 @@ export const aiMarketingAutomation: ProductPageContent = {
     eyebrow: 'Integrations',
     heading: 'Marketing Platforms and Integrations',
     paragraphs: [
-      'AI marketing automation is built on the platforms you already run: HubSpot, Salesforce, Zoho CRM and GoHighLevel for CRM and marketing, and Klaviyo, Mailchimp, ActiveCampaign, Brevo and Marketo for email. If HubSpot is your system of record, see how we approach [marketing automation built on HubSpot](/solutions/marketing-automation/with-hubspot). Keeping lifecycle stages and contact data clean in the CRM underneath is part of our [CRM automation](/solutions/crm-automation) work.',
+      'AI marketing automation is built on the platforms you already run: HubSpot, Salesforce, Zoho CRM and GoHighLevel for CRM and marketing, and Klaviyo, Mailchimp, ActiveCampaign, Brevo and Marketo for email. If HubSpot is your system of record, see how we approach [marketing automation built on HubSpot](/platforms/hubspot-automation-services). Keeping lifecycle stages and contact data clean in the CRM underneath is part of our [CRM automation](/solutions/crm-automation) work.',
       'Websites and stores such as WordPress, Webflow and Shopify connect through the platforms’ own integrations or through Make, Zapier or [n8n](/platforms/n8n-automation-services), which can be self-hosted where contact data must stay on your servers. AI steps use the platform’s built-in AI where it does the job, or a model you choose with data-use settings agreed during design. What can be connected depends on each tool’s API and plan, and we confirm it during the audit rather than promising it up front.',
     ],
     groups: [

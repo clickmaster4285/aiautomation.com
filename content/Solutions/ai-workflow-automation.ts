@@ -63,7 +63,7 @@ const pillar: ServiceContent = {
       tone: 'ink',
       heading: 'AI Workflow Automation at a Glance',
       content: [
-        '• **What it is:** an automated workflow with one or more AI steps, used only where the input varies too much for rules.\n• **Common use cases:** shared inbox triage, enquiry qualification, document and invoice intake, call and meeting notes into the CRM, ticket routing and first drafts of replies.\n• **What stays as rules:** moving data, calculations, prices, dates, permissions and anything sent without review.\n• **Where people decide:** money, customers\' rights, hiring, health and anything the AI is unsure about.\n• **How it is kept safe:** AI output is checked against a fixed format, tested on your own past examples and sampled after launch.\n• **Where it runs:** on [Zapier](/solutions/ai-workflow-automation/with-zapier), Make, [n8n](/solutions/ai-workflow-automation/with-n8n), [HubSpot](/solutions/ai-workflow-automation/with-hubspot), [Salesforce](/solutions/ai-workflow-automation/with-salesforce) or Power Automate.\n• **If you want it built:** see our [AI workflow automation services](/services/ai-workflow-automation) or start with a [free automation audit](/free-automation-audit).',
+        '• **What it is:** an automated workflow with one or more AI steps, used only where the input varies too much for rules.\n• **Common use cases:** shared inbox triage, enquiry qualification, document and invoice intake, call and meeting notes into the CRM, ticket routing and first drafts of replies.\n• **What stays as rules:** moving data, calculations, prices, dates, permissions and anything sent without review.\n• **Where people decide:** money, customers\' rights, hiring, health and anything the AI is unsure about.\n• **How it is kept safe:** AI output is checked against a fixed format, tested on your own past examples and sampled after launch.\n• **Where it runs:** on [Zapier](/platforms/zapier-automation-services), Make, [n8n](/platforms/n8n-automation-services), [HubSpot](/platforms/hubspot-automation-services), Salesforce or Power Automate.\n• **If you want it built:** see our [AI workflow automation services](/services/ai-workflow-automation) or start with a [free automation audit](/free-automation-audit).',
       ],
     },
 
@@ -249,7 +249,7 @@ const pillar: ServiceContent = {
           columns: [
             'AI by Zapier steps sit inside a Zap; Zapier Agents have been folded into the same AI step',
             'Since 15 June 2026, AI steps cost 1, 3 or 5 tasks depending on the model tier chosen, and tool calls add to that. Triggers, filters and paths do not count as tasks',
-            'New AI steps default to the middle tier, so check the tier on every step. See [Zapier workflow automation with AI](/solutions/ai-workflow-automation/with-zapier)',
+            'New AI steps default to the middle tier, so check the tier on every step. See [Zapier workflow automation with AI](/platforms/zapier-automation-services)',
           ],
         },
         {
@@ -265,7 +265,7 @@ const pillar: ServiceContent = {
           columns: [
             'An AI Agent node and AI nodes, with the option to wait for a person\'s approval before an AI tool runs',
             'n8n\'s cloud plans charge per workflow execution, however many steps it has; AI provider usage is paid separately',
-            'Can be self-hosted for data control, under n8n\'s Sustainable Use License rather than an open-source licence. See [n8n workflow automation with AI](/solutions/ai-workflow-automation/with-n8n)',
+            'Can be self-hosted for data control, under n8n\'s Sustainable Use License rather than an open-source licence. See [n8n workflow automation with AI](/platforms/n8n-automation-services)',
           ],
         },
         {
@@ -273,7 +273,7 @@ const pillar: ServiceContent = {
           columns: [
             'AI actions inside HubSpot workflows, such as summarising a record',
             'AI workflow actions need a Professional or Enterprise hub and use HubSpot Credits; if credits run out, the action fails',
-            'Watch credit use alongside other AI features. See [HubSpot workflow automation with AI](/solutions/ai-workflow-automation/with-hubspot)',
+            'Watch credit use alongside other AI features. See [HubSpot workflow automation with AI](/platforms/hubspot-automation-services)',
           ],
         },
         {
@@ -281,7 +281,7 @@ const pillar: ServiceContent = {
           columns: [
             'Prompt Builder templates can be called as actions in Flow; Agentforce adds agent actions',
             'Agentforce usage is billed in Flex Credits per action; check how your edition bills prompts run from Flow',
-            'Needs Prompt Builder enabled and the right permissions. See [Salesforce workflow automation with AI](/solutions/ai-workflow-automation/with-salesforce)',
+            'Needs Prompt Builder enabled and the right permissions. See Salesforce workflow automation with AI',
           ],
         },
         {
@@ -551,7 +551,7 @@ const pillar: ServiceContent = {
       tone: 'secondary',
       heading: 'Related Solutions and Guides',
       content: [
-        '• **AI workflows by platform:** [Zapier](/solutions/ai-workflow-automation/with-zapier), [n8n](/solutions/ai-workflow-automation/with-n8n), [HubSpot](/solutions/ai-workflow-automation/with-hubspot) and [Salesforce](/solutions/ai-workflow-automation/with-salesforce).\n• **Having it built:** [AI workflow automation services](/services/ai-workflow-automation), [business process automation services](/services/business-process-automation) and [robotic process automation](/services/robotic-process-automation).\n• **Software:** [AI workflow and business process automation](/products/ai-workflow-business-process-automation), [AI workflow automation software](/products/ai-workflow-business-process-automation/ai-workflow-automation-software), [AI task automation](/products/ai-workflow-business-process-automation/ai-task-automation) and [intelligent process automation](/products/ai-workflow-business-process-automation/intelligent-process-automation).\n• **Use cases in depth:** [customer support automation](/solutions/customer-support-automation), [document automation](/solutions/document-automation), [invoice automation](/solutions/invoice-automation), [CRM automation](/solutions/crm-automation) and [AI agents](/solutions/ai-agents).\n• **Platforms and guides:** [Zapier automation](/platforms/zapier-automation-services), [Make automation](/platforms/make-automation-services), [n8n automation](/platforms/n8n-automation-services), [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make), [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) and [workflow automation ROI](/blog/workflow-automation-roi).',
+        '• **AI workflows by platform:** Zapier, n8n, [HubSpot](/platforms/hubspot-automation-services) and Salesforce.\n• **Having it built:** [AI workflow automation services](/services/ai-workflow-automation), [business process automation services](/services/business-process-automation) and [robotic process automation](/services/robotic-process-automation).\n• **Software:** [AI workflow and business process automation](/products/ai-workflow-business-process-automation), [AI workflow automation software](/products/ai-workflow-business-process-automation/ai-workflow-automation-software), [AI task automation](/products/ai-workflow-business-process-automation/ai-task-automation) and [intelligent process automation](/products/ai-workflow-business-process-automation/intelligent-process-automation).\n• **Use cases in depth:** [customer support automation](/solutions/customer-support-automation), [document automation](/solutions/document-automation), [invoice automation](/solutions/invoice-automation), [CRM automation](/solutions/crm-automation) and [AI agents](/solutions/ai-agents).\n• **Platforms and guides:** [Zapier automation](/platforms/zapier-automation-services), [Make automation](/platforms/make-automation-services), [n8n automation](/platforms/n8n-automation-services), [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make), [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) and [workflow automation ROI](/blog/workflow-automation-roi).',
       ],
     },
 

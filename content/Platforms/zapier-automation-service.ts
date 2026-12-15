@@ -71,7 +71,7 @@ export const zapierAutomationService: ServiceContent = {
         'A Zap is a workflow in Zapier: a trigger, such as a new form entry or a paid invoice, followed by one or more actions in other apps. Anyone can build a two-step Zap in a few minutes, and that is Zapier\'s strength. The trouble starts later. Zaps get copied and tweaked, built by people who have since left, and connected with personal logins. One day a field is renamed in your CRM and three of them stop working, and nobody notices for a fortnight.',
         'A Zapier consultant is useful for the parts that a quick build skips:',
         '• **The process first.** We agree what should happen, including the exceptions, before opening the Zap editor. A badly designed process runs badly in Zapier too.\n• **Structure.** Clear names, folders, one Zap per job, Sub-Zaps for logic you use in several places, and lookups so records are updated rather than duplicated.\n• **Error handling.** What happens when an app is down, a field is empty or a search finds nothing. Failures go to a named person instead of an inbox nobody reads.\n• **Sensible task use.** Zapier bills by task, so we put filters before actions and avoid steps that run when they do not need to.\n• **Documentation and ownership.** Each Zap is written up, connections use shared or service accounts where possible, and the account stays yours.',
-        'If you want to understand workflow automation more broadly rather than hire help with Zapier, start with [AI workflow automation](/solutions/ai-workflow-automation) and the [Zapier workflow examples](/solutions/ai-workflow-automation/with-zapier) built from it.',
+        'If you want to understand workflow automation more broadly rather than hire help with Zapier, start with [AI workflow automation](/solutions/ai-workflow-automation) and the Zapier workflow examples built from it.',
       ],
       figure: fig(
         'zap-anatomy',
@@ -123,7 +123,7 @@ export const zapierAutomationService: ServiceContent = {
           description:
             'Emails, chats and form messages sorted and sent to the right person or help desk queue, with AI by Zapier used to read free text when rules cannot.',
           icon: 'MessageSquare',
-          link: '/solutions/customer-support-automation/with-zapier',
+          link: '/solutions/customer-support-automation',
         },
         {
           title: 'Alerts, Digests and Reports',
@@ -459,7 +459,7 @@ export const zapierAutomationService: ServiceContent = {
       tone: 'paper',
       heading: 'Related Services, Solutions and Guides',
       content: [
-        '• **Other platforms:** [Make](/platforms/make-automation-services), [n8n](/platforms/n8n-automation-services), [HubSpot](/platforms/hubspot-automation-services), [GoHighLevel](/platforms/gohighlevel-automation-services) and [Airtable](/platforms/airtable-automation-services).\n• **Zapier solutions:** [workflow automation with Zapier](/solutions/ai-workflow-automation/with-zapier), [support automation with Zapier](/solutions/customer-support-automation/with-zapier) and [chatbots with Zapier](/solutions/ai-chatbots/with-zapier).\n• **Services:** [AI workflow automation services](/services/ai-workflow-automation), [business process automation services](/services/business-process-automation), [data and integration services](/services/data-and-integration), [AI process automation services](/services/ai-automation) and [AI agent development services](/services/ai-agent-development).\n• **Solutions by job:** [CRM automation](/solutions/crm-automation), [lead generation automation](/solutions/lead-generation-automation), [invoice automation](/solutions/invoice-automation) and [reporting automation](/solutions/reporting-automation).\n• **Guides:** [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make), [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) and [workflow automation ROI](/blog/workflow-automation-roi).',
+        '• **Other platforms:** [Make](/platforms/make-automation-services), [n8n](/platforms/n8n-automation-services), [HubSpot](/platforms/hubspot-automation-services), [GoHighLevel](/platforms/gohighlevel-automation-services) and [Airtable](/platforms/airtable-automation-services).\n• **Zapier solutions:** [workflow automation with Zapier](/solutions/ai-workflow-automation), [support automation with Zapier](/solutions/customer-support-automation) and [chatbots with Zapier](/solutions/ai-chatbots).\n• **Services:** [AI workflow automation services](/services/ai-workflow-automation), [business process automation services](/services/business-process-automation), [data and integration services](/services/data-and-integration), [AI process automation services](/services/ai-automation) and [AI agent development services](/services/ai-agent-development).\n• **Solutions by job:** [CRM automation](/solutions/crm-automation), [lead generation automation](/solutions/lead-generation-automation), [invoice automation](/solutions/invoice-automation) and [reporting automation](/solutions/reporting-automation).\n• **Guides:** [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make), [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) and [workflow automation ROI](/blog/workflow-automation-roi).',
       ],
     },
 

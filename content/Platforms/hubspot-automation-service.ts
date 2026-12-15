@@ -73,7 +73,7 @@ export const hubspotAutomationService: ServiceContent = {
         'A HubSpot workflow is simple to describe: records that meet the enrollment triggers enter it, then move through delays, branches and actions such as setting a property, creating a task, rotating an owner or sending an internal notification. Building one takes minutes. The trouble comes later, when twenty workflows touch the same properties and nobody remembers why a contact jumped to Customer or why a deal owner changed overnight.',
         'A HubSpot consultant earns their fee on the parts a quick build skips:',
         '• **The whole portal, not one workflow.** Before building, we check which existing workflows already touch the same records and properties, so a new workflow does not fight an old one.\n• **Enrollment rules written down.** Who enters, who can re-enter, and who should leave. HubSpot turns re-enrollment off by default, and switching it on without unenrollment rules is a common cause of loops and duplicate tasks.\n• **One meaning per property.** Lifecycle stage, lead status and deal stage each answer a different question. We agree what each one means before automating changes to it.\n• **A source of truth for every synced field.** When HubSpot is connected to finance, support or product systems, each field is owned by one system and the others read from it.\n• **Failures that reach a person.** Workflow errors, failed webhooks and integration sync errors are checked on a schedule and sent to a named owner, not left in a log.',
-        'If you want to understand CRM automation in general rather than hire help with HubSpot, start with [CRM automation](/solutions/crm-automation). For specific jobs in HubSpot, see [HubSpot CRM automation](/solutions/crm-automation/with-hubspot), [HubSpot marketing automation](/solutions/marketing-automation/with-hubspot), [HubSpot sales automation](/solutions/sales-automation/with-hubspot), [HubSpot lead generation](/solutions/lead-generation-automation/with-hubspot) and [HubSpot workflow automation with AI](/solutions/ai-workflow-automation/with-hubspot).',
+        'If you want to understand CRM automation in general rather than hire help with HubSpot, start with [CRM automation](/solutions/crm-automation). For specific jobs in HubSpot, see HubSpot CRM automation, [HubSpot marketing automation](/solutions/marketing-automation), [HubSpot sales automation](/solutions/sales-automation), [HubSpot lead generation](/solutions/lead-generation-automation) and [HubSpot workflow automation with AI](/solutions/ai-workflow-automation).',
       ],
       figure: fig(
         'portal-anatomy',
@@ -97,21 +97,21 @@ export const hubspotAutomationService: ServiceContent = {
           description:
             'New leads, demo requests and tickets assigned by territory, product, language or round robin, with a fallback when the owner is away and an alert if nobody picks it up.',
           icon: 'Users',
-          link: '/solutions/lead-generation-automation/with-hubspot',
+          link: '/solutions/lead-generation-automation',
         },
         {
           title: 'Lifecycle and Lead Status Rules',
           description:
             'Clear rules for when a record becomes a lead, a marketing or sales qualified lead, an opportunity or a customer, applied the same way by every form, import and integration.',
           icon: 'Target',
-          link: '/solutions/crm-automation/with-hubspot',
+          link: '/solutions/crm-automation',
         },
         {
           title: 'Sales Hand-offs',
           description:
             'Deals created at the right moment, tasks set for the owner, and the context from marketing and earlier conversations attached, so nobody starts a call cold.',
           icon: 'UserCheck',
-          link: '/solutions/sales-automation/with-hubspot',
+          link: '/solutions/sales-automation',
         },
         {
           title: 'Data Quality Workflows',
@@ -518,7 +518,7 @@ export const hubspotAutomationService: ServiceContent = {
       tone: 'paper',
       heading: 'Related Services, Solutions and Guides',
       content: [
-        '• **Other platforms:** [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services), [n8n](/platforms/n8n-automation-services), [GoHighLevel](/platforms/gohighlevel-automation-services) and [Airtable](/platforms/airtable-automation-services).\n• **HubSpot by job:** [CRM automation](/solutions/crm-automation/with-hubspot), [marketing automation](/solutions/marketing-automation/with-hubspot), [sales automation](/solutions/sales-automation/with-hubspot), [lead generation](/solutions/lead-generation-automation/with-hubspot) and [workflow automation with AI](/solutions/ai-workflow-automation/with-hubspot).\n• **Solutions:** [CRM automation](/solutions/crm-automation), [marketing automation](/solutions/marketing-automation), [sales automation](/solutions/sales-automation) and [lead generation automation](/solutions/lead-generation-automation).\n• **Services:** [data and integration services](/services/data-and-integration), [AI workflow automation services](/services/ai-workflow-automation) and [AI lead generation](/services/ai-lead-generation).\n• **Software:** [AI CRM software](/products/ai-sales-crm/ai-crm-software) and [AI marketing automation software](/products/ai-marketing-automation/ai-marketing-automation-software).\n• **Guides:** [sales automation vs marketing automation](/blog/sales-automation-vs-marketing-automation) and [CRM and ERP integration](/blog/crm-erp-integration).',
+        '• **Other platforms:** [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services), [n8n](/platforms/n8n-automation-services), [GoHighLevel](/platforms/gohighlevel-automation-services) and [Airtable](/platforms/airtable-automation-services).\n• **HubSpot by job:** CRM automation, marketing automation, sales automation, lead generation and [workflow automation with AI](/solutions/ai-workflow-automation).\n• **Solutions:** [CRM automation](/solutions/crm-automation), [marketing automation](/solutions/marketing-automation), [sales automation](/solutions/sales-automation) and [lead generation automation](/solutions/lead-generation-automation).\n• **Services:** [data and integration services](/services/data-and-integration), [AI workflow automation services](/services/ai-workflow-automation) and [AI lead generation](/services/ai-lead-generation).\n• **Software:** [AI CRM software](/products/ai-sales-crm/ai-crm-software) and [AI marketing automation software](/products/ai-marketing-automation/ai-marketing-automation-software).\n• **Guides:** [sales automation vs marketing automation](/blog/sales-automation-vs-marketing-automation) and [CRM and ERP integration](/blog/crm-erp-integration).',
       ],
     },
 

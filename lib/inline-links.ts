@@ -10,6 +10,7 @@ import type { RelatedSolution } from '@/content/type';
 import { allSolutionPaths } from '@/content/Solutions/pages';
 import { TOPICS, SEGMENTS, PLATFORMS } from '@/lib/link-graph';
 import { createLinker, emphasizeKeyword } from '@/lib/inline-links-core';
+import { isIndexableSolutionPath } from '@/lib/solution-indexing';
 
 /** Minimal shape the linker needs (one page stores section bodies as string arrays). */
 type LinkableContent = {
@@ -136,24 +137,42 @@ export function relatedHeading(content: LinkableContent) {
 // Pages each platform page links to besides its own /solutions/<topic>/with-<platform> pages.
 // Platforms with few or no "with-" pages get the solution hubs their copy covers.
 const PLATFORM_EXTRA_LINKS: Record<string, { href: string; label: string }[]> = {
-  zapier: [{ href: '/blog/n8n-vs-zapier-vs-make', label: 'n8n vs Zapier vs Make' }],
+  zapier: [
+    { href: '/solutions/ai-workflow-automation', label: 'AI Workflow Automation' },
+    { href: '/solutions/customer-support-automation', label: 'Customer Support Automation' },
+    { href: '/solutions/ai-chatbots', label: 'AI Chatbots' },
+    { href: '/blog/n8n-vs-zapier-vs-make', label: 'n8n vs Zapier vs Make' },
+  ],
   make: [
     { href: '/solutions/ai-workflow-automation', label: 'AI Workflow Automation' },
     { href: '/solutions/business-process-automation', label: 'Business Process Automation' },
     { href: '/blog/n8n-vs-zapier-vs-make', label: 'n8n vs Zapier vs Make' },
   ],
   n8n: [
+    { href: '/solutions/ai-workflow-automation', label: 'AI Workflow Automation' },
+    { href: '/solutions/document-automation', label: 'Document Automation' },
+    { href: '/solutions/reporting-automation', label: 'Reporting Automation' },
     { href: '/solutions/ai-agents', label: 'AI Agents' },
     { href: '/blog/n8n-vs-zapier-vs-make', label: 'n8n vs Zapier vs Make' },
   ],
-  hubspot: [],
+  hubspot: [
+    { href: '/solutions/crm-automation', label: 'CRM Automation' },
+    { href: '/solutions/marketing-automation', label: 'Marketing Automation' },
+    { href: '/solutions/sales-automation', label: 'Sales Automation' },
+    { href: '/solutions/lead-generation-automation', label: 'Lead Generation Automation' },
+    { href: '/solutions/ai-workflow-automation', label: 'AI Workflow Automation' },
+  ],
   gohighlevel: [
     { href: '/solutions/crm-automation', label: 'CRM Automation' },
     { href: '/solutions/lead-generation-automation', label: 'Lead Generation Automation' },
     { href: '/solutions/appointment-booking-automation', label: 'Appointment Booking Automation' },
     { href: '/industries/ai-automation-for-marketing-agencies', label: 'AI Automation for Marketing Agencies' },
   ],
-  airtable: [{ href: '/solutions/business-process-automation', label: 'Business Process Automation' }],
+  airtable: [
+    { href: '/solutions/crm-automation', label: 'CRM Automation' },
+    { href: '/solutions/document-automation', label: 'Document Automation' },
+    { href: '/solutions/business-process-automation', label: 'Business Process Automation' },
+  ],
 };
 
 /** Related links for /platforms/<slug>: its live "with-<platform>" solution pages, then curated extras. */
@@ -162,7 +181,7 @@ export function platformRelatedLinks(slug: string): { href: string; label: strin
   if (!entry) return [];
   const [key, platform] = entry;
   const own = allSolutionPaths()
-    .filter((p) => p.endsWith(`/with-${key}`))
+    .filter((p) => p.endsWith(`/with-${key}`) && isIndexableSolutionPath(p))
     .map((p) => {
       const topic = p.split('/')[0];
       return { href: `/solutions/${p}`, label: `${TOPICS[topic]?.title ?? topic} with ${platform.name}` };

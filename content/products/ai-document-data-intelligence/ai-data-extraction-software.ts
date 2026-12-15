@@ -73,7 +73,7 @@ export const internalLinks = [
   { anchor: 'AI OCR software', href: '/products/ai-document-data-intelligence/ai-ocr-software', section: 'From Document to Data Model (explainer); PDF Data Extraction (extras)' },
   { anchor: 'AI workflow automation', href: '/services/ai-workflow-automation', section: 'What Our Automated Data Extraction Software Does (features intro)' },
   { anchor: 'supplier invoice processing workflow', href: '/products/ai-finance-accounting/ai-invoice-processing-software', section: 'Where the Model Reads and Where Rules Check; Invoices and Bank Statements' },
-  { anchor: 'document automation with Airtable', href: '/solutions/document-automation/with-airtable', section: 'Spreadsheet Data Extraction and Normalization (spotlight)' },
+  { anchor: 'document automation with Airtable', href: '/platforms/airtable-automation-services', section: 'Spreadsheet Data Extraction and Normalization (spotlight)' },
   { anchor: 'AI order processing automation', href: '/products/ai-ecommerce-automation/ai-order-processing-automation', section: 'Purchase Order Data Extraction Into Your ERP' },
   { anchor: 'AI bookkeeping software', href: '/products/ai-finance-accounting/ai-bookkeeping-software', section: 'Invoice and Bank Statement Extraction' },
   { anchor: 'AI contract analysis', href: '/products/ai-document-data-intelligence/ai-contract-analysis', section: 'Contracts, Shipping Documents and Forms' },
@@ -277,7 +277,7 @@ export const aiDataExtractionSoftware: ProductPageContent = {
     heading: 'Spreadsheet Data Extraction and Normalization',
     paragraphs: [
       'Not all extraction starts with a PDF. Many teams receive their data as spreadsheets: a weekly stock count from each warehouse, a price list from a supplier, a partner’s monthly sales export. Every file uses its own column names, date formats and spellings, and someone spends hours reshaping them before they can be imported anywhere.',
-      'We build workflows that map each incoming layout to your standard, clean the values, remove duplicates and flag rows that fail validation, then load the result into the destination system. Before a database import, column types are checked and codes are standardized to your own lists, and the import runs only when the file passes, so a bad row never half-loads a batch. Where a team prefers to check records in a shared base before they move on, [document automation with Airtable](/solutions/document-automation/with-airtable) gives them a structured place to review and approve them.',
+      'We build workflows that map each incoming layout to your standard, clean the values, remove duplicates and flag rows that fail validation, then load the result into the destination system. Before a database import, column types are checked and codes are standardized to your own lists, and the import runs only when the file passes, so a bad row never half-loads a batch. Where a team prefers to check records in a shared base before they move on, [document automation with Airtable](/platforms/airtable-automation-services) gives them a structured place to review and approve them.',
     ],
     points: [
       { title: 'Column Mapping', description: '“Qty on hand”, “Stock” and “Units” from different senders are mapped to one field, and unfamiliar columns are flagged.' },

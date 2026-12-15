@@ -229,7 +229,7 @@ export const aiChatbotAutomation: ServiceContent = {
           title: 'CRM, such as HubSpot or Salesforce',
           columns: [
             'Create or update a contact or lead, log the conversation and route it to the right owner',
-            'Access to only the objects and fields it needs; existing contacts checked first. See [Salesforce chatbot integration](/solutions/ai-chatbots/with-salesforce)',
+            'Access to only the objects and fields it needs; existing contacts checked first. See Salesforce chatbot integration',
           ],
         },
         {
@@ -271,7 +271,7 @@ export const aiChatbotAutomation: ServiceContent = {
           title: 'Your own APIs and databases, or Zapier, Make and n8n',
           columns: [
             'Lookups and simple actions in systems without a ready-made connector',
-            'Read-only first, every call logged. See [chatbots connected through Zapier](/solutions/ai-chatbots/with-zapier)',
+            'Read-only first, every call logged. See [chatbots connected through Zapier](/platforms/zapier-automation-services)',
           ],
         },
       ],

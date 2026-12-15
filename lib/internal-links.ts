@@ -88,7 +88,7 @@ export const INDUSTRY_SOLUTION_LINKS: Record<string, { href: string; label: stri
     { href: "/solutions/reporting-automation", label: "Reporting Automation" },
     { href: "/solutions/marketing-automation", label: "Marketing Automation" },
     { href: "/solutions/lead-generation-automation", label: "Lead Generation Automation" },
-    { href: "/solutions/crm-automation/with-hubspot", label: "HubSpot CRM Automation" },
+    { href: "/platforms/hubspot-automation-services", label: "HubSpot Automation Services" },
     { href: "/services/ai-reporting-automation", label: "AI Reporting Automation service" },
     { href: "/services/ai-lead-generation", label: "AI Lead Generation service" },
   ],

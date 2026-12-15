@@ -25,6 +25,7 @@ import { canonicalUrl } from '@/lib/canonical';
 import { withSocialDefaults } from '@/lib/seo';
 import { HubJsonLd } from '@/components/seo/HubJsonLd';
 import { hubSeo } from '@/lib/hub-seo';
+import { COMPANY_FACTS } from '@/lib/company-facts';
 
 export const metadata: Metadata = withSocialDefaults({
   title: 'AI Automation Services for Operating Teams | Clickmasters',
@@ -44,6 +45,29 @@ const PLATFORM_LINKS: [string, string][] = [
   ['HubSpot', '/platforms/hubspot-automation-services'],
   ['Airtable', '/platforms/airtable-automation-services'],
   ['GoHighLevel', '/platforms/gohighlevel-automation-services'],
+];
+
+// ── Problem → service (section 03). Wording follows each service page's own scope. ──
+const PROBLEM_FIT: { problem: string; service: string; href: string; examples?: { label: string; href: string } }[] = [
+  { problem: 'Your team copies data between apps and repeats the same steps every day.', service: 'AI Workflow Automation', href: '/services/ai-workflow-automation', examples: { label: 'Examples', href: '/solutions/ai-workflow-automation' } },
+  { problem: 'A process crosses departments, with hand-offs and approvals that stall.', service: 'Business Process Automation', href: '/services/business-process-automation', examples: { label: 'Examples', href: '/solutions/business-process-automation' } },
+  { problem: 'The work happens in a legacy system or portal that has no API.', service: 'Robotic Process Automation (RPA)', href: '/services/robotic-process-automation' },
+  { problem: 'Someone builds the same reports by hand every week or month.', service: 'AI Reporting Automation', href: '/services/ai-reporting-automation', examples: { label: 'Examples', href: '/solutions/reporting-automation' } },
+  { problem: 'A task needs judgment across several tools, not just fixed rules.', service: 'AI Agent Development', href: '/services/ai-agent-development', examples: { label: 'Examples', href: '/solutions/ai-agents' } },
+  { problem: 'Customers ask the same questions on your website and in support.', service: 'AI Chatbots', href: '/services/ai-chatbots', examples: { label: 'Examples', href: '/solutions/ai-chatbots' } },
+  { problem: 'Calls go unanswered, or bookings wait until someone is free.', service: 'AI Voice Agents', href: '/services/ai-voice-agents', examples: { label: 'Examples', href: '/solutions/ai-voice-agents' } },
+  { problem: 'Staff spend time searching documents and policies for answers.', service: 'AI Knowledge Assistants', href: '/services/ai-knowledge-assistants' },
+  { problem: 'New leads wait too long for a reply or never reach the right person.', service: 'AI Lead Generation', href: '/services/ai-lead-generation', examples: { label: 'Case study', href: '/case-studies/ai-receptionist-lead-response-automation' } },
+  { problem: 'You know AI could help but not where to start or what rules to set.', service: 'AI Strategy & Advisory', href: '/services/ai-strategy-advisory' },
+  { problem: 'You need an AI application that off-the-shelf tools cannot provide.', service: 'Custom AI Development', href: '/services/custom-ai-development' },
+];
+
+// ── Engagement steps (section 04). Same terms as /free-automation-audit; no prices or timelines promised. ──
+const ENGAGEMENT_STEPS = [
+  { title: 'Free automation audit', body: 'A 30-minute call with no obligation. We map one workflow with you and give a straight answer on whether automation is worth it.' },
+  { title: 'Written proposal', body: 'If there is a fit, the proposal sets out scope, platforms, deliverables, usage costs and timeline. We do not publish fixed prices.' },
+  { title: 'Built in your tools', body: 'The automation is built inside the tools you already use, so there is nothing new to migrate to.' },
+  { title: 'Documented hand-over', body: 'You get the documentation and the build is handed over for your team to own and change.' },
 ];
 
 // ── Icon per service subpage ──
@@ -182,6 +206,68 @@ export default function ServicesPage() {
           >
             See all platforms <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>
+        </div>
+      </section>
+
+      {/* ── 03 WHICH SERVICE FITS ── */}
+      <section className="bg-paper py-16 md:py-24" aria-labelledby="which-service">
+        <div className="mx-auto max-w-[84vw] px-6">
+          <SectionLabel label="Choosing" marker="03" />
+          <div className="mb-8 flex flex-col gap-6 md:mb-10 md:grid md:grid-cols-2 md:gap-8">
+            <h2 id="which-service" className="display text-4xl sm:text-5xl md:text-6xl">
+              Which AI automation service <span className="display-italic text-brand">fits your problem</span>
+            </h2>
+            <p className="text-base leading-relaxed text-muted-foreground md:self-end md:text-right md:text-lg">
+              Start from the problem, not the technology. Find the line that sounds like your week and open that
+              service. If two fit, the free audit tells you which to do first.
+            </p>
+          </div>
+          <ul className="grid gap-px border border-border bg-border md:grid-cols-2">
+            {PROBLEM_FIT.map((row) => (
+              <li key={row.href} className="flex flex-col gap-2 bg-paper p-5 md:p-6">
+                <p className="text-base leading-relaxed">{row.problem}</p>
+                <p className="text-sm text-muted-foreground">
+                  <Link href={row.href} className="font-medium text-brand underline-offset-4 hover:underline">
+                    {row.service}
+                  </Link>
+                  {row.examples && (
+                    <>
+                      {' · '}
+                      <Link href={row.examples.href} className="underline-offset-4 hover:text-brand hover:underline">
+                        {row.examples.label}
+                      </Link>
+                    </>
+                  )}
+                </p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* ── 04 HOW EVERY ENGAGEMENT WORKS ── */}
+      <section className="bg-secondary py-16 md:py-24" aria-labelledby="how-we-work">
+        <div className="mx-auto max-w-[84vw] px-6">
+          <SectionLabel label="How we work" marker="04" />
+          <div className="mb-8 flex flex-col gap-6 md:mb-10 md:grid md:grid-cols-2 md:gap-8">
+            <h2 id="how-we-work" className="display text-4xl sm:text-5xl md:text-6xl">
+              How every engagement <span className="display-italic text-brand">works</span>
+            </h2>
+            <p className="text-base leading-relaxed text-muted-foreground md:self-end md:text-right md:text-lg">
+              Clickmasters AI Automation is the AI automation practice of Clickmasters, a {COMPANY_FACTS.agencyType}{' '}
+              founded in {COMPANY_FACTS.foundingYear}, with {COMPANY_FACTS.projectsDeliveredText}. Every service
+              follows the same four steps.
+            </p>
+          </div>
+          <ol className="grid gap-px border border-border bg-border md:grid-cols-2 lg:grid-cols-4">
+            {ENGAGEMENT_STEPS.map((step, i) => (
+              <li key={step.title} className="bg-paper p-5 md:p-6">
+                <span className="text-sm text-brand">{String(i + 1).padStart(2, '0')}</span>
+                <h3 className="mt-2 mb-2 text-lg font-semibold">{step.title}</h3>
+                <p className="text-sm leading-relaxed text-muted-foreground">{step.body}</p>
+              </li>
+            ))}
+          </ol>
         </div>
       </section>
 

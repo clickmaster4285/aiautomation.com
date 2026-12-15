@@ -52,7 +52,7 @@ export const internalLinks = [
   { anchor: 'Make automation services', href: '/platforms/make-automation-services', section: 'The Building Blocks of an Automated Workflow (explainer)' },
   { anchor: 'intelligent process automation', href: '/products/ai-workflow-business-process-automation/intelligent-process-automation', section: 'Rules and AI Steps in the Same Workflow' },
   { anchor: 'business process automation software', href: '/products/ai-workflow-business-process-automation/business-process-automation-software', section: 'When One Workflow Becomes a Process (extras)' },
-  { anchor: 'AI workflow automation with n8n', href: '/solutions/ai-workflow-automation/with-n8n', section: 'Apps Your Workflows Can Connect' },
+  { anchor: 'AI workflow automation with n8n', href: '/platforms/n8n-automation-services', section: 'Apps Your Workflows Can Connect' },
 ] as const;
 
 export const aiWorkflowAutomationSoftware: ProductPageContent = {
@@ -242,7 +242,7 @@ export const aiWorkflowAutomationSoftware: ProductPageContent = {
     eyebrow: 'Integrations',
     heading: 'Apps Your Workflows Can Connect',
     paragraphs: [
-      'Workflows connect the CRMs, email, spreadsheets, helpdesks, billing, accounting and project tools you already use, through native connectors, APIs or webhooks. For AI-heavy or self-hosted builds, see how we approach [AI workflow automation with n8n](/solutions/ai-workflow-automation/with-n8n).',
+      'Workflows connect the CRMs, email, spreadsheets, helpdesks, billing, accounting and project tools you already use, through native connectors, APIs or webhooks. For AI-heavy or self-hosted builds, see how we approach [AI workflow automation with n8n](/platforms/n8n-automation-services).',
       'Models such as OpenAI, Claude or Gemini power the AI steps, integrated into the workflow rather than used on their own. What can be connected in your stack is confirmed during the audit.',
     ],
     groups: [
