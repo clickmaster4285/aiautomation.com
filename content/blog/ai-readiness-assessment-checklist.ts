@@ -367,7 +367,7 @@ export const aiReadinessAssessmentChecklist: BlogArticle = {
       ],
     },
     {
-      heading: 'Building a practical AI implementation roadmap',
+      heading: 'Turning the scores into an order of work',
       blocks: [
         {
           type: 'p',
@@ -388,7 +388,7 @@ export const aiReadinessAssessmentChecklist: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'NIST’s framework describes the decision at the end of this stage well: a determination of "whether the AI system achieves its intended purposes and stated objectives and whether its development or deployment should proceed." A good readiness assessment makes that decision easy to take, because the baseline and the stop rule were agreed before anything was built.',
+          text: 'NIST’s framework describes the decision at the end of this stage well: a determination of "whether the AI system achieves its intended purposes and stated objectives and whether its development or deployment should proceed." A good readiness assessment makes that decision easy to take, because the baseline and the stop rule were agreed before anything was built. For the stages that follow a ready score, from connecting live data to running the system day to day, see our [AI implementation roadmap](/blog/ai-implementation-roadmap).',
         },
       ],
     },

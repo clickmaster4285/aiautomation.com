@@ -65,6 +65,7 @@ import {
   ListChecks,
   MessageSquareText,
   MessageCircleQuestion,
+  Milestone,
   type LucideIcon,
 } from 'lucide-react';
 
@@ -303,6 +304,8 @@ export const NAV_MENUS: NavMenu[] = [
           { label: 'Lead Qualification Questions', href: '/blog/lead-qualification-questions', description: 'What to ask inbound leads, and where', icon: MessageCircleQuestion },
           { label: 'How to Scope an AI Project', href: '/blog/how-to-scope-an-ai-project', description: 'A one-page brief template', icon: ClipboardPen },
           { label: 'AI Readiness Assessment', href: '/blog/ai-readiness-assessment-checklist', description: '25 questions, scored per process', icon: Gauge },
+          { label: 'AI Implementation Roadmap', href: '/blog/ai-implementation-roadmap', description: 'Four stages from idea to daily use', icon: Milestone },
+          { label: 'Document Extraction Accuracy', href: '/blog/document-extraction-accuracy', description: 'Prove extracted data is right', icon: ScanText },
           { label: 'RAG Evaluation', href: '/blog/rag-evaluation', description: 'Test retrieval, citations and access', icon: FileSearch },
           { label: 'Prepare Documents for AI', href: '/blog/prepare-documents-for-ai-knowledge-base', description: 'Ten steps before an assistant reads them', icon: FolderCheck },
         ],

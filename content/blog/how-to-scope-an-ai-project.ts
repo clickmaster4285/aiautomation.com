@@ -385,7 +385,7 @@ export const howToScopeAnAiProject: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'If you are still choosing which project to start with, rather than scoping one, score your options with our [AI readiness assessment checklist](/blog/ai-readiness-assessment-checklist), or start with [AI strategy consulting](/services/ai-strategy-advisory).',
+          text: 'If you are still choosing which project to start with, rather than scoping one, score your options with our [AI readiness assessment checklist](/blog/ai-readiness-assessment-checklist), or start with [AI strategy consulting](/services/ai-strategy-advisory). To see where the brief sits in the wider plan, from choosing the problem to running the finished system, read the [four-stage roadmap from idea to daily use](/blog/ai-implementation-roadmap).',
         },
       ],
     },
