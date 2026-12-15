@@ -23,7 +23,7 @@ export const documentExtractionAccuracy: BlogArticle = {
   slug: 'document-extraction-accuracy',
   title: 'Document Extraction Accuracy: How to Prove It | Clickmasters',
   metaDescription:
-    'How to prove AI document extraction is accurate before it reaches your systems: field-level tests, validation checks, review queues and a pilot scorecard.',
+    'Document extraction accuracy, proved on your own files: field-level tests, confidence checks, validation rules, review queues and a pilot scorecard.',
   keywords:
     'document extraction accuracy, validate extracted data, ai document processing accuracy, confidence score vs accuracy, straight-through processing rate, human in the loop document processing, document processing pilot, ai data extraction from documents',
   h1: 'Document Extraction Accuracy: How to Verify AI-Extracted Data',
@@ -63,7 +63,7 @@ export const documentExtractionAccuracy: BlogArticle = {
           head: ['Measure', 'The question it answers', 'How to calculate it'],
           rows: [
             ['**Field accuracy**', 'How often is each field right?', 'Correct values ÷ values checked, for each field and document type'],
-            ['**Straight-through rate**', 'How much work disappears?', 'Documents that pass every check with no person touching them ÷ all documents'],
+            ['**Straight-through rate** (straight-through processing rate)', 'How much work disappears?', 'Documents that pass every check with no person touching them ÷ all documents'],
             ['**Escape rate**', 'How much wrong data gets through?', 'Documents that passed every check but contained a wrong value ÷ documents that passed'],
           ],
         },
@@ -151,7 +151,7 @@ export const documentExtractionAccuracy: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Rules do not get tired and do not guess. UiPath’s [documentation for its document validation step](https://docs.uipath.com/document-understanding/automation-cloud/latest/classic-user-guide/data-extraction-validation-overview) gives two of the most useful kinds: "you can check that line items add up to a total; you can check that an ID number checksum is correct", and checking that a name or address matches one "already confirmed and existing in a database". Five families of checks cover most documents:',
+          text: 'To validate extracted data, use rules: they do not get tired and do not guess. UiPath’s [documentation for its document validation step](https://docs.uipath.com/document-understanding/automation-cloud/latest/classic-user-guide/data-extraction-validation-overview) gives two of the most useful kinds: "you can check that line items add up to a total; you can check that an ID number checksum is correct", and checking that a name or address matches one "already confirmed and existing in a database". Five families of checks cover most documents:',
         },
         {
           type: 'list',
@@ -188,6 +188,10 @@ export const documentExtractionAccuracy: BlogArticle = {
                 ['Onboarding documents', 'Expiry dates, formats', 'Identity and eligibility decisions', 'With care'],
                 ['Contracts', 'Few: dates and parties only', 'Meaning of clauses, obligations, risk', 'Extract key dates only; people read the rest'],
               ],
+            },
+            {
+              type: 'p',
+              text: 'If the goal for contracts or policies is answering staff questions rather than filling fields, the test is different: see our guide to [RAG evaluation](/blog/rag-evaluation).',
             },
           ],
         },
@@ -256,7 +260,7 @@ export const documentExtractionAccuracy: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Review is part of the design, not a failure of it. The aim is that a reviewer confirms a few flagged fields in seconds rather than keying the document again. That depends on the review screen: the page image beside the extracted values, only the flagged fields highlighted, each with the reason it was flagged, and one action to confirm or correct.',
+          text: 'In human-in-the-loop document processing, review is part of the design, not a failure of it. The aim is that a reviewer confirms a few flagged fields in seconds rather than keying the document again. That depends on the review screen: the page image beside the extracted values, only the flagged fields highlighted, each with the reason it was flagged, and one action to confirm or correct.',
         },
         {
           type: 'list',
@@ -340,12 +344,12 @@ export const documentExtractionAccuracy: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Five fields pass and one does not, and confidence played no part in stopping it: the bank account was read perfectly. It is stopped because a change of bank details is a known fraud pattern, so the reviewer sees one highlighted field with its reason and calls the supplier on a number already on file. Once the change is confirmed, the bill is created as a draft in the accounting system with a link to the PDF. Nobody retyped the invoice, and nobody had to trust the model on the one field that mattered most.',
+          text: 'Five fields pass and one does not, and confidence played no part in stopping it: the bank account was read perfectly. It is stopped because a change of bank details is a known fraud pattern, so the reviewer sees one highlighted field with its reason and calls the supplier on a number already on file. Once the change is confirmed, the bill is created as a draft in the accounting system with a link to the PDF. Nobody retyped the invoice, and nobody had to trust the model on the one field that mattered most. The approval and payment steps that follow are covered on our [invoice automation](/solutions/invoice-automation) page.',
         },
       ],
     },
     {
-      heading: 'Common mistakes when measuring extraction accuracy',
+      heading: 'Common mistakes when measuring document extraction accuracy',
       blocks: [
         {
           type: 'list',
