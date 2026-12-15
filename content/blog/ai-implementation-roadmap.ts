@@ -383,7 +383,7 @@ export const aiImplementationRoadmap: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Two rules cover much of it: read each AI provider’s business data terms before real data goes in (where it is processed, how long it is kept, whether it trains models), and keep a person approving any output that affects money, contracts, health or someone’s rights. Personal data rules depend on your sector and your customers’ locations, so take legal advice where they apply.',
+          text: 'Two rules cover much of it: read each AI provider’s business data terms before real data goes in (where it is processed, how long it is kept, whether it trains models), and keep a person approving any output that affects money, contracts, health or someone’s rights. Personal data rules depend on your sector and your customers’ locations, so take legal advice where they apply. For the register, risk tiers, usage rules and vendor checks that sit around every project, see our [AI governance framework](/blog/ai-governance-framework-growing-businesses) guide.',
         },
       ],
     },

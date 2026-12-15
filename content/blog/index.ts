@@ -23,8 +23,9 @@ import { howToScopeAnAiProject } from './how-to-scope-an-ai-project';
 import { aiReadinessAssessmentChecklist } from './ai-readiness-assessment-checklist';
 import { aiImplementationRoadmap } from './ai-implementation-roadmap';
 import { documentExtractionAccuracy } from './document-extraction-accuracy';
+import { aiGovernanceFramework } from './ai-governance-framework-growing-businesses';
 
-export const blogArticles: BlogArticle[] = [n8nVsZapierVsMake, aiAgentsVsWorkflowAutomation, aiAgentsVsAiAssistants, salesAutomationVsMarketingAutomation, crmErpIntegration, workflowAutomationRoi, howToAutomateABusinessProcess, bpaVsRpaVsWorkflowAutomation, processesSuitableForRpa, howToAutomateBusinessReporting, aiAgentEvaluationChecklist, aiChatbotTesting, aiVoiceAgentTesting, inboundLeadFunnelAudit, ragEvaluation, prepareDocumentsForAiKnowledgeBase, aiVoiceAgentCost, leadQualificationQuestions, howToScopeAnAiProject, aiReadinessAssessmentChecklist, aiImplementationRoadmap, documentExtractionAccuracy].sort((a, b) =>
+export const blogArticles: BlogArticle[] = [n8nVsZapierVsMake, aiAgentsVsWorkflowAutomation, aiAgentsVsAiAssistants, salesAutomationVsMarketingAutomation, crmErpIntegration, workflowAutomationRoi, howToAutomateABusinessProcess, bpaVsRpaVsWorkflowAutomation, processesSuitableForRpa, howToAutomateBusinessReporting, aiAgentEvaluationChecklist, aiChatbotTesting, aiVoiceAgentTesting, inboundLeadFunnelAudit, ragEvaluation, prepareDocumentsForAiKnowledgeBase, aiVoiceAgentCost, leadQualificationQuestions, howToScopeAnAiProject, aiReadinessAssessmentChecklist, aiImplementationRoadmap, documentExtractionAccuracy, aiGovernanceFramework].sort((a, b) =>
   b.datePublished.localeCompare(a.datePublished),
 );
 
