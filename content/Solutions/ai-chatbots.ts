@@ -41,7 +41,7 @@ const pillar: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Chatbots: Real Examples, Use Cases and How to Pick the First One',
+      heading: 'AI Chatbots: Worked Examples, Use Cases and How to Pick the First One',
       subheading:
         'AI chatbots hold written conversations with your customers on your website, in your app and on messaging channels. They understand questions in the customer\'s own words, answer from content you have approved, complete simple tasks and hand over to a person when they should. This page shows what they handle well by use case and industry, how to pick the first use case, the content they need, and the rules that apply to every chat.',
       stats: [

@@ -46,7 +46,7 @@ const pillar: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'Lead Generation Automation: Real Examples and How to Find Where Your Leads Leak',
+      heading: 'Lead Generation Automation: Worked Examples and How to Find Where Your Leads Leak',
       subheading:
         'Lead generation automation moves every new enquiry from the place it arrives to the person who should answer it, without anyone copying, chasing or guessing. It captures the lead, matches it to records you already have, fills in the gaps, sends it to the right owner and reports the result back to the channel that produced it. This page shows how that works for each lead source and type of business, where leads usually go missing, and how to fix the first leak.',
       stats: [

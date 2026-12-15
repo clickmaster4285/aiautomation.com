@@ -184,7 +184,7 @@ export const zapierAutomationService: ServiceContent = {
           title: 'AI by Zapier',
           columns: [
             'An AI step inside a Zap that reads, classifies, extracts or drafts text, optionally calling tools',
-            'Each run uses tasks at 1, 3 or 5 times the normal rate depending on the model tier, plus tasks for each tool call. New steps default to the most expensive tier',
+            'Each run uses tasks at 1, 3 or 5 times the normal rate depending on the model tier, plus tasks for each tool call. Zapier\'s own help articles disagree on whether new steps default to the 3x or the 5x tier, so we set the tier on every step',
           ],
         },
         {
@@ -226,7 +226,7 @@ export const zapierAutomationService: ServiceContent = {
       content: [
         'Zapier bills by tasks. According to its help centre, a task is used each time an action step runs successfully. Searches usually use one too; a search that finds nothing and stops the Zap does not. Triggers do not use tasks, and nor do Filter, Paths, Formatter or Delay steps. Steps that do not run, because a filter stopped the run or an earlier step failed, do not count either. Each plan includes a monthly number of tasks, and on paid plans Zaps keep running when you go over, with the extra tasks charged individually.',
         'Three further details shape how we build:',
-        '• **Polling speed depends on your plan.** Triggers that check for new data do so every 15 minutes on Free, every 2 minutes on Professional and every minute on Team and Enterprise. Where speed matters, we use instant (webhook) triggers instead.\n• **AI steps cost more.** AI by Zapier runs at 1, 3 or 5 times the normal task rate depending on the model tier, and each tool the AI calls is charged at the same rate. New AI steps default to the top tier, so we set the tier deliberately and cap tasks per run.\n• **Design changes the bill more than plans do.** A filter at the start, a lookup instead of a duplicate check later, and one Zap per job rather than several near-copies often matter more than which plan you are on.',
+        '• **Polling speed depends on your plan.** Triggers that check for new data do so every 15 minutes on Free, every 2 minutes on Professional and every minute on Team and Enterprise. Where speed matters, we use instant (webhook) triggers instead.\n• **AI steps cost more.** AI by Zapier runs at 1, 3 or 5 times the normal task rate depending on the model tier, and each tool the AI calls is charged at the same rate. Zapier\'s help articles disagree on whether new AI steps default to the Advanced (3x) or Premium (5x) tier, so we set the tier deliberately on every step and cap tasks per run.\n• **Design changes the bill more than plans do.** A filter at the start, a lookup instead of a duplicate check later, and one Zap per job rather than several near-copies often matter more than which plan you are on.',
         'Zapier changes its plans and rates from time to time, so we check the current pricing page during discovery and give you an estimate of monthly task use for each Zap before it is built. For a wider comparison of how Zapier, Make and n8n charge, see [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).',
       ],
       figure: fig(

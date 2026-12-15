@@ -41,7 +41,7 @@ const pillar: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Voice Agents: Real Examples, Use Cases and Which Calls to Hand Over First',
+      heading: 'AI Voice Agents: Worked Examples, Use Cases and Which Calls to Hand Over First',
       subheading:
         'AI voice agents answer and make phone calls in natural speech. They listen, understand the request, look things up in your systems, act on it and hand the caller to a person when they should. This page shows the calls they handle well in different industries, how to choose which calls to hand over first, what to prepare, and the rules on consent, recording and payments that apply to every call.',
       stats: [

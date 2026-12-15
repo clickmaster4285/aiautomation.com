@@ -9,6 +9,10 @@
 // prospective client's brief, "Results" H2 -> "Pass thresholds", FAQ "measured figure" and "replies within seconds",
 // "Illustrative mock-up" image alts, "seven gaps", HBR "2011 study / those that did respond", NZ "mobile operators require",
 // Live API preview line. Copy these into the docx before re-running scripts/build_case_study.py.
+// 15 Dec 2026 (content audit): internal rows "Upwork brief", "Website page" and "SEO pack" removed from the published
+// document map. Row 2 now names the "Project brief" tab it links to; Sources is part 10 ("Ten parts"), matching the
+// tabs. Cross-reference "Part 12 lists sources" changed to "Part 10". Metrics 5 and 6 "+" corrected to "÷" to match
+// the pass-threshold table. NOT yet in the docx.
 
 export type Block =
   | { kind: "page"; number: number }
@@ -473,13 +477,13 @@ challenge: {
       {
         n: 5,
         measure: "Lead details captured",
-        how: "Matched fields + expected fields",
+        how: "Matched fields \u00f7 expected fields",
         target: "90% or more"
       },
       {
         n: 6,
         measure: "Bookings made",
-        how: "Booked + scenarios that should book; double bookings must be zero",
+        how: "Booked \u00f7 scenarios that should book; double bookings must be zero",
         target: "85% or more"
       },
       {
@@ -582,14 +586,14 @@ challenge: {
         },
         {
           kind: "para",
-          text: "Twelve parts, ordered from what a buyer reads first to what an engineer builds from."
+          text: "Ten parts, ordered from what a buyer reads first to what an engineer builds from."
         },
         {
           kind: "table",
           rows: [
             ["Part", "What it holds", "Status"],
             ["1. Case study", "Executive summary, business challenge, architecture, lead lifecycle, before and after, roadmap, deliverables", "Complete"],
-            ["2. Upwork brief", "The short version that accompanies a proposal", "Complete"],
+            ["2. Project brief", "The short version of the design, written to the original brief", "Complete"],
             ["3. Solution design", "Capture, voice agent, missed-call recovery, SMS, email and web agents, qualification, scoring, routing, booking, CRM, follow-up, human hand-off, knowledge base", "Complete"],
             ["4. Architecture", "Stack, build vs buy, data model, failure handling, monitoring, analytics, attribution, compliance and security, multi-tenant design", "Complete"],
             ["5. Workflow library", "32 workflows", "Complete"],
@@ -597,9 +601,7 @@ challenge: {
             ["7. Industry playbooks", "Qualification flows for 14 trades", "Complete"],
             ["8. Scenarios, ROI and QA", "Three scenarios, the ROI model, 48 test cases, final quality audit", "Complete"],
             ["9. Build spec", "The build: scope, stack, data model, workflows, prompts, tests, plan, costs", "Complete"],
-            ["10. Website page", "Public, shorter version of the case study for the Clickmasters site", "Draft, needs the test numbers"],
-            ["11. SEO pack", "Metadata, keywords, links and schema for the website page", "Complete"],
-            ["12. Sources", "Every page opened for this document", "Complete"]
+            ["10. Sources", "Every page opened for this document", "Complete"]
           ]
         },
         {
@@ -2693,7 +2695,7 @@ challenge: {
             ["Human fallback is clear", "Yes", "Part 3, human-in-the-loop; every workflow has an escalation column"],
             ["Failure states are documented", "Yes", "Part 4 failure table; part 5 per workflow"],
             ["KPIs are measurable", "Yes", "Each KPI is defined from the event log in part 4"],
-            ["Claims are sourced", "Mostly", "Part 12 lists sources; comparisons such as build vs buy are marked as our assessment"],
+            ["Claims are sourced", "Mostly", "Part 10 lists sources; comparisons such as build vs buy are marked as our assessment"],
             ["No fabricated results", "Yes", "Every figure is a target, an estimate or an illustration, and is labelled"],
             ["The system can be built", "Yes, on paper", "Part 9 is complete; nothing has been built or measured yet"],
             ["An engineer can start from it", "Yes", "Data model, routes, prompts, schema, guards and test plan"],

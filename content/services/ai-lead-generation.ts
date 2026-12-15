@@ -31,7 +31,7 @@ export const aiLeadGeneration: ServiceContent = {
   ogImage: `${IMG}/og.webp`,
   title: 'AI Lead Generation Services & Qualification | Clickmasters',
   metaDescription:
-    'AI lead generation services that reply to new enquiries in seconds, qualify and score them, and route them to the right rep, all of it logged in your CRM.',
+    'AI lead generation services that reply to new inquiries in seconds, qualify and score them, and route them to the right rep, all of it logged in your CRM.',
   keywords:
     'ai lead generation services, ai lead generation agency, ai lead qualification, ai lead qualification services, ai lead scoring, speed to lead automation, automated lead follow up, inbound lead response, ai sdr, conversational lead qualification',
   sections: [
@@ -40,10 +40,10 @@ export const aiLeadGeneration: ServiceContent = {
       type: 'hero',
       heading: 'AI Lead Generation Services That Reply, Qualify and Route Every Inbound Lead',
       subheading:
-        'AI lead generation services build systems that send a first reply to every new enquiry seconds after it reaches your systems, ask the qualifying questions a good salesperson would, score the lead against your ideal customer and pass it to the right person with the context attached. Clickmasters builds them inside your own CRM, for leads from your forms, ads, chat, email and phone.',
+        'AI lead generation services build systems that send a first reply to every new inquiry seconds after it reaches your systems, ask the qualifying questions a good salesperson would, score the lead against your ideal customer and pass it to the right person with the context attached. Clickmasters builds them inside your own CRM, for leads from your forms, ads, chat, email and phone.',
       stats: [
         { label: 'WHERE', value: 'Forms, ad lead forms, chat, email and missed calls' },
-        { label: 'SPEED', value: 'Built to send a first reply seconds after an enquiry arrives' },
+        { label: 'SPEED', value: 'Built to send a first reply seconds after an inquiry arrives' },
         { label: 'HANDOFF', value: 'Qualified leads to the right rep, with context' },
         { label: 'START', value: 'Free audit before anything is built' },
       ],
@@ -71,15 +71,15 @@ export const aiLeadGeneration: ServiceContent = {
       tone: 'paper',
       heading: 'What AI Lead Generation Services Include',
       content: [
-        'The phrase "AI lead generation" is used for three different things: buying contact lists, sending cold email at volume, and handling the enquiries a business already receives. Our service is the third. It does not invent demand. It makes sure the leads your marketing, referrals and reputation already produce get a fast, relevant answer and reach a salesperson while they are still interested.',
-        'Three related terms are often mixed up. Lead generation attracts enquiries. Lead qualification decides which of them fit and how ready they are to buy. Lead management keeps each one owned, followed up and tracked until it is won or closed. This service builds the qualification and the response, routing and follow-up around it.',
+        'The phrase "AI lead generation" is used for three different things: buying contact lists, sending cold email at volume, and handling the inquiries a business already receives. Our service is the third. It does not invent demand. It makes sure the leads your marketing, referrals and reputation already produce get a fast, relevant answer and reach a salesperson while they are still interested.',
+        'Three related terms are often mixed up. Lead generation attracts inquiries. Lead qualification decides which of them fit and how ready they are to buy. Lead management keeps each one owned, followed up and tracked until it is won or closed. This service builds the qualification and the response, routing and follow-up around it.',
         'An AI lead generation system has six working parts, and each one replaces a step that usually depends on someone remembering to do it:',
-        '• **Capture:** every enquiry, from every source, becomes one CRM record with its source and consent stored, and duplicates are merged on entry.\n• **Respond:** the lead gets a reply that answers what they actually asked, seconds after the enquiry reaches your systems, at any hour.\n• **Qualify:** an AI assistant asks the few questions that decide fit, such as need, timing, budget range and location, in a conversation rather than a longer form.\n• **Enrich and score:** company and role details are added from sources you are entitled to use, each marked with where it came from, and the lead is scored against your ideal customer, with the reasons shown.\n• **Route:** sales-ready leads go to the right rep or straight to their calendar, with the conversation and research attached.\n• **Nurture:** leads who are not ready yet get useful follow-up that stops the moment they reply, book or opt out.',
+        '• **Capture:** every inquiry, from every source, becomes one CRM record with its source and consent stored, and duplicates are merged on entry.\n• **Respond:** the lead gets a reply that answers what they actually asked, seconds after the inquiry reaches your systems, at any hour.\n• **Qualify:** an AI assistant asks the few questions that decide fit, such as need, timing, budget range and location, in a conversation rather than a longer form.\n• **Enrich and score:** company and role details are added from sources you are entitled to use, each marked with where it came from, and the lead is scored against your ideal customer, with the reasons shown.\n• **Route:** sales-ready leads go to the right rep or straight to their calendar, with the conversation and research attached.\n• **Nurture:** leads who are not ready yet get useful follow-up that stops the moment they reply, book or opt out.',
         'Every step is logged in your CRM, so pipeline reports reflect what happened rather than what someone typed later. To compare the software side, see our [AI lead generation tools](/products/ai-sales-crm/ai-lead-generation-tools) and [AI lead management software](/products/ai-sales-crm/ai-lead-management-software) pages. For the ready-made workflows by industry, see [lead generation automation](/solutions/lead-generation-automation).',
       ],
       figure: fig(
         'lead-pipeline',
-        'The AI lead generation pipeline: capture every enquiry as one CRM record with source and consent, respond within seconds, qualify through a short conversation, enrich and score against the ideal customer profile, route sales-ready leads to the right rep or calendar, and nurture the rest until they reply, book or opt out, with every step logged in the CRM.',
+        'The AI lead generation pipeline: capture every inquiry as one CRM record with source and consent, respond within seconds, qualify through a short conversation, enrich and score against the ideal customer profile, route sales-ready leads to the right rep or calendar, and nurture the rest until they reply, book or opt out, with every step logged in the CRM.',
         1117,
         'Six parts, one record: every step is logged in the CRM you already use.'
       ),
@@ -97,7 +97,7 @@ export const aiLeadGeneration: ServiceContent = {
         {
           title: 'Instant Reply to Forms and Emails',
           description:
-            'A reply that answers the enquiry, not an autoresponder saying "we got your message", sent by email or text within seconds, with one or two qualifying questions.',
+            'A reply that answers the inquiry, not an autoresponder saying "we got your message", sent by email or text within seconds, with one or two qualifying questions.',
           icon: 'Zap',
           link: '/solutions/lead-generation-automation',
         },
@@ -146,8 +146,8 @@ export const aiLeadGeneration: ServiceContent = {
       tone: 'ink',
       heading: 'Example: Quote Requests for a Commercial Cleaning Company',
       content: [
-        'Take a commercial cleaning company that gets quote requests from its website, Google lead form ads and phone calls. The office manager answers them between other work, so evening and weekend enquiries wait until the next working day, and by then many have already booked a competitor for a site visit.',
-        '1. **Capture:** a form, ad lead or missed call creates one record in the CRM, with the source and the consent the person gave. A repeat enquiry updates the existing record instead of creating a new one.\n2. **Respond:** within seconds the lead gets a text or email that confirms the type of premises they mentioned and asks two questions: the floor area and how often they want cleaning.\n3. **Qualify:** the answers, plus the postcode, are checked against the areas served and the minimum contract size. Out-of-area enquiries get a polite reply and, where the company has one, a referral.\n4. **Score and route:** offices above a set size go to the senior estimator; smaller sites are offered a slot for a site visit from the estimators\' live calendars.\n5. **Hand over:** the estimator sees the enquiry, the answers and the score reasons before the visit, so the first call starts from the facts.\n6. **Nurture:** leads who say "next quarter" get a check-in at the time they named. Any reply, booking or opt-out stops the sequence.\n7. **Report:** each week the owner sees time to first reply, leads by source, visits booked and where leads dropped out.',
+        'Take a commercial cleaning company that gets quote requests from its website, Google lead form ads and phone calls. The office manager answers them between other work, so evening and weekend inquiries wait until the next working day, and by then many have already booked a competitor for a site visit.',
+        '1. **Capture:** a form, ad lead or missed call creates one record in the CRM, with the source and the consent the person gave. A repeat inquiry updates the existing record instead of creating a new one.\n2. **Respond:** within seconds the lead gets a text or email that confirms the type of premises they mentioned and asks two questions: the floor area and how often they want cleaning.\n3. **Qualify:** the answers, plus the ZIP code, are checked against the areas served and the minimum contract size. Out-of-area inquiries get a polite reply and, where the company has one, a referral.\n4. **Score and route:** offices above a set size go to the senior estimator; smaller sites are offered a slot for a site visit from the estimators\' live calendars.\n5. **Hand over:** the estimator sees the inquiry, the answers and the score reasons before the visit, so the first call starts from the facts.\n6. **Nurture:** leads who say "next quarter" get a check-in at the time they named. Any reply, booking or opt-out stops the sequence.\n7. **Report:** each week the owner sees time to first reply, leads by source, visits booked and where leads dropped out.',
         'The office manager now handles the conversations that need a person instead of copying details between tools. For how we design and test a similar system, with phone answering, missed-call text-back and booking, read our [AI receptionist case study](/case-studies/ai-receptionist-lead-response-automation). It sets out the architecture and test method; measured results are not yet published. The same pattern applies to [real estate](/industries/ai-automation-for-real-estate) and other service businesses. This example is an illustration, not a client case.',
       ],
     },
@@ -159,10 +159,10 @@ export const aiLeadGeneration: ServiceContent = {
       tone: 'paper',
       heading: 'Why Response Time Decides Which Leads You Win',
       content: [
-        'A new enquiry is a person comparing options right now. The longer they wait, the more likely they have already spoken to someone else, lost interest or forgotten what they asked. In The Short Life of Online Sales Leads, published in Harvard Business Review in March 2011, researchers James Oldroyd, Kristina McElheran and David Elkington summed up their audit of how firms handle web leads plainly: "most companies are not responding nearly fast enough."',
+        'A new inquiry is a person comparing options right now. The longer they wait, the more likely they have already spoken to someone else, lost interest or forgotten what they asked. In The Short Life of Online Sales Leads, published in Harvard Business Review in March 2011, researchers James Oldroyd, Kristina McElheran and David Elkington summed up their audit of how firms handle web leads plainly: "most companies are not responding nearly fast enough."',
         'You will see sharper numbers quoted everywhere, such as "21 times more likely to qualify" or "7 times more likely to close". Treat them with care. The 21x figure comes from a 2007 presentation by InsideSales.com using its own customers\' call data, often wrongly called an MIT study, and it measured contact and qualification, not sales. Claims such as "78% buy from the first company to respond" have no primary study we could find. We do not use these figures to sell, and you should not use them to build a business case.',
         'The number that matters is your own. In the audit we measure how long your leads wait for a first relevant reply today, by source and by time of day, and how many never get one. That baseline is what the system is judged against after launch. To run the same check yourself, follow our [inbound lead funnel audit](/blog/inbound-lead-funnel-audit) guide. Fast does not mean pushy: the aim is a useful answer while the person is still interested, not five messages in an hour.',
-        'When we say a first reply goes out within seconds, we mean the automated reply is designed to be sent seconds after the enquiry reaches your systems, and the time is recorded for every lead. It is not a promise for every lead: a form tool that sends enquiries in batches, a provider outage or a question that needs a person can make it slower, and those cases show up in the log rather than being hidden.',
+        'When we say a first reply goes out within seconds, we mean the automated reply is designed to be sent seconds after the inquiry reaches your systems, and the time is recorded for every lead. It is not a promise for every lead: a form tool that sends inquiries in batches, a provider outage or a question that needs a person can make it slower, and those cases show up in the log rather than being hidden.',
       ],
     },
 
@@ -185,7 +185,7 @@ export const aiLeadGeneration: ServiceContent = {
           columns: ['Instant reply with qualifying questions', 'The fastest win: no new channel to learn, and the reply goes where the lead already is'],
         },
         {
-          title: 'Visitors ask questions before they enquire',
+          title: 'Visitors ask questions before they inquire',
           columns: ['[Website chat assistant](/services/ai-chatbots)', 'Answers from your own content, then qualifies and books in the same conversation'],
         },
         {
@@ -210,7 +210,7 @@ export const aiLeadGeneration: ServiceContent = {
       tone: 'secondary',
       heading: 'AI Lead Qualification and Scoring: Rules, AI or Both?',
       content: [
-        'Qualification decides who a salesperson talks to first, so it has to be right and it has to be explainable. A score nobody understands gets ignored within a month. The questions come first: we read your recent won and lost deals and a sample of past enquiries, and keep only questions whose answer changes who gets the lead or how soon. Our guide to [lead qualification questions](/blog/lead-qualification-questions) shows what that looks like by channel. Then we build scoring in two layers:',
+        'Qualification decides who a salesperson talks to first, so it has to be right and it has to be explainable. A score nobody understands gets ignored within a month. The questions come first: we read your recent won and lost deals and a sample of past inquiries, and keep only questions whose answer changes who gets the lead or how soon. Our guide to [lead qualification questions](/blog/lead-qualification-questions) shows what that looks like by channel. Then we build scoring in two layers:',
         '• **Fit, from rules.** Industry, company size, location, role and budget range, weighted by what your won and lost deals actually show. Rules are easy to check and change, and your sales lead approves them.\n• **Intent, from AI.** A language model reads the free text people write, such as "our current contract ends in March" or "just comparing prices", and turns it into structured answers for need, timing and urgency.\n• **Reasons, not just a number.** Every score shows the facts behind it, so a rep can see why a lead ranked high and correct it when it is wrong.\n• **Unknown stays unknown.** If the lead has not said their budget, company size or role, and no approved source has it, the field stays empty. The AI is not allowed to guess it.\n• **Thresholds you approve.** The scores that send a lead to a rep, to nurture or to a person for review are set with your sales lead and changed only with their approval.\n• **People make the final call.** The score orders the queue and decides the next automatic step. It does not reject anyone a rep has not had the chance to review, unless your rules say so clearly, such as an area you do not serve.',
         'Your CRM may already include scoring. HubSpot, for example, offers engagement, fit and combined lead scores on its Marketing Hub and Sales Hub Professional and Enterprise plans, with contact scores needing Marketing Hub and deal scores needing Sales Hub. AI-built contact scores need Marketing Hub Enterprise and a sample of at least 50 contacts, 25 that converted and 25 that did not, as of December 2026. Salesforce and GoHighLevel have their own options, which depend on edition and plan. We use what you already pay for where it fits, and build a scoring step in your workflow tool where it does not. For scoring across the whole sales process, see [AI sales automation](/solutions/sales-automation).',
       ],
@@ -240,7 +240,7 @@ export const aiLeadGeneration: ServiceContent = {
       tone: 'secondary',
       heading: 'How We Build AI Lead Generation Systems: Six Phases, Each With a Gate',
       content: [
-        'Lead generation follows the same published process as all our work, from audit to production. Two things matter most here. Before building, we read a sample of real past enquiries and the replies they got, so the questions and messages match how your customers write. And before go-live, test leads travel every route, including duplicates, opt-outs, out-of-area enquiries, after-hours calls and people who reply in the middle of a sequence.',
+        'Lead generation follows the same published process as all our work, from audit to production. Two things matter most here. Before building, we read a sample of real past inquiries and the replies they got, so the questions and messages match how your customers write. And before go-live, test leads travel every route, including duplicates, opt-outs, out-of-area inquiries, after-hours calls and people who reply in the middle of a sequence.',
         'How long each phase takes depends on the number of lead sources and channels, the state of your CRM and how quickly accounts and phone numbers are set up, so the timeline is set in your proposal rather than quoted here.',
       ],
       figure: fig(
@@ -260,7 +260,7 @@ export const aiLeadGeneration: ServiceContent = {
         {
           title: '1. Discovery',
           columns: [
-            'We map every lead source, measure how long leads wait for a reply today, read past enquiries and find where leads are lost',
+            'We map every lead source, measure how long leads wait for a reply today, read past inquiries and find where leads are lost',
             'Agreement on the first channel and what a qualified lead means',
           ],
         },
@@ -310,7 +310,7 @@ export const aiLeadGeneration: ServiceContent = {
       heading: 'When Something Fails: Duplicates, Outages and Leads Without an Owner',
       content: [
         'A lead system passes messages between several services, and each of them fails sometimes. What matters is that a failure is caught and a person knows, rather than a lead quietly disappearing. This is what we design and test for:',
-        '• **Duplicate events.** Many services deliver events "at least once", so the same event can arrive twice or out of order. Make\'s developer documentation, for example, says the events Make sends to other systems through its event subscriptions use "at-least-once delivery" and that "Make does not guarantee delivery order". Each enquiry is designed to be processed once using a stored key, so a repeat should not create a second record or a second reply.\n• **Matching without overwriting.** A returning lead is matched on email and phone and updates the existing record. What the lead told you is never overwritten by enrichment, and conflicting details go to a person.\n• **CRM limits and outages.** CRMs limit how many requests they accept. HubSpot, for example, returns a 429 error once an app passes its limit, which for private apps on Professional and Enterprise plans is 190 requests every 10 seconds, as of December 2026. Bursts of leads are queued and retried with growing delays, and a lead that still cannot be saved raises an alert.\n• **Leads without an owner.** Every routing rule has a fallback person. In HubSpot\'s rotation, if you choose to assign to available users only, users set to Away are skipped, and if nobody is eligible the record gets no owner, so a named manager is alerted about any lead without an owner or a first touch within the time you set.\n• **Failed messages and slow AI.** A text or email that fails, or an AI step that times out or produces something outside the approved facts, is designed to fall back to a safe holding reply and a task for a person, rather than silence or a guessed answer.\n• **Calendar conflicts.** A slot is checked again at the moment of booking, and a clash goes to a person to rearrange.\n• **Logs and alerts.** Each step records what happened, when and why, in a log you can read, and every alert has a named owner on your side.',
+        '• **Duplicate events.** Many services deliver events "at least once", so the same event can arrive twice or out of order. Make\'s developer documentation, for example, says the events Make sends to other systems through its event subscriptions use "at-least-once delivery" and that "Make does not guarantee delivery order". Each inquiry is designed to be processed once using a stored key, so a repeat should not create a second record or a second reply.\n• **Matching without overwriting.** A returning lead is matched on email and phone and updates the existing record. What the lead told you is never overwritten by enrichment, and conflicting details go to a person.\n• **CRM limits and outages.** CRMs limit how many requests they accept. HubSpot, for example, returns a 429 error once an app passes its limit, which for private apps on Professional and Enterprise plans is 190 requests every 10 seconds, as of December 2026. Bursts of leads are queued and retried with growing delays, and a lead that still cannot be saved raises an alert.\n• **Leads without an owner.** Every routing rule has a fallback person. In HubSpot\'s rotation, if you choose to assign to available users only, users set to Away are skipped, and if nobody is eligible the record gets no owner, so a named manager is alerted about any lead without an owner or a first touch within the time you set.\n• **Failed messages and slow AI.** A text or email that fails, or an AI step that times out or produces something outside the approved facts, is designed to fall back to a safe holding reply and a task for a person, rather than silence or a guessed answer.\n• **Calendar conflicts.** A slot is checked again at the moment of booking, and a clash goes to a person to rearrange.\n• **Logs and alerts.** Each step records what happened, when and why, in a log you can read, and every alert has a named owner on your side.',
       ],
     },
 
@@ -399,7 +399,7 @@ export const aiLeadGeneration: ServiceContent = {
       tone: 'ink',
       heading: 'What AI Lead Generation Services Cost',
       content: [
-        'We do not publish fixed prices, because one project can be an instant reply to a single web form and another a chat, voice and email system across several teams. Every proposal ties the fee to concrete deliverables: the audit, the design, the build and any ongoing support. CRM, phone, workflow and AI subscriptions are paid by you directly to each provider, so there is no mark-up hidden in a licence or per-lead fee.',
+        'We do not publish fixed prices, because one project can be an instant reply to a single web form and another a chat, voice and email system across several teams. Every proposal ties the fee to concrete deliverables: the audit, the design, the build and any ongoing support. CRM, phone, workflow and AI subscriptions are paid by you directly to each provider, so there is no mark-up hidden in a license or per-lead fee.',
         'What moves the cost:',
         '• **Number of lead sources and channels.** Each form, ad platform, inbox and phone line adds connections and tests.\n• **Voice.** Phone answering needs numbers, call flows, recordings policy and more testing than text channels.\n• **Qualification depth.** Two questions and a rule are simpler than a conversation that covers many services and exceptions.\n• **Enrichment and scoring.** Data providers, scoring rules built from your deal history and the reasons shown to reps.\n• **CRM condition.** Duplicates, missing owners and unclear stages need fixing first, or the new system inherits them.\n• **Markets and rules.** Selling into several countries or US states adds consent, disclosure and quiet-hours rules to design and test.',
         'The cheapest way to find out is the [free automation audit](/free-automation-audit). We look at where your leads come from, how long they wait and where they are lost, tell you what to automate first and what to leave alone, and give you a scoped proposal if there is a fit.',
@@ -461,7 +461,7 @@ export const aiLeadGeneration: ServiceContent = {
       heading: 'When We Are Not the Right Fit',
       content: [
         'We would rather say no early than build a system your customers or your sales team will resent. We are probably not the right partner if:',
-        '• **You want bought lists or mass cold outreach.** We work with inbound enquiries and contacts who opted in. We do not sell data, scrape platforms or send unsolicited bulk messages.\n• **You want guaranteed lead numbers or pay per lead.** We improve how you handle demand; we do not sell leads. For attracting more of them, see [marketing automation](/solutions/marketing-automation).\n• **You want the AI to pass as a person.** Our assistants say they are AI and hand over to a person on request.\n• **One person already answers every lead well.** Write the process down and come back when volume grows.\n• **Nobody owns the leads once they arrive.** Automation can route a lead to a rep, but it cannot make someone call it.',
+        '• **You want bought lists or mass cold outreach.** We work with inbound inquiries and contacts who opted in. We do not sell data, scrape platforms or send unsolicited bulk messages.\n• **You want guaranteed lead numbers or pay per lead.** We improve how you handle demand; we do not sell leads. For attracting more of them, see [marketing automation](/solutions/marketing-automation).\n• **You want the AI to pass as a person.** Our assistants say they are AI and hand over to a person on request.\n• **One person already answers every lead well.** Write the process down and come back when volume grows.\n• **Nobody owns the leads once they arrive.** Automation can route a lead to a rep, but it cannot make someone call it.',
       ],
     },
 
@@ -524,7 +524,7 @@ export const aiLeadGeneration: ServiceContent = {
         {
           title: 'What do AI lead generation services include?',
           description:
-            'They cover capturing every enquiry as one CRM record, replying within seconds, qualifying through a short conversation, enriching and scoring the lead, routing it to the right rep or calendar, and nurturing leads who are not ready yet. We also handle testing, a supervised go-live and monitoring afterwards, all inside the CRM you already use.',
+            'They cover capturing every inquiry as one CRM record, replying within seconds, qualifying through a short conversation, enriching and scoring the lead, routing it to the right rep or calendar, and nurturing leads who are not ready yet. We also handle testing, a supervised go-live and monitoring afterwards, all inside the CRM you already use.',
         },
         {
           title: 'Does AI lead generation create new leads or handle the ones we already get?',
@@ -579,7 +579,7 @@ export const aiLeadGeneration: ServiceContent = {
         {
           title: 'What happens if a step fails or a lead arrives twice?',
           description:
-            'Each enquiry is designed to be processed once, so a repeated event should not create a second record or a second reply. Failed saves are retried with growing delays, failed messages and slow AI steps are designed to fall back to a holding reply and a task for a person, and leads without an owner alert a named manager. Every step is logged.',
+            'Each inquiry is designed to be processed once, so a repeated event should not create a second record or a second reply. Failed saves are retried with growing delays, failed messages and slow AI steps are designed to fall back to a holding reply and a task for a person, and leads without an owner alert a named manager. Every step is logged.',
         },
         {
           title: 'What do we own at the end of the project?',

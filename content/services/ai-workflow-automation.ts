@@ -56,7 +56,7 @@ export const aiWorkflowAutomation: ServiceContent = {
       tone: 'ink',
       heading: 'AI Workflow Automation Services at a Glance',
       content: [
-        '• **What we do:** as an AI automation agency, we map one process, then build the workflow that runs it across your tools, with AI steps only where a rule cannot do the job. A small business can start with a single workflow; larger teams usually plan several.\n• **Typical workflows:** inbox triage and routing, enquiry to quote, document intake, approvals, record updates between apps, and scheduled summaries.\n• **Where it runs:** on [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services), [n8n](/platforms/n8n-automation-services), inside your CRM, or in code, in accounts you own.\n• **Who decides:** your team approves anything that commits money, changes a customer record in a way that matters, or goes out under your name.\n• **Where it fits:** one part of our [AI process automation services](/services/ai-automation). Start with a [free automation audit](/free-automation-audit).',
+        '• **What we do:** as an AI automation agency, we map one process, then build the workflow that runs it across your tools, with AI steps only where a rule cannot do the job. A small business can start with a single workflow; larger teams usually plan several.\n• **Typical workflows:** inbox triage and routing, inquiry to quote, document intake, approvals, record updates between apps, and scheduled summaries.\n• **Where it runs:** on [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services), [n8n](/platforms/n8n-automation-services), inside your CRM, or in code, in accounts you own.\n• **Who decides:** your team approves anything that commits money, changes a customer record in a way that matters, or goes out under your name.\n• **Where it fits:** one part of our [AI process automation services](/services/ai-automation). Start with a [free automation audit](/free-automation-audit).',
       ],
     },
 
@@ -97,9 +97,9 @@ export const aiWorkflowAutomation: ServiceContent = {
           link: '/solutions/customer-support-automation',
         },
         {
-          title: 'Enquiry to Quote',
+          title: 'Inquiry to Quote',
           description:
-            'Form or email enquiries turned into a CRM record, checked against your service area and rules, with a quote draft prepared for someone to review and send.',
+            'Form or email inquiries turned into a CRM record, checked against your service area and rules, with a quote draft prepared for someone to review and send.',
           icon: 'Target',
           link: '/services/ai-lead-generation',
         },
@@ -139,10 +139,10 @@ export const aiWorkflowAutomation: ServiceContent = {
       type: 'text',
       eyebrow: 'Worked example',
       tone: 'ink',
-      heading: 'Example: An Enquiry-to-Quote Workflow, Step by Step',
+      heading: 'Example: A Job-to-Invoice Workflow, Step by Step',
       content: [
-        'Take a commercial cleaning company that receives quote requests through its website form and by email. Today an office manager reads each one, looks up whether the site is in the service area, types it into the CRM, works out a rough price and emails the owner for approval. Requests that arrive on Friday afternoon wait until Monday.',
-        '1. **Trigger:** a form submission or a new email in the quotes inbox starts the workflow.\n2. **AI step:** a model, for example from OpenAI, Anthropic or Google, chosen for the task, reads the request and returns structured fields: site type, approximate size, cleaning frequency, postcode and any special requirements. If a field is missing, it says so rather than guessing.\n3. **Checks:** the postcode is checked against the service-area list, and the fields against the values the CRM accepts. Anything that fails goes to the office manager with the problem highlighted.\n4. **CRM:** the contact and deal are created or updated, with the original message attached, so nobody retypes it.\n5. **Quote draft:** your pricing rules, not the model, calculate the price range. The AI drafts a covering email in your tone.\n6. **Approval:** the owner gets the draft and the details in one message, and approves, edits or rejects it. Nothing goes to the customer without that step.\n7. **Follow-up and log:** once the quote is sent, a reminder task is set for the follow-up, and the run is logged with every value it used.',
+        'This example is an illustration, not a client case. Take a plumbing and HVAC company whose technicians close jobs in a field service app. Today the office manager reads each technician\'s notes, works out the parts and labor used, types the invoice into the accounting system and emails it to the customer. Jobs finished on Friday afternoon are not invoiced until the next week, and parts left out of the notes are never billed.',
+        '1. **Trigger:** a job marked complete in the field service app starts the workflow.\n2. **AI step:** a model, for example from OpenAI, Anthropic or Google, chosen for the task, reads the technician\'s notes and returns structured fields: work done, parts used with quantities, labor hours and anything the customer was told. If a field is missing or unclear, it says so rather than guessing.\n3. **Checks:** every part is matched against your price list and every customer against the record in the accounting system. A part that is not on the list, or labor far outside the usual range for that job type, goes to the office manager with the problem highlighted.\n4. **Invoice draft:** your price list and rules, not the model, calculate the lines and totals. The draft invoice is created in your accounting system, such as QuickBooks or Xero, with the job notes attached.\n5. **Approval:** the office manager approves, edits or rejects the draft in one place. Nothing is sent to the customer without that step.\n6. **Send and follow up:** the approved invoice is emailed, and a payment reminder is scheduled for the due date.\n7. **Log:** every run is logged with the values it used, so a wrong line can be traced back to the note it came from.',
         'The same pattern, read, check, act, approve, log, applies to most workflows we build. The next section shows how it looks in different industries.',
       ],
     },
@@ -167,7 +167,7 @@ export const aiWorkflowAutomation: ServiceContent = {
         {
           title: 'Real estate',
           columns: [
-            'Enquiry triage, lead routing to the right agent, viewing bookings and follow-up reminders.',
+            'Inquiry triage, lead routing to the right agent, viewing bookings and follow-up reminders.',
             '[AI automation for real estate](/industries/ai-automation-for-real-estate)',
           ],
         },
@@ -181,7 +181,7 @@ export const aiWorkflowAutomation: ServiceContent = {
         {
           title: 'Law firms',
           columns: [
-            'New enquiry intake, document requests to clients and matter updates, with lawyers approving anything that is advice.',
+            'New inquiry intake, document requests to clients and matter updates, with lawyers approving anything that is advice.',
             '[AI automation for law firms](/industries/ai-automation-for-law-firms)',
           ],
         },
@@ -453,7 +453,7 @@ export const aiWorkflowAutomation: ServiceContent = {
       tone: 'ink',
       heading: 'What AI Workflow Automation Services Cost',
       content: [
-        'We do not publish fixed prices, because one workflow can be five steps between two apps or forty steps across six apps with AI and approvals. Every proposal ties the fee to concrete deliverables: the audit, the map, the build and any ongoing support. You pay platform and AI usage costs directly to the providers, so there is no mark-up hidden in a licence fee.',
+        'We do not publish fixed prices, because one workflow can be five steps between two apps or forty steps across six apps with AI and approvals. Every proposal ties the fee to concrete deliverables: the audit, the map, the build and any ongoing support. You pay platform and AI usage costs directly to the providers, so there is no mark-up hidden in a license fee.',
         'What moves the cost:',
         '• **Number of apps and steps.** Each connection and branch adds build and test work.\n• **How the apps can be reached.** Modern APIs and webhooks are quicker than systems that only offer exports or need screen automation.\n• **AI steps.** Reading free text, extracting fields or drafting add instructions, output checks, testing and usage costs.\n• **Exceptions and approvals.** The more cases that need a person, the more routing, reminders and logging the workflow needs.\n• **Volume and platform.** Running costs depend on how each platform counts usage and on how often the workflow runs.\n• **How much you want us to run.** A one-off build costs less up front than a build plus ongoing monitoring.',
         'The cheapest way to find out is the [free automation audit](/free-automation-audit). We look at the workflows your team runs by hand, tell you which are worth automating and which are not, and give you a scoped proposal if there is a fit.',
@@ -484,7 +484,7 @@ export const aiWorkflowAutomation: ServiceContent = {
           ],
         },
         {
-          title: 'Workflow programme',
+          title: 'Workflow program',
           columns: [
             'Several workflows built in order of return, on shared connections, logging and alerting',
             'Teams with many manual hand-offs across several tools',
@@ -581,7 +581,7 @@ export const aiWorkflowAutomation: ServiceContent = {
         {
           title: 'Which workflows should we automate first?',
           description:
-            'Start with a workflow that runs often, follows a process your team agrees on, and costs real time or causes errors today. Inbox triage, enquiry handling, document intake and record updates between apps are common first choices. Avoid processes that change every few weeks or run only a few times a month. The free audit ranks your candidates by return.',
+            'Start with a workflow that runs often, follows a process your team agrees on, and costs real time or causes errors today. Inbox triage, inquiry handling, document intake and record updates between apps are common first choices. Avoid processes that change every few weeks or run only a few times a month. The free audit ranks your candidates by return.',
         },
         {
           title: 'Do you use Zapier, Make or n8n?',

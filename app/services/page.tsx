@@ -89,7 +89,7 @@ const heroData = {
   badge: 'Services',
   heading: 'AI Automation Services Built for Production',
   subheading:
-    'Eleven focused services, from workflow automation and AI agents to chatbots, voice agents, reporting and strategy. Each one is built inside the tools you already use, documented, and handed over for your team to own.',
+    'Eleven focused services, from workflow automation and AI agents to chatbots, voice agents, reporting and strategy, plus four overview pages that group them. Each one is built inside the tools you already use, documented, and handed over for your team to own.',
   primaryCta: {
     text: 'Book a Free Audit',
     href: '/free-automation-audit',

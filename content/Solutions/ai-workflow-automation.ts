@@ -26,7 +26,7 @@ const fig = (file: string, alt: string, height: number, caption?: string) => ({
 
 const TITLE = 'AI Workflow Automation Examples and Use Cases | Clickmasters';
 const DESCRIPTION =
-  'AI workflow automation explained with real examples by team: what AI steps do, where rules are better, where a person decides, and how to test it safely.';
+  'AI workflow automation explained with worked examples by team: what AI steps do, where rules are better, where a person decides, and how to test it safely.';
 
 const pillar: ServiceContent = {
   slug: 'ai-workflow-automation',
@@ -41,7 +41,7 @@ const pillar: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Workflow Automation: Real Examples of Where AI Helps and Where Rules Win',
+      heading: 'AI Workflow Automation: Worked Examples of Where AI Helps and Where Rules Win',
       subheading:
         'AI workflow automation adds AI steps to an ordinary automated workflow so it can handle what rules cannot: reading a free-text email, pulling the fields out of an invoice, summarising a call or drafting a reply. Rules still do everything that must be exact, such as moving data, applying prices and sending approved messages, and a person decides wherever a mistake would matter. This page shows how that works, with examples by team, and how to test it before you trust it.',
       stats: [
@@ -249,7 +249,7 @@ const pillar: ServiceContent = {
           columns: [
             'AI by Zapier steps sit inside a Zap; Zapier Agents have been folded into the same AI step',
             'Since 15 June 2026, AI steps cost 1, 3 or 5 tasks depending on the model tier chosen, and tool calls add to that. Triggers, filters and paths do not count as tasks',
-            'New AI steps default to the middle tier, so check the tier on every step. See [Zapier workflow automation with AI](/platforms/zapier-automation-services)',
+            'Zapier\'s help articles disagree on whether new AI steps default to the 3x or the 5x tier, so check the tier on every step. See [Zapier workflow automation with AI](/platforms/zapier-automation-services)',
           ],
         },
         {

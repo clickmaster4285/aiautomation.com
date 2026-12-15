@@ -22,7 +22,7 @@ import { PageJsonLd } from '@/components/seo/PageJsonLd';
 
 export const metadata: Metadata = withSocialDefaults({
   title: 'Clickmasters AI Automation Case Studies | Clickmasters',
-  description: 'Clickmasters case studies document the brief, the gaps closed, the rules a system cannot break, and the limits designed around the work. Book a free audit.',
+  description: 'Clickmasters case studies and reference builds set out the brief, the gaps, the rules a system cannot break, the test method and the limits. Book a free audit.',
   alternates: {
     canonical: canonicalUrl('/case-studies'),
   },
@@ -39,7 +39,7 @@ const DOC_PARTS: [string, string][] = [
   ['The brief', 'What the business needed and the problem the build had to solve.'],
   ['The gaps', 'Where the existing process lost time, leads or data.'],
   ['The rules', 'How the system decides, and what it must never do on its own.'],
-  ['Test results', 'What we tested before launch and how the system performed.'],
+  ['Testing', 'The test method and pass thresholds, and the measured results once the system has been run against them.'],
   ['The limits', 'What the build does not do, and where a person stays in charge.'],
 ];
 
@@ -49,9 +49,9 @@ const caseStudies = [
     slug: 'ai-receptionist-lead-response-automation',
     title: 'AI Receptionist for Small Business',
     description:
-      'Every call, text and email answered in seconds. How we built an AI receptionist that answers, qualifies and books jobs for trades — with the system prompt, schema and test results.',
+      'A reference design for an AI receptionist that answers, qualifies and books jobs for trades by call, text and email, with the system prompt, data schema, test method and pass thresholds. Measured results are not yet published.',
     tag: 'Voice · SMS · Email',
-    parts: 12,
+    parts: 10,
     image: '/case-study/ai-reception.jpeg',
     imageWidth: 1408,
     imageHeight: 768,
@@ -69,9 +69,9 @@ const caseStudies = [
 
 const heroData = {
   badge: 'Case studies',
-  heading: 'AI Automation Case Studies, Fully Documented',
+  heading: 'AI Automation Case Studies and Reference Builds',
   subheading:
-    'Our case studies are written up the same way: the brief, the gaps we found, the rules we set, the test method, the results once they are measured, and the limits. No marketing gloss, just how the system actually works.',
+    'Each write-up follows the same structure: the brief, the gaps, the rules the system follows, the test method, the measured results once they exist, and the limits. Where results have not been measured yet, the write-up says so.',
   primaryCta: {
     text: 'Book a Free Audit',
     href: '/free-automation-audit',
@@ -100,7 +100,7 @@ export default function CaseStudiesPage() {
             </h2>
             <p className="text-base leading-relaxed text-muted-foreground md:self-end md:text-right md:text-lg">
               Each case study opens the full backing document: the challenge, the solution, the tech stack, the
-              results and the sources.
+              test method and the sources.
             </p>
           </div>
 
@@ -162,11 +162,11 @@ export default function CaseStudiesPage() {
           <SectionLabel label="How we document" marker="02" dark />
           <div className="mb-8 flex flex-col gap-6 md:mb-10 md:grid md:grid-cols-2 md:gap-8">
             <h2 className="display text-4xl sm:text-5xl md:text-6xl">
-              Every build, <span className="display-italic text-brand">same five parts</span>
+              Every write-up, <span className="display-italic text-brand">same five parts</span>
             </h2>
             <p className="text-base leading-relaxed text-white/70 md:self-end md:text-right md:text-lg">
-              No marketing gloss. Each write-up follows the same structure, so you can see exactly how the system
-              works and where it stops.
+              Each write-up follows the same structure, so you can see how the system works, how it is tested and
+              where it stops.
             </p>
           </div>
           <div className="grid grid-cols-1 gap-px border border-white/10 bg-white/10 sm:grid-cols-2 lg:grid-cols-5">
@@ -185,7 +185,7 @@ export default function CaseStudiesPage() {
         data={{
           heading: 'Want your own build documented like this?',
           subheading:
-            'Book a free automation audit: a working session on your operation. You leave with a clear answer on what to automate first, either way.',
+            'Book a free automation audit: a 30-minute call with no obligation. We map one workflow with you and give a straight answer on whether automation is worth it.',
           cta: { text: 'Book Your Free Automation Audit', link: '/free-automation-audit' },
         }}
         ctaPosition="page-end"

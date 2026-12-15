@@ -4,8 +4,10 @@
 // /with-n8n, /with-salesforce.
 // Primary keyword: "reporting automation" (bare), angled on examples by department, how to automate a report,
 // the reporting stack, report inventory, metric definitions and why marketing numbers differ between tools:
-// "reporting automation examples", "automated reporting", "automated reports", "how to automate reports",
+// "reporting automation examples", "automated reporting", "automated reports",
 // "report automation", "automated dashboards", "automated reporting tools".
+// 15 Dec 2026 (content audit): "how to automate reports" handed to /blog/how-to-automate-business-reporting, which owns
+// the how-to; H1 and the eight-steps H2 reworded so this page owns examples and choosing the first report.
 // Not targeted here (link, do not target): "AI reporting automation (services)", "automated management reporting",
 // "automated client reporting", "board report automation" (/services/ai-reporting-automation); "automated financial
 // reporting" (/products/ai-finance-accounting/ai-financial-automation); data pipelines and integration
@@ -30,7 +32,7 @@ const fig = (file: string, alt: string, height: number, caption?: string) => ({
 
 const TITLE = 'Reporting Automation Examples | Clickmasters';
 const DESCRIPTION =
-  'Reporting automation explained with examples by department, the five layers behind every automated report, and how to choose and automate your first one.';
+  'Reporting automation explained with examples by department, the five layers behind every automated report, and how to choose the first one to automate.';
 
 const pillar: ServiceContent = {
   slug: 'reporting-automation',
@@ -40,14 +42,14 @@ const pillar: ServiceContent = {
   title: TITLE,
   metaDescription: DESCRIPTION,
   keywords:
-    'reporting automation, reporting automation examples, automated reporting, automated reports, how to automate reports, report automation, automated dashboards, automated reporting tools, automated business reporting, recurring report automation',
+    'reporting automation, reporting automation examples, automated reporting, automated reports, report automation, automated dashboards, automated reporting tools, automated business reporting, recurring report automation',
   sections: [
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'Reporting Automation: Examples by Department and How to Automate Your First Report',
+      heading: 'Reporting Automation: Examples by Department and How to Choose Your First Report',
       subheading:
-        'Reporting automation replaces the weekly ritual of exporting files, pasting them into a spreadsheet and emailing the result. The figures are pulled from the systems they live in, calculated the same way every time, checked against their source and delivered to the people who need them on schedule. This page shows what that looks like in each department, the five layers behind every automated report, and how to choose and automate your first one.',
+        'Reporting automation replaces the weekly ritual of exporting files, pasting them into a spreadsheet and emailing the result. The figures are pulled from the systems they live in, calculated the same way every time, checked against their source and delivered to the people who need them on schedule. This page shows what that looks like in each department, the five layers behind every automated report, and how to choose the first one to automate.',
       stats: [
         { label: 'WHAT', value: 'Recurring reports built from your systems' },
         { label: 'COVERS', value: 'Connect, store, define, check, deliver' },
@@ -244,7 +246,7 @@ const pillar: ServiceContent = {
       type: 'text',
       eyebrow: 'Step by step',
       tone: 'paper',
-      heading: 'How to Automate a Report: Eight Steps',
+      heading: 'From Chosen Report to Live Report: Eight Steps in Brief',
       content: [
         'Once you have chosen the report, the work follows the same order every time. Skipping a step is where most automated reports go wrong. For how to set up each layer in Power BI, Data Studio, Tableau or Sheets, including the checks that hold a report back, see our guide on [how to automate business reporting](/blog/how-to-automate-business-reporting).',
         '• **1. Collect the last few versions.** Take three or four recent copies of the report as it is built today. They become the test: the automated version must reproduce them, or explain every difference.\n• **2. Agree the definitions.** Write down each metric as described above, and settle disagreements before building.\n• **3. List the sources and check access.** For each figure, confirm the system, the field and whether it can be reached by API or connector, and with which account.\n• **4. Connect and store.** Build the connections and land the data in one place on a schedule that matches how fresh readers need it. Most monthly reports do not need hourly data.\n• **5. Build the calculations once.** Every metric is calculated in one place, from the definitions, and reused by every page and chart.\n• **6. Add checks.** Compare totals with each source, check row counts and dates, and flag figures outside a sensible range. If a check fails, the report is held and the owner is told.\n• **7. Design for the reader.** Put the few figures that drive decisions first, with comparison to the previous period or target, and the detail below.\n• **8. Run it alongside the manual version.** For at least one cycle, produce both and compare. Switch off the manual version only when the owner is satisfied.',
