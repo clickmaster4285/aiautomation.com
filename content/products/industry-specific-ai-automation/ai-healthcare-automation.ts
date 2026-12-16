@@ -66,6 +66,7 @@ export const internalLinks = [
   { anchor: 'AI workflow automation', href: '/services/ai-workflow-automation', section: 'What We Automate at the Front Desk' },
   { anchor: 'intelligent business automation', href: '/products/general-ai-automation/intelligent-business-automation', section: 'Where Staff and Clinicians Decide' },
   { anchor: 'appointment booking automation', href: '/solutions/appointment-booking-automation', section: 'Booking, Reminders and the Waitlist' },
+  { anchor: 'healthcare appointment no-show reduction', href: '/blog/healthcare-appointment-no-show-reduction', section: 'Booking, Reminders and the Waitlist' },
   { anchor: 'AI receptionist', href: '/products/ai-customer-support/ai-voice-agent', section: 'An AI Receptionist for a Medical Practice' },
   { anchor: 'AI voice agents', href: '/services/ai-voice-agents', section: 'An AI Receptionist for a Medical Practice' },
   { anchor: 'customer support automation', href: '/solutions/customer-support-automation', section: 'Patient Message Triage' },
@@ -228,7 +229,7 @@ export const aiHealthcareAutomation: ProductPageContent = {
       heading: 'Booking, Reminders and the Waitlist',
       accentWords: 4,
       paragraphs: [
-        'Appointment reminder automation is usually already in the practice system. Tebra, for example, sends reminders by email, text message and phone call, four days before the appointment by default, and asks patients to confirm; on some plans, patients can reschedule from the reminder up to 48 hours before by default. The work is in the settings: the right timing for each appointment type, wording staff are happy with, and a simple route to rebook rather than just cancel.',
+        'Appointment reminder automation is usually already in the practice system. Tebra, for example, sends reminders by email, text message and phone call, four days before the appointment by default, and asks patients to confirm; on some plans, patients can reschedule from the reminder up to 48 hours before by default. The work is in the settings: the right timing for each appointment type, wording staff are happy with, and a simple route to rebook rather than just cancel. Our guide to [healthcare appointment no-show reduction](/blog/healthcare-appointment-no-show-reduction) covers what happens after the reminder: capturing replies, confirming cancellations before a slot is released, and measuring attendance.',
         'Waitlist automation fills the gaps. Jane, for example, documents waitlist notifications that hold cancelled or moved appointment spots for matching waitlisted patients, give them a period of exclusive access, and leave staff a short buffer, 15 minutes when the appointment is less than 24 hours away, before notifications go out. Where your system lacks a waitlist, we build one around it: a cancellation triggers an offer to suitable patients in order, the first to accept is booked for staff to confirm, and the others are told the slot has gone. The same patterns are used in our [appointment booking automation](/solutions/appointment-booking-automation) work for other businesses.',
       ],
       points: [

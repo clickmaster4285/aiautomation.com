@@ -1,5 +1,5 @@
 // components/landingPage/navConfig.ts
-// The main navigation: seven menus, each a hub link plus grouped links.
+// The main navigation: six menus, each a hub link plus grouped links.
 //
 // Rules for editing (SEO):
 // - Link only pages that exist. Check with `node scripts/check-nav-links.mjs <origin>` against a running
@@ -9,9 +9,6 @@
 //   the platforms and AI we build on (/platforms, agent products). Don't add the same page twice.
 // - /solutions/<type>/for-<industry> pages are noindexed (lib/solution-indexing.ts); never link them here.
 import {
-  SearchCheck,
-  FileSearch,
-  FolderCheck,
   Workflow,
   RefreshCw,
   Bot,
@@ -32,14 +29,8 @@ import {
   Plug,
   Mail,
   Receipt,
-  Calculator,
-  ClipboardPen,
-  Gauge,
   Users,
   ScanText,
-  ShieldCheck,
-  Handshake,
-  Activity,
   ShoppingBag,
   Building2,
   HeartPulse,
@@ -65,9 +56,6 @@ import {
   Award,
   Send,
   PhoneIncoming,
-  ListChecks,
-  MessageSquareText,
-  MessageCircleQuestion,
   Milestone,
   type LucideIcon,
 } from 'lucide-react';
@@ -255,71 +243,33 @@ export const NAV_MENUS: NavMenu[] = [
     ],
   },
   {
-    id: 'case-studies',
-    label: 'Case Studies',
-    href: '/case-studies',
-    hubLabel: 'All case studies',
-    intro: 'Documented builds, with what changed and why.',
-    size: 'sm',
-    columns: 1,
+    id: 'resources',
+    label: 'Resources',
+    href: '/blog',
+    hubLabel: 'All articles',
+    intro: 'Guides, documented builds and a free audit of one workflow.',
+    size: 'md',
+    columns: 2,
     groups: [
       {
-        heading: 'Voice AI & lead response',
+        heading: 'Learn',
         links: [
+          { label: 'Blog', href: '/blog', description: 'Practical guides on AI and workflow automation', icon: Newspaper },
+          { label: 'n8n vs Zapier vs Make', href: '/blog/n8n-vs-zapier-vs-make', description: 'Which platform fits your team', icon: GitCompare },
+          { label: 'How to Automate a Business Process', href: '/blog/how-to-automate-a-business-process', description: 'Nine steps, one worked example', icon: ListOrdered },
+          { label: 'AI Implementation Roadmap', href: '/blog/ai-implementation-roadmap', description: 'Four stages from idea to daily use', icon: Milestone },
+        ],
+      },
+      {
+        heading: 'Our work',
+        links: [
+          { label: 'Case Studies', href: '/case-studies', description: 'Documented builds, with what changed and why', icon: Award },
           {
             label: 'AI Receptionist & Lead Response',
             href: '/case-studies/ai-receptionist-lead-response-automation',
             description: 'Calls, texts and email answered and routed',
             icon: PhoneIncoming,
           },
-        ],
-      },
-    ],
-  },
-  {
-    id: 'resources',
-    label: 'Resources',
-    href: '/blog',
-    hubLabel: 'All guides',
-    intro: 'Practical guides from the team that builds the automations.',
-    size: 'md',
-    columns: 2,
-    groups: [
-      {
-        heading: 'Guides & comparisons',
-        links: [
-          { label: 'AI Automation Blog', href: '/blog', description: 'All guides and articles', icon: Newspaper },
-          { label: 'n8n vs Zapier vs Make', href: '/blog/n8n-vs-zapier-vs-make', description: 'Which platform fits your team', icon: GitCompare },
-          { label: 'AI Agents vs Workflow Automation', href: '/blog/ai-agents-vs-workflow-automation', description: 'When an agent is worth it', icon: Brain },
-          { label: 'AI Agents vs AI Assistants', href: '/blog/ai-agents-vs-ai-assistants', description: 'Which one a task needs', icon: MessageSquare },
-          { label: 'Sales vs Marketing Automation', href: '/blog/sales-automation-vs-marketing-automation', description: 'Where the handoff sits', icon: TrendingUp },
-          { label: 'CRM and ERP Integration', href: '/blog/crm-erp-integration', description: 'Who owns which data', icon: Plug },
-          { label: 'Workflow Automation ROI', href: '/blog/workflow-automation-roi', description: 'Whether a workflow pays back', icon: BarChart3 },
-          { label: 'How to Automate a Business Process', href: '/blog/how-to-automate-a-business-process', description: 'Nine steps, one worked example', icon: ListOrdered },
-          { label: 'BPA vs RPA vs Workflow Automation', href: '/blog/bpa-vs-rpa-vs-workflow-automation', description: 'Which one your process needs', icon: Workflow },
-          { label: 'Processes Suitable for RPA', href: '/blog/processes-suitable-for-rpa', description: 'Score which tasks fit a bot', icon: ClipboardCheck },
-          { label: 'How to Automate Business Reporting', href: '/blog/how-to-automate-business-reporting', description: 'Sources, checks, delivery and AI', icon: BarChart3 },
-          { label: 'AI Agent Evaluation Checklist', href: '/blog/ai-agent-evaluation-checklist', description: 'Twelve checks before go-live', icon: ListChecks },
-          { label: 'AI Chatbot Testing', href: '/blog/ai-chatbot-testing', description: 'Check every answer before launch', icon: MessageSquareText },
-          { label: 'AI Voice Agent Testing', href: '/blog/ai-voice-agent-testing', description: 'Seven tests on real phone lines', icon: PhoneCall },
-          { label: 'AI Voice Agent Cost', href: '/blog/ai-voice-agent-cost', description: 'Every line on the bill, with prices', icon: Calculator },
-          { label: 'Inbound Lead Funnel Audit', href: '/blog/inbound-lead-funnel-audit', description: 'Find lost leads and slow replies', icon: SearchCheck },
-          { label: 'Lead Qualification Questions', href: '/blog/lead-qualification-questions', description: 'What to ask inbound leads, and where', icon: MessageCircleQuestion },
-          { label: 'How to Scope an AI Project', href: '/blog/how-to-scope-an-ai-project', description: 'A one-page brief template', icon: ClipboardPen },
-          { label: 'AI Readiness Assessment', href: '/blog/ai-readiness-assessment-checklist', description: '25 questions, scored per process', icon: Gauge },
-          { label: 'AI Implementation Roadmap', href: '/blog/ai-implementation-roadmap', description: 'Four stages from idea to daily use', icon: Milestone },
-          { label: 'Document Extraction Accuracy', href: '/blog/document-extraction-accuracy', description: 'Prove extracted data is right', icon: ScanText },
-          { label: 'AI Governance Framework', href: '/blog/ai-governance-framework-growing-businesses', description: 'Policies, risk tiers and oversight', icon: ShieldCheck },
-          { label: 'Customer Onboarding Automation', href: '/blog/customer-onboarding-automation', description: 'From signed deal to first delivery', icon: Handshake },
-          { label: 'AI Automation Monitoring', href: '/blog/ai-automation-monitoring', description: 'Catch failures after go-live', icon: Activity },
-          { label: 'AI Demand Forecasting', href: '/blog/ai-demand-forecasting', description: 'From forecast to purchase order', icon: Boxes },
-          { label: 'RAG Evaluation', href: '/blog/rag-evaluation', description: 'Test retrieval, citations and access', icon: FileSearch },
-          { label: 'Prepare Documents for AI', href: '/blog/prepare-documents-for-ai-knowledge-base', description: 'Ten steps before an assistant reads them', icon: FolderCheck },
-        ],
-      },
-      {
-        heading: 'Get started',
-        links: [
           { label: 'Free Automation Audit', href: '/free-automation-audit', description: 'We map one workflow with you', icon: ClipboardCheck },
         ],
       },
