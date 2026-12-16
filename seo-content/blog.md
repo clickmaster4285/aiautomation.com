@@ -1,6 +1,3 @@
-
-
-
 https://clickmastersaiautomation.com/blog/ai-agents-vs-ai-assistants
 https://clickmastersaiautomation.com/blog/sales-automation-vs-marketing-automation
 https://clickmastersaiautomation.com/blog/crm-erp-integration
@@ -28,3 +25,12 @@ https://clickmastersaiautomation.com/blog/contract-obligation-tracking
 https://clickmastersaiautomation.com/blog/support-ticket-triage-automation
 https://clickmastersaiautomation.com/blog/ai-meeting-action-item-tracking
 https://clickmastersaiautomation.com/blog/vendor-onboarding-automation
+https://clickmastersaiautomation.com/blog/ai-three-way-invoice-matching
+https://clickmastersaiautomation.com/blog/ecommerce-returns-automation
+https://clickmastersaiautomation.com/blog/ai-agents-vs-workflow-automation
+https://clickmastersaiautomation.com/blog/ai-readiness-assessment-checklist
+https://clickmastersaiautomation.com/blog/ai-voice-agent-cost
+https://clickmastersaiautomation.com/blog/how-to-scope-an-ai-project
+https://clickmastersaiautomation.com/blog/lead-qualification-questions
+https://clickmastersaiautomation.com/blog/n8n-vs-zapier-vs-make
+https://clickmastersaiautomation.com/blog/prepare-documents-for-ai-knowledge-base

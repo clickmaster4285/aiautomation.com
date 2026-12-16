@@ -48,21 +48,19 @@ import {
   Rocket,
   Table,
   Newspaper,
-  GitCompare,
   ClipboardCheck,
   Info,
   Compass,
   ListOrdered,
   Award,
   Send,
-  PhoneIncoming,
-  Milestone,
   type LucideIcon,
 } from 'lucide-react';
 
 export type NavLink = { label: string; href: string; description?: string; icon?: LucideIcon };
 /** href: optional pillar page the group heading links to. */
-export type NavGroup = { heading: string; href?: string; links: NavLink[] };
+/** hideHeading: keep the heading for screen readers only. cols: lay the group's links out in 2 columns. */
+export type NavGroup = { heading: string; href?: string; links: NavLink[]; hideHeading?: boolean; cols?: 1 | 2 };
 export type NavMenu = {
   id: string;
   label: string;
@@ -249,28 +247,16 @@ export const NAV_MENUS: NavMenu[] = [
     hubLabel: 'All articles',
     intro: 'Guides, documented builds and a free audit of one workflow.',
     size: 'md',
-    columns: 2,
+    columns: 1,
     groups: [
       {
-        heading: 'Learn',
+        heading: 'Resources',
+        hideHeading: true,
+        cols: 2,
         links: [
           { label: 'Blog', href: '/blog', description: 'Practical guides on AI and workflow automation', icon: Newspaper },
-          { label: 'n8n vs Zapier vs Make', href: '/blog/n8n-vs-zapier-vs-make', description: 'Which platform fits your team', icon: GitCompare },
-          { label: 'How to Automate a Business Process', href: '/blog/how-to-automate-a-business-process', description: 'Nine steps, one worked example', icon: ListOrdered },
-          { label: 'AI Implementation Roadmap', href: '/blog/ai-implementation-roadmap', description: 'Four stages from idea to daily use', icon: Milestone },
-        ],
-      },
-      {
-        heading: 'Our work',
-        links: [
           { label: 'Case Studies', href: '/case-studies', description: 'Documented builds, with what changed and why', icon: Award },
-          {
-            label: 'AI Receptionist & Lead Response',
-            href: '/case-studies/ai-receptionist-lead-response-automation',
-            description: 'Calls, texts and email answered and routed',
-            icon: PhoneIncoming,
-          },
-          { label: 'Free Automation Audit', href: '/free-automation-audit', description: 'We map one workflow with you', icon: ClipboardCheck },
+          { label: 'Free Automation Audit', href: '/free-automation-audit', description: 'We map one workflow with you, free', icon: ClipboardCheck },
         ],
       },
     ],
