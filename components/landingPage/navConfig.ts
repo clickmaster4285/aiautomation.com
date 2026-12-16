@@ -69,6 +69,9 @@ import {
   MessageSquareText,
   MessageCircleQuestion,
   Milestone,
+  UserCog,
+  Stamp,
+  CalendarClock,
   type LucideIcon,
 } from 'lucide-react';
 
@@ -313,6 +316,10 @@ export const NAV_MENUS: NavMenu[] = [
           { label: 'Customer Onboarding Automation', href: '/blog/customer-onboarding-automation', description: 'From signed deal to first delivery', icon: Handshake },
           { label: 'AI Automation Monitoring', href: '/blog/ai-automation-monitoring', description: 'Catch failures after go-live', icon: Activity },
           { label: 'AI Demand Forecasting', href: '/blog/ai-demand-forecasting', description: 'From forecast to purchase order', icon: Boxes },
+          { label: 'Employee Lifecycle Automation', href: '/blog/employee-lifecycle-automation', description: 'Joiners, role changes and leavers', icon: UserCog },
+          { label: 'Purchase Requisition Approvals', href: '/blog/purchase-requisition-approval-workflow', description: 'Rules and routing before the PO', icon: Stamp },
+          { label: 'Healthcare No-Show Reduction', href: '/blog/healthcare-appointment-no-show-reduction', description: 'Reminders, replies and refilled slots', icon: CalendarClock },
+          { label: 'SaaS Customer Health Score', href: '/blog/saas-customer-health-score', description: 'Signals, validation and renewal risk', icon: Activity },
           { label: 'RAG Evaluation', href: '/blog/rag-evaluation', description: 'Test retrieval, citations and access', icon: FileSearch },
           { label: 'Prepare Documents for AI', href: '/blog/prepare-documents-for-ai-knowledge-base', description: 'Ten steps before an assistant reads them', icon: FolderCheck },
         ],
