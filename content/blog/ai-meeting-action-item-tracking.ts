@@ -44,7 +44,7 @@ export const aiMeetingActionItemTracking: BlogArticle = {
   metaDescription:
     'AI meeting action item tracking, step by step: separate decisions from tasks, confirm owners and dates, sync to your task tool and follow up on open items.',
   keywords:
-    'ai meeting action item tracking, meeting action item tracking, track action items from meetings, automate meeting action items, ai action item extraction, action item owner and due date, decision log vs action items, carry forward action items, duplicate tasks from meetings, meeting notes to tasks',
+    'ai meeting action item tracking, meeting action item tracking, track action items from meetings, automate meeting action items, ai action item extraction, action item owner and due date, decision log and action items, carry forward action items, duplicate tasks from meetings, meeting notes to tasks',
   h1: 'AI Meeting Action Item Tracking: From Decisions to Assigned Work',
   excerpt:
     'How to turn meeting discussions into verified, assigned and trackable work: what counts as a real action item, an action-item schema, owner and due-date rules, source evidence, human approval, task-system sync, carry-forward and quality checks.',
@@ -54,9 +54,9 @@ export const aiMeetingActionItemTracking: BlogArticle = {
   dateModified: '2026-12-16',
   readMinutes: 15,
   intro: [
-    'Most meetings end with a sense of progress and a list of things someone should do. A week later, half of those things have no owner, two people did the same one, and the decision behind the third is in a transcript nobody will reread.',
+    'Most meetings end with a sense of progress and a list of things someone should do. A week later, some of those things have no owner, two people did the same one, and the decision behind the third is in a transcript nobody will reread.',
     'AI meeting action item tracking is meant to fix that, and many meeting tools now produce an “action items” or “next steps” list automatically. But a list is not a system. **A proposed action item is not an approved task.** AI can find likely commitments in a conversation. Deciding that a commitment is real, who owns it and when it is due, then following it to done, needs rules, the team’s task tool and, at the right moments, a person.',
-    'This guide covers meeting action item tracking from end to end. It is not a review of transcription or notetaking products. It is about turning meeting outcomes into accountable work and keeping the follow-up loop reliable.',
+    'This guide covers meeting action item tracking from end to end. It is not a review of transcription or notetaking products. It is about how to track action items from meetings: turning meeting outcomes into accountable work and keeping the follow-up loop reliable.',
   ],
   keyTakeaways: [
     'Separate **decisions, action items, suggestions and open questions**. Only clear commitments become tasks.',
@@ -76,7 +76,7 @@ export const aiMeetingActionItemTracking: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Three kinds of meeting output are easy to blur together:',
+          text: 'Three kinds of meeting output are easy to blur together (examples are illustrative):',
         },
         {
           type: 'list',
@@ -154,7 +154,7 @@ export const aiMeetingActionItemTracking: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'The workflow does not require every meeting to be recorded. Approved notes typed by the meeting owner are a perfectly good source, and often a better one: they already reflect what the group agreed.',
+          text: 'Whether you automate meeting action items fully or partly, the workflow does not require every meeting to be recorded. Approved notes typed by the meeting owner are a perfectly good source, and often a better one: they already reflect what the group agreed.',
         },
       ],
     },
@@ -221,9 +221,9 @@ export const aiMeetingActionItemTracking: BlogArticle = {
           caption: 'Weak versus well-structured action items (illustrative)',
           head: ['Weak', 'Well structured'],
           rows: [
-            ['“Integration stuff”', 'Fix the CRM sync error on new contacts. Owner: Dan. Due: 12 March. Done when new contacts appear within 5 minutes. Source: weekly delivery, 5 March, 00:14:20.'],
-            ['“Talk to client”', 'Send Acme the revised timeline. Owner: Priya. Due: 7 March. Related decision: client review moved to 14 March.'],
-            ['“Docs”', 'Update the API setup guide for the new auth step. Owner: Lee. Due: 14 March. Done when reviewed by Dan.'],
+            ['“Integration stuff”', 'Fix the CRM sync error on new contacts. Owner: Dan. Due: March 12. Done when new contacts appear within 5 minutes. Source: weekly delivery, March 5, 00:14:20.'],
+            ['“Talk to client”', 'Send Acme the revised timeline. Owner: Priya. Due: March 7. Related decision: client review moved to March 14.'],
+            ['“Docs”', 'Update the API setup guide for the new auth step. Owner: Lee. Due: March 14. Done when reviewed by Dan.'],
           ],
         },
       ],
@@ -233,7 +233,7 @@ export const aiMeetingActionItemTracking: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Owners come in several forms, and each needs different handling:',
+          text: 'Owners come in several forms, and each needs different handling (examples are illustrative):',
         },
         {
           type: 'list',
@@ -248,11 +248,11 @@ export const aiMeetingActionItemTracking: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Even when a tool names an owner, it may only be a display name. Microsoft’s [Meeting AI Insights API](' + MS_INSIGHTS + '), for example, returns each action item with a summary and the owner’s display name. To create a task, that name still has to be matched to the right user account. Two people with the same first name, or a guest from another company, will break naive matching.',
+          text: 'Even when a tool names an owner, it may only be a display name. Microsoft’s [Meeting AI Insights API](' + MS_INSIGHTS + '), which works only for users with a Microsoft 365 Copilot license, returns action items with a summary and an assigned owner, shown in its example response as a display name. To create a task, that name still has to be matched to the right user account. Two people with the same first name, or a guest from another company, will break naive matching.',
         },
         {
           type: 'p',
-          text: 'Dates need the same care. Resolve relative dates such as “Thursday” or “by end of next week” from the meeting date, in the time zone of the team or owner, and store them unambiguously. The internet date standard, [RFC 3339](' + RFC_3339 + '), recommends UTC for interoperability. Task tools differ: [Asana’s API](' + ASANA_TASK + ') separates a date-only due date from a date-and-time due field in UTC. Vague phrases such as “soon”, “ASAP” or “when we can” should **not** become a calendar date. Leave the date blank, set a review date by rule, and ask the owner.',
+          text: 'Dates need the same care. Resolve relative dates such as “Thursday” or “by end of next week” from the meeting date, in the time zone of the team or owner, and store them unambiguously. For timestamps, [RFC 3339](' + RFC_3339 + '), the IETF’s date-time format for internet protocols, says interoperability is best achieved with UTC. A date-only deadline is different: store the calendar date and the time zone it was agreed in, so it cannot shift by a day. Task tools differ: [Asana’s API](' + ASANA_TASK + ') separates a date-only due date from a date-and-time due field in UTC. Vague phrases such as “soon”, “ASAP” or “when we can” should **not** become a calendar date. Leave the date blank, set a review date by rule, and ask the owner.',
         },
         {
           type: 'p',
@@ -273,7 +273,7 @@ export const aiMeetingActionItemTracking: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'A confidence score, where a tool provides one, is not proof that a commitment exists. It shows how sure the model is about its own reading. The source excerpt is what a person can check. If you build the extraction step yourself, measure it against a checked sample as described in our guide to [document extraction accuracy](/blog/document-extraction-accuracy). The same method applies to transcripts.',
+          text: 'A confidence score, where a tool provides one, is not proof that a commitment exists. It shows how sure the model is about its own reading. The source excerpt is what a person can check. If you build the AI action item extraction step yourself, measure it against a checked sample as described in our guide to [document extraction accuracy](/blog/document-extraction-accuracy). The same method applies to transcripts.',
         },
       ],
     },
@@ -349,7 +349,7 @@ export const aiMeetingActionItemTracking: BlogArticle = {
             '**Capture status changes and blockers** in the task system, not in chat.',
             '**Require approval for reassignment,** so ownership never quietly moves.',
             '**Review open items** at the start of the next recurring meeting, from the task system’s live status.',
-            '**Carry forward** unfinished items with their original ID, source and history, rather than re-extracting them as new tasks.',
+            '**Carry forward action items** that are unfinished, with their original ID, source and history, rather than re-extracting them as new tasks.',
             '**Prevent duplicates across meetings.** When the same item is discussed again, link the new discussion to the existing task.',
           ],
         },
@@ -433,11 +433,11 @@ export const aiMeetingActionItemTracking: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Where you do record or transcribe, the rules depend on the jurisdictions involved, your contracts and your own policies, and they are not the same everywhere. In the United States, for example, the federal wiretap statute ([18 U.S.C. § 2511](' + US_2511 + ')) generally allows recording where one party to the conversation consents, but state laws apply as well and may set different rules. Under the UK GDPR, people must be told the [purposes of processing](' + UK_GDPR_13 + ') and the recipients of their data, and data should be [limited to what is necessary](' + UK_GDPR_5 + ') and kept no longer than needed. Take advice for your own situation.',
+          text: 'Where you do record or transcribe, the rules depend on the jurisdictions involved, your contracts and your own policies, and they are not the same everywhere. In the United States, for example, the federal wiretap statute ([18 U.S.C. § 2511(2)(d)](' + US_2511 + ')) says it is not unlawful under that law for a participant, or someone with one participant’s prior consent, to intercept a conversation, unless the purpose is a criminal or tortious act. State laws are separate and can set different rules. Under the UK GDPR, people must be told the [purposes of processing](' + UK_GDPR_13 + ') and the recipients of their data, and data should be [limited to what is necessary](' + UK_GDPR_5 + ') and kept no longer than needed. Take advice for your own situation.',
         },
         {
           type: 'p',
-          text: 'The tools give you controls, but their defaults vary. Zoom states that it [always notifies participants](' + ZOOM_RECORDING_NOTICE + ') when a meeting is recorded, and its AI meeting summary is generated from speech-to-text data and [shared at the host’s choice](' + ZOOM_SUMMARY + '). Google Meet informs participants when [notes are being taken](' + GOOGLE_NOTES + '). Microsoft Teams lets admins require [explicit consent](' + MS_CONSENT + ') to recording and transcription, but that setting is off by default. Each of these features also depends on your plan or licence.',
+          text: 'The tools give you controls, but their defaults vary. Zoom states that it [always notifies participants](' + ZOOM_RECORDING_NOTICE + ') when a meeting is recorded, and its AI meeting summary is generated from speech-to-text data and [shared at the host’s choice](' + ZOOM_SUMMARY + '). Google Meet informs participants when [notes are being taken](' + GOOGLE_NOTES + '). Microsoft Teams lets admins require [explicit consent](' + MS_CONSENT + ') to recording and transcription, but that setting is off by default. Zoom’s meeting summary and Google’s Take notes for me depend on your plan or edition, and admins can change some of these notices. Zoom, for example, lets admins on some plans turn off the recording disclaimer for internal participants.',
         },
         {
           type: 'list',
@@ -534,15 +534,15 @@ export const aiMeetingActionItemTracking: BlogArticle = {
     },
     {
       question: 'How should AI handle missing deadlines?',
-      answer: 'Leave the due date blank rather than guessing, and flag the item. A rule can set a review date so it is not forgotten, and the owner is asked to agree a real date. Phrases such as “soon” or “ASAP” should never be converted into a specific calendar date automatically.',
+      answer: 'Leave the due date blank rather than guessing, and flag the item. A rule can set a review date so it is not forgotten, and the owner is asked to agree on a real date. Phrases such as “soon” or “ASAP” should never be converted into a specific calendar date automatically.',
     },
     {
       question: 'What is the difference between meeting decisions and action items?',
-      answer: 'A decision is a choice the group made, such as moving a deadline or choosing an option. An action item is a specific piece of work a named person will do by a certain time, often to carry out a decision. Record decisions in a decision log and link the related tasks to them.',
+      answer: 'A decision is a choice the group made, such as moving a deadline or choosing an option. An action item is a specific piece of work a named person will do by a certain time, often to carry out a decision. Keep a decision log and action items side by side, and link each task to the decision it carries out.',
     },
     {
       question: 'Can meeting action items sync with project management tools?',
-      answer: 'Yes. Most project and task tools offer APIs for creating and updating tasks, and many meeting tools integrate with them. The work is in mapping owners to user accounts, mapping dates correctly, choosing the right project and preventing duplicates when a workflow retries.',
+      answer: 'Often, yes. Widely used task tools such as Asana, Jira and Microsoft To Do have APIs for creating tasks, so a workflow can create them from approved meeting items. The work is in mapping owners to user accounts, mapping dates correctly, choosing the right project and preventing duplicates when a workflow retries.',
     },
     {
       question: 'How do you prevent duplicate tasks from recurring meetings?',
@@ -565,7 +565,7 @@ export const aiMeetingActionItemTracking: BlogArticle = {
     { href: '/blog/ai-agent-evaluation-checklist', label: 'AI agent evaluation checklist' },
   ],
   sources: [
-    { label: 'Microsoft Learn, Graph APIs to fetch meeting insights (action items with owner display name, Copilot licence, up to four hours, duplicate notifications)', url: MS_INSIGHTS, checked: '2026-12-16' },
+    { label: 'Microsoft Learn, Graph APIs to fetch meeting insights (action items with owner display name, Copilot license, up to four hours, duplicate notifications)', url: MS_INSIGHTS, checked: '2026-12-16' },
     { label: 'Microsoft Learn, Manage participant agreement for recording and transcription (explicit consent off by default)', url: MS_CONSENT, checked: '2026-12-16' },
     { label: 'Microsoft Support, Recap a Teams meeting (verify AI-generated content)', url: MS_RECAP, checked: '2026-12-16' },
     { label: 'Microsoft Learn, Application card: Microsoft Copilot (ungrounded results, overreliance)', url: MS_COPILOT_CARD, checked: '2026-12-16' },
@@ -579,7 +579,7 @@ export const aiMeetingActionItemTracking: BlogArticle = {
     { label: 'RFC 3339, Date and Time on the Internet: Timestamps', url: RFC_3339, checked: '2026-12-16' },
     { label: 'OWASP Gen AI Security Project, LLM09:2025 Misinformation', url: OWASP_LLM09, checked: '2026-12-16' },
     { label: 'OWASP Gen AI Security Project, LLM06:2025 Excessive Agency', url: OWASP_LLM06, checked: '2026-12-16' },
-    { label: 'Cornell LII, 18 U.S.C. § 2511 (one-party consent; reference to state laws)', url: US_2511, checked: '2026-12-16' },
+    { label: 'Cornell LII, 18 U.S.C. § 2511(2)(d) (federal one-party consent exception)', url: US_2511, checked: '2026-12-16' },
     { label: 'legislation.gov.uk, UK GDPR Article 13 (information to be provided)', url: UK_GDPR_13, checked: '2026-12-16' },
     { label: 'legislation.gov.uk, UK GDPR Article 5 (data minimisation, storage limitation)', url: UK_GDPR_5, checked: '2026-12-16' },
   ],
