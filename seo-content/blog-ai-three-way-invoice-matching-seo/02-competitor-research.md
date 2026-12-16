@@ -1,0 +1,126 @@
+# Competitor research: three-way invoice matching (AI-assisted, deterministic rules)
+
+Researched 16 Dec 2026. Pages read with WebFetch; PDFs saved and read locally where possible. Statistics are recorded with their stated sources. Vendor or unsourced figures are flagged and **will not be reused**.
+
+## 1. Load status
+
+| # | URL | Loaded | Notes |
+|---|-----|--------|-------|
+| 1 | https://www.afponline.org/docs/default-source/registered/2024-financial-operations-guide-automating-accounts-payable-processing.pdf | **No** | 301 redirect to financialprofessionals.org homepage. The document sits under a `registered` path (member-gated). Not used. |
+| 2 | https://cdn.aaai.org/ojs/21506/21506-13-25519-1-2-20220628.pdf | Yes (PDF text extracted) | IBM Research and IBM Services, AAAI-22 paper |
+| 3 | https://maspartner.com/en-us/publications/medius-ap-invoice/ | Yes | |
+| 4 | https://www.clanme.com/insights/ai-accounts-payable-3-way-matching | Yes | |
+| 5 | https://www.augerelabs.com/blog/ai-three-way-matching-for-accounts-payable | **No** | HTTP 410 Gone (page removed) |
+| 6 | https://www.oracle.com/tr/a/ocom/docs/middleware/process-automation/ap-process-automation-wp.pdf | **No** | HTTP 403 Forbidden |
+| 7 | https://eprocurementtoolkit.org/procure-to-pay/accounts-payable-automation | Yes | |
+| S1 | https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/three-way-matching-policies | Yes | Found via search (primary product documentation) |
+| S2 | https://ramp.com/blog/3-way-match-accounts-payable | Yes | Found via search |
+| S3 | https://www.accountingtools.com/articles/what-is-three-way-matching.html | Yes | Found via search |
+| S4 | https://www.sage.com/en-us/blog/3-way-matching-in-accounts-payable/ | Yes | Found via search |
+| - | https://www.netsuite.com/portal/resource/articles/accounting/three-way-matching.shtml | **No** | HTTP 403. Not retried. |
+
+SERP observations (searches "three-way invoice matching" and "three-way matching accounts payable", standard mode): the results are dominated by vendor blogs and glossaries (Bill.com, NetSuite, Paylocity, Sage across several country editions, GEP, Ramp, Corpay, Procurify, Precoro, Spendesk, Concur, Corcentric, FreshBooks, FitSmallBusiness), plus Microsoft Learn product documentation and AccountingTools. Almost all of them are definition pages ("what is"). Only a few cover the mechanics needed to build an AI-assisted matcher.
+
+---
+
+## 2. Page-by-page
+
+### 2.1 AAAI-22: "AI Driven Accounts Payable Transformation" (Tater, Gantayat et al., IBM Research / IBM Services)
+- **Date / venue:** AAAI-22 (Thirty-Sixth AAAI Conference on AI), 2022, pp. 12405 onward. Peer-reviewed, deployed-application track.
+- **Intent:** Describes a deployed, configurable end-to-end AP system with AI modules: an orchestrator (Node-RED), risk management/duplicates, business rules, vendor identification, line-item matching, accounting and tax code prediction, and learning from feedback.
+- **Sections:** Introduction; Account Payable Process; Contribution; System Architecture (Orchestrator, Risk Management, ... Line Item Matching, Accounting Codes Prediction, ...); Learning From Feedback; Business Impact; Implementation/maintenance; Related Work; Conclusion and Future Work.
+- **Two/three-way:** Defined. Two-way means the invoice lines are validated against the PO. Three-way means the invoice lines are matched against both the PO and the goods receipt, using description, quantity, price, material/part number and similar fields.
+- **Line-level matching (strongest coverage in the set):** The paper names catalogue mismatch (buyer and seller use different terms for the same item) and abbreviations ("Butter vs Bttr") as the reasons RPA fuzzy matching fails. Its method: lexical normalisation, then TF-IDF bi-/tri-gram cosine similarity, then noun-phrase filtering with spaCy, because "Glycerine white distilled 12%" vs "Vinegar white distilled 12%" scores >0.7 on n-grams alone. It then scores price and quantity against an "allowed deviation threshold which is defined by the accounting expert". Each vendor has its own weights for the fields.
+- **Tolerances:** There is a price threshold per vendor "to accommodate ... tax values discrepancies, handling charges, or price change". Thresholds are configurable by clients in the orchestrator ("allowed deviation in price etc."). No universal number is given.
+- **AI vs deterministic split:** The system is explicitly hybrid. Some modules are ML, others rule-based (Conclusion). Exact match is used on bank account and VAT ID. Fuzzy match is used on vendor name and address.
+- **Human review / confidence routing:** Each AI module has two thresholds, Cmin and Cmax. Above Cmax, the item auto-passes. Between them, a human reviews it (upvote, or downvote plus correction). Below Cmin, the whole invoice goes to manual processing. A "hyper-care" period for a new client starts with very conservative thresholds while agents validate all predictions, and the thresholds are then tuned from feedback. The learning rate is slow on positive votes and high on negative ones.
+- **Duplicates:** ERP systems catch exact duplicates but not "tinkered" ones (typos in the invoice number, changed dates). Cites Wagner 2018: companies make **0.1–0.5% duplicate payments** (second-hand citation inside the paper; trace to the original before any reuse).
+- **Non-PO:** Accounting codes are predicted for non-PO invoices, and approvals come from the business.
+- **Metrics / results (deployed; the authors' own reporting):** About 80k invoices processed across two clients, with "76% ... automatically processed with low or no manual intervention". For the electronics distributor, about 70k invoices with efficiency ≥76%; 7,555 (<11%) needed fully manual processing, **including 6,631 duplicate invoices**; 62,154 (>88%) went through the system. The second client (10k) was still in hyper-care. These are self-reported by the system builders.
+- **Limits stated:** There was not enough training data, so matching uses only unsupervised methods. ML predictions are "not always right". Explanations are needed. Some clients are wary "because of audits and regulations". The paper calls for more explainable AI.
+- **Not covered:** partial deliveries, cumulative receipts, multi-PO invoices, UoM, false-match rate, match vs payment authorisation.
+
+### 2.2 MASPARTNER: "Medius Invoice Matching: How AP Teams Automate PO, Invoice, and Receipt Matching"
+- **Date:** September 2026 (e-guide). **Intent:** Long-form reference for AP, controllers and finance systems teams. Partner content for the Medius product. It describes itself as a "qualitative, document-based synthesis" of Medius and Microsoft Learn documentation.
+- **H2s:** Executive Summary; Understanding Invoice Matching; Why Invoice Matching Is a Persistent AP Problem; Mechanics of Two-Way and Three-Way Matching; How Medius Structures the Matching Workflow; Causes and Resolution of Matching Exceptions; Designing an Effective Matching Workflow; Common Implementation Mistakes; Measuring Whether Automated Matching Is Working; When Human Oversight Remains Necessary; Worked Matching Scenario; FAQ; Key Takeaways.
+- **Coverage:** Two-way and three-way are covered; four-way is not. Neither is "universally correct", and services often suit two-way. PO vs receipt: the PO is the commitment and the receipt is delivery; Medius Auto Connect links the documents and a separate Match stage evaluates them. Extraction is AI capture, and the page notes that capture errors flow into matching. **Line-level:** the strongest worked example in the set. Invoice and PO totals are both $2,000, but Line 1 bills 120 against 100 received, offset by Line 2, so header matching hides it. **Tolerances:** configurable "at company and supplier level", amount or percentage, separate positive and negative limits, set from historical exception data. $0.50 appears only as an illustration, and no universal default is given. **Partial/multiple receipts:** the page says reliable cumulative receipt data is needed so the undelivered remainder is not an exception, and billing ahead of receipt needs investigation. This is the closest any page gets to cumulative matching, but it does not explain how already-invoiced receipt quantity is consumed. Tax differences need tax review. Freight is mentioned as wrongly included in unit price, but not detailed. **UoM:** mentioned only as one reason exact matching is unrealistic. Non-PO invoices go to a "non-standard workflow". **Duplicates:** "a perfect three-way match does not prove an invoice is not a duplicate", so separate checks are needed (strong point). **Exceptions:** "an investigation trigger, not an automatic rejection"; owner by cause (procurement for price, receiving for missing receipt, supplier/AP for invoice errors). **Approval:** a successful match does not guarantee payment, and approval limits and posting controls still apply (the only page besides ClanMe that makes this point). Override records should capture what differed, why, who confirmed, the evidence and who authorised. The audit trail field list is good. **Metrics:** auto-match rate, exception rate and cause, processing time, manual intervention, duplicate indicators and resolution time, "never a single percentage". AI limits: automation "cannot correct bad upstream data".
+- **Statistics:** None empirical. 416+ hours per month (5,000 × 5 min), 82% auto-match and the exception breakdown (35/21/18/10/8/8%) are all labelled hypothetical or example. **Do not reuse.**
+
+### 2.3 ClanMe: "AI Accounts Payable & Line-Level 3-Way Matching Explained"
+- **Date:** Updated 13 Aug 2026. **Intent:** Practical education with a Novio (vendor) CTA. Singapore-focused.
+- **H2s:** Where AP work actually accumulates; Header matching versus line-level matching; What AI should and should not decide; Designing an exception workflow people will use; A practical pilot plan; How to evaluate an AP automation platform; Singapore invoice and record considerations.
+- **Coverage:** Three-way only, with no two-way or four-way definitions. Line-level vs header matching is covered. Discounts, tax, freight, credits and rounding are named as invoice-line components. Tolerances are described as policy settings, with no numbers. Partial receipts and invoices combining multiple deliveries are named but not explained. **UoM: none.** Non-PO invoices: only missing or incorrect PO references. Duplicates are a deterministic control. Exceptions are grouped by cause and routed to the resolver. **AI split (best articulated):** AI proposes and classifies (classification, extraction, PO linking, format normalisation). Deterministic rules enforce totals, tolerances, duplicates, segregation of duties (SoD) and approval limits. Humans make commercial judgments (substitutions, disputed deliveries, master data changes, overrides). The page notes that "a correctly read invoice can still be wrongly approved", so extraction accuracy and matching accuracy should be measured separately. The audit trail section rules out silent edits to source values. Metrics: touchless rate, **exception precision**, approval time, duplicate prevention, audit evidence.
+- **Statistics:** None (S$10,000 is illustrative). It cites IRAS GST pages (primary, but specific to Singapore).
+
+### 2.4 eProcurement Toolkit: "What is accounts payable automation, and how does it work?"
+- **Date:** Updated 12 Nov 2026. Author Seb Troz, who discloses that he is an Ivalua consultant. **Intent:** Informational hub on AP automation (stop 6 of a P2P series). Three-way matching is on a linked page.
+- **H2s:** Short answer; Key takeaways; What is AP automation; What changes at each step; Arrival to payment; Technologies; Which invoices first; Controls to keep; What makes it work; Measuring; Benefits and limits; Roll-out; Questions.
+- **Coverage:** Three-way is named but not defined here. Capture provides per-field confidence that needs checking on poor scans and new layouts. Matching is line by line within tolerances. Worked example: 40 cartons; a 10% price variance is routed to the buyer. **Tolerances:** set by finance as a percentage, an amount or both, approved, and reviewed quarterly (policy framing). SAP is cited as blocking invoices outside tolerance. Partial deliveries, freight and UoM are not covered. **Non-PO:** many should not exist; use blanket POs for recurring services. Duplicate checks look at supplier, amount and date, not only the invoice number. Exceptions are routed to the fixer, and causes are counted monthly. Every action by a person or a rule is logged. Metrics: cost per invoice, invoices per FTE, cycle time, touchless rate, discounts captured, late interest, duplicate payments. AI proposes, and a rule or person checks.
+- **Statistics (with sources):** FBI IC3: 24,768 business email compromise (BEC) complaints in 2025, about $3.05bn in losses (primary source; verify on the IC3 2025 report before any reuse). APQC 2018: top performers' cost per invoice is one-fifth of the bottom quartile, with 5× invoices per FTE (needs primary check). EU late payment: reference rate +8 points and a €40 minimum (Directive 2011/7/EU, primary). Dates for the Germany and Belgium e-invoicing mandates (verify).
+
+### 2.5 Microsoft Learn: "Three-way matching policies - Finance | Dynamics 365"
+- **Date:** updated 1 Sep 2026. **Intent:** Product documentation with worked scenarios. This is the most concrete primary source on configuration.
+- **Coverage:** The matching policy is set at legal-entity level and can be overridden at item level, item + vendor level and PO line level. Two-way checks prices against PO lines; three-way also checks invoice quantity against **product receipt** quantity. Price checks are net unit price matching (scenario tolerance +8% in one example, +2% in another) and price totals matching (+15% in one, +10% in the other) by percentage, amount or both. **These are scenario values, not recommendations.** Charges (shipping and handling) are recorded on the PO and invoice (3,000 on the PO vs 4,000 invoiced). In the example, the item line still passes; the doc does not say how the charge variance is treated. An invoice line without a posted product receipt fails the quantity match: the receiving worker "is interrupted and doesn't post the product receipt" (a realistic timing issue). If an approval setting is enabled, "Approve posting with matching discrepancies" must be selected before posting with price or quantity errors. Partial or cumulative receipts, UoM, duplicates and AI are not covered on this page (the linked "invoice matching overview" may cover more).
+- **Statistics:** none.
+
+### 2.6 Ramp: "What is 3-way matching in accounts payable?"
+- **Date:** Updated 21 Aug 2026. **Intent:** Educational content ending in a Ramp Bill Pay pitch.
+- **H2s:** What is 3-way matching; How the process works; Handling discrepancies; Example; 2-way vs 3-way vs 4-way; When to use; Benefits; Why manual matching creates problems; Why automate; Best practices; Why Ramp...; FAQs.
+- **Coverage:** Two-, three- and four-way are defined (four-way adds an inspection or quality report). OCR extraction. Line items should agree. Example: 10 units vs 11 units. **Tolerance example: "1% or $5"**, framed as a threshold "you set", but presented without any caveat that it is policy-specific. Partial shipments are noted on the GRN, but multiple receipts are not covered. Freight and UoM are not covered. A missing PO is treated as a discrepancy. Duplicates are flagged by "AI". Invoices are held until resolved. Audit trail "from purchase order to final payment". AI agents code invoices, scan anomalies, build approval summaries and initiate payments. Limits are not stated.
+- **Statistics:** "76% of businesses experienced payment fraud in 2025" is linked to the AFP payments fraud survey (verify on the AFP primary source; the AFP site refused our fetch). All of the following are **vendor and unsourced: do not reuse**: up to 95% stronger visibility (Ramp customer survey, May 2025), 86% fewer clicks, 2.4× faster, **99% OCR line-item accuracy**, 60+ fraud signals, 85,000+ businesses.
+
+### 2.7 AccountingTools: "Three-way matching definition" (Steven Bragg)
+- **Date:** 14 May 2026. **Intent:** Definition and best practice.
+- **Headings:** What is three-way matching; Two-way matching; Disadvantages; Best practices; FAQs (automation, exceptions, four-way).
+- **Coverage:** Two-, three- and four-way are defined. Tolerance: approve invoices "within a few percent" of the PO (vague, no number). Small-dollar and recurring invoices can be exempt; procurement cards bypass POs. The process is labour-intensive, and automation is "so expensive" that it is often not viable for small businesses. Line-level matching, partial deliveries, freight, UoM, duplicates, audit trail, metrics and AI are not covered.
+- **Statistics:** none.
+
+### 2.8 Sage (US): "3-way matching in accounts payable: What it is and why it is important"
+- **Date:** 11 Apr 2025. **Intent:** Educational with an automation pitch.
+- **H2s:** What is 3-way matching (components; 2-way vs 3-way); Steps; Key stakeholders; Examples (standard; discrepancies); Advantages; Disadvantages; Practical tips (automation).
+- **Coverage:** Two-way vs three-way. OCR. Quantity, price and description checks. **No tolerances.** No partial deliveries, freight or duplicates. UoM is mentioned only as an inconsistency source. Discrepancies are investigated, and resolution can delay payment. Matched documents are archived for audit. Metrics: processing time, discrepancy rate, vendor disputes. AI is not covered (the page carries an AI-content disclaimer).
+- **Statistics:** illustrative only (100 laptops × $500; 101-laptop discrepancy).
+
+---
+
+## 3. Synthesis
+
+### Common structure
+Definition, then the three documents (PO, GRN/receiving report, invoice), then two-way vs three-way (sometimes four-way), then a step-by-step process, then a single-line example (quantity off by 1, or a small price change), then discrepancy types (price, quantity, missing PO or receipt), then benefits (fraud, overpayment, audit), then disadvantages (labour, delay), then "automate it" with a vendor CTA, then FAQ. Most pages stop at header-level or single-line examples.
+
+### Gaps (confirmed across the readable set)
+1. **Receipt quantity consumed twice.** No page explains that each receipt line has an invoiced-to-date quantity, and that a second invoice may only match the remaining uninvoiced received quantity. MASPARTNER only says "cumulative receipt data" is needed.
+2. **Cumulative matching across several receipts and invoices** (for example, one PO line with 3 receipts and 2 invoices) is never worked through.
+3. **One invoice covering multiple POs** (or one PO billed on many invoices) is not covered. ClanMe names "multiple deliveries" in one sentence only.
+4. **Unit-of-measure conversion** (case vs each, kg vs lb, pack size) is mentioned as a cause by Sage and MASPARTNER but never explained. No page discusses conversion factors from item master data or rounding.
+5. **AI vs deterministic split.** Only ClanMe (in prose) and the AAAI paper (in its architecture) cover it. No page sets it out as a clear table of which step is probabilistic, which is a rule, and who signs.
+6. **Match ≠ payment authorisation.** Only MASPARTNER and ClanMe say it. No page explains why (SoD, approval limits, bank-detail verification, duplicate checks, payment-run release).
+7. **False-match rate** (an invoice wrongly auto-matched or auto-passed) is absent as a metric everywhere. Pages track touchless or auto-match rate, which rewards loose matching. ClanMe's "exception precision" is the nearest equivalent.
+8. **Tolerances as policy.** Ramp gives "1% or $5" with no caveat. Microsoft scenarios use 2/8/10/15%. AccountingTools says "a few percent". Only MASPARTNER and eProcurement Toolkit frame tolerances as an owned, reviewed policy with separate positive and negative limits. No page discusses the danger of tolerance stacking (unit price plus total plus repeated small variances), or using different tolerances for quantity overage and underage.
+9. **Freight, tax and charges.** Microsoft shows a charge (3,000 on the PO, 4,000 invoiced) without explaining how it is matched. No page gives rules for unplanned charges, allocating freight to lines, or tax computed vs tax billed.
+10. **Exceptions as a paused state with an owner and an SLA.** Ownership by cause appears in MASPARTNER and ClanMe. Pausing a single line vs the whole invoice, partial posting, and the receipt-timing race (receipt posted after the invoice arrives, as in the Microsoft scenario) and auto-rematching when the receipt lands are not covered.
+11. **Description matching as an AI problem.** Only AAAI covers it (catalogue mismatch, abbreviations, false n-gram matches). No consumer page explains that AI's real job in matching is pairing lines, not judging the variance.
+12. **Confidence routing** (auto, review band, manual) with a conservative start: only the AAAI paper (Cmin/Cmax, hyper-care) covers it.
+13. **Services and non-PO invoices.** These are usually mentioned only as "use two-way" or "non-standard workflow". Service entry sheets as the "receipt" for services are not covered.
+
+### Differentiation opportunities (12)
+1. A **worked cumulative example**: one PO line of 100 units, receipts of 60 and 40, invoices of 50, 50 and a duplicate 20. Show the "available to invoice" running balance and why the third invoice fails even though it "matches" a receipt.
+2. An explicit **receipt-consumption rule**: matched quantity is reserved against specific receipt lines at posting, so no receipt quantity can support two invoices. Pair it with a duplicate check that runs regardless of match status.
+3. **Many-to-many patterns**: one invoice across several POs and lines, one PO across several invoices, and consolidated monthly invoices, each with how lines are paired and where a human confirms the pairing.
+4. **UoM normalisation** before any quantity or price comparison: a conversion table from item and vendor master data, converted unit price, a rounding policy, and "unknown UoM means exception, never a guess".
+5. A **who-does-what table** for AI, deterministic rules and humans: AI for capture, line pairing (description and part-number similarity), anomaly flags and explanations; rules for quantity and price arithmetic, tolerances, the cumulative balance, duplicates, SoD and approval limits; humans for commercial judgment, overrides, master data and payment release.
+6. **"A match is evidence, not authorisation"**: a section explaining that approval limits, segregation of duties, bank-detail change verification and payment-run release still apply after a perfect match. Cite Microsoft Learn's "approve posting with matching discrepancies" as an example of a separate control.
+7. **Tolerances as owned policy**: separate positive and negative, quantity vs price, per vendor or category, amount and percentage caps, a quarterly review, and a log of tolerance-passed variances so small overcharges don't accumulate unseen. Use Microsoft Learn's configurable levels as the primary-source illustration, with no "recommended %".
+8. A **metrics set that includes false-match rate** (sampled post-audit of auto-passed invoices), alongside touchless rate, exception rate by cause, time-to-resolve, and extraction accuracy measured separately from matching accuracy.
+9. **Exception design**: line-level hold vs invoice hold, owner by cause, SLA, an automatic rematch when a late receipt posts (the receipt-timing race), and supplier credit-note flow.
+10. **Freight, tax and charges rules**: planned charges on the PO vs unplanned charges (always an exception or a separate approval), tax recomputed rather than trusted from the invoice, and allocation of header charges.
+11. **Confidence routing with a hyper-care start** (grounded in the AAAI-22 paper, a primary peer-reviewed source): auto-pass only above a high threshold, review band, manual below, with the thresholds loosened only on reviewed evidence.
+12. A **build checklist and a data-readiness check**: receipts posted promptly, clean vendor and item masters, UoM conversions, PO line granularity. Cover what automation cannot fix ("bad upstream data", no PO raised, receipt never recorded), and what an honest pilot looks like.
+
+### Statistics register (do not reuse without primary verification)
+- Wagner 2018 via AAAI-22: 0.1–0.5% duplicate payments. Second-hand; trace to the original.
+- AAAI-22 deployment: 76% low or no touch; 6,631 duplicates within 7,555 manual invoices. These are the IBM authors' own deployment numbers. Usable only as "one deployment reported", with attribution.
+- AFP via Ramp: 76% of organisations experienced payment fraud (2025). Verify on AFP directly.
+- FBI IC3 via eProcurement Toolkit: 24,768 BEC complaints, about $3.05bn (2025). Verify on IC3.
+- APQC 2018 via eProcurement Toolkit: one-fifth the cost per invoice, 5× invoices per FTE. Verify.
+- Ramp (95%, 86%, 2.4×, 99% OCR, 60+ signals, 85,000+) and MASPARTNER (82%, 416 hours, exception breakdown) are vendor, unsourced or illustrative. **Excluded.**

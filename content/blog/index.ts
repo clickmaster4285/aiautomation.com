@@ -35,8 +35,14 @@ import { contractObligationTracking } from './contract-obligation-tracking';
 import { supportTicketTriageAutomation } from './support-ticket-triage-automation';
 import { aiMeetingActionItemTracking } from './ai-meeting-action-item-tracking';
 import { vendorOnboardingAutomation } from './vendor-onboarding-automation';
+import { aiThreeWayInvoiceMatching } from './ai-three-way-invoice-matching';
+import { ecommerceReturnsAutomation } from './ecommerce-returns-automation';
+import { aiSalesCallQualityAssurance } from './ai-sales-call-quality-assurance';
+import { crmDataQualityAutomation } from './crm-data-quality-automation';
+import { b2bLeadRouting } from './b2b-lead-routing';
+import { duplicateInvoiceDetectionAutomation } from './duplicate-invoice-detection-automation';
 
-export const blogArticles: BlogArticle[] = [n8nVsZapierVsMake, aiAgentsVsWorkflowAutomation, aiAgentsVsAiAssistants, salesAutomationVsMarketingAutomation, crmErpIntegration, workflowAutomationRoi, howToAutomateABusinessProcess, bpaVsRpaVsWorkflowAutomation, processesSuitableForRpa, howToAutomateBusinessReporting, aiAgentEvaluationChecklist, aiChatbotTesting, aiVoiceAgentTesting, inboundLeadFunnelAudit, ragEvaluation, prepareDocumentsForAiKnowledgeBase, aiVoiceAgentCost, leadQualificationQuestions, howToScopeAnAiProject, aiReadinessAssessmentChecklist, aiImplementationRoadmap, documentExtractionAccuracy, aiGovernanceFramework, customerOnboardingAutomation, aiAutomationMonitoring, aiDemandForecasting, employeeLifecycleAutomation, purchaseRequisitionApprovalWorkflow, healthcareAppointmentNoShowReduction, saasCustomerHealthScore, contractObligationTracking, supportTicketTriageAutomation, aiMeetingActionItemTracking, vendorOnboardingAutomation].sort((a, b) =>
+export const blogArticles: BlogArticle[] = [n8nVsZapierVsMake, aiAgentsVsWorkflowAutomation, aiAgentsVsAiAssistants, salesAutomationVsMarketingAutomation, crmErpIntegration, workflowAutomationRoi, howToAutomateABusinessProcess, bpaVsRpaVsWorkflowAutomation, processesSuitableForRpa, howToAutomateBusinessReporting, aiAgentEvaluationChecklist, aiChatbotTesting, aiVoiceAgentTesting, inboundLeadFunnelAudit, ragEvaluation, prepareDocumentsForAiKnowledgeBase, aiVoiceAgentCost, leadQualificationQuestions, howToScopeAnAiProject, aiReadinessAssessmentChecklist, aiImplementationRoadmap, documentExtractionAccuracy, aiGovernanceFramework, customerOnboardingAutomation, aiAutomationMonitoring, aiDemandForecasting, employeeLifecycleAutomation, purchaseRequisitionApprovalWorkflow, healthcareAppointmentNoShowReduction, saasCustomerHealthScore, contractObligationTracking, supportTicketTriageAutomation, aiMeetingActionItemTracking, vendorOnboardingAutomation, aiThreeWayInvoiceMatching, ecommerceReturnsAutomation, aiSalesCallQualityAssurance, crmDataQualityAutomation, b2bLeadRouting, duplicateInvoiceDetectionAutomation].sort((a, b) =>
   b.datePublished.localeCompare(a.datePublished),
 );
 

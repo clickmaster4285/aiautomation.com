@@ -48,21 +48,19 @@ import {
   Rocket,
   Table,
   Newspaper,
-  GitCompare,
   ClipboardCheck,
   Info,
   Compass,
   ListOrdered,
   Award,
   Send,
-  PhoneIncoming,
-  Milestone,
   type LucideIcon,
 } from 'lucide-react';
 
 export type NavLink = { label: string; href: string; description?: string; icon?: LucideIcon };
 /** href: optional pillar page the group heading links to. */
-export type NavGroup = { heading: string; href?: string; links: NavLink[] };
+/** hideHeading: keep the heading for screen readers only. cols: lay the group's links out in 2 columns. */
+export type NavGroup = { heading: string; href?: string; links: NavLink[]; hideHeading?: boolean; cols?: 1 | 2 };
 export type NavMenu = {
   id: string;
   label: string;
@@ -95,7 +93,7 @@ export const NAV_MENUS: NavMenu[] = [
     hubLabel: 'All AI services',
     intro: 'What we design, build and maintain for your team.',
     size: 'xl',
-    columns: 4,
+    columns: 3,
     footerLinks: [{ label: 'AI software products', href: '/products' }],
     groups: [
       {
@@ -118,26 +116,14 @@ export const NAV_MENUS: NavMenu[] = [
           { label: 'AI Voice Agent Development', href: '/services/ai-voice-agents', description: 'Answer, qualify and book by phone', icon: PhoneCall },
           { label: 'AI Chatbot Development', href: '/services/ai-chatbots', description: 'Website and messaging chatbots', icon: MessageSquare },
           { label: 'AI Knowledge Assistants', href: '/services/ai-knowledge-assistants', description: 'Answers from your own documents', icon: BookOpen },
-          { label: 'Customer Support Automation', href: '/solutions/customer-support-automation', description: 'Triage, answers and escalation', icon: Headphones },
         ],
       },
       {
-        heading: 'Business Growth Automation',
-        href: '/services/business-growth-automation',
+        heading: 'Growth & Data',
         links: [
+          { label: 'Business Growth Automation', href: '/services/business-growth-automation', description: 'Sales, marketing and CRM workflows', icon: TrendingUp },
           { label: 'AI Lead Generation', href: '/services/ai-lead-generation', description: 'Capture, qualify and route leads', icon: Target },
-          { label: 'Sales Automation', href: '/solutions/sales-automation', description: 'Pipeline updates and follow-up', icon: TrendingUp },
-          { label: 'Marketing Automation', href: '/solutions/marketing-automation', description: 'Campaigns, nurture and segmentation', icon: Megaphone },
-          { label: 'CRM Automation', href: '/solutions/crm-automation', description: 'A CRM that updates itself', icon: Database },
-          { label: 'Appointment Automation', href: '/solutions/appointment-booking-automation', description: 'Booking, reminders and no-shows', icon: CalendarCheck },
-        ],
-      },
-      {
-        heading: 'Data & Integration',
-        href: '/services/data-and-integration',
-        links: [
-          { label: 'Document Automation', href: '/solutions/document-automation', description: 'Extract, classify and file documents', icon: FileText },
-          { label: 'AI Integration Services', href: '/products/general-ai-automation/ai-integration-services', description: 'Connect AI to your systems and data', icon: Plug },
+          { label: 'Data & Integration', href: '/services/data-and-integration', description: 'Connect systems and keep data in sync', icon: Plug },
         ],
       },
     ],
@@ -159,6 +145,8 @@ export const NAV_MENUS: NavMenu[] = [
           { label: 'Lead Generation Automation', href: '/solutions/lead-generation-automation', description: 'Every lead captured and routed', icon: Target },
           { label: 'Appointment Scheduling Automation', href: '/solutions/appointment-booking-automation', description: 'Self-serve booking and reminders', icon: CalendarCheck },
           { label: 'Sales Pipeline Automation', href: '/solutions/sales-automation', description: 'Deals that move without chasing', icon: TrendingUp },
+          { label: 'Marketing Automation', href: '/solutions/marketing-automation', description: 'Campaigns, nurture and segmentation', icon: Megaphone },
+          { label: 'CRM Automation', href: '/solutions/crm-automation', description: 'A CRM that updates itself', icon: Database },
           { label: 'Email Automation', href: '/products/ai-marketing-automation/ai-email-automation', description: 'Personalised, triggered email flows', icon: Mail },
           { label: 'E-commerce Automation', href: '/products/ai-ecommerce-automation', description: 'Orders, inventory and support', icon: ShoppingBag },
         ],
@@ -167,6 +155,7 @@ export const NAV_MENUS: NavMenu[] = [
         heading: 'Operations & back office',
         links: [
           { label: 'Invoice Processing Automation', href: '/solutions/invoice-automation', description: 'Capture, match and approve invoices', icon: Receipt },
+          { label: 'Document Automation', href: '/solutions/document-automation', description: 'Extract, classify and file documents', icon: FileText },
           { label: 'HR & Recruitment Automation', href: '/products/ai-hr-recruitment', description: 'Screening, scheduling and onboarding', icon: Users },
           { label: 'Data Entry Automation', href: '/products/ai-document-data-intelligence/ai-data-extraction-software', description: 'Data pulled from PDFs and forms', icon: ScanText },
           { label: 'Reporting & Analytics Automation', href: '/solutions/reporting-automation', description: 'Reports that build themselves', icon: BarChart3 },
@@ -222,6 +211,7 @@ export const NAV_MENUS: NavMenu[] = [
           { label: 'AI Agents', href: '/solutions/ai-agents', description: 'Agents that reason and use tools', icon: Brain },
           { label: 'Multi-Agent Systems', href: '/products/ai-agents-platforms/multi-agent-systems', description: 'Agents that work together', icon: Network },
           { label: 'AI Agent Platforms', href: '/products/ai-agents-platforms', description: 'Run and manage agents in production', icon: Boxes },
+          { label: 'AI Integration Services', href: '/products/general-ai-automation/ai-integration-services', description: 'Connect AI to your systems and data', icon: Plug },
         ],
       },
       {
@@ -249,28 +239,16 @@ export const NAV_MENUS: NavMenu[] = [
     hubLabel: 'All articles',
     intro: 'Guides, documented builds and a free audit of one workflow.',
     size: 'md',
-    columns: 2,
+    columns: 1,
     groups: [
       {
-        heading: 'Learn',
+        heading: 'Resources',
+        hideHeading: true,
+        cols: 2,
         links: [
           { label: 'Blog', href: '/blog', description: 'Practical guides on AI and workflow automation', icon: Newspaper },
-          { label: 'n8n vs Zapier vs Make', href: '/blog/n8n-vs-zapier-vs-make', description: 'Which platform fits your team', icon: GitCompare },
-          { label: 'How to Automate a Business Process', href: '/blog/how-to-automate-a-business-process', description: 'Nine steps, one worked example', icon: ListOrdered },
-          { label: 'AI Implementation Roadmap', href: '/blog/ai-implementation-roadmap', description: 'Four stages from idea to daily use', icon: Milestone },
-        ],
-      },
-      {
-        heading: 'Our work',
-        links: [
           { label: 'Case Studies', href: '/case-studies', description: 'Documented builds, with what changed and why', icon: Award },
-          {
-            label: 'AI Receptionist & Lead Response',
-            href: '/case-studies/ai-receptionist-lead-response-automation',
-            description: 'Calls, texts and email answered and routed',
-            icon: PhoneIncoming,
-          },
-          { label: 'Free Automation Audit', href: '/free-automation-audit', description: 'We map one workflow with you', icon: ClipboardCheck },
+          { label: 'Free Automation Audit', href: '/free-automation-audit', description: 'We map one workflow with you, free', icon: ClipboardCheck },
         ],
       },
     ],

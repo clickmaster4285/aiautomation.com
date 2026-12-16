@@ -153,7 +153,7 @@ function DesktopPanel({ menu, open, pathname, onNavigate, icons }: { menu: NavMe
               const headingId = `nav-${menu.id}-${group.heading.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
               return (
                 <div key={group.heading} className="min-w-0">
-                  <p id={headingId} className="nav-group-label">
+                  <p id={headingId} className={group.hideHeading ? 'sr-only' : 'nav-group-label'}>
                     {group.href ? (
                       <Link href={group.href} onClick={onNavigate} className="hover:text-brand transition-colors">
                         {group.heading} <span aria-hidden="true">→</span>
@@ -162,7 +162,7 @@ function DesktopPanel({ menu, open, pathname, onNavigate, icons }: { menu: NavMe
                       group.heading
                     )}
                   </p>
-                  <ul aria-labelledby={headingId}>
+                  <ul aria-labelledby={headingId} className={group.cols === 2 ? 'grid grid-cols-2 gap-x-2' : undefined}>
                     {group.links.map((link) => (
                       <li key={link.href}>
                         <MenuLink link={link} pathname={pathname} onNavigate={onNavigate} icons={icons} />
@@ -313,7 +313,7 @@ export default function Nav() {
                     </Link>
                     {menu.groups.map((group) => (
                       <div key={group.heading} className="mb-3">
-                        <p className="eyebrow mb-1 text-[11px] text-muted-foreground">
+                        <p className={group.hideHeading ? 'sr-only' : 'eyebrow mb-1 text-[11px] text-muted-foreground'}>
                           {group.href ? (
                             <Link href={group.href} onClick={() => setMobileOpen(false)} className="inline-flex min-h-[44px] items-center hover:text-brand">
                               {group.heading} <span aria-hidden="true" className="ml-1">→</span>
