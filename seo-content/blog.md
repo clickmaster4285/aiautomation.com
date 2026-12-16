@@ -27,6 +27,7 @@ https://clickmastersaiautomation.com/blog/ai-meeting-action-item-tracking
 https://clickmastersaiautomation.com/blog/vendor-onboarding-automation
 https://clickmastersaiautomation.com/blog/ai-three-way-invoice-matching
 https://clickmastersaiautomation.com/blog/ecommerce-returns-automation
+https://clickmastersaiautomation.com/blog/ai-sales-call-quality-assurance
 https://clickmastersaiautomation.com/blog/ai-agents-vs-workflow-automation
 https://clickmastersaiautomation.com/blog/ai-readiness-assessment-checklist
 https://clickmastersaiautomation.com/blog/ai-voice-agent-cost
