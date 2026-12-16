@@ -25,3 +25,5 @@ https://clickmastersaiautomation.com/blog/purchase-requisition-approval-workflow
 https://clickmastersaiautomation.com/blog/healthcare-appointment-no-show-reduction
 https://clickmastersaiautomation.com/blog/saas-customer-health-score
 https://clickmastersaiautomation.com/blog/contract-obligation-tracking
+https://clickmastersaiautomation.com/blog/support-ticket-triage-automation
+https://clickmastersaiautomation.com/blog/ai-meeting-action-item-tracking

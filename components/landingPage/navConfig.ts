@@ -321,6 +321,8 @@ export const NAV_MENUS: NavMenu[] = [
           { label: 'Healthcare No-Show Reduction', href: '/blog/healthcare-appointment-no-show-reduction', description: 'Reminders, replies and refilled slots', icon: CalendarClock },
           { label: 'SaaS Customer Health Score', href: '/blog/saas-customer-health-score', description: 'Signals, validation and renewal risk', icon: Activity },
           { label: 'Contract Obligation Tracking', href: '/blog/contract-obligation-tracking', description: 'Owners, notice deadlines and proof', icon: FileText },
+          { label: 'Support Ticket Triage Automation', href: '/blog/support-ticket-triage-automation', description: 'Classify, prioritize, route, escalate', icon: Headphones },
+          { label: 'AI Meeting Action Item Tracking', href: '/blog/ai-meeting-action-item-tracking', description: 'From decisions to assigned work', icon: ListChecks },
           { label: 'RAG Evaluation', href: '/blog/rag-evaluation', description: 'Test retrieval, citations and access', icon: FileSearch },
           { label: 'Prepare Documents for AI', href: '/blog/prepare-documents-for-ai-knowledge-base', description: 'Ten steps before an assistant reads them', icon: FolderCheck },
         ],
