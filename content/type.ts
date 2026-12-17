@@ -87,6 +87,11 @@ export interface ServiceContent {
   schema?: { serviceType?: string; areaServed?: string[] };
   /** ISO date (YYYY-MM-DD) the content was last reviewed; emitted as WebPage dateModified. */
   lastReviewed?: string;
+  /**
+   * Pillar template only: render each table once (cards, then a table from xl or 2xl; 5+ columns stay cards) instead of a
+   * desktop table plus a separate set of mobile cards. Opt-in per page.
+   */
+  singleTables?: boolean;
   sections: Section[];
 }
 

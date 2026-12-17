@@ -5,7 +5,7 @@
 // /products/ai-workflow-business-process-automation/ai-workflow-automation-software. Link to them; do not target them.
 // See seo-content/ai-workflow-automation-seo/05-cannibalization-audit.md.
 // Source package: seo-content/ai-workflow-automation-seo/. Diagrams: scripts/content-images/pages/ai-workflow-automation.mjs
-// Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or
+// Rules: no prices, durations, statistics about ClickMasters, client names, testimonials, case results or
 // certifications. Company facts only from lib/company-facts.ts wording. Audit 17 Dec 2026:
 // content/seo-audits/ai-workflow-automation/. Platform facts are dated and sourced in file 06; re-check them before relying on them.
 import { ServiceContent } from '../type';
@@ -26,12 +26,13 @@ export const aiWorkflowAutomation: ServiceContent = {
   template: 'pillar',
   faqSchema: true,
   ogImage: `${IMG}/og.jpg`,
-  ogImageAlt: 'AI Workflow Automation Services from Clickmasters AI Automation: workflows across your apps on Zapier, Make, n8n or code, with AI steps and human approval.',
+  ogImageAlt: 'AI Workflow Automation Services from ClickMasters AI Automation: workflows across your apps on Zapier, Make, n8n or code, with AI steps and human approval.',
   schema: { serviceType: 'AI workflow automation', areaServed: ['United States', 'United Kingdom', 'Pakistan'] },
   lastReviewed: '2026-12-17',
-  title: 'AI Workflow Automation Services | Clickmasters',
+  singleTables: true,
+  title: 'AI Workflow Automation Services | ClickMasters',
   metaDescription:
-    'AI workflow automation services: we map, build and monitor custom workflows across your apps on Zapier, Make, n8n or code, with AI steps and human approval.',
+    'AI workflow automation services from ClickMasters: custom workflows across your apps on Zapier, Make, n8n or code, with AI steps and human approval.',
   keywords:
     'AI workflow automation services, AI workflow automation agency, AI workflow automation company, business workflow automation services, human-in-the-loop workflow automation, workflow automation consulting',
   sections: [
@@ -73,8 +74,8 @@ export const aiWorkflowAutomation: ServiceContent = {
       content: [
         'A workflow is a chain of steps that runs when something happens. A form is submitted, an email arrives, a deal changes stage or a date comes around. Most businesses already have many of these chains, run by people copying details from one screen to another. Workflow automation hands the chain to software. AI workflow automation adds a model at the steps where someone used to have to read: working out what an email is asking for, pulling the order number out of a message, deciding which team a request belongs to, or drafting a reply.',
         'A service is different from buying a tool. The tools are easy to sign up for and hard to run well. We deliver custom AI workflows: the working system around the tools, built for your process:',
-        '• **A mapped process:** the trigger, every step, the decision points, the exceptions and who owns each one, agreed before anything is built.\n• **The build:** connections to your apps, the rules, the AI steps with their instructions and output checks, and the approval points.\n• **Failure handling:** retries for temporary errors, alerts to a named person when something keeps failing, and a way to re-run failed items without duplicates.\n• **A record:** a log of what each run received, decided and changed, so you can answer "why did this happen?".\n• **Documentation and ownership:** the workflows, custom code, configuration and AI instructions are built in accounts you own and written up so your team, or another provider, can maintain them. The platforms and AI models underneath remain the providers\' products, used under their terms.',
-        'If you want the concept rather than the service, our page on [AI workflow automation](/solutions/ai-workflow-automation) explains how AI steps fit into rule-based flows, and [AI workflow automation software](/products/ai-workflow-business-process-automation/ai-workflow-automation-software) covers the parts of a workflow tool. When a process spans several teams with approvals and hand-offs, it is usually a job for [business process automation services](/services/business-process-automation). When the only way into a system is its screen, it is [robotic process automation](/services/robotic-process-automation). When an AI system should choose its own steps within set permissions, rather than follow a fixed path, it is [AI agent development](/services/ai-agent-development).',
+        '• **Discovery and assessment:** we walk through the workflow with the people who run it, collect real examples and check how each app can be reached.\n• **Workflow architecture:** a map of the trigger, every step, the decision points, the exceptions and who owns each one, agreed in writing before anything is built.\n• **Integrations:** connections to your apps through ready-made connectors, their APIs or webhooks, chosen per step.\n• **AI steps, configured and checked:** each AI step gets instructions and a required output format, and its output is checked against allowed values and your records. Uncertain results go to a person.\n• **Approval points:** a person approves anything that commits money, changes an important record or goes out under your name, in Slack, Teams, your CRM or email.\n• **Failure handling:** retries for temporary errors, alerts to a named person when something keeps failing, a way to re-run failed items without duplicates, and a log of what each run received, decided and changed.\n• **Testing before launch:** real examples and failure cases through every branch, signed off by your team, then a staged switch-on.\n• **Documentation and handover:** a written description of the workflow, its rules and its AI instructions, so your team, or another provider, can maintain it.\n• **Ownership:** the workflows, custom code, configuration and AI instructions are built in accounts you own. The platforms and AI models underneath remain the providers\' products, used under their terms.\n• **Monitoring and maintenance, if you want them:** agreed per project and described under After Launch below.',
+        'If you want the concept rather than the service, our page on [AI workflow automation](/solutions/ai-workflow-automation) explains how AI steps fit into rule-based flows, and [AI workflow automation software](/products/ai-workflow-business-process-automation/ai-workflow-automation-software) covers the parts of a workflow tool. When a process spans several teams with approvals and hand-offs, it is usually a job for [business process automation services](/services/business-process-automation). When the only way into a system is its screen, it is [robotic process automation](/services/robotic-process-automation). When an AI system should choose its own steps within set permissions, rather than follow a fixed path, it is [AI agent development](/services/ai-agent-development). Our guide to [BPA vs RPA vs workflow automation](/blog/bpa-vs-rpa-vs-workflow-automation) compares the first three in more depth.',
       ],
       figure: fig(
         'workflow-anatomy',
@@ -432,12 +433,12 @@ export const aiWorkflowAutomation: ServiceContent = {
     // ========== WHY CHOOSE ==========
     {
       type: 'grid',
-      eyebrow: 'Why Clickmasters',
+      eyebrow: 'Why ClickMasters',
       tone: 'ink',
-      heading: 'Why Choose Clickmasters as Your AI Workflow Automation Agency',
+      heading: 'Why Choose ClickMasters as Your AI Workflow Automation Agency',
       subheading:
-        'Three common routes to automated workflows, compared on what decides whether a workflow is still trusted a year later. Clickmasters AI Automation is the AI automation practice of Clickmasters, founded in 2022, with 1,000+ projects delivered across the company.',
-      columns: ['What matters', 'Build it yourself', 'Marketplace freelancer', 'Clickmasters'],
+        'Three common routes to automated workflows, compared on what decides whether a workflow is still trusted a year later. ClickMasters AI Automation is the AI automation practice of ClickMasters, founded in 2022, with 1,000+ projects delivered across the company.',
+      columns: ['What matters', 'Build it yourself', 'Marketplace freelancer', 'ClickMasters'],
       items: [
         {
           title: 'Workflow architecture',
@@ -453,6 +454,14 @@ export const aiWorkflowAutomation: ServiceContent = {
             'Limited to the connectors you know',
             'Varies with the freelancer\'s platform skills',
             'Native connectors, direct APIs, webhooks or code, chosen per step across your existing systems',
+          ],
+        },
+        {
+          title: 'AI steps',
+          columns: [
+            'A prompt written once, with the output used as returned',
+            'Varies; output checks are added only if the brief asks for them',
+            'Instructions and a required output format per step, values checked against allowed values and your records, uncertain cases sent to a person, and reviewer changes tracked if we monitor after launch',
           ],
         },
         {
@@ -476,7 +485,7 @@ export const aiWorkflowAutomation: ServiceContent = {
           columns: [
             'Knowledge sits with the person who built it',
             'Builds may sit in the freelancer\'s own accounts',
-            'Built in your accounts and documented so your team or another provider can maintain it. See [why choose Clickmasters](/about/why-clickmasters)',
+            'Built in your accounts and documented so your team or another provider can maintain it. See [why choose ClickMasters](/about/why-clickmasters)',
           ],
         },
         {
@@ -574,7 +583,9 @@ export const aiWorkflowAutomation: ServiceContent = {
       content: [
         'A workflow that nobody watches drifts. Apps change their fields, people change how they word things, and volumes grow. These are the measures we review with clients, because each one points to a specific fix:',
         '• **Runs and failures:** how many runs completed, how many failed and why, and whether failed items were re-run.\n• **Human review rate:** the share of items sent to a person, by reason. It should fall as rules and instructions improve, without errors rising.\n• **Reviewer changes:** how often people edit or reject what the AI produced. This is the best early signal that an AI step needs better instructions or a rule.\n• **Time from trigger to done:** how long an item takes to get through the workflow, compared with before.\n• **Usage and cost:** platform tasks, credits or executions, and AI usage per workflow, so growth in cost is noticed before the invoice.\n• **What still happens by hand:** the steps people still do around the workflow, which are often the next thing to automate.',
-        'Support after launch is agreed per project. We can watch these measures, fix failures, adapt workflows when your apps change and build the next one, or hand everything to your team with the documentation. Platform and AI usage is billed to you directly by the providers either way.',
+        'Support after launch is agreed per project. It helps to separate four kinds of work:',
+        '• **Initial implementation:** discovery to deployment for the agreed workflows, including testing, documentation and handover. Scoped and priced in the proposal.\n• **Monitoring:** reviewing the measures above and responding to alerts, so failures are noticed and dealt with early.\n• **Maintenance:** fixing failures and adapting workflows when an app changes a field, a connection expires or a vendor retires an API version.\n• **New workflows:** each additional workflow is scoped on its own and goes through the same six phases, reusing the connections, logging and alerts already in place.',
+        'You can take monitoring and maintenance from us, or hand everything to your team with the documentation. Platform and AI usage is billed to you directly by the providers either way.',
       ],
     },
 
@@ -609,7 +620,7 @@ export const aiWorkflowAutomation: ServiceContent = {
         {
           title: 'What do AI workflow automation services include?',
           description:
-            'They cover the whole job, not just the tool: mapping the process with the people who run it, building the workflow across your apps, adding AI steps where text needs reading or drafting, setting approval points, testing with real examples, and handling failures with retries, alerts and logs. Good services also document the workflow and monitor it after launch, so it keeps working when your apps change.',
+            'Discovery, a written map of the workflow, the build across your apps, AI steps with output checks, approval points, failure handling, testing with real examples, and documentation and handover in accounts you own. Monitoring and maintenance after launch are optional and agreed per project.',
         },
         {
           title: 'What is the difference between workflow automation and AI workflow automation?',
