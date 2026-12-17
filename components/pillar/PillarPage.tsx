@@ -54,6 +54,7 @@ export default function PillarPage({
           crumbs={crumbs}
           badge={badge}
           formLabel={crumbs[crumbs.length - 1]?.label || 'AI automation'}
+          offer={data.leadOffer}
         />
       )}
 

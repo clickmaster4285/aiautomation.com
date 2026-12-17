@@ -31,6 +31,8 @@ https://clickmastersaiautomation.com/blog/ai-sales-call-quality-assurance
 https://clickmastersaiautomation.com/blog/crm-data-quality-automation
 https://clickmastersaiautomation.com/blog/b2b-lead-routing
 https://clickmastersaiautomation.com/blog/duplicate-invoice-detection-automation
+https://clickmastersaiautomation.com/blog/accounts-receivable-automation
+https://clickmastersaiautomation.com/blog/ai-agent-memory-persistent-context
 https://clickmastersaiautomation.com/blog/ai-agents-vs-workflow-automation
 https://clickmastersaiautomation.com/blog/ai-readiness-assessment-checklist
 https://clickmastersaiautomation.com/blog/ai-voice-agent-cost

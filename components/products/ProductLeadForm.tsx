@@ -17,12 +17,15 @@ export default function ProductLeadForm({
   product,
   variant = 'section',
   id,
+  offer = 'automation audit',
 }: {
   product: string;
   /** 'hero' = compact card beside the H1; 'section' = mid-page card with brand glow. */
   variant?: 'hero' | 'section';
   /** Optional anchor id for the wrapper. */
   id?: string;
+  /** Name of the free offer in the hero heading. */
+  offer?: string;
 }) {
   const uid = useId();
   const [form, setForm] = useState({ name: '', email: '', phone: '', message: '' });
@@ -38,6 +41,16 @@ export default function ProductLeadForm({
     setError('');
     if (!form.name.trim() || !form.email.trim() || !form.phone.trim()) {
       setError('Please add your name, work email and phone number.');
+      return;
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) {
+      setError('Please check your email address.');
+      return;
+    }
+    // Any international format: optional +, digits, spaces, dots, dashes, brackets; 7 to 15 digits (E.164 maximum).
+    const digits = form.phone.replace(/\D/g, '');
+    if (!/^\+?[\d\s().-]+$/.test(form.phone.trim()) || digits.length < 7 || digits.length > 15) {
+      setError('Please check your phone number and include the country code, such as +1, +44 or +92.');
       return;
     }
     setStatus('sending');
@@ -91,7 +104,7 @@ export default function ProductLeadForm({
           <h2 className={`display leading-tight text-ink ${hero ? 'text-xl md:text-2xl' : 'text-2xl md:text-3xl'}`}>
             {hero ? (
               <>
-                Get your free <span className="display-italic text-brand">automation audit</span>
+                Get your free <span className="display-italic text-brand">{offer}</span>
               </>
             ) : (
               <>
@@ -101,7 +114,7 @@ export default function ProductLeadForm({
           </h2>
           <p className="mt-1 text-xs md:text-sm text-muted-foreground">
             {hero
-              ? 'No pitch. We reply with the steps worth automating first.'
+              ? 'No pitch. We contact you to arrange a free 30-minute call about one process.'
               : 'Tell us about your process. We reply with which steps are worth automating first. No obligation.'}
           </p>
         </div>
@@ -125,8 +138,8 @@ export default function ProductLeadForm({
                 </div>
               </div>
               <div>
-                <label htmlFor={`${uid}-phone`} className={label}>Phone</label>
-                <input id={`${uid}-phone`} name="phone" type="tel" className={field} placeholder="+1 555 000 0000" autoComplete="tel" value={form.phone} onChange={update('phone')} required />
+                <label htmlFor={`${uid}-phone`} className={label}>Phone, with country code</label>
+                <input id={`${uid}-phone`} name="phone" type="tel" className={field} placeholder="+1, +44 or +92 and your number" autoComplete="tel" value={form.phone} onChange={update('phone')} required />
               </div>
               <div>
                 <label htmlFor={`${uid}-msg`} className={label}>What are you trying to fix?</label>

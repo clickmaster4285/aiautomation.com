@@ -24,11 +24,13 @@ export default function PillarHero({
   crumbs,
   badge,
   formLabel,
+  offer,
 }: {
   section: Section;
   crumbs: { label: string; href: string }[];
   badge: string;
   formLabel: string;
+  offer?: string;
 }) {
   const { head, tail } = splitHeading(section.heading || '', 4);
   const ctas = section.ctas || [];
@@ -102,7 +104,7 @@ export default function PillarHero({
               transition={{ duration: 0.8, delay: 0.2, ease: 'easeOut' }}
               className="flex md:justify-end"
             >
-              <ProductLeadForm product={formLabel} variant="hero" id="get-started" />
+              <ProductLeadForm product={formLabel} variant="hero" id="get-started" offer={offer} />
             </motion.div>
           </div>
         </div>
