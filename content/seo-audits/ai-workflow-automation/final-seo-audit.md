@@ -53,7 +53,25 @@ These scores are judgement scores, based only on the checks above, the source re
 | Workflow automation solutions, custom workflow automation | Not targeted. The search results show software and help-doc intent; mentioned in natural wording only |
 | Document processing automation, business process automation solutions | Not used as exact phrases. Owned by /solutions/document-automation and /services/business-process-automation, which the page links to |
 
+## Round 2 re-audit (17 December 2026)
+
+After an independent review, every finding that needed no owner input was fixed. The full list is in `implementation-report.md` (Round 2).
+
+| Measure | Round 1 | Round 2 |
+|---|---|---|
+| Scripted score | 97/100 | 97/100 (only the slug check fails) |
+| Readability (Flesch) | 56.3 | 56.8 |
+| Primary keyword density | 0.35% | 0.34% (6 uses) |
+| Unique internal links in body | 48 | 48, none to a noindexed page |
+| External primary sources | 0 | 11, all returning 200 |
+| Schema | Service, FAQ, breadcrumb | Adds Service `@id`, serviceType, areaServed and a WebPage node with dateModified |
+| Mid-page CTA on mobile | None from about 3,900 to 36,800 px | Sticky bar from after the hero to the FAQ |
+| Copy overlap with /solutions/ai-workflow-automation | 2.3% | 2.3% |
+
 ## Remaining issues
+
+The issues below cannot be fixed in code without the owner or without changing every page. Until they are resolved, the page cannot honestly be called "no issues left".
+
 
 ### Needs the owner
 
@@ -68,6 +86,16 @@ These scores are judgement scores, based only on the checks above, the source re
    - Any timeline range
 4. **Company-facts line:** "founded in 2022, with 1,000+ projects delivered across the company" now appears in the "Why choose" table subheading. It uses the owner-confirmed wording from `lib/company-facts.ts` and should be checked once in context.
 
+4a. **Raised in the round 2 review, waiting on the owner:**
+   - A named reviewer or author byline (for example the founder), to strengthen trust signals
+   - Who builds the workflows (in-house team or partners)
+   - "Book a Free Audit" when there is no scheduler: either add one or change the label to "Request"
+   - The "reply within a few hours" promise on the form
+   - Whether 30 minutes is enough for the audit as described
+   - HIPAA: whether Clickmasters will sign a BAA, before the healthcare row says more
+   - Whether there is a standard support plan to describe after launch
+   - Whether to delete the unused `failure-modes` images
+
 ### Site-wide (not changed here; each change would affect every page)
 
 5. **Brand colour contrast:** brand red #ee343b on small text is 4.04:1, below the WCAG AA 4.5:1 minimum. This is a brand decision.
@@ -76,10 +104,15 @@ These scores are judgement scores, based only on the checks above, the source re
 8. **Tablet tables:** at 768–1023 px, the 4-column tables are cramped because `PillarTable` switches to table layout from 768 px. Switching at 1024 px would fix it for all pages.
 9. **Analytics cookies:** Microsoft Clarity sets third-party cookies, which lowers the best-practices score. This is a tracking decision.
 
+### Other open items
+
+10. **Hero form:** the form is shared and wired to the CRM, so its copy and required phone field were not changed. Making phone optional would likely lift form starts. This is an owner and CRM decision.
+11. **Mobile bar on all pillar pages:** the sticky bar now shows on every pillar service page. Review it on two or three other service pages before deploying.
+
 ### Data not available in this session
 
-10. **No search volumes:** there is no GSC export or keyword tool, so this report has no search volumes or rankings. After deployment, re-check GSC for "ai workflow automation services" and see which URL Google shows for "ai workflow automation".
-11. **No field data:** the PageSpeed Insights quota was exhausted, so no field Core Web Vitals were collected.
+12. **No search volumes:** there is no GSC export or keyword tool, so this report has no search volumes or rankings. After deployment, re-check GSC for "ai workflow automation services" and see which URL Google shows for "ai workflow automation".
+13. **No field data:** the PageSpeed Insights quota was exhausted, so no field Core Web Vitals were collected.
 
 ## Recommendations
 

@@ -139,3 +139,64 @@ Performance was **not** improved and no improvement is claimed:
 - The ROI formula cards showed a stray "=" sign, and an italic label showed literal asterisks, because the renderer does not support single-asterisk italics. Both were reworded.
 - The five-questions diagram had ended up below the ROI text. ROI was moved into its own section.
 - Two dark sections ended up next to each other. Tones were re-balanced.
+
+---
+
+## Round 2: full re-audit (17 December 2026)
+
+An independent review was run against the page as it stood after round 1. Its full findings are in `evidence/independent-audit-2026-12-17.md`. This round fixed every finding that needed no owner input and no site-wide redesign.
+
+### Changes to this page
+
+| Area | Change |
+|---|---|
+| Promises that contradicted each other | The FAQ said the free audit ranks all candidates. It now says the audit looks at the workflow you bring, as the rest of the page does. The Follow-ups row now says a person approves each AI draft before it sends. The Reporting row now says the report owner reads the AI summary first, and that figures come from rules, not the model. |
+| Five questions | Previously only inside the diagram image. Now a visible numbered list with H3s. |
+| Section order | Cost, Ways to work and Why choose now come before Process, so price and fit are read before method. Tones re-balanced. The "Three Common Mistakes" section was removed: its points repeated Reliability & risk and Not a fit. |
+| ROI | H2 renamed "How We Estimate the Return Before You Commit". The section now links to the free audit. |
+| Sources | A dated sources line (checked 17 December 2026) closes Reliability & risk. It has 11 links to Zapier, Make, n8n, OpenAI, Anthropic and OWASP primary pages. All 11 returned 200. |
+| Make | Wording now says "Since August 2025 Make bills in credits". The automatic-retry claim links to Make's own page, which says the retry is off by default. |
+| n8n license | Reworded to "running the workflows of your own business on it is internal use". |
+| Duplicates | Create steps now look the record up by ID first, so a retry updates the record instead of creating a duplicate. |
+| Copy | Hero subheading shortened. Repeated words and absolute claims removed. The cost answer, the markets FAQ and the data-safety FAQ were trimmed. Weak link text replaced ("see our development process"). |
+| Related rail | Three related-solution links pointed at noindexed `for-*` pages and were rendered as plain text. In `lib/internal-links.ts`, for this page only, they were replaced with /solutions/business-process-automation, /solutions/document-automation and /solutions/invoice-automation. The product link to ai-employee-management-software was replaced with ai-integration-services. |
+| Metadata | Added og:image as a 1200×630 JPEG (`og.jpg`, 36 KB; the WebP was kept) and og:image:alt. |
+| Schema | Service node: `@id`, `serviceType` and `areaServed` (United States, United Kingdom, Pakistan as Country). New WebPage node with `dateModified` 2026-12-17, `isPartOf` the website and `mainEntity` the service. All new fields are optional, so other pages are unchanged. |
+| Mobile CTA | On mobile the page is about 52,000 px tall, and there was no CTA between about 3,900 px and 36,800 px. `PillarMobileCta` adds a bottom bar below the `lg` breakpoint. It appears after the hero and hides again at the FAQ and closing CTA. The button is white with ink text, because white on brand red would be 4.04:1. |
+
+### Changes outside this page (state these before deploying)
+
+- **`components/pillar/PillarPage.tsx` and `PillarMobileCta.tsx`:** the mobile bar appears on **every pillar service page**, not only this one. It uses each page's own CTA link and falls back to /free-automation-audit.
+- **`components/contact/pageContact.tsx`:** this component is shared by /contact and /free-automation-audit. The audit card said "map your processes and tell you the highest-ROI place to start no obligation" (punctuation missing, and broader than what the service page promises). It now says "map one of your workflows and tell you where to start: no obligation, no sales pitch."
+- **`content/type.ts`, `lib/hub-seo.ts`, `components/seo/HubJsonLd.tsx`, `app/services/[serviceSlug]/page.tsx`:** new optional fields (`ogImageAlt`, `schema`, `lastReviewed`). Pages that do not set them render as before.
+
+### Review findings declined, and why
+
+| Finding | Reason |
+|---|---|
+| Schema says "ClickMasters", the page says "Clickmasters" | `brandName` in `lib/company-facts.ts` is deliberate. |
+| Card titles render as H3s | Global `PillarProse` design; changing it would affect every pillar page. |
+| Each table is in the HTML twice (desktop and mobile) | Global `PillarTable` template. |
+| Marquee is aria-hidden | Intended: it is decorative and its content is repeated elsewhere. |
+| Related card opacity, nav CTA wording | Global components. |
+| Table captions | Would need a change to the shared table component. |
+| Hero form copy and the required phone field | Shared form wired to the CRM; not changed under the "do not break forms" rule. |
+| Zapier "Professional" plan name | That is Zapier's own name for the plan. |
+| `hasOfferCatalog` on the Service | No published prices or packages to describe; adding one would be invented. |
+
+### Tests (round 2)
+
+| Test | Result |
+|---|---|
+| `tsc --noEmit`, ESLint on all changed files | Pass |
+| `next build` | Pass: 387 pages, no errors or warnings; route static |
+| Internal links in `<main>` (49 hrefs) | 0 broken, 0 noindex, 0 missing fragments |
+| External source links (11) | All 200 |
+| Head | Title, meta, canonical, og:image (.jpg 1200×630), og:image:alt, twitter:image correct |
+| Schema | 4 nodes with `@id`, 0 duplicates; Service has serviceType and areaServed; WebPage dateModified 2026-12-17; FAQPage has 15 questions, no markdown |
+| Headless Chrome at 390, 820 and 1440 px | 0 console errors; no horizontal page scroll (apart from the intended marquee); moved sections checked in screenshots |
+| Mobile bar (dev and production) | Hidden at the top, shown mid-page, hidden in the FAQ and CTA zone, never shown at 1440 px; `aria-hidden` and `tabindex=-1` when hidden |
+| Lighthouse 12, local production, mobile (2 runs) | Performance 61–64; LCP 4.5–4.8 s; TBT 820–930 ms; CLS 0; accessibility 97; best practices 79; SEO 100 |
+| Lighthouse 12, desktop | Performance 85; LCP 0.9 s; TBT 320 ms; CLS 0; accessibility 93; SEO 100 |
+
+Lighthouse is unchanged from round 1 (within run-to-run variation). The remaining accessibility and best-practice failures are all site-wide: brand red contrast, nav chevron target size and Microsoft Clarity cookies.

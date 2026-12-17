@@ -443,7 +443,7 @@ export default function ContactPage({
                   </div>
                   <h2 className="display mb-3 text-2xl sm:text-3xl">Book a free audit</h2>
                   <p className="mb-6 text-sm leading-relaxed text-muted-foreground sm:text-base">
-                    In 30 minutes we&apos;ll map your processes and tell you the highest-ROI place to start no obligation, no sales pitch.
+                    In 30 minutes we&apos;ll map one of your workflows and tell you where to start: no obligation, no sales pitch.
                   </p>
                   <div className="flex flex-wrap gap-2 sm:gap-3 mb-6">
                     {['30 minutes', 'No obligation', 'Honest advice'].map((tag) => (
