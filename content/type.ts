@@ -92,6 +92,8 @@ export interface ServiceContent {
    * desktop table plus a separate set of mobile cards. Opt-in per page.
    */
   singleTables?: boolean;
+  /** Pillar template only: name of the free offer in the hero form heading, e.g. 'AI strategy audit'. Default 'automation audit'. */
+  leadOffer?: string;
   sections: Section[];
 }
 

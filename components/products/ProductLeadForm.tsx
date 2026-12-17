@@ -17,12 +17,15 @@ export default function ProductLeadForm({
   product,
   variant = 'section',
   id,
+  offer = 'automation audit',
 }: {
   product: string;
   /** 'hero' = compact card beside the H1; 'section' = mid-page card with brand glow. */
   variant?: 'hero' | 'section';
   /** Optional anchor id for the wrapper. */
   id?: string;
+  /** Name of the free offer in the hero heading. */
+  offer?: string;
 }) {
   const uid = useId();
   const [form, setForm] = useState({ name: '', email: '', phone: '', message: '' });
@@ -38,6 +41,10 @@ export default function ProductLeadForm({
     setError('');
     if (!form.name.trim() || !form.email.trim() || !form.phone.trim()) {
       setError('Please add your name, work email and phone number.');
+      return;
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) {
+      setError('Please check your email address.');
       return;
     }
     // Any international format: optional +, digits, spaces, dots, dashes, brackets; 7 to 15 digits (E.164 maximum).
@@ -97,7 +104,7 @@ export default function ProductLeadForm({
           <h2 className={`display leading-tight text-ink ${hero ? 'text-xl md:text-2xl' : 'text-2xl md:text-3xl'}`}>
             {hero ? (
               <>
-                Get your free <span className="display-italic text-brand">automation audit</span>
+                Get your free <span className="display-italic text-brand">{offer}</span>
               </>
             ) : (
               <>

@@ -8,6 +8,8 @@
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or
 // time-saved promises. The old "500+ projects / 120+ clients" stats were never approved and have been removed.
 // Third-party statistics and legal facts are dated and sourced in file 06; re-check them before relying on them.
+// Fourth pass (17 Dec 2026): reports/ai-strategy-advisory/. Statistics and legal facts re-verified on primary sources
+// with links on the page; process told once (phase table); illustrative opportunity register; one free-audit name.
 import { ServiceContent } from '../type';
 
 const IMG = '/images/services/ai-strategy-advisory';
@@ -26,9 +28,15 @@ export const aiStrategyAdvisory: ServiceContent = {
   template: 'pillar',
   faqSchema: true,
   ogImage: `${IMG}/og.webp`,
-  title: 'AI Strategy Consulting & Advisory Services | Clickmasters',
+  ogImageAlt:
+    'AI Strategy Consulting from ClickMasters AI Automation: ranked AI opportunities, a roadmap, an AI use policy and one first project measured against a baseline.',
+  schema: { serviceType: 'AI strategy consulting', areaServed: ['United States', 'United Kingdom', 'Pakistan'] },
+  lastReviewed: '2026-12-17',
+  singleTables: true,
+  leadOffer: 'AI strategy audit',
+  title: 'AI Strategy Consulting & Advisory Services | ClickMasters',
   metaDescription:
-    'AI consulting services for small and mid-sized businesses: where AI pays off, which tools fit, an AI use policy and one measured first project.',
+    'AI strategy consulting for small and mid-sized businesses: ranked AI opportunities, tool choices, an AI use policy, a roadmap and one measured first project.',
   keywords:
     'ai strategy consulting, ai strategy advisory, ai consulting services, ai consultant, ai consulting companies, ai consulting for small business, ai roadmap consulting, ai use policy, ai governance for small business',
   sections: [
@@ -37,15 +45,15 @@ export const aiStrategyAdvisory: ServiceContent = {
       type: 'hero',
       heading: 'AI Strategy Consulting: Find Where AI Pays Off, Then Prove It With One Project',
       subheading:
-        'AI strategy consulting helps you decide where AI is worth using in your business, which tools fit, what rules your team needs, and what to do first. Clickmasters gives small and mid-sized businesses a ranked list of opportunities from their own processes, a route and a measure for each, an AI use policy, and one first project built and measured by the same team.',
+        'AI strategy consulting helps you decide where AI is worth using in your business, which tools fit, what rules your team needs, and what to do first. ClickMasters gives small and mid-sized businesses a ranked list of opportunities from their own processes, a route and a measure for each, an AI use policy, and one first project built and measured by the same team.',
       stats: [
         { label: 'YOU GET', value: 'Ranked opportunities, a roadmap and an AI policy' },
         { label: 'ROUTES', value: 'Rule, tool you own, platform or custom build' },
         { label: 'PROOF', value: 'One first project, measured against a baseline' },
-        { label: 'START', value: 'Free audit before any engagement' },
+        { label: 'START', value: 'Free AI strategy audit: a 30-minute call' },
       ],
       ctas: [
-        { text: 'Book a Free Automation Audit', link: '/free-automation-audit', primary: true },
+        { text: 'Book a Free AI Strategy Audit', link: '/free-automation-audit', primary: true },
         { text: 'See our AI automation services', link: '/services/ai-automation' },
       ],
     },
@@ -57,7 +65,7 @@ export const aiStrategyAdvisory: ServiceContent = {
       tone: 'ink',
       heading: 'AI Strategy Consulting at a Glance',
       content: [
-        '• **What it is:** a short, structured engagement that turns "we should be doing something with AI" into a ranked list of specific processes, a route for each and a first project.\n• **Who it is for:** owners, managing directors and operations leads of businesses with roughly 10 to 500 staff, without an in-house AI team.\n• **What you receive:** an opportunity register, a roadmap, tool and route recommendations, an AI use policy, a training session, and a measured first project.\n• **What makes it different:** the team that advises is the team that builds, so every recommendation has to be something we would be willing to build, and we tell you when the answer is a rule, a setting or nothing.\n• **Where it fits:** the planning step before [AI automation](/services/ai-automation) and [custom AI development](/services/custom-ai-development). Start with a [free automation audit](/free-automation-audit).',
+        '• **What it is:** a short, structured engagement that turns "we should be doing something with AI" into a ranked list of specific processes, a route for each and a first project.\n• **Who it is for:** owners, managing directors and operations leads of businesses with roughly 10 to 500 staff, without an in-house AI team.\n• **What you receive:** an opportunity register, a readiness and data review, a roadmap with a business case for each item, tool and route recommendations, an AI use policy and training, and one first project built and measured.\n• **What makes it different:** the team that advises is the team that builds, so every recommendation has to be something we would be willing to build, and we tell you when the answer is a rule, a setting or nothing.\n• **Where it fits:** the planning step before [AI automation](/services/ai-automation) and [custom AI development](/services/custom-ai-development). Start with a [free AI strategy audit](/free-automation-audit).\n• **The free audit:** a 30-minute call about one process or the AI ideas you are weighing, with a straight answer on what is worth doing, including "nothing yet". A scoped proposal follows only if there is a fit.',
       ],
     },
 
@@ -69,8 +77,9 @@ export const aiStrategyAdvisory: ServiceContent = {
       heading: 'What AI Strategy Consulting Includes',
       content: [
         'An AI strategy for a small or mid-sized business is not a vision statement. It is a decision about which few processes are worth changing first, how, and how you will know it worked. Most of the value comes from the ideas it rules out.',
-        'Our AI strategy consulting covers six steps:',
-        '• **Inventory:** we walk through how work actually gets done, the tools and data you already have, and the AI your staff are already using, approved or not.\n• **Score:** each idea is rated on value, feasibility, risk and effort, using your volumes and your systems rather than industry averages.\n• **Choose the route:** for each shortlisted idea, the simplest route that works: a rule-based workflow, a feature in a tool you already pay for, a platform, a custom build, or "not now".\n• **Guardrails:** a short AI use policy, a list of approved tools, rules for company and personal data, and practical training for the people who will use it.\n• **Roadmap:** the first three projects in order, each with an owner, a cost range, a measure and a stop rule.\n• **First result:** one project built or switched on and measured against its baseline, so the roadmap is tested before you commit to the rest.',
+        'Our AI strategy and advisory services decide what should be done and why. Implementation is building it. The two are separate decisions, and the engagement makes the line between them clear:',
+        '• **AI strategy and advisory:** finding and scoring opportunities, checking readiness and data, estimating value and cost, choosing tools and routes, setting guardrails, and agreeing a roadmap with a measure for each item. This part ends with a roadmap you approve and a written brief for the first project.\n• **AI implementation:** building, integrating, deploying and supporting the chosen solution. In our engagement it starts with the first project, which we build or switch on and measure, so the roadmap is tested before you commit to the rest. Later items can be built by us, by your own team or by another partner.',
+        'The six phases, what you receive from each and what you approve before the next are set out in our process below.',
         'The routes link to the rest of our work: [AI workflow automation](/services/ai-workflow-automation) and [business process automation services](/services/business-process-automation) for rule-based steps, [AI agents and assistants](/services/ai-agents-and-assistants) where judgment is needed, [data and integration](/services/data-and-integration) when the data is not ready, and [custom AI development](/services/custom-ai-development) when nothing off the shelf fits.',
       ],
       figure: fig(
@@ -87,34 +96,56 @@ export const aiStrategyAdvisory: ServiceContent = {
       eyebrow: 'Deliverables',
       tone: 'secondary',
       heading: 'What You Receive From an AI Strategy Engagement',
-      subheading: 'Every engagement ends with documents your team can use without us, and one working result.',
+      subheading:
+        'Documents your team can use without us, and one working result. Value and cost figures in them are estimates with their assumptions written down, tested against a baseline in the first project.',
       columns: ['Deliverable', 'What it contains', 'Why it matters'],
       items: [
         {
           title: 'Opportunity register',
           columns: [
-            'Every idea we looked at, with its score on value, feasibility, risk and effort, and the reason it was kept or dropped',
+            'Every idea we looked at, scored on the eight factors below, with its route, the reason it was kept or dropped, and a decision: proceed, investigate or reject',
             'Stops the same ideas being debated again, and shows why others were ruled out',
           ],
         },
         {
-          title: 'Roadmap',
+          title: 'Readiness and data review',
           columns: [
-            'The first three projects in order, each with a route, owner, cost range, measure, baseline and stop rule',
-            'Turns "do AI" into decisions someone owns',
+            'For the shortlisted ideas: where the data sits, its quality and access, the systems that would need connecting, and who would own the result',
+            'Finds the blockers before money is spent on a build',
+          ],
+        },
+        {
+          title: 'Business case per roadmap item',
+          columns: [
+            'Estimated value from your own volumes, time and costs, set-up and running costs, and the assumptions behind each figure',
+            'Makes the trade-off explicit. It is an estimate to test, not a promised return',
           ],
         },
         {
           title: 'Tool and route recommendations',
           columns: [
-            'What to switch on in tools you already pay for, what to buy, and what to build, with the trade-offs',
+            'What to switch on in tools you already pay for, what to buy, and what to build, with the vendors compared and the trade-offs',
             'Avoids paying twice for the same capability',
           ],
         },
         {
-          title: 'AI use policy',
+          title: 'Roadmap',
           columns: [
-            'Approved tools, what data may and may not go into them, who approves new tools, and how AI output is checked',
+            'The first three projects in order, each with a route, owner, cost range, baseline, success metric and stop rule',
+            'Turns "do AI" into decisions someone owns',
+          ],
+        },
+        {
+          title: 'First-project brief',
+          columns: [
+            'Scope, users, data, baseline, success metric, stop rule and acceptance test for the first project',
+            'Defines what done means before anything is built',
+          ],
+        },
+        {
+          title: 'AI use policy and risk notes',
+          columns: [
+            'Approved tools, what data may and may not go into them, who approves new tools, how AI output is checked, and the legal or sector questions to take to your advisers',
             'Lets staff use AI safely instead of quietly',
           ],
         },
@@ -128,7 +159,7 @@ export const aiStrategyAdvisory: ServiceContent = {
         {
           title: 'First project',
           columns: [
-            'One roadmap item built or switched on, measured against its baseline and documented',
+            'One roadmap item built or switched on, measured against its baseline and documented. This is where implementation starts',
             'Tests the roadmap with real evidence before you commit to the rest',
           ],
         },
@@ -167,7 +198,6 @@ export const aiStrategyAdvisory: ServiceContent = {
           description:
             'You are comparing platforms or vendors and want a view from someone who builds on them but does not resell them.',
           icon: 'Layers',
-          link: '/products/general-ai-automation/ai-integration-services',
         },
         {
           title: 'Regulated or Sensitive Work',
@@ -193,9 +223,82 @@ export const aiStrategyAdvisory: ServiceContent = {
       tone: 'ink',
       heading: 'Example: An AI Strategy for a 40-Person Accounting Firm',
       content: [
-        'Take an accounting firm with 40 staff. Partners want to "use AI", several staff already paste client emails into a free chat assistant, and the firm pays for Microsoft 365 but has not switched on any AI features.',
-        '1. **Inventory:** interviews and walk-throughs cover onboarding, bookkeeping, month-end, tax returns and client email. The free chat assistant use is found and logged.\n2. **Score:** twelve ideas are scored. Drafting replies to routine client emails and extracting data from bank statements and receipts score highest. An AI tax-advice chatbot for clients is dropped: high risk, and advice must stay with qualified staff.\n3. **Routes:** document extraction goes to an existing bookkeeping tool\'s feature plus a small workflow; email drafting uses the AI built into the Microsoft licence the firm already has; nothing is custom-built yet.\n4. **Guardrails:** a one-page AI use policy bans client data in unapproved tools, names the approved ones and says every AI draft is reviewed before it is sent. A training session covers it.\n5. **Roadmap and measure:** document extraction is first, with the current hours per month-end as the baseline and a stop rule if accuracy is below what staff accept.\n6. **First result:** the extraction workflow runs for one month-end, and the measured result decides the next step.',
-        'The firm ends with a short list, a policy staff actually follow, and one measured change, instead of a slide deck. Similar patterns apply in [professional services](/industries/ai-automation-for-professional-services) and [law firms](/industries/ai-automation-for-law-firms). This example is an illustration, not a client case.',
+        'This example is an illustration, not a client case. Take an accounting firm with 40 staff. Partners want to "use AI", several staff already paste client emails into a free chat assistant, and the firm pays for Microsoft 365 but has not switched on any AI features.',
+        '1. **Inventory:** interviews and walk-throughs cover onboarding, bookkeeping, month-end, tax returns and client email. The free chat assistant use is found and logged.\n2. **Score:** twelve ideas are scored. Drafting replies to routine client emails and extracting data from bank statements and receipts score highest. An AI tax-advice chatbot for clients is dropped: high risk, and advice must stay with qualified staff.\n3. **Routes:** document extraction goes to an existing bookkeeping tool\'s feature plus a small workflow; email drafting is tested with the AI features in the firm\'s Microsoft 365 plan, and an extra licence is bought only if the trial justifies it; nothing is custom-built yet.\n4. **Guardrails:** a one-page AI use policy bans client data in unapproved tools, names the approved ones and says every AI draft is reviewed before it is sent. A training session covers it.\n5. **Roadmap and measure:** document extraction is first, with the current hours per month-end as the baseline and a stop rule if accuracy is below what staff accept.\n6. **First result:** the extraction workflow runs for one month-end, and the measured result decides the next step.',
+        'The firm ends with a short list, a policy staff actually follow, and one measured change, instead of a slide deck. Similar patterns apply in [professional services](/industries/ai-automation-for-professional-services) and [law firms](/industries/ai-automation-for-law-firms).',
+      ],
+    },
+
+    // ========== OPPORTUNITY REGISTER (ILLUSTRATIVE) ==========
+    {
+      type: 'grid',
+      eyebrow: 'Opportunity register',
+      tone: 'secondary',
+      heading: 'The Accounting Firm\'s Opportunity Register, Illustrated',
+      subheading:
+        'Five of the firm\'s twelve ideas, as the register records them. All entries are illustrative; in a real engagement each baseline is measured during discovery.',
+      columns: ['Business problem', 'Proposed route', 'Expected benefit', 'Effort', 'Risk', 'Baseline', 'Success metric', 'Decision'],
+      items: [
+        {
+          title: 'Keying bank statements and receipts at month-end',
+          columns: [
+            'Third-party AI: the extraction feature in the bookkeeping tool the firm already licenses, plus a small workflow',
+            'Fewer staff hours per month-end and a faster close',
+            'Low: the feature is licensed; set-up, testing and a review step',
+            'Medium: wrong figures posted. Low-confidence items go to a person, and client data stays in the approved tool',
+            'Hours spent keying data, timed over one month-end',
+            'Hours per month-end and the share of entries corrected',
+            'Proceed as the first project',
+          ],
+        },
+        {
+          title: 'Routine client email replies',
+          columns: [
+            'Existing software: AI drafting in the firm\'s office suite, tested in a short trial before any extra licence',
+            'Less time on routine replies and more consistent wording',
+            'Low: configuration and a review rule in the policy',
+            'Medium: wrong or confidential content sent. Every draft is reviewed before sending',
+            'Time spent on routine replies, sampled over two weeks',
+            'Time per reply and the share of drafts sent with minor edits',
+            'Investigate: second on the roadmap, after the trial',
+          ],
+        },
+        {
+          title: 'Chasing clients for missing documents',
+          columns: [
+            'Rule-based automation: scheduled reminders in the practice management software, with no AI',
+            'Fewer manual chasers, and documents arriving earlier',
+            'Low',
+            'Low: reminders reach the wrong person if contact details are out of date',
+            'Reminders sent by hand per month, and days to receive documents',
+            'Days from request to documents received',
+            'Proceed as a quick win',
+          ],
+        },
+        {
+          title: 'Inconsistent engagement letters',
+          columns: [
+            'Existing software configuration: templates and required fields in the current system',
+            'Fewer corrections and consistent terms',
+            'Low',
+            'Low',
+            'Letters returned for correction per quarter',
+            'The same count one quarter later',
+            'Proceed, done by the firm itself',
+          ],
+        },
+        {
+          title: 'Clients asking tax questions out of hours',
+          columns: [
+            'A public AI chatbot giving tax answers',
+            'Faster answers for clients',
+            'Medium to high',
+            'High: incorrect advice reaching clients, and advice must stay with qualified staff',
+            'Out-of-hours questions per month',
+            'None set',
+            'Reject. Revisit only as an internal tool that drafts answers for staff to check',
+          ],
+        },
       ],
     },
 
@@ -206,11 +309,12 @@ export const aiStrategyAdvisory: ServiceContent = {
       tone: 'paper',
       heading: 'Why Most AI Efforts Stall, and What the Evidence Says',
       content: [
-        'AI use in small businesses is growing, but it is still far from universal, and the gap between using AI and getting value from it is wide. The official figures:',
-        '• **United States:** the Census Bureau\'s Business Trends and Outlook Survey put the national share of firms using AI in any business function at 19.8% (data to 3 May 2026). It was 37% for firms with 250 or more employees, and under 20% for firms with four or fewer.\n• **European Union:** Eurostat reports that 20.0% of EU enterprises with 10 or more employees used AI in 2025, up from 13.5% in 2024. The rate was 17% for small enterprises and 55% for large ones.\n• **United Kingdom:** the Office for National Statistics reports that the share of businesses with 10 or more employees using at least one AI technology rose from around 12% to around 35% between late 2023 and mid-2026.',
-        'Staff often move faster than the business. In Microsoft and LinkedIn\'s 2024 Work Trend Index, a survey of about 31,000 knowledge workers, 75% said they used AI at work, and 78% of those users brought their own AI tools. That is why our inventory always includes the AI people already use, and why a use policy comes before the first project.',
-        'The research on results points the same way: AI helps on the right tasks and hurts on the wrong ones. In a study of customer support agents at one company, published in the Quarterly Journal of Economics in 2025, access to an AI assistant raised issues resolved per hour by 14% on average and by 34% for novice and lower-skilled agents. In a pre-registered Harvard Business School study of 758 BCG consultants (2023), those using AI on tasks suited to it completed 12.2% more tasks, 25.1% faster and at higher quality. On a task chosen to be outside what the AI did well, they were 19 percentage points less likely to reach a correct answer than consultants without AI.',
-        'That second finding is the case for strategy before tools: the same AI that speeds up one task makes another worse, and the difference only shows when you measure. You may also see claims that "95% of AI pilots fail" or "80% of AI projects fail". We do not rely on them. The first comes from a preliminary report based on interviews and conference surveys, and the second is quoted by its source as "by some estimates". A baseline and a measure for your own processes are worth more than either.',
+        'AI use in businesses is growing fast, but using AI is not the same as getting value from it. The official adoption figures, each measured in its own way:',
+        '• **European Union:** Eurostat reports that 32.5% of EU enterprises with 10 or more employees used at least one AI technology in 2026, up from 20.0% in 2025 and 13.5% in 2024. The share was 28.8% for small enterprises (10 to 49 staff) and 70.8% for large ones (250 or more), in its annual survey of enterprise ICT use ([Eurostat, 15 December 2026](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2)).\n• **United States:** in the Census Bureau\'s Business Trends and Outlook Survey, 24.6% of employer businesses said they had used AI in a business function in the previous two weeks (2 to 15 November 2026), from 23.2% of firms with one to four employees to 38.7% of firms with 250 or more ([US Census Bureau](https://www.census.gov/hfp/btos/data)).\n• **United Kingdom:** the Office for National Statistics estimates that around 35% of businesses with 10 or more employees used at least one AI technology in June 2026, up from around 12% in late 2023 ([ONS, July 2026](https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026)).',
+        'These surveys count whether a business uses AI at all, not whether it pays off, and their questions and populations differ, so they should not be compared with each other. Value is a separate question. In BCG\'s survey of 1,330 senior executives, published in September 2026, almost half of companies were generating value from AI, which leaves the other half still waiting for it ([BCG, 2026](https://www.bcg.com/press/30september2026-ai-starting-to-pay-off-companies-generate-value)).',
+        'Staff often move faster than the business. In Microsoft and LinkedIn\'s 2024 Work Trend Index, a survey of 31,000 knowledge workers in 31 markets, 75% said they used generative AI at work, and 78% of those users brought their own AI tools ([Microsoft, May 2024](https://www.microsoft.com/en-us/worklab/work-trend-index/ai-at-work-is-here-now-comes-the-hard-part)). That is why our inventory always includes the AI people already use, and why a use policy comes before the first project.',
+        'The research on results points the same way: AI helps on the right tasks and hurts on the wrong ones. In a study of 5,172 customer support agents at one company, published in the Quarterly Journal of Economics in 2025, access to an AI assistant raised issues resolved per hour by 15% on average and by about 30% for novice and lower-skilled agents ([QJE](https://academic.oup.com/qje/article/140/2/889/7990658)). In a pre-registered experiment with 758 BCG consultants, run in 2023 and published in Organization Science in 2026, those using AI on tasks suited to it completed 12.2% more tasks, 25.1% more quickly and at significantly higher quality. On a task chosen to be outside what the AI did well, they were 19% less likely to reach a correct answer than consultants without AI ([Organization Science](https://doi.org/10.1287/orsc.2025.21838)).',
+        'That second finding is the case for strategy before tools: the same AI that speeds up one task makes another worse, and the difference only shows when you measure. You may also see claims that "95% of AI pilots fail" or "80% of AI projects fail". We do not rely on them: they describe other organisations, measured in other ways, and RAND, the source usually given for the second, introduces it with "by some estimates" ([RAND, 2024](https://www.rand.org/pubs/research_reports/RRA2680-1.html)). A baseline and a measure for your own processes are worth more than either.',
       ],
     },
 
@@ -221,8 +325,9 @@ export const aiStrategyAdvisory: ServiceContent = {
       tone: 'secondary',
       heading: 'How We Decide Which AI Ideas Are Worth Doing',
       content: [
-        'Every idea goes through the same five questions, in this order. Most ideas leave the list at the first two, and that is a good result: it saves money and keeps attention on the few that matter. The ones that remain are scored on value, feasibility, risk and effort, with your own volumes and costs.',
-        'Two questions often surprise clients. "Could a rule do it?" sends many ideas to plain [workflow automation](/services/ai-workflow-automation), which is cheaper and more predictable than AI. And "Does a tool you already pay for do it?" often finds AI features already included in licences you hold.',
+        'Every idea goes through the same five questions, in this order. Most ideas leave the list at the first two, and that is a good result: it saves money and keeps attention on the few that matter. The ones that remain are prioritised on eight factors, using your own volumes, costs and systems rather than industry averages:',
+        '• **Business value:** the time, cost, errors or revenue affected, estimated from your volumes.\n• **Feasibility:** whether current tools and models can do the task reliably enough.\n• **Data readiness:** whether the data exists, is good enough, and can be used lawfully for this purpose.\n• **Integration complexity:** how many systems the solution must read from or write to.\n• **Implementation effort:** the set-up, build, testing and training needed.\n• **Risk:** the harm a wrong output could do, plus data protection, security and sector rules.\n• **Time to measurable benefit:** how soon a result can be measured against the baseline.\n• **Ownership and operational readiness:** whether someone will own the result, check its output and keep it running.',
+        'AI is not the default answer. Each idea gets the simplest route that works: a setting in software you already have, a rule-based automation, [workflow automation](/services/ai-workflow-automation) across your systems, a third-party AI product, [custom AI development](/services/custom-ai-development), or no change. "Does a tool you already pay for do it?" often finds AI features already included in licences you hold. Value estimates are assumptions, written down with the volumes and costs behind them, and the first project tests them against a baseline. We do not promise a return on investment.',
         'If you want to score your own processes first, our [AI readiness assessment checklist](/blog/ai-readiness-assessment-checklist) sets out 25 questions, the scoring and the four gates we use.',
       ],
       figure: fig(
@@ -286,70 +391,62 @@ export const aiStrategyAdvisory: ServiceContent = {
       ],
     },
 
-    // ========== PROCESS ==========
+    // ========== PROCESS AND PHASE GATES ==========
     {
-      type: 'text',
+      type: 'grid',
       eyebrow: 'Our process',
       tone: 'paper',
       heading: 'How an AI Strategy Engagement Works: Six Phases, Each With a Gate',
-      content: [
-        'AI strategy follows the same published process as all our work, with each phase ending in a gate you approve. Two things matter most here. We look at how work is actually done, not how the process document says it is done. And the engagement does not end with a roadmap: it ends with one item built or switched on and measured, so the plan is tested with evidence.',
-        'How long each phase takes depends on the size of the business, how many teams are involved and how quickly people and systems are available, so the timeline is set in your proposal rather than quoted here.',
-      ],
-      figure: fig(
-        'process-phases',
-        'Six phases of an AI strategy engagement with the gate after each: discovery (interviews, process walk-throughs, tool and data inventory), assessment (ideas scored, shortlist agreed), roadmap (sequence, route, cost range, owner and measure, which you approve), guardrails (AI use policy, approved tools, data rules and training adopted), a first project built or switched on against a baseline, and a review that updates the roadmap.',
-        1163
-      ),
-    },
-    {
-      type: 'grid',
-      eyebrow: 'Phase gates',
-      tone: 'secondary',
-      heading: 'What Each Phase Delivers',
-      subheading: 'Nothing moves to the next phase until its gate is met.',
-      columns: ['Phase', 'What happens', 'Gate before the next phase'],
+      subheading:
+        'We look at how work is actually done, not how the process document says it is done, and each phase ends with a decision you approve. How long each phase takes depends on your size, teams and availability, so the timeline is set in your proposal.',
+      columns: ['Phase', 'What happens', 'What you receive', 'What you approve before the next phase'],
       items: [
         {
-          title: '1. Discovery',
+          title: 'Discovery',
           columns: [
-            'Interviews with owners and the people who do the work, process walk-throughs, and an inventory of tools, data and current AI use',
-            'Agreement on scope, teams and what success means for you',
+            'Interviews with owners and the people who do the work, process walk-throughs, and an inventory of tools, data and the AI staff already use, approved or not',
+            'A list of the processes and ideas in scope, and of the AI already in use',
+            'The scope, the teams involved and what success means for you',
           ],
         },
         {
-          title: '2. Assessment',
+          title: 'Assessment',
           columns: [
-            'Each idea run through the five questions and scored on value, feasibility, risk and effort',
+            'Each idea run through the five questions and prioritised on the eight factors; readiness and data checked for the shortlist',
+            'The opportunity register and the readiness and data review',
             'A shortlist you agree with',
           ],
         },
         {
-          title: '3. Roadmap',
+          title: 'Roadmap',
           columns: [
-            'The first three projects in order, with route, owner, cost range, measure, baseline and stop rule',
-            'You approve the roadmap in writing',
+            'Routes chosen, value and costs estimated, and the first three projects put in order',
+            'The roadmap, a business case per item, tool and route recommendations, and the first-project brief',
+            'The roadmap and the first-project brief, in writing',
           ],
         },
         {
-          title: '4. Guardrails',
+          title: 'Guardrails',
           columns: [
-            'AI use policy, approved tools, data rules and a training session for the people affected',
-            'The policy is adopted and shared with staff',
+            'Policy, approved tools and data rules written with you, legal and sector questions listed for your advisers, and training delivered',
+            'The AI use policy, risk notes and a training session',
+            'The policy, adopted and shared with staff',
           ],
         },
         {
-          title: '5. First project',
+          title: 'First project',
           columns: [
-            'One roadmap item built or switched on and run against its baseline. Documentation handed over',
-            'A measured result and a named owner',
+            'One roadmap item built or switched on and run against its baseline. This is where implementation starts',
+            'A working result, its measured outcome and documentation',
+            'The measured result, and a named owner',
           ],
         },
         {
-          title: '6. Review',
+          title: 'Review',
           columns: [
-            'Results and lessons reviewed, the roadmap updated, and the next item chosen. Scope and terms are agreed per project',
-            'A decision on the next item, or a stop',
+            'Results and lessons reviewed, the roadmap updated and the next item chosen',
+            'An updated roadmap',
+            'The next item, or a decision to stop. Further work is scoped and agreed per project',
           ],
         },
       ],
@@ -363,10 +460,13 @@ export const aiStrategyAdvisory: ServiceContent = {
       heading: 'AI Governance, Policy and Training for Small Businesses',
       content: [
         'Governance for a small business does not need a committee. It needs a short policy people follow, a list of approved tools, clear rules about data, and training. We build these with you and keep them proportionate to your size and risk. For the full method, with a register template, risk tiers and a 30-day starting plan, see our guide to building an [AI governance framework](/blog/ai-governance-framework-growing-businesses).',
-        '• **AI use policy:** one or two pages. It covers which tools are approved, what data must never go into them, when a person must review AI output before it is used, and who to ask.\n• **Approved tools and accounts:** business accounts with suitable data terms instead of personal free accounts, set up and owned by the business.\n• **Data rules:** which customer, staff and financial data may be processed, where, and for how long, aligned with your existing [data and integration](/services/data-and-integration) set-up.\n• **Training (AI literacy):** a practical session for the people affected, covering what the tools do well, where they fail, how to check output and what the policy says.\n• **A register:** a simple list of the AI systems in use, their owner, the data they touch and when they were last reviewed.',
-        'Several frameworks and rules shape this work. We use them as references and do not claim certification:',
-        '• **NIST AI Risk Management Framework:** a voluntary US framework (version 1.0, January 2023) organised into four functions, Govern, Map, Measure and Manage, with a Generative AI Profile (NIST AI 600-1, July 2024). NIST says version 1.0 is being revised.\n• **ISO/IEC 42001:** the international standard for an AI management system, which organisations can be certified against. Most small businesses do not need certification, but its structure is a useful checklist.\n• **EU AI Act, Article 4 (AI literacy):** as amended by Regulation (EU) 2026/1744 (in force 27 July 2026), providers and deployers of AI systems must "take measures to support the development of AI literacy" of their staff and others using AI systems on their behalf. The amendment softened the duty but did not remove it, and it applies to businesses that use AI, not only to those that build it.\n• **GDPR and UK GDPR, Article 35:** processing that uses new technologies and is likely to result in a high risk to people\'s rights needs a data protection impact assessment before it starts. Many AI uses involving personal data meet that test, so we flag them for an assessment early.\n• **AI in hiring:** New York City\'s Local Law 144 requires a bias audit and candidate notice before automated employment decision tools are used. Colorado\'s new automated decision-making law (SB 26-189) is due to take most effect on 1 January 2027, subject to a pending court challenge. If AI touches hiring or other consequential decisions, we recommend legal advice.',
-        'We are not lawyers, and this is not legal advice. Our role is to make sure the questions are asked early, documented and taken to the right adviser, and that the [AI agents and assistants](/services/ai-agents-and-assistants) or automations we recommend are designed with these rules in mind.',
+        'Good practice we recommend and build with you, not legal requirements in themselves:',
+        '• **AI use policy:** one or two pages. It covers which tools are approved, what data must never go into them, when a person must review AI output before it is used, and who to ask.\n• **Approved tools and accounts:** business accounts with suitable data terms instead of personal free accounts, set up and owned by the business.\n• **Data rules:** which customer, staff and financial data may be processed, where, and for how long, aligned with your existing [data and integration](/services/data-and-integration) set-up.\n• **Practical training:** a session for the people affected, covering what the tools do well, where they fail, how to check output and what the policy says.\n• **A register:** a simple list of the AI systems in use, their owner, the data they touch and when they were last reviewed.',
+        'Legal duties that may apply, depending on where you operate, what the AI does and whose data it uses:',
+        '• **EU AI Act, Article 4 (AI literacy):** a business that uses an AI system in its work is a "deployer", and providers and deployers must "take measures to support the development of AI literacy" of their staff and others operating AI on their behalf, taking into account their knowledge, the context and the people affected. The duty has applied since 2 February 2025. Regulation (EU) 2026/1744, in force since 27 July 2026, softened it and states that no specific level of literacy has to be guaranteed. What is proportionate differs between a team using a chat assistant and a business building AI into its products, so one generic course or policy is not automatically enough ([AI Act Service Desk](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4), [European Commission Q&A](https://digital-strategy.ec.europa.eu/en/node/13629)).\n• **GDPR and UK GDPR, Article 35:** a data protection impact assessment is required before processing that is likely to result in a high risk to people\'s rights, judged on its nature, scope, context and purposes, and always in the cases the article lists, such as systematic automated evaluation of people with legal or similarly significant effects. Regulators treat innovative technology as one risk indicator, so many AI uses of personal data will need one, but it is decided case by case ([Article 35](https://www.legislation.gov.uk/eur/2016/679/article/35), [EDPB guide for small businesses](https://www.edpb.europa.eu/sme-data-protection-guide/be-compliant_en)).\n• **Personal data in general:** each use needs a lawful basis (Article 6), only the data the purpose needs should be used (Article 5(1)(c)), and a provider that processes personal data for you needs a processor contract (Article 28). As the controller, your business carries these duties. Decisions based solely on automated processing with legal or similarly significant effects on people are restricted by Article 22 in the EU, and by Articles 22A to 22D in the UK since 5 February 2026.\n• **AI in hiring in New York City:** Local Law 144 requires employers and employment agencies that use an automated employment decision tool for candidates or employees in the city to have it bias-audited within one year before use, publish a summary of the results, and notify candidates at least 10 business days before use ([NYC Department of Consumer and Worker Protection](https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page)).\n• **Colorado:** SB 26-189, signed on 14 May 2026, replaces the Colorado AI Act with rules for developers and deployers of automated decision-making technology used in consequential decisions, such as employment, housing, lending, insurance and health care. It applies to decisions made from 1 January 2027. A federal lawsuit challenged the earlier law, and how it affects the new one is unresolved ([Colorado General Assembly](https://leg.colorado.gov/bills/SB26-189)).',
+        'Voluntary frameworks we use as references, without claiming certification:',
+        '• **NIST AI Risk Management Framework 1.0:** a voluntary US framework published in 2023, organised into four functions, Govern, Map, Measure and Manage, with a Generative AI Profile (NIST AI 600-1, July 2024). On 9 December 2026 NIST released an initial public draft of an update (NIST SP 2400-101), open for comment until 8 February 2027. Until a final version is published, 1.0 remains the current framework ([NIST](https://www.nist.gov/itl/ai-risk-management-framework), [draft update](https://www.nist.gov/itl/si-risk-management-framework/si-ai-rmf-development)).\n• **ISO/IEC 42001:2023:** the international standard for an AI management system, which organisations can choose to be certified against by independent certification bodies. Most small businesses do not need certification, but its structure is a useful checklist.',
+        'We are not lawyers, and this is not legal advice. Following these recommendations does not by itself make AI use compliant. Our role is to make sure the questions are asked early, documented and taken to the right adviser, and that the [AI agents and assistants](/services/ai-agents-and-assistants) or automations we recommend are designed with these rules in mind. Sources checked on 17 December 2026.',
       ],
     },
 
@@ -379,7 +479,7 @@ export const aiStrategyAdvisory: ServiceContent = {
       content: [
         'A strategy is working when decisions get made and measured, not when the deck is finished. These are the signs we review with clients:',
         '• **Projects have baselines.** Each roadmap item has a before-figure, such as hours per month-end, response time or error rate, measured before work starts.\n• **Stop rules are used.** At least some ideas are stopped or parked when the evidence says so.\n• **Approved tools are used.** Staff use the approved tools for the tasks in the policy, and unapproved use falls.\n• **Owners act.** Each item has a named owner who reports the measure, not just the consultant.\n• **Spend matches value.** Licences and usage are reviewed against the measured results, and unused licences are cancelled.\n• **The roadmap changes.** It is updated after each project with what was learned.',
-        'Reviews after the first project are part of our process, and scope and terms are agreed per project. All documents, configurations and accounts belong to you.',
+        'Reviews after the first project are part of our process, and scope and terms are agreed per project. Documents, configurations and accounts are handed over to you under the terms of your contract.',
       ],
     },
 
@@ -414,11 +514,6 @@ export const aiStrategyAdvisory: ServiceContent = {
           ],
         },
       ],
-      figure: fig(
-        'failure-modes',
-        'Three common AI strategy mistakes: starting with the tool, avoided by starting from processes and a measure and choosing tools last; pilots with no measure, avoided with a baseline, a target and a stop rule before any pilot; and ignoring people and policy, avoided with a short AI use policy, approved tools and practical training.',
-        944
-      ),
     },
 
     // ========== COST ==========
@@ -426,12 +521,12 @@ export const aiStrategyAdvisory: ServiceContent = {
       type: 'text',
       eyebrow: 'Cost',
       tone: 'ink',
-      heading: 'What AI Strategy Consulting Costs',
+      heading: 'What AI Strategy Consulting Services Cost',
       content: [
         'We do not publish fixed prices, because one engagement covers a single team of ten and another covers several departments with sensitive data. Every proposal ties the fee to concrete deliverables: the assessment, the roadmap, the policy and training, and the first project. We do not sell open-ended advisory retainers that bill monthly and ship nothing.',
         'What moves the cost:',
         '• **Size and number of teams.** More teams mean more interviews, processes and ideas to score.\n• **State of your data and systems.** Scattered data or systems without integrations need more investigation.\n• **Sensitivity.** Personal, financial or health data adds data protection work to the policy and the routes.\n• **The first project.** Switching on a feature you already own costs far less than a build.\n• **Training.** The number of people and sessions.',
-        'The cheapest way to start is the [free automation audit](/free-automation-audit). We look at your processes and current tools, tell you whether a strategy engagement is worth it or whether one obvious project should simply be done, and give you a scoped proposal if there is a fit.',
+        'The cheapest way to start is the [free AI strategy audit](/free-automation-audit), a 30-minute call. We look at one process or the AI ideas you are weighing, tell you whether a strategy engagement is worth it or whether one obvious project should simply be done, and send a scoped proposal if there is a fit.',
       ],
     },
 
@@ -441,27 +536,30 @@ export const aiStrategyAdvisory: ServiceContent = {
       eyebrow: 'Ways to work',
       tone: 'paper',
       heading: 'Ways to Work With Us on AI Strategy',
-      subheading: 'Every engagement starts with the free audit. Scope and terms are agreed per project.',
-      columns: ['Engagement', 'What you get', 'Best for'],
+      subheading: 'Every engagement starts with the free AI strategy audit. Scope and terms are agreed per project.',
+      columns: ['Engagement', 'What you get', 'Where it ends', 'Best for'],
       items: [
         {
-          title: 'Free automation audit',
+          title: 'Free AI strategy audit',
           columns: [
-            'A review of your processes and tools, with a plain answer on strategy engagement, one project, or neither',
+            'A 30-minute call about one process or the AI ideas you are weighing',
+            'A straight answer on the call, and a scoped proposal if there is a fit',
             'Teams that want an outside view before spending anything',
           ],
         },
         {
           title: 'AI opportunity assessment',
           columns: [
-            'Inventory, scoring and a ranked opportunity register with routes',
+            'Discovery and assessment: the opportunity register, with readiness notes and a route for each idea',
+            'At the ranked register, with no roadmap or build',
             'Businesses that want a clear list before committing',
           ],
         },
         {
           title: 'Strategy and first project',
           columns: [
-            'All six phases: register, roadmap, policy, training and one measured first project',
+            'All six phases: register, roadmap and business cases, policy, training and one first project',
+            'After the first project is measured and the roadmap updated',
             'Businesses ready to act on the result',
           ],
         },
@@ -469,14 +567,24 @@ export const aiStrategyAdvisory: ServiceContent = {
           title: 'AI policy and training',
           columns: [
             'Approved tools, an AI use policy, data rules and practical training',
+            'When the policy is adopted and the training delivered',
             'Teams already using AI informally',
           ],
         },
         {
           title: 'Pilot review',
           columns: [
-            'A review of a stalled pilot or licence, with a fix, switch or stop recommendation',
+            'A review of a stalled pilot or licence: what happened and what it showed',
+            'At a fix, switch or stop recommendation',
             'Companies whose first AI attempt did not deliver',
+          ],
+        },
+        {
+          title: 'Later roadmap items',
+          columns: [
+            'Implementation of the next items through the relevant build service, by the same team',
+            'Scoped and agreed per project',
+            'Businesses that want the team that advised to keep building',
           ],
         },
       ],
@@ -490,7 +598,7 @@ export const aiStrategyAdvisory: ServiceContent = {
       heading: 'When We Are Not the Right Fit',
       content: [
         'We would rather say no early than write a strategy nobody uses. We are probably not the right partner if:',
-        '• **You need an enterprise transformation programme** across many countries and business units, with change management at scale. That is a job for a large consultancy.\n• **You want a report without any decision.** Our engagements end with choices, owners and a measured first project.\n• **The decision is already made.** If you know exactly which process to automate, skip strategy and go straight to the build, starting with the [free automation audit](/free-automation-audit).\n• **You need legal advice.** We design AI use to fit data protection and sector rules, but legal opinions come from your lawyers.\n• **You want AI to replace professional judgment** in advice, diagnosis or decisions about people without review.',
+        '• **You need an enterprise AI transformation programme** across many countries and business units, with change management at scale. That is a job for a large consultancy.\n• **You want a report without any decision.** Our engagements end with choices, owners and a measured first project.\n• **The decision is already made.** If you know exactly which process to automate, skip strategy and go straight to the build, starting with the [free AI strategy audit](/free-automation-audit).\n• **You need legal advice.** We design AI use to fit data protection and sector rules, but legal opinions come from your lawyers.\n• **You want AI to replace professional judgment** in advice, diagnosis or decisions about people without review.',
       ],
     },
 
@@ -499,7 +607,7 @@ export const aiStrategyAdvisory: ServiceContent = {
       type: 'grid',
       eyebrow: 'Your options',
       tone: 'paper',
-      heading: 'Large Consultancy, Software Vendor, Freelancer or Clickmasters',
+      heading: 'Large Consultancy, Software Vendor, Freelancer or ClickMasters',
       subheading: 'Four common sources of AI advice, compared on the points buyers ask about most.',
       columns: ['Option', 'Strengths', 'Trade-offs'],
       items: [
@@ -525,7 +633,7 @@ export const aiStrategyAdvisory: ServiceContent = {
           ],
         },
         {
-          title: 'Work with Clickmasters',
+          title: 'Work with ClickMasters',
           columns: [
             'Advice from the team that builds, vendor-neutral routes, a policy and a measured first project, in accounts you own',
             'Sized for small and mid-sized businesses, not global programmes. Needs time from your owners and the people who do the work',
@@ -573,7 +681,7 @@ export const aiStrategyAdvisory: ServiceContent = {
         {
           title: 'How do you decide which AI ideas to pursue?',
           description:
-            'Every idea goes through five questions: is it frequent and valuable enough, could a rule or existing feature do it, is the data ready, could a wrong answer harm someone, and does a tool you already pay for do it. The remaining ideas are scored on value, feasibility, risk and effort using your own volumes and costs.',
+            'Each idea first goes through five questions. Those that pass are prioritised on eight factors, including value, data readiness, risk and time to measurable benefit, using your own volumes and costs. The answer can be AI, a rule, a setting in software you already have, or no change.',
         },
         {
           title: 'Are you vendor-neutral?',
@@ -593,12 +701,17 @@ export const aiStrategyAdvisory: ServiceContent = {
         {
           title: 'Can you implement the strategy as well?',
           description:
-            'Yes. The engagement ends with one project built or switched on and measured. After that, you can continue with us on the next roadmap items, do them in-house using the documents we hand over, or use another partner. You own the roadmap, policy, configurations and accounts.',
+            'Yes. The advisory part ends with a roadmap you approve and a brief for the first project; implementation starts with that project, which we build or switch on and measure within the engagement. After that, you can continue with us on the next roadmap items, do them in-house using the documents we hand over, or use another partner. The roadmap, policy, configurations and accounts are handed over to you.',
         },
         {
-          title: 'How much does AI strategy consulting cost?',
+          title: 'How much do AI strategy consulting services cost?',
           description:
-            'Cost depends on the number of teams, the state of your data and systems, how sensitive the data is, the first project and training. We do not publish fixed prices, and we do not sell open-ended retainers. The free automation audit ends with a scoped proposal if there is a fit.',
+            'Cost depends on the number of teams, the state of your data and systems, how sensitive the data is, the first project and training. We do not publish fixed prices, and we do not sell open-ended retainers. The free AI strategy audit ends with a scoped proposal if there is a fit.',
+        },
+        {
+          title: 'What happens in the free AI strategy audit?',
+          description:
+            'It is a free 30-minute call with no obligation, booked through our free audit page. We walk through one process or the short list of AI ideas you are weighing. Bring a rough description of the work, how often it happens, the main tools you pay for and how staff use AI today. On the call you get a straight answer: a strategy engagement, one obvious project, a simpler fix, or nothing yet. If AI is not the right answer, we say so. If there is a fit, a written scoped proposal follows.',
         },
         {
           title: 'How long does an AI strategy engagement take?',
@@ -618,9 +731,9 @@ export const aiStrategyAdvisory: ServiceContent = {
       type: 'cta',
       heading: 'Get an Honest Read on Where AI Pays Off in Your Business',
       subheading:
-        'Book a free automation audit. We look at how work gets done, the tools you already pay for and how your team uses AI today, then send back whether a strategy engagement is worth it, which one or two projects look strongest, and a scoped proposal. If one obvious project should simply be done, or nothing is worth doing yet, we will tell you. There is no obligation to go further.',
+        'Book a free AI strategy audit: a 30-minute call about one process or the AI ideas you are weighing, the tools you already pay for and how your team uses AI today. You get a straight answer on whether a strategy engagement is worth it, whether one obvious project should simply be done, or whether nothing is worth doing yet. If there is a fit, a scoped proposal follows. There is no obligation to go further.',
       cta: {
-        text: 'Book a Free Automation Audit',
+        text: 'Book a Free AI Strategy Audit',
         link: '/free-automation-audit',
         primary: true,
       },
