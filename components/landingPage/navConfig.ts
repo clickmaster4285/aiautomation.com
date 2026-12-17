@@ -4,9 +4,11 @@
 // Rules for editing (SEO):
 // - Link only pages that exist. Check with `node scripts/check-nav-links.mjs <origin>` against a running
 //   build: every header link must return 200, be indexable, and have its #fragment on the target page.
-// - One link per search intent: services = what we build (/services), solutions = the business problem
-//   (/solutions, problem-level products), industries = who it is for (/industries), technologies =
-//   the platforms and AI we build on (/platforms, agent products). Don't add the same page twice.
+// - One link per search intent, and each menu links only its own section:
+//   services → /services/*, solutions → /solutions/*, products → /products/*, industries → /industries/*,
+//   platforms → /platforms/*. Don't add the same page twice or put one section's pages in another's menu.
+// - The Products menu is built from content/products (every live category), so a new product category
+//   appears here once its route is live. Give it an icon in PRODUCT_ICONS and a group in PRODUCT_GROUPS.
 // - /solutions/<type>/for-<industry> pages are noindexed (lib/solution-indexing.ts); never link them here.
 import {
   Workflow,
@@ -37,11 +39,8 @@ import {
   Home,
   Banknote,
   Scale,
-  GraduationCap,
-  Truck,
   Cloud,
   Briefcase,
-  Network,
   Boxes,
   GitBranch,
   Zap,
@@ -54,8 +53,10 @@ import {
   ListOrdered,
   Award,
   Send,
+  Sparkles,
   type LucideIcon,
 } from 'lucide-react';
+import { productCategories } from '@/content/products';
 
 export type NavLink = { label: string; href: string; description?: string; icon?: LucideIcon };
 /** href: optional pillar page the group heading links to. */
@@ -85,6 +86,38 @@ export const NAV_CTA = {
   href: '/free-automation-audit',
 };
 
+// Products menu: one link per live product category, from content/products.
+const PRODUCT_ICONS: Record<string, LucideIcon> = {
+  'ai-sales-crm': TrendingUp,
+  'ai-customer-support': Headphones,
+  'ai-marketing-automation': Megaphone,
+  'ai-ecommerce-automation': ShoppingBag,
+  'ai-workflow-business-process-automation': Workflow,
+  'ai-finance-accounting': Banknote,
+  'ai-hr-recruitment': Users,
+  'ai-document-data-intelligence': ScanText,
+  'ai-agents-platforms': Brain,
+  'industry-specific-ai-automation': Building2,
+  'general-ai-automation': Sparkles,
+};
+const PRODUCT_GROUPS: { heading: string; slugs: string[] }[] = [
+  { heading: 'Revenue & customers', slugs: ['ai-sales-crm', 'ai-customer-support', 'ai-marketing-automation', 'ai-ecommerce-automation'] },
+  { heading: 'Operations & back office', slugs: ['ai-workflow-business-process-automation', 'ai-finance-accounting', 'ai-hr-recruitment', 'ai-document-data-intelligence'] },
+  { heading: 'AI agents & more', slugs: ['ai-agents-platforms', 'industry-specific-ai-automation', 'general-ai-automation'] },
+];
+function productGroups(): NavGroup[] {
+  const live = productCategories.filter((c) => c.live);
+  const toLink = (c: (typeof live)[number]): NavLink => ({ label: c.title, href: c.path, description: c.description, icon: PRODUCT_ICONS[c.slug] ?? Boxes });
+  const grouped = new Set(PRODUCT_GROUPS.flatMap((g) => g.slugs));
+  const groups: NavGroup[] = PRODUCT_GROUPS.map((g) => ({
+    heading: g.heading,
+    links: live.filter((c) => g.slugs.includes(c.slug)).map(toLink),
+  }));
+  // A new category not yet placed in a group still shows, under the last group.
+  groups[groups.length - 1].links.push(...live.filter((c) => !grouped.has(c.slug)).map(toLink));
+  return groups.filter((g) => g.links.length > 0);
+}
+
 export const NAV_MENUS: NavMenu[] = [
   {
     id: 'services',
@@ -94,7 +127,6 @@ export const NAV_MENUS: NavMenu[] = [
     intro: 'What we design, build and maintain for your team.',
     size: 'xl',
     columns: 3,
-    footerLinks: [{ label: 'AI software products', href: '/products' }],
     groups: [
       {
         heading: 'AI Automation',
@@ -142,27 +174,37 @@ export const NAV_MENUS: NavMenu[] = [
         heading: 'Customer & revenue',
         links: [
           { label: 'Customer Support Automation', href: '/solutions/customer-support-automation', description: 'Resolve and route tickets faster', icon: Headphones },
+          { label: 'AI Chatbots', href: '/solutions/ai-chatbots', description: 'Answer customers on web and messaging', icon: MessageSquare },
+          { label: 'AI Voice Agents', href: '/solutions/ai-voice-agents', description: 'Calls answered, qualified and booked', icon: PhoneCall },
           { label: 'Lead Generation Automation', href: '/solutions/lead-generation-automation', description: 'Every lead captured and routed', icon: Target },
           { label: 'Appointment Scheduling Automation', href: '/solutions/appointment-booking-automation', description: 'Self-serve booking and reminders', icon: CalendarCheck },
           { label: 'Sales Pipeline Automation', href: '/solutions/sales-automation', description: 'Deals that move without chasing', icon: TrendingUp },
           { label: 'Marketing Automation', href: '/solutions/marketing-automation', description: 'Campaigns, nurture and segmentation', icon: Megaphone },
           { label: 'CRM Automation', href: '/solutions/crm-automation', description: 'A CRM that updates itself', icon: Database },
-          { label: 'Email Automation', href: '/products/ai-marketing-automation/ai-email-automation', description: 'Personalised, triggered email flows', icon: Mail },
-          { label: 'E-commerce Automation', href: '/products/ai-ecommerce-automation', description: 'Orders, inventory and support', icon: ShoppingBag },
         ],
       },
       {
-        heading: 'Operations & back office',
+        heading: 'Operations & AI agents',
         links: [
           { label: 'Invoice Processing Automation', href: '/solutions/invoice-automation', description: 'Capture, match and approve invoices', icon: Receipt },
           { label: 'Document Automation', href: '/solutions/document-automation', description: 'Extract, classify and file documents', icon: FileText },
-          { label: 'HR & Recruitment Automation', href: '/products/ai-hr-recruitment', description: 'Screening, scheduling and onboarding', icon: Users },
-          { label: 'Data Entry Automation', href: '/products/ai-document-data-intelligence/ai-data-extraction-software', description: 'Data pulled from PDFs and forms', icon: ScanText },
           { label: 'Reporting & Analytics Automation', href: '/solutions/reporting-automation', description: 'Reports that build themselves', icon: BarChart3 },
-          { label: 'Enterprise Workflow Automation', href: '/products/ai-workflow-business-process-automation/enterprise-workflow-automation', description: 'Cross-department workflows at scale', icon: Building2 },
+          { label: 'AI Workflow Automation', href: '/solutions/ai-workflow-automation', description: 'Multi-step work with AI decisions', icon: Workflow },
+          { label: 'Business Process Automation', href: '/solutions/business-process-automation', description: 'Whole processes, approvals included', icon: RefreshCw },
+          { label: 'AI Agents', href: '/solutions/ai-agents', description: 'Agents that reason and use tools', icon: Brain },
         ],
       },
     ],
+  },
+  {
+    id: 'products',
+    label: 'AI Products',
+    href: '/products',
+    hubLabel: 'All AI products',
+    intro: 'Ready-to-adapt AI software, by business function.',
+    size: 'xl',
+    columns: 3,
+    groups: productGroups(),
   },
   {
     id: 'industries',
@@ -181,7 +223,6 @@ export const NAV_MENUS: NavMenu[] = [
           { label: 'Finance & Accounting', href: '/industries/ai-automation-for-finance-accounting', description: 'Invoices, reconciliation and close', icon: Banknote },
           { label: 'Legal Services', href: '/industries/ai-automation-for-law-firms', description: 'Intake, documents and deadlines', icon: Scale },
           { label: 'Professional Services', href: '/industries/ai-automation-for-professional-services', description: 'Onboarding, proposals and billing', icon: Briefcase },
-          { label: 'Education', href: '/products/industry-specific-ai-automation/ai-education-automation', description: 'Enrolment, admin and student support', icon: GraduationCap },
         ],
       },
       {
@@ -191,29 +232,19 @@ export const NAV_MENUS: NavMenu[] = [
           { label: 'E-commerce', href: '/industries/ai-automation-for-ecommerce', description: 'Support, orders and cart recovery', icon: ShoppingBag },
           { label: 'SaaS & Technology', href: '/industries/ai-automation-for-saas', description: 'Onboarding, support and churn signals', icon: Cloud },
           { label: 'Marketing Agencies', href: '/industries/ai-automation-for-marketing-agencies', description: 'Client reporting and onboarding', icon: Megaphone },
-          { label: 'Logistics', href: '/products/industry-specific-ai-automation/ai-logistics-automation', description: 'Shipments, tracking and dispatch', icon: Truck },
         ],
       },
     ],
   },
   {
-    id: 'technologies',
-    label: 'AI & Automation Technologies',
+    id: 'platforms',
+    label: 'Platforms',
     href: '/platforms',
     hubLabel: 'All platforms we implement',
-    intro: 'The AI and platforms we build on, chosen to fit your stack.',
-    size: 'lg',
-    columns: 3,
+    intro: 'The automation and CRM platforms we build on, chosen to fit your stack.',
+    size: 'md',
+    columns: 2,
     groups: [
-      {
-        heading: 'Artificial Intelligence',
-        links: [
-          { label: 'AI Agents', href: '/solutions/ai-agents', description: 'Agents that reason and use tools', icon: Brain },
-          { label: 'Multi-Agent Systems', href: '/products/ai-agents-platforms/multi-agent-systems', description: 'Agents that work together', icon: Network },
-          { label: 'AI Agent Platforms', href: '/products/ai-agents-platforms', description: 'Run and manage agents in production', icon: Boxes },
-          { label: 'AI Integration Services', href: '/products/general-ai-automation/ai-integration-services', description: 'Connect AI to your systems and data', icon: Plug },
-        ],
-      },
       {
         heading: 'Automation Platforms',
         links: [
@@ -266,9 +297,9 @@ export const NAV_MENUS: NavMenu[] = [
         heading: 'Company',
         links: [
           { label: 'About Clickmasters', href: '/about', description: 'Who we are and why we build', icon: Info },
-          { label: 'Our Approach', href: '/about#our-approach', description: 'Build, be honest, hand it over', icon: Compass },
-          { label: 'Our Development Process', href: '/#process', description: 'From audit to production', icon: ListOrdered },
-          { label: 'Why Choose Clickmasters', href: '/about#why-clickmasters', description: 'Closing the gap to production', icon: Award },
+          { label: 'Our Approach', href: '/about/our-approach', description: 'Build, be honest, hand it over', icon: Compass },
+          { label: 'Our Development Process', href: '/about/our-process', description: 'From audit to production', icon: ListOrdered },
+          { label: 'Why Choose Clickmasters', href: '/about/why-clickmasters', description: 'Closing the gap to production', icon: Award },
           { label: 'Contact Us', href: '/contact', description: 'Talk to the team', icon: Send },
         ],
       },

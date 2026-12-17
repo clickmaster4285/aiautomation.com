@@ -110,6 +110,9 @@ export function getStaticPages(): string[] {
   const mainPages = [
     '',           // Home page
     '/about',
+    '/about/our-approach',
+    '/about/our-process',
+    '/about/why-clickmasters',
     '/contact',
     '/platforms',
     '/industries',
