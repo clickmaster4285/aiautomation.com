@@ -1,7 +1,7 @@
 "use client";
 
 import { canonicalUrl } from "@/lib/canonical";
-import { ORGANIZATION_ID } from "@/lib/organization";
+import { ORGANIZATION_ID, WEBSITE_ID } from "@/lib/organization";
 import type { HubSeo } from "@/lib/hub-seo";
 
 type Faq = { question: string; answer: string };
@@ -28,12 +28,30 @@ export function HubJsonLd({
     },
     {
       "@type": "Service",
+      ...(hub.dateModified ? { "@id": `${canonicalUrl(hub.path)}#service` } : {}),
       name: hub.name,
       description: hub.description,
       url: canonicalUrl(hub.path),
       provider: { "@id": ORGANIZATION_ID },
+      ...(hub.serviceType ? { serviceType: hub.serviceType } : {}),
+      ...(hub.areaServed?.length
+        ? { areaServed: hub.areaServed.map((name) => ({ "@type": "Country", name })) }
+        : {}),
     },
   ];
+
+  if (hub.dateModified) {
+    graph.push({
+      "@type": "WebPage",
+      "@id": `${canonicalUrl(hub.path)}#webpage`,
+      url: canonicalUrl(hub.path),
+      name: hub.title,
+      inLanguage: "en",
+      dateModified: hub.dateModified,
+      isPartOf: { "@id": WEBSITE_ID },
+      mainEntity: { "@id": `${canonicalUrl(hub.path)}#service` },
+    });
+  }
 
   if (!breadcrumbs) graph.shift();
 

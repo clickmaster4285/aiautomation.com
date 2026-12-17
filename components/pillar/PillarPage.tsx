@@ -12,6 +12,7 @@ import PillarProse from './PillarProse';
 import PillarTable from './PillarTable';
 import PillarCards from './PillarCards';
 import PillarToc, { type TocItem } from './PillarToc';
+import PillarMobileCta from './PillarMobileCta';
 import { headingId, toneBg, type Tone } from './shared';
 
 const pad = (n: number) => String(n).padStart(2, '0');
@@ -55,6 +56,9 @@ export default function PillarPage({
         />
       )}
 
+      {/* Marker for PillarMobileCta: the bottom bar appears once this has scrolled above the screen. */}
+      <div id="pillar-hero-end" aria-hidden="true" />
+
       <div className="relative">
         {/* Below lg: collapsible contents under the hero */}
         <div className="border-b border-border bg-paper py-6 lg:hidden">
@@ -97,6 +101,9 @@ export default function PillarPage({
         </aside>
       </div>
 
+      {/* Marker for PillarMobileCta: the bar hides once the FAQ and closing CTA come into view. */}
+      <div id="pillar-cta-zone" aria-hidden="true" />
+
       {faq && (
         <FAQ
           data={{
@@ -119,6 +126,8 @@ export default function PillarPage({
           ctaPosition="page-end"
         />
       )}
+
+      <PillarMobileCta href={cta?.cta?.link || '/free-automation-audit'} text="Book a Free Audit" />
     </div>
   );
 }

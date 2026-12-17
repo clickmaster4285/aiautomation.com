@@ -8,6 +8,11 @@ export type HubSeo = {
   name: string;
   path: string;
   crumbs: { name: string; path: string }[];
+  /** Optional Service schema details (service pages that set them in their content file). */
+  serviceType?: string;
+  areaServed?: string[];
+  /** ISO date the page content was last reviewed: adds a WebPage node with dateModified. */
+  dateModified?: string;
 };
 
 function solutionHub(

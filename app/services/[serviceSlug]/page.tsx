@@ -54,7 +54,9 @@ async function serviceMetadata(serviceSlug: string): Promise<Metadata> {
       title: service.title,
       description: service.metaDescription,
       type: 'website',
-      ...(service.ogImage ? { images: [{ url: service.ogImage, width: 1200, height: 630 }] } : {}),
+      ...(service.ogImage
+        ? { images: [{ url: service.ogImage, width: 1200, height: 630, ...(service.ogImageAlt ? { alt: service.ogImageAlt } : {}) }] }
+        : {}),
     },
   };
 }
@@ -94,6 +96,9 @@ export default async function ServicePage({
           title: service.title,
           description: service.metaDescription ?? "",
           path,
+          serviceType: service.schema?.serviceType,
+          areaServed: service.schema?.areaServed,
+          dateModified: service.lastReviewed,
           crumbs: [
             { name: 'Home', path: '/' },
             { name: 'Services', path: '/services' },

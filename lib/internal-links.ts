@@ -140,9 +140,9 @@ export const SERVICE_SOLUTION_LINKS: Record<string, { href: string; label: strin
   ],
   "ai-workflow-automation": [
     { href: "/solutions/ai-workflow-automation", label: "AI Workflow Automation" },
-    { href: "/solutions/ai-workflow-automation/for-healthcare", label: "Workflow Automation for Healthcare" },
-    { href: "/solutions/ai-workflow-automation/for-ecommerce", label: "Workflow Automation for E-commerce" },
-    { href: "/solutions/ai-workflow-automation/for-manufacturing", label: "Workflow Automation for Manufacturing" },
+    { href: "/solutions/business-process-automation", label: "Business Process Automation" },
+    { href: "/solutions/document-automation", label: "Document Automation" },
+    { href: "/solutions/invoice-automation", label: "Invoice Automation" },
   ],
   "business-process-automation": [
     { href: "/solutions/business-process-automation", label: "Business Process Automation" },
@@ -196,7 +196,7 @@ export const SERVICE_PRODUCT_LINKS: Record<string, string[]> = {
     `${PR}/ai-workflow-business-process-automation/ai-workflow-automation-software`,
     `${PR}/ai-workflow-business-process-automation/ai-task-automation`,
     `${PR}/ai-workflow-business-process-automation/enterprise-workflow-automation`,
-    `${PR}/ai-hr-recruitment/ai-employee-management-software`,
+    `${PR}/general-ai-automation/ai-integration-services`,
   ],
   "business-process-automation": [
     `${PR}/ai-workflow-business-process-automation/business-process-automation-software`,

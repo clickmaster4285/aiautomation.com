@@ -81,6 +81,12 @@ export interface ServiceContent {
   faqSchema?: boolean;
   /** Open Graph image path (1200x630). Falls back to the site default. */
   ogImage?: string;
+  /** Alt text for the Open Graph image (og:image:alt). */
+  ogImageAlt?: string;
+  /** Optional Service schema details. */
+  schema?: { serviceType?: string; areaServed?: string[] };
+  /** ISO date (YYYY-MM-DD) the content was last reviewed; emitted as WebPage dateModified. */
+  lastReviewed?: string;
   sections: Section[];
 }
 

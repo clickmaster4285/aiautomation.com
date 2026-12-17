@@ -3,14 +3,8 @@
 import Link from 'next/link';
 import { m as motion } from 'framer-motion';
 import { fadeInUp, heroFadeInUp, heroStaggerContainer, staggerContainer } from '@/components/services/Shared/animation';
-import {
-  ArrowRight,
-  BrainCircuit,
-  Code,
-  Shield,
-  BookOpen,
-  Target,
-} from 'lucide-react';
+import { ArrowRight, BrainCircuit } from 'lucide-react';
+import { APPROACH as approach, OWNERSHIP as ownership } from '@/content/about';
 import Image from 'next/image';
 import ProductLeadForm from '@/components/products/ProductLeadForm';
 import { PHONES, SALES_EMAIL, SERVICE_AREA } from '@/lib/site-contact';
@@ -29,54 +23,6 @@ import HeroCta from '@/components/shared/HeroCta';
 
 const linkClass = 'text-brand underline underline-offset-2 hover:text-ink transition-colors';
 const darkLinkClass = 'text-white underline underline-offset-2 decoration-brand hover:text-brand transition-colors';
-
-const approach = [
-  {
-    icon: <Code className="h-6 w-6 text-brand" aria-hidden="true" />,
-    title: "Build, don't just advise",
-    desc: 'We ship working systems, not strategy decks. The value is in production, not PowerPoint.',
-  },
-  {
-    icon: <Shield className="h-6 w-6 text-brand" aria-hidden="true" />,
-    title: 'Platform-honest',
-    desc: 'We recommend the right tool for your situation, even the cheaper one, even when it means less work for us.',
-  },
-  {
-    icon: <BookOpen className="h-6 w-6 text-brand" aria-hidden="true" />,
-    title: 'You own it',
-    desc: 'Transparent, documented systems with no black boxes and no lock-in. Take it in-house at any time.',
-  },
-  {
-    icon: <Target className="h-6 w-6 text-brand" aria-hidden="true" />,
-    title: 'Worth automating first',
-    desc: 'We start with the tasks that cost your team the most time or cause the most errors, and we tell you when a task is not worth automating.',
-  },
-];
-
-// Same six steps as the homepage "How we work" section (content/services/homepage.ts).
-const steps = [
-  { title: 'Discovery', desc: 'We review your current processes, tools and pain points to find the best automation opportunities.' },
-  { title: 'Strategy and mapping', desc: 'We map the workflow: triggers, decision points, actions, integrations and the points where a person approves.' },
-  { title: 'Development', desc: 'We build the automation, whether that is a workflow, an AI agent or a custom integration.' },
-  { title: 'Testing', desc: 'We test before launch, including edge cases and failure scenarios.' },
-  { title: 'Deployment', desc: 'We launch into your live environment and hand over documentation and access.' },
-  { title: 'Monitoring and improvement', desc: 'Where support after launch is part of the project, we monitor the system and refine it as your business changes.' },
-];
-
-const ownership = [
-  {
-    title: 'Yours',
-    desc: 'The workflows, custom code and integrations we build for you, the accounts they run in and the documentation that explains them. They are handed over to you.',
-  },
-  {
-    title: 'Under the provider’s terms',
-    desc: 'The platforms and AI models the system runs on, such as n8n, Make, Zapier, HubSpot or an AI model provider. You use them under that provider’s terms and pay its subscription. Neither you nor we own those products.',
-  },
-  {
-    title: 'Agreed in writing',
-    desc: 'What is included in a project, any support after launch and who looks after the system are set out before work starts.',
-  },
-];
 
 const work = [
   { href: '/services', label: 'AI automation services', desc: 'Workflow automation, AI agents, chatbots and voice agents, reporting, RPA and custom AI development.' },
@@ -220,7 +166,7 @@ export default function AboutPage({ showCaseStudy = false }: { showCaseStudy?: b
                   className="group bg-paper p-6 transition-colors duration-300 hover:bg-ink hover:text-white sm:p-8"
                 >
                   <div className="mb-5 flex h-10 w-10 items-center justify-center border border-brand/30 bg-brand/10 sm:h-12 sm:w-12">
-                    {item.icon}
+                    {item.icon && <item.icon className="h-6 w-6 text-brand" aria-hidden="true" />}
                   </div>
                   <h3 className="display mb-3 text-base sm:text-lg">{item.title}</h3>
                   <p className="text-sm leading-relaxed text-muted-foreground group-hover:text-white/70">{item.desc}</p>
@@ -228,21 +174,11 @@ export default function AboutPage({ showCaseStudy = false }: { showCaseStudy?: b
               ))}
             </div>
 
-            <motion.div variants={fadeInUp} className="mt-14 max-w-3xl md:mt-20">
-              <h3 className="display text-2xl sm:text-3xl">Every project follows the same six steps.</h3>
-              <p className="mt-3 text-base leading-relaxed text-muted-foreground">
-                You approve the plan before anything is built.
-              </p>
-            </motion.div>
-            <ol className="mt-8 grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
-              {steps.map((step, idx) => (
-                <motion.li key={step.title} variants={fadeInUp} className="bg-paper p-6 sm:p-8">
-                  <p className="eyebrow mb-2 text-brand">Step {idx + 1}</p>
-                  <h4 className="display mb-2 text-lg">{step.title}</h4>
-                  <p className="text-sm leading-relaxed text-muted-foreground">{step.desc}</p>
-                </motion.li>
-              ))}
-            </ol>
+            <motion.p variants={fadeInUp} className="mt-10 max-w-3xl text-base leading-relaxed text-muted-foreground">
+              More on each principle in{' '}
+              <Link href="/about/our-approach" className={linkClass}>our approach</Link>. Every project follows the same six steps, and you approve the plan before anything is built: see{' '}
+              <Link href="/about/our-process" className={linkClass}>our development process</Link>.
+            </motion.p>
           </motion.div>
         </div>
       </section>
@@ -362,6 +298,9 @@ export default function AboutPage({ showCaseStudy = false }: { showCaseStudy?: b
               </h2>
               <p className="text-base leading-relaxed text-white/60 sm:text-lg">
                 Many AI initiatives stall in the gap between a strategy and a system in production. We exist to close that gap: to be the partner that actually builds, that tells you the truth about what is worth doing, and that hands you something you own and understand. That is the whole point of Clickmasters.
+              </p>
+              <p className="mt-6 text-base leading-relaxed text-white/60 sm:text-lg">
+                <Link href="/about/why-clickmasters" className={darkLinkClass}>Why choose Clickmasters</Link>
               </p>
             </motion.div>
           </motion.div>

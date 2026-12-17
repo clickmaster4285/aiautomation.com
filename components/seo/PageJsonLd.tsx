@@ -11,12 +11,15 @@ export function PageJsonLd({
   name,
   description,
   path,
+  parent,
 }: {
   type?: PageType;
   /** Short page name, also used as the last breadcrumb. */
   name: string;
   description: string;
   path: string;
+  /** Optional middle breadcrumb, e.g. About for /about/our-process. */
+  parent?: { name: string; path: string };
 }) {
   const url = canonicalUrl(path);
   const graph = [
@@ -36,7 +39,8 @@ export function PageJsonLd({
       '@id': `${url}#breadcrumb`,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: canonicalUrl('/') },
-        { '@type': 'ListItem', position: 2, name, item: url },
+        ...(parent ? [{ '@type': 'ListItem', position: 2, name: parent.name, item: canonicalUrl(parent.path) }] : []),
+        { '@type': 'ListItem', position: parent ? 3 : 2, name, item: url },
       ],
     },
   ];
