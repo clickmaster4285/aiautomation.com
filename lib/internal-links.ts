@@ -146,9 +146,9 @@ export const SERVICE_SOLUTION_LINKS: Record<string, { href: string; label: strin
   ],
   "business-process-automation": [
     { href: "/solutions/business-process-automation", label: "Business Process Automation" },
-    { href: "/solutions/business-process-automation/for-healthcare", label: "Process Automation for Healthcare" },
-    { href: "/solutions/business-process-automation/for-manufacturing", label: "Process Automation for Manufacturing" },
-    { href: "/solutions/business-process-automation/for-logistics", label: "Process Automation for Logistics" },
+    { href: "/solutions/invoice-automation", label: "Invoice Automation" },
+    { href: "/solutions/document-automation", label: "Document Automation" },
+    { href: "/solutions/crm-automation", label: "CRM Automation" },
   ],
   "ai-reporting-automation": [
     { href: "/solutions/reporting-automation", label: "Reporting Automation" },
@@ -202,8 +202,8 @@ export const SERVICE_PRODUCT_LINKS: Record<string, string[]> = {
     `${PR}/ai-workflow-business-process-automation/business-process-automation-software`,
     `${PR}/ai-workflow-business-process-automation/intelligent-process-automation`,
     `${PR}/ai-hr-recruitment/ai-hr-automation`,
-    `${PR}/ai-hr-recruitment/ai-recruitment-software`,
-    `${PR}/ai-hr-recruitment/ai-resume-screening-software`,
+    `${PR}/ai-finance-accounting/ai-invoice-processing-software`,
+    `${PR}/general-ai-automation/ai-process-optimization`,
     `${PR}/ai-finance-accounting/ai-expense-management-software`,
   ],
   "robotic-process-automation": [

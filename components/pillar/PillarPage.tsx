@@ -17,8 +17,9 @@ import { headingId, toneBg, type Tone } from './shared';
 
 const pad = (n: number) => String(n).padStart(2, '0');
 
-function Body({ section, marker, tone }: { section: Section; marker: string; tone: Tone }) {
-  if (section.type === 'grid' && section.columns?.length) return <PillarTable section={section} marker={marker} tone={tone} />;
+function Body({ section, marker, tone, single }: { section: Section; marker: string; tone: Tone; single?: boolean }) {
+  if (section.type === 'grid' && section.columns?.length)
+    return <PillarTable section={section} marker={marker} tone={tone} single={single} />;
   if (section.type === 'features' || section.type === 'grid') return <PillarCards section={section} marker={marker} tone={tone} />;
   return <PillarProse section={section} marker={marker} tone={tone} />;
 }
@@ -86,7 +87,7 @@ export default function PillarPage({
               <div className="mx-auto max-w-[84vw] px-6">
                 {/* Leave the right gutter free for the contents bar from lg */}
                 <div className="lg:pr-[calc(16rem+2rem)] xl:pr-[calc(20rem+3rem)]">
-                  <Body section={section} marker={pad(i + 1)} tone={tone} />
+                  <Body section={section} marker={pad(i + 1)} tone={tone} single={data.singleTables} />
                 </div>
               </div>
             </section>
