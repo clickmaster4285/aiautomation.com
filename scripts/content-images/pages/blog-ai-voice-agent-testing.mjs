@@ -155,7 +155,7 @@ const H2 = {
 
 export default {
   slug: 'blog/ai-voice-agent-testing',
-  contentDir: 'seo-content/blog-voice-agent-testing-seo',
+  contentDir: 'content/seo-content/blog-voice-agent-testing-seo',
   images: [
     { file: 'delay.webp', heading: H2.delay, w: W, h: delay.h, svg: delay.svg,
       alt: 'Where response delay comes from: the caller stops speaking; the audio crosses the phone network; the system decides the caller has finished; speech is turned into text; the language model starts its reply, sometimes after a lookup; the reply is turned into speech; and the audio crosses the network back to the caller. The platform turn gap covers only the middle steps; the mouth-to-ear gap covers all of them.' },

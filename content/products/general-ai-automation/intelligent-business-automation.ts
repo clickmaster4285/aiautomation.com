@@ -1,6 +1,6 @@
 // content/products/general-ai-automation/intelligent-business-automation.ts
 // Copy + SEO for /products/general-ai-automation/intelligent-business-automation.
-// Rewritten 10 December 2026. Package: seo-content/products-intelligent-business-automation-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-intelligent-business-automation-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Primary keyword is "intelligent business automation", treated as a DESIGN METHOD: deciding step by step what
@@ -37,7 +37,7 @@ export const intelligentBusinessAutomationSeo: HubSeo = {
   path: INTELLIGENT_BUSINESS_AUTOMATION_PATH,
   title: 'Intelligent Business Automation, Designed | Clickmasters',
   description:
-    'Intelligent business automation designed step by step: what rules, AI and people each do, real checks instead of AI confidence, exceptions, approvals and logs.',
+    'Intelligent business automation designed step by step: what rules, AI and people each do, real checks, not AI confidence, exceptions, approvals, logs.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'General AI Automation', path: '/products/general-ai-automation' },

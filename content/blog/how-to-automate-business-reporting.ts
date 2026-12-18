@@ -1,5 +1,5 @@
 // content/blog/how-to-automate-business-reporting.ts
-// Research, keyword ownership and sources: seo-content/blog-automate-business-reporting-seo/README.md (12 Dec 2026).
+// Research, keyword ownership and sources: content/seo-content/blog-automate-business-reporting-seo/README.md (12 Dec 2026).
 // Primary keyword: "how to automate business reporting", with "automate business reporting", "business reporting
 // automation", "automate reporting process", "scheduled report delivery", "AI report summaries" and "semantic layer"
 // in body copy. "Automated business reporting" is used once in the body (the hub's keywords field lists it); "how to

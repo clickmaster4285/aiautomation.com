@@ -169,7 +169,7 @@ const H2 = {
 
 export default {
   slug: 'solutions/crm-automation',
-  contentDir: 'seo-content/crm-automation-seo',
+  contentDir: 'content/seo-content/crm-automation-seo',
   images: [
     { file: 'crm-loop.webp', heading: H2.loop, w: W, h: loop.h, svg: loop.svg,
       alt: 'The CRM automation loop: an event such as a form, email, call, meeting or payment triggers the workflow; the record is created or updated, de-duplicated and normalised; an owner and the next task are assigned; the deal stage moves when the facts say it should; discounts, large deals and exceptions pause for a person to approve; and calendar, accounting, support and chat are synced, with every action logged back to the CRM.' },

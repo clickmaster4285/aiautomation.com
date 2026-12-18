@@ -8,8 +8,8 @@
 // across healthcare organisations, the line between admin and clinical work, prior authorization and records
 // requests, the rules that shape automation (HIPAA, CMS, state AI laws, TCPA) and vendor agreements. Link to the
 // product child, do not target its terms. The /solutions/*/for-healthcare pages are noindexed.
-// See seo-content/healthcare-industry-seo/05.
-// Source package: seo-content/healthcare-industry-seo/. Diagrams: scripts/content-images/pages/healthcare-industry.mjs
+// See content/seo-content/healthcare-industry-seo/05.
+// Source package: content/seo-content/healthcare-industry-seo/. Diagrams: scripts/content-images/pages/healthcare-industry.mjs
 // Scope rules shared with the product pages: administrative and operational work only. The automation does not
 // diagnose, triage, advise on care, decide coverage or medical necessity, or answer clinical questions; those go
 // to staff and clinicians. Compliance phrasing only: we design with privacy in mind; formal compliance such as HIPAA
@@ -38,14 +38,14 @@ export const healthcare: ServiceContent = {
   ogImage: `${IMG}/og.webp`,
   title: 'AI Automation for Healthcare Organizations | Clickmasters',
   metaDescription:
-    'AI automation for healthcare: where admin work piles up, what to automate first, where the clinical line sits, and the HIPAA, CMS and state rules to build in.',
+    'AI automation for healthcare: where admin work piles up, what to automate first, where the clinical line sits, and the HIPAA, CMS and state rules.',
   keywords:
     'ai automation for healthcare, ai automation healthcare, healthcare automation, healthcare administrative automation, ai for healthcare administration, healthcare revenue cycle automation, prior authorization automation, ai for healthcare organizations',
   sections: [
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Automation for Healthcare: What to Automate First and Where the Line Is',
+      heading: 'AI Automation for Healthcare: What to Automate First, and the Limits',
       subheading:
         'Behind every visit sits a stack of administrative work: referrals to log, intake to chase, coverage to check, authorizations to prepare, claims to follow up and records requests to answer. Most of it repeats, much of it is done by phone and fax, and all of it touches sensitive data. We help healthcare organizations find where that work piles up, automate the administrative steps, and keep every clinical and coverage decision with qualified people.',
       stats: [

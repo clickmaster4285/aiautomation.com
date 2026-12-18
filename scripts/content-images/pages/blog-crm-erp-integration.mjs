@@ -148,7 +148,7 @@ const H2 = {
 
 export default {
   slug: 'blog/crm-erp-integration',
-  contentDir: 'seo-content/blog-crm-erp-integration-seo',
+  contentDir: 'content/seo-content/blog-crm-erp-integration-seo',
   images: [
     { file: 'ownership.webp', heading: H2.own, w: W, h: ownership.h, svg: ownership.svg,
       alt: 'One owner for each piece of data in a CRM and ERP integration: the CRM owns leads, contacts, deals and quotes, which flow to the ERP as customer accounts and sales orders when a deal is won; the ERP owns products and prices, stock levels, invoices and payments, which flow to the CRM as read-only price lists, stock and an account summary; each row is one-way, and two-way sync is kept to the few fields both teams edit.' },

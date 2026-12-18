@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-resume-screening-software',
-  contentDir: 'seo-content/products-ai-resume-screening-software-seo',
+  contentDir: 'content/seo-content/products-ai-resume-screening-software-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI resume screening software explained by Clickmasters: scoring, ranking and knockout questions compared with a workflow where people set criteria and read every application' },

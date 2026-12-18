@@ -1,5 +1,5 @@
 // content/blog/lead-qualification-questions.ts
-// Research, keyword ownership and sources: seo-content/blog-lead-generation-topic-seo/README.md (15 Dec 2026).
+// Research, keyword ownership and sources: content/seo-content/blog-lead-generation-topic-seo/README.md (15 Dec 2026).
 // Primary keyword: "lead qualification questions" (with "inbound lead qualification questions", "sales qualifying
 // questions", "BANT questions", "lead qualification checklist", "chatbot lead qualification questions", "how to qualify
 // inbound leads", "how to disqualify a lead", "AI to human handoff").

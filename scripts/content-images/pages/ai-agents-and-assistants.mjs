@@ -182,7 +182,7 @@ const H2 = {
 
 export default {
   slug: 'services/ai-agents-and-assistants',
-  contentDir: 'seo-content/ai-agents-and-assistants-seo',
+  contentDir: 'content/seo-content/ai-agents-and-assistants-seo',
   images: [
     { file: 'services-map.webp', heading: H2.map, w: W, h: servicesMap.h, svg: servicesMap.svg,
       alt: 'Map of the five AI agent and assistant services and when each one leads: AI chatbots when people ask in writing, AI voice agents when people phone you, AI knowledge assistants when staff hunt for answers in documents, AI agent development when the work needs actions in your systems, and customer support automation when tickets pile up.' },

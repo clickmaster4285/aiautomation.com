@@ -1,6 +1,6 @@
 // content/blog/vendor-onboarding-automation.ts
 // Research, keyword ownership and sources: VENDOR_ONBOARDING_AUTOMATION_SEO_AUDIT.md (repo root, 16 Dec 2026) and
-// seo-content/blog-vendor-onboarding-automation-seo/ (02 competitors, 03 keywords, 06 evidence A and B, fact check, 10 images).
+// content/seo-content/blog-vendor-onboarding-automation-seo/ (02 competitors, 03 keywords, 06 evidence A and B, fact check, 10 images).
 // Primary keyword: "vendor onboarding automation" (secondary: "supplier onboarding automation"). Angle: a controlled
 // workflow from internal request to an active supplier record. Submitted is not verified; verified is not approved;
 // approved is not active. Covers classification, risk-based requirements, data validation vs evidence verification,

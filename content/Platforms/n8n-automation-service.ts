@@ -3,8 +3,8 @@
 // Primary keyword: "n8n automation services", with "n8n experts", "n8n developers", "n8n consultant",
 // "n8n agency" and "self-hosted n8n setup". The /solutions/*/with-n8n pages keep their job-specific terms
 // (AI workflow, document and reporting automation with n8n); the platform comparison belongs to
-// /blog/n8n-vs-zapier-vs-make. Link to them; do not target them. See seo-content/n8n-automation-seo/05.
-// Source package: seo-content/n8n-automation-seo/. Diagrams: scripts/content-images/pages/n8n-automation.mjs
+// /blog/n8n-vs-zapier-vs-make. Link to them; do not target them. See content/seo-content/n8n-automation-seo/05.
+// Source package: content/seo-content/n8n-automation-seo/. Diagrams: scripts/content-images/pages/n8n-automation.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results,
 // partner tiers or certifications. n8n facts are dated and sourced in file 06; n8n changes its plans,
 // versions and security releases often, so re-check them before relying on them.
@@ -35,7 +35,7 @@ export const n8nAutomationService: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'n8n Automation Services: Workflows and AI Agents Built, Secured and Looked After by n8n Experts',
+      heading: 'n8n Automation Services: Workflows and AI Agents Built and Secured',
       subheading:
         'n8n gives you more control than most automation tools: code where you need it, AI agents with your own tools, pricing per workflow run rather than per step, and the option to run it on servers you control. That control comes with responsibilities that quick builds skip, from error workflows and credentials to hosting, licensing and security updates. Our n8n automation services cover the whole job: choosing between n8n Cloud and self-hosting, building workflows that fail safely, taking over instances that have grown messy, and keeping them patched and running after launch.',
       stats: [

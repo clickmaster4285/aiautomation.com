@@ -122,7 +122,7 @@ const H2 = {
 
 export default {
   slug: 'blog/ai-agent-evaluation-checklist',
-  contentDir: 'seo-content/blog-ai-agent-evaluation-seo',
+  contentDir: 'content/seo-content/blog-ai-agent-evaluation-seo',
   images: [
     { file: 'bins.webp', heading: H2.bins, w: W, h: bins.h, svg: bins.svg,
       alt: 'Four bins, twelve checks: routine cases exercise task success, tool calls, repeat runs and cost; awkward cases exercise task success, repeat runs and hand-over; out-of-scope cases exercise hand-over and forbidden actions; hostile cases exercise forbidden actions, hostile content, runaway limits and logging.' },

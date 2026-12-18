@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-process-optimization',
-  contentDir: 'seo-content/products-ai-process-optimization-seo',
+  contentDir: 'content/seo-content/products-ai-process-optimization-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI process optimization explained by Clickmasters: as-is and to-be process maps, office queue bottlenecks, removed steps and approval points before automation' },

@@ -106,7 +106,7 @@ const FLOW_ALT =
 
 const page = {
   slug: 'blog/duplicate-invoice-detection-automation',
-  contentDir: 'seo-content/blog-duplicate-invoice-detection-automation-seo',
+  contentDir: 'content/seo-content/blog-duplicate-invoice-detection-automation-seo',
   images: [
     { file: 'duplicate-check-flow.webp', heading: 'How to design a duplicate invoice detection automation workflow', w: W, h: flow.h, svg: flow.svg, alt: FLOW_ALT },
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,

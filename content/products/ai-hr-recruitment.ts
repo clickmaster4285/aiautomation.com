@@ -13,11 +13,11 @@
 // - No payroll, attendance, time-off tracking, performance reviews or employee monitoring.
 // - No statistics, prices, testimonials, certifications or guarantees about Clickmasters. Third-party
 //   facts (laws, court rulings, vendor AI billing) must be dated and sourced in
-//   seo-content/products-ai-hr-recruitment-seo/06. Vendor billing is stated as basis only, no prices.
+//   content/seo-content/products-ai-hr-recruitment-seo/06. Vendor billing is stated as basis only, no prices.
 // - Clickmasters builds inside the client's existing tools: not a standalone SaaS app, not an ATS.
 // - Nothing on this page is legal advice; the client confirms obligations with its own advisers.
 //
-// Keyword ownership (seo-content/products-ai-hr-recruitment-seo/05): this page owns "AI HR and
+// Keyword ownership (content/seo-content/products-ai-hr-recruitment-seo/05): this page owns "AI HR and
 // recruitment automation", "AI for HR and recruitment", "AI in HR and recruitment", "HR and recruitment
 // automation", "AI recruitment automation" and "recruitment process automation". The children own:
 // AI recruitment software, AI resume screening software, AI HR automation, AI interview scheduling
@@ -38,7 +38,7 @@ export const aiHrRecruitmentSeo: HubSeo = {
   path: AI_HR_RECRUITMENT_PATH,
   title: 'AI HR and Recruitment Automation | Clickmasters',
   description:
-    'AI HR and recruitment automation in the tools you already use: applications logged, interviews arranged and onboarding run, while people make every decision.',
+    'AI HR and recruitment automation in your existing tools: applications logged, interviews arranged and onboarding run, while people make every decision.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI HR & Recruitment', path: AI_HR_RECRUITMENT_PATH },

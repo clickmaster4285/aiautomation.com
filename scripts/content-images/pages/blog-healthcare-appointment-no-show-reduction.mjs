@@ -106,7 +106,7 @@ const FLOW_ALT =
 
 const page = {
   slug: 'blog/healthcare-appointment-no-show-reduction',
-  contentDir: 'seo-content/blog-healthcare-appointment-no-show-reduction-seo',
+  contentDir: 'content/seo-content/blog-healthcare-appointment-no-show-reduction-seo',
   images: [
     { file: 'attendance-flow.webp', heading: 'How an automated appointment reminder workflow works', w: W, h: flow.h, svg: flow.svg, alt: FLOW_ALT },
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,

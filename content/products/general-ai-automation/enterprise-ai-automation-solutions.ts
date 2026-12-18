@@ -1,6 +1,6 @@
 // content/products/general-ai-automation/enterprise-ai-automation-solutions.ts
 // Copy + SEO for /products/general-ai-automation/enterprise-ai-automation-solutions.
-// Rewritten 9 December 2026. Package: seo-content/products-enterprise-ai-automation-solutions-seo (01–11).
+// Rewritten 9 December 2026. Package: content/seo-content/products-enterprise-ai-automation-solutions-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Angle: enterprise AI automation run as a program: intake and portfolio scoring, a center of excellence, the

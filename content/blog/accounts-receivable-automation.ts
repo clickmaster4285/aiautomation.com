@@ -1,6 +1,6 @@
 // content/blog/accounts-receivable-automation.ts
 // Research, keyword ownership and sources: ACCOUNTS_RECEIVABLE_AUTOMATION_BLOG_SEO_AUDIT.md (repo root, 17 Dec 2026)
-// and seo-content/blog-accounts-receivable-automation-seo/ (02 competitors, 03 keywords, 06 evidence, fact check).
+// and content/seo-content/blog-accounts-receivable-automation-seo/ (02 competitors, 03 keywords, 06 evidence, fact check).
 // Primary keyword: "accounts receivable automation" (informational with commercial investigation). Angle: the whole
 // invoice-to-cash path, not just reminders: status-checked reminders with stop rules, replies as a stage, a matching
 // ladder for cash application (exact, tolerance, AI-suggested, person), receipt vs settlement vs reconciliation, and
@@ -46,7 +46,7 @@ const EU_DIRECTIVE = 'https://www.legislation.gov.uk/eudr/2011/7/article/3/adopt
 
 export const accountsReceivableAutomation: BlogArticle = {
   slug: 'accounts-receivable-automation',
-  title: 'Accounts Receivable Automation Guide | ClickMasters',
+  title: 'Accounts Receivable Automation Guide | Clickmasters',
   metaDescription:
     'Accounts receivable automation from invoice delivery to reconciliation: status-checked reminders, reply routing, cash application, metrics and controls.',
   keywords:

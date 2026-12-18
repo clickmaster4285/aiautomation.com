@@ -106,7 +106,7 @@ const FLOW_ALT =
 
 const page = {
   slug: 'blog/ai-three-way-invoice-matching',
-  contentDir: 'seo-content/blog-ai-three-way-invoice-matching-seo',
+  contentDir: 'content/seo-content/blog-ai-three-way-invoice-matching-seo',
   images: [
     { file: 'three-way-match-flow.webp', heading: 'How automated three-way matching works', w: W, h: flow.h, svg: flow.svg, alt: FLOW_ALT },
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,

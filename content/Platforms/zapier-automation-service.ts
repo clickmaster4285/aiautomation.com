@@ -3,8 +3,8 @@
 // Primary keyword: "Zapier automation services", with "Zapier experts", "Zapier consultant" and "Zapier agency".
 // "Zapier workflow automation" belongs to /solutions/ai-workflow-automation/with-zapier, and the
 // platform comparison to /blog/n8n-vs-zapier-vs-make. Link to them; do not target them.
-// See seo-content/zapier-automation-seo/05-cannibalization-audit.md.
-// Source package: seo-content/zapier-automation-seo/. Diagrams: scripts/content-images/pages/zapier-automation.mjs
+// See content/seo-content/zapier-automation-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/zapier-automation-seo/. Diagrams: scripts/content-images/pages/zapier-automation.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results,
 // partner tiers or certifications. Zapier facts are dated and sourced in file 06; Zapier changes its plans
 // often, so re-check them before relying on them.
@@ -35,7 +35,7 @@ export const zapierAutomationService: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'Zapier Automation Services: Zaps Built, Fixed and Looked After by Zapier Experts',
+      heading: 'Zapier Automation Services: Zaps Built, Fixed and Looked After',
       subheading:
         'Zapier makes it easy to connect two apps. It is harder to run forty Zaps that nobody fully understands, that fail without telling anyone and that use more tasks than they need to. Our Zapier automation services cover the whole job: mapping the process, building Zaps with proper error handling, cleaning up accounts that have grown messy, and keeping them running after launch, all in your own Zapier account.',
       stats: [

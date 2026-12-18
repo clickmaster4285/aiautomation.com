@@ -169,7 +169,7 @@ const H2 = {
 
 export default {
   slug: 'services/ai-knowledge-assistants',
-  contentDir: 'seo-content/ai-knowledge-assistants-seo',
+  contentDir: 'content/seo-content/ai-knowledge-assistants-seo',
   images: [
     { file: 'assistant-anatomy.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg,
       alt: 'How a permission-aware knowledge assistant answers: approved sources such as SharePoint, Google Drive and Confluence are indexed with titles, dates and owners; a staff member asks in Slack or Teams; the assistant checks what that person is allowed to open, searches only those passages, answers with links to the sources, says "not documented" and names the topic owner when nothing fits, and logs questions for review.' },

@@ -209,7 +209,7 @@ const H2 = {
 
 export default {
   slug: 'solutions/ai-agents',
-  contentDir: 'seo-content/ai-agents-solution-seo',
+  contentDir: 'content/seo-content/ai-agents-solution-seo',
   images: [
     { file: 'agent-loop.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg, alt: ALT.anatomy },
     { file: 'task-fit.webp', heading: H2.fit, w: W, h: fit.h, svg: fit.svg, alt: ALT.fit },

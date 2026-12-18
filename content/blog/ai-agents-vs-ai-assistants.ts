@@ -1,5 +1,5 @@
 // content/blog/ai-agents-vs-ai-assistants.ts
-// Research, keyword ownership and sources: seo-content/blog-ai-agents-vs-ai-assistants-seo/README.md (11 Dec 2026).
+// Research, keyword ownership and sources: content/seo-content/blog-ai-agents-vs-ai-assistants-seo/README.md (11 Dec 2026).
 // Primary keyword: "AI agents vs AI assistants". Supports /services/ai-agents-and-assistants (commercial owner).
 // Do NOT target "AI agent development (services)", "AI agents for business", "AI agent vs chatbot" as a primary,
 // "enterprise / autonomous / multi-agent" or "AI virtual assistant": other pages own them; link instead.

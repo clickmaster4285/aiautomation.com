@@ -1,5 +1,5 @@
 // content/blog/how-to-scope-an-ai-project.ts
-// Research, keyword ownership and sources: seo-content/blog-custom-ai-development-topic-seo/README.md (15 Dec 2026).
+// Research, keyword ownership and sources: content/seo-content/blog-custom-ai-development-topic-seo/README.md (15 Dec 2026).
 // Primary keyword: "how to scope an AI project" (with "AI project brief template", "AI project scope template", "how to
 // scope an AI development project", "AI project requirements", "acceptance criteria for AI projects", "AI scope of work",
 // "success criteria for AI projects").

@@ -106,7 +106,7 @@ const FLOW_ALT =
 
 const page = {
   slug: 'blog/contract-obligation-tracking',
-  contentDir: 'seo-content/blog-contract-obligation-tracking-seo',
+  contentDir: 'content/seo-content/blog-contract-obligation-tracking-seo',
   images: [
     { file: 'obligation-flow.webp', heading: 'An automated contract obligation tracking workflow', w: W, h: flow.h, svg: flow.svg, alt: FLOW_ALT },
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,

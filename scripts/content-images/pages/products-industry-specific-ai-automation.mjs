@@ -31,7 +31,7 @@ const og = {
 
 export default {
   slug: 'products/industry-specific-ai-automation',
-  contentDir: 'seo-content/products-industry-specific-ai-automation-seo',
+  contentDir: 'content/seo-content/products-industry-specific-ai-automation-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'Industry-Specific AI Solutions by Clickmasters: the same automation building blocks configured for each sector’s data, approval points, core systems and rules, with people making the decisions.' },

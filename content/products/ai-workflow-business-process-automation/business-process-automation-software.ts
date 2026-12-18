@@ -1,6 +1,6 @@
 // content/products/ai-workflow-business-process-automation/business-process-automation-software.ts
 // Copy + SEO for /products/ai-workflow-business-process-automation/business-process-automation-software.
-// Rewritten 11 December 2026. Package: seo-content/products-business-process-automation-software-seo (01–11).
+// Rewritten 11 December 2026. Package: content/seo-content/products-business-process-automation-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Focus is what process-level BPA software does that app-connector tools do not: process models, human task
@@ -33,7 +33,7 @@ export const businessProcessAutomationSoftwareSeo: HubSeo = {
   path: BUSINESS_PROCESS_AUTOMATION_SOFTWARE_PATH,
   title: 'Business Process Automation Software Guide | Clickmasters',
   description:
-    'Business process automation software for processes that run for days: human tasks, deadlines and escalation, running versions, case records and audit trails.',
+    'Business process automation software for processes that run for days: human tasks, deadlines, escalation, running versions, case records, audit trails.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI Workflow & Business Process Automation', path: '/products/ai-workflow-business-process-automation' },
@@ -87,7 +87,7 @@ export const businessProcessAutomationSoftware: ProductPageContent = {
 
   hero: {
     badge: 'Business Process Automation Software',
-    heading: 'Business Process Automation Software for Processes That Take Days, Not Seconds',
+    heading: 'Business Process Automation Software for Processes That Take Days',
     accentWords: 4,
     subheading:
       'Onboarding a client, approving an invoice and starting a new employee all take days or weeks, involve several people and must leave a record. Connector tools move data between apps in seconds; they struggle with work that waits. This guide explains what process-level software adds, when you need it and how we choose.',

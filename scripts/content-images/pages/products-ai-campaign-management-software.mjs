@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-campaign-management-software',
-  contentDir: 'seo-content/products-ai-campaign-management-software-seo',
+  contentDir: 'content/seo-content/products-ai-campaign-management-software-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI campaign management software explained by Clickmasters: one campaign record, UTM naming, approvals with claims checks, launch checks and cross-channel reporting' },

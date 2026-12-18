@@ -1,5 +1,5 @@
 // content/blog/inbound-lead-funnel-audit.ts
-// Research, keyword ownership and sources: seo-content/blog-inbound-lead-funnel-audit-seo/README.md (12 Dec 2026).
+// Research, keyword ownership and sources: content/seo-content/blog-inbound-lead-funnel-audit-seo/README.md (12 Dec 2026).
 // Primary keyword: "inbound lead funnel audit", with "lead funnel audit", "lead response time audit", "lead routing
 // audit", "lead source tracking", "inbound lead qualification" (never with "AI" in headings) and "lead follow-up
 // process". Supports /services/ai-lead-generation.

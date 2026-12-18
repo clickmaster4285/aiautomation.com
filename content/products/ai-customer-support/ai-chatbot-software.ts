@@ -1,6 +1,6 @@
 // content/products/ai-customer-support/ai-chatbot-software.ts
 // Copy + SEO for /products/ai-customer-support/ai-chatbot-software.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-chatbot-software-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-chatbot-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Primary keyword is "AI chatbot software", covered as the SOFTWARE DECISION: kinds of software, features to
@@ -40,7 +40,7 @@ export const aiChatbotSoftwareSeo: HubSeo = {
   path: AI_CHATBOT_SOFTWARE_PATH,
   title: 'AI Chatbot Software: How to Choose It | Clickmasters',
   description:
-    'AI chatbot software compared by type and features: how vendors count a billed resolution, data and handoff checks, the website widget, WhatsApp and a trial.',
+    'AI chatbot software compared by type and features: how vendors count a billed resolution, data and handoff checks, website widget, WhatsApp and a trial.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI Customer Support', path: '/products/ai-customer-support' },

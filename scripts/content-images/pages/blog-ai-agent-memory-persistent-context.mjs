@@ -155,7 +155,7 @@ const ARCH_ALT =
 
 const page = {
   slug: 'blog/ai-agent-memory-persistent-context',
-  contentDir: 'seo-content/blog-ai-agent-memory-persistent-context-seo',
+  contentDir: 'content/seo-content/blog-ai-agent-memory-persistent-context-seo',
   images: [
     { file: 'memory-lifecycle.webp', heading: 'How persistent AI agent memory works', w: W, h: lifecycle.h, svg: lifecycle.svg, alt: LIFECYCLE_ALT },
     { file: 'memory-architecture.webp', heading: 'Designing an AI agent memory architecture', w: W, h: architecture.h, svg: architecture.svg, alt: ARCH_ALT },

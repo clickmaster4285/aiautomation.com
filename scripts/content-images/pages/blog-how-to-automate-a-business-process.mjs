@@ -205,7 +205,7 @@ const H2 = {
 
 export default {
   slug: 'blog/how-to-automate-a-business-process',
-  contentDir: 'seo-content/blog-how-to-automate-business-processes-seo',
+  contentDir: 'content/seo-content/blog-how-to-automate-business-processes-seo',
   images: [
     { file: 'steps.webp', heading: H2.steps, w: W, h: steps.h, svg: steps.svg,
       alt: 'The nine steps to automate a business process: 1 write down how it runs today; 2 outcome, owner and done; 3 remove steps; 4 rules and exceptions; 5 choose where it runs; 6 build in small pieces; 7 test with real cases and run in parallel; 8 monitor after go-live; 9 document and hand over. Change requests go back to the owner and re-enter at step 4.' },

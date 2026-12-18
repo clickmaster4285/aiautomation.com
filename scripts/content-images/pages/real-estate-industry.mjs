@@ -196,7 +196,7 @@ const H2 = {
 
 export default {
   slug: 'industries/ai-automation-for-real-estate',
-  contentDir: 'seo-content/real-estate-industry-seo',
+  contentDir: 'content/seo-content/real-estate-industry-seo',
   images: [
     { file: 'deal-anatomy.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg, alt: ALT.anatomy },
     { file: 'first-automation.webp', heading: H2.first, w: W, h: first.h, svg: first.svg, alt: ALT.first },

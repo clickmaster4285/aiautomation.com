@@ -182,7 +182,7 @@ const H2 = {
 
 export default {
   slug: 'services/data-and-integration',
-  contentDir: 'seo-content/data-and-integration-seo',
+  contentDir: 'content/seo-content/data-and-integration-seo',
   images: [
     { file: 'services-map.webp', heading: H2.map, w: W, h: servicesMap.h, svg: servicesMap.svg,
       alt: 'How data moves in a connected business: documents such as invoices, forms and contracts go through document automation, apps such as CRM, e-commerce and helpdesk are kept in step by integrations, and AI models connect through AI integration services, all writing into an agreed system of record with validation, logs and human review underneath.' },

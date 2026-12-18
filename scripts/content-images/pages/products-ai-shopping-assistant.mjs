@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-shopping-assistant',
-  contentDir: 'seo-content/products-ai-shopping-assistant-seo',
+  contentDir: 'content/seo-content/products-ai-shopping-assistant-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI shopping assistant explained by Clickmasters: answers from your catalog and policies, sizing, discounts, order status, AI disclosure, costs and measurement' },

@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-employee-management-software',
-  contentDir: 'seo-content/products-ai-employee-management-software-seo',
+  contentDir: 'content/seo-content/products-ai-employee-management-software-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI employee management software by Clickmasters: one employee record in the HR system driving joiner, mover and leaver steps across identity, apps and team tasks, with HR approving.' },

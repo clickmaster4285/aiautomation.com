@@ -1,6 +1,6 @@
 // content/products/ai-marketing-automation/ai-marketing-automation-software.ts
 // Copy + SEO for /products/ai-marketing-automation/ai-marketing-automation-software.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-marketing-automation-software-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-marketing-automation-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Focus is the SOFTWARE decision and running it: kinds of marketing automation software, AI features and the data
@@ -31,7 +31,7 @@ export const aiMarketingAutomationSoftwareSeo: HubSeo = {
   path: AI_MARKETING_AUTOMATION_SOFTWARE_PATH,
   title: 'Choosing AI Marketing Automation Software | Clickmasters',
   description:
-    'How to choose AI marketing automation software: AI features and the data they need, CRM sync, billing by contacts, user permissions, migration and data export.',
+    'How to choose AI marketing automation software: AI features and their data needs, CRM sync, billing by contacts, permissions, migration and export.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI Marketing Automation', path: '/products/ai-marketing-automation' },

@@ -1,6 +1,6 @@
 // content/products/ai-hr-recruitment/ai-employee-management-software.ts
 // Copy + SEO for /products/ai-hr-recruitment/ai-employee-management-software.
-// Rewritten 9 December 2026. Package: seo-content/products-ai-employee-management-software-seo (01–11).
+// Rewritten 9 December 2026. Package: content/seo-content/products-ai-employee-management-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Angle: the employee record and lifecycle, built around the HR system the client already uses. The HR

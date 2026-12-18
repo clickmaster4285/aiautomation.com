@@ -1,7 +1,6 @@
 // Inline renderer for solution copy: **bold** → <strong>, [text](/path) → <Link>.
 // Anything else renders as plain text, so literal "**" never reaches the page.
 import Link from 'next/link';
-import { Fragment } from 'react';
 import { isNoindexHref } from '@/lib/solution-indexing';
 
 // **bold**, ==keyword highlight== (lib/inline-links-core emphasizeKeyword) and [anchor](/path) links.
@@ -14,7 +13,9 @@ export function RichText({ text, linkClassName }: { text?: string | null; linkCl
   let key = 0;
   for (const m of text.matchAll(TOKEN)) {
     const start = m.index!;
-    if (start > last) nodes.push(<Fragment key={key++}>{text.slice(last, start)}</Fragment>);
+    // Plain text goes in as a bare string: strings need no key, and a Fragment per run of text added
+    // about 35 bytes each to the page's inline React payload (18 Dec 2026, page-weight ticket T7).
+    if (start > last) nodes.push(text.slice(last, start));
     const tok = m[0];
     if (tok.startsWith('==')) {
       // The page's primary keyword: bold, same colour as the surrounding text.
@@ -27,7 +28,7 @@ export function RichText({ text, linkClassName }: { text?: string | null; linkCl
     } else {
       const [, label, href] = tok.match(/^\[([^\]]+)\]\(([^)]+)\)$/)!;
       // Links to noindex pages (for-<industry>) keep their words as plain text.
-      if (isNoindexHref(href)) nodes.push(<Fragment key={key++}>{label}</Fragment>);
+      if (isNoindexHref(href)) nodes.push(label);
       else nodes.push(
         <Link
           key={key++}
@@ -43,7 +44,9 @@ export function RichText({ text, linkClassName }: { text?: string | null; linkCl
     }
     last = start + tok.length;
   }
-  if (last < text.length) nodes.push(<Fragment key={key++}>{text.slice(last)}</Fragment>);
+  if (last < text.length) nodes.push(text.slice(last));
+  // Text with no markup (most strings) renders as the string itself, with no wrapper at all.
+  if (nodes.length === 1 && typeof nodes[0] === 'string') return nodes[0];
   return <>{nodes}</>;
 }
 

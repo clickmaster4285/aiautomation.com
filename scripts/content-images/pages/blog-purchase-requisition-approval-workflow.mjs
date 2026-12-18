@@ -104,7 +104,7 @@ const og = {
 
 const page = {
   slug: 'blog/purchase-requisition-approval-workflow',
-  contentDir: 'seo-content/blog-purchase-requisition-approval-workflow-seo',
+  contentDir: 'content/seo-content/blog-purchase-requisition-approval-workflow-seo',
   images: [
     { file: 'approval-flow.webp', heading: 'What is a purchase requisition approval workflow?', w: W, h: flow.h, svg: flow.svg,
       alt: 'Purchase requisition approval flow: six steps from a submitted request to a purchase order hand-off, each with its exit path, such as returning incomplete requests, adding approvers for budget or supplier risk, backup approvers, escalation of overdue requests and closing rejected ones.' },

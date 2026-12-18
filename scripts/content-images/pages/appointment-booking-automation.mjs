@@ -191,7 +191,7 @@ const H2 = {
 
 export default {
   slug: 'solutions/appointment-booking-automation',
-  contentDir: 'seo-content/appointment-booking-automation-seo',
+  contentDir: 'content/seo-content/appointment-booking-automation-seo',
   images: [
     { file: 'booking-lifecycle.webp', heading: H2.lifecycle, w: W, h: lifecycle.h, svg: lifecycle.svg, alt: ALT.lifecycle },
     { file: 'readiness-questions.webp', heading: H2.readiness, w: W, h: readiness.h, svg: readiness.svg, alt: ALT.readiness },

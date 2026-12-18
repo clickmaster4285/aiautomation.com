@@ -1,6 +1,6 @@
 // content/products/ai-marketing-automation/ai-social-media-automation.ts
 // Copy + SEO for /products/ai-marketing-automation/ai-social-media-automation.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-social-media-automation-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-social-media-automation-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Focus is AI in social media work: drafting and repurposing, scheduling and publishing through tools and platform

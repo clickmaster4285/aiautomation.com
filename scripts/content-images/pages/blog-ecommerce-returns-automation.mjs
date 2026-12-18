@@ -106,7 +106,7 @@ const FLOW_ALT =
 
 const page = {
   slug: 'blog/ecommerce-returns-automation',
-  contentDir: 'seo-content/blog-ecommerce-returns-automation-seo',
+  contentDir: 'content/seo-content/blog-ecommerce-returns-automation-seo',
   images: [
     { file: 'returns-workflow.webp', heading: 'The returns workflow from request to resolution', w: W, h: flow.h, svg: flow.svg, alt: FLOW_ALT },
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,

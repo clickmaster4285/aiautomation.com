@@ -1,6 +1,6 @@
 // content/products/ai-finance-accounting/ai-bookkeeping-software.ts
 // Copy + SEO for /products/ai-finance-accounting/ai-bookkeeping-software.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-bookkeeping-software-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-bookkeeping-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Primary keyword is "AI bookkeeping software", covered as CHOOSING AND RUNNING it in a small business: what
@@ -41,7 +41,7 @@ export const aiBookkeepingSoftwareSeo: HubSeo = {
   path: AI_BOOKKEEPING_SOFTWARE_PATH,
   title: 'AI Bookkeeping Software, Chosen and Checked | Clickmasters',
   description:
-    'AI bookkeeping software explained: what QuickBooks, Xero and receipt tools categorise, bank rules vs AI, what it gets wrong, a monthly check and the MTD rules.',
+    'AI bookkeeping software explained: what QuickBooks, Xero and receipt tools categorise, bank rules vs AI, common errors, a monthly check and MTD rules.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI Finance & Accounting', path: '/products/ai-finance-accounting' },

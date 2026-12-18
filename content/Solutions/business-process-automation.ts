@@ -7,8 +7,8 @@
 // Not targeted here (link, do not target): "business process automation services" (/services/business-process-automation),
 // "business process automation software" (/products/ai-workflow-business-process-automation/business-process-automation-software),
 // "enterprise workflow automation", "intelligent process automation", single AI workflows (/solutions/ai-workflow-automation), RPA.
-// See seo-content/business-process-automation-solution-seo/05-cannibalization-audit.md.
-// Source package: seo-content/business-process-automation-solution-seo/. Diagrams: scripts/content-images/pages/business-process-automation-solution.mjs
+// See content/seo-content/business-process-automation-solution-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/business-process-automation-solution-seo/. Diagrams: scripts/content-images/pages/business-process-automation-solution.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or guarantees.
 // Laws, platform features and research figures are dated and sourced in file 06; re-check them before relying on them.
 import type { ServiceContent, SolutionPageContent } from '@/content/type';
@@ -41,7 +41,7 @@ const pillar: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'Business Process Automation: Examples by Department and How to Choose Your First Process',
+      heading: 'Business Process Automation Examples by Department, and Where to Start',
       subheading:
         'Business process automation runs a whole process from request to record across the teams and systems it touches: a new starter set up in HR, IT and payroll, a month-end close, an order taken from quote to cash. It replaces emails, spreadsheets and re-keying with agreed hand-offs, approvals and system updates, while people keep the decisions. This page shows examples by department, how to choose and map the first process, and the controls to keep.',
       stats: [

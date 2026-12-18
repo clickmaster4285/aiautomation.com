@@ -1,5 +1,5 @@
 // content/blog/prepare-documents-for-ai-knowledge-base.ts
-// Research, keyword ownership and sources: seo-content/blog-knowledge-assistants-topic-seo/README.md (15 Dec 2026).
+// Research, keyword ownership and sources: content/seo-content/blog-knowledge-assistants-topic-seo/README.md (15 Dec 2026).
 // Primary keyword: "prepare documents for AI knowledge base" (with "how to prepare documents for an AI knowledge
 // assistant", "prepare documents for RAG", "knowledge base cleanup for AI", "prepare SharePoint content for Copilot",
 // "AI-ready documents", "scanned PDFs AI knowledge base", "knowledge base metadata for AI").

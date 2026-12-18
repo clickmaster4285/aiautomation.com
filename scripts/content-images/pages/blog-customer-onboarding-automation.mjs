@@ -98,7 +98,7 @@ const og = {
 
 export default {
   slug: 'blog/customer-onboarding-automation',
-  contentDir: 'seo-content/blog-customer-onboarding-automation-seo',
+  contentDir: 'content/seo-content/blog-customer-onboarding-automation-seo',
   images: [
     { file: 'workflow.webp', heading: 'Map the customer onboarding workflow, stage by stage', w: W, h: workflow.h, svg: workflow.svg,
       alt: 'A customer onboarding workflow in eleven stages, from a won deal or signed agreement to the first delivery milestone, showing the information each stage passes to the next.' },

@@ -8,12 +8,12 @@
 //   Do NOT add SMS, social DMs, multilingual support or sentiment analysis — not stated.
 // - No statistics, prices, testimonials or guarantees about Clickmasters. Third-party facts
 //   (research, laws, vendor billing) must be dated and sourced in
-//   seo-content/products-ai-customer-support-seo/06.
+//   content/seo-content/products-ai-customer-support-seo/06.
 // - It is a system Clickmasters builds on the client's help desk and channels — not a standalone SaaS app.
 // - AI never decides refunds, exceptions, complaints or anything with legal or financial effect;
 //   the customer can always reach a person (same policy as /solutions/customer-support-automation).
 //
-// Keyword ownership (seo-content/products-ai-customer-support-seo/05): this page owns "AI customer
+// Keyword ownership (content/seo-content/products-ai-customer-support-seo/05): this page owns "AI customer
 // support", "AI customer support automation", "automated customer support" and "AI customer support
 // system/platform". The five child pages own their own terms (AI customer support software, AI chatbot
 // software, AI virtual assistant, AI customer service automation, AI voice agent); the solution hub owns

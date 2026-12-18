@@ -88,14 +88,14 @@ export default function TermsConditionsPage() {
             <motion.div variants={fadeUp}>
               <h2 className="text-2xl font-bold text-gray-900 mb-4">1. Acceptance of Terms</h2>
               <p className="text-gray-600 leading-relaxed">
-                By accessing or using ClickMasters AI Automation&apos;s website and services, you agree to be bound by these Terms and Conditions. If you do not agree to these terms, please do not use our services.
+                By accessing or using Clickmasters AI Automation&apos;s website and services, you agree to be bound by these Terms and Conditions. If you do not agree to these terms, please do not use our services.
               </p>
             </motion.div>
 
             <motion.div variants={fadeUp} className="mt-10">
               <h2 className="text-2xl font-bold text-gray-900 mb-4">2. Services</h2>
               <p className="text-gray-600 leading-relaxed">
-                ClickMasters AI Automation provides AI automation, chatbot development, and business process automation services. We reserve the right to modify, suspend, or discontinue any service at any time without notice.
+                Clickmasters AI Automation provides AI automation, chatbot development, and business process automation services. We reserve the right to modify, suspend, or discontinue any service at any time without notice.
               </p>
               <ul className="space-y-2 mt-3">
                 <li className="flex items-start gap-3">
@@ -120,7 +120,7 @@ export default function TermsConditionsPage() {
             <motion.div variants={fadeUp} className="mt-10">
               <h2 className="text-2xl font-bold text-gray-900 mb-4">3. Intellectual Property</h2>
               <p className="text-gray-600 leading-relaxed">
-                All content, materials, and intellectual property on this website are owned by ClickMasters AI Automation. You may not reproduce, distribute, or create derivative works without our explicit permission.
+                All content, materials, and intellectual property on this website are owned by Clickmasters AI Automation. You may not reproduce, distribute, or create derivative works without our explicit permission.
               </p>
               <ul className="space-y-2 mt-3">
                 <li className="flex items-start gap-3">
@@ -129,7 +129,7 @@ export default function TermsConditionsPage() {
                 </li>
                 <li className="flex items-start gap-3">
                   <AlertCircle className="h-5 w-5 text-brand flex-shrink-0 mt-0.5" />
-                  <span className="text-gray-600">Trademarks and logos are the property of ClickMasters</span>
+                  <span className="text-gray-600">Trademarks and logos are the property of Clickmasters</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <AlertCircle className="h-5 w-5 text-brand flex-shrink-0 mt-0.5" />
@@ -166,7 +166,7 @@ export default function TermsConditionsPage() {
             <motion.div variants={fadeUp} className="mt-10">
               <h2 className="text-2xl font-bold text-gray-900 mb-4">5. Limitation of Liability</h2>
               <p className="text-gray-600 leading-relaxed">
-                ClickMasters AI Automation provides services &ldquo;as is&rdquo; without warranties of any kind. We are not liable for any damages arising from the use of our services, including but not limited to:
+                Clickmasters AI Automation provides services &ldquo;as is&rdquo; without warranties of any kind. We are not liable for any damages arising from the use of our services, including but not limited to:
               </p>
               <ul className="space-y-2 mt-3">
                 <li className="flex items-start gap-3">

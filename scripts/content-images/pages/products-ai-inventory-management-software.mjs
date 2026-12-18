@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-inventory-management-software',
-  contentDir: 'seo-content/products-ai-inventory-management-software-seo',
+  contentDir: 'content/seo-content/products-ai-inventory-management-software-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI inventory management software explained by Clickmasters: Shopify native inventory, dedicated apps, AI forecasting, reorder points, overselling and stock counts' },

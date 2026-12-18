@@ -1,6 +1,6 @@
 // content/blog/ai-three-way-invoice-matching.ts
 // Research, keyword ownership and sources: AI_THREE_WAY_INVOICE_MATCHING_SEO_AUDIT.md (repo root, 16 Dec 2026) and
-// seo-content/blog-ai-three-way-invoice-matching-seo/ (02 competitors, 03 keywords, 06 evidence, fact check, 10 images).
+// content/seo-content/blog-ai-three-way-invoice-matching-seo/ (02 competitors, 03 keywords, 06 evidence, fact check, 10 images).
 // Primary keyword: "three-way invoice matching" (informational). Angle: the reconciliation decision between what was
 // ordered, what was received and what is invoiced, line by line. AI reads and suggests; deterministic rules do the
 // arithmetic, quantities and tolerances; authorized people approve. A match is evidence, not permission to pay.

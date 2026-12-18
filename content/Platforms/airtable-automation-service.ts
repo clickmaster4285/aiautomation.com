@@ -4,8 +4,8 @@
 // "airtable developer", "airtable automation agency" and "airtable audit". Two job pages use Airtable:
 // /solutions/crm-automation/with-airtable ("airtable CRM automation") and
 // /solutions/document-automation/with-airtable ("airtable document automation"). They keep those job terms; link to
-// them, do not target them. The generic hubs keep the generic terms. See seo-content/airtable-automation-seo/05.
-// Source package: seo-content/airtable-automation-seo/. Diagrams: scripts/content-images/pages/airtable-automation.mjs
+// them, do not target them. The generic hubs keep the generic terms. See content/seo-content/airtable-automation-seo/05.
+// Source package: content/seo-content/airtable-automation-seo/. Diagrams: scripts/content-images/pages/airtable-automation.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results,
 // partner status or certifications. Airtable facts are dated and sourced in file 06; Airtable changes plans,
 // limits and AI billing often, so re-check them before relying on them.
@@ -29,14 +29,14 @@ export const airtableAutomationService: ServiceContent = {
   ogImage: `${IMG}/og.webp`,
   title: 'Airtable Automation Services & Consultants | Clickmasters',
   metaDescription:
-    'Airtable automation services: Airtable consultants who design bases, build automations and scripts, connect other systems and fix bases that have grown messy.',
+    'Airtable automation services: consultants who design bases, build automations and scripts, connect other systems and fix bases that have grown messy.',
   keywords:
     'airtable automation services, airtable consultant, airtable experts, airtable developer, airtable automation agency, hire airtable expert, airtable audit, airtable base design, airtable scripting, airtable integrations',
   sections: [
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'Airtable Automation Services: Bases Designed and Automated by Airtable Experts',
+      heading: 'Airtable Automation Services: Bases Designed and Automated',
       subheading:
         'Airtable is easy to start and easy to outgrow. A spreadsheet-style table becomes the system a team runs on, then fills with copied text, overlapping automations and integrations nobody remembers building. Our Airtable automation services treat your base as what it has become: an operational database. We design the tables and links, automate the work around them, connect Airtable to the rest of your systems and fix bases that have grown messy.',
       stats: [

@@ -1,6 +1,6 @@
 // content/products/ai-workflow-business-process-automation/ai-task-automation.ts
 // Copy + SEO for /products/ai-workflow-business-process-automation/ai-task-automation.
-// Rewritten 11 December 2026. Package: seo-content/products-ai-task-automation-seo (01–11).
+// Rewritten 11 December 2026. Package: content/seo-content/products-ai-task-automation-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Focus is single recurring tasks: one trigger, a few steps, one owner. Choosing which tasks to automate

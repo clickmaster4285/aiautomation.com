@@ -169,7 +169,7 @@ const H2 = {
 
 export default {
   slug: 'services/ai-agent-development',
-  contentDir: 'seo-content/ai-agent-development-seo',
+  contentDir: 'content/seo-content/ai-agent-development-seo',
   images: [
     { file: 'agent-anatomy.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg,
       alt: 'How a business AI agent works: a trigger such as a new email, form or ticket starts the task; the agent reads the record, history and rules; it chooses from the tools it was given, each with narrow permissions; payments, deletions and anything sent outside wait for a person to approve; the action is taken and every step logged; and the task ends or is handed to a named person with the full context.' },

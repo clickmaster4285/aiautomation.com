@@ -1,6 +1,6 @@
 // content/products/ai-hr-recruitment/ai-interview-scheduling-software.ts
 // Copy + SEO for /products/ai-hr-recruitment/ai-interview-scheduling-software.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-interview-scheduling-software-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-interview-scheduling-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Focus is interview LOGISTICS only: availability, self-scheduling, panels, time zones, video links, reminders,

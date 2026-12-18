@@ -97,7 +97,7 @@ const og = {
 
 export default {
   slug: 'blog/prepare-documents-for-ai-knowledge-base',
-  contentDir: 'seo-content/blog-knowledge-assistants-topic-seo',
+  contentDir: 'content/seo-content/blog-knowledge-assistants-topic-seo',
   images: [
     { file: 'ten-steps.webp', heading: 'Ten steps to prepare company documents for an AI knowledge base', w: W, h: steps.h, svg: steps.svg,
       alt: 'Ten steps to prepare documents for an AI knowledge base, in three groups. Decide what counts: 1 inventory the sources, 2 remove or archive redundant, outdated and trivial content, 3 keep one current version, 4 resolve contradictions. Make it readable: 5 convert scans and images to text, 6 fix tables and layouts, 7 write for the questions people ask. Keep it owned and reachable: 8 add owners, dates and status, 9 check who can open each source, 10 check for files the assistant will skip.' },

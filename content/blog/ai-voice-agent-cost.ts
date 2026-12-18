@@ -1,5 +1,5 @@
 // content/blog/ai-voice-agent-cost.ts
-// Research, keyword ownership and sources: seo-content/blog-voice-agents-topic-seo/README.md (15 Dec 2026).
+// Research, keyword ownership and sources: content/seo-content/blog-voice-agents-topic-seo/README.md (15 Dec 2026).
 // Primary keyword: "ai voice agent cost" (with "ai voice agent pricing", "how much does an ai voice agent cost",
 // "ai voice agent cost per minute", "ai phone agent pricing", "ai receptionist cost", "voice ai pricing models",
 // "ai voice agent hidden costs", "ai voice agent monthly cost").

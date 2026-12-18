@@ -1,6 +1,6 @@
 // content/products/ai-ecommerce-automation/ai-shopping-assistant.ts
 // Copy + SEO for /products/ai-ecommerce-automation/ai-shopping-assistant.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-shopping-assistant-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-shopping-assistant-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Primary keyword is "AI shopping assistant", covered as an ON-STORE conversational helper for small online
@@ -40,7 +40,7 @@ export const aiShoppingAssistantSeo: HubSeo = {
   path: AI_SHOPPING_ASSISTANT_PATH,
   title: 'AI Shopping Assistant for Your Online Store | Clickmasters',
   description:
-    'An AI shopping assistant for your online store: where answers come from, sizing, discounts, order status, wrong answers, AI disclosure, costs and measuring it.',
+    'An AI shopping assistant for your store: where answers come from, sizing, discounts, order status, wrong answers, AI disclosure, costs and measurement.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI E-commerce Automation', path: '/products/ai-ecommerce-automation' },

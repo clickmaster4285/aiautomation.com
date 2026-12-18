@@ -1,6 +1,6 @@
 // content/products/ai-sales-crm/ai-sales-assistant.ts
 // Copy + SEO for /products/ai-sales-crm/ai-sales-assistant.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-sales-assistant-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-sales-assistant-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Focus is the AI that works WITH reps (call and meeting notes, CRM updates, follow-up drafts, meeting prep) and
@@ -31,7 +31,7 @@ export const aiSalesAssistantSeo: HubSeo = {
   path: AI_SALES_ASSISTANT_PATH,
   title: 'AI Sales Assistant: A Practical Guide | Clickmasters',
   description:
-    'What an AI sales assistant does for reps: call notes, CRM updates, follow-up drafts and meeting prep, AI sales agents, recording consent and the review to keep.',
+    'What an AI sales assistant does for reps: call notes, CRM updates, follow-up drafts, meeting prep, AI sales agents, recording consent and review.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI Sales CRM', path: '/products/ai-sales-crm' },

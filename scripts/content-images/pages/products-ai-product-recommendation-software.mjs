@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-product-recommendation-software',
-  contentDir: 'seo-content/products-ai-product-recommendation-software-seo',
+  contentDir: 'content/seo-content/products-ai-product-recommendation-software-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI product recommendation software explained by Clickmasters: related and complementary products, cold start, merchandising rules, placement, email feeds, measurement and consent' },

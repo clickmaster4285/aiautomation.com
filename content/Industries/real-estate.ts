@@ -8,8 +8,8 @@
 // from enquiry to past-client nurture. This page is the sector view: where work piles up for agents, brokerages and
 // property managers, what to automate first by business type, the 2024 buyer-agreement rules, consent for calls and
 // texts, fair housing, wire fraud, listing data and photo rules, rentals, and the UK. Link to the product child, do not
-// target its terms. The /solutions/*/for-real-estate pages are noindexed. See seo-content/real-estate-industry-seo/05.
-// Source package: seo-content/real-estate-industry-seo/. Diagrams: scripts/content-images/pages/real-estate-industry.mjs
+// target its terms. The /solutions/*/for-real-estate pages are noindexed. See content/seo-content/real-estate-industry-seo/05.
+// Source package: content/seo-content/real-estate-industry-seo/. Diagrams: scripts/content-images/pages/real-estate-industry.mjs
 // Scope rules shared with the product page: automations are built on the client's existing CRM and tools, in its own
 // accounts; connections only "where each system offers an API or integration, confirmed during discovery". Agents
 // approve offers, documents, prices and client commitments. Automation does NOT decide on tenant applications, set
@@ -44,7 +44,7 @@ export const realEstate: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Automation for Real Estate: What to Automate First and What Stays With Agents',
+      heading: 'AI Automation for Real Estate: What to Automate, What Agents Keep',
       subheading:
         'Real estate runs on fast replies and careful paperwork. Enquiries arrive at all hours, showings need booking, agreements need signing before a tour, deadlines run once a contract is signed, and rentals bring a steady stream of applications, maintenance requests and renewals. We help real estate businesses find where that work piles up, automate the repeatable steps in the CRM and tools they already use, and keep every price, offer and decision about a person with a licensed professional.',
       stats: [
@@ -66,7 +66,7 @@ export const realEstate: ServiceContent = {
       tone: 'ink',
       heading: 'AI Automation for Real Estate at a Glance',
       content: [
-        '• **What it covers:** the repeatable work around a sale or a tenancy: answering and routing enquiries, booking showings, buyer agreements, transaction checklists and document collection, listing admin, rental applications, maintenance requests, renewals and owner reporting.\n• **Who it suits:** agent teams, brokerages and property management companies whose people spend hours re-keying, chasing and answering the same questions.\n• **What it never does:** set a price or a rent, decide on a tenant application, give legal or tax advice, send or change wire instructions, or contact people who have not asked to hear from you.\n• **What shapes it:** the 2024 buyer-agreement rules, consent rules for calls and texts, fair housing law, consumer report rules for tenant screening, MLS data licences, state rules on edited listing photos, and wire fraud.\n• **How it starts:** a free audit of where enquiries and deals wait, which systems hold the data and which steps need a licensed person.',
+        '• **What it covers:** the repeatable work around a sale or a tenancy: answering and routing enquiries, booking showings, buyer agreements, transaction checklists and document collection, listing admin, rental applications, maintenance requests, renewals and owner reporting.\n• **Who it suits:** agent teams, brokerages and property management companies whose people spend hours re-keying, chasing and answering the same questions. As an AI automation agency for real estate teams, we build and look after the automations, so nobody on your team has to configure the tools.\n• **What it never does:** set a price or a rent, decide on a tenant application, give legal or tax advice, send or change wire instructions, or contact people who have not asked to hear from you.\n• **What shapes it:** the 2024 buyer-agreement rules, consent rules for calls and texts, fair housing law, consumer report rules for tenant screening, MLS data licences, state rules on edited listing photos, and wire fraud.\n• **How it starts:** a free audit of where enquiries and deals wait, which systems hold the data and which steps need a licensed person.',
       ],
     },
 

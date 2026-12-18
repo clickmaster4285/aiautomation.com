@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-social-media-automation',
-  contentDir: 'seo-content/products-ai-social-media-automation-seo',
+  contentDir: 'content/seo-content/products-ai-social-media-automation-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI social media automation explained by Clickmasters: AI drafting and repurposing, scheduling and publishing within platform limits, approval workflows, AI content labels and alt text' },

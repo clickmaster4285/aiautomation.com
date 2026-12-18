@@ -22,7 +22,7 @@ import { PageJsonLd } from '@/components/seo/PageJsonLd';
 
 export const metadata: Metadata = withSocialDefaults({
   title: 'Clickmasters AI Automation Case Studies | Clickmasters',
-  description: 'Clickmasters case studies and reference builds set out the brief, the gaps, the rules a system cannot break, the test method and the limits. Book a free audit.',
+  description: 'Clickmasters case studies and reference builds: the brief, the gaps, the rules a system cannot break, the test method and the limits.',
   alternates: {
     canonical: canonicalUrl('/case-studies'),
   },
@@ -118,7 +118,7 @@ export default function CaseStudiesPage() {
                       <span className="flex h-11 w-11 items-center justify-center border border-brand/30 bg-brand/10 transition-colors duration-300 group-hover:border-brand group-hover:bg-brand">
                         <Icon className="h-5 w-5 text-brand transition-colors duration-300 group-hover:text-white" aria-hidden="true" />
                       </span>
-                      <span className="eyebrow border border-brand px-3 py-1 text-xs text-brand">Case study</span>
+                      <span className="eyebrow border border-brand px-3 py-1 text-xs text-brand">Reference design</span>
                     </div>
                     <h3 className="display mb-4 text-3xl md:text-4xl">{cs.title}</h3>
                     <p className="mb-8 text-base leading-relaxed text-muted-foreground transition-colors duration-300 group-hover:text-white/70">

@@ -6,8 +6,8 @@
 // "AI invoice processing software", "accounts payable automation", "three-way matching" and "invoice approval workflow"
 // belong to /products/ai-finance-accounting/ai-invoice-processing-software; "accounts receivable automation" and
 // "payment reminder automation" to /products/ai-finance-accounting/ai-financial-automation; "document automation" to
-// /solutions/document-automation. Link, do not target. See seo-content/invoice-automation-seo/05-cannibalization-audit.md.
-// Source package: seo-content/invoice-automation-seo/. Diagrams: scripts/content-images/pages/invoice-automation.mjs
+// /solutions/document-automation. Link, do not target. See content/seo-content/invoice-automation-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/invoice-automation-seo/. Diagrams: scripts/content-images/pages/invoice-automation.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or guarantees.
 // Mandate dates, platform features and research figures are dated and sourced in file 06; re-check before relying on them.
 import type { ServiceContent, SolutionPageContent } from '@/content/type';

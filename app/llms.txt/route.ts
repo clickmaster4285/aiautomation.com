@@ -7,6 +7,8 @@ import { COMPANY_FACTS_LINE } from '@/lib/company-facts';
 import { PHONES, SALES_EMAIL, SITE_NAME } from '@/lib/site-contact';
 import { allServices, getServiceBySlug } from '@/content/services/index';
 import { blogArticles } from '@/content/blog';
+import { productCategories } from '@/content/products';
+import { isIndexableProductPath } from '@/lib/solution-indexing';
 import { getIndustries, getPlatforms, getSolutions } from '../sitemap_utils';
 
 export const dynamic = 'force-static';
@@ -30,6 +32,11 @@ export async function GET() {
     .filter((p) => /^\/solutions\/[^/]+$/.test(p))
     .map((p) => item(titleFromSlug(p.split('/').pop() as string), p));
 
+  // Product category hubs only (/products/<category>); each links to its own guides.
+  const productHubs = productCategories
+    .filter((c) => c.live && isIndexableProductPath(c.path))
+    .map((c) => item(c.title, c.path, c.description));
+
   const industries = getIndustries().map((i) => item(titleFromSlug(i.slug), `/industries/${i.slug}`));
   const platforms = getPlatforms().map((p) => item(titleFromSlug(p), `/platforms/${p}`));
   const posts = blogArticles.map((a) => item(a.h1, `/blog/${a.slug}`, a.excerpt));
@@ -50,6 +57,10 @@ export async function GET() {
     '',
     '## Services',
     ...services,
+    '',
+    '## Products',
+    item('All products', '/products'),
+    ...productHubs,
     '',
     '## Solutions',
     item('All solutions', '/solutions'),

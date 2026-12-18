@@ -78,17 +78,17 @@ export default function PillarPage({
             <section
               key={i}
               id={headingId(section.heading)}
-              className={`scroll-mt-24 py-16 md:py-24 ${toneBg[tone]}`}
+              className={`pl-sec ${toneBg[tone]}`}
             >
               {rule && (
                 <div className="mx-auto -mt-16 mb-16 max-w-[84vw] px-6 md:-mt-24 md:mb-24" aria-hidden="true">
                   <div className="border-t border-border lg:mr-[calc(16rem+2rem)] xl:mr-[calc(20rem+3rem)]" />
                 </div>
               )}
-              <div className="mx-auto max-w-[84vw] px-6">
+              <div className="pl-wrap">
                 {/* Leave the right gutter free for the contents bar from lg */}
-                <div className="lg:pr-[calc(16rem+2rem)] xl:pr-[calc(20rem+3rem)]">
-                  <Body section={section} marker={pad(i + 1)} tone={tone} single={data.singleTables} />
+                <div className="pl-gutter">
+                  <Body section={section} marker={pad(i + 1)} tone={tone} single={data.singleTables ?? true} />
                 </div>
               </div>
             </section>

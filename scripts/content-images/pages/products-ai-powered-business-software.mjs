@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-powered-business-software',
-  contentDir: 'seo-content/products-ai-powered-business-software-seo',
+  contentDir: 'content/seo-content/products-ai-powered-business-software-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI-powered business software explained by Clickmasters: auditing built-in AI, built-in vs new product vs API, data use, admin controls, legacy tools and rollout' },

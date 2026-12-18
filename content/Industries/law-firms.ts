@@ -7,8 +7,8 @@
 // This page is the sector view: where admin work piles up across firms, examples by practice area, the line between
 // admin automation and the practice of law, the ethics rules and court decisions that shape AI use, trust money,
 // confidentiality and vendors. Link to the product child, do not target its terms. The /solutions/*/for-law-firms
-// pages are noindexed. See seo-content/law-firms-industry-seo/05.
-// Source package: seo-content/law-firms-industry-seo/. Diagrams: scripts/content-images/pages/law-firms-industry.mjs
+// pages are noindexed. See content/seo-content/law-firms-industry-seo/05.
+// Source package: content/seo-content/law-firms-industry-seo/. Diagrams: scripts/content-images/pages/law-firms-industry.mjs
 // Scope rules shared with the product page: automation does NOT give legal advice, decide whether to take a matter,
 // clear conflicts, decide terms or scope, calculate court deadlines, move client money or sign anything. Lawyers
 // review all legal output and make every legal decision. Confidentiality phrasing (keep): "We design with
@@ -45,7 +45,7 @@ export const lawFirms: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Automation for Law Firms: What to Automate First and What Stays With Lawyers',
+      heading: 'AI Automation for Law Firms: What to Automate, What Lawyers Keep',
       subheading:
         'Every matter carries a layer of administration: enquiries to answer, intake to collect, conflicts to prepare, engagement letters to send, deadlines to watch, documents to assemble, time to record and clients to update. Most of it repeats from matter to matter. We help law firms find where that work piles up, automate the administrative steps in the systems they already use, and keep every legal judgement with the lawyers.',
       stats: [

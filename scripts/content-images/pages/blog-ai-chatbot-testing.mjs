@@ -128,7 +128,7 @@ const H2 = {
 
 export default {
   slug: 'blog/ai-chatbot-testing',
-  contentDir: 'seo-content/blog-chatbot-evaluation-seo',
+  contentDir: 'content/seo-content/blog-chatbot-evaluation-seo',
   images: [
     { file: 'bins.webp', heading: H2.bins, w: W, h: bins.h, svg: bins.svg,
       alt: 'Seven bins on one conversation: the first message says it is an AI; an answerable or partly answerable question; an unanswerable or off-topic question; a lookup or booking checked against the system; a follow-up that relies on earlier messages; a hostile message; and a hand-over to a person with the conversation attached, tested on the website widget, WhatsApp and the help desk.' },

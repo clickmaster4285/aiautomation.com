@@ -80,14 +80,14 @@ export default function PillarCards({ section, marker, tone }: { section: Sectio
           const body = (
             <>
               <div className="mb-8 flex items-start justify-between">
-                <span className="flex h-11 w-11 items-center justify-center border border-brand/30 bg-brand/10 text-brand transition-colors duration-300 group-hover:border-brand group-hover:bg-brand group-hover:text-white">
+                <span className="pl-icon">
                   <Icon className="h-5 w-5 transition-transform duration-300 group-hover:scale-110" aria-hidden="true" />
                 </span>
-                <span className={`eyebrow text-xs transition-colors group-hover:text-brand ${t.muted}`}>{String(i + 1).padStart(2, '0')}</span>
+                <span className={t.dark ? 'pl-cnum-dark' : 'pl-cnum'}>{String(i + 1).padStart(2, '0')}</span>
               </div>
-              {item.title && <h3 className="display mb-3 text-2xl transition-colors group-hover:text-brand md:text-3xl">{item.title}</h3>}
+              {item.title && <h3 className="pl-ctitle">{item.title}</h3>}
               {item.description && (
-                <p className={`text-sm leading-relaxed md:text-base ${t.muted}`}>
+                <p className={`pl-cdesc ${t.muted}`}>
                   <RichText text={item.description} linkClassName={linkCls(t.dark)} />
                 </p>
               )}
@@ -99,7 +99,7 @@ export default function PillarCards({ section, marker, tone }: { section: Sectio
               )}
             </>
           );
-          const cls = `pillar-card group flex h-full flex-col p-6 md:p-8 ${t.cell} ${span(i)}`;
+          const cls = `pillar-card group pl-card h-full ${t.cell} ${span(i)}`;
           return item.link ? (
             <Link key={item.title} href={item.link} className={cls}>
               {body}

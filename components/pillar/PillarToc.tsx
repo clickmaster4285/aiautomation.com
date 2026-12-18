@@ -46,8 +46,8 @@ export default function PillarToc({ items, variant = 'sidebar' }: { items: TocIt
         <ol className="grid gap-x-8 border-t border-border px-5 py-4 sm:grid-cols-2">
           {items.map((item) => (
             <li key={item.id}>
-              <a href={`#${item.id}`} className="flex gap-3 py-1.5 text-sm text-ink/80 hover:text-brand">
-                <span className="eyebrow pt-0.5 text-[11px] text-brand tabular-nums">{item.marker}</span>
+              <a href={`#${item.id}`} className="pl-toc-i">
+                <span className="pl-toc-m text-brand">{item.marker}</span>
                 {item.label}
               </a>
             </li>
@@ -82,13 +82,13 @@ export default function PillarToc({ items, variant = 'sidebar' }: { items: TocIt
               <a
                 href={`#${item.id}`}
                 aria-current={on ? 'location' : undefined}
-                className={`flex gap-3 border-l-2 px-5 py-1.5 text-sm leading-snug transition-colors ${
+                className={`pl-toc-a ${
                   on
                     ? `border-brand ${dark ? 'bg-white/[0.06] text-white' : 'bg-brand/[0.06] text-ink'}`
                     : `border-transparent ${dark ? 'text-white/60 hover:text-white' : 'text-ink/70 hover:text-ink'}`
                 }`}
               >
-                <span className={`eyebrow pt-0.5 text-[11px] tabular-nums ${on ? 'text-brand' : dark ? 'text-white/40' : 'text-muted-foreground'}`}>
+                <span className={`pl-toc-m ${on ? 'text-brand' : dark ? 'text-white/40' : 'text-muted-foreground'}`}>
                   {item.marker}
                 </span>
                 {item.label}

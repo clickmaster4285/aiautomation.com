@@ -1,6 +1,6 @@
 // content/products/ai-marketing-automation/ai-email-automation.ts
 // Copy + SEO for /products/ai-marketing-automation/ai-email-automation.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-email-automation-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-email-automation-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Focus is AI inside automated email: triggered workflows, AI subject lines and copy, send time optimization,
@@ -31,7 +31,7 @@ export const aiEmailAutomationSeo: HubSeo = {
   path: AI_EMAIL_AUTOMATION_PATH,
   title: 'AI Email Automation That Earns the Inbox | Clickmasters',
   description:
-    'AI email automation explained: triggered workflows, AI subject lines, send time optimization and predictions, their data minimums, deliverability and consent.',
+    'AI email automation explained: triggered workflows, AI subject lines, send time optimization, predictions and their data needs, deliverability, consent.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI Marketing Automation', path: '/products/ai-marketing-automation' },

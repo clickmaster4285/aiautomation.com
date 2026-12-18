@@ -4,8 +4,8 @@
 // "AI application development" (see content/solution-index.ts). /custom-ai-development redirects here (next.config.ts).
 // Ownership: "custom AI automation software" belongs to /products/general-ai-automation/custom-ai-automation-software;
 // AI agents to /services/ai-agent-development; document Q&A assistants to /services/ai-knowledge-assistants.
-// See seo-content/custom-ai-development-seo/05-cannibalization-audit.md.
-// Source package: seo-content/custom-ai-development-seo/. Diagrams: scripts/content-images/pages/custom-ai-development.mjs
+// See content/seo-content/custom-ai-development-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/custom-ai-development-seo/. Diagrams: scripts/content-images/pages/custom-ai-development.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or
 // time-saved promises. The old "500+ projects / 120+ clients" stats were never approved and have been removed.
 // Third-party statistics and legal facts are dated and sourced in file 06; re-check them before relying on them.
@@ -31,11 +31,11 @@ export const customAiDevelopment: ServiceContent = {
   faqSchema: true,
   ogImage: `${IMG}/og.webp`,
   ogImageAlt:
-    'Custom AI Development Services from ClickMasters AI Automation: AI applications built on your data and systems, tested on your real cases before launch.',
+    'Custom AI Development Services from Clickmasters AI Automation: AI applications built on your data and systems, tested on your real cases before launch.',
   schema: { serviceType: 'Custom AI development', areaServed: ['United States', 'United Kingdom', 'Pakistan'] },
   lastReviewed: '2026-12-17',
   singleTables: true,
-  title: 'Custom AI Development Services | ClickMasters',
+  title: 'Custom AI Development Services | Clickmasters',
   metaDescription:
     'Custom AI development services for small and mid-sized businesses: AI applications built on your data and systems, tested on your real cases before launch.',
   keywords:
@@ -44,9 +44,9 @@ export const customAiDevelopment: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'Custom AI Development Services: AI Applications Built on Your Data, Tested and Owned by You',
+      heading: 'Custom AI Development Services: AI Applications Built on Your Data',
       subheading:
-        'Custom AI development means building an AI application around one specific job in your business, using your own documents, records and systems, when no off-the-shelf tool does it well enough. ClickMasters builds these for small and mid-sized businesses: scoped to a measurable task, tested on your real cases before launch, connected to the tools your team already uses, and handed over with the code, documentation and accounts in your name.',
+        'Custom AI development means building an AI application around one specific job in your business, using your own documents, records and systems, when no off-the-shelf tool does it well enough. Clickmasters builds these for small and mid-sized businesses: scoped to a measurable task, tested on your real cases before launch, connected to the tools your team already uses, and handed over with the code, documentation and accounts in your name.',
       stats: [
         { label: 'WE BUILD', value: 'AI features, internal AI tools and document AI' },
         { label: 'ON', value: 'Your data, your systems, models chosen per task' },
@@ -81,7 +81,7 @@ export const customAiDevelopment: ServiceContent = {
         'Our custom AI development services cover six parts:',
         '• **Task and measure:** one job, real examples of it done well, and the number that will show whether the system works, such as time per document, error rate or share of drafts used without major edits.\n• **Data and retrieval:** the documents and records the system may use, how it finds the right ones for each request, and permissions so people only see what they are allowed to see.\n• **Model and prompts:** the model chosen per task on quality, speed, cost and data terms, with prompts and instructions kept in version control like code.\n• **Application and integrations:** the screens, APIs and connections to your CRM, document store, database or product, so the output lands where people work.\n• **Tests and guardrails:** a test set built from your real cases, automatic checks on output, and a person approving anything where a mistake would matter.\n• **Run and hand-over:** logging, cost monitoring, updates when models change, documentation and training, with all accounts in your name.',
         'Some jobs fit a dedicated service better, and we will point you to it:',
-        '• **Actions across your systems:** an AI that works through tasks and takes actions on its own fits [AI agent development](/services/ai-agent-development).\n• **Answers from your documents:** people asking questions of your documents and knowledge base fit [AI knowledge assistants](/services/ai-knowledge-assistants).\n• **Document processing at volume:** reading, classifying and extracting data from many documents fits [AI document and data intelligence](/products/ai-document-data-intelligence).\n• **Workflows between apps:** multi-step work across your business applications fits [AI workflow automation](/services/ai-workflow-automation).\n• **Connecting a model:** when a model only needs connecting to a system you already run, [AI integration services](/products/general-ai-automation/ai-integration-services) are enough.\n• **A standard tool:** if an off-the-shelf AI tool already does the job, we will say so and help you set it up.',
+        '• **Actions across your systems:** an AI that works through tasks and takes actions on its own fits [AI agent development](/services/ai-agent-development); our guide to [AI agents for business](/products/ai-agents-platforms) compares built-in and custom agents first.\n• **Answers from your documents:** people asking questions of your documents and knowledge base fit [AI knowledge assistants](/services/ai-knowledge-assistants).\n• **Document processing at volume:** reading, classifying and extracting data from many documents fits [AI document and data intelligence](/products/ai-document-data-intelligence).\n• **Workflows between apps:** multi-step work across your business applications fits [AI workflow automation](/services/ai-workflow-automation).\n• **Connecting a model:** when a model only needs connecting to a system you already run, [AI integration services](/products/general-ai-automation/ai-integration-services) are enough.\n• **A standard tool:** if an off-the-shelf AI tool already does the job, we will say so and help you set it up.',
         'This page covers the rest: custom AI applications and AI features built around a specific task, with your own business logic, interface and tests.',
       ],
       figure: fig(
@@ -406,7 +406,7 @@ export const customAiDevelopment: ServiceContent = {
       type: 'grid',
       eyebrow: 'Your options',
       tone: 'secondary',
-      heading: 'In-House Team, Freelancer, Large Development Firm or ClickMasters',
+      heading: 'In-House Team, Freelancer, Large Development Firm or Clickmasters',
       subheading: 'Four common ways to get custom AI built, compared on the points buyers ask about most when choosing a custom AI development company.',
       columns: ['Option', 'Strengths', 'Trade-offs'],
       items: [
@@ -432,7 +432,7 @@ export const customAiDevelopment: ServiceContent = {
           ],
         },
         {
-          title: 'Work with ClickMasters',
+          title: 'Work with Clickmasters',
           columns: [
             'Build-versus-buy checked first, real-case testing, integration with your tools, and code, documentation and accounts handed over as agreed in your contract',
             'Sized for small and mid-sized businesses and one task at a time. Needs time from the people who do the work',

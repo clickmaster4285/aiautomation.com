@@ -1,6 +1,6 @@
 // content/blog/healthcare-appointment-no-show-reduction.ts
 // Research, keyword ownership and sources: HEALTHCARE_APPOINTMENT_NO_SHOW_REDUCTION_SEO_AUDIT.md (repo root, 16 Dec 2026)
-// and seo-content/blog-healthcare-appointment-no-show-reduction-seo/ (02 competitors, 03 keywords, 06 evidence,
+// and content/seo-content/blog-healthcare-appointment-no-show-reduction-seo/ (02 competitors, 03 keywords, 06 evidence,
 // fact check, 10 images).
 // Primary keyword: "healthcare appointment no-show reduction". Angle: the whole attendance loop (reminder, patient reply,
 // schedule update, verified cancellation, reschedule, waitlist refill, attendance measurement), not reminders alone.

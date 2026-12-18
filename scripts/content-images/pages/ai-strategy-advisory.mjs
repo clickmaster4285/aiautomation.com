@@ -169,7 +169,7 @@ const H2 = {
 
 export default {
   slug: 'services/ai-strategy-advisory',
-  contentDir: 'seo-content/ai-strategy-advisory-seo',
+  contentDir: 'content/seo-content/ai-strategy-advisory-seo',
   images: [
     { file: 'strategy-anatomy.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg,
       alt: 'What AI strategy consulting delivers: an inventory of processes, tools, data and the AI staff already use; each idea scored on value, feasibility, risk and effort; a route chosen for each, from a simple rule or a tool you own to a platform, a custom build or not now; guardrails including an AI use policy, approved tools, data rules and training; a roadmap of the first three projects with a measure and an owner each; and one project built and measured against its baseline.' },

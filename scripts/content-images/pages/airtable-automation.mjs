@@ -198,7 +198,7 @@ const H2 = {
 
 export default {
   slug: 'platforms/airtable-automation-services',
-  contentDir: 'seo-content/airtable-automation-seo',
+  contentDir: 'content/seo-content/airtable-automation-seo',
   images: [
     { file: 'base-anatomy.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg, alt: ALT.anatomy },
     { file: 'audit-checks.webp', heading: H2.audit, w: W, h: audit.h, svg: audit.svg, alt: ALT.audit },

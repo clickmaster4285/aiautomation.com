@@ -10,12 +10,12 @@
 //   manage ad budgets.
 // - No statistics, prices, testimonials or guarantees about Clickmasters. Third-party facts (research,
 //   laws, vendor billing, ad-platform controls) must be dated and sourced in
-//   seo-content/products-ai-marketing-automation-seo/06.
+//   content/seo-content/products-ai-marketing-automation-seo/06.
 // - It is a system Clickmasters builds on the client's marketing stack — not a standalone SaaS app.
 // - AI drafts; people approve every customer-facing word, offer and claim (same policy as
 //   /solutions/marketing-automation). AI never invents statistics, reviews, testimonials or results.
 //
-// Keyword ownership (seo-content/products-ai-marketing-automation-seo/05): this page owns "AI marketing
+// Keyword ownership (content/seo-content/products-ai-marketing-automation-seo/05): this page owns "AI marketing
 // automation", "AI-powered marketing automation", "marketing automation platform", "automated marketing
 // software" and "marketing workflow automation". The five child pages own their own terms (AI marketing
 // automation software, AI email automation, AI social media automation, AI SEO automation tools, AI

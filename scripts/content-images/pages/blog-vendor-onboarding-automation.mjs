@@ -106,7 +106,7 @@ const FLOW_ALT =
 
 const page = {
   slug: 'blog/vendor-onboarding-automation',
-  contentDir: 'seo-content/blog-vendor-onboarding-automation-seo',
+  contentDir: 'content/seo-content/blog-vendor-onboarding-automation-seo',
   images: [
     { file: 'vendor-onboarding-flow.webp', heading: 'The complete vendor onboarding automation workflow', w: W, h: flow.h, svg: flow.svg, alt: FLOW_ALT },
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,

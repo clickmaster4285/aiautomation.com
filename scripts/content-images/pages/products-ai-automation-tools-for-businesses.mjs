@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-automation-tools-for-businesses',
-  contentDir: 'seo-content/products-ai-automation-tools-for-businesses-seo',
+  contentDir: 'content/seo-content/products-ai-automation-tools-for-businesses-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI automation tools for business sorted into six types: AI inside your apps, no-code platforms, agent builders, RPA, model APIs and custom code, joined into one stack' },

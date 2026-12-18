@@ -17,11 +17,11 @@
 //   connect only "where they offer an API or integration, confirmed during discovery".
 // - No statistics, prices, testimonials, certifications or guarantees about Clickmasters. Third-party facts
 //   (laws, guidance, research, vendor terms) are dated in the copy and sourced in
-//   seo-content/products-industry-specific-ai-automation-seo/06. Most are carried from the industry packages.
+//   content/seo-content/products-industry-specific-ai-automation-seo/06. Most are carried from the industry packages.
 // - Monitoring after launch: "scope and terms are agreed per project". The client owns automations, accounts
 //   and documentation and pays usage costs directly.
 //
-// Keyword ownership (seo-content/products-industry-specific-ai-automation-seo/05): this page owns
+// Keyword ownership (content/seo-content/products-industry-specific-ai-automation-seo/05): this page owns
 // "industry-specific AI solutions", "industry-specific AI automation", "vertical AI automation", "AI automation
 // for regulated industries" and "vertical AI vs custom automation". Each /industries page owns
 // "AI automation for <sector>"; the children own medical practice automation / AI healthcare automation,

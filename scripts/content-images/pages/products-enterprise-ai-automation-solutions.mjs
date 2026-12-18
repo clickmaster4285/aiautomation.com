@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/enterprise-ai-automation-solutions',
-  contentDir: 'seo-content/products-enterprise-ai-automation-solutions-seo',
+  contentDir: 'content/seo-content/products-enterprise-ai-automation-solutions-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'Enterprise AI automation by Clickmasters: requests moving through intake, scoring, security review, build, pilot and scale, with controls for access, logs and approvals at every stage.' },

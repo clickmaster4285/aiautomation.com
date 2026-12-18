@@ -3,8 +3,8 @@
 // Primary keyword: "AI chatbot development services", with "custom AI chatbot development" and "RAG chatbot development".
 // The bare term "AI chatbots" belongs to /solutions/ai-chatbots, "AI chatbot software" to
 // /products/ai-customer-support/ai-chatbot-software, staff-facing assistants to /services/ai-knowledge-assistants and
-// phone to /services/ai-voice-agents. Link, do not target. See seo-content/ai-chatbots-seo/05-cannibalization-audit.md.
-// Source package: seo-content/ai-chatbots-seo/. Diagrams: scripts/content-images/pages/ai-chatbots.mjs
+// phone to /services/ai-voice-agents. Link, do not target. See content/seo-content/ai-chatbots-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/ai-chatbots-seo/. Diagrams: scripts/content-images/pages/ai-chatbots.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or
 // resolution-rate promises. Legal and platform facts are dated and sourced in file 06; re-check them before relying on them.
 // Round 2 (12 Dec 2026): research-round-2-2026-12-12.md. Moffatt decision text unreachable (403): Air Canada only via
@@ -336,7 +336,7 @@ export const aiChatbotAutomation: ServiceContent = {
       heading: 'Do You Need an AI Chatbot? Five Questions First',
       content: [
         'A chatbot on top of thin or contradictory content gives confident wrong answers faster. We ask these questions in the audit, in this order, before recommending anything. The first one stops more chatbot projects than any other.',
-        'If the work behind a question needs several steps across systems, an [AI agent](/services/ai-agent-development) may fit better than a chatbot. For how agents and fixed workflows compare, see [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation).',
+        'If the work behind a question needs several steps across systems, an [AI agent](/services/ai-agent-development) may fit better than a chatbot. For how agents and fixed workflows compare, see [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation). To see where a chatbot sits among the other [AI agents for business](/products/ai-agents-platforms) you may already license, read our overview.',
       ],
       figure: fig(
         'readiness-questions',

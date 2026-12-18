@@ -1,6 +1,6 @@
 // content/products/general-ai-automation/end-to-end-ai-automation.ts
 // Copy + SEO for /products/general-ai-automation/end-to-end-ai-automation.
-// Rewritten 10 December 2026. Package: seo-content/products-end-to-end-ai-automation-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-end-to-end-ai-automation-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Primary keyword is "end-to-end AI automation", treated as a DELIVERY MODEL: who does what at each stage, building

@@ -6,8 +6,8 @@
 // Not targeted here (link, do not target): "AI customer support" / "automated customer support" (/products/ai-customer-support),
 // "AI customer service automation" (/products/ai-customer-support/ai-customer-service-automation), "AI customer support
 // software" / "customer support automation software" (/products/ai-customer-support/ai-customer-support-software).
-// See seo-content/customer-support-automation-seo/05-cannibalization-audit.md.
-// Source package: seo-content/customer-support-automation-seo/. Diagrams: scripts/content-images/pages/customer-support-automation.mjs
+// See content/seo-content/customer-support-automation-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/customer-support-automation-seo/. Diagrams: scripts/content-images/pages/customer-support-automation.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or guarantees.
 // Laws, platform features and research figures are dated and sourced in file 06; re-check them before relying on them.
 import type { ServiceContent, SolutionPageContent } from '@/content/type';
@@ -25,7 +25,7 @@ const fig = (file: string, alt: string, height: number, caption?: string) => ({
 
 const TITLE = 'Customer Support Automation Services | Clickmasters';
 const DESCRIPTION =
-  'Customer support automation built in your help desk: tickets classified, routed and answered, SLAs tracked, customers updated, and a person when it matters.';
+  'Customer support automation in your help desk: tickets classified, routed and answered, SLAs tracked, customers updated, and a person when it matters.';
 
 const pillar: ServiceContent = {
   slug: 'customer-support-automation',

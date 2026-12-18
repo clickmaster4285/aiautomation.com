@@ -1,6 +1,6 @@
 // content/blog/support-ticket-triage-automation.ts
 // Research, keyword ownership and sources: AI_SUPPORT_TICKET_TRIAGE_SEO_AUDIT.md (repo root, 16 Dec 2026) and
-// seo-content/blog-support-ticket-triage-automation-seo/ (02 competitors, 03 keywords, 06 evidence, fact check, 10 images).
+// content/seo-content/blog-support-ticket-triage-automation-seo/ (02 competitors, 03 keywords, 06 evidence, fact check, 10 images).
 // Primary keyword: "support ticket triage automation". Angle: the front-of-queue decision process (intake, customer
 // match, classification, priority, SLA rules, routing vs assignment, escalation, logging), with AI predictions kept
 // separate from deterministic rules and human decisions.

@@ -31,7 +31,7 @@ const og = {
 
 export default {
   slug: 'products/ai-agents-platforms',
-  contentDir: 'seo-content/products-ai-agents-platforms-seo',
+  contentDir: 'content/seo-content/products-ai-agents-platforms-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI Agents for Business by Clickmasters: personal, built-in and custom agents, each on a register with an owner, limits and a person approving anything that matters.' },

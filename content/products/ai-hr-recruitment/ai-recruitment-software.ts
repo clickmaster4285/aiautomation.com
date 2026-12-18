@@ -1,6 +1,6 @@
 // content/products/ai-hr-recruitment/ai-recruitment-software.ts
 // Copy + SEO for /products/ai-hr-recruitment/ai-recruitment-software.
-// Rewritten 11 December 2026. Package: seo-content/products-ai-recruitment-software-seo (01–11).
+// Rewritten 11 December 2026. Package: content/seo-content/products-ai-recruitment-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Focus is the hiring pipeline OUTSIDE screening and scheduling: the ATS and its built-in AI, job posts and
@@ -86,7 +86,7 @@ export const aiRecruitmentSoftware: ProductPageContent = {
 
   hero: {
     badge: 'AI Recruitment Software',
-    heading: 'AI Recruitment Software for Every Step Between the Job Ad and the Offer',
+    heading: 'AI Recruitment Software for Every Step From Job Ad to Offer',
     accentWords: 3,
     subheading:
       'Your applicant tracking system now has AI built in: job ad drafts, email drafts, interview notes and, increasingly, candidate scores. Some of it saves recruiters hours; some of it makes judgements about people that we recommend switching off. This guide covers the whole hiring pipeline and the rules that shape each step.',

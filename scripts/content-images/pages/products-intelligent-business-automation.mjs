@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/intelligent-business-automation',
-  contentDir: 'seo-content/products-intelligent-business-automation-seo',
+  contentDir: 'content/seo-content/products-intelligent-business-automation-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'Intelligent business automation explained by Clickmasters: rules, AI and people each taking a step, with checks, exceptions, approvals and audit logs' },

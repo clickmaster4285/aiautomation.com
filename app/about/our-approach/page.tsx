@@ -10,7 +10,7 @@ import { APPROACH, OWNERSHIP } from '@/content/about';
 const path = '/about/our-approach';
 const title = 'Our Approach to AI Automation | Clickmasters';
 const description =
-  'How Clickmasters approaches AI automation: we build working systems, recommend the right tool honestly, start with what is worth automating, and hand over a system you own.';
+  'How Clickmasters approaches AI automation: working systems, honest tool advice, automating only what is worth it, and a system you own.';
 
 export const metadata: Metadata = withSocialDefaults({
   title,

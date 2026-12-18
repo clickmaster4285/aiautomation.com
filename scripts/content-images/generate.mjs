@@ -13,6 +13,11 @@ import sharp from 'sharp';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '../..');
 const pagesDir = path.join(here, 'pages');
+// Quantize a flat-colour diagram to a 128-colour palette (no dither), then save it as lossless WebP.
+async function paletteWebp(pipeline, file) {
+  const palette = await pipeline.png({ palette: true, colours: 128, dither: 0, effort: 10 }).toBuffer();
+  await sharp(palette).webp({ lossless: true, effort: 6 }).toFile(file);
+}
 
 const wanted = process.argv.slice(2);
 const scripts = fs
@@ -39,20 +44,19 @@ for (const file of scripts) {
       const half = path.join(outDir, `${base}-1920.webp`);
       const scale = 3840 / img.w;
       await sharp(svg, { density: 72 * scale }).resize(3840).webp({ lossless: true }).toFile(full);
-      await sharp(svg, { density: 72 * (1920 / img.w) }).resize(1920).webp({ lossless: true }).toFile(half);
+      // 1920px (the figure's default src) and 960px use the same palette encode as the 2560px size below.
+      // Plain lossless 1920px files ran 100-180 KB; palette-encoded they are about half that, with a mean
+      // pixel difference of 0.27/255 (ticket PF-06, measured 18 Dec 2026).
+      await paletteWebp(sharp(svg, { density: 72 * (1920 / img.w) }).resize(1920), half);
       // Phone size: about 40 KB instead of about 70 KB for the 1920px file.
       const small = path.join(outDir, `${base}-960.webp`);
-      await sharp(full).resize(960).webp({ lossless: true }).toFile(small);
+      await paletteWebp(sharp(full).resize(960), small);
       // High-DPI size, the largest one pages reference (the diagram column is at most ~1,200 CSS px, so
       // 2x screens need ~2,400px). Quantized to a 128-colour palette, then lossless: the diagrams are flat
       // colour, so text stays as sharp as the 3840px file at a fraction of the size (max 63 KB vs 151 KB,
       // measured 7 Dec 2026), under the 100 KB per-image budget.
       const wide = path.join(outDir, `${base}-2560.webp`);
-      const palette = await sharp(svg, { density: 72 * (2560 / img.w) })
-        .resize(2560)
-        .png({ palette: true, colours: 128, dither: 0, effort: 10 })
-        .toBuffer();
-      await sharp(palette).webp({ lossless: true, effort: 6 }).toFile(wide);
+      await paletteWebp(sharp(svg, { density: 72 * (2560 / img.w) }).resize(2560), wide);
       rows.push({ ...img, files: [`${base}.webp`, `${base}-2560.webp`, `${base}-1920.webp`, `${base}-960.webp`], size: `3840x${Math.round(img.h * scale)} (+2560, +1920, +960)` });
     }
     console.log(`  ${page.slug}/${base}`);

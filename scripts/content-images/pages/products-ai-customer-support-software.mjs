@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-customer-support-software',
-  contentDir: 'seo-content/products-ai-customer-support-software-seo',
+  contentDir: 'content/seo-content/products-ai-customer-support-software-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI customer support software explained by Clickmasters: reply suggestions, ticket summaries, knowledge base gaps and AI quality assurance inside a help desk, with agents reviewing every reply' },

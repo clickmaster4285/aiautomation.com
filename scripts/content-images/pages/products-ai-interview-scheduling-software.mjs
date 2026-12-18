@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-interview-scheduling-software',
-  contentDir: 'seo-content/products-ai-interview-scheduling-software-seo',
+  contentDir: 'content/seo-content/products-ai-interview-scheduling-software-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI interview scheduling software explained by Clickmasters: self-scheduling, panel interviews, time zones and reminders built around an existing hiring system and calendar' },

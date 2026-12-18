@@ -179,7 +179,7 @@ const H2 = {
 
 export default {
   slug: 'services/ai-automation',
-  contentDir: 'seo-content/ai-automation-seo',
+  contentDir: 'content/seo-content/ai-automation-seo',
   images: [
     { file: 'services-map.webp', heading: H2.map, w: W, h: servicesMap.h, svg: servicesMap.svg,
       alt: 'Map of the six AI process automation services and when each one leads: AI workflow automation when systems have APIs, business process automation when the problem spans teams, RPA when no API is available, AI reporting automation when reports are built by hand, custom AI development when platforms fall short, and AI strategy and advisory when you are unsure where to start.' },

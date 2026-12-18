@@ -201,7 +201,7 @@ const H2 = {
 
 export default {
   slug: 'solutions/reporting-automation',
-  contentDir: 'seo-content/reporting-automation-solution-seo',
+  contentDir: 'content/seo-content/reporting-automation-solution-seo',
   images: [
     { file: 'reporting-stack.webp', heading: H2.stack, w: W, h: stack.h, svg: stack.svg, alt: ALT.stack },
     { file: 'report-inventory.webp', heading: H2.inventory, w: W, h: inventory.h, svg: inventory.svg, alt: ALT.inventory },

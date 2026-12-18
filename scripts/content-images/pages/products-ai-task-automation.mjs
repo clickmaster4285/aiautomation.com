@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-task-automation',
-  contentDir: 'seo-content/products-ai-task-automation-seo',
+  contentDir: 'content/seo-content/products-ai-task-automation-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI task automation explained by Clickmasters: choosing tasks, built-in rules first, connector tools, AI steps, failure alerts and automation ownership' },

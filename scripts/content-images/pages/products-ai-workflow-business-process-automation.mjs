@@ -31,7 +31,7 @@ const og = {
 
 export default {
   slug: 'products/ai-workflow-business-process-automation',
-  contentDir: 'seo-content/products-ai-workflow-business-process-automation-seo',
+  contentDir: 'content/seo-content/products-ai-workflow-business-process-automation-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI Workflow and Business Process Automation by Clickmasters: the right kind of tool for each process, built in the software you already pay for, with AI where inputs are messy and people deciding.' },

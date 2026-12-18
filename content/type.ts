@@ -89,7 +89,8 @@ export interface ServiceContent {
   lastReviewed?: string;
   /**
    * Pillar template only: render each table once (cards, then a table from xl or 2xl; 5+ columns stay cards) instead of a
-   * desktop table plus a separate set of mobile cards. Opt-in per page.
+   * desktop table plus a separate set of mobile cards. On by default since 18 Dec 2026 (ticket PF-03/AIA-04: the
+   * double markup sent every table's text twice in the HTML and twice in the RSC payload); set false to opt out.
    */
   singleTables?: boolean;
   /** Pillar template only: name of the free offer in the hero form heading, e.g. 'AI strategy audit'. Default 'automation audit'. */

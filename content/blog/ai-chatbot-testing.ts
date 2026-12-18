@@ -1,5 +1,5 @@
 // content/blog/ai-chatbot-testing.ts
-// Research, keyword ownership and sources: seo-content/blog-chatbot-evaluation-seo/README.md (12 Dec 2026).
+// Research, keyword ownership and sources: content/seo-content/blog-chatbot-evaluation-seo/README.md (12 Dec 2026).
 // Primary keyword: "AI chatbot testing", with "how to test an AI chatbot" (body only: the H2 "How to Test an AI Chatbot
 // Before Customers See It" belongs to /solutions/ai-chatbots), "chatbot testing checklist", "RAG chatbot evaluation" and
 // "chatbot hallucination testing" in body copy. Supports /services/ai-chatbots.

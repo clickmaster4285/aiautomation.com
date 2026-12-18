@@ -7,9 +7,30 @@ import CmsRoute, { cmsRouteMetadata } from '@/components/cms/CmsRoute';
 import HeroBreadcrumb from '@/components/shared/HeroBreadcrumb';
 import CtaBand from '@/components/landingPage/CtaBand';
 import { RelatedLinks } from '@/components/seo/RelatedLinks';
+import { RelatedCards } from '@/components/seo/RelatedCards';
 import { RichText } from '@/components/solutions/sections/variants/RichText';
 import { blogArticleBySlug, blogArticles, headingId } from '@/content/blog';
-import type { ArticleBlock } from '@/content/blog/types';
+import type { ArticleBlock, BlogArticle } from '@/content/blog/types';
+
+/**
+ * Three other guides for the "More guides" block. Each topic ring holds the posts of one category, ordered by
+ * date; categories with fewer than four posts (voice agents, knowledge assistants, chatbots, integrations)
+ * share one ring. Each post links to the post before it and the two after it in its ring, so every post
+ * receives exactly three links from related posts (18 Dec 2026: 13 posts had only one or two internal
+ * links, all from listings).
+ */
+function moreGuides(slug: string): BlogArticle[] {
+  const size = (c: string) => blogArticles.filter((a) => a.category === c).length;
+  const topic = (a: BlogArticle) => (size(a.category) >= 4 ? a.category : 'other');
+  const self = blogArticles.find((a) => a.slug === slug);
+  if (!self) return [];
+  const ring = blogArticles
+    .filter((a) => topic(a) === topic(self))
+    .sort((a, b) => a.datePublished.localeCompare(b.datePublished) || a.slug.localeCompare(b.slug));
+  const i = ring.findIndex((a) => a.slug === slug);
+  if (ring.length < 4) return [];
+  return [-1, 1, 2].map((d) => ring[(i + d + ring.length) % ring.length]);
+}
 import { canonicalUrl } from '@/lib/canonical';
 import { withSocialDefaults, DEFAULT_SHARE_IMAGE } from '@/lib/seo';
 import { WEBSITE_ID, organizationRef } from '@/lib/organization';
@@ -230,7 +251,23 @@ export default async function Page({ params }: Props) {
             <p className="eyebrow mb-5 inline-flex border border-brand px-3 py-1 text-xs text-brand md:text-sm">{article.category}</p>
             <h1 className="display mb-6 max-w-5xl text-4xl leading-[1.05] sm:text-5xl md:text-6xl">{article.h1}</h1>
             <p className="eyebrow text-xs text-muted-foreground">
-              By {article.author?.name ?? 'the Clickmasters automation team'} · Published{' '}
+              {/* Byline and BlogPosting author come from the same field (PF-07): a named Person only when
+                  the post sets a real author, otherwise the team, linked to the About page. */}
+              By{' '}
+              {article.author ? (
+                article.author.url ? (
+                  <a href={article.author.url} rel="author" className="underline underline-offset-4 hover:text-brand">
+                    {article.author.name}
+                  </a>
+                ) : (
+                  article.author.name
+                )
+              ) : (
+                <Link href="/about" rel="author" className="underline underline-offset-4 hover:text-brand">
+                  the Clickmasters automation team
+                </Link>
+              )}{' '}
+              · Published{' '}
               <time dateTime={article.datePublished}>{formatDate(article.datePublished)}</time>
               {article.dateModified !== article.datePublished && (
                 <>
@@ -333,6 +370,11 @@ export default async function Page({ params }: Props) {
       </article>
 
       <RelatedLinks title="Put this into practice" eyebrow="Related services" links={article.related} />
+      <RelatedCards
+        eyebrow="More guides"
+        heading="Keep reading"
+        items={moreGuides(article.slug).map((a) => ({ title: a.h1, href: `/blog/${a.slug}`, description: a.excerpt }))}
+      />
       <CtaBand
         data={{
           heading: 'Not sure which approach fits your process?',

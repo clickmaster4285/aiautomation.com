@@ -1,6 +1,6 @@
 // content/blog/duplicate-invoice-detection-automation.ts
 // Research, keyword ownership and sources: DUPLICATE_INVOICE_DETECTION_AUTOMATION_SEO_AUDIT.md (repo root, 16 Dec 2026)
-// and seo-content/blog-duplicate-invoice-detection-automation-seo/ (02 competitors, 03 keywords, 06 evidence, fact check).
+// and content/seo-content/blog-duplicate-invoice-detection-automation-seo/ (02 competitors, 03 keywords, 06 evidence, fact check).
 // Primary keyword: "duplicate invoice detection automation" (informational with commercial investigation). Angle: a
 // layered, explainable check that asks whether a new invoice is one already received, recorded, approved or paid:
 // normalize, resolve supplier identity, exact rules first, near-match scoring with visible reasons, a register of

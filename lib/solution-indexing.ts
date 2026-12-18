@@ -8,8 +8,10 @@
 //
 // The 21 /solutions/<service>/with-<platform> pages get the same treatment (15 Dec 2026): about 1,150 words
 // each, 55–78% of their 8-word phrases shared with other pages (live crawl 15 Dec 2026, see
-// AI_AUTOMATION_SEO_ROOT_CAUSE_AUDIT.md §6.4), and they compete with the /platforms/* pages. Links that
+// AI_AUTOMATION_SEO_ROOT_CAUSE_AUDIT.md §6.4, removed from the repo root 18 Dec 2026, still in git history), and they compete with the /platforms/* pages. Links that
 // pointed at them now go to the matching /platforms/* page. Hubs are unaffected.
+// 18 Dec 2026 (owner approval): all 21 now 301 to the matching /platforms/* page, or the topic hub for Salesforce
+// (next.config.ts redirects). Re-indexing one means removing its redirect first.
 //
 // To put a for-<industry> page back in the index, first rewrite it so its copy is specific to that
 // service and industry, then add its path (without /solutions/) here.
@@ -31,7 +33,7 @@ export function isIndexableSolutionPath(path: string): boolean {
 
 /**
  * Old-template /products guides kept live for visitors but left out of the index (group B2, approved
- * 15 Dec 2026; see STRUCTURAL_CHANGE_LOG.md and CANNIBALIZATION_RESOLUTION_REPORT.md). Each one is thin or
+ * 15 Dec 2026; see STRUCTURAL_CHANGE_LOG.md and CANNIBALIZATION_RESOLUTION_REPORT.md in git history). Each one is thin or
  * duplicates a stronger page. To put one back, rewrite it first, then remove its path here.
  */
 export const NOINDEX_PRODUCT_PAGES = new Set<string>([

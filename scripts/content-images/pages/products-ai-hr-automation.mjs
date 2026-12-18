@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-hr-automation',
-  contentDir: 'seo-content/products-ai-hr-automation-seo',
+  contentDir: 'content/seo-content/products-ai-hr-automation-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI HR automation explained by Clickmasters: policy answers with sources, HR requests and cases, employee data requests, letters, acknowledgements and approvals' },

@@ -10,7 +10,7 @@ import { STEPS } from '@/content/about';
 const path = '/about/our-process';
 const title = 'Our AI Automation Development Process | Clickmasters';
 const description =
-  'The six steps Clickmasters follows on every AI automation project: discovery, mapping, development, testing, deployment and monitoring. You approve the plan before anything is built.';
+  'The six steps Clickmasters follows on every AI automation project, from discovery and mapping to testing and monitoring. You approve the plan first.';
 
 export const metadata: Metadata = withSocialDefaults({
   title,

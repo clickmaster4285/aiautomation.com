@@ -136,7 +136,7 @@ const og = {
 
 export default {
   slug: 'blog/ai-implementation-roadmap',
-  contentDir: 'seo-content/blog-ai-implementation-roadmap-seo',
+  contentDir: 'content/seo-content/blog-ai-implementation-roadmap-seo',
   images: [
     { file: 'roadmap.webp', heading: 'The AI implementation roadmap in four stages', w: W, h: roadmap.h, svg: roadmap.svg,
       alt: 'The AI implementation roadmap in four stages, each ending in a gate: decide, connect, build and prove, run; a dashed line returns to earlier stages when a gate fails.' },

@@ -123,11 +123,8 @@ export default function PillarProse({ section, marker, tone }: { section: Sectio
             return (
               <ul key={i} className={`reveal divide-y border-y ${column} ${t.divide} ${t.border}`}>
                 {items.map((it, j) => (
-                  <li key={j} className={`group flex gap-4 py-4 transition-colors ${body} ${t.dark ? 'hover:text-white' : 'hover:text-ink'}`}>
-                    <span
-                      className="mt-2.5 h-1.5 w-1.5 shrink-0 bg-brand transition-transform duration-300 group-hover:scale-150"
-                      aria-hidden="true"
-                    />
+                  <li key={j} className={`group pl-check ${t.body} ${t.dark ? 'hover:text-white' : 'hover:text-ink'}`}>
+                    <span className="pl-dot" aria-hidden="true" />
                     <span>
                       <RichText text={it.rest} linkClassName={link} />
                     </span>
@@ -143,23 +140,19 @@ export default function PillarProse({ section, marker, tone }: { section: Sectio
           return (
             <List key={i} className={`reveal grid grid-cols-1 gap-px border ${grid} ${t.border} ${t.gridBg}`}>
               {items.map((it, j) => (
-                <li key={j} className={`pillar-card group flex flex-col p-6 md:p-8 ${t.cell} ${span(j)}`}>
+                <li key={j} className={`pillar-card group pl-card ${t.cell} ${span(j)}`}>
                   {b.kind === 'ol' ? (
-                    <span className="display-italic mb-6 inline-block origin-left text-4xl leading-none text-brand tabular-nums transition-transform duration-300 group-hover:scale-110 md:text-5xl">
-                      {String(j + 1).padStart(2, '0')}
-                    </span>
+                    <span className="pl-onum">{String(j + 1).padStart(2, '0')}</span>
                   ) : (
-                    <span className="mb-6 flex items-center justify-between">
+                    <span className="pl-ctop">
                       <span className="pillar-term-bar" aria-hidden="true" />
-                      <span className={`eyebrow text-xs transition-colors group-hover:text-brand ${t.muted}`}>
-                        {String(j + 1).padStart(2, '0')}
-                      </span>
+                      <span className={t.dark ? 'pl-cnum-dark' : 'pl-cnum'}>{String(j + 1).padStart(2, '0')}</span>
                     </span>
                   )}
                   {it.term && (
                     <h3 className="pillar-term-title">{it.term}</h3>
                   )}
-                  <p className={`text-[15px] leading-relaxed ${t.muted}`}>
+                  <p className={t.dark ? 'pl-ctext-dark' : 'pl-ctext'}>
                     <RichText text={it.rest} linkClassName={link} />
                   </p>
                 </li>

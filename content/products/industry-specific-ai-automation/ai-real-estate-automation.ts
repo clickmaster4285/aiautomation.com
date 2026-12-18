@@ -1,6 +1,6 @@
 // content/products/industry-specific-ai-automation/ai-real-estate-automation.ts
 // Copy + SEO for /products/industry-specific-ai-automation/ai-real-estate-automation.
-// Rewritten 9 December 2026. Package: seo-content/products-ai-real-estate-automation-seo (01–11).
+// Rewritten 9 December 2026. Package: content/seo-content/products-ai-real-estate-automation-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Angle: the software side of real estate automation for sales brokerages and teams. What the CRM,

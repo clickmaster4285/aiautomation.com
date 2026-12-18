@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-email-automation',
-  contentDir: 'seo-content/products-ai-email-automation-seo',
+  contentDir: 'content/seo-content/products-ai-email-automation-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI email automation explained by Clickmasters: triggered workflows, AI subject lines, send time optimization, AI segments and predictions, deliverability requirements and review before send' },

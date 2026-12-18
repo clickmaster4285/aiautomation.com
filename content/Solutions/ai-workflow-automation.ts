@@ -7,8 +7,8 @@
 // Not targeted here (link, do not target): "AI workflow automation services" (/services/ai-workflow-automation),
 // "AI workflow automation software" (/products/ai-workflow-business-process-automation/ai-workflow-automation-software),
 // "intelligent process automation", "AI task automation", business process automation and RPA (their own pages).
-// See seo-content/ai-workflow-automation-solution-seo/05-cannibalization-audit.md.
-// Source package: seo-content/ai-workflow-automation-solution-seo/. Diagrams: scripts/content-images/pages/ai-workflow-automation-solution.mjs
+// See content/seo-content/ai-workflow-automation-solution-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/ai-workflow-automation-solution-seo/. Diagrams: scripts/content-images/pages/ai-workflow-automation-solution.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or guarantees.
 // Laws, platform features and research figures are dated and sourced in file 06; re-check them before relying on them.
 import type { ServiceContent, SolutionPageContent } from '@/content/type';
@@ -41,7 +41,7 @@ const pillar: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Workflow Automation: Worked Examples of Where AI Helps and Where Rules Win',
+      heading: 'AI Workflow Automation: Examples of Where AI Helps and Rules Win',
       subheading:
         'AI workflow automation adds AI steps to an ordinary automated workflow so it can handle what rules cannot: reading a free-text email, pulling the fields out of an invoice, summarising a call or drafting a reply. Rules still do everything that must be exact, such as moving data, applying prices and sending approved messages, and a person decides wherever a mistake would matter. This page shows how that works, with examples by team, and how to test it before you trust it.',
       stats: [

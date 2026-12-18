@@ -1,6 +1,6 @@
 // content/products/ai-marketing-automation/ai-campaign-management-software.ts
 // Copy + SEO for /products/ai-marketing-automation/ai-campaign-management-software.
-// Rewritten 11 December 2026. Package: seo-content/products-ai-campaign-management-software-seo (01–11).
+// Rewritten 11 December 2026. Package: content/seo-content/products-ai-campaign-management-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Focus is campaign OPERATIONS: one campaign record and ID across tools, UTM naming, briefs and calendars,

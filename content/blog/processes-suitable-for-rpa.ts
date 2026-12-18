@@ -1,5 +1,5 @@
 // content/blog/processes-suitable-for-rpa.ts
-// Research, keyword ownership and sources: seo-content/blog-processes-suitable-for-rpa-seo/README.md (12 Dec 2026).
+// Research, keyword ownership and sources: content/seo-content/blog-processes-suitable-for-rpa-seo/README.md (12 Dec 2026).
 // Primary keyword: "processes suitable for RPA", with "how to identify processes for RPA", "which processes to automate
 // with RPA", "RPA process assessment", "RPA feasibility assessment"; "business process suitability for RPA", "RPA
 // automation opportunities", "RPA candidate assessment" and "RPA ROI assessment" in body copy only.

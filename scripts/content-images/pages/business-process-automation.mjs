@@ -170,7 +170,7 @@ const H2 = {
 
 export default {
   slug: 'services/business-process-automation',
-  contentDir: 'seo-content/business-process-automation-seo',
+  contentDir: 'content/seo-content/business-process-automation-seo',
   images: [
     { file: 'process-anatomy.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg,
       alt: 'Anatomy of an automated business process: a trigger starts the case, checks validate data and policy, approvals are routed by rule with the requester unable to approve their own request, actions update the CRM, accounting, HR and operations systems, exceptions go to a named person with context, and every step is recorded in an audit trail.' },

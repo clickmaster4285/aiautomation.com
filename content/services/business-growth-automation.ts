@@ -1,8 +1,8 @@
 // content/services/business-growth-automation.ts
 // Pillar page for the "Business Growth Automation" group in the AI Services menu: /services/business-growth-automation
 // Primary keyword: "business growth automation" (not owned by any other page; see
-// seo-content/business-growth-automation-seo/05-cannibalization-audit.md). Routes to the five child pages.
-// Source package: seo-content/business-growth-automation-seo/. Diagrams: scripts/content-images/pages/business-growth-automation.mjs
+// content/seo-content/business-growth-automation-seo/05-cannibalization-audit.md). Routes to the five child pages.
+// Source package: content/seo-content/business-growth-automation-seo/. Diagrams: scripts/content-images/pages/business-growth-automation.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names or certifications.
 import { ServiceContent } from '../type';
 
@@ -31,7 +31,7 @@ export const businessGrowthAutomation: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'Business Growth Automation for Leads, Sales, Marketing, CRM and Bookings',
+      heading: 'Business Growth Automation for Leads, Sales, CRM and Bookings',
       subheading:
         'Business growth automation connects the steps between a new enquiry and a paying customer: capturing and qualifying leads, booking meetings, following up, nurturing the people who are not ready yet, and keeping the CRM accurate throughout. Clickmasters builds it as one pipeline inside your own CRM and tools, with consent and stop rules built in.',
       stats: [

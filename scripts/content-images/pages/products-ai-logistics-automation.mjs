@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-logistics-automation',
-  contentDir: 'seo-content/products-ai-logistics-automation-seo',
+  contentDir: 'content/seo-content/products-ai-logistics-automation-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI logistics automation by Clickmasters: one load moving from tender to rate confirmation, tracking, proof of delivery and invoice, with people approving rates, carriers, exceptions and billing.' },

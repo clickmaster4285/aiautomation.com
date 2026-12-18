@@ -1,9 +1,12 @@
 // content/services/ai-automation.ts
 // Pillar page for the "AI Automation" group in the AI Services menu: /services/ai-automation
 // Primary keyword: "AI process automation" (not owned by any other page; see
-// seo-content/ai-automation-seo/05-cannibalization-audit.md). Routes to the six child services.
-// Source package: seo-content/ai-automation-seo/. Diagrams: scripts/content-images/pages/ai-automation.mjs
+// content/seo-content/ai-automation-seo/05-cannibalization-audit.md). Routes to the six child services.
+// Source package: content/seo-content/ai-automation-seo/. Diagrams: scripts/content-images/pages/ai-automation.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names or certifications.
+// 18 Dec 2026 (verification brief Stage 12, ticket AIA-05): the cost H2 is now "AI Automation Agency Pricing: What Does
+// It Cost?" with how each engagement type is priced and an AI-models/security cost factor. No price ranges: the owner
+// has not approved any. Add ranges here only once the owner supplies them. Contextual link to /products/ai-agents-platforms added.
 import { ServiceContent } from '../type';
 
 const IMG = '/images/services/ai-automation';
@@ -31,7 +34,7 @@ export const aiAutomation: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Process Automation Services for Workflows, Bots, Reports and Custom AI',
+      heading: 'AI Process Automation Services: Workflows, Bots, Reports, Custom AI',
       subheading:
         'AI process automation connects the systems your team already uses and moves routine work between them. Rules handle the predictable steps, AI reads and sorts the messy inputs, and a person approves anything that needs judgment. Clickmasters plans, builds and maintains these processes inside your own tools and accounts.',
       stats: [
@@ -66,7 +69,7 @@ export const aiAutomation: ServiceContent = {
       content: [
         'A business process is a chain of steps that repeats: an enquiry arrives, someone checks it, updates a record, asks for approval and sends a reply. AI process automation runs that chain in software. Fixed steps such as moving data between systems follow rules. Steps that used to need a person to read something, such as an email, a PDF invoice or a support ticket, use an AI model to extract, classify or draft. Steps that need a decision stop and wait for a person.',
         'Buyers often meet several overlapping terms. They describe parts of the same toolkit, not rival products:',
-        '• **Workflow automation:** connects apps through their APIs so a trigger in one tool causes actions in others. Our [AI workflow automation service](/services/ai-workflow-automation) adds AI steps inside those flows.\n• **Business process automation (BPA):** the whole process across teams, including approvals, hand-offs and exceptions, not just one integration.\n• **Robotic process automation (RPA):** software bots that click and type through screens, for systems with no usable API.\n• **AI agents:** software that chooses its own next step towards a goal. Useful for open-ended work, but harder to test. Our page on [AI agent development](/services/ai-agent-development) covers that work separately.\n• **Intelligent process automation:** the industry name for combining RPA, workflow and AI. Our [intelligent process automation product page](/products/ai-workflow-business-process-automation/intelligent-process-automation) covers it as packaged software.',
+        '• **Workflow automation:** connects apps through their APIs so a trigger in one tool causes actions in others. Our [AI workflow automation service](/services/ai-workflow-automation) adds AI steps inside those flows.\n• **Business process automation (BPA):** the whole process across teams, including approvals, hand-offs and exceptions, not just one integration.\n• **Robotic process automation (RPA):** software bots that click and type through screens, for systems with no usable API.\n• **AI agents:** software that chooses its own next step towards a goal. Useful for open-ended work, but harder to test. Our page on [AI agent development](/services/ai-agent-development) covers that work separately, and our overview of [AI agents for business](/products/ai-agents-platforms) compares custom agents with the ones built into software you already license.\n• **Intelligent process automation:** the industry name for combining RPA, workflow and AI. Our [intelligent process automation product page](/products/ai-workflow-business-process-automation/intelligent-process-automation) covers it as packaged software.',
         'AI process automation is not a single tool you buy, and it is not a chatbot bolted onto a website. It is also not a replacement for the people who own decisions. Clinical, legal, financial and hiring decisions stay with people. The automation does the preparation and the paperwork around them.',
       ],
       figure: fig(
@@ -429,12 +432,14 @@ export const aiAutomation: ServiceContent = {
       type: 'text',
       eyebrow: 'Cost',
       tone: 'ink',
-      heading: 'What AI Process Automation Costs',
+      heading: 'AI Automation Agency Pricing: What Does It Cost?',
       content: [
-        'We do not publish fixed prices, because the same request can be a single workflow or a multi-team programme. Every proposal ties the fee to concrete deliverables: the audit, the plan, the build and any ongoing support. You pay platform subscriptions and AI usage directly to the providers, so there is no mark-up hidden in a licence fee.',
+        'AI automation agency pricing is usually quoted per project rather than taken from a price list, and ours works the same way. We do not publish fixed prices, because the same request can be a single workflow or a multi-team programme. Every proposal ties the fee to concrete deliverables: the audit, the plan, the build and any ongoing support. You pay platform subscriptions and AI usage directly to the providers, so there is no mark-up hidden in a licence fee.',
+        'How each type of engagement is priced:',
+        '• **Discovery and assessment:** the free automation audit of one process costs nothing. A wider assessment of several processes, with a roadmap your own team can build from, is quoted on the number of processes and teams involved.\n• **Small workflow automation:** one process across a few apps, quoted on the number of steps, systems and AI steps it needs.\n• **Multi-system business automation:** several processes or teams, quoted in phases, each with its own deliverable that you approve before the next phase starts.\n• **Custom AI agent or enterprise automation:** quoted with testing, permissions, approval steps and monitoring included from the start, because they are a large part of the work.',
         'What moves the cost:',
-        '• **Number of systems and how they connect.** APIs are cheaper to work with than screens. Each RPA bot adds build and upkeep.\n• **Input variety.** Clean form data is simple. Scanned documents in many layouts need AI steps, testing and review queues.\n• **Approvals and exceptions.** Each decision point needs a route, a notification and a fallback.\n• **Volume and data rules.** High volume or data that must stay on your servers can mean self-hosted n8n or custom code instead of a hosted platform.\n• **How much you want us to run.** A one-off build costs less up front than a build plus ongoing monitoring.',
-        'The cheapest way to find out is the [free automation audit](/free-automation-audit). We look at one process, tell you what is worth automating and what is not, and give you a scoped proposal if there is a fit.',
+        '• **Number of systems and how they connect.** APIs are cheaper to work with than screens. Each RPA bot adds build and upkeep.\n• **Input variety.** Clean form data is simple. Scanned documents in many layouts need AI steps, testing and review queues.\n• **Approvals and exceptions.** Each decision point needs a route, a notification and a fallback.\n• **Volume and data rules.** High volume or data that must stay on your servers can mean self-hosted n8n or custom code instead of a hosted platform.\n• **AI models, security and compliance.** Tasks that need a larger model, more test cases, audit logs or a data-protection review take more work to build and cost more to run.\n• **How much you want us to run.** A one-off build costs less up front than a build plus ongoing monitoring.',
+        'The cheapest way to find out is the [free automation audit](/free-automation-audit). We look at one process, tell you what is worth automating and what is not, and give you a scoped proposal if there is a fit. If you are comparing outside partners, our guide to [what an AI automation agency does](/blog/what-is-an-ai-automation-agency) lists the questions to ask any of them.',
       ],
     },
 
@@ -530,7 +535,7 @@ export const aiAutomation: ServiceContent = {
       tone: 'secondary',
       heading: 'Related AI Services and Guides',
       content: [
-        '• **Leads, sales and marketing:** [business growth automation](/services/business-growth-automation) for lead response, booking, follow-up, nurture and CRM.\n• **Documents and connected systems:** [data and integration services](/services/data-and-integration) for document automation, app-to-app sync and AI connected to your data.\n• **Conversational AI:** [AI agents and assistants](/services/ai-agents-and-assistants), covering [AI chatbots](/services/ai-chatbots), [AI voice agents](/services/ai-voice-agents) and [AI knowledge assistants](/services/ai-knowledge-assistants) that answer from your documents.\n• **Connecting AI to your systems:** [AI integration services](/products/general-ai-automation/ai-integration-services).\n• **Common starting points:** [document automation](/solutions/document-automation), [invoice automation](/solutions/invoice-automation) and [CRM automation](/solutions/crm-automation).\n• **By industry:** [all industries we work with](/industries).\n• **Guides:** [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) and [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).\n• **Everything we offer:** [all AI automation services](/services) and [how we work](/about/our-approach).',
+        '• **Leads, sales and marketing:** [business growth automation](/services/business-growth-automation) for lead response, booking, follow-up, nurture and CRM.\n• **Documents and connected systems:** [data and integration services](/services/data-and-integration) for document automation, app-to-app sync and AI connected to your data.\n• **Conversational AI:** [AI agents and assistants](/services/ai-agents-and-assistants), covering [AI chatbots](/services/ai-chatbots), [AI voice agents](/services/ai-voice-agents) and [AI knowledge assistants](/services/ai-knowledge-assistants) that answer from your documents.\n• **Connecting AI to your systems:** [AI integration services](/products/general-ai-automation/ai-integration-services).\n• **Common starting points:** [document automation](/solutions/document-automation), [invoice automation](/solutions/invoice-automation) and [CRM automation](/solutions/crm-automation).\n• **By industry:** [all industries we work with](/industries).\n• **Guides:** [what an AI automation agency is and does](/blog/what-is-an-ai-automation-agency), [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) and [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).\n• **Everything we offer:** [all AI automation services](/services) and [how we work](/about/our-approach).',
       ],
     },
 
@@ -560,9 +565,9 @@ export const aiAutomation: ServiceContent = {
             'Usually not. We build inside the tools you already use, such as your CRM, accounting system, help desk and email, connecting them through APIs where they exist and through RPA where they do not. Integrations depend on what each system offers, which we confirm during discovery. Replacement only comes up if a system cannot be connected at all.',
         },
         {
-          title: 'How much does AI process automation cost?',
+          title: 'How much do AI automation services cost?',
           description:
-            'Cost depends on the number of systems involved, how varied the inputs are, how many approvals and exceptions the process has, and whether you want us to run it after launch. We do not publish fixed prices. The free automation audit reviews one process and ends with a scoped proposal if there is a fit. Platform and AI usage fees are paid directly by you.',
+            'We do not publish fixed prices. Cost depends on the number of workflows and systems involved, how varied the inputs are, how much AI decision-making and how many approvals the process needs, and whether you want us to run it after launch. After the free automation audit you receive a written quote that lists the scope, deliverables, platform and usage costs, and support terms. Platform and AI usage fees are paid directly by you.',
         },
         {
           title: 'How long does an AI automation project take?',

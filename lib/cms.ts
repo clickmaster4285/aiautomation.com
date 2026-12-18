@@ -148,7 +148,7 @@ function parsePage(raw: unknown): CmsPage | null {
   const posts = obj(p.context).posts;
   // The CMS resolves the page's template (plus website/page overrides) into
   // `design`; its per-section-type defaults apply under each section's settings.
-  // Brand tokens (colors, fonts) are intentionally not applied: ClickMasters'
+  // Brand tokens (colors, fonts) are intentionally not applied: Clickmasters'
   // own design system styles every CMS page.
   const sectionDefaults = obj(obj(p.design).sectionDefaults);
   return {

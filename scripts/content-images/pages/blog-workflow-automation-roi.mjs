@@ -150,7 +150,7 @@ const H2 = {
 
 export default {
   slug: 'blog/workflow-automation-roi',
-  contentDir: 'seo-content/blog-workflow-automation-roi-seo',
+  contentDir: 'content/seo-content/blog-workflow-automation-roi-seo',
   images: [
     { file: 'ledger.webp', heading: H2.ledger, w: W, h: ledger.h, svg: ledger.svg,
       alt: 'What goes into workflow automation ROI. Costs: build; platform runs billed as tasks, credits or executions; AI usage in tokens in and out on every run; human review of AI output; maintenance; failed runs and their clean-up. Benefits: time saved at the fully loaded cost of an hour; fewer errors; faster response; capacity, which is only cash when spending actually drops. ROI equals benefits minus costs, divided by costs, times 100; payback equals build cost divided by net monthly benefit.' },

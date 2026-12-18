@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-healthcare-automation',
-  contentDir: 'seo-content/products-ai-healthcare-automation-seo',
+  contentDir: 'content/seo-content/products-ai-healthcare-automation-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI healthcare automation explained by Clickmasters: booking, reminders, intake, the patient inbox and referrals automated at a medical practice front desk, with staff and clinicians deciding' },

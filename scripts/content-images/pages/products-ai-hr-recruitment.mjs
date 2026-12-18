@@ -31,7 +31,7 @@ const og = {
 
 export default {
   slug: 'products/ai-hr-recruitment',
-  contentDir: 'seo-content/products-ai-hr-recruitment-seo',
+  contentDir: 'content/seo-content/products-ai-hr-recruitment-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI HR and Recruitment Automation by Clickmasters: hiring and HR admin automated in your existing tools, with people making every decision about candidates and employees.' },

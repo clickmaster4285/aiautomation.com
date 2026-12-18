@@ -166,7 +166,7 @@ const H2 = {
 
 export default {
   slug: 'blog/bpa-vs-rpa-vs-workflow-automation',
-  contentDir: 'seo-content/blog-bpa-vs-rpa-vs-workflow-automation-seo',
+  contentDir: 'content/seo-content/blog-bpa-vs-rpa-vs-workflow-automation-seo',
   images: [
     { file: 'scope.webp', heading: H2.scope, w: W, h: scope.h, svg: scope.svg,
       alt: 'BPA is the frame, the other two are ways of doing steps: a business process automation frame holds the owner, rules, approvals, exceptions and record; inside it, an email is read and a bill is created through the API by workflow automation, a supplier portal with no API is checked by an RPA bot, a person approves invoices over the limit, and the payment run and record are handled through the API.' },

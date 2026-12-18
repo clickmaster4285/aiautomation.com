@@ -1,6 +1,6 @@
 // content/blog/b2b-lead-routing.ts
 // Research, keyword ownership and sources: B2B_LEAD_ROUTING_AUTOMATION_SEO_AUDIT.md (repo root, 16 Dec 2026) and
-// seo-content/blog-b2b-lead-routing-automation-seo/ (02 competitors, 03 keywords, 06 evidence, fact check).
+// content/seo-content/blog-b2b-lead-routing-automation-seo/ (02 competitors, 03 keywords, 06 evidence, fact check).
 // Primary keyword: "B2B lead routing" (informational with commercial investigation). The brief's "B2B lead routing
 // automation" (slug b2b-lead-routing-automation) was changed because it contains "lead routing automation", which
 // /solutions/lead-generation-automation owns (keyword, H2 and FAQ). It is used once in the intro body.

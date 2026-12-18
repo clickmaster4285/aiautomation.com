@@ -1,6 +1,6 @@
 // content/Industries/finance-accounting.ts
 // Industry page: /industries/ai-automation-for-finance-accounting (route app/industries/[slug]/page.tsx, pillar template).
-// Rewritten 11 December 2026 from an SEO brief. Package: seo-content/finance-accounting-industry-seo.
+// Rewritten 11 December 2026 from an SEO brief. Package: content/seo-content/finance-accounting-industry-seo.
 // Audience: BOTH in-house finance departments (corporate and small business) and accounting firms (bookkeeping, tax,
 // general, audit, outsourced finance, payroll bureaus). Sections are labelled "Finance teams:" or "Accounting firms:"
 // in their eyebrows, which drive the on-page contents bar.
@@ -11,7 +11,7 @@
 // "AI automation for finance and accounting" is no longer the target: a search check on 11 Dec 2026 showed it returns the
 // same results as "AI finance and accounting automation" (/products/ai-finance-accounting), so the two pages competed.
 // "AI automation for accounting firms" returns a different, firm-focused set (Ramp, Tallyfy, TaxDome, AccountingWEB).
-// See seo-content/site-audit-2026-12-11/05-cannibalization.md.
+// See content/seo-content/site-audit-2026-12-11/05-cannibalization.md.
 // NOT targeted here (owned elsewhere, linked instead): "AI automation for finance and accounting", "finance automation", "finance and accounting automation",
 // "accounting automation software" (/products/ai-finance-accounting); "AI accounting automation", automated bank
 // reconciliation, month-end close automation (ai-accounting-automation); accounts payable automation, invoice

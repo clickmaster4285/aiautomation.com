@@ -1,6 +1,7 @@
 import Image from "next/image";
 
 import { splitHeading } from "./Shared";
+import { RichText } from "@/components/solutions/sections/variants/RichText";
 
 type FAQData = {
   heading: string;
@@ -13,6 +14,8 @@ const defaultSideText =
   "Have a question about your own setup? Book a free automation audit and we will answer it for your business.";
 const defaultSideLink = { text: "Book a Call", link: "/free-automation-audit" };
 
+// Answers may contain [text](/path) links and **bold**, rendered by RichText
+// (FAQ schema builders strip that markup with stripMarkup).
 // Every answer is rendered in the HTML. The native <details> element toggles
 // visibility, so the answers are readable with JavaScript disabled.
 export default function FAQ({
@@ -87,7 +90,7 @@ export default function FAQ({
                   </span>
                 </summary>
                 <div className="faq-answer">
-                  <p>{faq.answer}</p>
+                  <p><RichText text={faq.answer} /></p>
                 </div>
               </details>
             ))}

@@ -1,5 +1,5 @@
 // content/blog/workflow-automation-roi.ts
-// Research, keyword ownership and sources: seo-content/blog-workflow-automation-roi-seo/README.md (11 Dec 2026).
+// Research, keyword ownership and sources: content/seo-content/blog-workflow-automation-roi-seo/README.md (11 Dec 2026).
 // Primary keyword: "workflow automation ROI" (with "how to calculate automation ROI", "AI workflow automation ROI",
 // "automation payback period", "is workflow automation worth it").
 // Supports /services/ai-workflow-automation (commercial owner of "AI workflow automation services"). Do NOT target

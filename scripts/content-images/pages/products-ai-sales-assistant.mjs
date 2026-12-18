@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-sales-assistant',
-  contentDir: 'seo-content/products-ai-sales-assistant-seo',
+  contentDir: 'content/seo-content/products-ai-sales-assistant-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI sales assistant explained by Clickmasters: call summaries, CRM updates, follow-up drafts and meeting prep, each reviewed by a sales rep before anything is saved or sent' },

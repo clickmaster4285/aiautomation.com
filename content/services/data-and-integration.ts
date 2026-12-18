@@ -1,11 +1,11 @@
 // content/services/data-and-integration.ts
 // Pillar page for the "Data & Integration" group in the AI Services menu: /services/data-and-integration
 // Primary keyword: "data and integration services" (not owned by any other page; see
-// seo-content/data-and-integration-seo/05-cannibalization-audit.md). Routes to the two child pages in the menu
+// content/seo-content/data-and-integration-seo/05-cannibalization-audit.md). Routes to the two child pages in the menu
 // group, Document Automation (/solutions/document-automation, owns "document automation") and AI Integration
 // Services (/products/general-ai-automation/ai-integration-services, owns "AI integration services"), and to the
 // document, invoice, reporting and platform pages around them. Do not target the child pages' keywords here.
-// Source package: seo-content/data-and-integration-seo/. Diagrams: scripts/content-images/pages/data-and-integration.mjs
+// Source package: content/seo-content/data-and-integration-seo/. Diagrams: scripts/content-images/pages/data-and-integration.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names or certifications. Integrations are
 // conditional on what each system offers (API, webhook, export), confirmed in discovery.
 import { ServiceContent } from '../type';

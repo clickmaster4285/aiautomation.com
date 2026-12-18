@@ -1,5 +1,5 @@
 // content/blog/how-to-automate-a-business-process.ts
-// Research, keyword ownership and sources: seo-content/blog-how-to-automate-business-processes-seo/README.md (12 Dec 2026).
+// Research, keyword ownership and sources: content/seo-content/blog-how-to-automate-business-processes-seo/README.md (12 Dec 2026).
 // Primary keyword: "how to automate a business process" (with "how to automate business processes", "steps to automate a
 // business process", "business process automation implementation steps", "how to automate a process", "how to automate a
 // manual process", "parallel run").

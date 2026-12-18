@@ -184,7 +184,7 @@ const H2 = {
 
 export default {
   slug: 'solutions/invoice-automation',
-  contentDir: 'seo-content/invoice-automation-seo',
+  contentDir: 'content/seo-content/invoice-automation-seo',
   images: [
     { file: 'invoice-flows.webp', heading: H2.flows, w: W, h: flows.h, svg: flows.svg,
       alt: 'Invoice automation in two directions. Supplier invoices in: collect from email and uploads, read with document AI, check for duplicates, supplier and purchase order, route for approval by amount and cost centre, and post as a draft bill for a person to release payment. Customer invoices out: create from a won deal, order, contract or timesheet, approve, send by email or e-invoicing network, remind before and after the due date, and match the payment. Both flows end in the same ledger.' },

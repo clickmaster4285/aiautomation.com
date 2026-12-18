@@ -176,7 +176,7 @@ export const ALT = {
 
 export default {
   slug: 'services/custom-ai-development',
-  contentDir: 'seo-content/custom-ai-development-seo',
+  contentDir: 'content/seo-content/custom-ai-development-seo',
   images: [
     { file: 'custom-ai-anatomy.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg, alt: ALT.anatomy },
     { file: 'build-questions.webp', heading: H2.readiness, w: W, h: readiness.h, svg: readiness.svg, alt: ALT.readiness },

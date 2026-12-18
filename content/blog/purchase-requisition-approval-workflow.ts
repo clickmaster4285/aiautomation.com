@@ -1,6 +1,6 @@
 // content/blog/purchase-requisition-approval-workflow.ts
 // Research, keyword ownership and sources: PURCHASE_REQUISITION_APPROVAL_WORKFLOW_SEO_AUDIT.md (repo root, 16 Dec 2026)
-// and seo-content/blog-purchase-requisition-approval-workflow-seo/ (02 competitors, 03 keywords, 06 evidence,
+// and content/seo-content/blog-purchase-requisition-approval-workflow-seo/ (02 competitors, 03 keywords, 06 evidence,
 // fact check, 10 images).
 // Primary keyword: "purchase requisition approval workflow". Scope: ONLY the approval stage between a purchase request
 // and the purchase order. Supplier invoices, matching and payment are out of scope.

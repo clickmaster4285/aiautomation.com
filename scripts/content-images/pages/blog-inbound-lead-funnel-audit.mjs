@@ -142,7 +142,7 @@ const H2 = {
 
 export default {
   slug: 'blog/inbound-lead-funnel-audit',
-  contentDir: 'seo-content/blog-inbound-lead-funnel-audit-seo',
+  contentDir: 'content/seo-content/blog-inbound-lead-funnel-audit-seo',
   images: [
     { file: 'response-grid.webp', heading: H2.responseGrid, w: W, h: responseGrid.h, svg: responseGrid.svg,
       alt: 'Response time by day and time of arrival, from the illustrative events venue example: enquiries arriving in weekday office hours get a first useful reply in about two hours at the median, while evening, overnight and weekend enquiries wait from 12 hours to more than a day and a half. An automatic acknowledgement goes out within a minute either way, which is why it must not be counted as a response.' },

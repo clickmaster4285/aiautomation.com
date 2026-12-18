@@ -5,8 +5,8 @@
 // SaaS". No product page targets SaaS as a sector; the /solutions/*/for-saas pages are noindexed and are not linked.
 // The solution hubs keep their own terms (customer support automation, sales automation, marketing automation, CRM
 // automation, reporting automation); this page is the sector view and links to them. See
-// seo-content/saas-industry-seo/05.
-// Source package: seo-content/saas-industry-seo/. Diagrams: scripts/content-images/pages/saas-industry.mjs
+// content/seo-content/saas-industry-seo/05.
+// Source package: content/seo-content/saas-industry-seo/. Diagrams: scripts/content-images/pages/saas-industry.mjs
 // Scope rules: automations are built on the client's existing billing, CRM, support and data tools, in its own
 // accounts; connections only "where each system offers an API or integration, confirmed during discovery". We do not
 // build product features, migrate billing systems, run cold outbound or design cancellation flows meant to obstruct.
@@ -40,7 +40,7 @@ export const saas: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Automation for SaaS Companies: What to Automate From Trial to Renewal',
+      heading: 'AI Automation for SaaS: What to Automate From Trial to Renewal',
       subheading:
         'A SaaS company runs on the same loop every month: people sign up, get started, ask for help, pay, renew or leave. Each step touches the product, the billing system, the CRM and the help desk, and most of the hand-offs between them are done by hand. We help SaaS teams find where that loop leaks, automate the repeatable steps in the tools they already run, and keep prices, credits, security answers and decisions about accounts with people.',
       stats: [

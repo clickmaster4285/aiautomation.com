@@ -1,6 +1,6 @@
 // content/blog/employee-lifecycle-automation.ts
 // Research, keyword ownership and sources: EMPLOYEE_LIFECYCLE_AUTOMATION_BLOG_SEO_AUDIT.md (repo root, 16 Dec 2026) and
-// seo-content/blog-employee-lifecycle-automation-seo/ (02 competitors, 03 keywords, 06 evidence, fact-check-2026-12-16,
+// content/seo-content/blog-employee-lifecycle-automation-seo/ (02 competitors, 03 keywords, 06 evidence, fact-check-2026-12-16,
 // 10 images).
 // Primary keyword: "employee lifecycle automation" (informational how-to). Supporting: joiner mover leaver process,
 // HR-driven provisioning, automate user provisioning from HRIS, access after a role change, access creep, orphaned

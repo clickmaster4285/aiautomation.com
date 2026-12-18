@@ -200,7 +200,7 @@ const H2 = {
 
 export default {
   slug: 'solutions/ai-voice-agents',
-  contentDir: 'seo-content/ai-voice-agents-solution-seo',
+  contentDir: 'content/seo-content/ai-voice-agents-solution-seo',
   images: [
     { file: 'call-anatomy.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg, alt: ALT.anatomy },
     { file: 'call-priority.webp', heading: H2.priority, w: W, h: priority.h, svg: priority.svg, alt: ALT.priority },

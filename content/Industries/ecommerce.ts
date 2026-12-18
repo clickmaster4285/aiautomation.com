@@ -1,7 +1,7 @@
 // content/Industries/ecommerce.ts
 // Industry page: /industries/ai-automation-for-ecommerce (route app/industries/[slug]/page.tsx, pillar template).
 // Rewritten 8 Dec 2026; revised 11 Dec 2026 from an SEO brief (consolidated sections, clearer service offer,
-// re-verified laws and platform facts). Package: seo-content/ecommerce-industry-seo.
+// re-verified laws and platform facts). Package: content/seo-content/ecommerce-industry-seo.
 // Primary keyword: "AI automation for ecommerce", with "AI automation for ecommerce businesses", "ecommerce
 // automation services", "AI automation for online stores", "ecommerce workflow automation", "ecommerce operations
 // automation" and "ecommerce business automation".
@@ -45,7 +45,7 @@ export const ecommerce: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Automation for E-commerce: Automate Orders, Support and Store Operations',
+      heading: 'AI Automation for E-commerce: Orders, Support and Store Operations',
       subheading:
         'We design, build, connect and maintain automation for online stores. Order checks, delivery updates, customer questions, returns, product listings and follow-up emails run inside the store and tools you already use, such as Shopify, WooCommerce, your help desk and your email platform. Rules and integrations do the exact work, AI reads messages and drafts text, and refunds, pricing, fraud and complaints stay with your team. It starts with a free audit that shows what to automate first and what it will cost to run.',
       stats: [

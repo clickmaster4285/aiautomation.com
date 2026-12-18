@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-chatbot-software',
-  contentDir: 'seo-content/products-ai-chatbot-software-seo',
+  contentDir: 'content/seo-content/products-ai-chatbot-software-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI chatbot software explained by Clickmasters: kinds of software, how resolutions are counted and billed, handoff to people, data and security checks, the chat widget and a trial on real questions' },

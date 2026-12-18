@@ -183,7 +183,7 @@ const H2 = {
 
 export default {
   slug: 'blog/sales-automation-vs-marketing-automation',
-  contentDir: 'seo-content/blog-sales-automation-vs-marketing-automation-seo',
+  contentDir: 'content/seo-content/blog-sales-automation-vs-marketing-automation-seo',
   images: [
     { file: 'lifecycle.webp', heading: H2.lifecycle, w: W, h: lifecycle.h, svg: lifecycle.svg,
       alt: 'Where sales and marketing automation work in the lead lifecycle: marketing automation covers subscribers, leads and marketing qualified leads with segments, nurture emails, scoring and campaign reports; at the handoff the lead passes to sales automation, which covers sales qualified leads, opportunities and new customers with rep tasks, one-to-one sequences, stage updates and quotes; after the sale, onboarding, check-ins, renewals and referrals use both.' },

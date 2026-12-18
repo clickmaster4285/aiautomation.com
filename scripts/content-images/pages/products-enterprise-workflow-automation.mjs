@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/enterprise-workflow-automation',
-  contentDir: 'seo-content/products-enterprise-workflow-automation-seo',
+  contentDir: 'content/seo-content/products-enterprise-workflow-automation-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'Enterprise workflow automation explained by Clickmasters: systems of record, approval chains and delegation, separation of duties, change control, API limits and duplicate events' },

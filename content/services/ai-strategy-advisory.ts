@@ -3,8 +3,8 @@
 // Primary keyword cluster: "AI strategy consulting / advisory", "AI consulting services", "AI consultant",
 // "AI consulting companies" (see content/solution-index.ts). Old URLs /services/ai-consulting and
 // /ai-strategy-development redirect here (next.config.ts). Build work belongs to the service pages it links to.
-// See seo-content/ai-strategy-advisory-seo/05-cannibalization-audit.md.
-// Source package: seo-content/ai-strategy-advisory-seo/. Diagrams: scripts/content-images/pages/ai-strategy-advisory.mjs
+// See content/seo-content/ai-strategy-advisory-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/ai-strategy-advisory-seo/. Diagrams: scripts/content-images/pages/ai-strategy-advisory.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or
 // time-saved promises. The old "500+ projects / 120+ clients" stats were never approved and have been removed.
 // Third-party statistics and legal facts are dated and sourced in file 06; re-check them before relying on them.
@@ -29,23 +29,23 @@ export const aiStrategyAdvisory: ServiceContent = {
   faqSchema: true,
   ogImage: `${IMG}/og.webp`,
   ogImageAlt:
-    'AI Strategy Consulting from ClickMasters AI Automation: ranked AI opportunities, a roadmap, an AI use policy and one first project measured against a baseline.',
+    'AI Strategy Consulting from Clickmasters AI Automation: ranked AI opportunities, a roadmap, an AI use policy and one first project measured against a baseline.',
   schema: { serviceType: 'AI strategy consulting', areaServed: ['United States', 'United Kingdom', 'Pakistan'] },
   lastReviewed: '2026-12-17',
   singleTables: true,
   leadOffer: 'AI strategy audit',
-  title: 'AI Strategy Consulting & Advisory Services | ClickMasters',
+  title: 'AI Strategy Consulting & Advisory Services | Clickmasters',
   metaDescription:
-    'AI strategy consulting for small and mid-sized businesses: ranked AI opportunities, tool choices, an AI use policy, a roadmap and one measured first project.',
+    'AI strategy consulting for small and mid-sized businesses: ranked AI opportunities, tool choices, an AI use policy, a roadmap and a measured first project.',
   keywords:
     'ai strategy consulting, ai strategy advisory, ai consulting services, ai consultant, ai consulting companies, ai consulting for small business, ai roadmap consulting, ai use policy, ai governance for small business',
   sections: [
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Strategy Consulting: Find Where AI Pays Off, Then Prove It With One Project',
+      heading: 'AI Strategy Consulting: Find Where AI Pays Off, Then Prove It',
       subheading:
-        'AI strategy consulting helps you decide where AI is worth using in your business, which tools fit, what rules your team needs, and what to do first. ClickMasters gives small and mid-sized businesses a ranked list of opportunities from their own processes, a route and a measure for each, an AI use policy, and one first project built and measured by the same team.',
+        'AI strategy consulting helps you decide where AI is worth using in your business, which tools fit, what rules your team needs, and what to do first. Clickmasters gives small and mid-sized businesses a ranked list of opportunities from their own processes, a route and a measure for each, an AI use policy, and one first project built and measured by the same team.',
       stats: [
         { label: 'YOU GET', value: 'Ranked opportunities, a roadmap and an AI policy' },
         { label: 'ROUTES', value: 'Rule, tool you own, platform or custom build' },
@@ -607,7 +607,7 @@ export const aiStrategyAdvisory: ServiceContent = {
       type: 'grid',
       eyebrow: 'Your options',
       tone: 'paper',
-      heading: 'Large Consultancy, Software Vendor, Freelancer or ClickMasters',
+      heading: 'Large Consultancy, Software Vendor, Freelancer or Clickmasters',
       subheading: 'Four common sources of AI advice, compared on the points buyers ask about most.',
       columns: ['Option', 'Strengths', 'Trade-offs'],
       items: [
@@ -633,7 +633,7 @@ export const aiStrategyAdvisory: ServiceContent = {
           ],
         },
         {
-          title: 'Work with ClickMasters',
+          title: 'Work with Clickmasters',
           columns: [
             'Advice from the team that builds, vendor-neutral routes, a policy and a measured first project, in accounts you own',
             'Sized for small and mid-sized businesses, not global programmes. Needs time from your owners and the people who do the work',

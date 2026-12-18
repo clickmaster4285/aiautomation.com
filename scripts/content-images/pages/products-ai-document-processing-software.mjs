@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-document-processing-software',
-  contentDir: 'seo-content/products-ai-document-processing-software-seo',
+  contentDir: 'content/seo-content/products-ai-document-processing-software-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI document processing software explained by Clickmasters: intake, splitting mixed files, classification and routing, review thresholds, approvals, exceptions, filing and retention' },

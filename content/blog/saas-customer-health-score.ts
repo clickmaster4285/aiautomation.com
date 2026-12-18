@@ -1,6 +1,6 @@
 // content/blog/saas-customer-health-score.ts
 // Research, keyword ownership and sources: SAAS_CUSTOMER_HEALTH_SCORE_SEO_AUDIT.md (repo root, 16 Dec 2026) and
-// seo-content/blog-saas-customer-health-score-seo/ (02 competitors, 03 keywords, 06 evidence, fact check, 10 images).
+// content/seo-content/blog-saas-customer-health-score-seo/ (02 competitors, 03 keywords, 06 evidence, fact check, 10 images).
 // Primary keyword: "SaaS customer health score". Angle: the operational framework (signals, score design, a worked
 // calculation, bands, validation against past renewals and churn, owned actions), and the difference between
 // monitoring, rules-based scoring, churn prediction, renewal forecasting and intervention workflows.

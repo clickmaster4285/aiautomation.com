@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-education-automation',
-  contentDir: 'seo-content/products-ai-education-automation-seo',
+  contentDir: 'content/seo-content/products-ai-education-automation-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI education automation by Clickmasters: one applicant moving from enquiry to visit, application, document check, decision and enrollment, with staff deciding at each step.' },

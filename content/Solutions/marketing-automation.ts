@@ -6,8 +6,8 @@
 // Not targeted here (link, do not target): "AI marketing automation", "marketing automation platform", "marketing workflow
 // automation" (/products/ai-marketing-automation), "AI marketing automation software" (…/ai-marketing-automation-software),
 // "AI email automation", "email sequence automation" (…/ai-email-automation), social, SEO and campaign management products.
-// See seo-content/marketing-automation-seo/05-cannibalization-audit.md.
-// Source package: seo-content/marketing-automation-seo/. Diagrams: scripts/content-images/pages/marketing-automation.mjs
+// See content/seo-content/marketing-automation-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/marketing-automation-seo/. Diagrams: scripts/content-images/pages/marketing-automation.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or guarantees.
 // Laws, platform features and research figures are dated and sourced in file 06; re-check them before relying on them.
 import type { ServiceContent, SolutionPageContent } from '@/content/type';
@@ -25,7 +25,7 @@ const fig = (file: string, alt: string, height: number, caption?: string) => ({
 
 const TITLE = 'Marketing Automation Services and Agency | Clickmasters';
 const DESCRIPTION =
-  'Marketing automation built on your platform: consented data, segments, customer journeys, a clean handoff to sales, and results measured on revenue, not opens.';
+  'Marketing automation on your platform: consented data, segments, customer journeys, a clean sales handoff, and results measured on revenue, not opens.';
 
 const pillar: ServiceContent = {
   slug: 'marketing-automation',

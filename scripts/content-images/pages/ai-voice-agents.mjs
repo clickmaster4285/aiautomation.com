@@ -169,7 +169,7 @@ const H2 = {
 
 export default {
   slug: 'services/ai-voice-agents',
-  contentDir: 'seo-content/ai-voice-agents-seo',
+  contentDir: 'content/seo-content/ai-voice-agents-seo',
   images: [
     { file: 'call-anatomy.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg,
       alt: 'How an AI voice agent handles a call: it answers, says it is an AI assistant and gives the recording notice; listens and lets the caller interrupt; looks up the calendar, CRM or order system through narrow, approved tools; books, reschedules, takes a message or answers from approved content; transfers to a person with a summary or takes a callback; and logs the summary, outcome and transcript in your CRM or help desk.' },

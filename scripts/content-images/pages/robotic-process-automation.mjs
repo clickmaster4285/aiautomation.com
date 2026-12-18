@@ -170,7 +170,7 @@ const H2 = {
 
 export default {
   slug: 'services/robotic-process-automation',
-  contentDir: 'seo-content/robotic-process-automation-seo',
+  contentDir: 'content/seo-content/robotic-process-automation-seo',
   images: [
     { file: 'bot-anatomy.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg,
       alt: 'Anatomy of a production RPA bot: work arrives in a queue, the bot signs in with credentials from a vault, reads the screen and finds the record, enters or updates values, checks the result on screen, sends anything it cannot complete to a named person with a screenshot, and logs every item, with alerts when a run fails.' },
