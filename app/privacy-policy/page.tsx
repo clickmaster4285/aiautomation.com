@@ -156,8 +156,48 @@ export default function PrivacyPolicyPage() {
               </ul>
             </motion.div>
 
+            <motion.div variants={fadeUp} className="mt-10" id="cookies">
+              <h2 className="text-2xl font-bold text-gray-900 mb-4">4. Cookies and Analytics</h2>
+              <p className="text-gray-600 leading-relaxed">
+                This website uses Google Tag Manager to load two analytics tools. They help us understand how visitors
+                use the site so we can improve it.
+              </p>
+              <ul className="space-y-2 mt-3">
+                <li className="flex items-start gap-3">
+                  <CheckCircle className="h-5 w-5 text-brand flex-shrink-0 mt-0.5" />
+                  <span className="text-gray-600">
+                    <strong>Google Analytics 4</strong> (Google) counts page views and visits and reports the
+                    referring site, device type and approximate location. It sets cookies whose names start
+                    with <code>_ga</code>.
+                  </span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle className="h-5 w-5 text-brand flex-shrink-0 mt-0.5" />
+                  <span className="text-gray-600">
+                    <strong>Microsoft Clarity</strong> (Microsoft) records how visitors interact with pages, such as
+                    clicks, scrolling and mouse movement, and shows them as heatmaps and session recordings. It sets
+                    cookies such as <code>_clck</code> and <code>_clsk</code>.
+                  </span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle className="h-5 w-5 text-brand flex-shrink-0 mt-0.5" />
+                  <span className="text-gray-600">
+                    For visitors in the United Kingdom, the European Economic Area and Switzerland, these cookies
+                    are off until you agree. You can accept or reject them, and change your choice at any time,
+                    under <strong>Cookie settings</strong> at the bottom of every page.
+                  </span>
+                </li>
+              </ul>
+              <p className="text-gray-600 leading-relaxed mt-3">
+                Google and Microsoft process this data under their own privacy statements:{' '}
+                <a href="https://policies.google.com/privacy" className="text-brand hover:underline" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>
+                {' '}and{' '}
+                <a href="https://privacy.microsoft.com/privacystatement" className="text-brand hover:underline" rel="noopener noreferrer" target="_blank">Microsoft Privacy Statement</a>.
+              </p>
+            </motion.div>
+
             <motion.div variants={fadeUp} className="mt-10">
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">4. Data Security</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4">5. Data Security</h2>
               <p className="text-gray-600 leading-relaxed">
                 We implement appropriate technical and organizational measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction. These include:
               </p>
@@ -178,7 +218,7 @@ export default function PrivacyPolicyPage() {
             </motion.div>
 
             <motion.div variants={fadeUp} className="mt-10">
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">5. Your Rights</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4">6. Your Rights</h2>
               <p className="text-gray-600 leading-relaxed">
                 You have the right to:
               </p>
@@ -203,7 +243,7 @@ export default function PrivacyPolicyPage() {
             </motion.div>
 
             <motion.div variants={fadeUp} className="mt-10">
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">6. Contact Us</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4">7. Contact Us</h2>
               <p className="text-gray-600 leading-relaxed">
                 If you have any questions about this Privacy Policy or our data practices, please contact us at:
               </p>

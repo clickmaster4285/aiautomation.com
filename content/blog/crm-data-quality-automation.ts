@@ -1,6 +1,6 @@
 // content/blog/crm-data-quality-automation.ts
 // Research, keyword ownership and sources: CRM_DATA_QUALITY_AUTOMATION_SEO_AUDIT.md (repo root, 16 Dec 2026) and
-// seo-content/blog-crm-data-quality-automation-seo/ (02 competitors, 03 keywords, 06 evidence, fact check).
+// content/seo-content/blog-crm-data-quality-automation-seo/ (02 competitors, 03 keywords, 06 evidence, fact check).
 // Primary keyword: "CRM data quality automation" (informational with commercial investigation). Angle: CRM data
 // quality as a continuous operating process (prevent, detect, decide, correct, verify, report), not a one-off cleanup.
 // Centrepieces: five dimensions with measurement rules, a field dictionary, match evidence tiers mapped to actions,

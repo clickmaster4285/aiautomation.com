@@ -1,6 +1,6 @@
 // content/products/ai-customer-support/ai-voice-agent.ts
 // Copy + SEO for /products/ai-customer-support/ai-voice-agent.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-voice-agent-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-voice-agent-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Focus is the SOFTWARE decision: three kinds of AI voice agent software (built into contact-centre and help desk

@@ -198,7 +198,7 @@ const H2 = {
 
 export default {
   slug: 'platforms/zapier-automation-services',
-  contentDir: 'seo-content/zapier-automation-seo',
+  contentDir: 'content/seo-content/zapier-automation-seo',
   images: [
     { file: 'zap-anatomy.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg, alt: ALT.anatomy },
     { file: 'task-usage.webp', heading: H2.tasks, w: W, h: taskUsage.h, svg: taskUsage.svg, alt: ALT.tasks },

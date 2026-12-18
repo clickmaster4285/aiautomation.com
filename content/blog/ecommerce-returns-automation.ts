@@ -1,6 +1,6 @@
 // content/blog/ecommerce-returns-automation.ts
 // Research, keyword ownership and sources: ECOMMERCE_RETURNS_AUTOMATION_SEO_AUDIT.md (repo root, 16 Dec 2026) and
-// seo-content/blog-ecommerce-returns-automation-seo/ (02 competitors, 03 keywords, 06 evidence, fact check, 10 images).
+// content/seo-content/blog-ecommerce-returns-automation-seo/ (02 competitors, 03 keywords, 06 evidence, fact check, 10 images).
 // Primary keyword: "ecommerce returns automation" (informational with commercial investigation). Angle: the whole
 // operational return, from request to refund, exchange, store credit or rejection, with three layers kept apart:
 // automating the conversation, automating the process, and decisions or money that need a person's approval.

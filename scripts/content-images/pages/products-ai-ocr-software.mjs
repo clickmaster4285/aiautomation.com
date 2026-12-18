@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-ocr-software',
-  contentDir: 'seo-content/products-ai-ocr-software-seo',
+  contentDir: 'content/seo-content/products-ai-ocr-software-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI OCR software explained by Clickmasters: classic OCR, document OCR services and AI models, scan quality, tables, handwriting, searchable PDFs, accuracy checks and privacy' },

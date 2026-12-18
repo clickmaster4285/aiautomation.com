@@ -7,8 +7,8 @@
 // Not targeted here (link, do not target): "AI voice agent development (services/company/agency)"
 // (/services/ai-voice-agents), "AI voice agent (software)", "AI phone agent", "AI calling agent"
 // (/products/ai-customer-support/ai-voice-agent), "appointment booking automation" (/solutions/appointment-booking-automation).
-// See seo-content/ai-voice-agents-solution-seo/05-cannibalization-audit.md.
-// Source package: seo-content/ai-voice-agents-solution-seo/. Diagrams: scripts/content-images/pages/ai-voice-agents-solution.mjs
+// See content/seo-content/ai-voice-agents-solution-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/ai-voice-agents-solution-seo/. Diagrams: scripts/content-images/pages/ai-voice-agents-solution.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or guarantees.
 // Laws, platform features and research figures are dated and sourced in file 06; re-check them before relying on them.
 import type { ServiceContent, SolutionPageContent } from '@/content/type';
@@ -41,7 +41,7 @@ const pillar: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Voice Agents: Worked Examples, Use Cases and Which Calls to Hand Over First',
+      heading: 'AI Voice Agents: Worked Examples, Use Cases and Calls to Start With',
       subheading:
         'AI voice agents answer and make phone calls in natural speech. They listen, understand the request, look things up in your systems, act on it and hand the caller to a person when they should. This page shows the calls they handle well in different industries, how to choose which calls to hand over first, what to prepare, and the rules on consent, recording and payments that apply to every call.',
       stats: [

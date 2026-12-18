@@ -3,13 +3,13 @@
 // Primary keyword: "business process automation services" (the done-for-you service). The bare term
 // "business process automation" is declared by /solutions/business-process-automation, and "business process
 // automation software" by the product page. Link to them; do not target them.
-// See seo-content/business-process-automation-seo/05-cannibalization-audit.md.
-// Source package: seo-content/business-process-automation-seo/. Diagrams: scripts/content-images/pages/business-process-automation.mjs
-// Rules: no prices, durations, statistics about ClickMasters, client names, testimonials, case results or
+// See content/seo-content/business-process-automation-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/business-process-automation-seo/. Diagrams: scripts/content-images/pages/business-process-automation.mjs
+// Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or
 // certifications. Platform and regulatory facts are dated and sourced in file 06; re-check them before relying on them.
 // Revised 12 Dec 2026 (research-round-2 and fact-check-round-2 files in the package): added the service-inclusions
 // cards, the process table by department, the AI row, systems we connect, reliability and security, ROI and three
-// FAQs. Named systems are examples already used on other ClickMasters pages, never partnerships.
+// FAQs. Named systems are examples already used on other Clickmasters pages, never partnerships.
 // Second pass 17 Dec 2026: content/seo-audits/business-process-automation/ (tables rendered once, process and
 // phase gates merged, reliability/controls de-duplicated, cost types, ROI wording, audit CTA, fact fixes).
 import { ServiceContent } from '../type';
@@ -30,22 +30,22 @@ export const businessProcessAutomation: ServiceContent = {
   template: 'pillar',
   faqSchema: true,
   ogImage: `${IMG}/og.jpg`,
-  ogImageAlt: 'Business Process Automation Services from ClickMasters AI Automation: processes mapped, fixed and automated across teams and systems, with approvals and exception handling.',
+  ogImageAlt: 'Business Process Automation Services from Clickmasters AI Automation: processes mapped, fixed and automated across teams and systems, with approvals and exception handling.',
   schema: { serviceType: 'Business process automation', areaServed: ['United States', 'United Kingdom', 'Pakistan'] },
   lastReviewed: '2026-12-17',
   singleTables: true,
-  title: 'Business Process Automation Services | ClickMasters',
+  title: 'Business Process Automation Services | Clickmasters',
   metaDescription:
-    'Business process automation services from ClickMasters: we map, fix and automate processes across teams and systems, with approvals and exception handling.',
+    'Business process automation services from Clickmasters: we map, fix and automate processes across teams and systems, with approvals and exception handling.',
   keywords:
     'business process automation services, business process automation company, business process automation consulting, business process automation solutions, end-to-end process automation, approval workflow automation, purchase-to-payment automation, order-to-cash automation, employee onboarding automation',
   sections: [
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'Business Process Automation Services for Processes That Cross Teams and Systems',
+      heading: 'Business Process Automation Services Across Teams and Systems',
       subheading:
-        'Business process automation services take a whole process, such as purchase-to-payment, order-to-cash or employee onboarding, and run it end to end across the people and systems involved: requests, checks, approvals, updates in each system, exceptions and the record of what happened. ClickMasters maps the process with the people who run it, fixes it, then automates it in tools you own.',
+        'Business process automation services take a whole process, such as purchase-to-payment, order-to-cash or employee onboarding, and run it end to end across the people and systems involved: requests, checks, approvals, updates in each system, exceptions and the record of what happened. Clickmasters maps the process with the people who run it, fixes it, then automates it in tools you own.',
       stats: [
         { label: 'PROCESSES', value: 'Purchasing, orders, onboarding, approvals, month-end' },
         { label: 'CONTROL', value: 'Approval rules and an audit trail built in' },
@@ -338,7 +338,7 @@ export const businessProcessAutomation: ServiceContent = {
           title: '[AI agents](/services/ai-agent-development)',
           columns: [
             'Software that chooses its own next step towards a goal, within the permissions it is given',
-            'The path varies case by case and cannot be written as rules. Usually one step in a process, with approvals around it',
+            'The path varies case by case and cannot be written as rules. Usually one step in a process, with approvals around it. Our overview of [AI agents for business](/products/ai-agents-platforms) covers the kinds of agent',
           ],
         },
       ],
@@ -645,7 +645,7 @@ export const businessProcessAutomation: ServiceContent = {
       eyebrow: 'Your options',
       tone: 'secondary',
       heading: 'Do It In-House, Use Built-In Tools, or Hire a Business Process Automation Company',
-      subheading: 'Three common routes to an automated process, with what each does well and where it falls short. ClickMasters AI Automation is the AI automation practice of ClickMasters, founded in 2022, with 1,000+ projects delivered across the company.',
+      subheading: 'Three common routes to an automated process, with what each does well and where it falls short. Clickmasters AI Automation is the AI automation practice of Clickmasters, founded in 2022, with 1,000+ projects delivered across the company.',
       columns: ['Route', 'Strengths', 'Trade-offs', 'Best when'],
       items: [
         {
@@ -665,7 +665,7 @@ export const businessProcessAutomation: ServiceContent = {
           ],
         },
         {
-          title: 'Work with a business process automation agency such as ClickMasters',
+          title: 'Work with a business process automation agency such as Clickmasters',
           columns: [
             'Process mapping and fixes before building, platforms chosen to fit your volumes, and integrations, approvals, AI steps, exception handling and documentation built in tools you own',
             'Costs more up front than doing it yourself, needs time from the process owner and the people who run it, and adds an outside team to coordinate with',
@@ -789,7 +789,7 @@ export const businessProcessAutomation: ServiceContent = {
       type: 'cta',
       heading: 'Start With the Process Everyone Complains About',
       subheading:
-        'Book a free 30-minute automation audit of one process. Tell us in the form what starts it, who is involved and which systems it touches, and we contact you to arrange the call. We map the process with you, show where the time goes and which steps could be automated, and tell you plainly whether automation, and ClickMasters, is the right fit. If there is a fit, you get a scoped proposal; if a process is not worth automating, we will tell you. There is no obligation to go further.',
+        'Book a free 30-minute automation audit of one process. Tell us in the form what starts it, who is involved and which systems it touches, and we contact you to arrange the call. We map the process with you, show where the time goes and which steps could be automated, and tell you plainly whether automation, and Clickmasters, is the right fit. If there is a fit, you get a scoped proposal; if a process is not worth automating, we will tell you. There is no obligation to go further.',
       cta: {
         text: 'Book a Free Automation Audit',
         link: '/free-automation-audit',

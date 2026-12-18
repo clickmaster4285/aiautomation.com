@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-integration-services',
-  contentDir: 'seo-content/products-ai-integration-services-seo',
+  contentDir: 'content/seo-content/products-ai-integration-services-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI integration services explained by Clickmasters: connecting AI models to CRM, ERP and company data with least-privilege access, MCP, permission-aware retrieval, data terms and cost controls' },

@@ -288,7 +288,7 @@ export const NAV_MENUS: NavMenu[] = [
     id: 'about',
     label: 'About Us',
     href: '/about',
-    hubLabel: 'About ClickMasters',
+    hubLabel: 'About Clickmasters',
     intro: 'Who we are and how we work.',
     size: 'sm',
     columns: 1,

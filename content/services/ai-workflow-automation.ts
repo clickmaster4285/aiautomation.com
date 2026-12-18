@@ -3,9 +3,9 @@
 // Primary keyword: "AI workflow automation services" (the done-for-you service). The bare term "ai workflow
 // automation" is declared by /solutions/ai-workflow-automation, and "AI workflow automation software" belongs to
 // /products/ai-workflow-business-process-automation/ai-workflow-automation-software. Link to them; do not target them.
-// See seo-content/ai-workflow-automation-seo/05-cannibalization-audit.md.
-// Source package: seo-content/ai-workflow-automation-seo/. Diagrams: scripts/content-images/pages/ai-workflow-automation.mjs
-// Rules: no prices, durations, statistics about ClickMasters, client names, testimonials, case results or
+// See content/seo-content/ai-workflow-automation-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/ai-workflow-automation-seo/. Diagrams: scripts/content-images/pages/ai-workflow-automation.mjs
+// Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or
 // certifications. Company facts only from lib/company-facts.ts wording. Audit 17 Dec 2026:
 // content/seo-audits/ai-workflow-automation/. Platform facts are dated and sourced in file 06; re-check them before relying on them.
 import { ServiceContent } from '../type';
@@ -26,13 +26,13 @@ export const aiWorkflowAutomation: ServiceContent = {
   template: 'pillar',
   faqSchema: true,
   ogImage: `${IMG}/og.jpg`,
-  ogImageAlt: 'AI Workflow Automation Services from ClickMasters AI Automation: workflows across your apps on Zapier, Make, n8n or code, with AI steps and human approval.',
+  ogImageAlt: 'AI Workflow Automation Services from Clickmasters AI Automation: workflows across your apps on Zapier, Make, n8n or code, with AI steps and human approval.',
   schema: { serviceType: 'AI workflow automation', areaServed: ['United States', 'United Kingdom', 'Pakistan'] },
   lastReviewed: '2026-12-17',
   singleTables: true,
-  title: 'AI Workflow Automation Services | ClickMasters',
+  title: 'AI Workflow Automation Services | Clickmasters',
   metaDescription:
-    'AI workflow automation services from ClickMasters: custom workflows across your apps on Zapier, Make, n8n or code, with AI steps and human approval.',
+    'AI workflow automation services from Clickmasters: custom workflows across your apps on Zapier, Make, n8n or code, with AI steps and human approval.',
   keywords:
     'AI workflow automation services, AI workflow automation agency, AI workflow automation company, business workflow automation services, human-in-the-loop workflow automation, workflow automation consulting',
   sections: [
@@ -73,7 +73,7 @@ export const aiWorkflowAutomation: ServiceContent = {
       heading: 'What an AI Workflow Automation Service Delivers',
       content: [
         'A workflow is a chain of steps that runs when something happens. A form is submitted, an email arrives, a deal changes stage or a date comes around. Most businesses already have many of these chains, run by people copying details from one screen to another. Workflow automation hands the chain to software. AI workflow automation adds a model at the steps where someone used to have to read: working out what an email is asking for, pulling the order number out of a message, deciding which team a request belongs to, or drafting a reply.',
-        'A service is different from buying a tool. The tools are easy to sign up for and hard to run well. We deliver custom AI workflows: the working system around the tools, built for your process:',
+        'Workflow automation services are different from buying a tool. The tools are easy to sign up for and hard to run well. We deliver custom AI workflows: the working system around the tools, built for your process:',
         '• **Discovery and assessment:** we walk through the workflow with the people who run it, collect real examples and check how each app can be reached.\n• **Workflow architecture:** a map of the trigger, every step, the decision points, the exceptions and who owns each one, agreed in writing before anything is built.\n• **Integrations:** connections to your apps through ready-made connectors, their APIs or webhooks, chosen per step.\n• **AI steps, configured and checked:** each AI step gets instructions and a required output format, and its output is checked against allowed values and your records. Uncertain results go to a person.\n• **Approval points:** a person approves anything that commits money, changes an important record or goes out under your name, in Slack, Teams, your CRM or email.\n• **Failure handling:** retries for temporary errors, alerts to a named person when something keeps failing, a way to re-run failed items without duplicates, and a log of what each run received, decided and changed.\n• **Testing before launch:** real examples and failure cases through every branch, signed off by your team, then a staged switch-on.\n• **Documentation and handover:** a written description of the workflow, its rules and its AI instructions, so your team, or another provider, can maintain it.\n• **Ownership:** the workflows, custom code, configuration and AI instructions are built in accounts you own. The platforms and AI models underneath remain the providers\' products, used under their terms.\n• **Monitoring and maintenance, if you want them:** agreed per project and described under After Launch below.',
         'If you want the concept rather than the service, our page on [AI workflow automation](/solutions/ai-workflow-automation) explains how AI steps fit into rule-based flows, and [AI workflow automation software](/products/ai-workflow-business-process-automation/ai-workflow-automation-software) covers the parts of a workflow tool. When a process spans several teams with approvals and hand-offs, it is usually a job for [business process automation services](/services/business-process-automation). When the only way into a system is its screen, it is [robotic process automation](/services/robotic-process-automation). When an AI system should choose its own steps within set permissions, rather than follow a fixed path, it is [AI agent development](/services/ai-agent-development). Our guide to [BPA vs RPA vs workflow automation](/blog/bpa-vs-rpa-vs-workflow-automation) compares the first three in more depth.',
       ],
@@ -346,7 +346,7 @@ export const aiWorkflowAutomation: ServiceContent = {
       content: [
         'Not every workflow should be automated, and the ones that should are not always the most annoying ones. We ask these questions about each candidate in the audit, in this order. A workflow that fails the first two is better written down and simplified than automated.',
         '1. **Is the process stable?** If it changes every month, document and fix it first.\n2. **Does it run often enough?** A task done a few times a month is usually better served by a checklist.\n3. **Is every input structured?** Form fields, deal stages and dates can be handled by plain rules, with no AI.\n4. **Are inputs free text or documents?** Then an AI step reads them, and its output is checked before use.\n5. **Does any step commit money or speak for the business?** Then a person approves that step.',
-        'For a broader comparison of fixed workflows and AI agents that decide their own steps, see [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation). For platform trade-offs in more depth, see [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).',
+        'For a broader comparison of fixed workflows and AI agents that decide their own steps, see [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation), and for the kinds of [AI agents for business](/products/ai-agents-platforms), from those built into your software to custom ones, see our overview. For platform trade-offs in more depth, see [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).',
       ],
       figure: fig(
         'automate-decision',
@@ -433,12 +433,12 @@ export const aiWorkflowAutomation: ServiceContent = {
     // ========== WHY CHOOSE ==========
     {
       type: 'grid',
-      eyebrow: 'Why ClickMasters',
+      eyebrow: 'Why Clickmasters',
       tone: 'ink',
-      heading: 'Why Choose ClickMasters as Your AI Workflow Automation Agency',
+      heading: 'Why Choose Clickmasters as Your AI Workflow Automation Agency',
       subheading:
-        'Three common routes to automated workflows, compared on what decides whether a workflow is still trusted a year later. ClickMasters AI Automation is the AI automation practice of ClickMasters, founded in 2022, with 1,000+ projects delivered across the company.',
-      columns: ['What matters', 'Build it yourself', 'Marketplace freelancer', 'ClickMasters'],
+        'Three common routes to automated workflows, compared on what decides whether a workflow is still trusted a year later. Clickmasters AI Automation is the AI automation practice of Clickmasters, founded in 2022, with 1,000+ projects delivered across the company.',
+      columns: ['What matters', 'Build it yourself', 'Marketplace freelancer', 'Clickmasters'],
       items: [
         {
           title: 'Workflow architecture',
@@ -485,7 +485,7 @@ export const aiWorkflowAutomation: ServiceContent = {
           columns: [
             'Knowledge sits with the person who built it',
             'Builds may sit in the freelancer\'s own accounts',
-            'Built in your accounts and documented so your team or another provider can maintain it. See [why choose ClickMasters](/about/why-clickmasters)',
+            'Built in your accounts and documented so your team or another provider can maintain it. See [why choose Clickmasters](/about/why-clickmasters)',
           ],
         },
         {

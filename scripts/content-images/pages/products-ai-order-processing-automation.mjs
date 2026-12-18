@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-order-processing-automation',
-  contentDir: 'seo-content/products-ai-order-processing-automation-seo',
+  contentDir: 'content/seo-content/products-ai-order-processing-automation-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI order processing automation explained by Clickmasters: order intake, emailed purchase orders, checks, holds, duplicates, exceptions and customer messages' },

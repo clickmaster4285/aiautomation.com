@@ -1,6 +1,6 @@
 // content/products/general-ai-automation/ai-automation-solutions.ts
 // Copy + SEO for /products/general-ai-automation/ai-automation-solutions.
-// Rewritten 9 December 2026. Package: seo-content/products-ai-automation-solutions-seo (01–11).
+// Rewritten 9 December 2026. Package: content/seo-content/products-ai-automation-solutions-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Primary keyword is "AI automation for small business" (the URL slug cannot change, so the slug check in the

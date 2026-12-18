@@ -129,7 +129,7 @@ function DesktopPanel({ menu, open, pathname, onNavigate, icons }: { menu: NavMe
   const wide = menu.size === 'xl' || menu.size === 'lg';
   const alignRight = menu.id === 'about' || menu.id === 'resources' || menu.id === 'case-studies';
   const position = wide ? 'left-1/2 -translate-x-1/2' : alignRight ? 'right-0' : 'left-0';
-  // Don't repeat the hub link in the footer when the panel already lists it (e.g. About ClickMasters).
+  // Don't repeat the hub link in the footer when the panel already lists it (e.g. About Clickmasters).
   const hubListed = menu.groups.some((g) => g.links.some((l) => l.href === menu.href));
 
   return (
@@ -215,8 +215,8 @@ export default function Nav() {
     >
       {hydrated && <NavIconSprite />}
       <div className="relative mx-auto flex h-20 w-full max-w-[84vw] items-center justify-between gap-6 px-6 xl:max-w-[max(84vw,1264px)] xl:gap-4 xl:px-4 2xl:gap-6 2xl:px-6">
-        <Link href="/" className="flex flex-shrink-0 items-center py-2" aria-label="ClickMasters AI automation agency home" onClick={closeAll}>
-          <Image src="/images/clickmasters-logo.png" alt="ClickMasters AI Automation" width={180} height={24} className="h-4 w-auto md:h-5 xl:h-4 2xl:h-5" priority />
+        <Link href="/" className="flex flex-shrink-0 items-center py-2" aria-label="Clickmasters AI automation agency home" onClick={closeAll}>
+          <Image src="/images/clickmasters-logo.png" alt="Clickmasters AI Automation" width={180} height={24} className="h-4 w-auto md:h-5 xl:h-4 2xl:h-5" priority />
         </Link>
 
         {/* ── Desktop ── */}

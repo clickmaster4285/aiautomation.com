@@ -3,8 +3,8 @@
 // Primary keyword: "AI voice agent development (services)", with "AI voice agent company/agency" and "custom AI voice agent".
 // The bare term "AI voice agents" belongs to /solutions/ai-voice-agents; "AI voice agent (software)", "AI phone agent"
 // and "AI calling agent" to /products/ai-customer-support/ai-voice-agent. Link, do not target.
-// See seo-content/ai-voice-agents-seo/05-cannibalization-audit.md.
-// Source package: seo-content/ai-voice-agents-seo/. Diagrams: scripts/content-images/pages/ai-voice-agents.mjs
+// See content/seo-content/ai-voice-agents-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/ai-voice-agents-seo/. Diagrams: scripts/content-images/pages/ai-voice-agents.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or
 // time-saved promises. The old page's named "client reviews" could not be verified and have been removed.
 // Positioning: inbound calls first; outbound only to people who have given the right consent.
@@ -41,7 +41,7 @@ export const aiVoiceAgents: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Voice Agent Development: Phone Agents That Answer, Book and Hand Over',
+      heading: 'AI Voice Agent Development: Phone Agents That Answer and Book',
       subheading:
         'An AI voice agent answers your phone line, understands what the caller needs, books or reschedules appointments, answers common questions and transfers to a person with a summary when it should. Clickmasters designs, builds, connects and tests the whole agent on your phone line, not just a platform account: voice agents that say they are AI, only do what you have approved, and log every call in your CRM or help desk.',
       stats: [
@@ -77,7 +77,7 @@ export const aiVoiceAgents: ServiceContent = {
         'A voice agent is a [chatbot](/services/ai-chatbots) that talks, with three extra problems: it must answer fast enough to feel like a conversation, cope with people interrupting, noisy lines and accents, and follow the rules on calls, recordings and consent. A typical build combines speech recognition, a language model that decides what to say and do, a synthetic voice, and a telephony provider that connects it to your number. Unlike a phone menu (IVR), it understands what callers say instead of making them press keys through fixed options, and unlike an answering service, it can check your calendar and book while the caller is on the line.',
         'Most of the work is not the voice. It is deciding which calls the agent takes, connecting it safely to your calendar and CRM, and designing how calls reach a person. Our AI voice agent development covers six parts:',
         '• **Call scope:** which call types the agent handles, which go straight to a person, and the opening line, including the AI and recording notices.\n• **Phone set-up:** forwarding from your existing number for after-hours or overflow, importing a number from your own carrier account into the voice platform, connecting your phone system by SIP trunk, or a new number.\n• **Tools:** narrow connections to your calendar, CRM, booking or order system, each allowed to do only what the call needs.\n• **Answers:** short spoken answers from approved content, with "I will get someone to call you" instead of guesses.\n• **Transfers:** warm transfer to the right person or queue with a summary, a callback when nobody is free, and a clear route for urgent calls.\n• **Logs and review:** a summary, outcome and transcript for each call in your CRM or help desk. Voice platforms keep recordings and transcripts by default, so we set how long they are kept before launch.',
-        'If you want the same assistant on your website or WhatsApp, see [AI chatbot development](/services/ai-chatbots); for staff questions from internal documents, [AI knowledge assistants](/services/ai-knowledge-assistants); and for agents that work across systems without a call, [AI agent development](/services/ai-agent-development). For the software side of voice agents, see our [AI voice agent](/products/ai-customer-support/ai-voice-agent) product page and [AI voice agents](/solutions/ai-voice-agents) solutions page.',
+        'If you want the same assistant on your website or WhatsApp, see [AI chatbot development](/services/ai-chatbots); for staff questions from internal documents, [AI knowledge assistants](/services/ai-knowledge-assistants); and for agents that work across systems without a call, [AI agent development](/services/ai-agent-development). Our guide to [AI agents for business](/products/ai-agents-platforms) shows where a voice agent sits among the other agents a business uses. For the software side of voice agents, see our [AI voice agent](/products/ai-customer-support/ai-voice-agent) product page and [AI voice agents](/solutions/ai-voice-agents) solutions page.',
       ],
       figure: fig(
         'call-anatomy',

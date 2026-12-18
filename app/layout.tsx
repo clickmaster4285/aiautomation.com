@@ -7,6 +7,8 @@ import Footer from "@/components/landingPage/Footer";
 import ErpPageEdits from "@/components/cms/ErpPageEdits";
 import MotionFeatures from "@/components/landingPage/MotionFeatures";
 import AnalyticsEvents from "@/components/analytics/AnalyticsEvents";
+import ConsentBanner from "@/components/analytics/ConsentBanner";
+import { CONSENT_DEFAULT_SCRIPT } from "@/lib/consent";
 import { GTM_ID } from "@/lib/analytics";
 import { organizationNode, websiteNode } from "@/lib/organization";
 import { SITE_URL } from "@/lib/site-contact"; 
@@ -63,20 +65,29 @@ export default function RootLayout({
 
         {/* Google site verification is emitted once, from metadata.verification above. */}
 
-        {/* Google Tag Manager. lazyOnload: the container (and the gtag/Clarity tags it loads, ~200 KB)
-            is fetched once the page has loaded, so on mobile it no longer competes with the page's own
-            CSS, JS and hero for bandwidth. Same container and tags; dataLayer pushes made before it
-            arrives are queued and sent when it loads. */}
-        <Script id="gtm-script" strategy="lazyOnload">
+        {/* Consent Mode defaults and any stored choice (lib/consent.ts). Inline and synchronous so they are
+            set before GTM loads; Google requires the default before any measurement command. */}
+        <script id="consent-default" dangerouslySetInnerHTML={{ __html: CONSENT_DEFAULT_SCRIPT }} />
+
+        {/* Google Tag Manager, loaded on the visitor's first interaction (pointer, touch, key, scroll or mouse
+            move). Owner decision 18 Dec 2026: the container and the gtag/Clarity tags it loads (~200 KB, about
+            5 s of mobile time to interactive in Lighthouse) no longer load for visits with no interaction, so
+            those visits are not counted in GA4 or Clarity. dataLayer pushes made before it loads (consent
+            defaults, events) are queued and sent when it arrives. Same container and tags. */}
+        <Script id="gtm-script" strategy="afterInteractive">
           {`
-            (function(w,d,s,l,i){w[l]=w[l]||[];
-            w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});
-            var f=d.getElementsByTagName(s)[0],
-            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
-            j.async=true;
-            j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
-            f.parentNode.insertBefore(j,f);
-            })(window,document,'script','dataLayer',${JSON.stringify(GTM_ID)});
+            (function(w,d,l,i){
+              var done=false,ev=['pointerdown','touchstart','keydown','scroll','mousemove'];
+              function load(){
+                if(done)return;done=true;
+                ev.forEach(function(e){w.removeEventListener(e,load)});
+                w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+                var j=d.createElement('script');j.async=true;
+                j.src='https://www.googletagmanager.com/gtm.js?id='+i;
+                d.head.appendChild(j);
+              }
+              ev.forEach(function(e){w.addEventListener(e,load,{passive:true})});
+            })(window,document,'dataLayer',${JSON.stringify(GTM_ID)});
           `}
         </Script>
       </head>
@@ -117,6 +128,7 @@ export default function RootLayout({
         </main>
      
         <Footer />
+        <ConsentBanner />
       </body>
     </html>
   );

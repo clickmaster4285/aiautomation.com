@@ -15,10 +15,10 @@
 //   system, guaranteed error-free books. Never say AI replaces accountants, bookkeepers or staff.
 // - No statistics, prices, testimonials, certifications or guarantees about Clickmasters. Third-party facts
 //   (vendor AI features and billing basis, fraud figures, laws and dates) are dated and sourced in
-//   seo-content/products-ai-finance-accounting-seo/06. Vendor billing is stated as basis only, never price.
+//   content/seo-content/products-ai-finance-accounting-seo/06. Vendor billing is stated as basis only, never price.
 // - Connections are phrased as "where they offer access; confirmed in the audit".
 //
-// Keyword ownership (seo-content/products-ai-finance-accounting-seo/05): this page owns "AI finance and
+// Keyword ownership (content/seo-content/products-ai-finance-accounting-seo/05): this page owns "AI finance and
 // accounting automation", "finance and accounting automation", "AI for finance teams", "AI in finance and
 // accounting", "accounting automation software (types / how to choose)" and "finance automation". The
 // children own AP / invoice processing, expenses, accounting automation (coding, reconciliation, close),

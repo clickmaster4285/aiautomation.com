@@ -1,6 +1,6 @@
 // content/blog/ai-sales-call-quality-assurance.ts
 // Research, keyword ownership and sources: AI_SALES_CALL_QUALITY_ASSURANCE_SEO_AUDIT.md (repo root, 16 Dec 2026) and
-// seo-content/blog-ai-sales-call-quality-assurance-seo/ (02 competitors, 03 keywords, 06 evidence, fact check, 10 images).
+// content/seo-content/blog-ai-sales-call-quality-assurance-seo/ (02 competitors, 03 keywords, 06 evidence, fact check, 10 images).
 // Primary keyword: "AI sales call quality assurance" (informational with commercial investigation). Angle: the whole QA
 // and coaching loop for human sales calls: right call, call type, transcript and speakers, the right scorecard,
 // criterion results backed by quotes, "insufficient evidence" instead of forced scores, calibration against people,

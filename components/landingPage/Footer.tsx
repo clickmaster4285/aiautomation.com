@@ -6,6 +6,7 @@ import { Mail, Phone, ArrowRight } from 'lucide-react';
 import { Gb, Us, Pk } from 'react-flag-icons';
 import { SALES_EMAIL } from '@/lib/site-contact';
 import { COMPANY_FACTS_LINE } from '@/lib/company-facts';
+import { CookieSettingsButton } from '@/components/analytics/ConsentBanner';
 
 export default function Footer() {
   return (
@@ -19,7 +20,7 @@ export default function Footer() {
             <Link href="/" className="inline-block">
               <Image
                 src="/images/clickmasters-logo.png"
-                alt="ClickMasters"
+                alt="Clickmasters"
                 width={180}
                 height={24}
                 className="h-6 w-auto md:h-7"
@@ -259,6 +260,7 @@ export default function Footer() {
             >
               Terms of Service
             </Link>
+            <CookieSettingsButton className="hover:text-brand transition-colors" />
           </div>
         </div>
       </div>

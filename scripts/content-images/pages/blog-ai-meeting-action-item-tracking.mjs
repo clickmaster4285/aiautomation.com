@@ -106,7 +106,7 @@ const FLOW_ALT =
 
 const page = {
   slug: 'blog/ai-meeting-action-item-tracking',
-  contentDir: 'seo-content/blog-ai-meeting-action-item-tracking-seo',
+  contentDir: 'content/seo-content/blog-ai-meeting-action-item-tracking-seo',
   images: [
     { file: 'action-item-flow.webp', heading: 'How AI meeting action item tracking works', w: W, h: flow.h, svg: flow.svg, alt: FLOW_ALT },
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,

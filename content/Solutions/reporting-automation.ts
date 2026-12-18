@@ -12,8 +12,8 @@
 // "automated client reporting", "board report automation" (/services/ai-reporting-automation); "automated financial
 // reporting" (/products/ai-finance-accounting/ai-financial-automation); data pipelines and integration
 // (/services/data-and-integration).
-// See seo-content/reporting-automation-solution-seo/05-cannibalization-audit.md.
-// Source package: seo-content/reporting-automation-solution-seo/.
+// See content/seo-content/reporting-automation-solution-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/reporting-automation-solution-seo/.
 // Diagrams: scripts/content-images/pages/reporting-automation-solution.mjs (the service page has its own script).
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or guarantees.
 // Platform features, limits and research are dated and sourced in file 06; re-check them before relying on them.
@@ -47,7 +47,7 @@ const pillar: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'Reporting Automation: Examples by Department and How to Choose Your First Report',
+      heading: 'Reporting Automation: Examples by Department and a First Report',
       subheading:
         'Reporting automation replaces the weekly ritual of exporting files, pasting them into a spreadsheet and emailing the result. The figures are pulled from the systems they live in, calculated the same way every time, checked against their source and delivered to the people who need them on schedule. This page shows what that looks like in each department, the five layers behind every automated report, and how to choose the first one to automate.',
       stats: [

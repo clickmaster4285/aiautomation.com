@@ -11,11 +11,11 @@
 //   RPA desktop flows, process mining) plus OpenAI / Claude / Gemini as the AI layer.
 // - No statistics, prices, testimonials, certifications or guarantees about Clickmasters. Third-party facts
 //   (vendor billing basis, analyst definitions and predictions, research) must be dated and sourced in
-//   seo-content/products-ai-workflow-business-process-automation-seo/06. Vendor billing is stated as basis only.
+//   content/seo-content/products-ai-workflow-business-process-automation-seo/06. Vendor billing is stated as basis only.
 // - Enterprise practices (inventory, owners, environments, data policies, service accounts, usage caps) are
 //   practices we apply or considerations we scope. No SSO, uptime, scalability or compliance claims.
 //
-// Keyword ownership (seo-content/products-ai-workflow-business-process-automation-seo/05): this page owns
+// Keyword ownership (content/seo-content/products-ai-workflow-business-process-automation-seo/05): this page owns
 // "AI workflow and business process automation", "AI business process automation", "workflow and process
 // automation software (types / how to choose)" and "hyperautomation". The bare terms "AI workflow automation"
 // and "business process automation" belong to the /solutions hubs; "services" to the /services pages.

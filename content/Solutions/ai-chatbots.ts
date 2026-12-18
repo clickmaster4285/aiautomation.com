@@ -7,8 +7,8 @@
 // Not targeted here (link, do not target): "AI chatbot development (services/company)", "custom AI chatbot",
 // "RAG chatbot development" (/services/ai-chatbots), "AI chatbot software" (/products/ai-customer-support/ai-chatbot-software),
 // help desk and ticket automation (/solutions/customer-support-automation), staff assistants (/services/ai-knowledge-assistants),
-// phone (/solutions/ai-voice-agents). See seo-content/ai-chatbots-solution-seo/05-cannibalization-audit.md.
-// Source package: seo-content/ai-chatbots-solution-seo/. Diagrams: scripts/content-images/pages/ai-chatbots-solution.mjs
+// phone (/solutions/ai-voice-agents). See content/seo-content/ai-chatbots-solution-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/ai-chatbots-solution-seo/. Diagrams: scripts/content-images/pages/ai-chatbots-solution.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or guarantees.
 // Laws, platform features and research figures are dated and sourced in file 06; re-check them before relying on them.
 import type { ServiceContent, SolutionPageContent } from '@/content/type';

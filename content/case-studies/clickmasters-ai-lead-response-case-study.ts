@@ -183,7 +183,7 @@ seo: {
     eyebrow: "Case study",
     h1: "Small Business AI Receptionist: Every Call, Text and Email Answered",
     intro: "Clickmasters designed an AI receptionist and lead response system for trades and service businesses such as plumbers, electricians and HVAC contractors. It is designed to answer the phone when the owner cannot, text back missed calls, reply to texts and emails within seconds, qualify the job and book it into the calendar. Emergencies go straight to a person, and every lead lands in one record with the recording, the transcript and a summary.",
-    disclaimer: "",
+    disclaimer: "This is a reference design written in response to a prospective client's brief. It names no client, and the figures on this page are targets, estimates or illustrations, not measured results.",
     atAGlance: [
       {
         label: "Project type",

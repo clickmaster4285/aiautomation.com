@@ -167,7 +167,7 @@ const H2 = {
 
 export default {
   slug: 'blog/processes-suitable-for-rpa',
-  contentDir: 'seo-content/blog-processes-suitable-for-rpa-seo',
+  contentDir: 'content/seo-content/blog-processes-suitable-for-rpa-seo',
   images: [
     { file: 'gates.webp', heading: H2.gates, w: W, h: gates.h, svg: gates.svg,
       alt: 'Gates first, then a score: candidate screen tasks pass three gates. If an API, import or vendor feature exists, integrate instead. If the site’s terms forbid bots, do not automate access. If a major change is coming, wait. Tasks that pass are scored on seven factors from 1 to 3 and the shortlist is ranked by score and hours a month.' },

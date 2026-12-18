@@ -1,6 +1,6 @@
 // content/products/ai-document-data-intelligence/ai-document-processing-software.ts
 // Copy + SEO for /products/ai-document-data-intelligence/ai-document-processing-software.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-document-processing-software-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-document-processing-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Primary keyword is "AI document processing software", covered as the WORKFLOW around reading: intake and
@@ -49,7 +49,7 @@ export const aiDocumentProcessingSoftwareSeo: HubSeo = {
   path: AI_DOCUMENT_PROCESSING_SOFTWARE_PATH,
   title: 'AI Document Processing Software, End to End | Clickmasters',
   description:
-    'AI document processing software, end to end: intake, splitting mixed files, classification and routing, review thresholds, approvals, exceptions and retention.',
+    'AI document processing software end to end: intake, splitting mixed files, classification, routing, review thresholds, approvals, exceptions, retention.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI Document & Data Intelligence', path: '/products/ai-document-data-intelligence' },

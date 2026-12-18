@@ -1,5 +1,5 @@
 // content/blog/bpa-vs-rpa-vs-workflow-automation.ts
-// Research, keyword ownership and sources: seo-content/blog-bpa-vs-rpa-vs-workflow-automation-seo/README.md (12 Dec 2026).
+// Research, keyword ownership and sources: content/seo-content/blog-bpa-vs-rpa-vs-workflow-automation-seo/README.md (12 Dec 2026).
 // Primary keyword: "BPA vs RPA" (long form "business process automation vs RPA"), with "RPA vs BPA", "difference between
 // RPA and BPA", "RPA vs workflow automation", "BPA vs RPA vs workflow automation", "is Zapier RPA" and "desktop flows vs
 // cloud flows". "Business process automation vs workflow automation" is used in ONE H2 only, never in the title, H1 or

@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-accounting-automation',
-  contentDir: 'seo-content/products-ai-accounting-automation-seo',
+  contentDir: 'content/seo-content/products-ai-accounting-automation-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI accounting automation explained by Clickmasters: reconciliation matching, journal entries and a month-end close checklist with human approval before posting' },

@@ -5,8 +5,8 @@
 // booking", "appointment booking automation services", "automated appointment reminders" and "no-show" terms.
 // Not targeted here: "AI receptionist" / "AI voice agent development" (/services/ai-voice-agents), "AI interview
 // scheduling" (/products/ai-hr-recruitment/ai-interview-scheduling-software) and tool terms such as "appointment
-// scheduling software". Link, do not target. See seo-content/appointment-booking-automation-seo/05-cannibalization-audit.md.
-// Source package: seo-content/appointment-booking-automation-seo/. Diagrams: scripts/content-images/pages/appointment-booking-automation.mjs
+// scheduling software". Link, do not target. See content/seo-content/appointment-booking-automation-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/appointment-booking-automation-seo/. Diagrams: scripts/content-images/pages/appointment-booking-automation.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or guarantees.
 // Laws, platform features and research figures are dated and sourced in file 06; re-check them before relying on them.
 import type { ServiceContent, SolutionPageContent } from '@/content/type';
@@ -39,7 +39,7 @@ const pillar: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'Appointment Booking Automation That Fills Your Calendar and Keeps It Full',
+      heading: 'Appointment Booking Automation That Keeps Your Calendar Full',
       subheading:
         'Appointment booking automation is the use of booking rules, calendar connections and messaging to schedule appointments without staff doing each step by hand: offering real open slots on your website, in chat or by phone, writing the booking to your calendar and CRM, sending confirmations and reminders, handling reschedules and cancellations, and offering freed slots to people who are waiting. Clickmasters builds it on the tools you already use, such as Calendly, Cal.com, Microsoft Bookings, Google Calendar and Outlook.',
       stats: [

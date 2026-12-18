@@ -1,6 +1,6 @@
 // content/products/ai-document-data-intelligence/ai-data-extraction-software.ts
 // Copy + SEO for /products/ai-document-data-intelligence/ai-data-extraction-software.
-// Rewritten 11 December 2026. Package: seo-content/products-ai-data-extraction-software-seo (01–11).
+// Rewritten 11 December 2026. Package: content/seo-content/products-ai-data-extraction-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Focus is the DATA: which fields come out of which documents, how they are normalized and validated, and

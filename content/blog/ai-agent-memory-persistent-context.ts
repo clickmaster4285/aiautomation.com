@@ -1,6 +1,6 @@
 // content/blog/ai-agent-memory-persistent-context.ts
 // Research, keyword ownership and sources: AI_AGENT_MEMORY_BLOG_RESEARCH_AND_SEO_AUDIT.md (repo root, 17 Dec 2026)
-// and seo-content/blog-ai-agent-memory-persistent-context-seo/ (README, 10-images).
+// and content/seo-content/blog-ai-agent-memory-persistent-context-seo/ (README, 10-images).
 // Primary keyword: "AI agent memory" (informational, with an architecture, governance and implementation tail).
 // Angle: memory is candidate context, not the system of record. A governed write path, scoped storage, revalidation
 // before use, deletion that reaches derived data, and a practical memory test table. Vendor-neutral; framework

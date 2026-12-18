@@ -171,7 +171,7 @@ const H2 = {
 
 export default {
   slug: 'services/ai-reporting-automation',
-  contentDir: 'seo-content/ai-reporting-automation-seo',
+  contentDir: 'content/seo-content/ai-reporting-automation-seo',
   images: [
     { file: 'report-pipeline.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg,
       alt: 'How an automated report is built: figures are collected from the CRM, accounting, ad platforms and operations tools; checks reconcile totals and flag gaps; fixed formulas calculate KPIs and variances; AI drafts a summary from the checked figures; a named person reviews it; and the report is delivered by email, Slack, PDF or dashboard, with every run logged.' },

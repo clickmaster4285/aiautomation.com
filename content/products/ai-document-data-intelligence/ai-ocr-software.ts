@@ -1,6 +1,6 @@
 // content/products/ai-document-data-intelligence/ai-ocr-software.ts
 // Copy + SEO for /products/ai-document-data-intelligence/ai-ocr-software.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-ocr-software-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-ocr-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Primary keyword is "AI OCR software", covered as READING: turning scans, phone photos and image-only PDFs
@@ -41,7 +41,7 @@ export const aiOcrSoftwareSeo: HubSeo = {
   path: AI_OCR_SOFTWARE_PATH,
   title: 'AI OCR Software for Scans, Photos and PDFs | Clickmasters',
   description:
-    'AI OCR software explained: classic OCR vs document services vs LLMs, scans and phone photos, tables, handwriting, searchable PDFs, checking accuracy, privacy.',
+    'AI OCR software explained: classic OCR vs document services vs LLMs, scans and photos, tables, handwriting, searchable PDFs, accuracy checks, privacy.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI Document & Data Intelligence', path: '/products/ai-document-data-intelligence' },

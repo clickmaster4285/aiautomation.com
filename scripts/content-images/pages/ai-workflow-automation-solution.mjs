@@ -191,7 +191,7 @@ const H2 = {
 
 export default {
   slug: 'solutions/ai-workflow-automation',
-  contentDir: 'seo-content/ai-workflow-automation-solution-seo',
+  contentDir: 'content/seo-content/ai-workflow-automation-solution-seo',
   images: [
     { file: 'workflow-anatomy.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg, alt: ALT.anatomy },
     { file: 'readiness-questions.webp', heading: H2.readiness, w: W, h: readiness.h, svg: readiness.svg, alt: ALT.readiness },

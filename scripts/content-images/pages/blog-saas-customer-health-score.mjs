@@ -106,7 +106,7 @@ const FLOW_ALT =
 
 const page = {
   slug: 'blog/saas-customer-health-score',
-  contentDir: 'seo-content/blog-saas-customer-health-score-seo',
+  contentDir: 'content/seo-content/blog-saas-customer-health-score-seo',
   images: [
     { file: 'health-score-flow.webp', heading: 'What is a SaaS customer health score?', w: W, h: flow.h, svg: flow.svg, alt: FLOW_ALT },
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,

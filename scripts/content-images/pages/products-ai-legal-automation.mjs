@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-legal-automation',
-  contentDir: 'seo-content/products-ai-legal-automation-seo',
+  contentDir: 'content/seo-content/products-ai-legal-automation-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'Legal workflow automation by Clickmasters: one matter moving from enquiry to intake, conflict check, engagement letter, matter opening and billing, with lawyers approving each gate.' },

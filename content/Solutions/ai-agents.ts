@@ -8,8 +8,8 @@
 // "AI agents for business" (/products/ai-agents-platforms), "AI agent platform", "autonomous AI agents",
 // "enterprise AI agents", "multi-agent systems" (their /products/ai-agents-platforms/* pages), workflow examples
 // (/solutions/ai-workflow-automation), chat (/solutions/ai-chatbots), phone (/solutions/ai-voice-agents).
-// See seo-content/ai-agents-solution-seo/05-cannibalization-audit.md.
-// Source package: seo-content/ai-agents-solution-seo/. Diagrams: scripts/content-images/pages/ai-agents-solution.mjs
+// See content/seo-content/ai-agents-solution-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/ai-agents-solution-seo/. Diagrams: scripts/content-images/pages/ai-agents-solution.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or guarantees.
 // Laws, platform features and research figures are dated and sourced in file 06; re-check them before relying on them.
 import type { ServiceContent, SolutionPageContent } from '@/content/type';

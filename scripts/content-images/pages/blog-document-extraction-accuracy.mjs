@@ -101,7 +101,7 @@ const og = {
 
 export default {
   slug: 'blog/document-extraction-accuracy',
-  contentDir: 'seo-content/blog-document-extraction-accuracy-seo',
+  contentDir: 'content/seo-content/blog-document-extraction-accuracy-seo',
   images: [
     { file: 'checkpoints.webp', heading: 'Where extraction errors come from', w: W, h: checkpoints.h, svg: checkpoints.svg,
       alt: 'Seven checkpoints in a document workflow, the error each stage can add and the check that catches it, ending in three outcomes: straight through, sent to review, or escaped.' },

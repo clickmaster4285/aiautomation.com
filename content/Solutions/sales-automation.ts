@@ -6,8 +6,8 @@
 // Not targeted here (link, do not target): "sales automation software", "sales process automation", "automated sales sequences"
 // (/products/ai-sales-crm/ai-sales-automation-software), "AI sales assistant" (/products/ai-sales-crm/ai-sales-assistant),
 // CRM data and records (/solutions/crm-automation), lead capture, response and scoring (/solutions/lead-generation-automation,
-// /services/ai-lead-generation). See seo-content/sales-automation-seo/05-cannibalization-audit.md.
-// Source package: seo-content/sales-automation-seo/. Diagrams: scripts/content-images/pages/sales-automation.mjs
+// /services/ai-lead-generation). See content/seo-content/sales-automation-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/sales-automation-seo/. Diagrams: scripts/content-images/pages/sales-automation.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or guarantees.
 // Laws, platform features and research figures are dated and sourced in file 06; re-check them before relying on them.
 import type { ServiceContent, SolutionPageContent } from '@/content/type';
@@ -25,7 +25,7 @@ const fig = (file: string, alt: string, height: number, caption?: string) => ({
 
 const TITLE = 'Sales Automation Services for B2B Teams | Clickmasters';
 const DESCRIPTION =
-  'Sales automation built in your CRM: meeting follow-up, stage tasks, quotes and discount approvals, closed-won handoff and renewals, so reps spend time selling.';
+  'Sales automation in your CRM: meeting follow-up, stage tasks, quotes and discount approvals, closed-won handoff and renewals, so reps spend time selling.';
 
 const pillar: ServiceContent = {
   slug: 'sales-automation',

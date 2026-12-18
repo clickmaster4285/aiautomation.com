@@ -1,5 +1,5 @@
 // content/blog/ai-readiness-assessment-checklist.ts
-// Research, keyword ownership and sources: seo-content/blog-ai-readiness-assessment-checklist-seo/README.md and fact-check-2026-12-15.md (15 Dec 2026).
+// Research, keyword ownership and sources: content/seo-content/blog-ai-readiness-assessment-checklist-seo/README.md and fact-check-2026-12-15.md (15 Dec 2026).
 // Primary keyword: "AI readiness assessment" (with "AI readiness checklist for business", "business AI readiness
 // assessment", "AI adoption readiness", "AI implementation readiness", "AI data readiness assessment",
 // "preparing a business for AI adoption").

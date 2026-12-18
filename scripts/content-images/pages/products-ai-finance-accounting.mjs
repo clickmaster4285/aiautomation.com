@@ -31,7 +31,7 @@ const og = {
 
 export default {
   slug: 'products/ai-finance-accounting',
-  contentDir: 'seo-content/products-ai-finance-accounting-seo',
+  contentDir: 'content/seo-content/products-ai-finance-accounting-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI Finance and Accounting Automation by Clickmasters: built around your accounting system, with AI reading documents, rules checking the numbers and people approving anything that touches money.' },

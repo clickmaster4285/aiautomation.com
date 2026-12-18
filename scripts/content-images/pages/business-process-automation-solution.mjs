@@ -200,7 +200,7 @@ const H2 = {
 
 export default {
   slug: 'solutions/business-process-automation',
-  contentDir: 'seo-content/business-process-automation-solution-seo',
+  contentDir: 'content/seo-content/business-process-automation-solution-seo',
   images: [
     { file: 'process-anatomy.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg, alt: ALT.anatomy },
     { file: 'priority-factors.webp', heading: H2.priority, w: W, h: priority.h, svg: priority.svg, alt: ALT.priority },

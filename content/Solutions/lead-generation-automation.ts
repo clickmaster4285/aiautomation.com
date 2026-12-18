@@ -11,8 +11,8 @@
 // "lead management software" (/products/ai-sales-crm/ai-lead-management-software), qualified lead to deal
 // (/solutions/sales-automation), nurture and consent journeys (/solutions/marketing-automation), record hygiene
 // (/solutions/crm-automation). Inbound and opted-in leads only: no bought lists, scraping, cold email or LinkedIn automation.
-// See seo-content/lead-generation-automation-solution-seo/05-cannibalization-audit.md.
-// Source package: seo-content/lead-generation-automation-solution-seo/.
+// See content/seo-content/lead-generation-automation-solution-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/lead-generation-automation-solution-seo/.
 // Diagrams: scripts/content-images/pages/lead-generation-automation-solution.mjs (the service page has its own script).
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or guarantees.
 // Laws, platform features and research figures are dated and sourced in file 06; re-check them before relying on them.
@@ -46,7 +46,7 @@ const pillar: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'Lead Generation Automation: Worked Examples and How to Find Where Your Leads Leak',
+      heading: 'Lead Generation Automation: Examples and Where Your Leads Leak',
       subheading:
         'Lead generation automation moves every new enquiry from the place it arrives to the person who should answer it, without anyone copying, chasing or guessing. It captures the lead, matches it to records you already have, fills in the gaps, sends it to the right owner and reports the result back to the channel that produced it. This page shows how that works for each lead source and type of business, where leads usually go missing, and how to fix the first leak.',
       stats: [

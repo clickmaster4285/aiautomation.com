@@ -1,8 +1,8 @@
 // content/services/ai-agents-and-assistants.ts
 // Pillar page for the "AI Agents & Assistants" group in the AI Services menu: /services/ai-agents-and-assistants
 // Primary keyword: "AI agents and assistants" (not owned by any other page; see
-// seo-content/ai-agents-and-assistants-seo/05-cannibalization-audit.md). Routes to the five child services.
-// Source package: seo-content/ai-agents-and-assistants-seo/. Diagrams: scripts/content-images/pages/ai-agents-and-assistants.mjs
+// content/seo-content/ai-agents-and-assistants-seo/05-cannibalization-audit.md). Routes to the five child services.
+// Source package: content/seo-content/ai-agents-and-assistants-seo/. Diagrams: scripts/content-images/pages/ai-agents-and-assistants.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names or certifications.
 import { ServiceContent } from '../type';
 
@@ -31,7 +31,7 @@ export const aiAgentsAndAssistants: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Agents and Assistants for Chat, Phone, Support and Internal Knowledge',
+      heading: 'AI Agents and Assistants for Chat, Phone, Support and Knowledge',
       subheading:
         'AI agents and assistants are software that holds a conversation and gets something done: they answer customers by chat or phone, help staff find answers in company documents, and carry out tasks in your systems. Clickmasters builds them on your own content and tools, limits what each one may do, and routes anything it should not handle to a person.',
       stats: [

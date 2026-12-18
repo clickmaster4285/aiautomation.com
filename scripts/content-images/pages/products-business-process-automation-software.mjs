@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/business-process-automation-software',
-  contentDir: 'seo-content/products-business-process-automation-software-seo',
+  contentDir: 'content/seo-content/products-business-process-automation-software-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'Business process automation software explained by Clickmasters: human tasks, deadlines and escalation, running versions, case records and audit trails for long-running processes' },

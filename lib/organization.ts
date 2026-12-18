@@ -28,7 +28,7 @@ export function organizationNode() {
     "@type": "Organization",
     "@id": ORGANIZATION_ID,
     name: BRAND_NAME,
-    alternateName: [SITE_NAME, "Clickmasters", "Click Masters"],
+    alternateName: [SITE_NAME, "ClickMasters", "Click Masters"],
     url: `${SITE_URL}/`,
     logo: {
       "@type": "ImageObject",
@@ -48,6 +48,8 @@ export function organizationNode() {
       "@type": "Organization",
       name: COMPANY_FACTS.parentName,
       url: COMPANY_FACTS.parentUrl,
+      sameAs: COMPANY_FACTS.parentSameAs,
+      address: { "@type": "PostalAddress", ...COMPANY_FACTS.parentAddress },
     },
     contactPoint: PHONES.map((phone) => ({
       "@type": "ContactPoint",

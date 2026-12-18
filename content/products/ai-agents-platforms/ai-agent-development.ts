@@ -1,6 +1,6 @@
 // content/products/ai-agents-platforms/ai-agent-development.ts
 // Copy + SEO for /products/ai-agents-platforms/ai-agent-development.
-// Rewritten 9 December 2026. Package: seo-content/products-ai-agent-development-seo (01–11).
+// Rewritten 9 December 2026. Package: content/seo-content/products-ai-agent-development-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Primary keyword is "AI agent development", covered as the PRACTICE of building agents: scoping and success

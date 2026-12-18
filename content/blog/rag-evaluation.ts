@@ -1,5 +1,5 @@
 // content/blog/rag-evaluation.ts
-// Research, keyword ownership and sources: seo-content/blog-rag-evaluation-seo/README.md (12 Dec 2026).
+// Research, keyword ownership and sources: content/seo-content/blog-rag-evaluation-seo/README.md (12 Dec 2026).
 // Primary keyword: "RAG evaluation", with "how to evaluate RAG", "RAG evaluation metrics", "RAG testing",
 // "retrieval evaluation", "RAG permission testing" and "RAG security testing". Supports /services/ai-knowledge-assistants.
 // The post measures the SEARCH step, the index, citations, permissions, poisoning and freshness of a staff knowledge

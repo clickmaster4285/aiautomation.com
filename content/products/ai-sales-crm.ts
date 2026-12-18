@@ -5,12 +5,12 @@
 // - Only capabilities already stated elsewhere on the site (sales automation, lead generation,
 //   CRM automation, HubSpot / GoHighLevel / Salesforce pages). No invented integrations.
 // - No statistics, prices, testimonials, or guarantees about Clickmasters. Third-party facts
-//   (research, laws, vendor billing) must be dated and sourced in seo-content/products-ai-sales-crm-seo/06.
+//   (research, laws, vendor billing) must be dated and sourced in content/seo-content/products-ai-sales-crm-seo/06.
 // - It is a system Clickmasters builds on top of the client's CRM — not a standalone SaaS app.
 // - Inbound and consented follow-up only: no cold email, bought lists or LinkedIn automation
 //   (same policy as /solutions/sales-automation and /solutions/lead-generation-automation).
 //
-// Keyword ownership (seo-content/products-ai-sales-crm-seo/05): this page owns "AI sales CRM" and
+// Keyword ownership (content/seo-content/products-ai-sales-crm-seo/05): this page owns "AI sales CRM" and
 // "AI CRM for sales". The five child pages own their own terms (AI CRM software, AI lead management
 // software, AI lead generation tools, AI sales automation software, AI sales assistant); the
 // solution hubs own "CRM automation", "sales automation" and "lead generation automation".
@@ -29,7 +29,7 @@ export const aiSalesCrmSeo: HubSeo = {
   path: AI_SALES_CRM_PATH,
   title: 'AI Sales CRM: Add AI to the CRM You Use | Clickmasters',
   description:
-    'An AI sales CRM built on your existing CRM: lead scoring, routing, consented follow-up and a pipeline that updates itself, with people approving what matters.',
+    'An AI sales CRM built on your existing CRM: lead scoring, routing, consented follow-up and a self-updating pipeline, with people approving what matters.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI Sales CRM', path: AI_SALES_CRM_PATH },

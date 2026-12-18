@@ -197,7 +197,7 @@ const H2 = {
 
 export default {
   slug: 'platforms/make-automation-services',
-  contentDir: 'seo-content/make-automation-seo',
+  contentDir: 'content/seo-content/make-automation-seo',
   images: [
     { file: 'scenario-anatomy.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg, alt: ALT.anatomy },
     { file: 'credit-usage.webp', heading: H2.credits, w: W, h: creditUsage.h, svg: creditUsage.svg, alt: ALT.credits },

@@ -11,7 +11,7 @@ import { COMPANY_FACTS } from '@/lib/company-facts';
 const path = '/about/why-clickmasters';
 const title = 'Why Choose Clickmasters for AI Automation';
 const description =
-  'Why businesses choose Clickmasters for AI automation: we build working systems in your existing tools, are honest about what is worth automating, and hand over documented systems you own.';
+  'Why businesses choose Clickmasters for AI automation: working systems in your existing tools, honest advice, and documented systems you own.';
 
 export const metadata: Metadata = withSocialDefaults({
   title,

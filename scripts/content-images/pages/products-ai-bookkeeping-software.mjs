@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-bookkeeping-software',
-  contentDir: 'seo-content/products-ai-bookkeeping-software-seo',
+  contentDir: 'content/seo-content/products-ai-bookkeeping-software-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI bookkeeping software explained by Clickmasters: transaction categorization, bank rules, receipt capture, common mistakes, a monthly check and records rules' },

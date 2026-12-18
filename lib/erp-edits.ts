@@ -17,7 +17,13 @@ const CMS_API_URL = (
 
 const CMS_SITE_DOMAIN = process.env.CMS_SITE_DOMAIN ?? 'clickmastersaiautomation.com';
 
-export const EDITS_REVALIDATE_SECONDS = 60;
+// How long the SEO fields from the ERP are cached. It also sets the ISR window of every page that
+// calls withEditedPageSeo (all /services/* pages). At 60 s those pages were re-rendered in the
+// background about once a minute while crawled (ticket PF-05 / AIA-06, 18 Dec 2026: s-maxage=60 and
+// x-nextjs-cache STALE on /services/*, HIT everywhere else). Published edits still show at once:
+// the ERP calls /api/erp-revalidate on publish, and the browser-applied edits are always read fresh
+// through /api/erp-edits. Only if that webhook is not called does an SEO-field edit take up to an hour.
+export const EDITS_REVALIDATE_SECONDS = 3600;
 const EDITS_TIMEOUT_MS = 4000;
 // After a failed list fetch, don't retry for this long. Keeps builds and
 // requests fast while the ERP is down (failures are never cached by unstable_cache).

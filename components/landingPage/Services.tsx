@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { m as motion } from "framer-motion";
 import { Dot, SectionLabel, splitHeading } from "./Shared";
+import { RichText } from "@/components/solutions/sections/variants/RichText";
 
 type ServiceItem = {
   title: string;
@@ -27,11 +28,17 @@ const colSpans = [
   "md:col-span-1",
   "md:col-span-1",
   "md:col-span-2",
+  // Ninth card (robotic process automation) spans the full row.
+  "md:col-span-3",
 ];
 
 // Services grid (handover 4.4). Rendered once; each card is a normal link.
 export default function Services({ data, marker }: { data: ServicesData; marker?: string }) {
   const { head, tail } = splitHeading(data.heading, 1);
+  // The 8xl size was set for short headings in a half-width column. A longer heading (the 18 Dec 2026 H2
+  // "AI automation agency services for growing businesses", ticket AIA-02) ran to six lines at 8xl, so it
+  // steps down one size.
+  const size = data.heading.length > 32 ? "md:text-5xl lg:text-7xl" : "md:text-6xl lg:text-8xl";
 
   return (
     <section id="services" className="bg-paper py-12 md:py-24">
@@ -40,14 +47,14 @@ export default function Services({ data, marker }: { data: ServicesData; marker?
 
         {/* Title */}
         <div className="flex flex-col md:grid md:grid-cols-2 gap-6 md:gap-8 mb-8 md:mb-10">
-          <h2 className="display text-4xl sm:text-5xl md:text-6xl lg:text-8xl">
+          <h2 className={`display text-4xl sm:text-5xl ${size}`}>
             {head}{" "}
             <br />
             <span className="display-italic text-brand">{tail}</span>
           </h2>
 
           <p className="text-base md:text-lg text-muted-foreground md:text-right md:self-end">
-            {data.subheading}
+            <RichText text={data.subheading} />
           </p>
         </div>
 

@@ -1,5 +1,5 @@
 // scripts/build-url-audit-csv.mjs
-// Builds SEO_URL_AUDIT.csv (project root): one row per discovered URL, from the final local crawl,
+// Builds content/seo-content/SEO_URL_AUDIT.csv: one row per discovered URL, from the final local crawl,
 // with the pre-remediation crawl and the live production crawl alongside for comparison.
 //
 //   node scripts/build-url-audit-csv.mjs [after.json] [before.json] [live.json] [render.json]
@@ -84,6 +84,6 @@ const cols = [
 
 const rows = after.sort((a, b) => a.path.localeCompare(b.path));
 const csv = [cols.map((c) => c[0]).join(","), ...rows.map((r) => cols.map(([, f]) => cell(f(r))).join(","))].join("\n");
-fs.writeFileSync("SEO_URL_AUDIT.csv", "﻿" + csv);
+fs.writeFileSync("content/seo-content/SEO_URL_AUDIT.csv", "﻿" + csv);
 const status = rows.reduce((a, r) => ((a[cols.at(-2)[1](r)] = (a[cols.at(-2)[1](r)] || 0) + 1), a), {});
 console.log("rows", rows.length, status, "titles changed", rows.filter((r) => changed(before[r.path]?.title, r.title) === "Yes").length, "descriptions changed", rows.filter((r) => changed(before[r.path]?.description, r.description) === "Yes").length, "H1s changed", rows.filter((r) => changed(before[r.path]?.h1s?.[0], r.h1s[0]) === "Yes").length);

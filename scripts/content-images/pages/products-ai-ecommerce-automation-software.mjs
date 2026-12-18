@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-ecommerce-automation-software',
-  contentDir: 'seo-content/products-ai-ecommerce-automation-software-seo',
+  contentDir: 'content/seo-content/products-ai-ecommerce-automation-software-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI ecommerce automation software explained by Clickmasters: Shopify Flow, app automations, Zapier, Make and n8n, duplicate events, permissions, testing and costs' },

@@ -31,7 +31,7 @@ const og = {
 
 export default {
   slug: 'products/ai-document-data-intelligence',
-  contentDir: 'seo-content/products-ai-document-data-intelligence-seo',
+  contentDir: 'content/seo-content/products-ai-document-data-intelligence-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI Document and Data Intelligence by Clickmasters: the right reading tool for each document type, every value checked against your records and people reviewing anything uncertain.' },

@@ -99,7 +99,7 @@ const og = {
 
 export default {
   slug: 'blog/how-to-scope-an-ai-project',
-  contentDir: 'seo-content/blog-custom-ai-development-topic-seo',
+  contentDir: 'content/seo-content/blog-custom-ai-development-topic-seo',
   images: [
     { file: 'brief-sections.webp', heading: 'How to scope an AI project: the short answer', w: W, h: sections.h, svg: sections.svg,
       alt: 'The ten sections of a one-page AI project brief in four groups. The job: 1 task, 2 users and destination, 3 examples and baseline. The bar: 4 measure and pass mark, 5 cost of a wrong answer. The boundaries: 6 data and permissions, 7 systems, 8 out of scope. After launch: 9 running costs and model changes, 10 ownership and stop rule.' },

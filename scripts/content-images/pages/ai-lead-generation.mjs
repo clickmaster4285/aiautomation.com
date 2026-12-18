@@ -169,7 +169,7 @@ const H2 = {
 
 export default {
   slug: 'services/ai-lead-generation',
-  contentDir: 'seo-content/ai-lead-generation-seo',
+  contentDir: 'content/seo-content/ai-lead-generation-seo',
   images: [
     { file: 'lead-pipeline.webp', heading: H2.pipeline, w: W, h: pipeline.h, svg: pipeline.svg,
       alt: 'The AI lead generation pipeline: capture every enquiry as one CRM record with source and consent, respond within seconds, qualify through a short conversation, enrich and score against the ideal customer profile, route sales-ready leads to the right rep or calendar, and nurture the rest until they reply, book or opt out, with every step logged in the CRM.' },

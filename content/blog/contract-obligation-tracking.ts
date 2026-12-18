@@ -1,6 +1,6 @@
 // content/blog/contract-obligation-tracking.ts
 // Research, keyword ownership and sources: CONTRACT_OBLIGATION_TRACKING_BLOG_SEO_AUDIT.md (repo root, 16 Dec 2026) and
-// seo-content/blog-contract-obligation-tracking-seo/ (02 competitors, 03 keywords, 06 evidence, fact check, 10 images).
+// content/seo-content/blog-contract-obligation-tracking-seo/ (02 competitors, 03 keywords, 06 evidence, fact check, 10 images).
 // Primary keyword: "contract obligation tracking". Angle: post-signature operations (an obligations register, named
 // owners, worked notice-deadline arithmetic, evidence of completion, supplier performance monitoring, metrics with
 // formulas, integration with existing systems). Not legal advice.

@@ -31,7 +31,7 @@ const og = {
 
 export default {
   slug: 'products/ai-customer-support',
-  contentDir: 'seo-content/products-ai-customer-support-seo',
+  contentDir: 'content/seo-content/products-ai-customer-support-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI Customer Support by Clickmasters: answers from your own documentation, ticket triage, drafted replies and a hand-off to a person, built into your existing help desk.' },

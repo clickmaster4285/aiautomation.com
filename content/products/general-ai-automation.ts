@@ -14,9 +14,9 @@
 //   documentation and pays platform and AI usage costs directly.
 // - No statistics, prices, testimonials, client names, certifications or guarantees about Clickmasters.
 //   Third-party facts (surveys, vendor inclusion and billing basis, laws) are dated in the copy and sourced in
-//   seo-content/products-general-ai-automation-seo/06. Vendor billing is stated as basis only, never price.
+//   content/seo-content/products-general-ai-automation-seo/06. Vendor billing is stated as basis only, never price.
 //
-// Keyword ownership (seo-content/products-general-ai-automation-seo/05): this page owns "AI automation for
+// Keyword ownership (content/seo-content/products-general-ai-automation-seo/05): this page owns "AI automation for
 // business", "business AI automation", "AI automation for companies", "how to automate a business with AI",
 // "AI automation by department", "where to start with AI automation" and "which processes to automate with AI".
 // "AI automation agency" belongs to /, "AI automation services" to /services, "AI process automation services"

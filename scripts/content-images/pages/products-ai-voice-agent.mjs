@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-voice-agent',
-  contentDir: 'seo-content/products-ai-voice-agent-seo',
+  contentDir: 'content/seo-content/products-ai-voice-agent-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI voice agent software explained by Clickmasters: built-in, phone system and developer platforms compared on phone numbers, handoff to people, testing, recordings and caller consent' },

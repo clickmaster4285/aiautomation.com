@@ -190,7 +190,7 @@ const H2 = {
 
 export default {
   slug: 'platforms/n8n-automation-services',
-  contentDir: 'seo-content/n8n-automation-seo',
+  contentDir: 'content/seo-content/n8n-automation-seo',
   images: [
     { file: 'workflow-anatomy.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg, alt: ALT.anatomy },
     { file: 'self-hosting-setup.webp', heading: H2.hosting, w: W, h: hosting.h, svg: hosting.svg, alt: ALT.hosting },

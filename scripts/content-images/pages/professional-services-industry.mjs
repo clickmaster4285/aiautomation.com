@@ -196,7 +196,7 @@ const H2 = {
 
 export default {
   slug: 'industries/ai-automation-for-professional-services',
-  contentDir: 'seo-content/professional-services-industry-seo',
+  contentDir: 'content/seo-content/professional-services-industry-seo',
   images: [
     { file: 'firm-workload.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg, alt: ALT.anatomy },
     { file: 'first-automation.webp', heading: H2.first, w: W, h: first.h, svg: first.svg, alt: ALT.first },

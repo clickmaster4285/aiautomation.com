@@ -3,8 +3,8 @@
 // Primary keyword: "AI knowledge assistant development (services)", with "internal AI knowledge base assistant",
 // "RAG development services" and "custom GPT for company documents". Customer-facing chatbots belong to
 // /services/ai-chatbots; multi-step actions to /services/ai-agent-development. Link, do not target.
-// See seo-content/ai-knowledge-assistants-seo/05-cannibalization-audit.md.
-// Source package: seo-content/ai-knowledge-assistants-seo/. Diagrams: scripts/content-images/pages/ai-knowledge-assistants.mjs
+// See content/seo-content/ai-knowledge-assistants-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/ai-knowledge-assistants-seo/. Diagrams: scripts/content-images/pages/ai-knowledge-assistants.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or
 // time-saved promises. Platform and legal facts are dated and sourced in file 06; re-check them before relying on them.
 // Round 2 (12 Dec 2026, research-round-2-2026-12-12.md): Stanford wording fixed to the published paper, OWASP quotes
@@ -38,7 +38,7 @@ export const aiKnowledgeAssistants: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Knowledge Assistant Development: Answers From Your Company\'s Own Documents',
+      heading: 'AI Knowledge Assistant Development: Answers From Your Documents',
       subheading:
         'An AI knowledge assistant answers your staff\'s questions from your own policies, procedures and documents, in Slack, Teams or a web page, and shows the source for every answer. Clickmasters builds knowledge assistants that only show each person what they are already allowed to see, say when the answer is not documented, and point to the person who owns the topic.',
       stats: [
@@ -74,7 +74,7 @@ export const aiKnowledgeAssistants: ServiceContent = {
         'A knowledge assistant is search you can talk to. Instead of guessing which folder or keyword holds the travel policy, a person asks "can I book business class to Singapore?" and gets a short answer with a link to the paragraph it came from. The technique behind it is retrieval-augmented generation (RAG): find the relevant passages first, then write the answer only from them.',
         'Most of the work is not the AI. It is deciding which documents count, keeping permissions intact and making sure someone owns each topic. Our knowledge assistant development covers six parts:',
         '• **Sources:** choosing which libraries, spaces and folders are in scope, and which are left out, such as drafts, archives and personal folders.\n• **Permissions:** carrying your existing access rules into search, so a question from sales never returns a passage from an HR file.\n• **Indexing:** splitting documents into passages, keeping titles, dates and owners with each one, and updating the index when documents change.\n• **Answers:** short answers written from the retrieved passages, with links, and a clear "not documented" when nothing fits.\n• **Channel:** Slack, Microsoft Teams or a simple web page with single sign-on, wherever people already ask colleagues.\n• **Ownership and review:** a named owner for each topic, a test set of real questions, and a regular review of unanswered and disputed answers.',
-        'A knowledge assistant answers from documents, not from live records. "What is our parental leave policy?" is a document question. "How many days of leave do I have left?" needs a connection to your HR system, and "where is my laptop order?" a connection to IT\'s ticketing tool. We can add such lookups, but they are a different build with their own access checks. If the assistant also needs to take actions, such as raising an IT ticket or updating a record, see [AI agent development](/services/ai-agent-development). If the documents themselves need reading and data extraction, such as invoices or contracts, see [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing).',
+        'A knowledge assistant answers from documents, not from live records. "What is our parental leave policy?" is a document question. "How many days of leave do I have left?" needs a connection to your HR system, and "where is my laptop order?" a connection to IT\'s ticketing tool. We can add such lookups, but they are a different build with their own access checks. If the assistant also needs to take actions, such as raising an IT ticket or updating a record, see [AI agent development](/services/ai-agent-development), or compare built-in and custom options in our guide to [AI agents for business](/products/ai-agents-platforms). If the documents themselves need reading and data extraction, such as invoices or contracts, see [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing).',
       ],
       figure: fig(
         'assistant-anatomy',

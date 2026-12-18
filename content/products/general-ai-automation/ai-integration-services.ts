@@ -1,6 +1,6 @@
 // content/products/general-ai-automation/ai-integration-services.ts
 // Copy + SEO for /products/general-ai-automation/ai-integration-services.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-integration-services-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-integration-services-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Primary keyword is "AI integration services": the work of connecting AI models to the systems a business
@@ -42,7 +42,7 @@ export const aiIntegrationServicesSeo: HubSeo = {
   path: AI_INTEGRATION_SERVICES_PATH,
   title: 'AI Integration Services for Your Systems | Clickmasters',
   description:
-    'AI integration services that connect GPT, Claude or Gemini to your CRM, ERP and data: access, MCP, retrieval with permissions, data terms, security and costs.',
+    'AI integration services connecting GPT, Claude or Gemini to your CRM, ERP and data: access, MCP, permission-aware retrieval, data terms, security, costs.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'General AI Automation', path: '/products/general-ai-automation' },

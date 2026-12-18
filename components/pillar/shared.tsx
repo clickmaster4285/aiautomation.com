@@ -57,12 +57,12 @@ export function SectionHeader({
       <SectionLabel label={section.eyebrow || 'In practice'} marker={marker} dark={t.dark} />
       <div
         className={
-          stacked ? 'reveal mb-10' : 'reveal mb-10 flex flex-col gap-5 md:mb-14 md:grid md:grid-cols-12 md:items-end md:gap-10'
+          stacked ? 'reveal mb-10' : 'reveal pl-sh'
         }
       >
         {/* Without a subheading beside it the heading takes the full row, so it doesn't break early. */}
         <h2
-          className={`display text-balance text-[2.1rem] leading-[1.08] sm:text-4xl lg:text-5xl ${
+          className={`pl-h2 ${
             section.subheading && !stacked ? 'md:col-span-7' : 'md:col-span-12 max-w-4xl'
           }`}
         >
@@ -72,7 +72,7 @@ export function SectionHeader({
         </h2>
         {section.subheading && (
           <p
-            className={`text-base leading-relaxed md:text-lg ${t.muted} ${
+            className={`pl-sub ${t.muted} ${
               stacked ? 'mt-5 max-w-xl' : 'md:col-span-5 md:pb-1'
             }`}
           >

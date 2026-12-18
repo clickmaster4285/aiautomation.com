@@ -95,7 +95,7 @@ const og = {
 
 export default {
   slug: 'blog/ai-voice-agent-cost',
-  contentDir: 'seo-content/blog-voice-agents-topic-seo',
+  contentDir: 'content/seo-content/blog-voice-agents-topic-seo',
   images: [
     { file: 'seven-lines.webp', heading: 'The seven lines on an AI voice agent bill', w: W, h: lines.h, svg: lines.svg,
       alt: 'The seven lines on an AI voice agent bill, grouped by how they are charged. Per minute of talk: 1 voice platform, 2 language model, 3 speech recognition and voice, 4 phone minutes. Per month: 5 phone numbers, 6 capacity. Per minute or per call if used: 7 add-ons.' },

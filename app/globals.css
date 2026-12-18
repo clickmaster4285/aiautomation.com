@@ -725,3 +725,70 @@ code, pre {
   .pp-table td { @apply text-muted-foreground; }
   .pp-btn-ghost { @apply inline-flex items-center justify-center border border-ink px-6 py-3.5 text-sm font-medium text-ink transition-colors hover:bg-ink hover:text-white md:text-base; }
 }
+
+/* ----------------------------------
+   PILLAR TEMPLATE (components/pillar): repeated class strings named once (18 Dec 2026, ticket PF-03/AIA-04).
+   The service, industry, platform and solution hub pages repeated the same long utility lists on every card,
+   table cell and contents link, and each list is sent twice (HTML and the RSC payload). Same utilities as
+   before. Anything that competes with a tone utility on the same element (a hover colour, bg-transparent at
+   a breakpoint) stays inline as a utility, because utilities win over this layer.
+-----------------------------------*/
+@layer components {
+  /* Section frame (PillarPage) and header (shared.tsx SectionHeader) */
+  .pl-sec { @apply scroll-mt-24 py-16 md:py-24; }
+  .pl-wrap { @apply mx-auto max-w-[84vw] px-6; }
+  .pl-gutter { @apply lg:pr-[calc(16rem+2rem)] xl:pr-[calc(20rem+3rem)]; }
+  .pl-sh { @apply mb-10 flex flex-col gap-5 md:mb-14 md:grid md:grid-cols-12 md:items-end md:gap-10; }
+  .pl-h2 { @apply display text-balance text-[2.1rem] leading-[1.08] sm:text-4xl lg:text-5xl; }
+  .pl-sub { @apply text-base leading-relaxed md:text-lg; }
+
+  /* Cards (PillarProse term lists, PillarCards) */
+  .pl-card { @apply flex flex-col p-6 md:p-8; }
+  .pl-ctop { @apply mb-6 flex items-center justify-between; }
+  .pl-cnum { @apply eyebrow text-xs text-muted-foreground transition-colors group-hover:text-brand; }
+  .pl-cnum-dark { @apply eyebrow text-xs text-white/60 transition-colors group-hover:text-brand; }
+  .pl-ctext { @apply text-[15px] leading-relaxed text-muted-foreground; }
+  .pl-ctext-dark { @apply text-[15px] leading-relaxed text-white/60; }
+  .pl-onum { @apply display-italic mb-6 inline-block origin-left text-4xl leading-none text-brand tabular-nums transition-transform duration-300 group-hover:scale-110 md:text-5xl; }
+  .pl-check { @apply flex gap-4 py-4 text-base leading-relaxed transition-colors md:text-[17px]; }
+  .pl-dot { @apply mt-2.5 h-1.5 w-1.5 shrink-0 bg-brand transition-transform duration-300 group-hover:scale-150; }
+  .pl-icon { @apply flex h-11 w-11 items-center justify-center border border-brand/30 bg-brand/10 text-brand transition-colors duration-300 group-hover:border-brand group-hover:bg-brand group-hover:text-white; }
+  .pl-ctitle { @apply display mb-3 text-2xl transition-colors group-hover:text-brand md:text-3xl; }
+  .pl-cdesc { @apply text-sm leading-relaxed md:text-base; }
+
+  /* Single-markup tables (PillarTable): cards on small screens, a table from xl (.pl-bx) or 2xl (.pl-b2);
+     tables without a breakpoint class stay cards. */
+  .pl-table { @apply block w-full text-left; }
+  .pl-thead { @apply hidden; }
+  .pl-tbody { @apply grid grid-cols-1 gap-px; }
+  .pl-tr { @apply block p-5 align-top transition-colors; }
+  .pl-th { @apply mb-4 block font-normal; }
+  .pl-num { @apply eyebrow pt-1 text-xs text-brand tabular-nums; }
+  .pl-title { @apply display text-xl leading-snug transition-colors group-hover:text-brand; }
+  .pl-td { @apply mt-3 block text-sm leading-relaxed; }
+  .pl-label { @apply eyebrow mb-1 block text-[11px]; }
+  .pl-colh { @apply eyebrow px-6 py-4 text-xs font-normal; }
+  .pl-bx { @apply xl:table xl:table-fixed; }
+  .pl-bx .pl-thead { @apply xl:table-header-group; }
+  .pl-bx .pl-tbody { @apply xl:table-row-group xl:divide-y; }
+  .pl-bx .pl-tr { @apply xl:table-row xl:p-0; }
+  .pl-bx .pl-th { @apply xl:mb-0 xl:table-cell xl:px-6 xl:py-6; }
+  .pl-bx .pl-num { @apply xl:pt-1.5; }
+  .pl-bx .pl-title { @apply xl:text-lg; }
+  .pl-bx .pl-td { @apply xl:mt-0 xl:table-cell xl:px-6 xl:py-6 xl:text-[15px]; }
+  .pl-bx .pl-label { @apply xl:hidden; }
+  .pl-b2 { @apply 2xl:table 2xl:table-fixed; }
+  .pl-b2 .pl-thead { @apply 2xl:table-header-group; }
+  .pl-b2 .pl-tbody { @apply 2xl:table-row-group 2xl:divide-y; }
+  .pl-b2 .pl-tr { @apply 2xl:table-row 2xl:p-0; }
+  .pl-b2 .pl-th { @apply 2xl:mb-0 2xl:table-cell 2xl:px-6 2xl:py-6; }
+  .pl-b2 .pl-num { @apply 2xl:pt-1.5; }
+  .pl-b2 .pl-title { @apply 2xl:text-lg; }
+  .pl-b2 .pl-td { @apply 2xl:mt-0 2xl:table-cell 2xl:px-6 2xl:py-6 2xl:text-[15px]; }
+  .pl-b2 .pl-label { @apply 2xl:hidden; }
+
+  /* "On this page" contents (PillarToc). State colours stay inline. */
+  .pl-toc-a { @apply flex gap-3 border-l-2 px-5 py-1.5 text-sm leading-snug transition-colors; }
+  .pl-toc-i { @apply flex gap-3 py-1.5 text-sm text-ink/80 hover:text-brand; }
+  .pl-toc-m { @apply eyebrow pt-0.5 text-[11px] tabular-nums; }
+}

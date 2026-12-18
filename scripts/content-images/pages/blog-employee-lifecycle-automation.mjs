@@ -141,7 +141,7 @@ const og = {
 
 export default {
   slug: 'blog/employee-lifecycle-automation',
-  contentDir: 'seo-content/blog-employee-lifecycle-automation-seo',
+  contentDir: 'content/seo-content/blog-employee-lifecycle-automation-seo',
   images: [
     { file: 'lifecycle.webp', heading: 'The ten stages of the employee lifecycle', w: W, h: lifecycle.h, svg: lifecycle.svg,
       alt: 'Employee lifecycle map: ten stages grouped as joiner, mover and leaver, showing who acts at each stage and which systems must respond, from accepted offer to final records and audit.' },

@@ -1,6 +1,6 @@
 // content/products/industry-specific-ai-automation/ai-healthcare-automation.ts
 // Copy + SEO for /products/industry-specific-ai-automation/ai-healthcare-automation.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-healthcare-automation-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-healthcare-automation-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Primary keyword is now "AI healthcare automation" (it matches the URL); "medical practice automation" is a
@@ -33,7 +33,7 @@ export const aiHealthcareAutomationSeo: HubSeo = {
   path: AI_HEALTHCARE_AUTOMATION_PATH,
   title: 'AI Healthcare Automation for Practices | Clickmasters',
   description:
-    'AI healthcare automation for a medical practice front desk: calls, booking, reminders, intake, eligibility checks, the inbox and referrals, with staff deciding.',
+    'AI healthcare automation for a medical practice front desk: calls, booking, reminders, intake, eligibility, the inbox and referrals, with staff deciding.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'Industry-Specific AI Automation', path: '/products/industry-specific-ai-automation' },

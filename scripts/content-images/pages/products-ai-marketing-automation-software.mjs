@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-marketing-automation-software',
-  contentDir: 'seo-content/products-ai-marketing-automation-software-seo',
+  contentDir: 'content/seo-content/products-ai-marketing-automation-software-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI marketing automation software explained by Clickmasters: AI features and their data needs, CRM sync, billing by contacts, user permissions, migration and data export' },

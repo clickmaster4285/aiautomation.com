@@ -61,7 +61,7 @@ export const homepageData = {
   whatToAutomate: {
     label: 'What We Automate',
     heading: 'What can you automate with AI?',
-    body: 'Most growing teams lose hours to work that follows the same steps every time: moving lead details into a CRM, answering the same questions, copying figures between systems. We replace those steps with automations and AI agents that run inside the tools you already use, with a person in the loop wherever a decision needs judgment.',
+    body: 'Most growing teams lose hours to work that follows the same steps every time: moving lead details into a CRM, answering the same questions, copying figures between systems. We replace those steps with automations and [AI agents for business](/products/ai-agents-platforms) that run inside the tools you already use, with a person in the loop wherever a decision needs judgment.',
     listHeading: 'Common starting points',
     items: [
       'Lead capture and qualification',
@@ -75,15 +75,18 @@ export const homepageData = {
       'Internal approvals and onboarding',
       'Proposal and content drafts',
     ],
-    closingLine: 'If a task is repetitive and follows rules, it is usually a good candidate.',
+    closingLine:
+      'If a task is repetitive and follows rules, it is usually a good candidate. For sales teams, a common first project is [AI lead generation](/services/ai-lead-generation): capturing, qualifying and following up new leads.',
   },
 
   // ── 4.4 SERVICES ──
   services: {
     label: 'What We Build',
-    heading: 'AI automation services',
+    // "AI automation agency services" (ticket AIA-05). The bare "ai automation services" belongs to /services
+    // (KEYWORD_OWNERSHIP_MAP.csv, 15 Dec), so the homepage H2 carries the agency form.
+    heading: 'AI automation agency services for growing businesses',
     subheading:
-      'We cover the full cycle: finding the right processes, building the automation, connecting it to your systems and maintaining it after launch, for businesses of any size, from one workflow to work across several departments.',
+      'We provide AI automation services for businesses of any size, covering the full cycle: finding the right processes, building the automation, connecting it to your systems and maintaining it after launch, from one workflow to work across several departments. Our overview of [AI process automation services](/services/ai-automation) shows how the pieces fit together.',
     items: [
       {
         title: 'AI Workflow Automation',
@@ -132,6 +135,12 @@ export const homepageData = {
         description:
           'We connect AI to your CRM, ERP and internal systems through APIs, and build custom components where off-the-shelf tools fall short.',
         link: '/services/custom-ai-development',
+      },
+      {
+        title: 'Robotic Process Automation',
+        description:
+          'Where a legacy system, ERP screen or portal has no usable API, we build RPA bots that do the clicking and typing, after checking whether an API or integration would do the job better.',
+        link: '/services/robotic-process-automation',
       },
     ],
   },
@@ -282,10 +291,12 @@ export const homepageData = {
     heading: 'See how we build',
     items: [
       {
-        label: 'Case study',
+        // Labelled as a reference design, not a client case study: it names no client and has no measured
+        // results yet (see the case study's own at-a-glance). Change back only when verified client work exists.
+        label: 'Reference design',
         title: 'AI receptionist for small service businesses',
         description:
-          'An AI receptionist that answers calls, texts and emails, qualifies the job and books the appointment for service businesses.',
+          'A reference design for an AI receptionist that answers calls, texts and emails, qualifies the job and books the appointment for service businesses.',
         link: signOff.caseStudyReady
           ? { text: 'See the build', href: CASE_STUDY_URL }
           : undefined,
@@ -397,7 +408,7 @@ export const homepageData = {
       {
         question: 'What is an AI automation agency, and what does it do?',
         answer:
-          "An AI automation agency finds the manual work in a business that software can do, builds the automations and AI agents to do it, connects them to the company's existing systems and maintains them. Clickmasters AI Automation does this for sales, support and operations teams.",
+          "An AI automation agency finds the manual work in a business that software can do, builds the automations and AI agents to do it, connects them to the company's existing systems and maintains them. Clickmasters AI Automation does this for sales, support and operations teams. For a fuller explanation, read [what an AI automation agency is and does](/blog/what-is-an-ai-automation-agency).",
       },
       {
         question: 'What can businesses automate with AI?',
@@ -412,7 +423,7 @@ export const homepageData = {
       {
         question: 'How much do AI automation services cost?',
         answer:
-          'Pricing depends on the number of workflows, the systems involved and how much AI decision-making is needed. After the free audit you receive a written quote that lists the scope, deliverables, platform and usage costs, and support terms.',
+          'We do not publish fixed prices. Cost depends on the number of workflows and systems involved, how varied the inputs are, how much AI decision-making and how many approvals the process needs, and whether you want us to run it after launch. After the free automation audit you receive a written quote that lists the scope, deliverables, platform and usage costs, and support terms. Platform and AI usage fees are paid directly by you.',
       },
       {
         question: 'Do you offer AI automation services for small businesses?',

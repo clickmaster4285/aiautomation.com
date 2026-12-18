@@ -5,8 +5,8 @@
 // "AI CRM software" belongs to /products/ai-sales-crm/ai-crm-software, "sales automation" to /solutions/sales-automation,
 // "lead generation automation" to /solutions/lead-generation-automation, "HubSpot / GoHighLevel automation services" to
 // the /platforms pages, and "<platform> CRM automation" to the with-<platform> children. Link, do not target.
-// See seo-content/crm-automation-seo/05-cannibalization-audit.md.
-// Source package: seo-content/crm-automation-seo/. Diagrams: scripts/content-images/pages/crm-automation.mjs
+// See content/seo-content/crm-automation-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/crm-automation-seo/. Diagrams: scripts/content-images/pages/crm-automation.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or guarantees.
 // Platform limits and research figures are dated and sourced in file 06; re-check them before relying on them.
 import type { ServiceContent, SolutionPageContent } from '@/content/type';
@@ -39,7 +39,7 @@ const pillar: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'CRM Automation Services That Keep Records, Routing and Follow-Ups Running',
+      heading: 'CRM Automation Services for Records, Routing and Follow-Ups',
       subheading:
         'CRM automation is the use of rules, workflows and integrations to do routine CRM work without someone doing it by hand: creating and cleaning records, assigning owners, creating tasks, moving deals between stages, sending follow-ups and syncing data with other tools. Clickmasters builds it inside the CRM you already use.',
       stats: [

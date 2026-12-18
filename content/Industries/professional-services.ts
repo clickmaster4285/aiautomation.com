@@ -9,7 +9,7 @@
 // /industries/ai-automation-for-finance-accounting, law firms -> /industries/ai-automation-for-law-firms, marketing
 // agencies -> /industries/ai-automation-for-marketing-agencies. Recruitment software terms stay with
 // /products/ai-hr-recruitment/*. "PSA software" is a product category we build around, not something we sell.
-// See seo-content/professional-services-industry-seo/05.
+// See content/seo-content/professional-services-industry-seo/05.
 // Scope rules (same as the other industry pages): automation is built in the firm's existing CRM, proposal, project,
 // time, PSA, finance and document tools, in its own accounts; connections only "where each system offers an API or
 // integration, confirmed during discovery". NOT Clickmasters features: sending or executing payments, advice to the
@@ -37,14 +37,14 @@ export const professionalServices: ServiceContent = {
   ogImage: `${IMG}/og.webp`,
   title: 'AI Automation for Professional Services Firms | Clickmasters',
   metaDescription:
-    'AI automation for professional services firms: proposals, onboarding, time, change requests and invoicing automated, with advice and decisions kept with people.',
+    'AI automation for professional services firms: proposals, onboarding, time, change requests and invoicing automated, with advice kept with people.',
   keywords:
     'ai automation for professional services, ai automation for professional services firms, professional services automation, ai for professional services, consulting firm automation, engineering firm automation, architecture firm automation, msp automation, recruitment agency automation',
   sections: [
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Automation for Professional Services: What to Automate Around the Client Work',
+      heading: 'AI Automation for Professional Services Firms, Around Client Work',
       subheading:
         'A services firm sells expertise, but much of the week goes on the work around it: proposals rebuilt from the last one, slow starts, chased timesheets, unbilled changes and late invoices. We help firms find where hours leak, automate the repeatable steps in the tools they already run, and keep advice, scope and price decisions, hiring decisions and anything that moves money with people.',
       stats: [

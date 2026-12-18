@@ -169,7 +169,7 @@ const H2 = {
 
 export default {
   slug: 'services/ai-chatbots',
-  contentDir: 'seo-content/ai-chatbots-seo',
+  contentDir: 'content/seo-content/ai-chatbots-seo',
   images: [
     { file: 'chatbot-anatomy.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg,
       alt: 'How a grounded AI chatbot answers: a customer asks in a website or messaging channel, the chatbot searches your approved content, answers only from what it finds with a link to the source, takes an allowed action such as an order lookup or booking, and hands over to a person with the full conversation when the content is silent, the topic is sensitive or the customer asks, with every conversation logged for review.' },

@@ -4,6 +4,7 @@ import Image from "next/image";
 import { m as motion } from "framer-motion";
 
 import { SectionLabel, splitHeading } from "./Shared";
+import { RichText } from "@/components/solutions/sections/variants/RichText";
 
 type ProblemData = {
   label: string;
@@ -30,7 +31,7 @@ export default function Problem({ data, marker }: { data: ProblemData; marker?: 
             <span className="display-italic text-brand">{tail}</span>
           </h2>
 
-          <p className="text-white/70 max-w-xl leading-relaxed md:self-end">{data.body}</p>
+          <p className="text-white/70 max-w-xl leading-relaxed md:self-end"><RichText text={data.body} /></p>
         </div>
 
         <Image
@@ -67,7 +68,7 @@ export default function Problem({ data, marker }: { data: ProblemData; marker?: 
 
           {data.closingLine && (
             <p className="mt-10 border-l-2 border-brand pl-6 text-lg md:text-xl text-white/80">
-              {data.closingLine}
+              <RichText text={data.closingLine} />
             </p>
           )}
         </div>

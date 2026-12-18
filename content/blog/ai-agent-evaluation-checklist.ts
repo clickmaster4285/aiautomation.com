@@ -1,5 +1,5 @@
 // content/blog/ai-agent-evaluation-checklist.ts
-// Research, keyword ownership and sources: seo-content/blog-ai-agent-evaluation-seo/README.md (12 Dec 2026).
+// Research, keyword ownership and sources: content/seo-content/blog-ai-agent-evaluation-seo/README.md (12 Dec 2026).
 // Primary keyword: "AI agent evaluation checklist", with "test AI agents before deployment", "AI agent testing",
 // "shadow mode" and "pass^k" in body copy. Do NOT use "AI agent evaluation", "how to test AI agents" or
 // "AI agent evaluation metrics" in the title, H1, headings or keywords: /products/ai-agents-platforms/ai-agent-development

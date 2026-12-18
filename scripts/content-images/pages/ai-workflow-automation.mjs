@@ -171,7 +171,7 @@ const H2 = {
 
 export default {
   slug: 'services/ai-workflow-automation',
-  contentDir: 'seo-content/ai-workflow-automation-seo',
+  contentDir: 'content/seo-content/ai-workflow-automation-seo',
   images: [
     { file: 'workflow-anatomy.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg,
       alt: 'Anatomy of an AI workflow: a trigger starts the run, the workflow fetches context from your apps, an AI step reads and classifies the input, its output is checked against allowed values, rules branch on the result, actions update your apps, a person approves anything that needs judgment, and every run is logged with alerts on failure.' },

@@ -102,7 +102,7 @@ const og = {
 
 export default {
   slug: 'blog/ai-demand-forecasting',
-  contentDir: 'seo-content/blog-ai-demand-forecasting-seo',
+  contentDir: 'content/seo-content/blog-ai-demand-forecasting-seo',
   images: [
     { file: 'forecast-to-order.webp', heading: 'Forecasting versus replenishment: from forecast to purchase order', w: W, h: chain.h, svg: chain.svg,
       alt: 'From forecast to purchase order in ten steps, with the numbers from an illustrative distributor example: a forecast of 120 a week becomes an order of 336 units.' },

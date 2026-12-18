@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-data-extraction-software',
-  contentDir: 'seo-content/products-ai-data-extraction-software-seo',
+  contentDir: 'content/seo-content/products-ai-data-extraction-software-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI data extraction software explained by Clickmasters: fields, tables and line items taken from PDFs, purchase orders, forms and spreadsheets, validated and delivered to business systems' },

@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/custom-ai-automation-software',
-  contentDir: 'seo-content/products-custom-ai-automation-software-seo',
+  contentDir: 'content/seo-content/products-custom-ai-automation-software-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'Custom AI automation software explained by Clickmasters: build vs buy, middle options, custom connectors, AI steps, owning the code, handover, self-hosting, maintenance and exit' },

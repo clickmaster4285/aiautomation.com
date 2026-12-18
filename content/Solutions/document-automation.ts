@@ -5,8 +5,8 @@
 // "document assembly" and "contract automation" (generation side).
 // Reading documents ("AI document processing software", "automated document processing", "document workflow automation",
 // "AI data extraction software", "AI OCR software", "intelligent document processing", "AI contract analysis") belongs to
-// /products/ai-document-data-intelligence/*. Link, do not target. See seo-content/document-automation-seo/05-cannibalization-audit.md.
-// Source package: seo-content/document-automation-seo/. Diagrams: scripts/content-images/pages/document-automation.mjs
+// /products/ai-document-data-intelligence/*. Link, do not target. See content/seo-content/document-automation-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/document-automation-seo/. Diagrams: scripts/content-images/pages/document-automation.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or guarantees.
 // Laws, platform features and research figures are dated and sourced in file 06; re-check them before relying on them.
 import type { ServiceContent, SolutionPageContent } from '@/content/type';

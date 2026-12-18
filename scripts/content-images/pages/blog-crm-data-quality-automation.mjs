@@ -106,7 +106,7 @@ const FLOW_ALT =
 
 const page = {
   slug: 'blog/crm-data-quality-automation',
-  contentDir: 'seo-content/blog-crm-data-quality-automation-seo',
+  contentDir: 'content/seo-content/blog-crm-data-quality-automation-seo',
   images: [
     { file: 'crm-quality-workflow.webp', heading: 'A continuous CRM data quality automation workflow', w: W, h: flow.h, svg: flow.svg, alt: FLOW_ALT },
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,

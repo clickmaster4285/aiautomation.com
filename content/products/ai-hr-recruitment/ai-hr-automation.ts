@@ -1,6 +1,6 @@
 // content/products/ai-hr-recruitment/ai-hr-automation.ts
 // Copy + SEO for /products/ai-hr-recruitment/ai-hr-automation.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-hr-automation-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-hr-automation-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Primary keyword is "AI HR automation", covered as HR SERVICE DELIVERY: employee questions answered from
@@ -43,7 +43,7 @@ export const aiHrAutomationSeo: HubSeo = {
   path: AI_HR_AUTOMATION_PATH,
   title: 'AI HR Automation for HR Service Delivery | Clickmasters',
   description:
-    'AI HR automation for HR service delivery: policy answers with sources, HR requests and cases, data requests, letters and acknowledgements, with HR deciding.',
+    'AI HR automation for HR service delivery: sourced policy answers, HR requests and cases, data requests, letters and acknowledgements, with HR deciding.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI HR & Recruitment', path: '/products/ai-hr-recruitment' },

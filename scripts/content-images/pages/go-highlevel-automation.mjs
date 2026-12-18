@@ -197,7 +197,7 @@ const H2 = {
 
 export default {
   slug: 'platforms/gohighlevel-automation-services',
-  contentDir: 'seo-content/go-highlevel-automation-seo',
+  contentDir: 'content/seo-content/go-highlevel-automation-seo',
   images: [
     { file: 'account-anatomy.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg, alt: ALT.anatomy },
     { file: 'messaging-checks.webp', heading: H2.messaging, w: W, h: messaging.h, svg: messaging.svg, alt: ALT.messaging },

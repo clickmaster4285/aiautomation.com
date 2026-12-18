@@ -197,7 +197,7 @@ const H2 = {
 
 export default {
   slug: 'platforms/hubspot-automation-services',
-  contentDir: 'seo-content/hubspot-automation-seo',
+  contentDir: 'content/seo-content/hubspot-automation-seo',
   images: [
     { file: 'portal-anatomy.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg, alt: ALT.anatomy },
     { file: 'portal-audit.webp', heading: H2.audit, w: W, h: audit.h, svg: audit.svg, alt: ALT.audit },

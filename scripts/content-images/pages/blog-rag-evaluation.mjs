@@ -121,7 +121,7 @@ const og = {
 
 export default {
   slug: 'blog/rag-evaluation',
-  contentDir: 'seo-content/blog-rag-evaluation-seo',
+  contentDir: 'content/seo-content/blog-rag-evaluation-seo',
   images: [
     { file: 'layers.webp', heading: 'Why a knowledge assistant needs more than an answer check', w: W, h: layers.h, svg: layers.svg,
       alt: 'Three layers to test in a RAG knowledge assistant, above its ingestion pipeline. Ingestion (parse and OCR, chunk, copy permissions onto every chunk, index) is tested by opening the chunks and by freshness tests. The identity check is tested with a permission test suite using real test accounts. Search (keyword and vector merged, then reranked) is tested with recall at k and MRR or nDCG against labelled passages. The answer with citations is tested claim by claim, for completeness and with two abstention rates.' },

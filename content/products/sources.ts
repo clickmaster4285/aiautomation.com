@@ -2,7 +2,7 @@
 // Primary sources behind the facts on product pages, shown as a "Sources" list near the end of the page.
 //
 // Rules for adding a source:
-// - It must back a fact the page states. Each row in the page's seo-content/<page>-seo/06-fact-check-and-evidence.md
+// - It must back a fact the page states. Each row in the page's content/seo-content/<page>-seo/06-fact-check-and-evidence.md
 //   names the claim, the source and the date it was checked.
 // - Link the primary page itself (vendor docs, regulator, legislation, journal DOI), never a news summary
 //   unless the primary page is not online (say so in 06).

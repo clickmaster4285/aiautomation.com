@@ -5,8 +5,8 @@
 // pages exist. The generic hubs (/solutions/appointment-booking-automation, /solutions/crm-automation,
 // /solutions/lead-generation-automation, /solutions/marketing-automation) keep the generic terms, and
 // /industries/ai-automation-for-marketing-agencies keeps "gohighlevel for agencies" as a secondary term. Link to them; do not target
-// them. See seo-content/go-highlevel-automation-seo/05.
-// Source package: seo-content/go-highlevel-automation-seo/. Diagrams: scripts/content-images/pages/go-highlevel-automation.mjs
+// them. See content/seo-content/go-highlevel-automation-seo/05.
+// Source package: content/seo-content/go-highlevel-automation-seo/. Diagrams: scripts/content-images/pages/go-highlevel-automation.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results,
 // partner or affiliate status, or certifications. HighLevel facts are dated and sourced in file 06; HighLevel
 // changes plans, usage rates and features often, so re-check them before relying on them.
@@ -37,7 +37,7 @@ export const gohighlevelAutomationService: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'GoHighLevel Automation Services: GHL Workflows Built and Fixed Properly',
+      heading: 'GoHighLevel Automation Services: GHL Workflows Built and Fixed',
       subheading:
         'HighLevel puts a CRM, calendars, forms, texting, email, phone and AI into one account, which is why agencies and small businesses choose it. It is also why GHL accounts get messy fast: workflows copied from snapshots nobody maintains, texts that stop delivering because the number was never registered, and usage bills nobody can explain. Our GoHighLevel automation services start with what is already in your account. We audit it, fix what is broken or risky, then build the follow-up, booking, pipeline and messaging workflows your business actually needs.',
       stats: [

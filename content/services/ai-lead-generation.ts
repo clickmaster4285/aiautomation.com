@@ -4,8 +4,8 @@
 // Inbound and owned channels only: no bought lists, scraping or cold outreach.
 // "Lead generation automation" belongs to /solutions/lead-generation-automation, "AI lead generation tools" to
 // /products/ai-sales-crm/ai-lead-generation-tools and "lead management software" to its product page. Link, do not target.
-// See seo-content/ai-lead-generation-seo/05-cannibalization-audit.md.
-// Source package: seo-content/ai-lead-generation-seo/. Diagrams: scripts/content-images/pages/ai-lead-generation.mjs
+// See content/seo-content/ai-lead-generation-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/ai-lead-generation-seo/. Diagrams: scripts/content-images/pages/ai-lead-generation.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or
 // guarantees of lead numbers. Research and legal facts are dated and sourced in file 06; re-check them before relying on them.
 // Round 2 (12 Dec 2026): FCC 26-67 opt-out rules, HubSpot scoring sample, Art. 50 / Art. 22 wording, failure handling,
@@ -38,7 +38,7 @@ export const aiLeadGeneration: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Lead Generation Services That Reply, Qualify and Route Every Inbound Lead',
+      heading: 'AI Lead Generation Services That Reply, Qualify and Route Leads',
       subheading:
         'AI lead generation services build systems that send a first reply to every new inquiry seconds after it reaches your systems, ask the qualifying questions a good salesperson would, score the lead against your ideal customer and pass it to the right person with the context attached. Clickmasters builds them inside your own CRM, for leads from your forms, ads, chat, email and phone.',
       stats: [

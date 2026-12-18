@@ -1,6 +1,6 @@
 // content/blog/ai-meeting-action-item-tracking.ts
 // Research, keyword ownership and sources: AI_MEETING_ACTION_ITEM_TRACKING_SEO_AUDIT.md (repo root, 16 Dec 2026) and
-// seo-content/blog-ai-meeting-action-item-tracking-seo/ (02 competitors, 03 keywords, 06 evidence, fact check, 10 images).
+// content/seo-content/blog-ai-meeting-action-item-tracking-seo/ (02 competitors, 03 keywords, 06 evidence, fact check, 10 images).
 // Primary keyword: "AI meeting action item tracking" (lead secondary: "meeting action item tracking"). Angle: turning
 // meeting outcomes into accountable work: a proposed action item is not an approved task. Covers commitment tests, an
 // action-item schema, owner and date resolution, source evidence, approval, task-system sync, carry-forward and QA.

@@ -1,6 +1,6 @@
 // content/products/general-ai-automation/ai-process-optimization.ts
 // Copy + SEO for /products/general-ai-automation/ai-process-optimization.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-process-optimization-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-process-optimization-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Primary keyword is "AI process optimization": hands-on analysis and redesign of ONE process before it is
@@ -37,7 +37,7 @@ export const aiProcessOptimizationSeo: HubSeo = {
   path: AI_PROCESS_OPTIMIZATION_PATH,
   title: 'AI Process Optimization Before You Automate | Clickmasters',
   description:
-    'AI process optimization: map how work really flows, find where it waits, remove steps and place approvals before you automate. No process-mining software used.',
+    'AI process optimization: map how work really flows, find where it waits, remove steps and place approvals before you automate. No process-mining tools.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'General AI Automation', path: '/products/general-ai-automation' },

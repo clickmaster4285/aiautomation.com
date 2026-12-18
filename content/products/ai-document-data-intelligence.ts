@@ -15,9 +15,9 @@
 //   handwriting recognition, compliance certifications, legal advice or web scraping.
 // - No statistics, prices, testimonials, certifications or guarantees about Clickmasters. Third-party facts
 //   (vendor billing basis, model data-use terms, security guidance, laws) are dated and sourced in
-//   seo-content/products-ai-document-data-intelligence-seo/06. Billing is stated as basis only.
+//   content/seo-content/products-ai-document-data-intelligence-seo/06. Billing is stated as basis only.
 //
-// Keyword ownership (seo-content/products-ai-document-data-intelligence-seo/05): this page owns "AI document
+// Keyword ownership (content/seo-content/products-ai-document-data-intelligence-seo/05): this page owns "AI document
 // and data intelligence", "document AI solutions", "document and data automation", "types of document AI
 // software (how to choose / how they bill)" and "document AI security". "Document extraction accuracy" (and the
 // keyword "document AI accuracy", dropped here 15 Dec 2026) belongs to /blog/document-extraction-accuracy. The children

@@ -179,7 +179,7 @@ const H2 = {
 
 export default {
   slug: 'services/business-growth-automation',
-  contentDir: 'seo-content/business-growth-automation-seo',
+  contentDir: 'content/seo-content/business-growth-automation-seo',
   images: [
     { file: 'services-map.webp', heading: H2.map, w: W, h: servicesMap.h, svg: servicesMap.svg,
       alt: 'The lead-to-revenue pipeline and the service at each stage: marketing automation to attract and nurture, AI lead generation to capture and qualify, appointment automation to book and reduce no-shows, and sales automation to follow up and close, with CRM automation underneath as the record every stage reads and writes.' },

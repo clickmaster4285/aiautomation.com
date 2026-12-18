@@ -90,7 +90,7 @@ const og = {
 
 export default {
   slug: 'blog/ai-automation-monitoring',
-  contentDir: 'seo-content/blog-ai-automation-monitoring-seo',
+  contentDir: 'content/seo-content/blog-ai-automation-monitoring-seo',
   images: [
     { file: 'monitoring-layers.webp', heading: 'What to monitor in an automated workflow', w: W, h: layers.h, svg: layers.svg,
       alt: 'Five layers of AI automation monitoring: execution health, data quality, AI output quality, business outcome and cost and performance, each with the question it answers and example signals.' },

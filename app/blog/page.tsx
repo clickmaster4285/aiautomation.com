@@ -44,7 +44,7 @@ function ArticleCard({ a, compact = false }: { a: Article; compact?: boolean }) 
         <Heading className={`display mb-4 transition-colors group-hover:text-white group-focus-visible:text-white ${compact ? 'text-xl md:text-2xl' : 'text-2xl md:text-3xl'}`}>{a.h1}</Heading>
         <p className={`mb-6 leading-relaxed text-muted-foreground transition-colors group-hover:text-white/75 group-focus-visible:text-white/75 ${compact ? 'line-clamp-3 text-sm' : 'text-base'}`}>{a.excerpt}</p>
         <p className="eyebrow mt-auto flex items-center gap-2 text-xs text-muted-foreground transition-colors group-hover:text-white/60 group-focus-visible:text-white/60">
-          <time dateTime={a.dateModified}>{formatDate(a.dateModified)}</time> · {a.readMinutes} min read
+          <time dateTime={a.datePublished}>{formatDate(a.datePublished)}</time> · {a.readMinutes} min read
           <ArrowRight className="ml-auto h-4 w-4 text-brand transition-transform group-hover:translate-x-1" aria-hidden="true" />
         </p>
       </Link>

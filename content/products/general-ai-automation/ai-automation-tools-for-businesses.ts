@@ -1,6 +1,6 @@
 // content/products/general-ai-automation/ai-automation-tools-for-businesses.ts
 // Copy + SEO for /products/general-ai-automation/ai-automation-tools-for-businesses.
-// Rewritten 9 December 2026. Package: seo-content/products-ai-automation-tools-for-businesses-seo (01–11).
+// Rewritten 9 December 2026. Package: content/seo-content/products-ai-automation-tools-for-businesses-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Primary keyword is "AI automation tools for business": a vendor-neutral guide to the TYPES of tool (AI inside

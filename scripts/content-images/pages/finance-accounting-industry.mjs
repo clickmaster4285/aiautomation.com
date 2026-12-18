@@ -258,7 +258,7 @@ const H2 = {
 
 export default {
   slug: 'industries/ai-automation-for-finance-accounting',
-  contentDir: 'seo-content/finance-accounting-industry-seo',
+  contentDir: 'content/seo-content/finance-accounting-industry-seo',
   images: [
     { file: 'firm-workload.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg, alt: ALT.anatomy },
     { file: 'finance-team-workflows.webp', heading: H2.ftWork, w: W, h: ftWork.h, svg: ftWork.svg, alt: ALT.ftWork },

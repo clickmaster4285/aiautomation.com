@@ -2,8 +2,8 @@
 // Platform page: /platforms/make-automation-services (route app/platforms/[slug]/page.tsx, pillar template).
 // Primary keyword: "Make automation services", with "Make.com experts", "Make consultant" and "Make agency".
 // There are no /solutions/*/with-make pages; the platform comparison belongs to /blog/n8n-vs-zapier-vs-make.
-// Link to it; do not target it. See seo-content/make-automation-seo/05-cannibalization-audit.md.
-// Source package: seo-content/make-automation-seo/. Diagrams: scripts/content-images/pages/make-automation.mjs
+// Link to it; do not target it. See content/seo-content/make-automation-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/make-automation-seo/. Diagrams: scripts/content-images/pages/make-automation.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results,
 // partner tiers or certifications. Make facts are dated and sourced in file 06; Make changes its plans
 // and credit rates often, so re-check them before relying on them.
@@ -27,14 +27,14 @@ export const makeAutomationService: ServiceContent = {
   ogImage: `${IMG}/og.webp`,
   title: 'Make.com Automation Services & Make Experts | Clickmasters',
   metaDescription:
-    'Make.com automation services: Make experts who build, fix and look after your scenarios, with error handlers, sensible credit use and AI only where it helps.',
+    'Make.com automation services: Make experts who build, fix and look after your scenarios, with error handlers, sensible credit use and AI where it helps.',
   keywords:
     'make automation services, make.com automation services, make.com experts, make expert, make consultant, make automation agency, hire a make expert, make scenario development, make.com audit, integromat expert',
   sections: [
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'Make.com Automation Services: Scenarios Built, Fixed and Looked After by Make Experts',
+      heading: 'Make.com Automation Services: Scenarios Built, Fixed, Looked After',
       subheading:
         'Make is at its best when a process has real logic in it: orders with many line items, data that needs reshaping between apps, and branches for every kind of case. That is also where scenarios go wrong, quietly using credits on loops, stopping on the first failed call, or growing so large nobody dares change them. Our Make automation services cover the whole job: mapping the process, building scenarios with proper error handling, cleaning up organizations that have grown messy, and keeping them running after launch, all in your own Make account.',
       stats: [
@@ -56,7 +56,7 @@ export const makeAutomationService: ServiceContent = {
       tone: 'ink',
       heading: 'Our Make Automation Services at a Glance',
       content: [
-        '• **What we do:** design, build, fix and look after Make scenarios, plus the data stores, webhooks, custom API calls and AI modules around them.\n• **Typical work:** multi-line orders into accounting and fulfilment, leads from several sources cleaned into one format, record sync between apps, scheduled data pulls and reports, and document and email processing.\n• **Where it runs:** in your Make organization, on your plan, in the data zone you chose, with your app connections. You own everything we build.\n• **How we keep it reliable:** an error handler on every call that can fail, incomplete executions stored for re-running, alerts to a named person, and documentation.\n• **When we suggest something else:** if your apps, team or data rules suit [Zapier](/platforms/zapier-automation-services), [n8n](/platforms/n8n-automation-services) or code better, we say so in the [free automation audit](/free-automation-audit).',
+        '• **What we do:** as a Make.com automation agency, we design, build, fix and look after Make scenarios, plus the data stores, webhooks, custom API calls and AI modules around them.\n• **Typical work:** multi-line orders into accounting and fulfilment, leads from several sources cleaned into one format, record sync between apps, scheduled data pulls and reports, and document and email processing.\n• **Where it runs:** in your Make organization, on your plan, in the data zone you chose, with your app connections. You own everything we build.\n• **How we keep it reliable:** an error handler on every call that can fail, incomplete executions stored for re-running, alerts to a named person, and documentation.\n• **When we suggest something else:** if your apps, team or data rules suit [Zapier](/platforms/zapier-automation-services), [n8n](/platforms/n8n-automation-services) or code better, we say so in the [free automation audit](/free-automation-audit).',
       ],
     },
 

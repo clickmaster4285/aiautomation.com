@@ -1,6 +1,6 @@
 // content/products/industry-specific-ai-automation/ai-education-automation.ts
 // Copy + SEO for /products/industry-specific-ai-automation/ai-education-automation.
-// Rewritten 9 December 2026. Package: seo-content/products-ai-education-automation-seo (01–11).
+// Rewritten 9 December 2026. Package: content/seo-content/products-ai-education-automation-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Angle: the ADMINISTRATIVE side of schools, colleges, universities and training providers: the student record
@@ -49,7 +49,7 @@ export const aiEducationAutomationSeo: HubSeo = {
   path: AI_EDUCATION_AUTOMATION_PATH,
   title: 'AI Education Automation for Admin Teams | Clickmasters',
   description:
-    'AI education automation for schools, colleges and training providers: enquiries, admissions admin, document chasing and parent messages, with staff deciding.',
+    'AI education automation for schools, colleges and training providers: enquiries, admissions admin, document chasing, parent messages, staff deciding.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'Industry-Specific AI Automation', path: '/products/industry-specific-ai-automation' },

@@ -101,6 +101,32 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
 
+      // The 21 /solutions/<service>/with-<platform> pages (noindex since 15 Dec 2026: 55-78% shared text, competing
+      // with /platforms/*) are consolidated, owner approval 18 Dec 2026. Each goes to the matching /platforms/* page;
+      // Salesforce has no platform page, so those go to the topic hub. The 6 NOINDEX_PRODUCT_PAGES and the 182
+      // for-<industry> pages are not redirected (no equivalent target; rewrite planned). See lib/solution-indexing.ts.
+      { source: '/solutions/ai-chatbots/with-salesforce', destination: '/solutions/ai-chatbots', permanent: true },
+      { source: '/solutions/ai-chatbots/with-zapier', destination: '/platforms/zapier-automation-services', permanent: true },
+      { source: '/solutions/ai-workflow-automation/with-hubspot', destination: '/platforms/hubspot-automation-services', permanent: true },
+      { source: '/solutions/ai-workflow-automation/with-n8n', destination: '/platforms/n8n-automation-services', permanent: true },
+      { source: '/solutions/ai-workflow-automation/with-salesforce', destination: '/solutions/ai-workflow-automation', permanent: true },
+      { source: '/solutions/ai-workflow-automation/with-zapier', destination: '/platforms/zapier-automation-services', permanent: true },
+      { source: '/solutions/crm-automation/with-airtable', destination: '/platforms/airtable-automation-services', permanent: true },
+      { source: '/solutions/crm-automation/with-hubspot', destination: '/platforms/hubspot-automation-services', permanent: true },
+      { source: '/solutions/crm-automation/with-salesforce', destination: '/solutions/crm-automation', permanent: true },
+      { source: '/solutions/customer-support-automation/with-zapier', destination: '/platforms/zapier-automation-services', permanent: true },
+      { source: '/solutions/document-automation/with-airtable', destination: '/platforms/airtable-automation-services', permanent: true },
+      { source: '/solutions/document-automation/with-n8n', destination: '/platforms/n8n-automation-services', permanent: true },
+      { source: '/solutions/document-automation/with-salesforce', destination: '/solutions/document-automation', permanent: true },
+      { source: '/solutions/lead-generation-automation/with-hubspot', destination: '/platforms/hubspot-automation-services', permanent: true },
+      { source: '/solutions/lead-generation-automation/with-salesforce', destination: '/solutions/lead-generation-automation', permanent: true },
+      { source: '/solutions/marketing-automation/with-hubspot', destination: '/platforms/hubspot-automation-services', permanent: true },
+      { source: '/solutions/marketing-automation/with-salesforce', destination: '/solutions/marketing-automation', permanent: true },
+      { source: '/solutions/reporting-automation/with-n8n', destination: '/platforms/n8n-automation-services', permanent: true },
+      { source: '/solutions/reporting-automation/with-salesforce', destination: '/solutions/reporting-automation', permanent: true },
+      { source: '/solutions/sales-automation/with-hubspot', destination: '/platforms/hubspot-automation-services', permanent: true },
+      { source: '/solutions/sales-automation/with-salesforce', destination: '/solutions/sales-automation', permanent: true },
+
       // Mistyped live routes. The page content already names the preferred URL.
       {
         source: '/solutions/document-automation/for-restaurants.ts',

@@ -171,7 +171,7 @@ const og = {
 
 export default {
   slug: 'blog/ai-readiness-assessment-checklist',
-  contentDir: 'seo-content/blog-ai-readiness-assessment-checklist-seo',
+  contentDir: 'content/seo-content/blog-ai-readiness-assessment-checklist-seo',
   images: [
     { file: 'model.webp', heading: 'What is an AI readiness assessment?', w: W, h: model.h, svg: model.svg,
       alt: 'How the AI readiness assessment works: for each process, 25 questions in five areas (business and strategy, data and technology, operations, people and skills, security and governance) are each scored 0, 1 or 2, giving up to 10 per area and 50 in total. Four gate questions are checked separately: a named owner, data you can reach, a person checking risky output, and a lawful basis for personal data. A zero on any gate means blocked. Otherwise the total gives one of three levels: below 25 build the foundations, 25 to 37 fix the weakest area then pilot, 38 or more ready for a measured pilot.' },

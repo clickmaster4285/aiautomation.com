@@ -1,5 +1,5 @@
 // content/blog/crm-erp-integration.ts
-// Research, keyword ownership and sources: seo-content/blog-crm-erp-integration-seo/README.md (11 Dec 2026).
+// Research, keyword ownership and sources: content/seo-content/blog-crm-erp-integration-seo/README.md (11 Dec 2026).
 // Primary keyword: "CRM and ERP integration" (with "how to integrate CRM and ERP", "ERP CRM integration").
 // Supports /services/data-and-integration (commercial owner of "data and integration services", "data integration
 // services", "API integration services", "data sync between systems"). Do NOT target those here; link instead.

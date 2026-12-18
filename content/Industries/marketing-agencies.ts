@@ -4,12 +4,12 @@
 // design, full-service and white-label agencies. Primary keyword: "AI automation for marketing agencies", with
 // "marketing agency automation", "agency automation", "AI for marketing agencies", "agency operations automation",
 // "digital agency workflow automation" and, as a secondary term, "gohighlevel for agencies" (agreed with the
-// GoHighLevel platform page, seo-content/go-highlevel-automation-seo/05).
+// GoHighLevel platform page, content/seo-content/go-highlevel-automation-seo/05).
 // Other pages keep their terms and are linked from here: "marketing automation services / agency / consultant" ->
 // /solutions/marketing-automation (never use "marketing automation agency" here); client report building ->
 // /services/ai-reporting-automation and /solutions/reporting-automation; AI marketing software, social, SEO and
 // campaign tools -> /products/ai-marketing-automation/*; consultancies and other firms ->
-// /industries/ai-automation-for-professional-services. See seo-content/marketing-agencies-industry-seo/05.
+// /industries/ai-automation-for-professional-services. See content/seo-content/marketing-agencies-industry-seo/05.
 // Scope rules (same as the other industry pages): automation is built in the agency's existing ad, analytics,
 // project, CRM, reporting and finance tools, in its own accounts and its clients' accounts through each platform's
 // own access controls; connections only "where each system offers an API or integration, confirmed during
@@ -37,14 +37,14 @@ export const marketingAgencies: ServiceContent = {
   ogImage: `${IMG}/og.webp`,
   title: 'AI Automation for Marketing Agencies | Clickmasters',
   metaDescription:
-    'AI automation for marketing agencies: onboarding, platform access, approvals, reporting and retainers automated, with strategy and creative kept with people.',
+    'AI automation for marketing agencies: onboarding, platform access, approvals, reporting and retainers automated, strategy and creative kept with people.',
   keywords:
     'ai automation for marketing agencies, marketing agency automation, agency automation, ai for marketing agencies, agency operations automation, digital agency workflow automation, gohighlevel for agencies',
   sections: [
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Automation for Marketing Agencies: What to Automate Around the Client Work',
+      heading: 'AI Automation for Marketing Agencies, Around the Client Work',
       subheading:
         'An agency sells strategy, creative and optimisation, but much of the week goes on the work around it: chasing platform access, collecting feedback, checking launches, compiling reports and watching retainers. We help agencies find where hours leak, automate the repeatable steps in the tools they already run, and keep strategy, creative judgement, spend decisions and anything that moves money with people.',
       stats: [

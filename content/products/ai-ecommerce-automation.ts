@@ -18,10 +18,10 @@
 //   filtering reviews, legal advice. AI does not replace store staff.
 // - No statistics, prices, testimonials, certifications or guarantees about Clickmasters. Third-party facts
 //   (platform AI features, AI shopping channels, laws and dates) are dated and sourced in
-//   seo-content/products-ai-ecommerce-automation-seo/06. Vendor billing is stated as basis only, never price.
+//   content/seo-content/products-ai-ecommerce-automation-seo/06. Vendor billing is stated as basis only, never price.
 // - Connections are phrased as "where they offer access; confirmed in the audit".
 //
-// Keyword ownership, changed 11 Dec 2026 after the site audit (seo-content/site-audit-2026-12-11/05): a search
+// Keyword ownership, changed 11 Dec 2026 after the site audit (content/seo-content/site-audit-2026-12-11/05): a search
 // check showed "AI e-commerce automation", "AI automation for ecommerce" and "ecommerce automation services" all
 // return the same results, so this hub and /industries/ai-automation-for-ecommerce competed. The industry page now
 // owns those head terms, "AI for online stores", "how to use AI in ecommerce" and "ecommerce automation agency".

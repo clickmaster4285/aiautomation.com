@@ -136,7 +136,7 @@ const H2 = {
 
 export default {
   slug: 'blog/how-to-automate-business-reporting',
-  contentDir: 'seo-content/blog-automate-business-reporting-seo',
+  contentDir: 'content/seo-content/blog-automate-business-reporting-seo',
   images: [
     { file: 'timeline.webp', heading: H2.timeline, w: W, h: timeline.h, svg: timeline.svg,
       alt: 'Timing chain for a weekly report, illustrative: pull data at 02:00, refresh the model at 04:00, run checks at 05:00, AI drafts the summary at 06:00, a person reviews at 07:00 and the report is sent at 08:00. If a blocking check fails, the report is held, the owner is alerted, the run repeats after the fix and the report is sent marked late.' },

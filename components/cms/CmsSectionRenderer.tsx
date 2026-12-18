@@ -1,5 +1,5 @@
 // components/cms/CmsSectionRenderer.tsx
-// Maps Nexus CMS section JSON onto ClickMasters components.
+// Maps Nexus CMS section JSON onto Clickmasters components.
 // The CMS controls content only; styling always comes from these components.
 // Unknown section types (currently "newsletter", "columns", "html") are
 // skipped, and nothing from the CMS is ever

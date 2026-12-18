@@ -97,7 +97,7 @@ const og = {
 
 export default {
   slug: 'blog/lead-qualification-questions',
-  contentDir: 'seo-content/blog-lead-generation-topic-seo',
+  contentDir: 'content/seo-content/blog-lead-generation-topic-seo',
   images: [
     { file: 'question-flow.webp', heading: 'Lead qualification questions at a glance', w: W, h: flow.h, svg: flow.svg,
       alt: 'Lead qualification question flow for inbound leads: 1 need, 2 fit (service, location and size), 3 timing, 4 who decides, 5 a budget range only where price varies a lot, 6 the next step. Then one of three outcomes: hand over to a person, book directly, or a polite no or not now.' },

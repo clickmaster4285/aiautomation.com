@@ -170,7 +170,7 @@ const H2 = {
 
 export default {
   slug: 'blog/ai-agents-vs-ai-assistants',
-  contentDir: 'seo-content/blog-ai-agents-vs-ai-assistants-seo',
+  contentDir: 'content/seo-content/blog-ai-agents-vs-ai-assistants-seo',
   images: [
     { file: 'who-decides.webp', heading: H2.lanes, w: W, h: lanes.h, svg: lanes.svg,
       alt: 'AI assistant vs AI agent, who decides the next step: with an assistant, a person asks, the assistant answers or drafts from approved content, and the person decides what happens; with an agent, a goal is set by a person, schedule or event, the agent picks a step, uses a tool where it has permission, repeats until the goal is reached, then finishes, asks a person to approve or hands over.' },

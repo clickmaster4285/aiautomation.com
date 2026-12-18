@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/end-to-end-ai-automation',
-  contentDir: 'seo-content/products-end-to-end-ai-automation-seo',
+  contentDir: 'content/seo-content/products-end-to-end-ai-automation-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'End-to-end AI automation delivery explained by Clickmasters: stages from audit to handover, built in client-owned accounts with testing, alerts and rollback' },

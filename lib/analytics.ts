@@ -12,7 +12,10 @@ export type AnalyticsEvent =
   | 'click_to_email'
   | 'whatsapp_click'
   | 'chat_start'
-  | 'calendar_booking';
+  | 'calendar_booking'
+  // Click on any link to the free automation audit page (18 Dec 2026, ticket AIA-06). cta_position comes from
+  // the link's data-cta-position attribute (header, nav-menu, hero, faq, page-end, sticky-mobile) or 'content'.
+  | 'audit_cta_click';
 
 type DataLayerWindow = Window & { dataLayer?: Record<string, unknown>[] };
 
@@ -46,5 +49,7 @@ export function eventForLink(a: HTMLElement): { event: AnalyticsEvent; params: R
   }
   if (WHATSAPP_HOSTS.test(url.hostname)) return { event: 'whatsapp_click', params: { link_url: url.href } };
   if (CALENDAR_HOSTS.test(url.hostname + url.pathname)) return { event: 'calendar_booking', params: { link_url: url.href } };
+  if (url.origin === window.location.origin && url.pathname.replace(/\/$/, '') === '/free-automation-audit')
+    return { event: 'audit_cta_click', params: { cta_position: a.dataset.ctaPosition || 'content', link_text: a.textContent?.trim().slice(0, 80) ?? '' } };
   return null;
 }

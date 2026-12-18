@@ -106,7 +106,7 @@ const FLOW_ALT =
 
 const page = {
   slug: 'blog/support-ticket-triage-automation',
-  contentDir: 'seo-content/blog-support-ticket-triage-automation-seo',
+  contentDir: 'content/seo-content/blog-support-ticket-triage-automation-seo',
   images: [
     { file: 'triage-flow.webp', heading: 'How support ticket triage automation works', w: W, h: flow.h, svg: flow.svg, alt: FLOW_ALT },
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,

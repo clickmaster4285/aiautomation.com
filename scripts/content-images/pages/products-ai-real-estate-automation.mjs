@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-real-estate-automation',
-  contentDir: 'seo-content/products-ai-real-estate-automation-seo',
+  contentDir: 'content/seo-content/products-ai-real-estate-automation-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'Real estate automation software by Clickmasters: one buyer deal moving from enquiry to showing, offer, transaction checklist, closing and past-client nurture on the brokerage’s existing CRM, with agents approving.' },

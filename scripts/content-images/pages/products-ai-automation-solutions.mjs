@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-automation-solutions',
-  contentDir: 'seo-content/products-ai-automation-solutions-seo',
+  contentDir: 'content/seo-content/products-ai-automation-solutions-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI automation for small business by Clickmasters: one workflow from a missed enquiry to a CRM record, an AI-drafted reply the owner approves, a booked call and reminders' },

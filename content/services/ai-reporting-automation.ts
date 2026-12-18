@@ -3,8 +3,8 @@
 // Primary keyword: "AI reporting automation" (the service, with AI summaries). The bare term "reporting
 // automation" is declared by /solutions/reporting-automation; "automated financial reporting" belongs to
 // /products/ai-finance-accounting/ai-financial-automation. Link to them; do not target them.
-// See seo-content/ai-reporting-automation-seo/05-cannibalization-audit.md.
-// Source package: seo-content/ai-reporting-automation-seo/. Diagrams: scripts/content-images/pages/ai-reporting-automation.mjs
+// See content/seo-content/ai-reporting-automation-seo/05-cannibalization-audit.md.
+// Source package: content/seo-content/ai-reporting-automation-seo/. Diagrams: scripts/content-images/pages/ai-reporting-automation.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results or
 // certifications. Tool and incident facts are dated and sourced in file 06; re-check them before relying on them.
 // Round 2 (12 Dec 2026): research-round-2-2026-12-12.md. Added the positioning line "verified data first, AI-generated
@@ -34,11 +34,11 @@ export const aiReportingAutomation: ServiceContent = {
   faqSchema: true,
   ogImage: `${IMG}/og.webp`,
   ogImageAlt:
-    'AI Reporting Automation Services from ClickMasters AI Automation: management, finance and client reports built from verified data, with AI summaries a person approves.',
+    'AI Reporting Automation Services from Clickmasters AI Automation: management, finance and client reports built from verified data, with AI summaries a person approves.',
   schema: { serviceType: 'AI reporting automation', areaServed: ['United States', 'United Kingdom', 'Pakistan'] },
   lastReviewed: '2026-12-17',
   singleTables: true,
-  title: 'AI Reporting Automation Services | ClickMasters',
+  title: 'AI Reporting Automation Services | Clickmasters',
   metaDescription:
     'AI reporting automation services for management, finance and client reports: verified data, checked calculations and AI summaries a person approves.',
   keywords:
@@ -47,9 +47,9 @@ export const aiReportingAutomation: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Reporting Automation Services for Management, Finance and Client Reports',
+      heading: 'AI Reporting Automation Services for Management and Client Reports',
       subheading:
-        'Our AI reporting automation services pull the figures for your recurring reports from the systems they live in, check and reconcile them, fill the same report or dashboard on schedule, and add a short AI-written summary of what changed for a person to review before it goes out. ClickMasters builds it in your own tools on one rule: verified data first, AI-generated narrative second, so every number can be traced to its source.',
+        'Our AI reporting automation services pull the figures for your recurring reports from the systems they live in, check and reconcile them, fill the same report or dashboard on schedule, and add a short AI-written summary of what changed for a person to review before it goes out. Clickmasters builds it in your own tools on one rule: verified data first, AI-generated narrative second, so every number can be traced to its source.',
       stats: [
         { label: 'REPORTS', value: 'Management packs, scorecards and client reports' },
         { label: 'CHECKS', value: 'Totals reconciled before anything is sent' },

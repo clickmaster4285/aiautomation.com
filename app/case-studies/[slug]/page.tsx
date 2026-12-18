@@ -21,6 +21,11 @@ import { Marker, splitHeading } from '../../../components/caseStudies/Shared';
 import { PartsTabs } from '../../../components/caseStudies/parts-tabs';
 import { organizationRef } from '@/lib/organization';
 import { canonicalUrl } from '@/lib/canonical';
+import ProductLeadForm from '@/components/products/ProductLeadForm';
+
+function formatCaseDate(iso: string) {
+  return new Date(iso + 'T00:00:00Z').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+}
 
 // Case-study sections are free-form content objects (typed Record<string, unknown> in the data file);
 // this view reads them by known keys, so one documented loose type replaces the per-site `any` casts.
@@ -147,6 +152,13 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
           {hero.intro}
         </motion.p>
 
+        <p className="text-white/50 text-xs md:text-sm mt-4">
+          Published <time dateTime={cs.meta.publishedAt}>{formatCaseDate(cs.meta.publishedAt)}</time>
+          {cs.meta.updatedAt && cs.meta.updatedAt !== cs.meta.publishedAt && (
+            <> · Updated <time dateTime={cs.meta.updatedAt}>{formatCaseDate(cs.meta.updatedAt)}</time></>
+          )}
+        </p>
+
         {hero.disclaimer && (
           <motion.p
             initial={{ opacity: 0 }}
@@ -166,89 +178,12 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
         transition={{ delay: 0.3, duration: 0.6 }}
         className="md:col-span-5"
       >
-        <form
-          onSubmit={(e) => e.preventDefault()}
-          className="rounded-2xl border border-white/10 bg-white/[0.03] backdrop-blur p-6 md:p-8"
-        >
-          <div className="mb-6">
-            <h2 className="display text-xl md:text-2xl mb-1">Get the full breakdown</h2>
-            <p className="text-white/50 text-xs md:text-sm">
-              No pitch. Just the playbook we used.
-            </p>
-          </div>
-
-          <div className="space-y-4">
-            {/* Name */}
-            <div>
-              <label htmlFor="hero-name" className="eyebrow text-white/50 block mb-2 text-[11px]">
-                Name
-              </label>
-              <input
-                id="hero-name"
-                name="name"
-                type="text"
-                required
-                placeholder="Jane Doe"
-                className="w-full bg-transparent border border-white/15 rounded-lg px-4 py-3 text-sm text-white placeholder-white/30 focus:border-brand focus:outline-none transition-colors"
-              />
-            </div>
-
-            {/* Email */}
-            <div>
-              <label htmlFor="hero-email" className="eyebrow text-white/50 block mb-2 text-[11px]">
-                Work email
-              </label>
-              <input
-                id="hero-email"
-                name="email"
-                type="email"
-                required
-                placeholder="jane@company.com"
-                className="w-full bg-transparent border border-white/15 rounded-lg px-4 py-3 text-sm text-white placeholder-white/30 focus:border-brand focus:outline-none transition-colors"
-              />
-            </div>
-
-            {/* Company */}
-            <div>
-              <label htmlFor="hero-company" className="eyebrow text-white/50 block mb-2 text-[11px]">
-                Company
-              </label>
-              <input
-                id="hero-company"
-                name="company"
-                type="text"
-                placeholder="Acme Inc."
-                className="w-full bg-transparent border border-white/15 rounded-lg px-4 py-3 text-sm text-white placeholder-white/30 focus:border-brand focus:outline-none transition-colors"
-              />
-            </div>
-
-            {/* Message */}
-            <div>
-              <label htmlFor="hero-message" className="eyebrow text-white/50 block mb-2 text-[11px]">
-                What are you trying to fix?
-              </label>
-              <textarea
-                id="hero-message"
-                name="message"
-                rows={3}
-                placeholder="Missed calls, slow follow-up, no-shows..."
-                className="w-full bg-transparent border border-white/15 rounded-lg px-4 py-3 text-sm text-white placeholder-white/30 focus:border-brand focus:outline-none transition-colors resize-none"
-              />
-            </div>
-          </div>
-
-          <button
-            type="submit"
-            className="mt-6 w-full inline-flex items-center justify-center gap-2 bg-brand text-white text-sm px-6 py-3.5 rounded-lg hover:bg-brand/90 transition-colors"
-          >
-            Send me the playbook
-            <ArrowRight className="h-4 w-4" />
-          </button>
-
-          <p className="mt-4 text-[11px] text-white/35 text-center leading-relaxed">
-            We reply in under 24 hours. No spam, no newsletters.
-          </p>
-        </form>
+        {/* The old form here only called preventDefault, so submissions were lost, and it promised a
+            24-hour reply and a "playbook we used" that nobody had confirmed. It is now the site's working lead form
+            (CRM post + generate_lead event), on a paper card so its ink text stays readable on the dark hero. */}
+        <div className="rounded-2xl bg-paper text-ink">
+          <ProductLeadForm product="AI receptionist" variant="hero" id="get-started" />
+        </div>
       </motion.div>
     </div>
 

@@ -5,8 +5,8 @@
 // job-specific terms (hubspot workflow automation with AI, hubspot CRM automation, hubspot marketing automation,
 // hubspot sales automation, hubspot lead generation system); the generic hubs (/solutions/crm-automation,
 // /solutions/marketing-automation, /solutions/sales-automation) keep the generic terms. Link to them; do not
-// target them. See seo-content/hubspot-automation-seo/05.
-// Source package: seo-content/hubspot-automation-seo/. Diagrams: scripts/content-images/pages/hubspot-automation.mjs
+// target them. See content/seo-content/hubspot-automation-seo/05.
+// Source package: content/seo-content/hubspot-automation-seo/. Diagrams: scripts/content-images/pages/hubspot-automation.mjs
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results,
 // partner tiers or certifications. HubSpot facts are dated and sourced in file 06; HubSpot changes its
 // tiers, limits and pricing often, so re-check them before relying on them.
@@ -37,7 +37,7 @@ export const hubspotAutomationService: ServiceContent = {
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'HubSpot Automation Services: Portals Audited, Fixed and Automated by HubSpot Consultants',
+      heading: 'HubSpot Automation Services: Portals Audited, Fixed and Automated',
       subheading:
         'Most HubSpot portals do not lack workflows. They have too many: built by different people over several years, overlapping, re-enrolling records nobody expected, and setting lifecycle stages in ways no one can explain. Our HubSpot automation services start with what is already in your portal. We audit it, fix what is broken or risky, then build the routing, hand-offs, data rules and integrations your teams actually need, within the limits of the HubSpot editions you pay for.',
       stats: [

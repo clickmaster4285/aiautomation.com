@@ -1,6 +1,6 @@
 // content/products/ai-ecommerce-automation/ai-ecommerce-automation-software.ts
 // Copy + SEO for /products/ai-ecommerce-automation/ai-ecommerce-automation-software.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-ecommerce-automation-software-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-ecommerce-automation-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Primary keyword is "AI ecommerce automation software", covered as CHOOSING AND RUNNING the tools a store
@@ -40,7 +40,7 @@ export const aiEcommerceAutomationSoftwareSeo: HubSeo = {
   path: AI_ECOMMERCE_AUTOMATION_SOFTWARE_PATH,
   title: 'AI Ecommerce Automation Software Guide | Clickmasters',
   description:
-    'AI ecommerce automation software compared: Shopify Flow, Sidekick, app automations, Zapier, Make and n8n, plus duplicate events, permissions, tests and costs.',
+    'AI ecommerce automation software compared: Shopify Flow, Sidekick, app automations, Zapier, Make and n8n, plus duplicate events, permissions and costs.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI E-commerce Automation', path: '/products/ai-ecommerce-automation' },

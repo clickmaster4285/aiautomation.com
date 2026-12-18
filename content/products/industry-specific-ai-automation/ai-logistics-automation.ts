@@ -1,6 +1,6 @@
 // content/products/industry-specific-ai-automation/ai-logistics-automation.ts
 // Copy + SEO for /products/industry-specific-ai-automation/ai-logistics-automation.
-// Rewritten 9 December 2026. Package: seo-content/products-ai-logistics-automation-seo (01–11).
+// Rewritten 9 December 2026. Package: content/seo-content/products-ai-logistics-automation-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Angle: the office side of freight for forwarders, brokers, 3PLs and carriers: the TMS as the record, the

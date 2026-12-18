@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-customer-service-automation',
-  contentDir: 'seo-content/products-ai-customer-service-automation-seo',
+  contentDir: 'content/seo-content/products-ai-customer-service-automation-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI customer service automation explained by Clickmasters: requests classified, identity checked, actions confirmed and limited, with escalation to people and follow-up surveys' },

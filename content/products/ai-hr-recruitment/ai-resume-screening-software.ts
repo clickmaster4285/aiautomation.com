@@ -1,6 +1,6 @@
 // content/products/ai-hr-recruitment/ai-resume-screening-software.ts
 // Copy + SEO for /products/ai-hr-recruitment/ai-resume-screening-software.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-resume-screening-software-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-resume-screening-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - People policy (same as the /products/ai-hr-recruitment parent and /industries/ai-automation-for-professional-
@@ -40,7 +40,7 @@ export const aiResumeScreeningSoftwareSeo: HubSeo = {
   path: AI_RESUME_SCREENING_SOFTWARE_PATH,
   title: 'AI Resume Screening Software: A Buyer’s Guide | Clickmasters',
   description:
-    'What AI resume screening software really does: scoring, ranking, knockouts and parsing, the law and bias research, and a screening workflow where people decide.',
+    'What AI resume screening software really does: scoring, ranking, knockouts and parsing, the law and bias research, and a workflow where people decide.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI HR & Recruitment', path: '/products/ai-hr-recruitment' },

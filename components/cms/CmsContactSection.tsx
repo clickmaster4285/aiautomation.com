@@ -13,7 +13,7 @@ type CmsContactData = {
 
 // Contact details from the CMS. The CMS "formAction" (an arbitrary external
 // endpoint) is deliberately not used: visitors are sent to the site's own
-// contact page, which already has the ClickMasters form.
+// contact page, which already has the Clickmasters form.
 export default function CmsContactSection({ data }: { data: CmsContactData }) {
   const { head, tail } = splitHeading(data.heading ?? "");
   const rows = [

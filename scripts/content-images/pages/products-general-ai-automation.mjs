@@ -31,7 +31,7 @@ const og = {
 
 export default {
   slug: 'products/general-ai-automation',
-  contentDir: 'seo-content/products-general-ai-automation-seo',
+  contentDir: 'content/seo-content/products-general-ai-automation-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI Automation for Business by Clickmasters: mapped department by department, starting with one process and the software you already pay for, with people approving the decisions that matter.' },

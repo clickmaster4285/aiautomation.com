@@ -106,7 +106,7 @@ const FLOW_ALT =
 
 const page = {
   slug: 'blog/ai-sales-call-quality-assurance',
-  contentDir: 'seo-content/blog-ai-sales-call-quality-assurance-seo',
+  contentDir: 'content/seo-content/blog-ai-sales-call-quality-assurance-seo',
   images: [
     { file: 'call-qa-workflow.webp', heading: 'How AI sales call quality assurance works', w: W, h: flow.h, svg: flow.svg, alt: FLOW_ALT },
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,

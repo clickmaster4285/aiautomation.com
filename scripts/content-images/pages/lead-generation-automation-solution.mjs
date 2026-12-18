@@ -201,7 +201,7 @@ const H2 = {
 
 export default {
   slug: 'solutions/lead-generation-automation',
-  contentDir: 'seo-content/lead-generation-automation-solution-seo',
+  contentDir: 'content/seo-content/lead-generation-automation-solution-seo',
   images: [
     { file: 'lead-pipeline.webp', heading: H2.pipeline, w: W, h: pipeline.h, svg: pipeline.svg, alt: ALT.pipeline },
     { file: 'leak-checks.webp', heading: H2.leaks, w: W, h: leaks.h, svg: leaks.svg, alt: ALT.leaks },

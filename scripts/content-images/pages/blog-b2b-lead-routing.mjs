@@ -106,7 +106,7 @@ const FLOW_ALT =
 
 const page = {
   slug: 'blog/b2b-lead-routing',
-  contentDir: 'seo-content/blog-b2b-lead-routing-automation-seo',
+  contentDir: 'content/seo-content/blog-b2b-lead-routing-automation-seo',
   images: [
     { file: 'lead-routing-flow.webp', heading: 'Lead routing rules: order, precedence and tie-breaks', w: W, h: flow.h, svg: flow.svg, alt: FLOW_ALT },
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,

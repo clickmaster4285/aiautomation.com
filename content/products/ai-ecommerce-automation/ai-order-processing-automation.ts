@@ -1,6 +1,6 @@
 // content/products/ai-ecommerce-automation/ai-order-processing-automation.ts
 // Copy + SEO for /products/ai-ecommerce-automation/ai-order-processing-automation.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-order-processing-automation-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-order-processing-automation-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Primary keyword is "AI order processing automation", covered as automating the work between an order arriving
@@ -41,7 +41,7 @@ export const aiOrderProcessingAutomationSeo: HubSeo = {
   path: AI_ORDER_PROCESSING_AUTOMATION_PATH,
   title: 'AI Order Processing Automation With Checks | Clickmasters',
   description:
-    'AI order processing automation for online and B2B orders: emailed POs read, checks, holds vs cancels, duplicates, exceptions and the timing rules for customers.',
+    'AI order processing automation for online and B2B orders: emailed POs read, checks, holds vs cancels, duplicates, exceptions and customer timing rules.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI E-commerce Automation', path: '/products/ai-ecommerce-automation' },

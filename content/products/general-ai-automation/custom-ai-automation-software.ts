@@ -1,6 +1,6 @@
 // content/products/general-ai-automation/custom-ai-automation-software.ts
 // Copy + SEO for /products/general-ai-automation/custom-ai-automation-software.
-// Rewritten 10 December 2026. Package: seo-content/products-custom-ai-automation-software-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-custom-ai-automation-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Primary keyword is "custom AI automation software", covered for small and mid-sized businesses: when to build

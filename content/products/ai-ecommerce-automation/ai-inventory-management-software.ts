@@ -1,6 +1,6 @@
 // content/products/ai-ecommerce-automation/ai-inventory-management-software.ts
 // Copy + SEO for /products/ai-ecommerce-automation/ai-inventory-management-software.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-inventory-management-software-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-inventory-management-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Primary keyword is "AI inventory management software", covered as CHOOSING AND RUNNING it in a small online
@@ -43,7 +43,7 @@ export const aiInventoryManagementSoftwareSeo: HubSeo = {
   path: AI_INVENTORY_MANAGEMENT_SOFTWARE_PATH,
   title: 'AI Inventory Management Software for Stores | Clickmasters',
   description:
-    'AI inventory management software for small stores: Shopify after Stocky vs dedicated apps, AI forecasting limits, reorder points, overselling and stock counts.',
+    'AI inventory management software for small stores: Shopify after Stocky vs dedicated apps, AI forecasting limits, reorder points, overselling, counts.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI E-commerce Automation', path: '/products/ai-ecommerce-automation' },

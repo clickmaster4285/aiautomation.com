@@ -1,6 +1,6 @@
 // content/products/general-ai-automation/ai-powered-business-software.ts
 // Copy + SEO for /products/general-ai-automation/ai-powered-business-software.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-powered-business-software-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-powered-business-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Primary keyword is "AI-powered business software", covered as getting AI into the office suite, CRM, help

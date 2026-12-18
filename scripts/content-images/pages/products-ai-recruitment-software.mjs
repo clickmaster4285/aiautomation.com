@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-recruitment-software',
-  contentDir: 'seo-content/products-ai-recruitment-software-seo',
+  contentDir: 'content/seo-content/products-ai-recruitment-software-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI recruitment software explained by Clickmasters: built-in ATS AI, job posting and pay ranges, candidate communication, fraud checks, offers and candidate records' },

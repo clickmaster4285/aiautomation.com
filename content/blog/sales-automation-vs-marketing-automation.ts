@@ -1,5 +1,5 @@
 // content/blog/sales-automation-vs-marketing-automation.ts
-// Research, keyword ownership and sources: seo-content/blog-sales-automation-vs-marketing-automation-seo/README.md (11 Dec 2026).
+// Research, keyword ownership and sources: content/seo-content/blog-sales-automation-vs-marketing-automation-seo/README.md (11 Dec 2026).
 // Primary keyword: "sales automation vs marketing automation". Supports /services/business-growth-automation (commercial owner
 // of "business growth automation", "sales and marketing automation services", "revenue operations automation").
 // Do NOT target: "business growth automation" (service page), "sales automation (services)" (/solutions/sales-automation),

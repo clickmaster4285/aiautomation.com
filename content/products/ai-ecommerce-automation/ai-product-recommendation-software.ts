@@ -1,6 +1,6 @@
 // content/products/ai-ecommerce-automation/ai-product-recommendation-software.ts
 // Copy + SEO for /products/ai-ecommerce-automation/ai-product-recommendation-software.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-product-recommendation-software-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-product-recommendation-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Primary keyword is "AI product recommendation software", covered for SMALL online stores: built-in store

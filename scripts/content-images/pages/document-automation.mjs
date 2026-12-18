@@ -191,7 +191,7 @@ const H2 = {
 
 export default {
   slug: 'solutions/document-automation',
-  contentDir: 'seo-content/document-automation-seo',
+  contentDir: 'content/seo-content/document-automation-seo',
   images: [
     { file: 'document-flows.webp', heading: H2.flows, w: W, h: flows.h, svg: flows.svg,
       alt: ALT.flows },

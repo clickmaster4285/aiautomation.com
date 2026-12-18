@@ -143,7 +143,7 @@ const LADDER_ALT =
 
 const page = {
   slug: 'blog/accounts-receivable-automation',
-  contentDir: 'seo-content/blog-accounts-receivable-automation-seo',
+  contentDir: 'content/seo-content/blog-accounts-receivable-automation-seo',
   images: [
     { file: 'invoice-to-cash-flow.webp', heading: 'The invoice-to-cash process in 12 steps', w: W, h: flow.h, svg: flow.svg, alt: FLOW_ALT },
     { file: 'matching-ladder.webp', heading: 'Exact, tolerance-based and AI-assisted matching', w: W, h: ladder.h, svg: ladder.svg, alt: LADDER_ALT },

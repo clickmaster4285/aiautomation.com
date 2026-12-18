@@ -102,7 +102,7 @@ const og = {
 
 export default {
   slug: 'blog/ai-governance-framework-growing-businesses',
-  contentDir: 'seo-content/blog-ai-governance-framework-growing-businesses-seo',
+  contentDir: 'content/seo-content/blog-ai-governance-framework-growing-businesses-seo',
   images: [
     { file: 'framework.webp', heading: 'The seven parts of an AI governance framework', w: W, h: framework.h, svg: framework.svg,
       alt: 'The seven parts of an AI governance framework: inventory, classify, rules, oversight, access, vendors and monitor, each with the record it produces, and three risk tiers with their approvals.' },

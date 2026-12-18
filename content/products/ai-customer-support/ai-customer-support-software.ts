@@ -1,6 +1,6 @@
 // content/products/ai-customer-support/ai-customer-support-software.ts
 // Copy + SEO for /products/ai-customer-support/ai-customer-support-software.
-// Rewritten 10 December 2026. Package: seo-content/products-ai-customer-support-software-seo (01–11).
+// Rewritten 10 December 2026. Package: content/seo-content/products-ai-customer-support-software-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Focus is help desk AI from the support TEAM's side: agent assist (reply suggestions, summaries, tone), the

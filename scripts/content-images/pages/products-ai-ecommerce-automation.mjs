@@ -31,7 +31,7 @@ const og = {
 
 export default {
   slug: 'products/ai-ecommerce-automation',
-  contentDir: 'seo-content/products-ai-ecommerce-automation-seo',
+  contentDir: 'content/seo-content/products-ai-ecommerce-automation-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI E-commerce Automation by Clickmasters: clean product data feeding store workflows, customer answers and AI shopping channels, with people approving refunds and published copy.' },

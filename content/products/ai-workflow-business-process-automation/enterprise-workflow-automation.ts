@@ -1,6 +1,6 @@
 // content/products/ai-workflow-business-process-automation/enterprise-workflow-automation.ts
 // Copy + SEO for /products/ai-workflow-business-process-automation/enterprise-workflow-automation.
-// Rewritten 11 December 2026. Package: seo-content/products-enterprise-workflow-automation-seo (01–11).
+// Rewritten 11 December 2026. Package: content/seo-content/products-enterprise-workflow-automation-seo (01–11).
 //
 // Accuracy rules for this page (keep them when editing):
 // - Focus is the MECHANICS of workflows that cross departments in large organisations: systems of record and

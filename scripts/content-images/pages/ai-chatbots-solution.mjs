@@ -200,7 +200,7 @@ const H2 = {
 
 export default {
   slug: 'solutions/ai-chatbots',
-  contentDir: 'seo-content/ai-chatbots-solution-seo',
+  contentDir: 'content/seo-content/ai-chatbots-solution-seo',
   images: [
     { file: 'chat-anatomy.webp', heading: H2.anatomy, w: W, h: anatomy.h, svg: anatomy.svg, alt: ALT.anatomy },
     { file: 'use-case-priority.webp', heading: H2.priority, w: W, h: priority.h, svg: priority.svg, alt: ALT.priority },

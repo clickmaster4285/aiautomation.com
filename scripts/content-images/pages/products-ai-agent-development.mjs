@@ -32,7 +32,7 @@ const og = {
 
 export default {
   slug: 'products/ai-agent-development',
-  contentDir: 'seo-content/products-ai-agent-development-seo',
+  contentDir: 'content/seo-content/products-ai-agent-development-seo',
   images: [
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
       alt: 'AI agent development by Clickmasters: success criteria, proof of concept, tool design, evaluation, security testing, staged launch and monitoring as one lifecycle' },
