@@ -34,6 +34,7 @@ const OWASP_LLM09 = 'https://genai.owasp.org/llmrisk/llm092025-misinformation/';
 const NIST_600_1 = 'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf';
 const VANTA_HELP = 'https://help.vanta.com/en/articles/11345451-completing-spreadsheet-and-document-questionnaires';
 const CONVEYOR_DOCS = 'https://docs.conveyor.com/docs/everything-ai';
+const DRATA = 'https://drata.com/products/ai-questionnaire-assistance';
 
 export const aiSecurityQuestionnaireAutomation: BlogArticle = {
   slug: 'ai-security-questionnaire-automation',
@@ -53,7 +54,7 @@ export const aiSecurityQuestionnaireAutomation: BlogArticle = {
   intro: [
     'A prospect’s procurement team sends a 300-row spreadsheet two weeks before the contract is due. Sales forwards it to security, who forwards half of it to engineering and legal. Each person searches old spreadsheets, a shared drive and last year’s answers. Two earlier responses give different data retention periods. Nobody knows which one was approved, or whether either is still true. The deal waits.',
     '**AI security questionnaire automation** removes the searching and first drafting from that process. It reads the questionnaire, finds the current approved evidence for each question, drafts an answer that cites its source, and flags what it cannot support. People still decide what is sent. The principle that runs through this guide: a fast answer is only useful if someone can show where it came from and confirm it is still true.',
-    'This guide is for SaaS founders, CTOs, security and compliance leads, and sales engineers at B2B companies that answer customer security questionnaires. It covers the workflow, not how to get a SOC 2 report or ISO 27001 certificate.',
+    'This guide is for SaaS founders, CTOs, security and compliance leads, and sales engineers at B2B companies that answer customer security questionnaires. It covers the workflow, not how to get a SOC 2 report or ISO 27001 certificate. If you are the one sending questionnaires to suppliers, see our guide to [vendor onboarding automation](/blog/vendor-onboarding-automation) instead.',
   ],
   keyTakeaways: [
     'Build the evidence library before the automation. Every document needs an owner, a version, a review date and a rule for who may see it.',
@@ -219,7 +220,9 @@ export const aiSecurityQuestionnaireAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Each draft should show the proposed answer, the source document and section, the evidence version and review date, the required reviewer, and any open gap. Vendors in this market describe the same pattern. Vanta’s help center lets users click "References to see which parts of your knowledge base created the answer" and says "all answers must be marked as approved" before a questionnaire is complete ([Vanta](' +
+          text: 'Each draft should show the proposed answer, the source document and section, the evidence version and review date, the required reviewer, and any open gap. Vendors in this market describe the same pattern. Drata says users can "approve, edit, or reject" its AI-drafted answers ([Drata](' +
+            DRATA +
+            ')). Vanta’s help center lets users click "References to see which parts of your knowledge base created the answer" and says "all answers must be marked as approved" before a questionnaire is complete ([Vanta](' +
             VANTA_HELP +
             ')). Conveyor’s documentation says every answer cites its sources, and that for a medium-confidence answer "a person should review it before anyone outside your team sees it" ([Conveyor](' +
             CONVEYOR_DOCS +
@@ -299,7 +302,7 @@ export const aiSecurityQuestionnaireAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Before the response leaves, three checks run. First, completeness: every question has an approved answer, a reasoned "N/A" or an agreed "we will follow up". Second, commitments: phrases like "will notify within", "agree to", "guarantee" or "data never leaves" are flagged, because a questionnaire answer can end up in a contract or be relied on later. Legal approves those. Third, format: answers go back into the customer’s file, in the original rows and tabs, using only the dropdown values the file allows.',
+          text: 'Before the response leaves, three checks run. First, completeness: every question has an approved answer, a reasoned "N/A" or an agreed "we will follow up". Second, commitments: phrases like "will notify within", "agree to", "guarantee" or "data never leaves" are flagged, because a questionnaire answer can end up in a contract or be relied on later. Legal approves those, and approved commitments can be tracked like any other [contract obligation](/blog/contract-obligation-tracking). Third, format: answers go back into the customer’s file, in the original rows and tabs, using only the dropdown values the file allows.',
         },
         {
           type: 'p',
@@ -380,7 +383,7 @@ export const aiSecurityQuestionnaireAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Illustrative example: a 200-question workbook has 180 applicable questions. 153 have current evidence, so evidence coverage is 85%. Reviewers change 27 of the 153 drafts, an edit rate of about 18%. Edits that cluster in one topic usually point to a missing or outdated document. Our guide to [workflow automation ROI](/blog/workflow-automation-roi) shows how to turn cycle-time savings into a business case.',
+          text: 'Illustrative example: a 200-question workbook has 180 applicable questions. 153 have current evidence, so evidence coverage is 85%. Reviewers change 27 of the 153 drafts, an edit rate of about 18%. Edits that cluster in one topic usually point to a missing or outdated document. Our guide to [workflow automation ROI](/blog/workflow-automation-roi) shows how to turn cycle-time savings into a business case, and [monitoring AI automations after launch](/blog/ai-automation-monitoring) covers watching these numbers over time.',
         },
       ],
     },
@@ -408,7 +411,7 @@ export const aiSecurityQuestionnaireAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Start with the topics that repeat most, often access control, encryption, backups and incident response. A narrow, well-evidenced start is safer and shows value sooner. If you are unsure how to define success first, our guide on [how to scope an AI project](/blog/how-to-scope-an-ai-project) helps.',
+          text: 'Start with the topics that repeat most, often access control, encryption, backups and incident response. A narrow, well-evidenced start is safer and shows value sooner. If you are unsure how to define success first, our guide on [how to scope an AI project](/blog/how-to-scope-an-ai-project) helps, and the [AI implementation roadmap](/blog/ai-implementation-roadmap) shows how a pilot like this grows.',
         },
       ],
       subsections: [
@@ -509,6 +512,7 @@ export const aiSecurityQuestionnaireAutomation: BlogArticle = {
     { label: 'OWASP, LLM09:2025 Misinformation', url: OWASP_LLM09, checked: '2026-12-19' },
     { label: 'NIST AI 600-1, Generative AI Profile', url: NIST_600_1, checked: '2026-12-19' },
     { label: 'Vanta Help Center, completing spreadsheet and document questionnaires', url: VANTA_HELP, checked: '2026-12-19' },
+    { label: 'Drata, AI Questionnaire Assistance product page', url: DRATA, checked: '2026-12-19' },
     { label: 'Conveyor documentation, how ConveyorAI works', url: CONVEYOR_DOCS, checked: '2026-12-19' },
   ],
 };
