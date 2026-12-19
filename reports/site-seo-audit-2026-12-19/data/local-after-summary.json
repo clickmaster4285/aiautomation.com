@@ -1,0 +1,125 @@
+{
+  "origin": "http://127.0.0.1:3456",
+  "crawledAt": "2026-12-19T11:41:19.791Z",
+  "robotsTxt": "User-agent: *\r\nDisallow: /admin\r\nDisallow: /api\r\nDisallow: /login\r\n\r\nSitemap: https://clickmastersaiautomation.com/sitemap.xml",
+  "sitemaps": [
+    {
+      "sitemap": "https://clickmastersaiautomation.com/sitemap_pages.xml",
+      "status": 200,
+      "urls": 15,
+      "ttfb": 14
+    },
+    {
+      "sitemap": "https://clickmastersaiautomation.com/sitemap_services.xml",
+      "status": 200,
+      "urls": 15,
+      "ttfb": 12
+    },
+    {
+      "sitemap": "https://clickmastersaiautomation.com/sitemap_solutions.xml",
+      "status": 200,
+      "urls": 14,
+      "ttfb": 10
+    },
+    {
+      "sitemap": "https://clickmastersaiautomation.com/sitemap_products.xml",
+      "status": 200,
+      "urls": 65,
+      "ttfb": 10
+    },
+    {
+      "sitemap": "https://clickmastersaiautomation.com/sitemap_industries.xml",
+      "status": 200,
+      "urls": 8,
+      "ttfb": 11
+    },
+    {
+      "sitemap": "https://clickmastersaiautomation.com/sitemap_blogs.xml",
+      "status": 200,
+      "urls": 52,
+      "ttfb": 10
+    },
+    {
+      "sitemap": "https://clickmastersaiautomation.com/sitemap_platforms.xml",
+      "status": 200,
+      "urls": 6,
+      "ttfb": 11
+    }
+  ],
+  "sitemapUrlCount": 175,
+  "urlsDiscovered": 175,
+  "status200": 175,
+  "non200": [],
+  "indexable": 175,
+  "sitemapProblems": [],
+  "notInSitemap": [],
+  "dupTitles": [],
+  "dupDescs": [],
+  "dupH1": [],
+  "brokenLinks": [],
+  "brokenLinkCount": 0,
+  "trailingSlashLinks": [],
+  "externalBlankNoRel": [],
+  "issueCounts": {
+    "thin main content": 1,
+    "no contextual inbound links": 2,
+    "long title": 1
+  },
+  "timing": {
+    "p50": 48,
+    "p90": 80,
+    "max": 138,
+    "slowest": [
+      {
+        "path": "/industries",
+        "ttfbMs": 138,
+        "bytes": 115007
+      },
+      {
+        "path": "/about/why-clickmasters",
+        "ttfbMs": 137,
+        "bytes": 107895
+      },
+      {
+        "path": "/contact",
+        "ttfbMs": 134,
+        "bytes": 96368
+      },
+      {
+        "path": "/platforms",
+        "ttfbMs": 134,
+        "bytes": 113670
+      },
+      {
+        "path": "/about/our-approach",
+        "ttfbMs": 134,
+        "bytes": 106738
+      },
+      {
+        "path": "/",
+        "ttfbMs": 134,
+        "bytes": 200258
+      },
+      {
+        "path": "/about",
+        "ttfbMs": 122,
+        "bytes": 98760
+      },
+      {
+        "path": "/about/our-process",
+        "ttfbMs": 122,
+        "bytes": 107271
+      },
+      {
+        "path": "/solutions",
+        "ttfbMs": 102,
+        "bytes": 145255
+      },
+      {
+        "path": "/services",
+        "ttfbMs": 98,
+        "bytes": 180316
+      }
+    ]
+  }
+}
