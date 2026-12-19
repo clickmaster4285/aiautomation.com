@@ -19,7 +19,8 @@ import { SITE_URL } from '@/lib/site-contact';
 import type { CaseStudy } from '@/content/case-studies/clickmasters-ai-lead-response-case-study';
 import { Marker, splitHeading } from '../../../components/caseStudies/Shared';
 import { PartsTabs } from '../../../components/caseStudies/parts-tabs';
-import { organizationRef } from '@/lib/organization';
+import { founderNode, organizationRef } from '@/lib/organization';
+import { COMPANY_FACTS } from '@/lib/company-facts';
 import { canonicalUrl } from '@/lib/canonical';
 import ProductLeadForm from '@/components/products/ProductLeadForm';
 
@@ -74,7 +75,8 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
     image: seo.og?.image ? [new URL(seo.og.image, SITE_URL).href] : undefined,
     datePublished: cs.meta.publishedAt,
     dateModified: cs.meta.updatedAt,
-    author: organizationRef(),
+    // Owner delegated decision (19 Dec 2026, PF-05 Q5): the founder is the named author, as on the blog posts.
+    author: founderNode(),
     publisher: organizationRef(),
     mainEntityOfPage: seo.url,
   };
@@ -153,7 +155,11 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
         </motion.p>
 
         <p className="text-white/50 text-xs md:text-sm mt-4">
-          Published <time dateTime={cs.meta.publishedAt}>{formatCaseDate(cs.meta.publishedAt)}</time>
+          By{' '}
+          <Link href={COMPANY_FACTS.founder.profilePath} rel="author" className="underline underline-offset-4 hover:text-white">
+            {COMPANY_FACTS.founder.name}
+          </Link>
+          , {COMPANY_FACTS.founder.jobTitle} · Published <time dateTime={cs.meta.publishedAt}>{formatCaseDate(cs.meta.publishedAt)}</time>
           {cs.meta.updatedAt && cs.meta.updatedAt !== cs.meta.publishedAt && (
             <> · Updated <time dateTime={cs.meta.updatedAt}>{formatCaseDate(cs.meta.updatedAt)}</time></>
           )}
@@ -623,11 +629,12 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
               </div>
 
 
+              {/* Optional (PF-06): the illustrative dashboard mock-up with outcome figures was removed. */}
+              {timeline.image && (
                <div className="overflow-hidden rounded-2xl border border-border bg-white">
                     <Image
                       src={timeline.image.src}
                       alt={timeline.image.alt || 'Lead timeline illustration'}
-                    // Quality 60: the dashboard screenshot's largest JPEG fallback was 102.6 KB at 75 (79.5 KB now).
                     quality={60}
                       width={timeline.image.width || 1600}
                       height={timeline.image.height || 1000}
@@ -635,6 +642,7 @@ function CaseStudyView({ cs }: { cs: CaseStudy }) {
                       className="w-full h-auto object-cover"
                     />
                   </div>
+              )}
             </div>
 
             <div>

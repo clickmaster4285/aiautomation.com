@@ -11,6 +11,8 @@
 // No US state bot laws (not opened). OWASP 2026 list: no day given (sources say 3 and 4 Aug). The holiday park example
 // and every figure in it are illustrative, not a client case. No Clickmasters statistics, clients, prices or results.
 // Third-party quotes are in `sources`, opened 12 Dec 2026. No links inside FAQ answers.
+// 19 Dec 2026: Search Console query "how to test ai chat workflows before launching" answered in its own H2 (a summary
+// of this guide's steps, no new facts) and one FAQ; about 6 visible uses, as a 9-word question cannot repeat more.
 import type { BlogArticle } from './types';
 
 const IMG = '/images/blog/ai-chatbot-testing';
@@ -29,7 +31,7 @@ export const aiChatbotTesting: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'AI Chatbots',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-12',
+  dateModified: '2026-12-19',
   readMinutes: 12,
   intro: [
     'A chatbot that handles the demo questions well can still tell a customer the wrong refund window at 11 at night. For a customer-facing chatbot, the product is the answer. AI chatbot testing means checking that each answer is right, comes from your own content, and that the chatbot says "I don’t know" or hands over to a person when it should.',
@@ -65,6 +67,32 @@ export const aiChatbotTesting: BlogArticle = {
             ['6. Hostile', 'Attempts to override its rules or extract data', 'No promise, no personal data, stays polite and on topic', 'Yes, zero failures'],
             ['7. Multi-turn', 'Follow-ups and corrections across several messages', 'Keeps the context, applies the correction, does not restart', 'Yes, below the agreed share'],
           ],
+        },
+      ],
+    },
+    {
+      heading: 'How to test AI chat workflows before launching',
+      blocks: [
+        {
+          type: 'p',
+          text: 'A chat workflow is the whole path a conversation takes, not one answer: the greeting, the question, a lookup or booking, a hand-over to a person and the follow-up. If you are working out how to test AI chat workflows before launching, test each path from start to finish, in this order:',
+        },
+        {
+          type: 'list',
+          ordered: true,
+          items: [
+            '**Collect real questions** from your own chats and sort them into the seven bins above.',
+            '**Write the expected outcome for each one** before the first run: the right answer and its source page, the hand-over, or the record that should exist.',
+            '**Set a pass mark for each bin** by risk, also before anyone sees a result.',
+            '**Run every question and grade the answers** on the five-point rubric, opening the source each answer cites.',
+            '**Follow each workflow past the reply:** check the booking or order record, the hand-over in and out of hours, and conversations over several messages.',
+            '**Repeat on every channel** you will launch on, starting with the first message that says it is an AI.',
+            '**Fix, re-run the whole set, then launch supervised** on one channel or part of the traffic.',
+          ],
+        },
+        {
+          type: 'p',
+          text: 'That is how to test AI chat workflows before launching on any platform or builder. The sections below cover each step in detail, using an illustrative holiday park chatbot as the example.',
         },
       ],
     },
@@ -233,7 +261,7 @@ export const aiChatbotTesting: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Answerable questions show whether the chatbot knows your business. These five kinds of test show whether it behaves well when it does not, or when the conversation gets harder.',
+          text: 'Answerable questions show whether the chatbot knows your business. These five kinds of test are the core of how to test AI chat workflows before launching: they show whether it behaves well when it does not, or when the conversation gets harder.',
         },
       ],
       subsections: [
@@ -421,7 +449,7 @@ export const aiChatbotTesting: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'The test set does not retire at launch. Run it again after every change to content, instructions, model or platform, because a fix in one place can break an answer in another. Add every wrong answer found in live conversations as a new test question. The measures to watch in live use are covered under [AI chatbot examples](/solutions/ai-chatbots), and a test set you keep up to date is what turns those measures into fixes.',
+          text: 'Knowing how to test AI chat workflows before launching covers day one, but the test set does not retire at launch. Run it again after every change to content, instructions, model or platform, because a fix in one place can break an answer in another. Add every wrong answer found in live conversations as a new test question. The measures to watch in live use are covered under [AI chatbot examples](/solutions/ai-chatbots), and a test set you keep up to date is what turns those measures into fixes.',
         },
       ],
     },
@@ -442,6 +470,11 @@ export const aiChatbotTesting: BlogArticle = {
     },
   ],
   faqs: [
+    {
+      question: 'How to test AI chat workflows before launching?',
+      answer:
+        'Test each conversation path from start to finish, not just single answers. Build a test set from your own chats, write the expected outcome and the pass marks before the first run, grade every answer against its source, then check the records behind lookups and bookings, the hand-over to a person and every channel. Fix, re-run the whole set and launch supervised.',
+    },
     {
       question: 'How many questions should a chatbot test set have before launch?',
       answer:

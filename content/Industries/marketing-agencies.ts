@@ -17,6 +17,7 @@
 // person, publishing AI content unreviewed, cold outreach, sending or approving payments, guaranteed results.
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results, partner
 // status or certifications. Laws, rules and platform facts are dated and sourced in file 06; re-check them.
+// 19 Dec 2026: Search Console query "ai automations for digital marketing agencies" worked in (about 8 visible uses).
 import { ServiceContent } from '../type';
 
 const IMG = '/images/industries/ai-automation-for-marketing-agencies';
@@ -66,7 +67,7 @@ export const marketingAgencies: ServiceContent = {
       tone: 'ink',
       heading: 'AI Automation for Marketing Agencies at a Glance',
       content: [
-        '• **What it covers:** the repeatable work around each client: onboarding and platform access, briefs, review and approval of work, launch checks, budget pacing, reporting, retainer tracking, invoicing and offboarding.\n• **Who it suits:** PPC and paid social agencies, SEO and content agencies, social media agencies, creative studios, full-service agencies and white-label partners. Consultancies and other firms have their own page.\n• **What it never does:** set strategy, publish AI-written work or tell a client something without a person approving it, change live budgets on its own, contact people who never asked to hear from you, or send, approve or redirect a payment.\n• **What shapes it:** each ad and analytics platform\'s access rules, the FTC\'s rules on endorsements and reviews, AI labelling rules, client contracts and data protection law.\n• **How it starts:** a free audit of one client journey, from signed contract to the first monthly report, showing where hours leak and which steps need a person.',
+        '• **In short:** AI automations for digital marketing agencies take over the repeatable work around each client, in the tools the agency already runs.\n• **What it covers:** the repeatable work around each client: onboarding and platform access, briefs, review and approval of work, launch checks, budget pacing, reporting, retainer tracking, invoicing and offboarding.\n• **Who it suits:** PPC and paid social agencies, SEO and content agencies, social media agencies, creative studios, full-service agencies and white-label partners. Consultancies and other firms have their own page.\n• **What it never does:** set strategy, publish AI-written work or tell a client something without a person approving it, change live budgets on its own, contact people who never asked to hear from you, or send, approve or redirect a payment.\n• **What shapes it:** each ad and analytics platform\'s access rules, the FTC\'s rules on endorsements and reviews, AI labelling rules, client contracts and data protection law.\n• **How it starts:** a free audit of one client journey, from signed contract to the first monthly report, showing where hours leak and which steps need a person.',
       ],
     },
 
@@ -79,7 +80,7 @@ export const marketingAgencies: ServiceContent = {
       content: [
         'Agency margin is set by how many hours each retainer really costs, and much of the overrun is not the work the client pays for. Agencies of every type repeat the same pattern for every client, which is what makes it worth automating. It sits in two halves:',
         '• **Onboarding and delivery.** A contract is signed and someone sends access requests for the ad accounts, analytics, Search Console, the website and the CRM, then chases them for a week. The brief arrives in pieces. Work goes out for review, feedback comes back by email, chat and comments on three versions, and nobody is sure which one the client approved.\n• **Running, reporting and offboarding.** Campaigns launch with a wrong link or missing tracking that someone finds later. Budgets are checked when someone remembers. At month end the team exports data from every platform and pastes it into a deck. Hours run past the retainer unnoticed. When a client leaves, former staff and the agency itself are often still in the client\'s accounts months later.',
-        'None of that is strategy or creative. It repeats, it follows rules and it has a clear definition of done, which is where automation removes hours without touching the work that wins and keeps clients.',
+        'None of that is strategy or creative. It repeats, it follows rules and it has a clear definition of done, which is where AI automations for digital marketing agencies remove hours without touching the work that wins and keeps clients.',
       ],
       figure: fig(
         'agency-workload',
@@ -96,7 +97,7 @@ export const marketingAgencies: ServiceContent = {
       tone: 'secondary',
       heading: 'What We Automate for Marketing Agencies',
       subheading:
-        'Starting points, not packages. Each one is scoped to your services, clients and tools during the audit.',
+        'Starting points, not packages: the AI automations for digital marketing agencies that repeat with every client. Each one is scoped to your services, clients and tools during the audit.',
       items: [
         {
           title: 'Client Onboarding and Access',
@@ -150,7 +151,7 @@ export const marketingAgencies: ServiceContent = {
       tone: 'paper',
       heading: 'Marketing Agency Automation Examples by Agency Type',
       subheading:
-        'What to automate depends on what you sell and how you bill. These are the patterns we see most often.',
+        'The right AI automations for digital marketing agencies depend on what you sell and how you bill. These are the patterns we see most often.',
       columns: ['Agency type', 'Where the time goes', 'Automate first', 'Keep with a person'],
       items: [
         {
@@ -224,7 +225,7 @@ export const marketingAgencies: ServiceContent = {
       tone: 'paper',
       heading: 'What to Automate First: Start Where Hours Leak',
       content: [
-        'The best first project is the step your team repeats for every client, with clear rules, data you already hold and no judgement inside it. Six signals point to it. Score your agency against all six; where several land on the same process, start there.',
+        'Of all the AI automations for digital marketing agencies, the best first project is the step your team repeats for every client, with clear rules, data you already hold and no judgement inside it. Six signals point to it. Score your agency against all six; where several land on the same process, start there.',
         'Agencies that add clients often usually start with onboarding and access, because it repeats with every new contract. Agencies with stable rosters usually start with reporting, launch checks or retainer tracking, because that is where hours disappear every month. If the process behind a step is not agreed, such as every account manager running approvals their own way, we agree one first. Automating an inconsistent process just makes the inconsistency faster.',
       ],
       figure: fig(
@@ -293,7 +294,7 @@ export const marketingAgencies: ServiceContent = {
       tone: 'paper',
       heading: 'Agency Automation Tools: What Each Is Good For',
       subheading:
-        'We build on the tools you already run. Connections depend on what each system offers, confirmed during discovery. Billing bases as published by vendors in December 2026.',
+        'We build AI automations for digital marketing agencies on the tools you already run. Connections depend on what each system offers, confirmed during discovery. Billing bases as published by vendors in December 2026.',
       columns: ['Tool', 'Good for', 'Watch out for'],
       items: [
         {
@@ -443,12 +444,17 @@ export const marketingAgencies: ServiceContent = {
         {
           title: 'What is AI automation for marketing agencies?',
           description:
-            'It is the use of rules and AI to handle the repeatable work around each client: onboarding and platform access, briefs, reviews and approvals, launch checks, budget pacing, reporting, retainer tracking, invoicing and offboarding. Rules do the exact work, AI drafts and summarises, and people set strategy, approve creative and decide what clients are told.',
+            'It is the use of rules and AI to handle the repeatable work around each client: onboarding and platform access, briefs, reviews and approvals, launch checks, budget pacing, reporting, retainer tracking, invoicing and offboarding. Rules do the exact work, AI drafts and summarises, and people set strategy, approve creative and decide what clients are told. Agencies often call these AI automations for digital marketing agencies, or simply agency automations.',
         },
         {
           title: 'What should a marketing agency automate first?',
           description:
             'Usually the step where hours leak most. Agencies that add clients often start with onboarding and access requests. Agencies with stable rosters usually start with reporting, launch checks or retainer tracking. The free audit scores your agency against six signals to find the starting point.',
+        },
+        {
+          title: 'Which AI automations for digital marketing agencies save the most time?',
+          description:
+            'Usually the ones that repeat for every client: platform access requests at onboarding, review and approval paths, pre-launch checks of links, tracking and budgets, scheduled report data pulls with a person writing the summary, hours-against-retainer alerts and access removal at offboarding. Which one saves the most in your agency depends on where your hours leak, which the free audit measures.',
         },
         {
           title: 'Will AI write our client reports?',

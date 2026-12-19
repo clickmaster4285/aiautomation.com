@@ -14,6 +14,7 @@ import Work from "@/components/landingPage/Work";
 import WhyChooseUs from "@/components/landingPage/WhyChooseUs";
 import FAQ from "@/components/landingPage/FAQ";
 import CTA from "@/components/landingPage/CTA";
+import ProductLeadForm from "@/components/products/ProductLeadForm";
 
 import { homepageData } from "@/content/services/homepage";
 import { withSocialDefaults } from "@/lib/seo";
@@ -78,7 +79,12 @@ export default function HomePage() {
       <Industries data={data.industries} marker="08" />
       <WhyChooseUs data={data.whyChooseUs} marker="09" />
       <FAQ data={data.faq} ctaPosition="faq" />
-      <CTA data={data.finalCta} ctaPosition="footer" />
+      {/* AIA-06: the homepage had no form; a short lead form sits in the final CTA block. */}
+      <CTA
+        data={data.finalCta}
+        ctaPosition="footer"
+        leadForm={<ProductLeadForm product="AI automation" variant="section" formLocation="homepage" />}
+      />
     </div>
   );
 }

@@ -18,6 +18,7 @@ export default function ProductLeadForm({
   variant = 'section',
   id,
   offer = 'automation audit',
+  formLocation = 'product',
 }: {
   product: string;
   /** 'hero' = compact card beside the H1; 'section' = mid-page card with brand glow. */
@@ -26,6 +27,8 @@ export default function ProductLeadForm({
   id?: string;
   /** Name of the free offer in the hero heading. */
   offer?: string;
+  /** Sent with generate_lead as form_location (e.g. 'homepage'). */
+  formLocation?: string;
 }) {
   const uid = useId();
   const [form, setForm] = useState({ name: '', email: '', phone: '', message: '' });
@@ -77,7 +80,7 @@ export default function ProductLeadForm({
       });
       if (!res.ok) throw new Error(String(res.status));
       setStatus('sent');
-      trackEvent('generate_lead', { form_location: 'product' });
+      trackEvent('generate_lead', { form_location: formLocation });
       setForm({ name: '', email: '', phone: '', message: '' });
     } catch {
       setStatus('error');

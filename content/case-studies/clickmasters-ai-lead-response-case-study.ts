@@ -75,8 +75,8 @@ seo: {
     description:
       "An AI phone agent, missed-call text-back and instant replies for trades businesses, with the architecture and test method. See how the build works.",
     image:
-      "/case-study/ai-reception.jpeg",
-    imageAlt: "Illustrative mock-up of an AI receptionist dashboard showing handled calls, qualified leads and booked appointments",
+      "/case-study/steps.jpeg",
+    imageAlt: "Flow of calls, texts and emails through an AI receptionist to responded, qualified or booked",
     imageWidth: 1408,
     imageHeight: 768,
   },
@@ -242,12 +242,7 @@ challenge: {
       ],
      
     },
-    image: {
-      src: "/case-study/ai-reception.jpeg",
-      alt: "Illustrative AI receptionist dashboard mock-up: calls handled, leads, bookings and response times",
-      width: 1408,
-      height: 768
-    }
+    // PF-06: the illustrative dashboard mock-up (precise call, lead and booking counts) was removed.
   },
   gaps: {
     h2: "What the brief left out: seven gaps we closed",
@@ -371,12 +366,7 @@ challenge: {
         what: "Confirmation sent to the caller; summary sent to the owner"
       }
     ],
-     image: {
-      src: "/case-study/dashboard.jpeg",
-      alt: "Illustrative 30-day AI receptionist dashboard mock-up: answered calls, leads, bookings and outcomes",
-      width: 1408,
-      height: 768
-    }
+    // PF-06: the illustrative 30-day dashboard mock-up (precise outcome figures) was removed.
   },
   stack: {
     h2: "Tech stack and open-source components",

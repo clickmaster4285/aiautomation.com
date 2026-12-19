@@ -10,6 +10,8 @@
 // The freight forwarder example and every number in it are illustrative, not a client case. No prices, statistics,
 // client names or results for Clickmasters. Third-party facts and quotes are in `sources`, opened 12 Dec 2026.
 // No links inside FAQ answers. The older Automation Hub "On Hold" rule is deliberately not used.
+// 19 Dec 2026: Search Console query "rpa is not suitable for processes that are consistent" is answered as a myth (the
+// statement is false). Never present it as advice. About 7 visible uses, all inside the correction.
 import type { BlogArticle } from './types';
 
 const IMG = '/images/blog/processes-suitable-for-rpa';
@@ -28,7 +30,7 @@ export const processesSuitableForRpa: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-12',
+  dateModified: '2026-12-19',
   readMinutes: 14,
   intro: [
     'Most lists of processes suitable for RPA say the same thing: repetitive, rule-based, high volume. That is true, but it is not enough to pick a task. Two tasks can both be repetitive and rule-based, and one will run for years while the other breaks every month, because the screens it works on keep changing or because half its cases need a person anyway.',
@@ -41,6 +43,7 @@ export const processesSuitableForRpa: BlogArticle = {
     '**The score ranks, it does not predict.** Plot it against hours a month and start with the task that is both high-scoring and worth the time.',
     'Estimate the return with **RPA’s own costs** included: the license, a machine, fixes after screen changes and the time people still spend on exceptions.',
     'If most cases need a judgment call, or the input is varied PDFs and emails, a bot alone is the **wrong tool**.',
+    '**Consistency is a requirement, not a drawback.** The claim that RPA is not suitable for processes that are consistent is backwards: inconsistent processes are the poor fit.',
   ],
   sections: [
     {
@@ -220,6 +223,21 @@ export const processesSuitableForRpa: BlogArticle = {
           text: 'Tasks that mix rules, reading and judgment are often better handled by [intelligent process automation](/products/ai-workflow-business-process-automation/intelligent-process-automation), where AI reads, rules decide what they can, and people take the rest.',
         },
       ],
+      subsections: [
+        {
+          heading: 'Myth: "RPA is not suitable for processes that are consistent"',
+          blocks: [
+            {
+              type: 'p',
+              text: 'You may come across the statement "RPA is not suitable for processes that are consistent", sometimes as a true-or-false question about RPA. It is false, and it has things the wrong way round. Consistency is what makes a process suitable for RPA. A bot repeats the same clicks and keystrokes in the same order, so it works best when the rules, the input layout and the screens stay the same from one case to the next. MuleSoft’s documentation, quoted above, says "You can only automate a process if it always runs predictably, that is, if it is stable."',
+            },
+            {
+              type: 'p',
+              text: 'The accurate version is the opposite: RPA is not suitable for processes that are inconsistent, where the rules change from case to case, the input arrives in many layouts or the screens are redesigned often. So if you are asked whether RPA is not suitable for processes that are consistent, the answer is no. And if someone tells you that RPA is not suitable for processes that are consistent, ask what they mean: a consistent task can still be a poor investment if it is rare (factor 1) or has an API that does the job better (gate 1), but consistency itself is never the reason to rule a task out.',
+            },
+          ],
+        },
+      ],
     },
     {
       heading: 'How to score and prioritize RPA candidates',
@@ -392,6 +410,11 @@ export const processesSuitableForRpa: BlogArticle = {
       question: 'Which processes should not be automated with RPA?',
       answer:
         'Tasks where an API or import exists, sites whose terms forbid automated access, work that needs a judgment call on each case, rare tasks, processes about to change, and tasks fed by varied documents or free text unless an AI reading step and a person checking it come first.',
+    },
+    {
+      question: 'Is it true that RPA is not suitable for processes that are consistent?',
+      answer:
+        'No. The statement that RPA is not suitable for processes that are consistent is false. Consistent, rule-based work on stable screens is what RPA does best. RPA is a poor fit for inconsistent processes: changing rules, varied input layouts, frequent screen changes or a judgment call on each case.',
     },
     {
       question: 'Should I use RPA or an API integration?',

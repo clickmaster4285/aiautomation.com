@@ -1,5 +1,6 @@
 "use client";
 
+import type { ReactNode } from "react";
 import Image from "next/image";
 import { m as motion } from "framer-motion";
 
@@ -16,12 +17,15 @@ export default function CTA({
   data,
   ctaPosition,
   showMascots = true,
+  leadForm,
 }: {
   data: FinalCtaData;
   /** Sent to analytics as the audit button position (e.g. "footer"). */
   ctaPosition?: string;
   /** The floating robot mascots beside the heading. Product pages turn them off. */
   showMascots?: boolean;
+  /** Optional short lead form shown under the button (homepage, ticket AIA-06). */
+  leadForm?: ReactNode;
 }) {
   const { head, tail } = splitHeading(data.heading);
   // More than ~5 words before the italic tail wraps on its own, so the forced break would strand words.
@@ -112,6 +116,8 @@ export default function CTA({
             {data.cta.text} <span aria-hidden="true">›</span>
           </a>
         )}
+
+        {leadForm && <div className="mx-auto max-w-xl text-left">{leadForm}</div>}
 
         {/* Bottom marquee text – left to right continuous slide */}
 <div className="mt-16 overflow-hidden" aria-hidden="true">

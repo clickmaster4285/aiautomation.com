@@ -19,6 +19,7 @@
 // Platform facts checked 15 Dec 2026: Stripe webhooks (duplicates, three-day retries, no ordering guarantee), Zapier
 // autoreplay, Make incomplete executions (off by default), HubSpot closed stages. No statistics, prices, durations,
 // clients or results for Clickmasters. No links in FAQ answers.
+// 19 Dec 2026: Search Console query "customer onboarding automation" raised from 7 to about 9 visible uses.
 import type { BlogArticle } from './types';
 
 const IMG = '/images/blog/customer-onboarding-automation';
@@ -37,7 +38,7 @@ export const customerOnboardingAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Growth Automation',
   datePublished: '2026-12-15',
-  dateModified: '2026-12-15',
+  dateModified: '2026-12-19',
   readMinutes: 12,
   intro: [
     'The deal is signed and everyone is pleased. Then the new customer waits a week for a welcome email, fills in a form that asks for details they already gave the salesperson, and meets an account manager who has not seen the proposal. Nothing went badly wrong. It just took longer than it should and felt disorganized, at the moment the customer is deciding whether they chose well.',
@@ -320,14 +321,14 @@ export const customerOnboardingAutomation: BlogArticle = {
         'It depends on the service. Set your own target per customer segment from recent onboardings, measured from signature to the first agreed milestone, then work to shorten it. Avoid borrowing another company’s benchmark.',
     },
     {
-      question: 'What should I automate first?',
+      question: 'What should I automate first in customer onboarding automation?',
       answer:
         'Usually the trigger and the record: one reliable start event that creates or matches the customer and sends the intake. That removes the first delay and gives every later step clean data to work with.',
     },
     {
       question: 'Do I need special onboarding software?',
       answer:
-        'Not always. Many service businesses run onboarding with their CRM, a form tool, e-signature, cloud storage, a project tool and an integration platform. Dedicated onboarding portals help when customers must upload many items or track progress themselves.',
+        'Not always. Many service businesses run customer onboarding automation with their CRM, a form tool, e-signature, cloud storage, a project tool and an integration platform. Dedicated onboarding portals help when customers must upload many items or track progress themselves.',
     },
     {
       question: 'How do I stop customers getting duplicate emails?',

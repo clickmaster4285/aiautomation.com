@@ -4,7 +4,8 @@
 // "ai voice agent cost per minute", "ai phone agent pricing", "ai receptionist cost", "voice ai pricing models",
 // "ai voice agent hidden costs", "ai voice agent monthly cost").
 // Supports /services/ai-voice-agents (owner of "ai voice agent development", which covers BUILD cost). This post covers
-// the RUNNING bill. It must not target "ai voice agent cost per call" or repeat the Test 7 component table
+// the RUNNING bill. 19 Dec 2026: Search Console query "ai voice agent pricing" worked in (about 8 visible uses); wording
+// only, no price changed, so dateModified was not touched. It must not target "ai voice agent cost per call" or repeat the Test 7 component table
 // (/blog/ai-voice-agent-testing owns both), must not put "AI receptionist" or "AI answering service" in the title or H1
 // (the case study owns those), and must not become an ROI guide (/blog/workflow-automation-roi).
 // The worked month (a fictional property management office) is illustrative, built from list prices only. It is not a
@@ -21,7 +22,7 @@ export const aiVoiceAgentCost: BlogArticle = {
   slug: 'ai-voice-agent-cost',
   title: 'AI Voice Agent Cost: What You Actually Pay | Clickmasters',
   metaDescription:
-    'What an AI voice agent really costs: platform, model, voice, phone line, numbers and transfers, priced from vendor pages, with a worked monthly bill.',
+    'AI voice agent pricing explained: platform, model, voice, phone line, numbers and transfers, priced from vendor pages, with a worked monthly bill.',
   keywords:
     'ai voice agent cost, ai voice agent pricing, how much does an ai voice agent cost, ai voice agent cost per minute, ai phone agent pricing, ai receptionist cost, voice ai pricing models, ai voice agent hidden costs, ai voice agent monthly cost',
   h1: 'AI Voice Agent Cost: Every Line on the Bill, With 2026 Prices',
@@ -49,7 +50,7 @@ export const aiVoiceAgentCost: BlogArticle = {
       blocks: [
         {
           type: 'callout',
-          title: 'The short answer (prices checked 15 December 2026)',
+          title: 'AI voice agent pricing in short (checked 15 December 2026)',
           text: 'Developer voice platforms list from $0.05 a minute for hosting alone (Vapi) to $0.07–$0.44 a minute on pay as you go, depending on the models, voice and add-ons chosen (Retell). Bland lists $0.14 a minute with the models included but the phone line extra. Bundled plans include $99 a month for 1,238 minutes (ElevenLabs Agents Pro) and $49 a month for 100 minutes (RingCentral AI Receptionist). What you actually pay depends on your minutes, what each price includes, how many calls you transfer and which add-ons you need.',
         },
         {
@@ -63,7 +64,7 @@ export const aiVoiceAgentCost: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Most AI voice agent cost per minute figures are a sum of several smaller rates. The figure below shows the seven lines. Some platforms bundle several of them; others list each one. Knowing which lines a price includes is the main skill in reading voice AI pricing.',
+          text: 'Most AI voice agent cost per minute figures are a sum of several smaller rates. The figure below shows the seven lines. Some platforms bundle several of them; others list each one. Knowing which lines a price includes is the main skill in reading AI voice agent pricing.',
         },
         {
           type: 'figure',
@@ -149,7 +150,7 @@ export const aiVoiceAgentCost: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Vendors package the seven lines in four main voice AI pricing models. Which one is cheapest depends on how many minutes you use and how steady they are.',
+          text: 'AI voice agent pricing comes in four main shapes, often called voice AI pricing models, each packaging the seven lines differently. Which one is cheapest depends on how many minutes you use and how steady they are.',
         },
         {
           type: 'table',
@@ -219,7 +220,7 @@ export const aiVoiceAgentCost: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Six lines are easy to miss when you compare headline rates.',
+          text: 'Six lines are easy to miss when you compare AI voice agent pricing on headline rates alone.',
         },
       ],
       subsections: [
@@ -323,7 +324,7 @@ export const aiVoiceAgentCost: BlogArticle = {
             '**Count your calls by hour.** Export a month of call logs from your phone system and count the calls in the hours the agent would cover. Note the busiest hour for capacity.',
             '**Find the average call length.** Use the logs for the call types the agent would take. Different call types can differ a lot in length, so average them separately.',
             '**Estimate the transfer share.** Decide which calls must reach a person and estimate how long they last after the transfer.',
-            '**Pick a pricing model.** Pay as you go for a pilot or low volume; a plan if your minutes are steady and near an allowance. Check the overage rate.',
+            '**Pick an AI voice agent pricing model.** Pay as you go for a pilot or low volume; a plan if your minutes are steady and near an allowance. Check the overage rate.',
             '**Add the fixed lines and re-check prices.** Add numbers, extra capacity, add-ons such as recording, and testing minutes. Then open each vendor’s pricing page on the day you decide, because rates change.',
           ],
         },
@@ -371,7 +372,7 @@ export const aiVoiceAgentCost: BlogArticle = {
         'Usually. Most set-ups either forward calls from your existing number to the agent or connect your phone system to the platform over SIP. Retell lists SIP trunking or custom telephony at no charge, and Vapi lists its SIP connection as free, but your own carrier may still charge for the forwarded minutes.',
     },
     {
-      question: 'Why do vendors quote such different per-minute prices?',
+      question: 'Why is AI voice agent pricing so different between vendors?',
       answer:
         'Because they include different lines. A hosting-only rate leaves out the model, voice and phone line. An all-in rate includes some or all of them. A bundled plan spreads a monthly fee across an allowance. Compare prices only after listing which of the seven lines each one covers.',
     },

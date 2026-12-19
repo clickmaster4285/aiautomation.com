@@ -11,6 +11,7 @@
 // The supplier-invoice example is illustrative, not a client case. No prices, durations, statistics, client names or
 // results for Clickmasters. Third-party facts and quotes are in `sources`, opened 12 Dec 2026; prices as published that
 // day. Gartner (403) and IEEE 2755 definitions (paywalled) are deliberately not quoted. No links inside FAQ answers.
+// 19 Dec 2026: Search Console query "bpa vs rpa" raised from 5 to about 8 visible uses (three body sentences).
 import type { BlogArticle } from './types';
 
 const IMG = '/images/blog/bpa-vs-rpa-vs-workflow-automation';
@@ -29,7 +30,7 @@ export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-12',
+  dateModified: '2026-12-19',
   readMinutes: 13,
   intro: [
     'Business process automation vs RPA vs workflow automation sounds like a choice between three products. It is not. The three terms answer different questions: BPA is about how much of the work you automate, while workflow automation and RPA are two different ways of getting a computer to do a step. Much of the confusion around these terms comes from treating them as rivals.',
@@ -78,7 +79,7 @@ export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'The difference between RPA and BPA is not size alone. BPA answers "which process are we automating, and how should it run?". RPA answers "how does a computer do this one step on a system we cannot connect to?". That is why the two are not really alternatives: one can contain the other.',
+          text: 'The difference between RPA and BPA is not size alone. BPA answers "which process are we automating, and how should it run?". RPA answers "how does a computer do this one step on a system we cannot connect to?". That is why the two are not really alternatives: one can contain the other. So the useful BPA vs RPA question is not which one to buy, but which steps of your process need a robot at all.',
         },
       ],
       subsections: [
@@ -105,7 +106,7 @@ export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'Yes, when it is used inside a wider process. IBM puts it plainly: "RPA falls under the umbrella of BPA, but is focused on automating routine, repetitive tasks that mimic human interactions with software applications, like data entry or transferring data between applications." It adds that, "due to its narrower focus, RPA can often be implemented more quickly than broader BPA initiatives". A bot on its own automates a task. The same bot inside a process with an owner, rules and an exception queue is one part of BPA.',
+              text: 'Yes, when it is used inside a wider process. IBM puts it plainly: "RPA falls under the umbrella of BPA, but is focused on automating routine, repetitive tasks that mimic human interactions with software applications, like data entry or transferring data between applications." It adds that, "due to its narrower focus, RPA can often be implemented more quickly than broader BPA initiatives". A bot on its own automates a task. The same bot inside a process with an owner, rules and an exception queue is one part of BPA. That is the practical answer to most BPA vs RPA debates: you rarely pick one instead of the other.',
             },
           ],
         },
@@ -338,7 +339,7 @@ export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
             '**Buying a process platform for a three-step task.** A single workflow is enough when one team owns the work and nothing waits.',
             '**Automating the process exactly as it runs today**, rework and all.',
             '**Leaving nobody in charge.** Whatever the technique, an automation without an owner drifts until it is switched off.',
-            '**Choosing by label.** Ask what each step needs: an API call, a screen, a document read or a person.',
+            '**Choosing by label.** Treating BPA vs RPA as a product choice hides the real question. Ask what each step needs: an API call, a screen, a document read or a person.',
           ],
         },
         {
