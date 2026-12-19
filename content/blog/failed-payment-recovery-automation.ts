@@ -43,7 +43,7 @@ export const failedPaymentRecoveryAutomation: BlogArticle = {
   slug: 'failed-payment-recovery-automation',
   title: 'Failed Payment Recovery Automation for SaaS | Clickmasters',
   metaDescription:
-    'How SaaS teams automate failed payment recovery: smart retries, dunning emails, webhook handling, billing integrations and controlled subscription access.',
+    'Failed payment recovery automation for SaaS: smart retries, dunning emails, webhook handling, billing integrations and controlled subscription access.',
   keywords:
     'failed payment recovery automation, failed payment recovery, involuntary churn, SaaS dunning workflow, smart retries, payment retry logic, soft decline vs hard decline, card account updater, failed payment grace period, dunning emails, payment recovery rate',
   h1: 'Failed Payment Recovery Automation: Reduce Involuntary SaaS Churn',

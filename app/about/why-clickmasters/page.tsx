@@ -39,7 +39,7 @@ export default function WhyClickmastersPage() {
             kind: 'prose',
             id: 'why-we-exist',
             eyebrow: 'Why We Exist',
-            heading: 'Built because most automation projects never survive the real world.',
+            heading: 'Why we exist: systems that keep working after launch.',
             paragraphs: [
               'Too many businesses were sold AI strategy and slide decks that never became working systems, and too many automation projects broke the moment they met real data, real customers and real staff.',
               'So we build the version that works and keeps working: connected to your real tools, tested before launch, documented and handed over to you.',

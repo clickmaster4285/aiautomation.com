@@ -45,3 +45,4 @@ https://clickmastersaiautomation.com/blog/prepare-documents-for-ai-knowledge-bas
 https://clickmastersaiautomation.com/blog/what-is-an-ai-automation-agency
 https://clickmastersaiautomation.com/blog/shared-inbox-automation
 https://clickmastersaiautomation.com/blog/failed-payment-recovery-automation
+https://clickmastersaiautomation.com/blog/ai-security-questionnaire-automation

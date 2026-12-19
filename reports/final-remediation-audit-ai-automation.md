@@ -1,5 +1,424 @@
 # Final remediation audit: clickmastersaiautomation.com
 
+**Date:** 19 December 2026, fourth pass. This pass responds to the "Remediate the Latest Technical SEO Crawl Findings" brief. The earlier passes are kept unchanged below as "Earlier passes (19 Dec, third pass and before)".
+
+**Scope rules followed:**
+- No URLs, redirects, robots rules or canonicals were changed.
+- No content was removed and nothing was invented.
+- Nothing was committed, pushed or deployed.
+- `git status` and `git log` were run read-only, because this brief asked for them. No other Git command was used.
+
+---
+
+## A. Executive summary
+
+**The crawl export was not supplied. The brief gave counts only, so every finding was re-measured.** I crawled all 379 prerendered routes, on the local production build and on the live site. A scratchpad script computed the crawler's checks for each route:
+- title width at 20px Arial and description width at 14px Arial, using Chrome's canvas font metrics;
+- H1 and H2 lengths, duplicate H2s (the first two H2s per page), and Flesch reading ease on the main content;
+- image alt length, image size attributes, image file sizes, external links, JSON-LD and URL length.
+
+**Live and local returned the same values, apart from the two new blog posts, which are not deployed yet.** Several of the reported findings no longer exist on either: H1 over 70 characters (32 reported, 0 found), descriptions over 155 characters (31 reported, 0 found), and titles over 60 characters (6 reported, 0 found on live). They were fixed in earlier passes, so the export predates them.
+
+| Finding (crawler count) | Measured now (before this pass) | Result |
+|---|---|---|
+| Readability difficult (11) | 6 indexable pages at Flesch 30–49: the four hub pages and the two legal pages | **Fixed** the 4 hub intros (long sentences split). Legal pages **preserved**. |
+| Noindex (182) | 188 noindex: 182 `/solutions/*/for-*` and 6 product guides | **All intentional and consistent. Preserved.** Full table in C. |
+| H1 over 70 (32) | 0 | Already resolved |
+| H2 duplicate (115 pages / 139) | One string, "Get your free automation audit", was the first H2 on 301 pages. There were also 2 cross-page pairs and 2 pages repeating an H2 within the page. | **Fixed at the root** (hero form card) plus 3 content fixes. One pair preserved. |
+| H2 multiple (145) | 358 pages have more than one H2 | **Structure is valid. Preserved.** One misleading H2 removed (see D). |
+| H2 over 70 (2 occurrences) | One over-70 H2 among the first two on a page. There are 72 across all positions. | **Fixed** the 1. The others were reviewed and **preserved** (see D). |
+| Alt over 100 (7) | 11 images | **Fixed** all 11 (0 remain) |
+| Missing size attributes (1) | 0 `<img>` without width and height | Not reproducible. Every `<img>` has both. |
+| Image over 100 kB (1) | No `<img>` src over 98.5 KB. The case study's og and schema image was the raw 157 KB JPEG. | **Fixed:** recompressed to 85 KB at the same path and size |
+| High external outlinks (54) | 73 pages with more than 10 unique external links | **Reviewed. Preserved.** They are primary-source citations. |
+| External 4xx (1) / no response (1) | 1,536 unique external URLs checked; 0 are 404 or 410 | **No real breaks.** Failures were bot blocks or local network blocks, confirmed loading from a second network. |
+| Description over 155 (31) / over 985 px (13) | 0 over 155. 10 over 985 px: 4 indexable and 6 noindexed for-* pages. | **Fixed** the 4 indexable. The 6 noindexed pages **preserved** (see B). |
+| Title over 561 px (4) / over 60 chars (6) | 6 over 561 px. On live, 0 are over 60 characters. | **Fixed** all 6. The ERP-owned reporting title is an **owner item**. |
+| Rich result warning (1) | All JSON-LD parses. All 46 schema image URLs return 200. Required and recommended Article, BlogPosting, FAQ and Breadcrumb properties are present. | **Not identifiable without the export.** The likely candidate (the oversized case-study Article image) is fixed. See F. |
+| URL over 115 (4) | 4 product URLs (116–122 chars) | **Preserved.** Established indexed URLs; the length comes from the category segment. |
+
+**Totals:**
+- Fixed in code: 23 changes across 25 files (listed in B and D).
+- Intentionally preserved, with reasons: noindex set, multiple H2s, long descriptive H2s, external citations, long URLs, legal-page readability, noindexed descriptions.
+- Needs owner or external action: the ERP title, a fresh crawl after deploy, and the export (to confirm the schema warning).
+
+---
+
+## B. URL-level remediation
+
+| URL | Finding | Original value | New value | File | Reason |
+|---|---|---|---|---|---|
+| 301 pages (all services except the hub, solutions, products, industries, platforms, about, case studies) | Duplicate H2, H2 structure | H2 "Get your free automation audit" in the hero form card, the first H2 on every page | Same visual, rendered as `<p>`; the mid-page form card keeps its H2 | `components/products/ProductLeadForm.tsx` | A form label, not a content section. It made every page's first H2 identical and pushed the real first section down the outline. |
+| /about/why-clickmasters | Duplicate H2 (with /about) | "Built because most automation projects never survive the real world." | "Why we exist: systems that keep working after launch." | `app/about/why-clickmasters/page.tsx` | Different section ("Why We Exist") reused the /about heading. The new heading matches its own paragraphs. |
+| /products/general-ai-automation/ai-integration-services | H2 repeated within page | Band and final CTA both "Connect AI to the systems you rely on" | Final CTA: "Plan a Safe AI Integration for One Task" | `content/products/general-ai-automation/ai-integration-services.ts` | Two CTAs with the same text in different capitalization. The other 69 product pages already use distinct pairs. |
+| /products/general-ai-automation/intelligent-business-automation | H2 repeated within page | Both "Put judgment where it belongs" | Final CTA: "Map Who Decides What in One Process" | `content/products/general-ai-automation/intelligent-business-automation.ts` | Same as above. Wording taken from the CTA's own description. |
+| /blog/duplicate-invoice-detection-automation | H2 over 70 (in first two) | "Why duplicate payments in accounts payable slip past exact-match checks" (71) | "Why duplicate payments in accounts payable slip past exact matches" (66) | `content/blog/duplicate-invoice-detection-automation.ts` | Keeps the secondary keyword "duplicate payments in accounts payable" |
+| 8 industry pages (/industries/ai-automation-for-*) | Alt over 100 | 568–670 character diagram alts | 61–79 character alt ("Six signals for choosing what to automate first in …"). The full text is still on the page as "Text version of this diagram". | `lib/figure-alt.ts` (new), `components/pillar/shared.tsx` | Root cause: the alt splitter only split at ": ". It now also splits at the first sentence end. |
+| /blog/how-to-scope-an-ai-project | Alt over 100 | 272-character alt with no split point | Alt "The ten sections of a one-page AI project brief" plus a text version | `content/blog/how-to-scope-an-ai-project.ts`; `app/blog/[slug]/page.tsx` now uses the shared splitter | Same rule as other diagrams |
+| /case-studies/ai-receptionist-lead-response-automation | Alt over 100 (×2) | 124 and 125 characters | 97 and 99 characters | `content/case-studies/clickmasters-ai-lead-response-case-study.ts` | Same facts, fewer words. "Illustrative mock-up" kept. |
+| /case-studies/ai-receptionist-lead-response-automation | Image over 100 kB | `/case-study/ai-reception.jpeg`, 157,218 bytes (og:image, schema image, card image) | 85,053 bytes, 1408×768, progressive mozjpeg q82; same path | `public/case-study/ai-reception.jpeg` | Visually checked. The original is backed up in the session scratchpad. |
+| /blog/bpa-vs-rpa-vs-workflow-automation | Title over 561 px | "BPA vs RPA vs Workflow Automation, Explained \| Clickmasters" (562 px) | "BPA vs RPA vs Workflow Automation Explained \| Clickmasters" (556 px) | `content/blog/bpa-vs-rpa-vs-workflow-automation.ts` | Minimal edit |
+| /blog/crm-erp-integration | Title over 561 px | "CRM and ERP Integration: How to Connect Them \| Clickmasters" (572) | "CRM and ERP Integration: A Practical Guide \| Clickmasters" (528) | `content/blog/crm-erp-integration.ts` | Keyword first; describes the how-to guide |
+| /products/ai-ecommerce-automation/ai-product-recommendation-software | Title over 561 px | "AI Product Recommendation Software for Stores \| Clickmasters" (563) | "AI Product Recommendations for Online Stores \| Clickmasters" (552) | product content file | Keeps the ecommerce distinction |
+| /products/ai-hr-recruitment/ai-resume-screening-software | Title over 561 px | "AI Resume Screening Software: A Buyer’s Guide \| Clickmasters" (565) | "AI Resume Screening Software: Buyer’s Guide \| Clickmasters" (547) | product content file | Minimal edit |
+| /products/general-ai-automation/ai-powered-business-software | Title over 561 px | "AI-Powered Business Software You Already Own \| Clickmasters" (568) | "AI-Powered Business Software in Your Stack \| Clickmasters" (531) | product content file | Same angle (AI in tools you already have) |
+| /solutions/ai-workflow-automation | Title over 561 px | "AI Workflow Automation Examples and Use Cases \| Clickmasters" (580) | "AI Workflow Automation: Examples, Use Cases \| Clickmasters" (552) | `content/Solutions/ai-workflow-automation.ts` | Both intent terms kept |
+| /blog/how-to-automate-business-reporting | Description over 985 px | 154 chars, 991 px ("Learn how to automate…") | 148 chars, 953 px ("How to automate…") | blog content file | Dropped the filler verb only |
+| /platforms/gohighlevel-automation-services | Description over 985 px | 153 chars, 991 px | 143 chars, 924 px (dropped the repeated "HighLevel") | `content/Platforms/go-highlevel-automation-service.ts` | GHL is already named twice |
+| /products/ai-marketing-automation/ai-campaign-management-software | Description over 985 px | 154 chars, 1011 px | 144 chars, 947 px (dropped "explained") | product content file | No meaning lost |
+| /services/business-process-automation | Description over 985 px | 155 chars, 1008 px | 147 chars, 959 px ("exception handling" → "exceptions") | `content/services/business-process-automation.ts` | Minimal edit |
+| /industries | Readability | Intro: 2 sentences of 18 and 21 words, with long lists | 3 shorter sentences, same lists | `app/industries/page.tsx` | Visible intro only, not metadata |
+| /platforms | Readability | 36-word sentence | Split into 3 sentences; "rip-and-replace" jargon removed | `app/platforms/page.tsx` | |
+| /products | Readability | 35-word intro with "help your team scale" | 3 sentences in plain words | `app/products/page.tsx` | Visible intro only |
+| /solutions | Readability | 49-word hero sentence | 4 shorter sentences, same services listed | `app/solutions/page.tsx` | |
+
+**Preserved, with reasons:**
+
+| URL(s) | Finding | Why unchanged |
+|---|---|---|
+| 6 noindexed `/solutions/*/for-*` pages (ai-workflow-automation/for-accounting-firms, business-process-automation/for-construction, /for-education, /for-insurance, marketing-automation/for-retail, reporting-automation/for-saas) | Description 987–1004 px | Noindexed, so not shown in results. They are queued for a full rewrite before any re-index (lib/solution-indexing.ts). |
+| /contact and /free-automation-audit | Shared H2 "Book a free audit" | The same contact component on two contact pages. The heading is accurate on both. |
+| 182 `/solutions/*/for-*` | First H2 "The Problems This Solves for <industry>" shared by 14 services each | The text under it is the same shared industry copy, which is the reason these pages are noindexed. Varying only the heading would hide the duplication, not fix it. |
+| /privacy-policy, /terms-conditions | Readability | Legal wording. Simplifying it could change its meaning. Needs owner or legal review if wanted. |
+| /services/ai-reporting-automation | Title 61 chars / 575 px locally | The title comes from the ERP SEO fields (`lib/erp-edits.ts`), not the code. The local build used a cached ERP value. Live already serves a title within the limits. Edit it in the ERP if needed. |
+| 4 URLs under /products/ai-workflow-business-process-automation/ | URL over 115 | Established, indexed and in the sitemap. The length comes from the category segment. A change would need 4 redirects, link and canonical updates, and would risk existing equity for a cosmetic threshold. |
+
+---
+
+## C. Noindex classification
+
+**Method:**
+- Every one of the 379 prerendered routes was fetched from the local production build. The live site returned the same robots values.
+- For each route, the robots meta tag and X-Robots-Tag header were read, the canonical was read, sitemap inclusion was checked against all 7 child sitemaps (170 URLs), and inbound internal links were counted.
+
+**Result:** 188 URLs are noindex. All of them are intentional and internally consistent:
+- 182 are `/solutions/<service>/for-<industry>` pages (14 services × 13 industries). This is the crawler's 182.
+- 6 are product guides in `NOINDEX_PRODUCT_PAGES`.
+
+| Check | Result |
+|---|---|
+| Directive | `noindex, follow` on all 188, through the robots meta tag. There is no X-Robots-Tag header. |
+| Canonical | Self-referencing on all 188. This does not conflict: the page names itself and asks not to be indexed. |
+| Sitemap | 0 of 188 included |
+| Internal links | 0 links from any crawled page. `isNoindexHref` renders links to these pages as plain text. |
+| Indexable pages accidentally noindexed | **None.** Every service, solution hub, industry, platform, blog, case study, contact and parent product page is `index, follow`, self-canonical and in the sitemap. |
+| Indexable pages missing from the sitemap | 0 |
+| Sitemap URLs that are not indexable or not 200 | 0 |
+
+The 21 `/solutions/*/with-*` URLs are not noindex. They return a permanent 308 to the matching `/platforms/*` page, or to the topic hub for Salesforce (`next.config.ts`, approved 18 Dec 2026), and are not in the sitemap. This was verified and left unchanged.
+
+**Action taken:** none. Each directive has a recorded, defensible reason in `lib/solution-indexing.ts`. To re-index a page, rewrite it first, then add its path to `REINDEXED_FOR_INDUSTRY_PAGES` or remove it from `NOINDEX_PRODUCT_PAGES`.
+
+**Full URL-level table:**
+
+| URL | Current directive | Canonical | In sitemap | Page type | Recommended | Action taken | Reason |
+|---|---|---|---|---|---|---|---|
+| /products/ai-agents-platforms/ai-agent-platform | noindex, follow | self | No | Product guide (old template) | noindex, follow | None (preserved) | Thin or duplicates a stronger page; NOINDEX_PRODUCT_PAGES (approved 15 Dec 2026) |
+| /products/ai-customer-support/ai-virtual-assistant | noindex, follow | self | No | Product guide (old template) | noindex, follow | None (preserved) | Thin or duplicates a stronger page; NOINDEX_PRODUCT_PAGES (approved 15 Dec 2026) |
+| /products/ai-document-data-intelligence/ai-contract-analysis | noindex, follow | self | No | Product guide (old template) | noindex, follow | None (preserved) | Thin or duplicates a stronger page; NOINDEX_PRODUCT_PAGES (approved 15 Dec 2026) |
+| /products/ai-finance-accounting/ai-expense-management-software | noindex, follow | self | No | Product guide (old template) | noindex, follow | None (preserved) | Thin or duplicates a stronger page; NOINDEX_PRODUCT_PAGES (approved 15 Dec 2026) |
+| /products/ai-marketing-automation/ai-seo-automation-tools | noindex, follow | self | No | Product guide (old template) | noindex, follow | None (preserved) | Thin or duplicates a stronger page; NOINDEX_PRODUCT_PAGES (approved 15 Dec 2026) |
+| /products/ai-sales-crm/ai-lead-generation-tools | noindex, follow | self | No | Product guide (old template) | noindex, follow | None (preserved) | Thin or duplicates a stronger page; NOINDEX_PRODUCT_PAGES (approved 15 Dec 2026) |
+| /solutions/ai-agents/for-accounting-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-agents/for-construction | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-agents/for-ecommerce | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-agents/for-education | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-agents/for-healthcare | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-agents/for-insurance | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-agents/for-law-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-agents/for-logistics | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-agents/for-manufacturing | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-agents/for-real-estate | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-agents/for-restaurants | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-agents/for-retail | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-agents/for-saas | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-chatbots/for-accounting-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-chatbots/for-construction | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-chatbots/for-ecommerce | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-chatbots/for-education | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-chatbots/for-healthcare | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-chatbots/for-insurance | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-chatbots/for-law-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-chatbots/for-logistics | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-chatbots/for-manufacturing | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-chatbots/for-real-estate | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-chatbots/for-restaurants | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-chatbots/for-retail | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-chatbots/for-saas | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-voice-agents/for-accounting-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-voice-agents/for-construction | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-voice-agents/for-ecommerce | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-voice-agents/for-education | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-voice-agents/for-healthcare | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-voice-agents/for-insurance | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-voice-agents/for-law-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-voice-agents/for-logistics | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-voice-agents/for-manufacturing | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-voice-agents/for-real-estate | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-voice-agents/for-restaurants | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-voice-agents/for-retail | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-voice-agents/for-saas | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-workflow-automation/for-accounting-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-workflow-automation/for-construction | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-workflow-automation/for-ecommerce | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-workflow-automation/for-education | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-workflow-automation/for-healthcare | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-workflow-automation/for-insurance | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-workflow-automation/for-law-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-workflow-automation/for-logistics | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-workflow-automation/for-manufacturing | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-workflow-automation/for-real-estate | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-workflow-automation/for-restaurants | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-workflow-automation/for-retail | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/ai-workflow-automation/for-saas | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/appointment-booking-automation/for-accounting-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/appointment-booking-automation/for-construction | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/appointment-booking-automation/for-ecommerce | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/appointment-booking-automation/for-education | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/appointment-booking-automation/for-healthcare | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/appointment-booking-automation/for-insurance | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/appointment-booking-automation/for-law-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/appointment-booking-automation/for-logistics | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/appointment-booking-automation/for-manufacturing | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/appointment-booking-automation/for-real-estate | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/appointment-booking-automation/for-restaurants | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/appointment-booking-automation/for-retail | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/appointment-booking-automation/for-saas | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/business-process-automation/for-accounting-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/business-process-automation/for-construction | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/business-process-automation/for-ecommerce | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/business-process-automation/for-education | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/business-process-automation/for-healthcare | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/business-process-automation/for-insurance | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/business-process-automation/for-law-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/business-process-automation/for-logistics | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/business-process-automation/for-manufacturing | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/business-process-automation/for-real-estate | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/business-process-automation/for-restaurants | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/business-process-automation/for-retail | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/business-process-automation/for-saas | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/crm-automation/for-accounting-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/crm-automation/for-construction | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/crm-automation/for-ecommerce | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/crm-automation/for-education | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/crm-automation/for-healthcare | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/crm-automation/for-insurance | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/crm-automation/for-law-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/crm-automation/for-logistics | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/crm-automation/for-manufacturing | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/crm-automation/for-real-estate | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/crm-automation/for-restaurants | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/crm-automation/for-retail | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/crm-automation/for-saas | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/customer-support-automation/for-accounting-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/customer-support-automation/for-construction | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/customer-support-automation/for-ecommerce | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/customer-support-automation/for-education | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/customer-support-automation/for-healthcare | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/customer-support-automation/for-insurance | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/customer-support-automation/for-law-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/customer-support-automation/for-logistics | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/customer-support-automation/for-manufacturing | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/customer-support-automation/for-real-estate | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/customer-support-automation/for-restaurants | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/customer-support-automation/for-retail | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/customer-support-automation/for-saas | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/document-automation/for-accounting-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/document-automation/for-construction | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/document-automation/for-ecommerce | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/document-automation/for-education | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/document-automation/for-healthcare | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/document-automation/for-insurance | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/document-automation/for-law-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/document-automation/for-logistics | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/document-automation/for-manufacturing | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/document-automation/for-real-estate | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/document-automation/for-restaurants | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/document-automation/for-retail | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/document-automation/for-saas | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/invoice-automation/for-accounting-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/invoice-automation/for-construction | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/invoice-automation/for-ecommerce | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/invoice-automation/for-education | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/invoice-automation/for-healthcare | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/invoice-automation/for-insurance | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/invoice-automation/for-law-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/invoice-automation/for-logistics | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/invoice-automation/for-manufacturing | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/invoice-automation/for-real-estate | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/invoice-automation/for-restaurants | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/invoice-automation/for-retail | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/invoice-automation/for-saas | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/lead-generation-automation/for-accounting-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/lead-generation-automation/for-construction | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/lead-generation-automation/for-ecommerce | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/lead-generation-automation/for-education | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/lead-generation-automation/for-healthcare | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/lead-generation-automation/for-insurance | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/lead-generation-automation/for-law-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/lead-generation-automation/for-logistics | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/lead-generation-automation/for-manufacturing | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/lead-generation-automation/for-real-estate | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/lead-generation-automation/for-restaurants | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/lead-generation-automation/for-retail | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/lead-generation-automation/for-saas | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/marketing-automation/for-accounting-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/marketing-automation/for-construction | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/marketing-automation/for-ecommerce | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/marketing-automation/for-education | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/marketing-automation/for-healthcare | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/marketing-automation/for-insurance | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/marketing-automation/for-law-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/marketing-automation/for-logistics | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/marketing-automation/for-manufacturing | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/marketing-automation/for-real-estate | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/marketing-automation/for-restaurants | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/marketing-automation/for-retail | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/marketing-automation/for-saas | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/reporting-automation/for-accounting-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/reporting-automation/for-construction | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/reporting-automation/for-ecommerce | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/reporting-automation/for-education | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/reporting-automation/for-healthcare | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/reporting-automation/for-insurance | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/reporting-automation/for-law-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/reporting-automation/for-logistics | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/reporting-automation/for-manufacturing | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/reporting-automation/for-real-estate | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/reporting-automation/for-restaurants | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/reporting-automation/for-retail | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/reporting-automation/for-saas | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/sales-automation/for-accounting-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/sales-automation/for-construction | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/sales-automation/for-ecommerce | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/sales-automation/for-education | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/sales-automation/for-healthcare | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/sales-automation/for-insurance | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/sales-automation/for-law-firms | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/sales-automation/for-logistics | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/sales-automation/for-manufacturing | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/sales-automation/for-real-estate | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/sales-automation/for-restaurants | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/sales-automation/for-retail | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+| /solutions/sales-automation/for-saas | noindex, follow | self | No | Solution × industry variant | noindex, follow | None (preserved) | Shared industry copy (~80% identical across services); REINDEXED_FOR_INDUSTRY_PAGES empty |
+
+The 21 redirected `/solutions/*/with-*` URLs (308, not part of the noindex count):
+- ai-chatbots/with-salesforce, ai-chatbots/with-zapier
+- ai-workflow-automation/with-hubspot, ai-workflow-automation/with-n8n, ai-workflow-automation/with-salesforce, ai-workflow-automation/with-zapier
+- crm-automation/with-airtable, crm-automation/with-hubspot, crm-automation/with-salesforce
+- customer-support-automation/with-zapier
+- document-automation/with-airtable, document-automation/with-n8n, document-automation/with-salesforce
+- lead-generation-automation/with-hubspot, lead-generation-automation/with-salesforce
+- marketing-automation/with-hubspot, marketing-automation/with-salesforce
+- reporting-automation/with-n8n, reporting-automation/with-salesforce
+- sales-automation/with-hubspot, sales-automation/with-salesforce
+
+---
+
+## D. Technical changes
+
+**Metadata**
+- Six titles were shortened below 561 px (now 528–556 px).
+- Four descriptions were shortened below 985 px at 14px Arial (now 924–959 px).
+- Each edit is in the page's own content file. There is no shared metadata template to blame: titles and descriptions are written per page, and the earlier passes already fixed the length rules in `lib/seo.ts`.
+
+**Heading structure**
+- `ProductLeadForm` hero card: the H2 became a styled `<p>`, with no visual change (checked in headless Chrome at 1440, 820 and 390 px). This removed the same H2 from the top of 301 pages. The first H2 on each page is now its real first section, for example "AI Process Automation at a Glance".
+- Three content headings were changed so they are distinct, and one H2 was shortened. They are listed in B.
+- **Multiple H2s were kept.** Long pages use H2 for sections and H3 for sub-sections. The footer's 6 column headings ("Services", "Company", "Platforms", "Industries", "Contact", "Get in Touch") are H2s in a `<footer>` landmark, which is a normal pattern. They were left unchanged because removing them would hurt screen-reader navigation without any SEO benefit.
+- **Long H2s were kept.** 71 H2s over 70 characters remain, but only in later positions on the page. They are descriptive section headings, such as "Prior Authorization and Revenue Cycle Automation: Preparing the Work, Not Making the Decision". The brief says not to shorten a heading if that makes the section unclear. Most also sit in content already reviewed in earlier rewrites.
+
+**Images**
+- New shared helper `lib/figure-alt.ts` (`splitAlt`). It now splits at ": " or at the first sentence end, within 100 characters. It replaces the two copies that were in `components/pillar/shared.tsx` and `app/blog/[slug]/page.tsx`.
+- The full description still renders as a visible "Text version of this diagram", so no information was removed.
+- Two case-study alts were shortened, and one blog alt was given a split point.
+- `public/case-study/ai-reception.jpeg` was recompressed from 157 KB to 85 KB, at the same path and dimensions.
+- `dashboard.jpeg` (207 KB raw) was left alone, because it is only served through `next/image` (q60, under 100 KB as served).
+- Loading behavior is unchanged: the hero logo is preloaded, and diagrams lazy-load.
+
+**External links**
+- No changes. The 73 pages with more than 10 unique external links are product guides and blog posts. Their links are primary-source citations: vendor documentation, legislation and regulators. The research standard for those pages requires them.
+- Repeats on a page are an inline citation plus the same source in the sources list. That is by design.
+- No irrelevant or wrong-destination links were found.
+
+**External link status: 1,536 unique URLs checked**
+- No URL returned 404 or 410.
+- 94 failed for an automated client:
+  - 71 returned 403 from sites that block bots: help.shopify.com (50), make.com (4), doi.org (4), w3.org (2), clio.com (2), docs.indeed.com (2), and one each from nacha.org, ico.org.uk, hcrlaw.com, personio.de, calcivilrights.ca.gov, law.stanford.edu and academic.oup.com.
+  - 12 were legislation.gov.uk timeouts, plus one 502. All 12 returned 200 when retried one at a time; one of them redirects to its /made version.
+  - 1 was an ellucian.com header-size error. It returned 200 on retry.
+  - 5 returned Facebook/Meta 400s.
+  - 5 did not respond from this machine: otexts.com (2), payablesplace.ardentpartners.com and docs.bromcom.com (2).
+- All 8 Meta and non-responding URLs loaded with HTTP 200 and the expected page title from a second network (web fetch).
+- The crawler's "4xx" and "no response" URLs are almost certainly among these. Without the export I cannot name them exactly. **No URL was replaced**, because none is broken and inventing replacements is not allowed.
+
+**Structured data**
+- No schema changes.
+- JSON-LD parses on all 379 routes, and every image URL it references returns 200.
+- Present and complete: Organization, WebSite, BreadcrumbList (names and item URLs), FAQPage (each Question has name and acceptedAnswer.text), BlogPosting and Article (headline, image, datePublished, dateModified, author, publisher). Service, AboutPage, ContactPage and CollectionPage are also present; Google has no rich result for these types.
+- See F for the unconfirmed warning.
+
+**URLs and redirects:** none changed. No redirects were added.
+
+**Shared components and templates**
+- `components/products/ProductLeadForm.tsx`: hero heading element only.
+- `components/pillar/shared.tsx` and `app/blog/[slug]/page.tsx`: import of the shared alt splitter.
+- `lib/figure-alt.ts`: new file.
+
+---
+
+## E. Validation results
+
+All results are from the local production build (`next build`, then `next start`), after the changes.
+
+| Check | Result |
+|---|---|
+| Lint (`eslint .`) | 0 errors. 161 warnings, all pre-existing (unused imports and similar). |
+| Type check (`tsc --noEmit`) | Pass, 0 errors |
+| Production build | Pass. 393 static pages generated. The ERP revalidation logged "fetch failed", the known local IPv6 issue, unrelated. |
+| Route statuses | 379 routes: 358 return 200, 21 return 308 (the with-* redirects). No status changed versus before. |
+| Sitemap | 7 child sitemaps, 170 URLs, all 200 and indexable. 0 noindexed URLs in the sitemap. 0 indexable pages missing. |
+| Canonicals | Self-referencing on all 358 pages that return 200. 0 changed versus before. |
+| Indexing directives | 0 robots changes. 188 `noindex, follow` (intentional), 170 indexable. |
+| Structured data | 0 JSON-LD parse errors on 379 routes. Schema image URLs: 46 of 46 return 200. |
+| Redirects | 21 with-* return 308 to their recorded targets. No new redirects, chains or loops. |
+| Internal links | 0 internal targets missing from the crawl (project crawler: 0 broken links, 0 duplicate titles, descriptions or H1s) |
+| Titles and descriptions | 6 titles and 4 descriptions changed, all within limits. No duplicate title or description tags. |
+| H1 | Exactly one on every page. 0 changed. |
+| Alt over 100 | 0 (was 11) |
+| Duplicate first-two H2s across indexable pages | Only /contact and /free-automation-audit remain ("Book a free audit"), kept on purpose. The 14-way "The Problems This Solves for …" repeats are on noindexed pages only. |
+| Representative rendering (headless Chrome at 1440, 820 and 390 px) | /services/ai-automation, /industries/ai-automation-for-saas, /case-studies/ai-receptionist-lead-response-automation: no horizontal overflow, no console errors. Hero form renders and looks identical. The industry diagram shows the short alt and the "Text version" disclosure. |
+| Conversion functionality | No change to the lead forms' fields, validation, submit endpoint or analytics events. Only the hero card heading element changed. CTAs, navigation and contact links are untouched. |
+
+**Not performed:** a crawl with the original crawler (no export or tool access); Google Rich Results Test (needs the deployed URL); any production check of these changes (not deployed).
+
+---
+
+## F. Remaining issues
+
+**Fixed in code (needs deployment to take effect)**
+- Every item in section B.
+
+**Requires production deployment**
+- All changes above, plus the two new blog posts: /blog/shared-inbox-automation and /blog/failed-payment-recovery-automation. Both return 404 on live today, which is expected until deploy.
+
+**Requires a fresh crawl**
+- **Re-crawl after deploy.** The export used for this brief predates earlier fixes: it reported 32 long H1s where 0 exist now.
+- **The rich-result warning.** Its URL was not supplied. The most likely source is the case-study Article. Its `image` pointed to a 157 KB raw JPEG, which is now 85 KB. Everything required and recommended is otherwise present. If the warning remains after deploy, open that URL in the crawler's structured-data tab, or run it through Google's Rich Results Test, and send me the property name.
+- **The 4xx and no-response external URLs.** They are not identifiable without the export, and none of the 1,536 external links is broken. If the re-crawl still flags them, they are bot blocks; they could be excluded in the crawler's settings.
+
+**Requires owner approval or external access**
+- **ERP title.** The /services/ai-reporting-automation title ("AI Reporting Automation Services | Automated Business Reports", 61 characters) lives in the ERP's SEO fields. Live currently serves a compliant value; edit the ERP entry if this ever reappears.
+- **Legal pages.** Readability of /privacy-policy and /terms-conditions can only be improved with legal review.
+- **URL length.** Shortening the 4 long product URLs would need a redirect plan. Not recommended now.
+- **Noindexed for-* pages.** Re-indexing any of the 182 needs a page-specific rewrite first. Policy is unchanged.
+
+---
+
+# Earlier passes (19 Dec, third pass and before)
+
+## Third pass report (19 Dec 2026), unchanged
+
 **Date:** 19 December 2026, third pass, in response to the "complete technical SEO and on-page remediation" brief. The earlier passes stay below, unchanged: Appendix B (morning of 19 Dec) and Appendix A (18 Dec).
 
 **Scope rules followed:**

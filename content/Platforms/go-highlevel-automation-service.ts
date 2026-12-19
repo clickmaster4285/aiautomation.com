@@ -30,7 +30,7 @@ export const gohighlevelAutomationService: ServiceContent = {
   ogImage: `${IMG}/og.webp`,
   title: 'GoHighLevel (GHL) Automation Services | Clickmasters',
   metaDescription:
-    'GoHighLevel automation services: GHL experts who build and fix workflows, snapshots, pipelines and compliant SMS in your HighLevel agency or sub-account.',
+    'GoHighLevel automation services: GHL experts who build and fix workflows, snapshots, pipelines and compliant SMS in your agency or sub-account.',
   keywords:
     'gohighlevel automation services, GHL automation services, gohighlevel experts, GHL experts, gohighlevel consultant, GHL consultant, gohighlevel automation agency, highlevel workflow setup, GHL workflow audit, gohighlevel snapshot setup, GHL A2P 10DLC setup',
   sections: [

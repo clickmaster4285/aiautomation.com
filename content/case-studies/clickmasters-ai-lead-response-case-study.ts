@@ -244,7 +244,7 @@ challenge: {
     },
     image: {
       src: "/case-study/ai-reception.jpeg",
-      alt: "Illustrative mock-up of an AI receptionist dashboard: handled calls, qualified leads, booked appointments and response times",
+      alt: "Illustrative AI receptionist dashboard mock-up: calls handled, leads, bookings and response times",
       width: 1408,
       height: 768
     }
@@ -373,7 +373,7 @@ challenge: {
     ],
      image: {
       src: "/case-study/dashboard.jpeg",
-      alt: "Illustrative mock-up of an AI receptionist dashboard: 30-day answered calls, response time, leads, bookings and call outcomes",
+      alt: "Illustrative 30-day AI receptionist dashboard mock-up: answered calls, leads, bookings and outcomes",
       width: 1408,
       height: 768
     }

@@ -150,7 +150,7 @@ export default function SolutionsPage() {
     badge: 'Solutions',
     heading: 'AI Automation Solutions',
     subheading:
-      'Explore AI automation solutions built around the way your business works—from AI chatbots and AI agents to workflow, CRM, sales, customer support, document, and reporting automation. We connect your existing tools with practical, human-reviewed workflows that reduce repetitive tasks, improve response times, and help your team scale with confidence.',
+      'AI automation solutions built around the way your business works. They range from AI chatbots and AI agents to workflow, CRM, sales, customer support, document and reporting automation. We connect the tools you already use with practical workflows that people review. The result is less repetitive work, faster replies and room for your team to grow.',
     primaryCta: {
       text: 'Book a Free Audit',
       href: '/free-automation-audit',

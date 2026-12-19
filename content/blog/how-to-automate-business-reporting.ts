@@ -19,7 +19,7 @@ export const howToAutomateBusinessReporting: BlogArticle = {
   slug: 'how-to-automate-business-reporting',
   title: 'How to Automate Business Reporting | Clickmasters',
   metaDescription:
-    'Learn how to automate business reporting: connect data sources, define metrics once, schedule delivery, run checks and add AI summaries a person approves.',
+    'How to automate business reporting: connect data sources, define metrics once, schedule delivery, run checks and add AI summaries a person approves.',
   keywords:
     'how to automate business reporting, automate business reporting, business reporting automation, automate reporting process, scheduled report delivery, ai report summaries, semantic layer for reporting',
   h1: 'How to Automate Business Reporting: Sources, Dashboards and AI',

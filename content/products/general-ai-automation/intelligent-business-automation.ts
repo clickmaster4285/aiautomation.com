@@ -414,7 +414,7 @@ export const intelligentBusinessAutomation: ProductPageContent = {
 
   cta: {
     bandHeading: 'Put judgment where it belongs',
-    heading: 'Put Judgment Where It Belongs',
+    heading: 'Map Who Decides What in One Process',
     description:
       'Book a free automation audit and we will map one of your processes into what rules, AI and your people should each do, with the checks and approvals in between.',
     primary: { text: 'Book a Free Automation Audit', href: '/free-automation-audit' },

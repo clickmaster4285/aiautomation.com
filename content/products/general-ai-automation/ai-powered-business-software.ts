@@ -39,7 +39,7 @@ export const AI_POWERED_BUSINESS_SOFTWARE_PATH = '/products/general-ai-automatio
 export const aiPoweredBusinessSoftwareSeo: HubSeo = {
   name: 'AI-Powered Business Software',
   path: AI_POWERED_BUSINESS_SOFTWARE_PATH,
-  title: 'AI-Powered Business Software You Already Own | Clickmasters',
+  title: 'AI-Powered Business Software in Your Stack | Clickmasters',
   description:
     'AI-powered business software: find the AI in tools you already pay for, choose built-in vs new vs API, check data use and admin controls, then roll it out.',
   crumbs: [

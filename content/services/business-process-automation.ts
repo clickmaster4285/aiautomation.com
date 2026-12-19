@@ -36,7 +36,7 @@ export const businessProcessAutomation: ServiceContent = {
   singleTables: true,
   title: 'Business Process Automation Services | Clickmasters',
   metaDescription:
-    'Business process automation services from Clickmasters: we map, fix and automate processes across teams and systems, with approvals and exception handling.',
+    'Business process automation services from Clickmasters: we map, fix and automate processes across teams and systems, with approvals and exceptions.',
   keywords:
     'business process automation services, business process automation company, business process automation consulting, business process automation solutions, end-to-end process automation, approval workflow automation, purchase-to-payment automation, order-to-cash automation, employee onboarding automation',
   sections: [

@@ -34,6 +34,7 @@ function moreGuides(slug: string): BlogArticle[] {
 import { canonicalUrl } from '@/lib/canonical';
 import { withSocialDefaults, DEFAULT_SHARE_IMAGE } from '@/lib/seo';
 import { WEBSITE_ID, blogAuthorNode, organizationRef } from '@/lib/organization';
+import { splitAlt } from '@/lib/figure-alt';
 import { COMPANY_FACTS } from '@/lib/company-facts';
 
 type Props = { params: Promise<{ slug: string }> };
@@ -63,13 +64,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   });
 }
 
-/** Diagram alt texts "Short name: full description" → short alt plus a visible text version (as on pillar pages). */
-function splitAlt(alt: string): { short: string; long?: string } {
-  if (alt.length <= 100) return { short: alt };
-  const i = alt.indexOf(': ');
-  if (i > 0 && i <= 100) return { short: alt.slice(0, i), long: alt };
-  return { short: alt };
-}
 
 const formatDate = (iso: string) =>
   new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
