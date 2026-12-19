@@ -567,6 +567,15 @@ export const aiLeadGeneration: ServiceContent = {
             'It can be, when it is designed for it. That means a lawful basis and a stated source for every contact, consent before marketing texts and calls, working opt-outs, disclosure that the assistant is AI, and people able to review automated decisions. Rules vary by country and state, and your legal lead should review consent wording. We do not provide legal advice.',
         },
         {
+          // Verified 19 Dec 2026: OpenAI "data sent to the OpenAI API is not used to train or improve OpenAI models (unless
+          // you explicitly opt in...)" (developers.openai.com/api/docs/guides/your-data); Anthropic "By default, we will not
+          // use your inputs or outputs from our commercial products ... to train our models" (privacy.anthropic.com
+          // article 7996868). Same position as the ai-knowledge-assistants FAQ; no claim about any other vendor.
+          title: 'Are lead conversations used to train AI models?',
+          description:
+            'Not by default on the model APIs we build with, as of December 2026: OpenAI says data sent to its API is not used to train its models unless you opt in, and Anthropic says it does not train on inputs or outputs from its commercial products by default. Chat widgets, phone platforms and CRMs in the chain have their own terms, so we check each one for your project and keep lead records in your own CRM. Conversation text still passes through the model provider to be processed.',
+        },
+        {
           title: 'How much do AI lead generation services cost?',
           description:
             'Cost depends on the number of lead sources and channels, whether voice is included, how deep qualification goes, enrichment and scoring, the state of your CRM and the markets you sell into. We do not publish fixed prices. The free automation audit ends with a scoped proposal if there is a fit. Software subscriptions are paid by you directly.',

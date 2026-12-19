@@ -236,6 +236,21 @@ Four other instances were left because the longer anchor would read badly.
 - **Lab performance after the fix (local):** /free-automation-audit 1.36 s and /contact 1.31 s, against a control of 1.11 s.
 - **Not run in this pass:** a visual screenshot review of the changed pages. The changes are text inside existing list items plus one animation property.
 
+### Follow-up pass, 19 Dec ("fix those open ones")
+
+- **Bare-term anchors:** 58 more rewrites in list items, "See X", "our X page" and similar. 72 links in running prose were left, because rewording them would break the sentence.
+- **Lead generation:** a new FAQ, "Are lead conversations used to train AI models?", quotes the default API terms from OpenAI and Anthropic (verified 19 Dec) and says each tool in the chain is checked per project.
+- **Voice product page:** three FAQ questions reworded to target "software" and "platform" intent, so they don't overlap the voice service page.
+- **RPA:**
+  - a new "RPA for SAP, Oracle and Microsoft Dynamics" section, sourced to Microsoft Learn and Oracle docs (evidence in content/seo-content/robotic-process-automation-seo/13-enterprise-systems-evidence-2026-12-19.md)
+  - 4 more industry links
+  - Salesforce left out: no primary quote could be obtained, because developer.salesforce.com returned 403.
+- **BPA:** 4 more industry links (SaaS, real estate, law firms, marketing agencies). All 8 industry pages are now linked.
+- **Tests:**
+  - tsc and eslint clean; build exit 0 (399 pages)
+  - crawl: 176 URLs, all 200; 0 broken links; no duplicate titles, descriptions or H1s (data/local-open.json)
+  - scores: see data/scores-open.csv. RPA stays at 86 because the scorer targets the singular "robotic process automation service" while the page uses "services". That predates this pass and was not changed.
+
 ## K. Outstanding work
 
 **Needs Google Search Console access:**
@@ -255,15 +270,13 @@ Four other instances were left because the longer anchor would read badly.
 - the ERP title on AI reporting
 - timeline ranges
 - warranty and support terms
-- a model-training statement on the lead generation page
 
 **Needs human or legal review:** none new. The existing regulatory text is sourced and dated.
 
 **Needs technical follow-up:**
 - the www TLS certificate (server)
 - main-thread blocking on / and /services (animation and JavaScript, a design decision)
-- about 60 remaining prose links that use a bare head term to point at a service page (low priority; reword when each page is next edited)
-- rewording the voice product page's FAQs
+- 72 prose links that use a bare head term to point at a service page were left on purpose. Rewording them would break the sentence; change them when each page is next edited.
 
 ## L. Final recommendations, in order
 
@@ -273,5 +286,5 @@ Four other instances were left because the longer anchor would read badly.
 4. **Export Search Console data** after deployment: query × page, 3 months. Then re-run the cannibalisation check against real data.
 5. **Fix the ERP title** on /services/ai-reporting-automation.
 6. **Decide on timeline ranges and support terms.** These are the commercial information competitors publish.
-7. **Add the open content gaps when each page is next revised:** RPA enterprise systems and industries, the lead-generation data statement, a custom-AI cost guide.
+7. **Add the remaining content gap when the page is next revised:** a custom-AI cost guide. (RPA enterprise systems, industry links and the lead-generation data statement were added on 19 Dec; see section I.)
 8. **Only then** consider more new blog posts. The site has 52 blog posts and very little authority to rank them.

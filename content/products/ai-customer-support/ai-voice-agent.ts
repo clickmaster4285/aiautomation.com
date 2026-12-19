@@ -415,9 +415,9 @@ export const aiVoiceAgent: ProductPageContent = {
   faqSideText: 'Not sure which kind of voice agent fits? Bring your call reasons to a free audit.',
   faqs: [
     {
-      question: 'What is an AI voice agent?',
+      question: 'What is AI voice agent software?',
       answer:
-        'Software that answers or makes phone calls, understands what the caller says, replies in a natural voice and can take actions such as checking an order or booking a slot.',
+        'Software that answers or makes phone calls, understands what the caller says, replies in a natural voice and can take actions such as checking an order or booking a slot. It usually comes as a feature of your contact centre, an add-on to your business phone system, or a developer platform that is built on.',
     },
     {
       question: 'What kinds of AI voice agent software are there?',
@@ -440,12 +440,12 @@ export const aiVoiceAgent: ProductPageContent = {
         'Yes, in what we set up. The greeting says it is an AI assistant. EU law has required this disclosure since August 2026 unless it is obvious.',
     },
     {
-      question: 'Can an AI voice agent make outbound calls?',
+      question: 'Does voice agent software support outbound calling?',
       answer:
         'It can, but in the US AI voices count as artificial voices, so calls need the person’s prior consent, and telemarketing needs written consent. We only set up outbound calls to people who agreed.',
     },
     {
-      question: 'Are calls recorded?',
+      question: 'Do voice agent platforms record calls by default?',
       answer:
         'Often by default. We decide with you whether to record, play a notice on recorded calls and set how long recordings and transcripts are kept.',
     },

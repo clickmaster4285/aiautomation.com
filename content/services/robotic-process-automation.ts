@@ -411,6 +411,22 @@ export const roboticProcessAutomation: ServiceContent = {
       ],
     },
 
+    // ========== ENTERPRISE SYSTEMS ==========
+    // Evidence: content/seo-content/robotic-process-automation-seo/13-enterprise-systems-evidence-2026-12-19.md
+    // (Microsoft Learn pages, quotes seen in full on 19 Dec 2026). Salesforce left out: no primary quote obtained.
+    {
+      type: 'text',
+      eyebrow: 'Enterprise systems',
+      tone: 'paper',
+      heading: 'RPA for SAP, Oracle and Microsoft Dynamics',
+      content: [
+        'Large business systems are where bots and APIs most often meet, and the order we work in is the same each time: use the system\'s own API where it has one, and put a bot only on the screens that have none.',
+        '• **SAP GUI for Windows.** Power Automate has SAP actions that launch the SAP GUI app, start and end transactions and work with screen elements by their SAP ID. They depend on SAP GUI scripting: Microsoft notes you "can\'t use SAP automation actions" without it. Scripting is switched on at the SAP server, which then needs a restart, and on each user\'s client, so your SAP Basis team is involved from the first week.\n• **Java-based desktop applications.** Power Automate for desktop supports UI automation in Java apps, but specific settings have to be enabled when it is installed. Older Java screens in Oracle and other suites fall here; we test them on your machines before quoting.\n• **Oracle cloud applications.** Oracle publishes REST APIs for Oracle Financials Cloud, so for cloud modules an integration usually beats a bot.\n• **Microsoft Dynamics 365.** Apps such as Dynamics 365 Sales and Customer Service store their data in Dataverse, whose Web API is a standard OData REST API, so records are read and written through it rather than through screens.',
+        'Bots on any of these still break when screens change, so each one gets the monitoring and exception handling described below, and an owner on your side who hears about SAP or Oracle upgrades before they go live.',
+        '**Sources, checked 19 December 2026:** [Microsoft: SAP actions in Power Automate](https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/sap), [Microsoft: enable SAP GUI scripting](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/sap-gui-scripting-configuration), [Microsoft: SAP prerequisites](https://learn.microsoft.com/en-us/power-automate/guidance/rpa-sap-playbook/prerequisites), [Microsoft: automate Java applications](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/java), [Oracle: REST APIs for Financials Cloud](https://docs.oracle.com/en/cloud/saas/financials/26c/farfa/index.html), [Microsoft: what is Dataverse](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-intro) and [Microsoft: Dataverse Web API overview](https://learn.microsoft.com/en-us/power-apps/developer/data-platform/webapi/overview).',
+      ],
+    },
+
     // ========== PROCESS ==========
     {
       type: 'text',
@@ -509,7 +525,7 @@ export const roboticProcessAutomation: ServiceContent = {
       tone: 'paper',
       heading: 'Related Services and Guides',
       content: [
-        '• **The wider service:** [AI process automation services](/services/ai-automation), [business process automation services](/services/business-process-automation), [AI workflow automation services](/services/ai-workflow-automation) and [AI reporting automation](/services/ai-reporting-automation).\n• **Other AI services:** [data and integration services](/services/data-and-integration), [AI agent development services](/services/ai-agent-development), [custom AI development](/services/custom-ai-development), and [AI strategy consulting](/services/ai-strategy-advisory) to rank candidate processes before choosing between bots, integrations and AI.\n• **Documents:** [AI data extraction software](/products/ai-document-data-intelligence/ai-data-extraction-software) and [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing).\n• **By industry:** [finance and accounting](/industries/ai-automation-for-finance-accounting), [healthcare](/industries/ai-automation-for-healthcare) and [e-commerce](/industries/ai-automation-for-ecommerce).\n• **Guides:** [processes suitable for RPA](/blog/processes-suitable-for-rpa), [BPA vs RPA vs workflow automation](/blog/bpa-vs-rpa-vs-workflow-automation) and [how to automate a business process](/blog/how-to-automate-a-business-process).\n• **About us:** [how we work](/about), or [contact the team](/contact) with a question.',
+        '• **The wider service:** [AI process automation services](/services/ai-automation), [business process automation services](/services/business-process-automation), [AI workflow automation services](/services/ai-workflow-automation) and [AI reporting automation](/services/ai-reporting-automation).\n• **Other AI services:** [data and integration services](/services/data-and-integration), [AI agent development services](/services/ai-agent-development), [custom AI development](/services/custom-ai-development), and [AI strategy consulting](/services/ai-strategy-advisory) to rank candidate processes before choosing between bots, integrations and AI.\n• **Documents:** [AI data extraction software](/products/ai-document-data-intelligence/ai-data-extraction-software) and [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing).\n• **By industry:** [finance and accounting](/industries/ai-automation-for-finance-accounting), [healthcare](/industries/ai-automation-for-healthcare), [e-commerce](/industries/ai-automation-for-ecommerce), [law firms](/industries/ai-automation-for-law-firms), [real estate](/industries/ai-automation-for-real-estate), [professional services](/industries/ai-automation-for-professional-services) and [logistics](/products/industry-specific-ai-automation/ai-logistics-automation).\n• **Guides:** [processes suitable for RPA](/blog/processes-suitable-for-rpa), [BPA vs RPA vs workflow automation](/blog/bpa-vs-rpa-vs-workflow-automation) and [how to automate a business process](/blog/how-to-automate-a-business-process).\n• **About us:** [how we work](/about), or [contact the team](/contact) with a question.',
       ],
     },
 

@@ -1,0 +1,125 @@
+{
+  "origin": "http://127.0.0.1:3456",
+  "crawledAt": "2026-12-19T12:00:23.035Z",
+  "robotsTxt": "User-agent: *\r\nDisallow: /admin\r\nDisallow: /api\r\nDisallow: /login\r\n\r\nSitemap: https://clickmastersaiautomation.com/sitemap.xml",
+  "sitemaps": [
+    {
+      "sitemap": "https://clickmastersaiautomation.com/sitemap_pages.xml",
+      "status": 200,
+      "urls": 15,
+      "ttfb": 13
+    },
+    {
+      "sitemap": "https://clickmastersaiautomation.com/sitemap_services.xml",
+      "status": 200,
+      "urls": 15,
+      "ttfb": 11
+    },
+    {
+      "sitemap": "https://clickmastersaiautomation.com/sitemap_solutions.xml",
+      "status": 200,
+      "urls": 14,
+      "ttfb": 15
+    },
+    {
+      "sitemap": "https://clickmastersaiautomation.com/sitemap_products.xml",
+      "status": 200,
+      "urls": 65,
+      "ttfb": 11
+    },
+    {
+      "sitemap": "https://clickmastersaiautomation.com/sitemap_industries.xml",
+      "status": 200,
+      "urls": 8,
+      "ttfb": 11
+    },
+    {
+      "sitemap": "https://clickmastersaiautomation.com/sitemap_blogs.xml",
+      "status": 200,
+      "urls": 53,
+      "ttfb": 10
+    },
+    {
+      "sitemap": "https://clickmastersaiautomation.com/sitemap_platforms.xml",
+      "status": 200,
+      "urls": 6,
+      "ttfb": 11
+    }
+  ],
+  "sitemapUrlCount": 176,
+  "urlsDiscovered": 176,
+  "status200": 176,
+  "non200": [],
+  "indexable": 176,
+  "sitemapProblems": [],
+  "notInSitemap": [],
+  "dupTitles": [],
+  "dupDescs": [],
+  "dupH1": [],
+  "brokenLinks": [],
+  "brokenLinkCount": 0,
+  "trailingSlashLinks": [],
+  "externalBlankNoRel": [],
+  "issueCounts": {
+    "thin main content": 1,
+    "no contextual inbound links": 2,
+    "long title": 1
+  },
+  "timing": {
+    "p50": 48,
+    "p90": 85,
+    "max": 114,
+    "slowest": [
+      {
+        "path": "/about/our-process",
+        "ttfbMs": 114,
+        "bytes": 107271
+      },
+      {
+        "path": "/about/our-approach",
+        "ttfbMs": 113,
+        "bytes": 106738
+      },
+      {
+        "path": "/platforms",
+        "ttfbMs": 112,
+        "bytes": 113670
+      },
+      {
+        "path": "/industries",
+        "ttfbMs": 112,
+        "bytes": 115007
+      },
+      {
+        "path": "/case-studies",
+        "ttfbMs": 107,
+        "bytes": 102399
+      },
+      {
+        "path": "/contact",
+        "ttfbMs": 101,
+        "bytes": 96368
+      },
+      {
+        "path": "/about",
+        "ttfbMs": 100,
+        "bytes": 98760
+      },
+      {
+        "path": "/about/why-clickmasters",
+        "ttfbMs": 100,
+        "bytes": 107895
+      },
+      {
+        "path": "/industries/ai-automation-for-real-estate",
+        "ttfbMs": 99,
+        "bytes": 344782
+      },
+      {
+        "path": "/industries/ai-automation-for-professional-services",
+        "ttfbMs": 98,
+        "bytes": 327148
+      }
+    ]
+  }
+}
