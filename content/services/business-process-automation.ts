@@ -32,8 +32,15 @@ export const businessProcessAutomation: ServiceContent = {
   ogImage: `${IMG}/og.jpg`,
   ogImageAlt: 'Business Process Automation Services from Clickmasters AI Automation: processes mapped, fixed and automated across teams and systems, with approvals and exception handling.',
   schema: { serviceType: 'Business process automation', areaServed: ['United States', 'United Kingdom', 'Pakistan'] },
-  lastReviewed: '2026-12-17',
+  lastReviewed: '2026-12-19',
   singleTables: true,
+  leadOffer: 'process automation audit',
+  conversion: {
+    "formIntro": "No pitch. A free 30-minute call to walk through one process: who starts it, who approves it, which systems it touches and where it stalls.",
+    "messagePlaceholder": "Which process? e.g. purchase approvals, employee onboarding (optional)",
+    "barNote": "Free 30-minute audit of one process",
+    "barText": "Assess a Process"
+  },
   title: 'Business Process Automation Services | Clickmasters',
   metaDescription:
     'Business process automation services from Clickmasters: we map, fix and automate processes across teams and systems, with approvals and exceptions.',
@@ -53,8 +60,8 @@ export const businessProcessAutomation: ServiceContent = {
         { label: 'START', value: 'A free 30-minute audit of one process' },
       ],
       ctas: [
-        { text: 'Book a Free Automation Audit', link: '/free-automation-audit', primary: true },
-        { text: 'See all AI automation services', link: '/services/ai-automation' },
+        { text: 'Assess a Process for Automation', link: '/free-automation-audit', primary: true },
+        { text: 'See a worked example', link: '#example-purchase-to-payment-for-a-growing-company' },
       ],
     },
 
@@ -170,7 +177,7 @@ export const businessProcessAutomation: ServiceContent = {
           columns: [
             'Purchases requested by email, approvals that depend on who replies, invoices keyed in by hand, and duplicates found after payment',
             'A purchase request form. Accounting software such as Xero, QuickBooks Online, NetSuite or Business Central, plus email and document storage',
-            'Budget and supplier checks, routing by amount, purchase orders, invoice reading, [three-way matching](/blog/ai-three-way-invoice-matching) and invoice approval reminders',
+            'Budget and supplier checks, [supplier quote comparison](/blog/ai-supplier-quote-comparison-automation), routing by amount, purchase orders, invoice reading, [three-way matching](/blog/ai-three-way-invoice-matching) and invoice approval reminders',
             'Approving spend above a limit, resolving mismatches and possible duplicates, and releasing the payment run. Result: matched invoices reach the payment run without re-keying, with every approval on record',
           ],
         },
@@ -215,7 +222,7 @@ export const businessProcessAutomation: ServiceContent = {
           columns: [
             'Requests sit in inboxes and chat threads, and nobody can see who is holding them up',
             'A request form, an email, or a message in Slack or Microsoft Teams, plus accounting and supplier records',
-            'Automated approval workflows for [purchase requisitions](/blog/purchase-requisition-approval-workflow) and change requests, supplier onboarding documents collected and checked, escalation when approvers do not respond',
+            'Automated approval workflows for [purchase requisitions](/blog/purchase-requisition-approval-workflow) and change requests, [supplier onboarding](/blog/vendor-onboarding-automation) documents collected and checked, escalation when approvers do not respond',
             'Approving new suppliers, spend and policy exceptions. Result: every request has a visible status and a named owner',
           ],
         },
@@ -246,6 +253,130 @@ export const businessProcessAutomation: ServiceContent = {
       eyebrow: 'Worked example',
       tone: 'paper',
       heading: 'Example: Purchase-to-Payment for a Growing Company',
+      // Illustrative example, not a client project. TODO(evidence): replace or supplement with a client-approved
+      // case study for this service when one exists; never fill this with an unapproved or invented project.
+      example: {
+        "label": "Illustrative example",
+        "situation": "A company with fifty staff across two sites, where purchases are requested by email and supplier invoices arrive in a shared inbox.",
+        "challenge": "Approval goes to whoever replies first, finance keys every invoice and chases managers, and duplicates are found after they are paid.",
+        "approach": "One purchase-to-payment process: a request form, budget and supplier checks, approval by amount, purchase orders, AI-assisted invoice matching and an exception queue.",
+        "systems": [
+          "Request form",
+          "Accounting or ERP system",
+          "Approved supplier list",
+          "Budgets by cost center",
+          "Shared invoice inbox",
+          "AI document reading",
+          "Exception queue"
+        ],
+        "checks": [
+          "Budget and approved-supplier checks before anyone approves",
+          "Nobody can approve their own request",
+          "Approval limits set by you, with reminders and escalation",
+          "Invoices matched to the purchase order and goods received note",
+          "Possible duplicates and price differences held before payment",
+          "Every step, approver and document kept with the transaction"
+        ],
+        "benefits": [
+          "One route for every purchase instead of email threads",
+          "Finance works on exceptions rather than keying and chasing",
+          "Duplicates and price differences are caught before payment, not after",
+          "A complete record for month-end and audits"
+        ],
+        "oversight": [
+          "Finance approves every payment run",
+          "Exceptions go to a named accounts payable clerk with both documents side by side",
+          "AI reads invoices; rules and people decide what is paid",
+          "Approval limits and the supplier list stay the business’s decisions and need upkeep"
+        ]
+      },
+      visuals: [
+        {
+          "kind": "before-after",
+          "title": "Purchase-to-payment, before and after the process is automated",
+          "before": {
+            "title": "Today: email and keying",
+            "items": [
+              "A purchase is requested by email",
+              "Whoever replies first approves it",
+              "The invoice lands in a shared inbox",
+              "Finance keys it and chases the manager",
+              "A duplicate is found after it is paid"
+            ]
+          },
+          "after": {
+            "title": "One process, end to end",
+            "items": [
+              "The request is raised through one form",
+              "Budget and supplier are checked automatically",
+              "It routes by amount, and nobody approves their own request",
+              "The invoice is read and matched to the order and goods received",
+              "Exceptions are held for the clerk; matched invoices join the payment run"
+            ]
+          },
+          "note": "Illustrative comparison drawn from the example above. It shows how the process changes, not measured results."
+        },
+        {
+          "kind": "run-log",
+          "title": "Process trace: one purchase request",
+          "meta": [
+            "Request PR-2207 (synthetic)",
+            "Laptops for a new team, $6,800",
+            "Finance approval above $5,000 in this demo"
+          ],
+          "steps": [
+            {
+              "label": "Request raised",
+              "actor": "Requester",
+              "detail": "Supplier, amount, cost center and reason captured in the form.",
+              "status": "done"
+            },
+            {
+              "label": "Budget and supplier check",
+              "actor": "Rules",
+              "detail": "Within the IT cost center budget; the supplier is on the approved list.",
+              "status": "done"
+            },
+            {
+              "label": "Budget holder approval",
+              "actor": "Person",
+              "detail": "Approved by the IT manager, who did not raise the request.",
+              "status": "done"
+            },
+            {
+              "label": "Finance approval",
+              "actor": "Person",
+              "detail": "Needed because the amount is above the limit set for this demo.",
+              "status": "done"
+            },
+            {
+              "label": "Purchase order",
+              "actor": "System",
+              "detail": "Order created in the accounting system and sent to the supplier.",
+              "status": "done"
+            },
+            {
+              "label": "Invoice match",
+              "actor": "AI + rules",
+              "detail": "Invoice read and matched to the order: the total is $120 above it, so it is held.",
+              "status": "review"
+            },
+            {
+              "label": "Resolve the exception",
+              "actor": "Person",
+              "detail": "Accounts payable clerk sees the order and invoice side by side and contacts the supplier.",
+              "status": "waiting"
+            },
+            {
+              "label": "Payment run",
+              "actor": "Finance",
+              "detail": "Waits until the exception is resolved and finance approves the run.",
+              "status": "skipped"
+            }
+          ],
+          "note": "Synthetic data for demonstration: the request, amounts and approval limit are invented. Your own limits are set by you."
+        }
+      ],
       content: [
         'This example is an illustration, not a client case. Take a company with fifty staff across two sites. Purchases are requested by email, approved by whoever replies first, and invoices arrive in a shared inbox. Finance keys each invoice into the accounting system, chases managers for approval and finds out about duplicates after they are paid.',
         '1. **Request:** staff raise a purchase through one form, which captures supplier, amount, cost center and reason.\n2. **Check:** the request is checked against the budget for that cost center and the approved supplier list. Missing details go back to the requester.\n3. **Approve:** requests route by amount, to the budget holder or to finance as well above a limit you set. Nobody can approve their own request, and reminders and escalation stop requests sitting in an inbox.\n4. **Order:** the approved request creates the purchase order in the accounting system and sends it to the supplier.\n5. **Match:** when the invoice arrives, an AI step reads supplier, amounts and order number, and the workflow matches it to the purchase order and the goods received note.\n6. **Handle exceptions:** a price difference, a missing order or a possible duplicate goes to the accounts payable clerk with both documents side by side. Matched invoices go straight to the payment run.\n7. **Pay and record:** finance approves the payment run, and every step, approver and document is kept with the transaction.',
@@ -411,7 +542,7 @@ export const businessProcessAutomation: ServiceContent = {
       type: 'text',
       eyebrow: 'Should you automate it?',
       tone: 'secondary',
-      heading: 'Is This Process Ready to Automate? Five Questions',
+      heading: 'Is This Process Ready to Automate?',
       content: [
         'Automating a confused process makes the confusion faster. We ask these questions about each process in the audit, in this order. The first two often matter more than the technology.',
         '1. **Does the process have an owner?** If not, agree one before anything is built.\n2. **Does every team run it the same way?** If not, agree one version and map it.\n3. **Does it run often enough?** A process that runs only a few times a month is usually better kept manual, with a checklist.\n4. **Can each system be reached?** A step in a system with no API needs a planned integration, an export or RPA.\n5. **Does a step commit money or affect a person?** Then a named approver stays in the process.',
@@ -429,7 +560,7 @@ export const businessProcessAutomation: ServiceContent = {
       type: 'grid',
       eyebrow: 'Our process',
       tone: 'ink',
-      heading: 'Our Business Process Automation Implementation: Six Phases, Each With a Gate',
+      heading: 'Our Business Process Automation Implementation, From Process Map to Pilot and Go-Live',
       subheading:
         'Nothing moves to the next phase until its gate is met. Two gates matter most when a process crosses teams: one agreed owner before anything is built, and a pilot in which real cases run through the new process alongside the manual one before the old way is switched off. Timelines depend on the teams, systems and access involved, so they are set in your proposal.',
       columns: ['Phase', 'What we do', 'What you provide or approve (the gate)', 'What you receive'],
@@ -680,7 +811,7 @@ export const businessProcessAutomation: ServiceContent = {
       type: 'text',
       eyebrow: 'Not a fit',
       tone: 'ink',
-      heading: 'When We Are Not the Right Fit',
+      heading: 'When a Checklist or an ERP Partner Beats Process Automation',
       content: [
         'We would rather say no early than automate a process that will be worked around. We are probably not the right partner if:',
         '• **You are replacing your ERP or core platform.** That needs a specialist implementation partner. We can automate around the new system once it is live.\n• **Nobody can own the process.** Without an owner to agree rules and approve changes, the automation drifts.\n• **You want decisions about people made without a person.** Hiring, credit and similar decisions keep a human decision-maker in every process we build.\n• **The process runs a few times a year.** A checklist is cheaper and safer than an automation nobody remembers how to fix.\n• **You need a large-scale BPM suite rollout.** Enterprise-wide BPM platforms need their own implementation teams. We work on the processes and systems you have.',
@@ -694,7 +825,7 @@ export const businessProcessAutomation: ServiceContent = {
       tone: 'paper',
       heading: 'Related Services and Guides',
       content: [
-        '• **The wider service:** [AI process automation services](/services/ai-automation), and its other parts: [AI workflow automation](/services/ai-workflow-automation), [AI reporting automation](/services/ai-reporting-automation) and [robotic process automation](/services/robotic-process-automation).\n• **Other AI services:** [data and integration services](/services/data-and-integration), [business growth automation](/services/business-growth-automation) and [AI agents and assistants](/services/ai-agents-and-assistants).\n• **Solutions:** [business process automation](/solutions/business-process-automation), [invoice automation](/solutions/invoice-automation), [document automation](/solutions/document-automation) and [CRM automation](/solutions/crm-automation).\n• **Software:** [business process automation software](/products/ai-workflow-business-process-automation/business-process-automation-software), [intelligent process automation](/products/ai-workflow-business-process-automation/intelligent-process-automation), [enterprise workflow automation](/products/ai-workflow-business-process-automation/enterprise-workflow-automation) and [AI HR automation](/products/ai-hr-recruitment/ai-hr-automation).\n• **By industry:** [finance and accounting](/industries/ai-automation-for-finance-accounting), [professional services](/industries/ai-automation-for-professional-services), [healthcare](/industries/ai-automation-for-healthcare), [e-commerce](/industries/ai-automation-for-ecommerce) and [logistics](/products/industry-specific-ai-automation/ai-logistics-automation).\n• **Guides:** [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make), [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation), [whether automation will pay back](/blog/workflow-automation-roi), [a step-by-step guide to automating one process](/blog/how-to-automate-a-business-process) and [how BPA, RPA and workflow automation differ](/blog/bpa-vs-rpa-vs-workflow-automation).',
+        '• **The wider service:** [AI process automation services](/services/ai-automation), and its other parts: [AI workflow automation](/services/ai-workflow-automation), [AI reporting automation](/services/ai-reporting-automation) and [robotic process automation](/services/robotic-process-automation).\n• **Other AI services:** [data and integration services](/services/data-and-integration), [business growth automation](/services/business-growth-automation), [AI agents and assistants](/services/ai-agents-and-assistants), [AI strategy consulting](/services/ai-strategy-advisory) to decide which process to automate first, and [custom AI development](/services/custom-ai-development) when a step needs a purpose-built AI application.\n• **Solutions:** [business process automation](/solutions/business-process-automation), [invoice automation](/solutions/invoice-automation), [document automation](/solutions/document-automation) and [CRM automation](/solutions/crm-automation).\n• **Software:** [business process automation software](/products/ai-workflow-business-process-automation/business-process-automation-software), [intelligent process automation](/products/ai-workflow-business-process-automation/intelligent-process-automation), [enterprise workflow automation](/products/ai-workflow-business-process-automation/enterprise-workflow-automation) and [AI HR automation](/products/ai-hr-recruitment/ai-hr-automation).\n• **By industry:** [finance and accounting](/industries/ai-automation-for-finance-accounting), [professional services](/industries/ai-automation-for-professional-services), [healthcare](/industries/ai-automation-for-healthcare), [e-commerce](/industries/ai-automation-for-ecommerce) and [logistics](/products/industry-specific-ai-automation/ai-logistics-automation).\n• **Guides:** [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make), [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation), [whether automation will pay back](/blog/workflow-automation-roi), [a step-by-step guide to automating one process](/blog/how-to-automate-a-business-process) and [how BPA, RPA and workflow automation differ](/blog/bpa-vs-rpa-vs-workflow-automation).',
       ],
     },
 
@@ -791,7 +922,7 @@ export const businessProcessAutomation: ServiceContent = {
       subheading:
         'Book a free 30-minute automation audit of one process. Tell us in the form what starts it, who is involved and which systems it touches, and we contact you to arrange the call. We map the process with you, show where the time goes and which steps could be automated, and tell you plainly whether automation, and Clickmasters, is the right fit. If there is a fit, you get a scoped proposal; if a process is not worth automating, we will tell you. There is no obligation to go further.',
       cta: {
-        text: 'Book a Free Automation Audit',
+        text: 'Book a Free Process Audit',
         link: '/free-automation-audit',
         primary: true,
       },

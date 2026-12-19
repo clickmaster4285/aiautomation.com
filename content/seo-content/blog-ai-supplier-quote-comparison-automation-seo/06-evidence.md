@@ -372,3 +372,10 @@ Note: pack-size conversions such as box of 12 or case of 24 are supplier-specifi
 - **US sales tax being quoted separately**: skipped as instructed. No primary source was sought.
 - **Power Platform AI document processing reference architecture** (human review queue): the page redirected, so nothing from it was used.
 - **Federal Reserve H.10 "noon buying rates" on the current release page**: that wording is on the About page dated February 06, 2023 (18), not on the current release. Cite the About page.
+
+## Re-check by the main session (19 Dec 2026, raw HTML with curl)
+
+Every quote used in the article was matched verbatim against the raw page. All matched except one:
+- Foundry blog: "Choose thresholds against human-checked examples and explicit business targets." is **not** on the page in those words, so it was not used. The blog is not cited in the article.
+- FAR 13.106-2(a)(2) matched once a link tag inside "solicitation ." was allowed for.
+The independent fact-check (fact-check-2026-12-19.md) found 0 wrong and 0 not found across 35 checks.

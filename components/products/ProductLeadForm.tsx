@@ -19,6 +19,8 @@ export default function ProductLeadForm({
   id,
   offer = 'automation audit',
   formLocation = 'product',
+  intro,
+  messagePlaceholder = 'Slow follow-up, manual entry... (optional)',
 }: {
   product: string;
   /** 'hero' = compact card beside the H1; 'section' = mid-page card with brand glow. */
@@ -29,6 +31,10 @@ export default function ProductLeadForm({
   offer?: string;
   /** Sent with generate_lead as form_location (e.g. 'homepage'). */
   formLocation?: string;
+  /** Hero only: line under the heading. Default: the generic "No pitch…" line. */
+  intro?: string;
+  /** Placeholder for the message box. */
+  messagePlaceholder?: string;
 }) {
   const uid = useId();
   const [form, setForm] = useState({ name: '', email: '', phone: '', message: '' });
@@ -118,7 +124,7 @@ export default function ProductLeadForm({
           )}
           <p className="mt-1 text-xs md:text-sm text-muted-foreground">
             {hero
-              ? 'No pitch. We contact you to arrange a free 30-minute call about one process.'
+              ? intro || 'No pitch. We contact you to arrange a free 30-minute call about one process.'
               : 'Tell us about your process. We reply with which steps are worth automating first. No obligation.'}
           </p>
         </div>
@@ -152,7 +158,7 @@ export default function ProductLeadForm({
                   name="message"
                   rows={hero ? 2 : 3}
                   className={`${field} resize-none`}
-                  placeholder="Slow follow-up, manual entry... (optional)"
+                  placeholder={messagePlaceholder}
                   value={form.message}
                   onChange={update('message')}
                 />

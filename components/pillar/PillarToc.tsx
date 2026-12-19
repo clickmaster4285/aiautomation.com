@@ -30,7 +30,16 @@ function useActiveId(ids: string[]) {
   return active;
 }
 
-export default function PillarToc({ items, variant = 'sidebar' }: { items: TocItem[]; variant?: 'sidebar' | 'inline' }) {
+export default function PillarToc({
+  items,
+  variant = 'sidebar',
+  ctaText = 'Book a Free Audit',
+}: {
+  items: TocItem[];
+  variant?: 'sidebar' | 'inline';
+  /** Button text at the foot of the sidebar (ServiceContent.conversion.barText). */
+  ctaText?: string;
+}) {
   const [ids] = useState(() => items.map((i) => i.id));
   const active = useActiveId(ids);
   const index = Math.max(0, items.findIndex((i) => i.id === active));
@@ -104,7 +113,7 @@ export default function PillarToc({ items, variant = 'sidebar' }: { items: TocIt
             dark ? 'bg-brand text-white hover:bg-brand/90' : 'bg-ink text-white hover:bg-brand'
           }`}
         >
-          Book a Free Audit
+          {ctaText}
           <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </Link>
       </div>

@@ -262,7 +262,7 @@ export const aiAgentsVsWorkflowAutomation: BlogArticle = {
     { href: '/services/ai-agent-development', label: 'AI Agent Development service' },
     { href: '/services/ai-workflow-automation', label: 'AI Workflow Automation service' },
     { href: '/solutions/ai-agents', label: 'AI Agent solutions' },
-    { href: '/services/business-process-automation', label: 'Business Process Automation' },
+    { href: '/services/business-process-automation', label: 'Business Process Automation Services' },
     { href: '/services/ai-chatbots', label: 'AI Chatbots service' },
     { href: '/free-automation-audit', label: 'Free automation audit' },
   ],

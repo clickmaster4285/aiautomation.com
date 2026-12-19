@@ -286,7 +286,7 @@ export const aiPoweredBusinessSoftware: ProductPageContent = {
       accentWords: 4,
       paragraphs: [
         'Built-in AI usually sees only its own app. The help desk assistant does not know what the sales team promised in the CRM; the office suite assistant does not see the help desk. Work that spans tools needs one of three things: the vendors’ own connectors, where they exist; an automation platform that moves information between apps and calls a model along the way; or a model connected through an API to the systems it needs, with access limited to what each task requires.',
-        'To connect AI to business apps this way, decide what the AI may read, what it may change, and what must wait for a person. Answers drawn from your own documents across tools are the job of [AI knowledge assistants](/services/ai-knowledge-assistants); AI that takes multi-step actions across systems is covered on [AI agents](/products/ai-agents-platforms). Avoid running three assistants that each see a different slice of the same customer.',
+        'To connect AI to business apps this way, decide what the AI may read, what it may change, and what must wait for a person. Answers drawn from your own documents across tools are the job of [AI knowledge assistants](/services/ai-knowledge-assistants); AI that takes multi-step actions across systems is covered on [AI agents for business](/products/ai-agents-platforms). Avoid running three assistants that each see a different slice of the same customer.',
       ],
       points: [
         { title: 'Vendor Connectors', description: 'Where two vendors already connect.' },

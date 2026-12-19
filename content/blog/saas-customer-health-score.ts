@@ -461,7 +461,7 @@ export const saasCustomerHealthScore: BlogArticle = {
   ],
   related: [
     { href: '/services/ai-reporting-automation', label: 'AI reporting automation' },
-    { href: '/services/ai-agent-development', label: 'AI agent development' },
+    { href: '/services/ai-agent-development', label: 'AI agent development services' },
     { href: '/services/ai-knowledge-assistants', label: 'AI knowledge assistants' },
     { href: '/industries/ai-automation-for-saas', label: 'AI automation for SaaS companies' },
     { href: '/blog/how-to-automate-business-reporting', label: 'How to automate business reporting' },

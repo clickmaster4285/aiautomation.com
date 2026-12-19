@@ -445,7 +445,7 @@ export const aiSecurityQuestionnaireAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Clickmasters builds this kind of workflow in the tools you already use. Our [AI knowledge assistants](/services/ai-knowledge-assistants) service covers the approved evidence library and sourced answers, and our [AI workflow automation](/services/ai-workflow-automation) service covers intake, routing, approvals and the submission record. Both are part of our wider [AI automation services](/services/ai-automation). We do not certify, audit or attest to your controls. If you want a second opinion on your current process, our [free automation audit](/free-automation-audit) looks at how your team handles questionnaires today and which steps are worth automating first.',
+          text: 'Clickmasters builds this kind of workflow in the tools you already use. Our [AI knowledge assistants](/services/ai-knowledge-assistants) service covers the approved evidence library and sourced answers, and our [AI workflow automation service](/services/ai-workflow-automation) covers intake, routing, approvals and the submission record. Both are part of our wider [AI automation services](/services/ai-automation). We do not certify, audit or attest to your controls. If you want a second opinion on your current process, our [free automation audit](/free-automation-audit) looks at how your team handles questionnaires today and which steps are worth automating first.',
         },
       ],
     },
@@ -494,7 +494,7 @@ export const aiSecurityQuestionnaireAutomation: BlogArticle = {
   ],
   related: [
     { href: '/services/ai-knowledge-assistants', label: 'AI knowledge assistants' },
-    { href: '/services/ai-workflow-automation', label: 'AI workflow automation' },
+    { href: '/services/ai-workflow-automation', label: 'AI workflow automation services' },
     { href: '/industries/ai-automation-for-saas', label: 'AI automation for SaaS companies' },
     { href: '/blog/rag-evaluation', label: 'RAG evaluation guide' },
     { href: '/blog/prepare-documents-for-ai-knowledge-base', label: 'Preparing documents for an AI knowledge assistant' },

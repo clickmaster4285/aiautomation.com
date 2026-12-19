@@ -475,9 +475,9 @@ export const failedPaymentRecoveryAutomation: BlogArticle = {
     },
   ],
   related: [
-    { href: '/services/business-process-automation', label: 'Business process automation' },
+    { href: '/services/business-process-automation', label: 'Business process automation services' },
     { href: '/services/data-and-integration', label: 'Data and integration services' },
-    { href: '/services/ai-workflow-automation', label: 'AI workflow automation' },
+    { href: '/services/ai-workflow-automation', label: 'AI workflow automation services' },
     { href: '/industries/ai-automation-for-saas', label: 'AI automation for SaaS companies' },
     { href: '/blog/accounts-receivable-automation', label: 'Accounts receivable automation guide' },
   ],

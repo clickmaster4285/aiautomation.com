@@ -523,7 +523,7 @@ export const leadQualificationQuestions: BlogArticle = {
     { label: 'Lead Generation Automation', href: '/solutions/lead-generation-automation' },
     { label: 'AI Chatbot Testing', href: '/blog/ai-chatbot-testing' },
     { label: 'AI Lead Generation Tools', href: '/products/ai-sales-crm/ai-lead-generation-tools' },
-    { label: 'AI Voice Agents', href: '/services/ai-voice-agents' },
+    { label: 'AI Voice Agent Development', href: '/services/ai-voice-agents' },
   ],
   sources: [
     { label: 'FCC 24-17 Declaratory Ruling: AI-generated voices and the TCPA', url: 'https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf', checked: '2026-12-15' },

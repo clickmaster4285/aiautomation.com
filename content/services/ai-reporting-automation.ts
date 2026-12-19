@@ -36,8 +36,15 @@ export const aiReportingAutomation: ServiceContent = {
   ogImageAlt:
     'AI Reporting Automation Services from Clickmasters AI Automation: management, finance and client reports built from verified data, with AI summaries a person approves.',
   schema: { serviceType: 'AI reporting automation', areaServed: ['United States', 'United Kingdom', 'Pakistan'] },
-  lastReviewed: '2026-12-17',
+  lastReviewed: '2026-12-19',
   singleTables: true,
+  leadOffer: 'reporting automation audit',
+  conversion: {
+    "formIntro": "No pitch. A free 30-minute call about one recurring report: where its figures come from, who checks them and who reads it.",
+    "messagePlaceholder": "Which report? e.g. monthly client report, board pack (optional)",
+    "barNote": "Free 30-minute audit of one report",
+    "barText": "Assess a Report"
+  },
   title: 'AI Reporting Automation Services | Clickmasters',
   metaDescription:
     'AI reporting automation services for management, finance and client reports: verified data, checked calculations and AI summaries a person approves.',
@@ -57,8 +64,8 @@ export const aiReportingAutomation: ServiceContent = {
         { label: 'START', value: 'A free 30-minute audit of one report before anything is built' },
       ],
       ctas: [
-        { text: 'Book a Free Automation Audit', link: '/free-automation-audit', primary: true },
-        { text: 'See all AI automation services', link: '/services/ai-automation' },
+        { text: 'Assess Your Reporting Workflow', link: '/free-automation-audit', primary: true },
+        { text: 'See a worked example', link: '#example-a-monthly-client-report-for-a-marketing-agency' },
       ],
     },
 
@@ -207,6 +214,146 @@ export const aiReportingAutomation: ServiceContent = {
       eyebrow: 'Worked example',
       tone: 'paper',
       heading: 'Example: A Monthly Client Report for a Marketing Agency',
+      // Illustrative example, not a client project. TODO(evidence): replace or supplement with a client-approved
+      // case study for this service when one exists; never fill this with an unapproved or invented project.
+      example: {
+        "label": "Illustrative example",
+        "situation": "A marketing agency that sends every client a monthly performance report built from ad platforms, analytics and the client’s CRM.",
+        "challenge": "Account managers spend the first days of each month exporting and pasting figures, and reports go out late when months get busy.",
+        "approach": "A scheduled pipeline that collects and checks the figures, calculates them by agreed formulas, flags anomalies and drafts a commentary for the account manager to approve.",
+        "systems": [
+          "Google Ads",
+          "Meta Ads",
+          "Google Analytics",
+          "Client CRM",
+          "Branded dashboard and PDF",
+          "AI model for the commentary",
+          "Run log"
+        ],
+        "checks": [
+          "Spend compared with each platform’s own total",
+          "Date ranges and currencies confirmed before anything is calculated",
+          "Missing data flagged to the account manager, not reported",
+          "Metrics calculated by the agency’s agreed formulas, never by the AI",
+          "The commentary may quote only figures in the checked table",
+          "Suggested reasons are marked as possible explanations"
+        ],
+        "benefits": [
+          "The pipeline runs on the first working day, so nobody starts the month exporting data",
+          "Account managers spend their time on what the numbers mean",
+          "Every reported figure can be traced to its source total",
+          "Clients receive the same structure every month"
+        ],
+        "oversight": [
+          "Nothing reaches the client without the account manager’s approval",
+          "The account manager confirms or removes each possible explanation and writes the recommendations",
+          "Broken tracking still has to be fixed at the source",
+          "Thresholds such as \"cost per lead up more than 15%\" are the agency’s choice"
+        ]
+      },
+      visuals: [
+        {
+          "kind": "dashboard",
+          "title": "Monthly client report: review screen before approval",
+          "period": "Demo client · November compared with October · all figures synthetic",
+          "kpis": [
+            {
+              "label": "Ad spend",
+              "value": "$12,400",
+              "change": "+5.1% vs October ($11,800)"
+            },
+            {
+              "label": "Leads",
+              "value": "188",
+              "change": "−10.5% vs October (210)"
+            },
+            {
+              "label": "Cost per lead",
+              "value": "$65.96",
+              "change": "+17.4% vs October ($56.19)",
+              "flag": "Above the 15% review threshold"
+            },
+            {
+              "label": "Clicks",
+              "value": "9,400",
+              "change": "+3.3% vs October (9,100)"
+            }
+          ],
+          "bars": {
+            "title": "Leads by source, November",
+            "rows": [
+              {
+                "label": "Google Ads",
+                "value": 104,
+                "display": "104"
+              },
+              {
+                "label": "Meta Ads",
+                "value": 61,
+                "display": "61"
+              },
+              {
+                "label": "Organic and direct",
+                "value": 23,
+                "display": "23"
+              }
+            ]
+          },
+          "checks": [
+            {
+              "label": "Ad spend matches the Google Ads and Meta Ads totals",
+              "status": "done"
+            },
+            {
+              "label": "Date range is 1 to 30 November in every source",
+              "status": "done"
+            },
+            {
+              "label": "All figures in US dollars",
+              "status": "done"
+            },
+            {
+              "label": "CRM leads equal the sum by source (188)",
+              "status": "done"
+            },
+            {
+              "label": "Meta lead form recorded no leads from 12 to 15 November",
+              "status": "review"
+            }
+          ],
+          "summary": {
+            "title": "AI-drafted commentary",
+            "text": "Leads fell from 210 to 188 (−10.5%) while ad spend rose 5.1%, so cost per lead rose 17.4% to $65.96, above the 15% review threshold. Possible explanation, from the campaign notes, to be confirmed: the Meta lead form recorded no leads from 12 to 15 November.",
+            "status": "Draft · waiting for the account manager · recommendations not yet added"
+          },
+          "note": "Synthetic data for demonstration: every figure is invented and this is not a client dashboard. The commentary restates only figures from the checked table, and the possible explanation stays unconfirmed until a person checks it."
+        },
+        {
+          "kind": "before-after",
+          "title": "The monthly report, before and after automation",
+          "before": {
+            "title": "Today: exports and slides",
+            "items": [
+              "Export from each ad platform and analytics tool",
+              "Paste the figures into the slide template",
+              "Recalculate cost per lead by hand",
+              "Write the commentary from scratch",
+              "Send whenever it is ready"
+            ]
+          },
+          "after": {
+            "title": "Checked pipeline, reviewed narrative",
+            "items": [
+              "Figures collected through the platforms’ APIs on day one",
+              "Totals, date ranges and currencies checked",
+              "Formulas calculate and compare every metric",
+              "AI drafts a commentary from the checked table",
+              "The account manager edits and approves; delivery is logged"
+            ]
+          },
+          "note": "Illustrative comparison drawn from the example above. It shows where the work moves, not measured time savings."
+        }
+      ],
       content: [
         'This example is an illustration, not a client case, and its figures are invented for the example. Take a marketing agency that sends every client a monthly performance report. Today each account manager spends the first days of the month exporting from Google Ads, Meta Ads, Google Analytics and the client\'s CRM, pasting into a slide template and writing a commentary. Reports go out late when a busy month and the start of a new month collide.',
         '1. **Collect:** on the first working day, the workflow pulls the previous month\'s spend, clicks, conversions and leads for each client through the platforms\' APIs.\n2. **Check the sources:** spend is compared with each platform\'s own total, date ranges and currencies are confirmed, and any client with missing data is flagged to the account manager instead of being reported.\n3. **Calculate:** cost per lead and conversion rates are worked out by the agency\'s agreed formulas, not by the AI.\n4. **Compare:** each figure is set against the previous month and the same month last year, and the differences are calculated by formula too.\n5. **Flag anomalies:** rules mark any change beyond the agreed threshold, for example cost per lead up by more than 15%, and any client whose tracking reported no data.\n6. **Draft the commentary:** an AI step writes a short commentary from the checked table and the flags. It may quote only figures in the table, and any reason it suggests from the campaign notes is marked as a possible explanation.\n7. **Approve:** the account manager edits the draft, confirms or removes each possible explanation, adds the recommendations and approves it. Nothing reaches the client without that step.\n8. **Deliver and log:** the figures fill the client\'s branded dashboard and a PDF, the report goes to the client contacts, and the run is logged with the source totals, the checks passed and who approved it.',
@@ -327,7 +474,7 @@ export const aiReportingAutomation: ServiceContent = {
       type: 'text',
       eyebrow: 'Should you automate it?',
       tone: 'secondary',
-      heading: 'Is This Report Worth Automating? Five Questions',
+      heading: 'Is This Report Worth Automating?',
       content: [
         'Not every report should be automated. Some should be stopped. We ask these questions about each recurring report in the audit, in this order. The first one removes more work than any automation, because a report that arrives on time and that nobody acts on only moves the cost from people to software.',
         '1. **Does anyone act on it?** If not, stop producing it.\n2. **Are the definitions of its figures agreed?** If not, agree them first.\n3. **Can its data sources be reached?** If not, fix access or integration first.\n4. **Does it repeat on a schedule from the same sources?** If so, automate collection, checks and delivery.\n5. **Do readers need context?** If so, add an AI summary that a person reviews.',
@@ -521,7 +668,7 @@ export const aiReportingAutomation: ServiceContent = {
       type: 'grid',
       eyebrow: 'Our process',
       tone: 'paper',
-      heading: 'Our AI Reporting Automation Process: Six Phases, Each With a Gate',
+      heading: 'Our AI Reporting Automation Process, From Metric Dictionary to Scheduled Report',
       subheading:
         'Each phase ends with something you approve, and nothing moves on until it is met. Two gates matter most: the metric definitions are approved in writing before building, and the automated report runs alongside the manual one until the numbers match. The timeline depends on the reports, sources, data and access, so it is set in your proposal.',
       columns: ['Phase', 'What we do', 'What you receive', 'What you approve before the next phase'],
@@ -734,7 +881,7 @@ export const aiReportingAutomation: ServiceContent = {
       type: 'text',
       eyebrow: 'Not a fit',
       tone: 'paper',
-      heading: 'When We Are Not the Right Fit',
+      heading: 'When an Accountant, an Analyst or a Data Team Is the Better Fit',
       content: [
         'We would rather say no early than automate a report you cannot trust. We are probably not the right partner if:',
         '• **You need statutory accounts, audited figures or tax filings.** We automate management and operational reporting. Your accountant or auditor prepares and signs the official numbers.\n• **You need a data warehouse and analytics team.** We automate recurring reports on the systems you have; a large data platform needs a data engineering partner.\n• **You want AI to write reports nobody checks.** Every summary we build has a named reviewer.\n• **The report is a one-off analysis.** Automation pays back on reports that repeat. A one-off question is better answered by an analyst.\n• **Nobody can agree what the figures mean.** We can help agree the definitions, but we will not automate a disputed number.',
@@ -803,7 +950,7 @@ export const aiReportingAutomation: ServiceContent = {
       tone: 'ink',
       heading: 'Related Services and Guides',
       content: [
-        '• **The wider service:** [AI process automation services](/services/ai-automation), and its other parts: [AI workflow automation](/services/ai-workflow-automation), [business process automation services](/services/business-process-automation) and [robotic process automation](/services/robotic-process-automation).\n• **Other AI services:** [data and integration services](/services/data-and-integration), [business growth automation](/services/business-growth-automation) and [AI agents and assistants](/services/ai-agents-and-assistants).\n• **Reporting solutions:** [reporting automation examples by department](/solutions/reporting-automation) and [reporting automation with n8n](/platforms/n8n-automation-services).\n• **Software:** [AI financial automation](/products/ai-finance-accounting/ai-financial-automation), [AI accounting automation](/products/ai-finance-accounting/ai-accounting-automation), [AI campaign management software](/products/ai-marketing-automation/ai-campaign-management-software) and [AI data extraction software](/products/ai-document-data-intelligence/ai-data-extraction-software).\n• **By industry:** [finance and accounting](/industries/ai-automation-for-finance-accounting), [marketing agencies](/industries/ai-automation-for-marketing-agencies) and [professional services](/industries/ai-automation-for-professional-services).\n• **Guides:** [how to automate business reporting](/blog/how-to-automate-business-reporting), [CRM and ERP integration](/blog/crm-erp-integration), [workflow automation ROI](/blog/workflow-automation-roi) and [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).\n• **Documents and agents:** [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing) for figures that arrive as PDFs, and [AI agent development](/services/ai-agent-development) for assistants that answer questions about the data.',
+        '• **The wider service:** [AI process automation services](/services/ai-automation), and its other parts: [AI workflow automation](/services/ai-workflow-automation), [business process automation services](/services/business-process-automation) and [robotic process automation](/services/robotic-process-automation).\n• **Other AI services:** [data and integration services](/services/data-and-integration), [business growth automation](/services/business-growth-automation), [AI agents and assistants](/services/ai-agents-and-assistants), [custom AI development](/services/custom-ai-development) for an internal tool that answers questions about your reports, and [AI strategy consulting](/services/ai-strategy-advisory) to decide which reports to automate, merge or stop.\n• **Reporting solutions:** [reporting automation examples by department](/solutions/reporting-automation) and [reporting automation with n8n](/platforms/n8n-automation-services).\n• **Software:** [AI financial automation](/products/ai-finance-accounting/ai-financial-automation), [AI accounting automation](/products/ai-finance-accounting/ai-accounting-automation), [AI campaign management software](/products/ai-marketing-automation/ai-campaign-management-software) and [AI data extraction software](/products/ai-document-data-intelligence/ai-data-extraction-software).\n• **By industry:** [finance and accounting](/industries/ai-automation-for-finance-accounting), [marketing agencies](/industries/ai-automation-for-marketing-agencies) and [professional services](/industries/ai-automation-for-professional-services).\n• **Guides:** [how to automate business reporting](/blog/how-to-automate-business-reporting), [CRM and ERP integration](/blog/crm-erp-integration), [workflow automation ROI](/blog/workflow-automation-roi) and [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).\n• **Documents and agents:** [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing) for figures that arrive as PDFs, and [AI agent development](/services/ai-agent-development) for assistants that answer questions about the data.',
       ],
     },
 
@@ -887,7 +1034,7 @@ export const aiReportingAutomation: ServiceContent = {
       subheading:
         'Book a free automation audit and bring one recent report, ideally the one that takes longest to build. In a 30-minute call we look at how it is built and who reads it, then tell you whether to automate, merge or stop it, how its figures would be checked and whether AI commentary would help. If there is a fit, we send a scoped proposal. There is no obligation to go further.',
       cta: {
-        text: 'Book a Free Automation Audit',
+        text: 'Book a Free Reporting Audit',
         link: '/free-automation-audit',
         primary: true,
       },

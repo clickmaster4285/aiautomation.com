@@ -590,7 +590,7 @@ export const crmDataQualityAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Our [AI workflow automation](/services/ai-workflow-automation) service builds these steps. AI reads the messy input and suggests a value or a match. Anything uncertain goes to the right person instead of straight into the CRM. If you are adding an AI agent that can act on records, test its permissions and failure cases first with our [AI agent evaluation checklist](/blog/ai-agent-evaluation-checklist).',
+          text: 'Our [AI workflow automation service](/services/ai-workflow-automation) builds these steps. AI reads the messy input and suggests a value or a match. Anything uncertain goes to the right person instead of straight into the CRM. If you are adding an AI agent that can act on records, test its permissions and failure cases first with our [AI agent evaluation checklist](/blog/ai-agent-evaluation-checklist).',
         },
       ],
     },
@@ -911,7 +911,7 @@ export const crmDataQualityAutomation: BlogArticle = {
   related: [
     { href: '/solutions/crm-automation', label: 'CRM automation' },
     { href: '/services/data-and-integration', label: 'Data and integration services' },
-    { href: '/services/ai-workflow-automation', label: 'AI workflow automation' },
+    { href: '/services/ai-workflow-automation', label: 'AI workflow automation services' },
     { href: '/blog/crm-erp-integration', label: 'CRM and ERP integration' },
     { href: '/blog/ai-automation-monitoring', label: 'AI automation monitoring' },
   ],

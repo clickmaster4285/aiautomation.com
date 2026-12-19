@@ -646,7 +646,7 @@ export const vendorOnboardingAutomation: BlogArticle = {
     },
   ],
   related: [
-    { href: '/services/business-process-automation', label: 'Business process automation' },
+    { href: '/services/business-process-automation', label: 'Business process automation services' },
     { href: '/services/data-and-integration', label: 'Data and integration' },
     { href: '/services/robotic-process-automation', label: 'Robotic process automation' },
     { href: '/blog/document-extraction-accuracy', label: 'Document extraction accuracy' },

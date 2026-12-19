@@ -47,3 +47,6 @@ https://clickmastersaiautomation.com/blog/shared-inbox-automation
 https://clickmastersaiautomation.com/blog/failed-payment-recovery-automation
 https://clickmastersaiautomation.com/blog/ai-security-questionnaire-automation
 https://clickmastersaiautomation.com/blog/corporate-card-reconciliation-automation
+https://clickmastersaiautomation.com/blog/ai-supplier-quote-comparison-automation
+https://clickmastersaiautomation.com/blog/supplier-statement-reconciliation-automation
+https://clickmastersaiautomation.com/blog/chargeback-dispute-automation

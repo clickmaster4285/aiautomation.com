@@ -31,9 +31,15 @@ export const aiStrategyAdvisory: ServiceContent = {
   ogImageAlt:
     'AI Strategy Consulting from Clickmasters AI Automation: ranked AI opportunities, a roadmap, an AI use policy and one first project measured against a baseline.',
   schema: { serviceType: 'AI strategy consulting', areaServed: ['United States', 'United Kingdom', 'Pakistan'] },
-  lastReviewed: '2026-12-17',
+  lastReviewed: '2026-12-19',
   singleTables: true,
   leadOffer: 'AI strategy audit',
+  conversion: {
+    "formIntro": "No pitch. A free 30-minute call about the AI ideas you are weighing, the tools you already pay for and how your team uses AI today.",
+    "messagePlaceholder": "What are you weighing? e.g. where to start, which tools to allow (optional)",
+    "barNote": "Free 30-minute AI strategy audit",
+    "barText": "Request a Consultation"
+  },
   title: 'AI Strategy Consulting & Advisory Services | Clickmasters',
   metaDescription:
     'AI strategy consulting for small and mid-sized businesses: ranked AI opportunities, tool choices, an AI use policy, a roadmap and a measured first project.',
@@ -53,8 +59,8 @@ export const aiStrategyAdvisory: ServiceContent = {
         { label: 'START', value: 'Free AI strategy audit: a 30-minute call' },
       ],
       ctas: [
-        { text: 'Book a Free AI Strategy Audit', link: '/free-automation-audit', primary: true },
-        { text: 'See our AI automation services', link: '/services/ai-automation' },
+        { text: 'Request an AI Strategy Consultation', link: '/free-automation-audit', primary: true },
+        { text: 'See a worked example', link: '#example-an-ai-strategy-for-a-40-person-accounting-firm' },
       ],
     },
 
@@ -222,6 +228,97 @@ export const aiStrategyAdvisory: ServiceContent = {
       eyebrow: 'Worked example',
       tone: 'ink',
       heading: 'Example: An AI Strategy for a 40-Person Accounting Firm',
+      // Illustrative example, not a client project. TODO(evidence): replace or supplement with a client-approved
+      // case study for this service when one exists; never fill this with an unapproved or invented project.
+      example: {
+        "label": "Illustrative example",
+        "situation": "An accounting firm with 40 staff whose partners want to use AI, and where staff already paste client emails into a free chat assistant.",
+        "challenge": "There is no agreed list of where AI would help, no rule on which tools staff may use with client data, and the AI features in the firm’s Microsoft 365 plan are untested.",
+        "approach": "Interviews and walk-throughs, twelve ideas scored, a route chosen for each, a one-page AI use policy, and one first project measured against a baseline.",
+        "systems": [
+          "Microsoft 365",
+          "Bookkeeping software with an extraction feature",
+          "Practice management software",
+          "Client email",
+          "A free chat assistant in unapproved use"
+        ],
+        "checks": [
+          "Every idea scored on value, effort, risk and data before any tool is chosen",
+          "Baselines measured during discovery, such as hours keyed per month-end",
+          "A stop rule if extraction accuracy is below what staff accept",
+          "A tool trial before any extra licence is bought",
+          "Legal and professional questions listed for the firm’s own advisers"
+        ],
+        "benefits": [
+          "A short, ranked list instead of a slide deck",
+          "Clear rules on which AI tools staff may use with client data",
+          "One measured change before any further spending",
+          "Rejected ideas recorded with the reason, so they are not reopened without new facts"
+        ],
+        "oversight": [
+          "Tax advice stays with qualified staff, so the client chatbot idea was rejected",
+          "Every AI draft is reviewed before it is sent",
+          "The measured result decides the next step, including stopping",
+          "Legal opinions come from the firm’s lawyers, not from us"
+        ]
+      },
+      visuals: [
+        {
+          "kind": "roadmap",
+          "title": "Roadmap one-pager: the accounting firm example",
+          "lanes": [
+            {
+              "tag": "Do first",
+              "title": "First project and guardrails",
+              "items": [
+                {
+                  "title": "Bank statement and receipt extraction",
+                  "detail": "The bookkeeping tool’s own feature plus a small workflow. Baseline: hours keyed per month-end. Stop rule on accuracy."
+                },
+                {
+                  "title": "AI use policy and training",
+                  "detail": "One page: approved tools, no client data anywhere else, every AI draft reviewed before it is sent."
+                }
+              ]
+            },
+            {
+              "tag": "Quick wins",
+              "title": "No AI needed",
+              "items": [
+                {
+                  "title": "Missing-document reminders",
+                  "detail": "Scheduled reminders in the practice management software."
+                },
+                {
+                  "title": "Engagement letter templates",
+                  "detail": "Templates and required fields in the current system, set up by the firm itself."
+                }
+              ]
+            },
+            {
+              "tag": "Investigate",
+              "title": "Trial before buying",
+              "items": [
+                {
+                  "title": "Drafts of routine client emails",
+                  "detail": "A short trial of the AI drafting in the firm’s office suite. An extra licence only if the trial justifies it."
+                }
+              ]
+            },
+            {
+              "tag": "Rejected",
+              "title": "Not now, with the reason",
+              "items": [
+                {
+                  "title": "Public chatbot answering tax questions",
+                  "detail": "High risk, and advice must stay with qualified staff. Revisit only as an internal tool that drafts answers for staff to check."
+                }
+              ]
+            }
+          ],
+          "note": "Illustrative deliverable built from the example and register on this page. In a real engagement every entry comes from your own processes and measured baselines."
+        }
+      ],
       content: [
         'This example is an illustration, not a client case. Take an accounting firm with 40 staff. Partners want to "use AI", several staff already paste client emails into a free chat assistant, and the firm pays for Microsoft 365 but has not switched on any AI features.',
         '1. **Inventory:** interviews and walk-throughs cover onboarding, bookkeeping, month-end, tax returns and client email. The free chat assistant use is found and logged.\n2. **Score:** twelve ideas are scored. Drafting replies to routine client emails and extracting data from bank statements and receipts score highest. An AI tax-advice chatbot for clients is dropped: high risk, and advice must stay with qualified staff.\n3. **Routes:** document extraction goes to an existing bookkeeping tool\'s feature plus a small workflow; email drafting is tested with the AI features in the firm\'s Microsoft 365 plan, and an extra licence is bought only if the trial justifies it; nothing is custom-built yet.\n4. **Guardrails:** a one-page AI use policy bans client data in unapproved tools, names the approved ones and says every AI draft is reviewed before it is sent. A training session covers it.\n5. **Roadmap and measure:** document extraction is first, with the current hours per month-end as the baseline and a stop rule if accuracy is below what staff accept.\n6. **First result:** the extraction workflow runs for one month-end, and the measured result decides the next step.',
@@ -396,7 +493,7 @@ export const aiStrategyAdvisory: ServiceContent = {
       type: 'grid',
       eyebrow: 'Our process',
       tone: 'paper',
-      heading: 'How an AI Strategy Engagement Works: Six Phases, Each With a Gate',
+      heading: 'How an AI Strategy Engagement Works, From Discovery to a Measured First Project',
       subheading:
         'We look at how work is actually done, not how the process document says it is done, and each phase ends with a decision you approve. How long each phase takes depends on your size, teams and availability, so the timeline is set in your proposal.',
       columns: ['Phase', 'What happens', 'What you receive', 'What you approve before the next phase'],
@@ -595,7 +692,7 @@ export const aiStrategyAdvisory: ServiceContent = {
       type: 'text',
       eyebrow: 'Not a fit',
       tone: 'ink',
-      heading: 'When We Are Not the Right Fit',
+      heading: 'When You Need a Large Consultancy, a Lawyer or No Strategy Yet',
       content: [
         'We would rather say no early than write a strategy nobody uses. We are probably not the right partner if:',
         '• **You need an enterprise AI transformation programme** across many countries and business units, with change management at scale. That is a job for a large consultancy.\n• **You want a report without any decision.** Our engagements end with choices, owners and a measured first project.\n• **The decision is already made.** If you know exactly which process to automate, skip strategy and go straight to the build, starting with the [free AI strategy audit](/free-automation-audit).\n• **You need legal advice.** We design AI use to fit data protection and sector rules, but legal opinions come from your lawyers.\n• **You want AI to replace professional judgment** in advice, diagnosis or decisions about people without review.',

@@ -593,8 +593,8 @@ export const aiThreeWayInvoiceMatching: BlogArticle = {
     },
   ],
   related: [
-    { href: '/services/business-process-automation', label: 'Business process automation' },
-    { href: '/services/ai-workflow-automation', label: 'AI workflow automation' },
+    { href: '/services/business-process-automation', label: 'Business process automation services' },
+    { href: '/services/ai-workflow-automation', label: 'AI workflow automation services' },
     { href: '/solutions/document-automation', label: 'Document automation' },
     { href: '/solutions/invoice-automation', label: 'Invoice automation' },
     { href: '/blog/document-extraction-accuracy', label: 'Document extraction accuracy' },

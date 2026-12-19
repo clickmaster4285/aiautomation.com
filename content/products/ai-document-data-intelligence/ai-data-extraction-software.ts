@@ -205,7 +205,7 @@ export const aiDataExtractionSoftware: ProductPageContent = {
     eyebrow: 'Capabilities',
     heading: 'What Our Automated Data Extraction Software Does',
     intro:
-      'Each build is shaped around the documents you receive and the systems the data has to reach, and is delivered as part of our [AI workflow automation](/services/ai-workflow-automation) service. These are the capabilities we combine, depending on where your data starts and where it needs to end up.',
+      'Each build is shaped around the documents you receive and the systems the data has to reach, and is delivered as part of our [AI workflow automation service](/services/ai-workflow-automation). These are the capabilities we combine, depending on where your data starts and where it needs to end up.',
     items: [
       { title: 'Multi-Source Capture', description: 'Documents and messages are picked up from email inboxes, web forms, uploads and cloud folders as soon as they arrive.' },
       { title: 'Field Extraction by Meaning', description: 'A language model or document AI service finds fields by what they mean rather than where they sit, across layouts from different senders.' },

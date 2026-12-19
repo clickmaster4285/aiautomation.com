@@ -518,7 +518,7 @@ export const aiAgentMemoryPersistentContext: BlogArticle = {
     },
   ],
   related: [
-    { href: '/services/ai-agent-development', label: 'AI agent development' },
+    { href: '/services/ai-agent-development', label: 'AI agent development services' },
     { href: '/services/custom-ai-development', label: 'Custom AI development' },
     { href: '/services/ai-knowledge-assistants', label: 'AI knowledge assistants' },
     { href: '/blog/rag-evaluation', label: 'RAG evaluation guide' },

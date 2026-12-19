@@ -522,7 +522,7 @@ export const duplicateInvoiceDetectionAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Monitor mode is an easy step to skip. It shows the real flag volume before anyone’s payments are held, and it gives you a baseline for every metric above. For a broader view of where this check fits among your other automations, our [business process automation](/services/business-process-automation) and [AI workflow automation](/services/ai-workflow-automation) services cover the end-to-end process.',
+          text: 'Monitor mode is an easy step to skip. It shows the real flag volume before anyone’s payments are held, and it gives you a baseline for every metric above. For a broader view of where this check fits among your other automations, our [business process automation](/services/business-process-automation) and [AI workflow automation services](/services/ai-workflow-automation) cover the end-to-end process.',
         },
       ],
     },

@@ -552,9 +552,9 @@ challenge: {
     },
     // Services this project used. Items without href stay plain text (no indexable page for them).
     related: [
-      { label: "AI voice agents", href: "/services/ai-voice-agents" },
+      { label: "AI voice agent development", href: "/services/ai-voice-agents" },
       { label: "AI lead generation", href: "/services/ai-lead-generation" },
-      { label: "AI chatbots", href: "/services/ai-chatbots" },
+      { label: "AI chatbot development", href: "/services/ai-chatbots" },
       { label: "AI voice agents for construction and trades" }
     ]
   },

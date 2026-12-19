@@ -487,9 +487,9 @@ export const healthcareAppointmentNoShowReduction: BlogArticle = {
     },
   ],
   related: [
-    { href: '/services/ai-voice-agents', label: 'AI voice agents' },
-    { href: '/services/ai-workflow-automation', label: 'AI workflow automation' },
-    { href: '/services/ai-chatbots', label: 'AI chatbots' },
+    { href: '/services/ai-voice-agents', label: 'AI voice agent development' },
+    { href: '/services/ai-workflow-automation', label: 'AI workflow automation services' },
+    { href: '/services/ai-chatbots', label: 'AI chatbot development' },
     { href: '/industries/ai-automation-for-healthcare', label: 'AI automation for healthcare' },
     { href: '/blog/ai-voice-agent-testing', label: 'AI voice agent testing' },
   ],

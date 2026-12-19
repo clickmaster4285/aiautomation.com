@@ -692,7 +692,7 @@ export const aiSalesCallQualityAssurance: BlogArticle = {
     },
   ],
   related: [
-    { href: '/services/ai-voice-agents', label: 'AI voice agents' },
+    { href: '/services/ai-voice-agents', label: 'AI voice agent development' },
     { href: '/services/ai-reporting-automation', label: 'AI reporting automation' },
     { href: '/solutions/crm-automation', label: 'CRM automation' },
     { href: '/blog/ai-voice-agent-testing', label: 'AI voice agent testing' },

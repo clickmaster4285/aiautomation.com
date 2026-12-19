@@ -559,7 +559,7 @@ export const supportTicketTriageAutomation: BlogArticle = {
     },
   ],
   related: [
-    { href: '/services/ai-agent-development', label: 'AI agent development' },
+    { href: '/services/ai-agent-development', label: 'AI agent development services' },
     { href: '/services/ai-chatbots', label: 'AI chatbot development' },
     { href: '/services/data-and-integration', label: 'Data and integration services' },
     { href: '/solutions/customer-support-automation', label: 'Customer support automation' },

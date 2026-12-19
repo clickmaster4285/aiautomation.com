@@ -663,7 +663,7 @@ export const ecommerceReturnsAutomation: BlogArticle = {
     },
   ],
   related: [
-    { href: '/services/ai-agent-development', label: 'AI agent development' },
+    { href: '/services/ai-agent-development', label: 'AI agent development services' },
     { href: '/solutions/customer-support-automation', label: 'Customer support automation' },
     { href: '/solutions/crm-automation', label: 'CRM automation' },
     { href: '/industries/ai-automation-for-ecommerce', label: 'AI automation for e-commerce' },

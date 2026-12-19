@@ -11,6 +11,8 @@
 import type { Section } from '@/content/type';
 import { RichText } from '@/components/solutions/sections/variants/RichText';
 import { Figure, SectionHeader, linkCls, toneText, type Tone } from './shared';
+import { ExampleSpec, ExampleStrip } from './PillarExample';
+import PillarVisuals from './PillarVisuals';
 
 type Block =
   | { kind: 'p'; lines: string[] }
@@ -71,6 +73,8 @@ export default function PillarProse({ section, marker, tone }: { section: Sectio
   return (
     <>
       <SectionHeader section={section} marker={marker} tone={tone} />
+
+      {section.example && <ExampleStrip example={section.example} tone={tone} />}
 
       <div className="space-y-12 md:space-y-14">
         {blocks.map((b, i) => {
@@ -162,6 +166,8 @@ export default function PillarProse({ section, marker, tone }: { section: Sectio
         })}
       </div>
 
+      {section.example && <ExampleSpec example={section.example} tone={tone} />}
+      {section.visuals && section.visuals.length > 0 && <PillarVisuals visuals={section.visuals} tone={tone} />}
       {section.figure && <Figure figure={section.figure} tone={tone} />}
     </>
   );
