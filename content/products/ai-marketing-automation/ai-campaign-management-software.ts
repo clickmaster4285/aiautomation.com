@@ -30,7 +30,7 @@ export const aiCampaignManagementSoftwareSeo: HubSeo = {
   path: AI_CAMPAIGN_MANAGEMENT_SOFTWARE_PATH,
   title: 'AI Campaign Management Software, Run Well | Clickmasters',
   description:
-    'AI campaign management software explained: one campaign record across tools, UTM naming, approvals with claims checks, launch checks and honest reporting.',
+    'AI campaign management software: one campaign record across tools, UTM naming, approvals with claims checks, launch checks and honest reporting.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI Marketing Automation', path: '/products/ai-marketing-automation' },

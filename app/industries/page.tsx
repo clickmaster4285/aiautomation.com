@@ -11,7 +11,7 @@ import HeroBreadcrumb from '@/components/shared/HeroBreadcrumb';
 import HeroCta from '@/components/shared/HeroCta';
 
 const heroDescription =
-  "Explore AI automation solutions for healthcare, finance and accounting, law firms, e-commerce, SaaS, real estate, and professional services. Automate intake, scheduling, documents, customer support, reporting, and routine workflows with systems designed around your industry's tools, processes, and compliance needs.";
+  "AI automation for healthcare, finance and accounting, law firms, e-commerce, SaaS, real estate and professional services. We automate intake, scheduling, documents, customer support, reporting and routine work. Each system fits your industry's tools, processes and compliance rules.";
 
 const industries = [
   {

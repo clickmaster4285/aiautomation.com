@@ -71,7 +71,7 @@ export const howToScopeAnAiProject: BlogArticle = {
           type: 'figure',
           src: `${IMG}/brief-sections-1920.webp`,
           srcSet: srcSet('brief-sections'),
-          alt: 'The ten sections of a one-page AI project brief, grouped into the job (task, users, examples), the bar (measure and pass mark, cost of a wrong answer), the boundaries (data, systems, out of scope) and after launch (running costs and model changes, ownership and stop rule)',
+          alt: 'The ten sections of a one-page AI project brief: grouped into the job (task, users, examples), the bar (measure and pass mark, cost of a wrong answer), the boundaries (data, systems, out of scope) and after launch (running costs and model changes, ownership and stop rule)',
           width: 1920,
           height: 3096,
         },

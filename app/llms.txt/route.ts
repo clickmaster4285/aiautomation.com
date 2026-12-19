@@ -3,7 +3,7 @@
 // with each deploy. The company description is the one used in the Organization schema.
 import { canonicalUrl } from '@/lib/canonical';
 import { organizationNode } from '@/lib/organization';
-import { COMPANY_FACTS_LINE } from '@/lib/company-facts';
+import { COMPANY_FACTS, COMPANY_FACTS_LINE } from '@/lib/company-facts';
 import { PHONES, SALES_EMAIL, SITE_NAME } from '@/lib/site-contact';
 import { allServices, getServiceBySlug } from '@/content/services/index';
 import { blogArticles } from '@/content/blog';
@@ -45,6 +45,8 @@ export async function GET() {
     `# ${SITE_NAME}`,
     '',
     `> ${organizationNode().description} ${COMPANY_FACTS_LINE}`,
+    '',
+    `Clickmasters AI Automation is the AI automation practice of Clickmasters (${COMPANY_FACTS.parentUrl}), a ${COMPANY_FACTS.agencyType} founded by ${COMPANY_FACTS.founder.name} in ${COMPANY_FACTS.foundingYear}. Guides are written by ${COMPANY_FACTS.founder.name}, ${COMPANY_FACTS.founder.jobTitle}. Other Clickmasters practices, with their own services: ${COMPANY_FACTS.sisterPractices.map((p) => `${p.label} (${p.url}, ${p.focus})`).join('; ')}.`,
     '',
     `Contact: ${SALES_EMAIL}, ${PHONES.map((p) => p.display).join(', ')}. Book a free automation audit: ${canonicalUrl('/free-automation-audit')}`,
     '',

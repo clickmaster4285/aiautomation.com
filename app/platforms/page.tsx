@@ -171,8 +171,8 @@ export default function PlatformsClient() {
                   variants={heroIn}
                   className="max-w-2xl text-lg leading-relaxed text-muted-foreground md:text-xl"
                 >
-                  We build and maintain automations on Zapier, Make, n8n, HubSpot, GoHighLevel and Airtable, and connect
-                  them to Salesforce or any tool with an API. No rip-and-replace: your workflows run on the stack your
+                  We build and maintain automations on Zapier, Make, n8n, HubSpot, GoHighLevel and Airtable. We also connect
+                  them to Salesforce or any tool with an API. Nothing is ripped out: your workflows run on the tools your
                   team already knows.
                 </motion.p>
                 <motion.div variants={heroIn}>

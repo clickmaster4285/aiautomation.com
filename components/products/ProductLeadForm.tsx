@@ -101,17 +101,18 @@ export default function ProductLeadForm({
       <div className="relative rounded-2xl border border-white/70 bg-white/40 backdrop-blur-xl shadow-xl shadow-black/5 p-6 md:p-8">
         <div className="mb-6">
           <p className="eyebrow text-[11px] text-brand mb-2">Free audit</p>
-          <h2 className={`display leading-tight text-ink ${hero ? 'text-xl md:text-2xl' : 'text-2xl md:text-3xl'}`}>
-            {hero ? (
-              <>
-                Get your free <span className="display-italic text-brand">{offer}</span>
-              </>
-            ) : (
-              <>
-                See what {product} could <span className="display-italic text-brand">do for you</span>
-              </>
-            )}
-          </h2>
+          {/* The hero card sits beside the H1 on 300+ pages. Its title is a form label, not a content section, so it is
+              a styled paragraph: as an H2 it became every page's first H2 and repeated the same string site-wide. The
+              mid-page card is a real section of the page and keeps its H2. */}
+          {hero ? (
+            <p className="display leading-tight text-ink text-xl md:text-2xl">
+              Get your free <span className="display-italic text-brand">{offer}</span>
+            </p>
+          ) : (
+            <h2 className="display leading-tight text-ink text-2xl md:text-3xl">
+              See what {product} could <span className="display-italic text-brand">do for you</span>
+            </h2>
+          )}
           <p className="mt-1 text-xs md:text-sm text-muted-foreground">
             {hero
               ? 'No pitch. We contact you to arrange a free 30-minute call about one process.'

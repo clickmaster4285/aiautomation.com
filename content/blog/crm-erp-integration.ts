@@ -16,7 +16,7 @@ const srcSet = (name: string) => `${IMG}/${name}-960.webp 960w, ${IMG}/${name}-1
 
 export const crmErpIntegration: BlogArticle = {
   slug: 'crm-erp-integration',
-  title: 'CRM and ERP Integration: How to Connect Them | Clickmasters',
+  title: 'CRM and ERP Integration: A Practical Guide | Clickmasters',
   metaDescription:
     'CRM and ERP integration explained: which system owns which data, one-way or two-way sync, timing, the ways to connect them, and how to plan for failures.',
   keywords:

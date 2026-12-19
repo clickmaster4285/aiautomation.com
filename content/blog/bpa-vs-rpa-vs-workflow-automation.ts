@@ -18,7 +18,7 @@ const srcSet = (name: string) => `${IMG}/${name}-960.webp 960w, ${IMG}/${name}-1
 
 export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
   slug: 'bpa-vs-rpa-vs-workflow-automation',
-  title: 'BPA vs RPA vs Workflow Automation, Explained | Clickmasters',
+  title: 'BPA vs RPA vs Workflow Automation Explained | Clickmasters',
   metaDescription:
     'BPA vs RPA vs workflow automation, explained with one process built three ways, a decision table by situation, and how each is billed and maintained.',
   keywords:

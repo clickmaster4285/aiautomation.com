@@ -1,9 +1,9 @@
 'use client';
 
 import { Button } from '@/components/ui/button';
-import { ArrowRight, CheckCircle2, Send } from 'lucide-react';
+import { ArrowRight, CheckCircle2 } from 'lucide-react';
 import { m as motion, Variants } from 'framer-motion';
-import { useState } from 'react';
+import ProductLeadForm from '@/components/products/ProductLeadForm';
 import { Section } from '@/content/type';
 import { fadeInUp, heroFadeInUp, heroStaggerContainer } from '../services/Shared/animation';
 import Link from 'next/link';
@@ -13,15 +13,6 @@ interface HeroProps {
 }
 
 export default function Hero({ section }: HeroProps) {
-  const [formState, setFormState] = useState({
-    name: '',
-    email: '',
-    company: '',
-    message: '',
-  });
-  const [isSubmitted, setIsSubmitted] = useState(false);
-  const [isSubmitting, setIsSubmitting] = useState(false);
-
   const heading = section.heading || 'AI Automation Agency';
   const subheading = section.subheading || '';
   const stats = (section.stats || []).filter((stat) => {
@@ -57,22 +48,6 @@ export default function Hero({ section }: HeroProps) {
   };
 
   const highlightWords = ['Automation'];
-
-  const handleFormChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
-  ) => {
-    setFormState({ ...formState, [e.target.name]: e.target.value });
-  };
-
-  const handleFormSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    setIsSubmitting(true);
-    await new Promise(resolve => setTimeout(resolve, 1200));
-    setIsSubmitting(false);
-    setIsSubmitted(true);
-    setTimeout(() => setIsSubmitted(false), 4000);
-    setFormState({ name: '', email: '', company: '', message: '' });
-  };
 
   return (
     <section className="relative bg-black">
@@ -194,149 +169,12 @@ export default function Hero({ section }: HeroProps) {
             {/* Trust badge */}
           </motion.div>
 
-          {/* ==================== RIGHT — CONTACT FORM ==================== */}
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
-            className="lg:col-span-5 w-full flex"
-          >
-            <div className="w-full flex flex-col border border-white/10 bg-white/[0.02] p-6 sm:p-8">
-              <div className="mb-8">
-                <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight">
-                  Get a Free Consultation
-                </h2>
-                <p className="text-xs sm:text-sm text-gray-400 mt-2">
-                  Tell us about your project. We will respond within 24 hours.
-                </p>
-              </div>
-
-              {isSubmitted ? (
-                <motion.div
-                  initial={{ opacity: 0, scale: 0.95 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  className="flex flex-1 flex-col items-center justify-center py-16 text-center"
-                >
-                  <div className="flex h-14 w-14 items-center justify-center rounded-full bg-brand/10 text-brand mb-4">
-                    <CheckCircle2 className="h-7 w-7" />
-                  </div>
-                  <h4 className="text-lg font-semibold text-white mb-1">
-                    Message Sent
-                  </h4>
-                  <p className="text-sm text-gray-400">
-                    We will be in touch shortly.
-                  </p>
-                </motion.div>
-              ) : (
-                <form
-                  onSubmit={handleFormSubmit}
-                  className="flex flex-1 flex-col space-y-5"
-                >
-                  <div className="grid sm:grid-cols-2 gap-4">
-                    <div>
-                      <label
-                        htmlFor="hero-name"
-                        className="block text-[10px] font-semibold text-gray-400 mb-2 uppercase tracking-wider"
-                      >
-                        Name
-                      </label>
-                      <input
-                        id="hero-name"
-                        name="name"
-                        type="text"
-                        required
-                        value={formState.name}
-                        onChange={handleFormChange}
-                        placeholder="John Doe"
-                        className="w-full border border-white/10 bg-transparent px-4 py-3 text-sm text-white placeholder:text-gray-600 focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand/40 transition-all"
-                      />
-                    </div>
-                    <div>
-                      <label
-                        htmlFor="hero-email"
-                        className="block text-[10px] font-semibold text-gray-400 mb-2 uppercase tracking-wider"
-                      >
-                        Email
-                      </label>
-                      <input
-                        id="hero-email"
-                        name="email"
-                        type="email"
-                        required
-                        value={formState.email}
-                        onChange={handleFormChange}
-                        placeholder="john@company.com"
-                        className="w-full border border-white/10 bg-transparent px-4 py-3 text-sm text-white placeholder:text-gray-600 focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand/40 transition-all"
-                      />
-                    </div>
-                  </div>
-
-                  <div>
-                    <label
-                      htmlFor="hero-company"
-                      className="block text-[10px] font-semibold text-gray-400 mb-2 uppercase tracking-wider"
-                    >
-                      Company
-                    </label>
-                    <input
-                      id="hero-company"
-                      name="company"
-                      type="text"
-                      value={formState.company}
-                      onChange={handleFormChange}
-                      placeholder="Acme Inc."
-                      className="w-full border border-white/10 bg-transparent px-4 py-3 text-sm text-white placeholder:text-gray-600 focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand/40 transition-all"
-                    />
-                  </div>
-
-                  <div className="flex-1 flex flex-col">
-                    <label
-                      htmlFor="hero-message"
-                      className="block text-[10px] font-semibold text-gray-400 mb-2 uppercase tracking-wider"
-                    >
-                      Project Details
-                    </label>
-                    <textarea
-                      id="hero-message"
-                      name="message"
-                      required
-                      rows={5}
-                      value={formState.message}
-                      onChange={handleFormChange}
-                      placeholder="Tell us what you're looking to build..."
-                      className="w-full flex-1 min-h-[120px] border border-white/10 bg-transparent px-4 py-3 text-sm text-white placeholder:text-gray-600 focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand/40 transition-all resize-none"
-                    />
-                  </div>
-
-                  <button
-                    type="submit"
-                    disabled={isSubmitting}
-                    className="w-full inline-flex items-center justify-center gap-2 bg-brand hover:bg-brand/90 disabled:opacity-60 disabled:cursor-not-allowed text-white text-sm px-6 py-3.5 transition-all duration-300 font-medium group"
-                  >
-                    {isSubmitting ? (
-                      <>
-                        <span className="h-3.5 w-3.5 border-2 border-white/30 border-t-white rounded-full animate-spin" />
-                        Sending...
-                      </>
-                    ) : (
-                      <>
-                        Send Message
-                        <Send className="h-3.5 w-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"
-                        />
-                      </>
-                    )}
-                  </button>
-
-                  <p className="text-[10px] text-center text-gray-500">
-                    By submitting, you agree to our{' '}
-                    <Link href="/privacy-policy" className="text-brand hover:underline">
-                      Privacy Policy
-                    </Link>
-                  </p>
-                </form>
-              )}
-            </div>
-          </motion.div>
+          {/* ==================== RIGHT — LEAD FORM ==================== */}
+          {/* The site-wide working lead form (posts to the CRM, fires generate_lead). It replaced a simulated
+              submit that showed "Message Sent" without sending anything and promised an unconfirmed 24-hour reply. */}
+          <div className="lg:col-span-5 w-full flex">
+            <ProductLeadForm product={heading} variant="hero" />
+          </div>
 
         </div>
       </div>

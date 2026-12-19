@@ -103,7 +103,7 @@ export const duplicateInvoiceDetectionAutomation: BlogArticle = {
       ],
     },
     {
-      heading: 'Why duplicate payments in accounts payable slip past exact-match checks',
+      heading: 'Why duplicate payments in accounts payable slip past exact matches',
       blocks: [
         {
           type: 'p',

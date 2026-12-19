@@ -485,7 +485,7 @@ export const makeAutomationService: ServiceContent = {
       tone: 'ink',
       heading: 'Build It Yourself, Hire a Freelancer, or Work With Clickmasters',
       subheading:
-        'Three common routes to Make automation. Make also lists partners in its own directory.',
+        'Three common routes to Make automation. Make also lists partners in its own directory; Clickmasters is not currently listed there.',
       columns: ['Route', 'Strengths', 'Trade-offs'],
       items: [
         {

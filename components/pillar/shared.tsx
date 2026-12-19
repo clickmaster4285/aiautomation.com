@@ -3,6 +3,7 @@
 // homepage-style section header (label row + display heading with italic brand tail + subheading).
 import type { Section } from '@/content/type';
 import { SectionLabel, splitHeading } from '@/components/landingPage/Shared';
+import { splitAlt } from '@/lib/figure-alt';
 
 export type Tone = 'paper' | 'secondary' | 'ink';
 
@@ -84,17 +85,6 @@ export function SectionHeader({
   );
 }
 
-/**
- * Diagram alt texts are written as "Short name: full description of every box". Alt text over about
- * 100 characters is hard to listen to and flagged by crawlers, so the image gets the short name and the
- * full description stays on the page as a text version under the diagram (same words, nothing hidden).
- */
-function splitAlt(alt: string): { short: string; long?: string } {
-  if (alt.length <= 100) return { short: alt };
-  const i = alt.indexOf(': ');
-  if (i > 0 && i <= 100) return { short: alt.slice(0, i), long: alt };
-  return { short: alt };
-}
 
 /** Full-width diagram. Served as-is (no next/image re-encoding) so its text stays sharp. */
 export function Figure({ figure, tone }: { figure: NonNullable<Section['figure']>; tone: Tone }) {

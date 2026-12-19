@@ -24,7 +24,7 @@ const fig = (file: string, alt: string, height: number, caption?: string) => ({
   caption,
 });
 
-const TITLE = 'AI Workflow Automation Examples and Use Cases | Clickmasters';
+const TITLE = 'AI Workflow Automation: Examples, Use Cases | Clickmasters';
 const DESCRIPTION =
   'AI workflow automation explained with worked examples by team: what AI steps do, where rules are better, where a person decides, and how to test it safely.';
 

@@ -18,7 +18,7 @@ const title = 'AI Automation Products for Business Teams | Clickmasters';
 const description =
   'Explore AI automation products for sales, support, marketing, HR, finance, e-commerce and AI agents—built around your existing tools and workflows.';
 const heroDescription =
-  'Find AI automation products for sales, customer support, marketing, HR, finance, e-commerce, document processing, and AI agents. Built around your existing software, these solutions reduce repetitive work, improve response times, and help your team scale.';
+  'AI automation products for sales, customer support, marketing, HR, finance, e-commerce, document processing and AI agents. Each one works with the software you already use. They cut repetitive work, speed up replies and help your team grow.';
 
 export const metadata: Metadata = withSocialDefaults({
   title,

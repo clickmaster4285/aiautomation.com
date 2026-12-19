@@ -10,8 +10,8 @@
 // /services/ai-automation (linked from the intro, the what-it-does section and the closing section).
 // Evidence rules: no statistics, market figures, client names, outcomes or prices. Every claim describes how agencies
 // generally work or how Clickmasters works as stated elsewhere on the site (own accounts, documentation handed over,
-// free audit, written quote, platform costs paid directly). No named author: none confirmed by the owner yet, so the
-// byline is the team (owner decision open, see reports/final-ai-automation-seo-roadmap-audit.md).
+// free audit, written quote, platform costs paid directly). Author: the founder, by default (owner decision of
+// 19 Dec 2026, see content/blog/types.ts).
 import type { BlogArticle } from './types';
 
 export const whatIsAnAiAutomationAgency: BlogArticle = {

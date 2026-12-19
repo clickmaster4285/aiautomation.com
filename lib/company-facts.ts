@@ -16,6 +16,30 @@ export const COMPANY_FACTS = {
   /** Parent agency. */
   parentName: "Clickmasters",
   parentUrl: "https://clickmasters.pk/",
+  /** The @id clickmasters.pk gives its own Organization node (checked 19 Dec 2026), so the nodes join up. */
+  parentId: "https://clickmasters.pk#Organization",
+  /**
+   * The other specialist practices of the same parent. Owner-confirmed on 19 Dec 2026. Each has its own
+   * site and services; this site does not offer their services. `id` is the @id each site gives its own
+   * Organization node, and `name` is the name that node uses (both checked 19 Dec 2026).
+   */
+  sisterPractices: [
+    {
+      name: "Clickmasters Blockchain Technologies",
+      label: "Clickmasters Blockchain Technologies",
+      url: "https://clickmastersblockchaintechnologies.com/",
+      id: "https://clickmastersblockchaintechnologies.com/#organization",
+      focus: "blockchain and smart contract development",
+    },
+    {
+      name: "ClickMasters Artificial Intelligence Company",
+      /** Visible spelling follows the site-wide brand rule ("Clickmasters"). */
+      label: "Clickmasters Artificial Intelligence Company",
+      url: "https://clickmastersartificialintelligencecompany.co.uk/",
+      id: "https://clickmastersartificialintelligencecompany.co.uk/#organization",
+      focus: "AI software development for UK businesses",
+    },
+  ],
   /**
    * The parent agency's own public profiles and office address, as clickmasters.pk publishes them
    * (its footer links and its own Organization JSON-LD), each URL checked on 18 Dec 2026 (HTTP 200).
@@ -37,7 +61,18 @@ export const COMPANY_FACTS = {
     postalCode: "45710",
     addressCountry: "PK",
   },
-  founder: { name: "Amjad Khan", jobTitle: "Founder and CEO" },
+  /**
+   * Also the named author of the code-owned blog posts (owner decision, 19 Dec 2026). No personal profile
+   * URL has been supplied, so the profile is the founder section of /about. Add a LinkedIn URL to sameAs
+   * only when the owner gives it.
+   */
+  founder: {
+    name: "Amjad Khan",
+    jobTitle: "Founder and CEO",
+    profilePath: "/about#founder",
+    image: "/images/founder.jpg",
+    sameAs: [] as string[],
+  },
 
   /** The one description of the parent agency. Use it everywhere the agency is described. */
   agencyType: "digital marketing and software agency",

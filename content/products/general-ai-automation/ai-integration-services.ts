@@ -432,7 +432,7 @@ export const aiIntegrationServices: ProductPageContent = {
 
   cta: {
     bandHeading: 'Connect AI to the systems you rely on',
-    heading: 'Connect AI to the Systems You Rely On',
+    heading: 'Plan a Safe AI Integration for One Task',
     description:
       'Book a free automation audit and we will look at one task, the systems it touches and what a safe integration would need.',
     primary: { text: 'Book a Free Automation Audit', href: '/free-automation-audit' },

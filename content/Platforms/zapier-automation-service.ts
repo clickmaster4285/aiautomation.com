@@ -425,7 +425,7 @@ export const zapierAutomationService: ServiceContent = {
       tone: 'ink',
       heading: 'Build It Yourself, Hire a Freelancer, or Work With Clickmasters',
       subheading:
-        'Three common routes to Zapier automation. Zapier also lists independent partners in its own directory.',
+        'Three common routes to Zapier automation. Zapier also lists independent partners in its own directory; Clickmasters is not currently listed there.',
       columns: ['Route', 'Strengths', 'Trade-offs'],
       items: [
         {

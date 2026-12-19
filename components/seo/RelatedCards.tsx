@@ -1,21 +1,17 @@
 // components/seo/RelatedCards.tsx
 // The one "related pages" card grid used site-wide: products, solutions ("Explore other solutions"),
 // industries, services and CMS/blog pages. Design comes from the product pages.
+// Stays a client component on purpose: its props (title, description, href) serialize more compactly
+// than the rendered card tree a server component would put in the RSC payload (measured 19 Dec: +5 to 9 KB
+// HTML per page as a server component). Cards fade in through the CSS .reveal scroll animation
+// (app/globals.css) instead of framer-motion, so hydration attaches no observers or animation state.
 'use client';
 
 import Link from 'next/link';
-import { m as motion } from 'framer-motion';
 import { isNoindexHref } from '@/lib/solution-indexing';
 import { SectionLabel, splitHeading } from '@/components/landingPage/Shared';
 
 export type RelatedCardItem = { title: string; description?: string; href: string };
-
-const fadeUp = (i = 0) => ({
-  initial: { opacity: 0, y: 20 },
-  whileInView: { opacity: 1, y: 0 },
-  viewport: { once: true },
-  transition: { delay: i * 0.05 },
-});
 
 export function RelatedCards({
   eyebrow = 'Explore more',
@@ -50,8 +46,8 @@ export function RelatedCards({
           {intro && <p className="text-sm md:text-base text-muted-foreground md:text-right md:self-end">{intro}</p>}
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-border border border-border">
-          {unique.map((r, i) => (
-            <motion.div key={r.href} {...fadeUp(i)}>
+          {unique.map((r) => (
+            <div key={r.href} className="reveal">
               {isNoindexHref(r.href) ? (
                 // Noindex pages (for-<industry>) are named but not linked, so no internal link points at them.
                 <div className="block h-full bg-paper p-6 md:p-8">
@@ -70,7 +66,7 @@ export function RelatedCards({
                   </span>
                 </Link>
               )}
-            </motion.div>
+            </div>
           ))}
           {Array.from({ length: padSm }, (_, i) => (
             <div key={`sm${i}`} aria-hidden="true" className="hidden sm:block lg:hidden bg-paper" />

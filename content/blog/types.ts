@@ -42,8 +42,8 @@ export interface BlogArticle {
   dateModified: string;
   /**
    * The person who wrote the post, shown in the byline and as a schema.org Person. Only set it to the
-   * real author. Without it the byline reads "the Clickmasters automation team" and the schema author
-   * is the Organization.
+   * real author. Without it the author is the founder, Amjad Khan (owner decision, 19 Dec 2026), whose
+   * byline links to /about#founder and whose Person node is founderNode() in lib/organization.ts.
    */
   author?: { name: string; jobTitle?: string; url?: string };
   readMinutes: number;

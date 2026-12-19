@@ -38,7 +38,7 @@ export const AI_RESUME_SCREENING_SOFTWARE_PATH = '/products/ai-hr-recruitment/ai
 export const aiResumeScreeningSoftwareSeo: HubSeo = {
   name: 'AI Resume Screening Software',
   path: AI_RESUME_SCREENING_SOFTWARE_PATH,
-  title: 'AI Resume Screening Software: A Buyer’s Guide | Clickmasters',
+  title: 'AI Resume Screening Software: Buyer’s Guide | Clickmasters',
   description:
     'What AI resume screening software really does: scoring, ranking, knockouts and parsing, the law and bias research, and a workflow where people decide.',
   crumbs: [

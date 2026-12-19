@@ -38,7 +38,7 @@ export const AI_PRODUCT_RECOMMENDATION_SOFTWARE_PATH =
 export const aiProductRecommendationSoftwareSeo: HubSeo = {
   name: 'AI Product Recommendation Software',
   path: AI_PRODUCT_RECOMMENDATION_SOFTWARE_PATH,
-  title: 'AI Product Recommendation Software for Stores | Clickmasters',
+  title: 'AI Product Recommendations for Online Stores | Clickmasters',
   description:
     'AI product recommendation software for small stores: built-in vs apps vs email, cold start, merchandising rules, placement, honest measurement and consent.',
   crumbs: [
