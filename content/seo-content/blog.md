@@ -51,3 +51,4 @@ https://clickmastersaiautomation.com/blog/ai-supplier-quote-comparison-automatio
 https://clickmastersaiautomation.com/blog/supplier-statement-reconciliation-automation
 https://clickmastersaiautomation.com/blog/chargeback-dispute-automation
 https://clickmastersaiautomation.com/blog/shipment-exception-management-automation
+https://clickmastersaiautomation.com/blog/warranty-claim-automation
