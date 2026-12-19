@@ -112,14 +112,14 @@ export const aiChatbotAutomation: ServiceContent = {
           title: 'AI agent',
           columns: [
             'Works towards a goal over several steps, choosing which tools to use across your systems',
-            'See [AI agent development](/services/ai-agent-development)',
+            'See [AI agent development services](/services/ai-agent-development)',
           ],
         },
         {
           title: 'Workflow automation',
           columns: [
             'Follows fixed steps you define, with no conversation, such as routing a form or syncing records',
-            'See [AI workflow automation](/services/ai-workflow-automation)',
+            'See [AI workflow automation services](/services/ai-workflow-automation)',
           ],
         },
       ],
@@ -607,7 +607,7 @@ export const aiChatbotAutomation: ServiceContent = {
       tone: 'secondary',
       heading: 'Related Services and Guides',
       content: [
-        '• **The wider service:** [AI agents and assistants](/services/ai-agents-and-assistants), and its other parts: [AI voice agents](/services/ai-voice-agents), [AI knowledge assistants](/services/ai-knowledge-assistants), [AI agent development](/services/ai-agent-development) and [customer support automation](/solutions/customer-support-automation).\n• **Growth:** [AI lead generation services](/services/ai-lead-generation) and [appointment booking automation](/solutions/appointment-booking-automation).\n• **Software:** [AI chatbot software](/products/ai-customer-support/ai-chatbot-software), [AI customer service automation](/products/ai-customer-support/ai-customer-service-automation), [AI virtual assistant](/products/ai-customer-support/ai-virtual-assistant) and [AI shopping assistant](/products/ai-ecommerce-automation/ai-shopping-assistant).\n• **Ready-made workflows:** [AI chatbots](/solutions/ai-chatbots).\n• **Proof and guides:** [AI receptionist case study](/case-studies/ai-receptionist-lead-response-automation), [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation), [AI agents vs AI assistants](/blog/ai-agents-vs-ai-assistants), [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make) and [AI chatbot testing](/blog/ai-chatbot-testing).',
+        '• **The wider service:** [AI agents and assistants](/services/ai-agents-and-assistants), and its other parts: [AI voice agents](/services/ai-voice-agents), [AI knowledge assistants](/services/ai-knowledge-assistants), [AI agent development services](/services/ai-agent-development) and [customer support automation](/solutions/customer-support-automation).\n• **Growth:** [AI lead generation services](/services/ai-lead-generation) and [appointment booking automation](/solutions/appointment-booking-automation).\n• **Software:** [AI chatbot software](/products/ai-customer-support/ai-chatbot-software), [AI customer service automation](/products/ai-customer-support/ai-customer-service-automation), [AI virtual assistant](/products/ai-customer-support/ai-virtual-assistant) and [AI shopping assistant](/products/ai-ecommerce-automation/ai-shopping-assistant).\n• **Ready-made workflows:** [AI chatbots](/solutions/ai-chatbots).\n• **Proof and guides:** [AI receptionist case study](/case-studies/ai-receptionist-lead-response-automation), [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation), [AI agents vs AI assistants](/blog/ai-agents-vs-ai-assistants), [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make) and [AI chatbot testing](/blog/ai-chatbot-testing).',
       ],
     },
 

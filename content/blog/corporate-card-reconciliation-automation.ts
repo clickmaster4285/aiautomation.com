@@ -411,7 +411,7 @@ export const corporateCardReconciliationAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Clickmasters builds this kind of workflow around the card platforms and accounting systems you already use; we are not an accounting software provider, and we do not audit or certify financial records. Our [AI automation for finance and accounting](/industries/ai-automation-for-finance-accounting) page shows where it fits in the wider finance function. The build draws on our [AI workflow automation](/services/ai-workflow-automation) for routing and approvals, [data and integration](/services/data-and-integration) for feeds and syncs, and [business process automation](/services/business-process-automation) for the end-to-end process. To find out whether your card process is a good first candidate, book a [free automation audit](/free-automation-audit).',
+          text: 'Clickmasters builds this kind of workflow around the card platforms and accounting systems you already use; we are not an accounting software provider, and we do not audit or certify financial records. Our [AI automation for finance and accounting](/industries/ai-automation-for-finance-accounting) page shows where it fits in the wider finance function. The build draws on our [AI workflow automation](/services/ai-workflow-automation) for routing and approvals, [data and integration](/services/data-and-integration) for feeds and syncs, and [business process automation services](/services/business-process-automation) for the end-to-end process. To find out whether your card process is a good first candidate, book a [free automation audit](/free-automation-audit).',
         },
       ],
     },

@@ -184,7 +184,7 @@ export const roboticProcessAutomation: ServiceContent = {
         {
           title: 'Contact center after-call work',
           columns: [
-            'An attended bot, started by the agent, gathers account details into one view and writes the confirmed call outcome into each system. It never speaks to customers; for that, see [AI voice agents](/services/ai-voice-agents).',
+            'An attended bot, started by the agent, gathers account details into one view and writes the confirmed call outcome into each system. It never speaks to customers; for that, see [AI voice agent development](/services/ai-voice-agents).',
             'The conversation itself, and refunds or credits.',
           ],
         },
@@ -339,7 +339,7 @@ export const roboticProcessAutomation: ServiceContent = {
         },
         {
           title: 'AI workflow automation',
-          columns: ['Reading or writing language within a defined workflow. See [AI workflow automation](/services/ai-workflow-automation)', 'Probabilistic: outputs need checks and low-confidence results go to a person'],
+          columns: ['Reading or writing language within a defined workflow. See [AI workflow automation services](/services/ai-workflow-automation)', 'Probabilistic: outputs need checks and low-confidence results go to a person'],
         },
         {
           title: 'Intelligent document processing',
@@ -347,7 +347,7 @@ export const roboticProcessAutomation: ServiceContent = {
         },
         {
           title: 'AI agents',
-          columns: ['Varied multi-step tasks that need some judgment. See [AI agent development](/services/ai-agent-development)', 'The least predictable option. Needs tight permissions and logging'],
+          columns: ['Varied multi-step tasks that need some judgment. See [AI agent development services](/services/ai-agent-development)', 'The least predictable option. Needs tight permissions and logging'],
         },
       ],
     },
@@ -509,7 +509,7 @@ export const roboticProcessAutomation: ServiceContent = {
       tone: 'paper',
       heading: 'Related Services and Guides',
       content: [
-        '• **The wider service:** [AI process automation services](/services/ai-automation), [business process automation services](/services/business-process-automation), [AI workflow automation](/services/ai-workflow-automation) and [AI reporting automation](/services/ai-reporting-automation).\n• **Other AI services:** [data and integration services](/services/data-and-integration), [AI agent development](/services/ai-agent-development), [custom AI development](/services/custom-ai-development), and [AI strategy consulting](/services/ai-strategy-advisory) to rank candidate processes before choosing between bots, integrations and AI.\n• **Documents:** [AI data extraction software](/products/ai-document-data-intelligence/ai-data-extraction-software) and [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing).\n• **By industry:** [finance and accounting](/industries/ai-automation-for-finance-accounting), [healthcare](/industries/ai-automation-for-healthcare) and [e-commerce](/industries/ai-automation-for-ecommerce).\n• **Guides:** [processes suitable for RPA](/blog/processes-suitable-for-rpa), [BPA vs RPA vs workflow automation](/blog/bpa-vs-rpa-vs-workflow-automation) and [how to automate a business process](/blog/how-to-automate-a-business-process).\n• **About us:** [how we work](/about), or [contact the team](/contact) with a question.',
+        '• **The wider service:** [AI process automation services](/services/ai-automation), [business process automation services](/services/business-process-automation), [AI workflow automation services](/services/ai-workflow-automation) and [AI reporting automation](/services/ai-reporting-automation).\n• **Other AI services:** [data and integration services](/services/data-and-integration), [AI agent development services](/services/ai-agent-development), [custom AI development](/services/custom-ai-development), and [AI strategy consulting](/services/ai-strategy-advisory) to rank candidate processes before choosing between bots, integrations and AI.\n• **Documents:** [AI data extraction software](/products/ai-document-data-intelligence/ai-data-extraction-software) and [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing).\n• **By industry:** [finance and accounting](/industries/ai-automation-for-finance-accounting), [healthcare](/industries/ai-automation-for-healthcare) and [e-commerce](/industries/ai-automation-for-ecommerce).\n• **Guides:** [processes suitable for RPA](/blog/processes-suitable-for-rpa), [BPA vs RPA vs workflow automation](/blog/bpa-vs-rpa-vs-workflow-automation) and [how to automate a business process](/blog/how-to-automate-a-business-process).\n• **About us:** [how we work](/about), or [contact the team](/contact) with a question.',
       ],
     },
 

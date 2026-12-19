@@ -720,7 +720,7 @@ export const aiWorkflowAutomation: ServiceContent = {
       heading: 'When to Use an Agent, a Chatbot or a Specialist Instead',
       content: [
         'We would rather say no early than build a workflow you cannot trust. Beyond workflows that fail the five questions above, we are probably not the right partner if:',
-        '• **You want AI to run the business unsupervised.** We build workflows where people approve what matters. Fully autonomous agents need a different conversation; see [AI agent development](/services/ai-agent-development).\n• **You need a large ERP or CRM implementation.** We automate around the systems you have; replacing a core platform needs a specialist implementation partner.\n• **You want a chatbot that talks with your customers.** That is a conversation rather than a workflow; see [AI chatbot development services](/services/ai-chatbots).\n• **You want messages sent to people who have not agreed to receive them.** We will not build that.',
+        '• **You want AI to run the business unsupervised.** We build workflows where people approve what matters. Fully autonomous agents need a different conversation; see [AI agent development services](/services/ai-agent-development).\n• **You need a large ERP or CRM implementation.** We automate around the systems you have; replacing a core platform needs a specialist implementation partner.\n• **You want a chatbot that talks with your customers.** That is a conversation rather than a workflow; see [AI chatbot development services](/services/ai-chatbots).\n• **You want messages sent to people who have not agreed to receive them.** We will not build that.',
       ],
     },
 

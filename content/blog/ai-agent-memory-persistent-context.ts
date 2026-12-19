@@ -470,7 +470,7 @@ export const aiAgentMemoryPersistentContext: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Clickmasters, founded in 2022, has delivered 1,000+ projects. Planning an agent that must remember customers or cases? Our [AI agent development](/services/ai-agent-development) team can help you decide what to store, connect it to your systems and test it. Not sure you need an agent? Start with the [difference between AI agents and AI assistants](/blog/ai-agents-vs-ai-assistants), or compare chat, voice and knowledge options in our [AI agents and assistants](/services/ai-agents-and-assistants) overview. Customer-facing chat is covered by our [AI chatbot](/services/ai-chatbots) service.',
+          text: 'Clickmasters, founded in 2022, has delivered 1,000+ projects. Planning an agent that must remember customers or cases? Our [AI agent development](/services/ai-agent-development) team can help you decide what to store, connect it to your systems and test it. Not sure you need an agent? Start with the [difference between AI agents and AI assistants](/blog/ai-agents-vs-ai-assistants), or compare chat, voice and knowledge options in our [AI agents and assistants](/services/ai-agents-and-assistants) overview. Customer-facing chat is covered by our [AI chatbot service](/services/ai-chatbots).',
         },
       ],
     },

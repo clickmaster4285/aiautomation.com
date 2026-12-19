@@ -50,3 +50,4 @@ https://clickmastersaiautomation.com/blog/corporate-card-reconciliation-automati
 https://clickmastersaiautomation.com/blog/ai-supplier-quote-comparison-automation
 https://clickmastersaiautomation.com/blog/supplier-statement-reconciliation-automation
 https://clickmastersaiautomation.com/blog/chargeback-dispute-automation
+https://clickmastersaiautomation.com/blog/shipment-exception-management-automation

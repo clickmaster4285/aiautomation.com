@@ -272,7 +272,7 @@ export const leadQualificationQuestions: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'On a call, read back names, numbers and addresses before saving them, and ask for spellings. Keep the call short: capture need, timing and a callback time, then hand over or book. Our page on [AI voice agents](/services/ai-voice-agents) explains how phone agents are designed and tested.',
+              text: 'On a call, read back names, numbers and addresses before saving them, and ask for spellings. Keep the call short: capture need, timing and a callback time, then hand over or book. Our page on [AI voice agent development](/services/ai-voice-agents) explains how phone agents are designed and tested.',
             },
           ],
         },
