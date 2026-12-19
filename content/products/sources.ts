@@ -164,7 +164,10 @@ export const PRODUCT_SOURCES: Record<string, ProductSource[]> = {
   [`${P}/industry-specific-ai-automation/ai-logistics-automation`]: [
     { label: 'X12 transaction sets (204, 990, 214, 210)', publisher: 'X12', href: 'https://x12.org/products/transaction-sets' },
     { label: 'project44 webhook guide', publisher: 'project44', href: 'https://developers.project44.com/api-reference/webhook-guide' },
-    { label: 'FourKites webhooks', publisher: 'FourKites', href: 'https://docs.fourkites.com/fourkites-api-reference/webhooks' },
+    // 19 Dec 2026: docs.fourkites.com returns 404 site-wide. FourKites' docs now sit in its developer portal (a
+    // JavaScript app); the "licensed Standard Webhooks" claim is confirmed by Hookdeck's FourKites guide.
+    { label: 'FourKites API Developer Portal', publisher: 'FourKites', href: 'https://developer.fourkites.com/' },
+    { label: 'FourKites webhooks: events and payloads', publisher: 'Hookdeck', href: 'https://hookdeck.com/webhooks/fourkites' },
     { label: 'Oracle Transportation Management REST API quick start', publisher: 'Oracle', href: 'https://docs.oracle.com/en/cloud/saas/transportation/26c/otmra/Quick_Start.html' },
     { label: 'McLeod Innovation Hub APIs', publisher: 'McLeod Software', href: 'https://innovationhub.mcleodsoftware.com/apis' },
     { label: 'Rose Rocket API OAuth 2.0 authentication guide', publisher: 'Rose Rocket', href: 'https://roserocket.readme.io/docs/rose-rocket-api-oauth-20-authentication-guide' },
@@ -377,7 +380,9 @@ export const PRODUCT_SOURCES: Record<string, ProductSource[]> = {
     { label: 'Agent SDK overview', publisher: 'Claude Code Docs', href: 'https://code.claude.com/docs/en/agent-sdk/overview' },
     { label: 'Why evaluate agents', publisher: 'Agent Development Kit (Google)', href: 'https://adk.dev/evaluate/' },
     { label: 'Microsoft Agent Framework overview', publisher: 'Microsoft Learn', href: 'https://learn.microsoft.com/en-us/agent-framework/overview/' },
-    { label: 'GenAI agent spans semantic conventions', publisher: 'OpenTelemetry', href: 'https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/gen-ai-agent-spans.md' },
+    // 19 Dec 2026: gen-ai-agent-spans.md (404) was split into per-operation files; invoke-agent.md is its successor
+    // and still shows "Status: Development", as the page says.
+    { label: 'GenAI agent invocation semantic conventions', publisher: 'OpenTelemetry', href: 'https://github.com/open-telemetry/semantic-conventions-genai/blob/main/docs/gen-ai/invoke-agent.md' },
     { label: 'MCP specification: tools (2026-07-28)', publisher: 'Model Context Protocol', href: 'https://modelcontextprotocol.io/specification/2026-07-28/server/tools' },
     { label: 'MCP specification: security best practices', publisher: 'Model Context Protocol', href: 'https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices' },
     { label: 'τ-bench: a benchmark for tool-agent-user interaction (2024)', publisher: 'arXiv', href: 'https://arxiv.org/abs/2406.12045' },

@@ -1,23 +1,733 @@
 # Final remediation audit: clickmastersaiautomation.com
 
-**Date:** 18 December 2026
-**Baseline:** the 16 December 2026 audit workbook, rows `AIA` in the Checks sheet (T1–T15, S1–S14, A1–A7, G1–G8, C1–C10), and its Keyword map sheet (33 phrases).
+**Date:** 19 December 2026, third pass, in response to the "complete technical SEO and on-page remediation" brief. The earlier passes stay below, unchanged: Appendix B (morning of 19 Dec) and Appendix A (18 Dec).
 
 **Scope rules followed:**
+- No git command was run.
+- Nothing was deployed or restarted.
+- No server, DNS, TLS or caching change was made.
+- No business fact was invented.
+- No other project was modified. The Blockchain session that briefly took over this repository made no source changes (it confirmed this) and is now read-only here.
 
-- No git commands were run. This includes read-only commands, so the changed-file list in section C comes from the work log, not from `git status`.
-- Nothing was deployed.
-- No server, DNS, TLS, nginx or PM2 change was made.
-- No address, author, client, price, review, certification, analytics ID or result was invented.
-
-**How to read the statuses.** Each item was checked in two places:
-
-1. **Live site.** Crawled on 18 Dec, and Lighthouse run from this machine.
-2. **Current source.** A production build of the current source, served locally on port 3123.
-
-Most fixes from 18 Dec are in the source but not deployed. **COMPLETE AND VERIFIED** means the fix is verified on the local production build of the current source. It reaches the live site only after a deploy, and every such item should be re-checked live then.
+**Where each check ran:**
+- **Live:** https://clickmastersaiautomation.com, crawled and measured on 19 Dec 2026.
+- **Build:** a production build of the current source, served locally on port 3456 and compared with the build made before this pass.
 
 ---
+
+## 1. Executive summary
+
+**The crawl in the brief is out of date.**
+- It reports 145 pages, 31 meta descriptions over 155 characters, long titles, pages up to 600 KB, 21 pages over 1 s, and a TTI of 8.3 s.
+- The live site today has 168 indexable URLs, and none of those metadata problems exist on it. The 18 Dec work is already deployed.
+- Every URL in the brief was rechecked one by one (section 4). The brief's figures are therefore treated as history. They were not used as instructions to rewrite good metadata again.
+
+**Already fixed on the live site (verified, no change needed):**
+- All 31 descriptions in priority 1 are 133–153 characters.
+- All 31 titles in priority 2 are 42–60 characters, and their H1s are 58–70.
+- Descriptions, titles and H1s are unique across all 168 pages.
+- Each page has exactly one H1.
+- Canonical URLs are correct on all 168 pages.
+- The flagged image `steps-1920.webp` is now 60.4 KB (re-encoded on 18 Dec).
+
+**Fixed in code this pass (not deployed):**
+- `RelatedCards` (the related-pages grid on every hub and blog page) no longer uses framer-motion. Its cards fade in through the site's existing CSS scroll animation (`.reveal`).
+- `CtaBand` (the closing call-to-action band) became a server component with a CSS hover effect.
+- Both changes reduce hydration and animation work on mobile without changing HTML size.
+- Two other changes were tried, measured and reverted because they made pages larger (section 3).
+
+**Unresolved, with reasons:**
+- **HTML size:** 44 pages are still over 300 KB. The cause is long, content-rich pages plus the RSC payload that every Next.js App Router page carries. The only way under 300 KB is cutting content, which the brief rules out. Compressed transfer on the largest page is about 81 KB.
+- **Response time:** pages are served prerendered from cache, with about 250 ms server time on a reused connection. Readings over 1 s come from connection setup at the measuring location, not from rendering.
+- **Owner-side:** one title is set in the ERP, the `www` certificate is a server item, and GA4 tags in GTM need container access (section 6).
+
+## 2. Repository investigation
+
+| Area | Where it lives |
+|---|---|
+| Framework | Next.js 16.2.9 App Router (Turbopack), React 19, TypeScript, Tailwind v4 |
+| Hub templates | `app/services/[serviceSlug]`, `app/solutions/[service]`, `app/industries/[slug]`, `app/platforms/[slug]`, all rendering `components/pillar/PillarPage.tsx` |
+| Product pages | `components/products/ProductPage.tsx`, a client component of 728 lines |
+| Blog | `app/blog/[slug]/page.tsx`, with content in `content/blog/*.ts` |
+| Metadata | `generateMetadata` in each route, then `withEditedPageSeo` (the ERP can override, revalidated every 60 s), then `withSocialDefaults` |
+| Structured data | `lib/organization.ts` (Organization, WebSite, Person), `components/seo/HubJsonLd.tsx` (Service, WebPage, BreadcrumbList, FAQPage), `components/seo/PageJsonLd.tsx` |
+| Sitemaps | a sitemap index plus 7 child sitemaps (168 URLs) |
+| Internal links | `lib/link-graph.ts`, `lib/internal-links.ts`, `components/seo/RelatedLinks.tsx`, `components/seo/RelatedCards.tsx` |
+| Images | `next/image` with pre-generated 960, 1920 and 2560 variants in `public/images/blog/*` |
+| Analytics | GTM loads on first interaction; a document-level click listener in `lib/analytics.ts` reads `data-cta-position` attributes |
+
+## 3. Root-cause findings
+
+### 3.1 Metadata, titles and H1s (priorities 1 and 2)
+
+**Cause:** the crawl in the brief predates the 18 Dec deploy, which rewrote these fields.
+
+**Current state:**
+- Live and build both show 0 descriptions over 155 characters, 0 duplicates, 0 H1s over 70 and 0 pages with an H1 count other than 1.
+- The 31 titles and H1s in priority 2 are already distinct by page type:
+  - service pages say "Services" or "Development";
+  - solution pages say "Examples";
+  - industry pages say "AI Automation for [industry]";
+  - platform pages name the platform.
+- Because of that, closely related topics such as BPA service vs BPA examples vs BPA software do not compete with each other.
+- Rewriting these again would only add churn.
+
+**One exception:** `/services/ai-reporting-automation` gets a 61-character title from the ERP override when the build runs. The code title is 47 characters. The owner must shorten it in the ERP (section 6).
+
+### 3.2 HTML size (priority 3)
+
+The largest page is `/services/business-process-automation`, at 449.7 KB. Measured breakdown:
+
+| Part | Size |
+|---|---:|
+| RSC flight payload (`self.__next_f`) as served | 232 KB (208 KB decoded) |
+| Main content markup | 166 KB, of which about 57 KB is visible text |
+| Header and mega menu | 29.6 KB |
+| Footer | 10.4 KB |
+| JSON-LD | 12.3 KB |
+
+**Why it is large:**
+- **The RSC payload.** Next.js App Router puts the server component tree into every page so React can hydrate and navigate on the client. That roughly doubles the bytes of any server-rendered content. It can't be switched off in this framework.
+- **Long pages.** These pages are long on purpose: 21 sections, 8 tables, 18 FAQs.
+- **Classes are not the problem.** They are already short and aliased (`pl-td`, `pl-label`, `pillar-card`). No single repeated pattern costs more than about 5 KB.
+- **No hidden or duplicated content.** There is no hidden DOM content, no duplicated section, and no oversized embedded data.
+- **Small client props.** The only client components with props on these pages are the hero form, the table of contents, the mobile CTA, `HubJsonLd` and `RelatedCards`, and their props are small.
+
+**Ideas tested and rejected, with measurements:**
+
+| Idea | Result | Decision |
+|---|---|---|
+| Render the static pillar sections as one HTML string (`dangerouslySetInnerHTML`) to drop React element overhead | Next escapes every `<` and `>` in the inline payload as `\u003c` and `\u003e`. `<main>` as a string would cost about 210 KB in the payload, while the section rows currently cost 98 KB (the whole payload is 238 KB). | Rejected: pages would get larger |
+| Make `RelatedCards` a server component | +5 to 9 KB HTML per page (the rendered card tree is larger than the props); 45 pages over 300 KB instead of 44 | Reverted to client; framer-motion removed instead |
+| Make `HubJsonLd` a server component | +1.8 KB per hub page (the JSON-LD string serialized a second time) | Reverted to client, with a comment recording why |
+| Lazy-render the mega menu | It would cut about 30 KB from every page, but it would also remove the main navigation links from the HTML crawlers see | Not done: the brief says to keep useful internal links |
+
+**Is it an SEO problem?** At this size, no.
+- Google reads far more of a page than this, so nothing is cut off.
+- The largest page is about 81 KB compressed.
+- TTFB and LCP are fine (section 4).
+- The 300 KB figure is a crawl-tool threshold, not a ranking factor. Getting under it would mean removing sections, which the brief forbids.
+
+### 3.3 Server response time (priority 4)
+
+Measured live on 19 Dec on 10 of the brief's slow URLs, 3 requests each:
+
+| Measurement | Result |
+|---|---|
+| Responses | 200, served with `x-nextjs-cache: HIT`, `x-nextjs-prerender: 1`, `Cache-Control: s-maxage=3600, stale-while-revalidate` |
+| New connection | about 0.95–1.0 s to first byte, made of DNS + TCP + TLS (about 0.50–0.76 s at about 250 ms round-trip from this machine) plus about 0.45 s |
+| Reused connection | 0.248 s to first byte for `/services/business-process-automation` (the brief's 2.6 s page), which is about one network round trip |
+| Live crawl this morning (keep-alive) | p50 260 ms, max 963 ms, 0 pages over 1 s |
+
+**Cause of the brief's readings:** connection setup from the crawler's location, plus the occasional request that lands on a cache refresh. Rendering is not slow.
+- Pages are prerendered (SSG).
+- The ERP metadata fetch runs during revalidation, and stale-while-revalidate serves the cached page in the meantime.
+- No route does per-request database work.
+
+There's no code change that would help, and none was made.
+
+### 3.4 JavaScript and mobile (priority 5)
+
+**Live mobile Lighthouse, 19 Dec** (from Appendix B), already much better than the brief's baseline:
+
+| Metric | Brief baseline | Live 19 Dec |
+|---|---|---|
+| TTI | 8.3 s | 4.1 s (home), 4.4–4.5 s (agent page) |
+| Unused JavaScript | 172 KB | 24 KB |
+| LCP | | 1.5–1.6 s |
+| Redirect cost | 630 ms | none |
+
+**What still costs JavaScript:**
+- framer-motion `LazyMotion` animations in client components.
+- `ProductPage.tsx`, which is entirely client-side. All 65 product pages ship their whole content as props and hydrate every section.
+
+**Changed this pass:** the two site-wide components that used framer-motion only for decoration:
+- `RelatedCards` now uses the CSS `.reveal` scroll-driven animation. Hydration no longer attaches observers or animation state to each card.
+- `CtaBand` is a server component, and its hover scale is CSS.
+
+Analytics, consent, forms and the GTM loader were not touched.
+
+### 3.5 Images (priority 6)
+
+- `public/images/blog/how-to-automate-a-business-process/steps-1920.webp` is 60,370 bytes on disk, re-encoded on 18 Dec. The brief's figure predates that.
+- The 960 and 2560 variants are 61.9 KB and 81.6 KB.
+- The original `steps.webp` (236 KB) is not referenced by any page.
+- Across the site, 243 images were checked in Appendix B. All are 100 KB or less, and none is missing alt text.
+
+No change was needed.
+
+### 3.6 Content and intent overlap (priority 7)
+
+- No mass rewrite was done, as the brief asks.
+- The related groups (BPA, workflow, RPA, agents, chatbots, support, leads, CRM, marketing, reporting, voice) are already differentiated by page type: services sell the work, solutions show examples, products cover software, industries give sector advice.
+- That split is visible in the titles and H1s (section 3.1). Descriptions and H1s are unique across all 168 pages.
+- The 182 `for-*` and 21 `with-*` near-duplicates were already noindexed on purpose.
+- Nothing was merged, redirected or newly noindexed.
+
+### 3.7 Organization entity (priority 9)
+
+`lib/organization.ts` already follows the brief's rules:
+- **The AI practice:** name, URL, logo, a founder (Amjad Khan, `/#founder`), founding year 2022 (owner-confirmed), no street address (none is published), and no `sameAs` until the owner gives profile URLs.
+- **The parent, Clickmasters:** `sameAs` and the Islamabad address exactly as clickmasters.pk publishes them, plus `subOrganization` links to the two sister practices (owner decision, 19 Dec).
+
+There are no conflicting entities and no `@id` conflicts on any of the 168 pages. No change was needed.
+
+### 3.8 Conversion paths (priority 11)
+
+The homepage has no form of its own, and that is intentional:
+- Every primary CTA on it leads to `/free-automation-audit` or `/contact`, and both pages have a working lead form (verified in the build).
+- Hub pages have their own hero form and a sticky mobile CTA.
+
+All CTA positions still carry `data-cta-position`, so the `audit_cta_click` event keeps firing after the changes (verified on 6 page types).
+
+## 4. Implementation log
+
+| # | Component and affected URLs | Root cause | File | Change | Validation |
+|---|---|---|---|---|---|
+| 1 | `RelatedCards`: the related-pages grid on all service, solution, industry, platform and blog pages, and inside product pages | Each card was a framer-motion element with a `whileInView` observer and staggered delays: client animation work for a decorative fade | `components/seo/RelatedCards.tsx` | Removed the framer-motion import and `fadeUp`. Each card is wrapped in `<div className="reveal">` (the existing CSS scroll animation, `app/globals.css`, which honours reduced motion). It stays a client component because its props are smaller than a server-rendered tree (measured). | Build and lint pass. 9 cards render on BPA and on the CRM–ERP blog post; links and `noindex` handling are unchanged. |
+| 2 | `CtaBand`: the closing CTA on hub and blog pages, the homepage, case studies and CMS pages | A client component used only for a hover scale (`motion.a whileHover`) | `components/landingPage/CtaBand.tsx` | Removed `"use client"` and framer-motion. The link is a plain `<a>` with `transition-transform hover:scale-[1.04] active:scale-[0.97] motion-reduce:transform-none`. | `data-cta-position="page-end"` is present; build passes. |
+| 3 | `HubJsonLd`: structured data on hubs | Tested as a server component; it made each page about 1.8 KB larger | `components/seo/HubJsonLd.tsx` | Left as a client component, with a comment recording the measurement. Output is unchanged. | Schema check: 0 parse errors |
+
+No other file was changed in this pass. The changes from earlier on 19 Dec (Appendix B, section 5) are still in place and still undeployed.
+
+## 5. Before-and-after evidence
+
+### 5.1 Metadata (all 168 pages)
+
+| Check | Brief's crawl | Live 19 Dec | Build after this pass |
+|---|---|---|---|
+| Descriptions over 155 characters | 31 flagged | 0 | 0 |
+| Titles over 60 characters | many flagged | 0 | 1 (the ERP override, section 3.1) |
+| H1s over 70 characters | many flagged | 0 | 0 |
+| Pages with an H1 count other than 1 | | 0 | 0 |
+| Duplicate titles, descriptions or H1s | 0 | 0 | 0 |
+| Canonical mismatches | | 0 | 0 |
+
+### 5.2 HTML size of the brief's 28 URLs (KB, uncompressed)
+
+**Build before** is the build made before this pass (sizes4); **build after** is the final build.
+
+| URL | Brief's crawl | Live 19 Dec | Build before | Build after |
+|---|---:|---:|---:|---:|
+| `/services/robotic-process-automation` | 600 | 278.5 | 280.1 | 280.4 |
+| `/services/ai-reporting-automation` | 560 | 439.2 | 441.1 | 441.3 |
+| `/services/business-process-automation` | 546 | 447.8 | 449.7 | 449.8 |
+| `/services/ai-knowledge-assistants` | 530 | 415.7 | 417.3 | 417.7 |
+| `/industries/ai-automation-for-finance-accounting` | 514 | 425.6 | 427.3 | 427.4 |
+| `/services/ai-chatbots` | 499 | 396.2 | 397.9 | 398.0 |
+| `/services/ai-agent-development` | 479 | 292.9 | 294.5 | 294.6 |
+| `/solutions/appointment-booking-automation` | 464 | 368.0 | 369.7 | 369.8 |
+| `/solutions/lead-generation-automation` | 458 | 356.2 | 357.9 | 358.0 |
+| `/solutions/marketing-automation` | 453 | 358.7 | 360.4 | 360.5 |
+| `/services/ai-lead-generation` | 453 | 370.2 | 371.9 | 372.0 |
+| `/solutions/customer-support-automation` | 450 | 357.1 | 358.8 | 358.9 |
+| `/platforms/gohighlevel-automation-services` | 449 | 360.6 | 362.3 | 362.5 |
+| `/industries/ai-automation-for-ecommerce` | 448 | 351.0 | 352.7 | 352.8 |
+| `/solutions/sales-automation` | 446 | 353.0 | 354.7 | 354.8 |
+| `/solutions/ai-chatbots` | 446 | 347.6 | 349.3 | 349.4 |
+| `/services/ai-voice-agents` | 444 | 366.0 | 367.6 | 367.8 |
+| `/services/ai-workflow-automation` | 443 | 394.6 | 396.3 | 396.5 |
+| `/solutions/ai-agents` | 441 | 345.3 | 346.9 | 347.0 |
+| `/solutions/document-automation` | 440 | 351.5 | 353.1 | 353.1 |
+| `/solutions/crm-automation` | 438 | 348.0 | 349.7 | 349.8 |
+| `/solutions/invoice-automation` | 435 | 346.6 | 348.3 | 348.4 |
+| `/services/data-and-integration` | 431 | 346.5 | 348.1 | 348.3 |
+| `/solutions/ai-workflow-automation` | 430 | 343.6 | 345.2 | 345.3 |
+| `/solutions/ai-voice-agents` | 428 | 340.8 | 342.4 | 342.6 |
+| `/services/ai-agents-and-assistants` | 424 | 341.6 | 343.2 | 343.4 |
+| `/solutions/reporting-automation` | 424 | 339.0 | 340.7 | 340.8 |
+| `/solutions/business-process-automation` | 423 | 340.1 | 341.7 | 341.9 |
+
+**All 168 pages:**
+
+| Measure | Build before | Build after |
+|---|---:|---:|
+| Median | 215.9 KB | 215.9 KB |
+| Largest | 449.7 KB | 449.8 KB |
+| Pages over 300 KB | 44 | 44 |
+| Total change | | +16.9 KB (+0.04%) |
+
+**Reading the table:**
+- Every page is already 20–55% smaller live than in the brief's crawl, from the 18 Dec work.
+- This pass is size-neutral, by design (section 3.2).
+- The small increases (100–566 bytes on affected pages) come from `CtaBand`'s server-rendered tree and its CSS hover classes.
+
+### 5.3 Response time
+
+See section 3.3.
+- Live crawl this morning: p50 260 ms, 0 pages over 1 s.
+- Reused connection on the brief's 2.6 s page: 248 ms.
+
+### 5.4 JavaScript
+
+Lighthouse was not rerun for this pass, for two reasons:
+- The changes are not deployed.
+- This machine's network inflates Speed Index locally. Before any deploy, the document took 1.3 s to arrive here.
+
+The expected effect is less hydration and animation work in two site-wide components. framer-motion is still loaded by other components, so the bundle stays the same size. **No score improvement is claimed.**
+
+After the next deploy, run PageSpeed Insights (mobile) on `/`, `/services/business-process-automation` and `/blog/crm-erp-integration`, and compare TBT and TTI with Appendix B, section 6.
+
+### 5.5 Images
+
+`steps-1920.webp`: the brief's crawl flagged it as over 100 KB; it is now 60.4 KB. Site-wide: 243 of 243 images are 100 KB or less, and 0 are missing alt text (Appendix B).
+
+### 5.6 Structured data and indexation (build after this pass, all 168 pages)
+
+| Check | Result |
+|---|---|
+| Sitemap | 168 URLs: 168 return 200 and 168 are indexable. 0 are missing from the sitemap and 0 sitemap entries fail. |
+| Links and redirects | 0 broken internal links, 0 redirect chains |
+| JSON-LD | 0 parse errors, 0 pages with more than one FAQPage, 0 FAQ questions not visible on the page, 0 `@id` conflicts |
+| Organization | `subOrganization` on 168 of 168 pages; Person present on `/about` |
+| Blog | 44 of 44 bylines read "Amjad Khan", linked to `/about#founder` |
+| Robots | 0 pages accidentally noindexed |
+
+Issues the crawl still reports (unchanged and known):
+- thin main content on `/contact` (a contact page; it is not padded on purpose);
+- no contextual inbound links to `/privacy-policy` and `/terms-conditions` (footer links only);
+- 1 long title (the ERP override).
+
+### 5.7 Build and tests
+
+All passed in this pass:
+
+| Check | Result |
+|---|---|
+| ESLint on the changed files | passed |
+| `tsc --noEmit` | passed |
+| Production builds (`next build`) | 3 builds, all exit 0 |
+| Local crawl (`scripts/seo-audit-crawl.mjs`) | completed |
+| Schema check | completed |
+| Functional check on 6 page types | completed: related cards, CTA band, CTA positions, forms and robots meta |
+
+## 6. Owner-dependent tasks
+
+1. **Deploy** this branch. None of the 19 Dec changes is live until then.
+2. **ERP:** shorten the SEO title for `/services/ai-reporting-automation` to 60 characters or fewer, or clear it so the code title is used ("AI Reporting Automation Services | Clickmasters", 47 characters).
+3. **GTM:** add GA4 event tags for the dataLayer events the site already sends: `generate_lead`, `click_to_call`, `click_to_email`, `whatsapp_click`, `calendar_booking` and `audit_cta_click`. This needs access to the container.
+4. **Server:** add `www.clickmastersaiautomation.com` to the TLS certificate. Today it covers the apex domain only.
+5. **Entity:** send Amjad Khan's LinkedIn URL and a short bio. Send any official profiles of the AI practice for `sameAs`. Correct the founding year to 2022 on the parent's Clutch and TechBehemoths profiles.
+6. Everything else in `reports/owner-and-marketing-pack-ai-automation.md`: case-study evidence, directories, backlink exports and outreach.
+
+## 7. Outstanding issues
+
+| Issue | Why it is unresolved | What is needed | Next action |
+|---|---|---|---|
+| 44 pages over 300 KB of HTML | It comes from content length plus the payload Next.js adds to every page. Every reduction tested either made pages larger or would remove content or navigation links. | A decision that the threshold is worth cutting content for. There is no SEO evidence that it is. | Keep it as a monitored metric, not a defect. If pages grow much further, split the longest pillar page into a hub and a guide on editorial grounds, not for byte count. |
+| Product pages are all client-side (`ProductPage.tsx`, 65 pages) | A 728-line refactor into server sections with small client parts (hero animation, form). It is larger than this pass and needs its own visual QA. | Developer time and a before-and-after Lighthouse run on the live site | Separate ticket. Convert section by section: points, cards and steps to server components with `.reveal`, and keep the form and hero as client components. Measure HTML size too, because server trees can be larger than props (section 3.2). |
+| TBT and TTI not re-measured for this pass | The changes are not deployed, and the local network distorts Lighthouse here | A deploy | Run PageSpeed Insights (mobile) on the 3 URLs in 5.4 |
+| ERP title, GA4 tags in GTM, `www` certificate | Owner or server access | See section 6 | See section 6 |
+
+---
+
+# Appendix B: earlier 19 December pass (unchanged)
+
+**Date:** 19 December 2026. This is the second pass. The first pass, of 18 Dec, is kept in full as Appendix A.
+
+**Baseline:** the crawl of 16 December 2026, 18:50 Asia/Karachi, and the workbook `ranking-audit-2026-12-16.xlsx`:
+- the `AIA` rows of its Checks sheet;
+- the 33 AI Automation phrases in its Keyword map;
+- the PageSpeed and Ubersuggest sheets;
+- the PF tickets.
+
+**Supporting pack:** `reports/owner-and-marketing-pack-ai-automation.md` (7 sections: directories, profile copy, case-study briefs, author request, backlink export request, outreach plan, buyer-search destinations).
+
+**Scope rules followed on 19 Dec:**
+- No git command of any kind was run in this repository.
+- Nothing was deployed, and no production service was restarted.
+- No server, DNS, TLS, nginx, PM2 or caching change was made.
+- No account, listing, submission or outreach message was created.
+- Nothing was invented: no address, profile URL, client, result, price, review, certification, partner status, author credential or tracking ID.
+
+**Where each check ran:**
+- **Live:** https://clickmastersaiautomation.com, checked on 19 Dec 2026. The 18 Dec work is live; the changes in section 4 are not.
+- **Build:** a production build of the current source, served locally on port 3456. Section 4 changes are verified there and reach the live site only after a deploy.
+
+---
+
+## 1. Executive summary
+
+- **The crawl health of 16 Dec is preserved, and the 18 Dec fixes are live and holding.** On the live site, 19 Dec:
+  - all 168 sitemap URLs return 200, are indexable and self-canonical;
+  - 0 broken internal links and 0 orphans;
+  - 0 descriptions over 155 characters (baseline 31), 0 H1s over 70 (baseline 32), 0 titles over 60;
+  - 19 of 33 curated phrases are on their target pages (baseline 9). Those 19 carry 97.9% of the map's search volume;
+  - median TTFB 260 ms, with no page over 1 s (baseline 0.514 s, with 21 pages over 1 s);
+  - mobile Lighthouse TTI 4.1–4.5 s (baseline 8.3 s), unused JavaScript 23–24 KB (baseline about 172 KB), and no redirect opportunity (baseline about 630 ms).
+- **Done in the build on 19 Dec:**
+  - **PF-05, named author.** All 44 posts are bylined to Amjad Khan, Founder and CEO (your decision of 19 Dec). One Person `@id` is used by the Organization's `founder`, by every BlogPosting's `author` and by /about.
+  - **PF-02, cross-site entity:**
+    - `parentOrganization` now uses clickmasters.pk's own `@id` and lists the Blockchain and UK practices as `subOrganization`;
+    - /about and the footer link to both sister sites, each with its own focus;
+    - llms.txt states the relationship.
+  - **Partner honesty.** The n8n, Make and Zapier pages now say Clickmasters isn't listed in those vendors' partner directories.
+  - **Fabricated testimonials.** An unused component holding four invented testimonials was deleted.
+  - **External links.** Of the 1,507 unique external links, 3 were genuinely broken. All 3 were replaced with verified sources that support the same sentence. The other 44 failures were bot blocks, rate limits or blocks from this network, and those links were kept.
+- **Not published:** no case studies (you confirmed there's no evidence yet), no prices, and no address or profile URLs that don't exist.
+- **Still open:**
+  - HTML weight (44 of 168 pages over 300 KB). About 52% of each large page is the Next.js RSC payload, and the largest page is 81 KB compressed;
+  - the `www` TLS certificate (server work);
+  - a GA4 event tag in GTM;
+  - all off-site work: directories, reviews, outreach, backlink data.
+
+**Validation on 19 Dec:**
+- **Production build:** 3 runs, all passed, including the TypeScript check.
+- **ESLint:** passed on every changed file.
+- **Crawl:** `scripts/seo-audit-crawl.mjs`, on the live site and on the build.
+- **Structured data:** a custom JSON-LD check of 168 pages: parsing, FAQ matched to visible content, `@id` consistency, authors and `subOrganization`.
+- **Keywords:** the 33-phrase coverage check, on live and build.
+- **External links:** a full check, with failures retested by curl and from a second network.
+- **Images:** size and alt check of 243 served images.
+- **Mobile performance:** Lighthouse 13, two runs each on the live home and agent-development pages.
+- **Not run:** no unit-test suite exists. No PageSpeed Insights run (Google's servers) was done, and no manual device test.
+
+## 2. 16 December audit baseline
+
+| Area | Baseline |
+|---|---|
+| **Crawl and index** | 324 internal URLs; 145 HTML pages, all indexable; 0 non-200; sitemap 145; 0 orphans; 0 pages with fewer than 3 inlinks; max depth 2; median 22 inlinks; canonicals 145 of 145 |
+| **Metadata** | 0 titles over 60; 31 descriptions over 155; 32 H1s over 70; 0 duplicates; 2 pages under 300 words; 0 near-duplicates |
+| **Weight and speed** | HTML median 206.9 KB, max 599.8 KB, 43 pages over 300 KB; response median 0.514 s, max 2.626 s, 21 pages over 1 s |
+| **Images and links** | 137 images, 1 over 100 KB, 0 missing alt; 3 external URLs failing |
+| **Schema and security** | Structured data on 145 of 145 pages; 0 errors or warnings; 6 of 6 security-header categories |
+| **PageSpeed, mobile** | LCP 1.8 s, CLS 0, TBT 55 ms, FCP 1.8 s, SI 1.8 s, **TTI 8.3 s**; unused JS about 172 KB; redirects about 630 ms |
+| **PageSpeed, desktop** | LCP 503 ms, CLS 0, TBT 186 ms, FCP 483 ms, SI 755 ms, TTI 2.9 s; unused JS about 197 KB; redirects about 161 ms |
+| **Ubersuggest (estimates)** | 3 keywords, about 5 visits a month, authority 6 (9 on 3 Dec), 484 backlinks, 437 referring domains, 479 follow and 5 nofollow. Best ranking: "robotic process automation service" at position 67. |
+| **AEO** | FAQ on 133 pages, FAQPage on 133, Service on 111, BlogPosting on 25, **Person on 145**, BreadcrumbList on 144 |
+| **Entity and authors** | No `sameAs` or address in the Organization node. Generic byline on 24 posts. |
+| **CRO** | Homepage: 1,857 words, 172 KB, 3 CTAs, 6 phone links, 1 email, 0 forms, "chat present", GTM present, GA4, Clarity and Hotjar "not detected", "1,000+ projects" claim |
+
+## 3. Findings revalidated (19 Dec)
+
+| Finding | Live, 19 Dec | Verdict and reason |
+|---|---|---|
+| Crawl, index and sitemap | 168 sitemap URLs, all 200, indexable, self-canonical; 0 found by crawl but missing from the sitemap; 0 broken internal links; robots disallows /admin, /api and /login | **Healthy and preserved.** The count rose from 145 to 168 because real pages were added (posts, guides). |
+| Descriptions over 155 / H1s over 70 | 0 / 0 | **Fixed** (18 Dec, now live). Each page has exactly one H1. |
+| Titles over 60 | 0 live. The build has 1: /services/ai-reporting-automation, whose ERP edit sets "AI Reporting Automation Services \| Automated Business Reports" (61 characters). The build fetches it, while the live page currently serves the 47-character code title. | **Owner:** shorten it in the ERP. Otherwise the next deploy will probably bring the 61-character title live. The code deliberately does not override ERP edits. |
+| Pages under 300 words | 1: /contact (225 words). The second baseline page is no longer under 300. | **Kept as is.** /contact is a utility page: form, three phone numbers, email. Adding text would be filler. It isn't thin content in the search sense, because the page's purpose is complete. |
+| HTML weight | 44 of 168 over 300 KB; median 214.3 KB; max 447.8 KB (baseline max 599.8 KB) | **Partly met.** See section 6. |
+| Response time | p50 260 ms, p90 289 ms, max 963 ms; 0 over 1 s | **Passing.** Server-side; keep monitoring. |
+| Images | 243 served images, all ≤ 100 KB; 0 missing alt | **Passing.** The images were re-encoded on 18 Dec. Alt text was not touched. |
+| External links | 1,507 unique; 47 failed an automated fetch | **3 genuinely broken, now fixed** (section 4). The other 44 were kept: 24 bot blocks (403: Shopify Help, Make, DOI, ICO, Clio, Nacha), 5 Facebook and Meta pages returning 400 to bots, 9 legislation.gov.uk throttled responses (timeouts and 5xx; several of the same pages return 200 on a slow retry), and 6 URLs that this machine could not reach but that load normally (Ardent Partners, 2 Bromcom, 2 OTexts, from a second network; Ellucian by curl). |
+| Person on all 145 pages | Still on every page | **Correct, not an error.** The site-wide Organization has a `founder` Person (Amjad Khan), so every page carries one nested Person. That Person is the founder relationship, not an author on every page. Since 19 Dec it has a stable `@id`. The only pages that use it as an **author** are the 44 blog posts. |
+| FAQ and schema match | FAQPage on 153 build pages, at most 1 per page, every question visible | **Passing.** No hidden FAQ; no FAQ on pages without a visible one. |
+| Mobile CWV and TTI | See section 6 | **TTI and unused JavaScript fixed** (GTM deferral, 18 Dec, live) |
+| `www` TLS | `https://www.` fails (curl exit 60). The SAN covers the apex only. Valid to 11 Mar 2027. | **Outside scope:** server owner |
+| Chat | No chat widget exists in the code | The audit's "chat present" most likely matched chatbot copy. There's nothing to track. |
+| GA4 | GA4 G-4YTCQ78SGH and Clarity load inside GTM-5KDWQXP7, on first interaction | The audit's "not detected" is explained by the deferred load. **GTM has no GA4 event tag:** owner. |
+| Cross-site links | None of the four sites links to another | This site now links to both sister sites and the parent (build). The other sites must link back. |
+
+## 4. Technical fixes (19 Dec)
+
+1. **Founder Person and author (PF-05):**
+   - `founderNode()` (`@id` `/#founder`, url `/about#founder`, image, `worksFor`);
+   - `blogAuthorNode()`, used by both the post page and the /blog index;
+   - the byline "By Amjad Khan, Founder and CEO", linked to /about#founder;
+   - the full Person on /about.
+
+   A post-level `author` still overrides the founder.
+2. **Organization entity (PF-02):** `parentOrganization` now has:
+   - `@id` `https://clickmasters.pk#Organization`;
+   - `founder`;
+   - `subOrganization`, listing the Blockchain and UK practices by their own `@id`s.
+
+   There is still one Organization node per page, with no duplicate entity.
+3. **Visible cross-site context:** one sentence on /about and one footer line naming both sister practices and what each does, plus "This site covers AI automation only" on /about.
+4. **llms.txt:** a parent, author and sister-practices paragraph. All page lists are still generated from the sitemap sources, so there are no removed or noindex URLs.
+5. **Partner disclosure:** n8n, Make and Zapier pages.
+6. **Broken external citations replaced**, each with a source that says the same thing:
+   - **OpenTelemetry:** `gen-ai-agent-spans.md` (404) became its successor, `semantic-conventions-genai/.../invoke-agent.md`. It still shows "Status: Development", which is what the page says.
+   - **FourKites:** `docs.fourkites.com/.../webhooks` (the whole site is 404) became the FourKites API Developer Portal plus Hookdeck's FourKites page. Hookdeck states that FourKites' webhooks are "a licensed product that FourKites calls Standard Webhooks", which is the page's claim.
+   - **Belgium:** `einvoice.belgium.be/en` (DNS failure from two networks) became the European Commission's "eInvoicing in Belgium" page. It states that B2B eInvoicing became mandatory on 1 January 2026 and that the B2B mandate runs on Peppol.
+7. **Removed:** `components/landingPage/TrustedBy.tsx`. It was unused and held four invented testimonials.
+8. **Simulated form replaced** (follow-up, 19 Dec). `components/services/Hero.tsx` had a submit that waited 1.2 s, showed "Message Sent" and sent nothing. It also promised a reply "within 24 hours". It now renders the site's working `ProductLeadForm`, which posts to the CRM and fires `generate_lead`. The template is only reachable from the 6 legacy service slugs, which still return 404, so no live visitor was affected. The fix removes the trap before it can matter. A search of every `onSubmit` in the codebase found no other simulated form.
+
+**Investigated, with no code change needed:**
+- **JavaScript:**
+  - The 113 KB polyfill chunk loads with `noModule`, so modern browsers never fetch it.
+  - `three`/`@react-three` are in package.json but never imported, so they aren't in any bundle.
+  - The remaining shared JavaScript is the React DOM and Next.js runtime.
+- **Images:** all ≤ 100 KB.
+- **Canonicals, robots and sitemap:** correct.
+
+## 5. Exact files changed (19 Dec)
+
+These come from the work log; no git command was run.
+
+| File | Change |
+|---|---|
+| `lib/company-facts.ts` | `parentId`, `sisterPractices`; founder `profilePath`, `image`, `sameAs` |
+| `lib/organization.ts` | `FOUNDER_ID`, `founderNode()`, `blogAuthorNode()`; founder `@id`; `parentOrganization` `@id`, `founder`, `subOrganization` |
+| `app/blog/[slug]/page.tsx` | Founder byline by default; author from `blogAuthorNode()` |
+| `app/blog/page.tsx` | BlogPosting `@id` and author from `blogAuthorNode()` |
+| `app/about/page.tsx` | Founder Person in the page JSON-LD |
+| `components/seo/PageJsonLd.tsx` | Optional `extraNodes` prop |
+| `components/about/pageAbout.tsx` | Sister-practices sentence |
+| `components/landingPage/Footer.tsx` | Sister-practices line |
+| `app/llms.txt/route.ts` | Parent, author and sister-practices paragraph |
+| `content/blog/types.ts`, `content/blog/what-is-an-ai-automation-agency.ts` | Comments brought up to date |
+| `content/Platforms/{n8n,make,zapier}-automation-service.ts` | Partner-directory disclosure |
+| `content/products/sources.ts` | OpenTelemetry and FourKites citations replaced |
+| `content/services/business-process-automation.ts` | Belgium e-invoicing citation replaced |
+| `components/landingPage/TrustedBy.tsx` | **Deleted** |
+| `components/services/Hero.tsx` | Simulated form replaced with `ProductLeadForm` |
+| `reports/owner-and-marketing-pack-ai-automation.md` | **New** |
+| `reports/final-remediation-audit-ai-automation.md` | This report. The 18 Dec version is Appendix A. |
+
+## 6. Before-and-after measurements
+
+**Crawl and metadata.**
+
+| Metric | 16 Dec baseline | Live, 19 Dec | Build, 19 Dec |
+|---|---|---|---|
+| Indexable HTML pages | 145 | 168 | 168 |
+| Non-200, broken internal, orphans | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Descriptions over 155 | 31 | 0 | 0 |
+| H1s over 70 | 32 | 0 | 0 |
+| Pages under 300 words | 2 | 1 (/contact) | 1 |
+| HTML median / max | 206.9 / 599.8 KB | 214.3 / 447.8 KB | 215.9 / 449.5 KB |
+| Pages over 300 KB | 43 of 145 | 44 of 168 | 44 of 168 |
+| Response median / max / pages over 1 s | 0.514 s / 2.626 s / 21 | 0.260 s / 0.963 s / 0 | Not comparable (local) |
+| Images over 100 KB / missing alt | 1 / 0 | 0 / 0 | Not re-run |
+| Genuinely broken external links | 3 reported | 3 | 0 (replaced) |
+| Curated phrases on target page | 9 of 33 | 19 of 33 | 19 of 33 |
+
+**Mobile Lighthouse, live site, 19 Dec.** These are Lighthouse 13 runs from this machine with simulated mobile throttling, two runs per page. The baseline is PageSpeed Insights, run from Google's servers. **Lab results vary between runs and environments**, so these numbers are indicative.
+
+| Metric | Baseline (home) | Home, run 1 / 2 | /services/ai-agent-development, run 1 / 2 |
+|---|---|---|---|
+| Performance score | Not recorded | 97 / 84 | 81 / 78 |
+| LCP | 1.8 s | 1.5 / 1.6 s | 1.7 / 1.7 s |
+| FCP | 1.8 s | 1.5 / 1.6 s | 1.7 / 1.7 s |
+| TBT | 55 ms | 80 / 510 ms | 640 / 760 ms |
+| TTI | **8.3 s** | **4.1 / 4.1 s** | 4.5 / 4.4 s |
+| Speed Index | 1.8 s | 4.2 / 4.3 s | 4.0 / 4.4 s |
+| CLS | 0 | 0 / 0 | 0 / 0 |
+| Unused JavaScript | about 172 KB | 24 KB | 23 KB |
+| Redirect opportunity | about 630 ms | none | none |
+
+**Reading these numbers:**
+
+- **TTI and unused JavaScript.** The gain comes from GTM loading on the first interaction, which has been live since the 18 Dec deploy.
+- **Speed Index.** The higher Speed Index is a measurement artefact of this machine. Its network took 1.3 s to receive the HTML document, so the first paint was observed at 2.7 s. The filmstrip shows the complete hero (H1, intro, both CTAs) by 3.2 s, and nothing hides it. PageSpeed Insights run from Google's servers is the comparable test.
+- **TBT.** It varies between runs from 80 to 760 ms. The largest single contributor is a 33 KB homepage chunk: 159 ms of script, the rest style and layout from entrance animations. Reducing it would mean removing animations from the design, so that is left for an owner design decision.
+- **HTML weight.** On the six largest pages:
+  - 51–53% of the bytes are the React Server Components payload (`self.__next_f`), which the App Router always embeds for hydration;
+  - 16–18% are `class` attributes;
+  - 2–3% is JSON-LD.
+
+  The largest page is 449 KB raw but 81 KB compressed on the wire. A typical post is 48 KB compressed. Getting under 300 KB raw would need shorter pages or moving long sections out of the React tree. That is an owner decision; the options are in Appendix A, section E.
+
+  **Follow-up (19 Dec): what else was tried.** On the largest page (460 KB):
+  - the RSC payload is 241 KB and the HTML 219 KB;
+  - `class` strings are about 113 KB across both. They were already shortened to `.pl-*` aliases on 18 Dec, so another pass would save at most about 15 KB;
+  - the header mega menu is 30 KB of HTML (not duplicated in the payload). Removing its 60 links from the server HTML would cut internal links on every page, so it was not done.
+
+  Even with perfect markup, the 70 KB of visible text plus the payload Next.js must embed puts the largest pages near or above 300 KB. **T7 cannot be met in code without removing content.** It is left as an owner decision. Given 81 KB compressed, it is low priority.
+
+  **TBT follow-up.** The homepage already loads animation features lazily, the hero text doesn't animate, and only a decorative image (hidden on mobile) drifts on scroll. The same code measured 80 ms and 510 ms in two runs, so the spread is lab noise. Going further means removing the section entrance animations, which is a design decision.
+
+## 7. Keyword-to-URL coverage
+
+Each phrase was checked on its target page in the title, H1, meta description, H2/H3 and body. The live and build results are identical. Intent is the workbook's label, confirmed on 18 Dec against search results for the phrases left out.
+
+| # | Phrase | US vol. | Intent (workbook) | Target URL | 16 Dec | Now (live = build) | Action | Status |
+|---|---|---|---|---|---|---|---|---|
+| 1 | robotic process automation service | 170 | unknown | `/services/robotic-process-automation` | absent | title, H1, description, H2/H3, body | Added in natural wording (18 Dec) | Covered |
+| 2 | ai automation agency | 4400 | Navigational/Commercial | `/` | title | title, H1, description, H2/H3, body | Kept; placement strengthened where needed (18 Dec) | Covered |
+| 3 | ai agents for business | 3600 | Commercial | `/products/ai-agents-platforms` | title | title, H1, description, H2/H3, body | Kept; placement strengthened where needed (18 Dec) | Covered |
+| 4 | ai automation services | 720 | Commercial | `/` | H2 | H2/H3, body | Kept; placement strengthened where needed (18 Dec) | Covered |
+| 5 | ai automation agency services | 170 | Navigational/Commercial | `/` | absent | H2/H3, body | Added in natural wording (18 Dec) | Covered |
+| 6 | workflow automation services | 170 | Commercial | `/services/ai-workflow-automation` | title | title, H1, description, H2/H3, body | Kept; placement strengthened where needed (18 Dec) | Covered |
+| 7 | business process automation services | 170 | Commercial | `/services/business-process-automation` | title | title, H1, description, H2/H3, body | Kept; placement strengthened where needed (18 Dec) | Covered |
+| 8 | best ai agents for business automation | 90 | Commercial | `/services/ai-agent-development` | absent | H2/H3, body | Added in natural wording (18 Dec) | Covered |
+| 9 | ai agents for business automation | 90 | Commercial | `/services/ai-agent-development` | absent | H2/H3, body | Added in natural wording (18 Dec) | Covered |
+| 10 | what is an ai automation agency | 70 | Informational | `/` | body | H2/H3, body | Kept; placement strengthened where needed (18 Dec) | Covered |
+| 11 | what is ai automation agency | 50 | Informational | `/` | absent | absent | Not used: ungrammatical variant. /blog/what-is-an-ai-automation-agency answers the question | Deliberately not used |
+| 12 | ai automation services for businesses | 40 | Commercial | `/` | absent | body | Added in natural wording (18 Dec) | Covered |
+| 13 | ai workflow automation services | 40 | Commercial | `/services/ai-workflow-automation` | title | title, H1, description, H2/H3, body | Kept; placement strengthened where needed (18 Dec) | Covered |
+| 14 | ai automation services for small businesses | 40 | Commercial | `/` | body | H2/H3, body | Kept; placement strengthened where needed (18 Dec) | Covered |
+| 15 | local business process automation services | 40 | unknown | `/services/business-process-automation` | absent | absent | Not used: SERP shows local IT firms (different intent) | Deliberately not used |
+| 16 | ai automation agency pricing | 30 | Commercial | `/services/ai-automation` | absent | H2/H3, body | Added in natural wording (18 Dec) | Covered |
+| 17 | top ai automation agency | 30 | Commercial | `/` | body | H2/H3, body | Kept; placement strengthened where needed (18 Dec) | Covered |
+| 18 | ai agents for business operations | 30 | Commercial | `/services/ai-agent-development` | absent | H2/H3, body | Added in natural wording (18 Dec) | Covered |
+| 19 | ai agents for business applications | 30 | unknown | `/services/ai-agent-development` | absent | H2/H3, body | Added in natural wording (18 Dec) | Covered |
+| 20 | ai automation agency in usa | 10 | Commercial/Navigational | `/` | absent | absent | Waiting for owner decision on US positioning | Owner decision |
+| 21 | ai automation agency for real estate | 10 | unknown | `/industries/ai-automation-for-real-estate` | absent | body | Added in natural wording (18 Dec) | Covered |
+| 22 | ai automation agency usa | 10 | Navigational/Commercial | `/` | absent | absent | Waiting for owner decision on US positioning | Owner decision |
+| 23 | what is a ai automation agency | 10 | unknown | `/` | absent | absent | Not used: ungrammatical variant (same guide) | Deliberately not used |
+| 24 | ai automation agency chatbot | 10 | unknown | `/services/ai-automation` | absent | absent | Not used: SERP shows gig listings (different intent) | Deliberately not used |
+| 25 | ai & automation services | 10 | unknown | `/services/ai-automation` | absent | absent | Not used: forced exact match | Deliberately not used |
+| 26 | ai automation agency lead generation | 10 | unknown | `/services/ai-lead-generation` | absent | absent | Not used: forced exact match; /services/ai-lead-generation covers the topic | Deliberately not used |
+| 27 | ai automation agency real estate | 10 | unknown | `/industries/ai-automation-for-real-estate` | absent | absent | Not used: page already has "AI automation agency for real estate" | Deliberately not used |
+| 28 | ai automation agency make.com | 10 | unknown | `/platforms/make-automation-services` | absent | absent | Not used: forced exact match; the Make page covers the topic | Deliberately not used |
+| 29 | ai automation agency what is it | 10 | unknown | `/` | absent | absent | Not used: ungrammatical variant (same guide) | Deliberately not used |
+| 30 | ai agents for business development | 10 | unknown | `/services/ai-agent-development` | absent | absent | Not used: forced exact match | Deliberately not used |
+| 31 | ai agents for business processes | 10 | unknown | `/services/ai-agent-development` | absent | body | Added in natural wording (18 Dec) | Covered |
+| 32 | ai agents for business intelligence | 10 | unknown | `/services/ai-agent-development` | absent | absent | Not used: SERP shows BI vendors (different intent) | Deliberately not used |
+| 33 | ai agents for business efficiency | 10 | unknown | `/services/ai-agent-development` | absent | absent | Not used: forced exact match | Deliberately not used |
+
+**Total:** 19 of 33 phrases are on their target page, covering 9910 of 10120 monthly US searches (97.9%). No phrase needed a new URL; each covered intent already had a page.
+
+**Cannibalisation:**
+- Each covered phrase is primary on exactly one URL.
+- The homepage owns "AI automation agency". /blog/what-is-an-ai-automation-agency is a supporting informational page that links to it.
+- "AI agents for business" belongs to the products pillar. The agent-development service targets the business-automation, operations and applications variants.
+
+## 8. Content improvements
+
+| Brief item | Page | Status | Evidence |
+|---|---|---|---|
+| A. AI Agents pillar | `/products/ai-agents-platforms` | Done 18 Dec, **live** | Direct answer near the top; agent types; use cases; selection criteria; build vs buy; integration; security and oversight; FAQ; links to the agent services. No product rankings. |
+| B. AI Agent Development | `/services/ai-agent-development` | Done 18 Dec, **live** | 4 target phrases in H2s and body; delivery, process, testing, monitoring, approval and limitations; links to the pillar |
+| C. RPA | `/services/robotic-process-automation` | Done 18 Dec, **live** | "Robotic process automation service" in the title, H1 and description; RPA vs BPA section linking to /blog/bpa-vs-rpa-vs-workflow-automation |
+| D. Homepage | `/` | Done 18 Dec, **live** | H2 "AI automation agency services", with "AI automation services for businesses" and "top AI automation agency" in natural copy. The direct answer below the H1 says who, what and for whom. |
+| E. Pricing | `/services/ai-automation` | Done 18 Dec, **live**. **Owner decision of 19 Dec: keep quote-based pricing.** | Pricing H2, engagement types, and the cost factors from the brief. The site keeps "We do not publish fixed prices" and offers a written quote after the free audit, which is the approach already in use. No prices were invented. | Decided |
+| F. Supporting blog | `/blog/what-is-an-ai-automation-agency` | Created 18 Dec after an inventory and cannibalisation check, **live** | Covers what an agency does, what it doesn't do, stages, evaluation and FAQ. Named author since 19 Dec (build). |
+| Trust and honesty | n8n, Make, Zapier pages | **19 Dec (build)** | Partner-directory disclosure |
+| Citations | 3 pages | **19 Dec (build)** | 3 dead sources replaced with verified equivalents |
+
+## 9. Structured-data validation
+
+The check ran on all 168 pages of the build.
+
+| Check | Result |
+|---|---|
+| JSON-LD blocks that fail to parse | 0 |
+| Pages with more than one FAQPage | 0 |
+| FAQ questions in schema but not visible | 0 (FAQPage on 153 pages) |
+| Same `@id` with conflicting `@type`, name, URL or job title | 0 |
+| BlogPosting author not the visible author | 0 of 44 |
+| Person nodes | One nested founder Person on every page, via Organization, and the same `@id` as author on the 44 posts and the /blog index. It is not attached as an author anywhere else. |
+| Types emitted | Organization, WebSite, WebPage, AboutPage, ContactPage, CollectionPage, Service (111), BreadcrumbList (167), FAQPage (153), Blog, BlogPosting, Article (case study), Person, PostalAddress (parent only), ContactPoint |
+
+No Review, AggregateRating or other unsupported type is emitted. The publisher on every article is the Organization `@id`. Every BlogPosting has an image, `datePublished`, `dateModified` and `mainEntityOfPage`.
+
+## 10. Organization entity status
+
+| Property | Status |
+|---|---|
+| Stable `@id` | `https://clickmastersaiautomation.com/#organization`, one node site-wide |
+| Name and alternate names | "Clickmasters"; alternates "Clickmasters AI Automation", "ClickMasters", "Click Masters" |
+| Founder | Amjad Khan, Founder and CEO (owner-confirmed), Person `@id` `/#founder` |
+| Parent | Clickmasters, `@id` `https://clickmasters.pk#Organization` (its own `@id`), with its own `sameAs` and Islamabad address |
+| Sister practices | Blockchain and UK, as `subOrganization` of the parent (owner-confirmed 19 Dec) |
+| Own `sameAs` | **Empty by design.** The AI practice has no profiles of its own (owner, 19 Dec). |
+| Own address | **Not published.** Owner decision open. |
+| "Founded in 2022", "1,000+ projects delivered" | Owner-confirmed 15 Dec and again 19 Dec (2022 is correct), and kept. The site says 2022 everywhere. clickmasters.pk does not state a founding year; LinkedIn says 2022. **The parent's Clutch and TechBehemoths profiles wrongly say 2015** and must be corrected in those accounts. |
+| Reciprocal links | None yet from clickmasters.pk, the Blockchain site or the UK site. The Blockchain-site session is waiting for your direct confirmation. |
+
+## 11. Directory research and profile status
+
+The full tables, URLs and copy are in pack sections 1, 2 and 7.
+
+- **Confirmed existing profiles,** for the parent:
+  - Clutch: 8 reviews, 5.0, no AI service line, says 2015 and Rawalpindi;
+  - LinkedIn: 2022, lists AI automation among its specialties.
+- **Unconfirmed:** TechBehemoths.
+- **Not found:** GoodFirms (only a same-named US company), DesignRush, and the n8n, Make and Zapier directories. All three vendor programmes are partner-only and need certification or client references; n8n also restricts by region.
+- **Buyer-search pages:**
+  - **Influencer Marketing Hub:** an editorial list with a marketing-focused submission form. Check eligibility first.
+  - **DEV Community:** self-published technical tutorials only, under its anti-promotion rules.
+  - **Hackceleration:** an editorial ranking that scores case studies and reviews, so pitch it only once evidence exists.
+- **Not done:** no profile was created, edited or submitted.
+
+## 12. Case-study evidence status
+
+There is no client evidence (owner, 19 Dec), so **0 case studies were published.**
+
+- The existing page stays labelled "Reference design", with its disclaimer.
+- Pack section 3 has three briefs: AI lead response, a CRM, billing and onboarding workflow, and a knowledge assistant or ticket triage.
+- It also has a 5-level evidence-badge scale and a 10-item evidence checklist.
+
+## 13. Named-author status
+
+| Item | Status |
+|---|---|
+| Named byline on 44 of 44 posts | **Done (build)** |
+| BlogPosting author matching the byline | **Done (build)**, 0 mismatches |
+| Founder linked to Organization | **Done (build)** |
+| Author page | /about#founder serves as the profile. A separate page would add no confirmed facts, so none was created. |
+| LinkedIn URL, bio, confirmation of authorship | **Waiting for owner** (pack section 4) |
+
+## 14. Backlink data and outreach plan
+
+**No backlink data was available**, so no link was classified and no disavow file was made.
+
+- The Ubersuggest connector needs signing in again in the claude.ai connector settings.
+- No export exists in the repository.
+- The fall in the authority metric is not evidence that the new links are spam.
+- The exact export request is in pack section 5.
+
+**Outreach plan (pack section 6):** 28 researched opportunities.
+- **16 editorial**, 4 of them GitHub resource lists (for example awesome-workflow-automation), plus Reworked, InfoWorld, CPA Practice Advisor, VentureBeat DataDecisionMakers, Unite.AI and Software Testing Weekly.
+- **10 community:** n8n, Make, Zapier and Airtable communities, DEV, Hashnode, Hacker News, Hugging Face.
+- **2 sponsorship only**, flagged and not recommended for links.
+
+Most editorial targets want new original articles under a named author. **None of them is an acquired link.**
+
+## 15. CRO and analytics
+
+| Item | Status |
+|---|---|
+| H1, opening answer and CTAs above the fold | Present. The mobile Lighthouse filmstrip shows the H1, the direct answer, "Book a Free Automation Audit" and "See Our Services" in the first viewport. |
+| Main CTA | Goes to `/free-automation-audit` (200). That page's form posts to the CRM endpoint and fires `generate_lead`. |
+| Forms | /contact, /free-automation-audit, /about and the case study all post to the same CRM endpoint. The audit's "0 forms" counted the homepage only. |
+| Contact links | 3 `tel:` links (US, UK, PK) and 1 `mailto:` on the homepage; footer and contact page the same |
+| Event tracking | Site-wide delegated listener (`components/analytics/AnalyticsEvents.tsx`, `lib/analytics.ts`): `click_to_call`, `click_to_email`, `whatsapp_click`, `calendar_booking`, `audit_cta_click`; forms send `generate_lead`. |
+| GA4 receipt | **Not confirmed.** GTM-5KDWQXP7 has no GA4 event tag (owner). No ID was invented, and GTM is not duplicated. |
+| Chat | No chat widget is installed |
+| Trust | Only owner-confirmed claims are shown. Reference designs are labelled. Invented testimonials were deleted from the codebase. |
+| Favicon, OG, privacy, terms | Present. Privacy and terms are linked from the footer. |
+
+## 16. Owner and marketing dependencies
+
+**Owner:**
+1. **Deploy** the 19 Dec source, then re-run the crawl and schema checks live, and run PageSpeed Insights.
+2. **Founder:** LinkedIn URL, approved bio and authorship confirmation (pack section 4).
+3. **Company facts:** correct the wrong founding year (2015, should be 2022, owner-confirmed 19 Dec), the HQ and the staff count on Clutch, TechBehemoths and LinkedIn. Say whether the UK and US "Clickmasters Digital Marketing Agency" profiles are related.
+4. **Reciprocal links:** clickmasters.pk and the sister sites should link to each other and use `parentOrganization` `{"@id": "https://clickmasters.pk#Organization"}`. The Blockchain session needs you to confirm this to it directly.
+5. **Evidence:** case-study checklist (pack section 3); reviews or certifications, if any exist.
+6. **Decisions:**
+   - whether to publish an address;
+   - US positioning ("AI automation agency USA");
+   - the ERP title on /services/ai-reporting-automation;
+   - the /contact reply-time promise;
+   - the page-weight approach;
+   - whether to keep entrance animations (TBT).
+
+**GTM owner:**
+1. **GA4 event tag:** add one for the six events and mark `generate_lead` as a key event. Confirm in DebugView.
+
+**Server owner:**
+1. **TLS:** reissue the certificate with `www`, then 301 `https://www` to the apex (`deploy/nginx/`).
+2. **Response time:** keep watching TTFB.
+
+**Marketing:**
+1. **Directories:** add an AI automation line to the Clutch profile, then DesignRush Basic, a LinkedIn Showcase Page and GoodFirms, using the copy in pack section 2.
+2. **Buyer-search pages:** handle these as in pack section 7.
+3. **Backlink data:** send the exports (pack section 5).
+4. **Outreach:** work through pack section 6.
+5. **Partner programmes:** apply to n8n, Make and Zapier only once the requirements are met.
+
+## 17. Remaining issues and priorities
+
+1. **Deploy and verify live.** This finishes PF-05 and this site's half of PF-02, plus the citation fixes.
+2. **Correct Clutch and TechBehemoths to "founded 2022"** (confirmed 19 Dec). A 2015 profile next to a 2022 site undermines the entity. Optionally, state the founding year on clickmasters.pk's About page and in its Organization schema (`foundingDate`), so the parent itself confirms it.
+3. **Reciprocal links** from clickmasters.pk and the sister sites.
+4. **One genuine case study**, with at least a "Documented implementation" badge. It's the biggest trust gap, and Hackceleration-type rankings need it.
+5. **A GA4 event tag**, so that leads become measurable.
+6. **The `www` certificate.**
+7. **Founder LinkedIn URL and bio**, then author outreach on DEV and the editorial targets.
+8. **Directory listings.**
+9. **TBT and animations, and HTML weight.** These are low-impact lab metrics with design trade-offs. Act only if PageSpeed Insights from Google's servers shows a real problem after deploy.
+
+---
+
+# Appendix A: 18 December 2026 pass (unchanged)
+
+The content below is the 18 Dec report as written. Its statuses describe 18 Dec. Where sections 3 and 6 above give a 19 Dec figure, that figure replaces the one below.
 
 ## A. Executive summary
 

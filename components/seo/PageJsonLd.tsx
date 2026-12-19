@@ -12,6 +12,7 @@ export function PageJsonLd({
   description,
   path,
   parent,
+  extraNodes = [],
 }: {
   type?: PageType;
   /** Short page name, also used as the last breadcrumb. */
@@ -20,6 +21,8 @@ export function PageJsonLd({
   path: string;
   /** Optional middle breadcrumb, e.g. About for /about/our-process. */
   parent?: { name: string; path: string };
+  /** Extra nodes for this page only, e.g. the founder Person on /about. */
+  extraNodes?: Record<string, unknown>[];
 }) {
   const url = canonicalUrl(path);
   const graph = [
@@ -43,6 +46,7 @@ export function PageJsonLd({
         { '@type': 'ListItem', position: parent ? 3 : 2, name, item: url },
       ],
     },
+    ...extraNodes,
   ];
   return (
     <script

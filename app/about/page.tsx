@@ -4,6 +4,7 @@ import { canonicalUrl } from '@/lib/canonical';
 import { withSocialDefaults } from '@/lib/seo';
 import { PageJsonLd } from '@/components/seo/PageJsonLd';
 import { signOff } from '@/content/services/homepage';
+import { founderNode } from '@/lib/organization';
 
 export const metadata: Metadata = withSocialDefaults({
   title: 'About Clickmasters | Our Team and AI Automation Approach',
@@ -16,7 +17,14 @@ export const metadata: Metadata = withSocialDefaults({
 export default function About() {
   return (
     <>
-      <PageJsonLd type="AboutPage" name="About Clickmasters" path="/about" description={String(metadata.description)} />
+      {/* The founder Person in full here, where its url (/about#founder) points; blog bylines link to it. */}
+      <PageJsonLd
+        type="AboutPage"
+        name="About Clickmasters"
+        path="/about"
+        description={String(metadata.description)}
+        extraNodes={[founderNode()]}
+      />
       {/* The case study link follows the same owner sign-off as the homepage (H-07). */}
       <AboutPage showCaseStudy={signOff.caseStudyReady} />
     </>

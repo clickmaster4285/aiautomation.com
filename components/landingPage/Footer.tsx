@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { Mail, Phone, ArrowRight } from 'lucide-react';
 import { Gb, Us, Pk } from 'react-flag-icons';
 import { SALES_EMAIL } from '@/lib/site-contact';
-import { COMPANY_FACTS_LINE } from '@/lib/company-facts';
+import { COMPANY_FACTS, COMPANY_FACTS_LINE } from '@/lib/company-facts';
 import { CookieSettingsButton } from '@/components/analytics/ConsentBanner';
 
 export default function Footer() {
@@ -38,6 +38,18 @@ export default function Footer() {
               >
                 Clickmasters
               </a>
+              . Other Clickmasters practices:{' '}
+              {COMPANY_FACTS.sisterPractices.map((p, i) => (
+                <span key={p.url}>
+                  {i > 0 && ' and '}
+                  <a
+                    href={p.url}
+                    className="text-foreground underline underline-offset-2 hover:text-brand transition-colors"
+                  >
+                    {p.label}
+                  </a>
+                </span>
+              ))}
               .
             </p>
             <p className="text-sm text-muted-foreground leading-relaxed">{COMPANY_FACTS_LINE}</p>

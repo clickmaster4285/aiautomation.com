@@ -9,7 +9,7 @@ import { SectionLabel } from '@/components/landingPage/Shared';
 import { blogArticles } from '@/content/blog';
 import { BLOG_RESOURCE_LINKS } from '@/lib/internal-links';
 import { canonicalUrl } from '@/lib/canonical';
-import { ORGANIZATION_ID, organizationRef } from '@/lib/organization';
+import { ORGANIZATION_ID, blogAuthorNode, organizationRef } from '@/lib/organization';
 import { DEFAULT_SHARE_IMAGE } from '@/lib/seo';
 
 const formatDate = (iso: string) =>
@@ -77,12 +77,13 @@ export default function BlogPage() {
         publisher: { '@id': ORGANIZATION_ID },
         blogPost: blogArticles.map((a) => ({
           '@type': 'BlogPosting',
+          '@id': `${canonicalUrl(`/blog/${a.slug}`)}#article`,
           headline: a.h1,
           url: canonicalUrl(`/blog/${a.slug}`),
           datePublished: a.datePublished,
           dateModified: a.dateModified,
           description: a.metaDescription,
-          author: organizationRef(),
+          author: blogAuthorNode(a.author),
           publisher: organizationRef(),
           image: canonicalUrl(DEFAULT_SHARE_IMAGE.url),
         })),

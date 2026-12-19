@@ -33,7 +33,8 @@ function moreGuides(slug: string): BlogArticle[] {
 }
 import { canonicalUrl } from '@/lib/canonical';
 import { withSocialDefaults, DEFAULT_SHARE_IMAGE } from '@/lib/seo';
-import { WEBSITE_ID, organizationRef } from '@/lib/organization';
+import { WEBSITE_ID, blogAuthorNode, organizationRef } from '@/lib/organization';
+import { COMPANY_FACTS } from '@/lib/company-facts';
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -188,16 +189,8 @@ export default async function Page({ params }: Props) {
         description: article.metaDescription,
         datePublished: article.datePublished,
         dateModified: article.dateModified,
-        // A Person when the post names its real author (content/blog/types.ts), else the Organization.
-        author: article.author
-          ? {
-              '@type': 'Person',
-              name: article.author.name,
-              ...(article.author.jobTitle ? { jobTitle: article.author.jobTitle } : {}),
-              ...(article.author.url ? { url: article.author.url } : {}),
-              worksFor: organizationRef(),
-            }
-          : organizationRef(),
+        // The post's own author if set, else the founder (same @id as Organization.founder).
+        author: blogAuthorNode(article.author),
         publisher: organizationRef(),
         isPartOf: { '@id': WEBSITE_ID },
         mainEntityOfPage: url,
@@ -251,8 +244,8 @@ export default async function Page({ params }: Props) {
             <p className="eyebrow mb-5 inline-flex border border-brand px-3 py-1 text-xs text-brand md:text-sm">{article.category}</p>
             <h1 className="display mb-6 max-w-5xl text-4xl leading-[1.05] sm:text-5xl md:text-6xl">{article.h1}</h1>
             <p className="eyebrow text-xs text-muted-foreground">
-              {/* Byline and BlogPosting author come from the same field (PF-07): a named Person only when
-                  the post sets a real author, otherwise the team, linked to the About page. */}
+              {/* Byline and BlogPosting author come from the same source (PF-05/PF-07, blogAuthorNode): the
+                  post's own author if set, otherwise the founder, linked to the founder section of /about. */}
               By{' '}
               {article.author ? (
                 article.author.url ? (
@@ -263,9 +256,12 @@ export default async function Page({ params }: Props) {
                   article.author.name
                 )
               ) : (
-                <Link href="/about" rel="author" className="underline underline-offset-4 hover:text-brand">
-                  the Clickmasters automation team
-                </Link>
+                <>
+                  <Link href={COMPANY_FACTS.founder.profilePath} rel="author" className="underline underline-offset-4 hover:text-brand">
+                    {COMPANY_FACTS.founder.name}
+                  </Link>
+                  , {COMPANY_FACTS.founder.jobTitle}
+                </>
               )}{' '}
               · Published{' '}
               <time dateTime={article.datePublished}>{formatDate(article.datePublished)}</time>

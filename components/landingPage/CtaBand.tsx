@@ -1,6 +1,4 @@
-"use client";
-
-import { m as motion } from "framer-motion";
+// Server component: the button hover and press scale is CSS (no framer-motion), so the band ships no JavaScript.
 
 type CtaBandData = {
   heading: string;
@@ -29,15 +27,13 @@ export default function CtaBand({
           </p>
         </div>
 
-        <motion.a
+        <a
           href={data.cta.link}
           data-cta-position={ctaPosition}
-          whileHover={{ scale: 1.04 }}
-          whileTap={{ scale: 0.97 }}
-          className="bg-brand text-white text-sm px-8 py-4 inline-flex items-center justify-center gap-2 whitespace-nowrap"
+          className="bg-brand text-white text-sm px-8 py-4 inline-flex items-center justify-center gap-2 whitespace-nowrap transition-transform duration-200 hover:scale-[1.04] active:scale-[0.97] motion-reduce:transform-none"
         >
           {data.cta.text} <span aria-hidden="true">›</span>
-        </motion.a>
+        </a>
       </div>
     </section>
   );

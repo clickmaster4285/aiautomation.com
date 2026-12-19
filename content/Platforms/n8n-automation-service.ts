@@ -481,7 +481,7 @@ export const n8nAutomationService: ServiceContent = {
       tone: 'ink',
       heading: 'Build It Yourself, Hire a Freelancer, or Work With Clickmasters',
       subheading:
-        'Three common routes to n8n automation. n8n also lists expert partners on its own website.',
+        'Three common routes to n8n automation. n8n also lists expert partners on its own website; Clickmasters is not currently listed there.',
       columns: ['Route', 'Strengths', 'Trade-offs'],
       items: [
         {

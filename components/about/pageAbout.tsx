@@ -91,6 +91,17 @@ export default function AboutPage({ showCaseStudy = false }: { showCaseStudy?: b
                 Clickmasters AI Automation is the AI automation practice of{' '}
                 <a href="https://clickmasters.pk/" className={darkLinkClass}>Clickmasters</a>, a {COMPANY_FACTS.agencyType} founded by Amjad Khan in {COMPANY_FACTS.foundingYear} and based in Pakistan, with {COMPANY_FACTS.projectsDeliveredText}. We work remotely with businesses in the United States and the United Kingdom, as well as in Pakistan.
               </p>
+              {/* Sister practices of the same parent (owner-confirmed, 19 Dec 2026). Each has its own services. */}
+              <p>
+                Clickmasters runs two other specialist practices, each with its own site:{' '}
+                {COMPANY_FACTS.sisterPractices.map((p, i) => (
+                  <span key={p.url}>
+                    {i > 0 && ', and '}
+                    <a href={p.url} className={darkLinkClass}>{p.label}</a> for {p.focus}
+                  </span>
+                ))}
+                . This site covers AI automation only.
+              </p>
               <p className="border-l-2 border-brand pl-5 text-white/60">
                 We started it because too many businesses were sold AI strategy and slide decks that never became working systems, and too many automation projects broke the moment they met real data, real customers and real staff.
               </p>

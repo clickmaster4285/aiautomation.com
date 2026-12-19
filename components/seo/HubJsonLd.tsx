@@ -1,5 +1,8 @@
 "use client";
 
+// Client on purpose, though it has no state: as a server component the JSON-LD string is serialized into
+// the RSC payload a second time and each hub page grew by about 1.8 KB (measured 19 Dec 2026). The props
+// serialize more compactly than that string. The script is still in the server-rendered HTML.
 import { canonicalUrl } from "@/lib/canonical";
 import { ORGANIZATION_ID, WEBSITE_ID } from "@/lib/organization";
 import type { HubSeo } from "@/lib/hub-seo";
