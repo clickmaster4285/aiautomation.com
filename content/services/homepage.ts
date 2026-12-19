@@ -420,6 +420,18 @@ export const homepageData = {
         answer:
           'A trigger, such as a form submission or a new email, starts a workflow. The workflow follows set rules for routine steps and calls an AI model where language or judgment is needed. It then updates your systems and passes exceptions to a person.',
       },
+      // Answer-first comparison and limits (SERP and AI Overview gap brief, 19 Dec 2026). Each links to the page
+      // that covers the topic in depth; anchors are descriptive, not the exact "AI automation agency" phrase.
+      {
+        question: 'What is the difference between workflow automation, RPA, AI workflows and AI agents?',
+        answer:
+          'Traditional workflow automation follows fixed rules: when a form arrives, create a CRM record and send an email. [Robotic process automation](/services/robotic-process-automation) uses software bots to click and type in systems that have no API, such as older ERPs and supplier portals. An AI-powered workflow keeps the fixed steps but calls an AI model for the one job rules cannot do, such as reading an email or classifying a document. An [AI agent](/services/ai-agent-development) chooses which steps to take toward a goal and uses tools to take them, within the permissions and approvals you set. A [knowledge assistant](/services/ai-knowledge-assistants) answers staff questions from your own documents and shows its sources. Most projects combine two or more of these. Our guide to [BPA, RPA and workflow automation](/blog/bpa-vs-rpa-vs-workflow-automation) compares them in more detail.',
+      },
+      {
+        question: 'What are the limits of AI automation?',
+        answer:
+          'AI models can be wrong while sounding confident, so automations that make judgment calls need checks: outputs are tested on your real cases before launch, and a person approves risky steps such as payments, refunds and promises to customers. Automation also needs reliable inputs and a stable process. If the steps change every week or the data cannot be trusted, fix that first. After launch, connected apps change their APIs and AI models are updated or retired, so every automation needs an owner, monitoring and maintenance. Our guide to [monitoring AI automations after launch](/blog/ai-automation-monitoring) explains what to watch. Some tasks are better left manual because they are rare, sensitive or quick to do by hand.',
+      },
       {
         question: 'How much do AI automation services cost?',
         answer:
