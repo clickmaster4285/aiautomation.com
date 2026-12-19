@@ -47,8 +47,8 @@ export const homepageData = {
     headline: 'AI Automation Agency',
     headlineAccent: 'for Sales, Support and Operations Teams',
     subheading: signOff.ownershipTerms
-      ? 'Clickmasters AI Automation is an AI automation agency for growing businesses in the USA, the UK and Pakistan. We design, build and maintain AI agents, workflow automations and system integrations on n8n, Make, Zapier, HubSpot and Salesforce, and you own every system we build.'
-      : 'Clickmasters AI Automation is an AI automation agency for growing businesses in the USA, the UK and Pakistan. We design, build and maintain AI agents, workflow automations and system integrations on n8n, Make, Zapier, HubSpot and Salesforce, and you own every system we build.',
+      ? 'Clickmasters AI Automation is an AI automation agency providing AI automation services for businesses in the USA, the UK and Pakistan. We design, build and maintain AI agents, workflow automations and system integrations on n8n, Make, Zapier, HubSpot and Salesforce, and you own every system we build.'
+      : 'Clickmasters AI Automation is an AI automation agency providing AI automation services for businesses in the USA, the UK and Pakistan. We design, build and maintain AI agents, workflow automations and system integrations on n8n, Make, Zapier, HubSpot and Salesforce, and you own every system we build.',
     cta: { text: 'Book a Free Automation Audit', link: AUDIT_URL, primary: true },
     secondaryCta: { text: 'See Our Services', link: '/services', primary: false },
     note: COMPANY_FACTS_LINE,
