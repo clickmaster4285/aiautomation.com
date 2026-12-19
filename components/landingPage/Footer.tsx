@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { Mail, Phone, ArrowRight } from 'lucide-react';
 import { Gb, Us, Pk } from 'react-flag-icons';
 import { SALES_EMAIL } from '@/lib/site-contact';
-import { COMPANY_FACTS, COMPANY_FACTS_LINE } from '@/lib/company-facts';
+import { COMPANY_FACTS } from '@/lib/company-facts';
 import { CookieSettingsButton } from '@/components/analytics/ConsentBanner';
 
 export default function Footer() {
@@ -52,7 +52,15 @@ export default function Footer() {
               ))}
               .
             </p>
-            <p className="text-sm text-muted-foreground leading-relaxed">{COMPANY_FACTS_LINE}</p>
+            {/* Owner delegated decision (19 Dec 2026, PF-06 Q7): the company-wide counter links to the parent agency's
+                site, where the figure comes from. */}
+            <p className="text-sm text-muted-foreground leading-relaxed">
+              {COMPANY_FACTS.foundedText}.{' '}
+              <a href={COMPANY_FACTS.parentUrl} className="underline underline-offset-4 hover:text-brand">
+                {COMPANY_FACTS.projectsDeliveredText}
+              </a>{' '}
+              across Clickmasters.
+            </p>
           </div>
 
           {/* Services - Column 2 */}

@@ -212,10 +212,13 @@ export default function ContactPage({
               </motion.div>
             </motion.div>
 
-            {/* Right: Animated Graphical Elements */}
+            {/* Right: Animated Graphical Elements.
+                No opacity fade: the image is this page's LCP element, and starting it at opacity 0 kept it
+                invisible until hydration plus the animation delay (lab mobile LCP 5.4 s, 19 Dec 2026).
+                The scale-in alone does not delay painting. */}
             <motion.div
-              initial={{ opacity: 0, scale: 0.9 }}
-              animate={{ opacity: 1, scale: 1 }}
+              initial={{ scale: 0.9 }}
+              animate={{ scale: 1 }}
               transition={{ duration: 0.8, delay: 0.3 }}
               className="relative aspect-[4/3] w-full max-h-[500px] items-center justify-center"
             >

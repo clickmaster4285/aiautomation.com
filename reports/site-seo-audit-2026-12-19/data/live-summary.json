@@ -1,0 +1,124 @@
+{
+  "origin": "https://clickmastersaiautomation.com",
+  "crawledAt": "2026-12-19T11:21:31.788Z",
+  "robotsTxt": "User-agent: *\nDisallow: /admin\nDisallow: /api\nDisallow: /login\n\nSitemap: https://clickmastersaiautomation.com/sitemap.xml",
+  "sitemaps": [
+    {
+      "sitemap": "https://clickmastersaiautomation.com/sitemap_pages.xml",
+      "status": 200,
+      "urls": 15,
+      "ttfb": 237
+    },
+    {
+      "sitemap": "https://clickmastersaiautomation.com/sitemap_services.xml",
+      "status": 200,
+      "urls": 15,
+      "ttfb": 248
+    },
+    {
+      "sitemap": "https://clickmastersaiautomation.com/sitemap_solutions.xml",
+      "status": 200,
+      "urls": 14,
+      "ttfb": 234
+    },
+    {
+      "sitemap": "https://clickmastersaiautomation.com/sitemap_products.xml",
+      "status": 200,
+      "urls": 65,
+      "ttfb": 246
+    },
+    {
+      "sitemap": "https://clickmastersaiautomation.com/sitemap_industries.xml",
+      "status": 200,
+      "urls": 8,
+      "ttfb": 233
+    },
+    {
+      "sitemap": "https://clickmastersaiautomation.com/sitemap_blogs.xml",
+      "status": 200,
+      "urls": 48,
+      "ttfb": 278
+    },
+    {
+      "sitemap": "https://clickmastersaiautomation.com/sitemap_platforms.xml",
+      "status": 200,
+      "urls": 6,
+      "ttfb": 237
+    }
+  ],
+  "sitemapUrlCount": 171,
+  "urlsDiscovered": 171,
+  "status200": 171,
+  "non200": [],
+  "indexable": 171,
+  "sitemapProblems": [],
+  "notInSitemap": [],
+  "dupTitles": [],
+  "dupDescs": [],
+  "dupH1": [],
+  "brokenLinks": [],
+  "brokenLinkCount": 0,
+  "trailingSlashLinks": [],
+  "externalBlankNoRel": [],
+  "issueCounts": {
+    "thin main content": 1,
+    "no contextual inbound links": 2
+  },
+  "timing": {
+    "p50": 263,
+    "p90": 286,
+    "max": 967,
+    "slowest": [
+      {
+        "path": "/about",
+        "ttfbMs": 967,
+        "bytes": 98623
+      },
+      {
+        "path": "/about/our-approach",
+        "ttfbMs": 946,
+        "bytes": 106601
+      },
+      {
+        "path": "/about/our-process",
+        "ttfbMs": 467,
+        "bytes": 107134
+      },
+      {
+        "path": "/blog/vendor-onboarding-automation",
+        "ttfbMs": 316,
+        "bytes": 278334
+      },
+      {
+        "path": "/products/ai-sales-crm/ai-sales-assistant",
+        "ttfbMs": 314,
+        "bytes": 201324
+      },
+      {
+        "path": "/products/ai-workflow-business-process-automation/ai-workflow-automation-software",
+        "ttfbMs": 314,
+        "bytes": 155583
+      },
+      {
+        "path": "/case-studies/ai-receptionist-lead-response-automation",
+        "ttfbMs": 307,
+        "bytes": 221624
+      },
+      {
+        "path": "/blog/ai-agents-vs-ai-assistants",
+        "ttfbMs": 306,
+        "bytes": 193237
+      },
+      {
+        "path": "/products/ai-workflow-business-process-automation/business-process-automation-software",
+        "ttfbMs": 305,
+        "bytes": 211673
+      },
+      {
+        "path": "/products/ai-marketing-automation/ai-campaign-management-software",
+        "ttfbMs": 300,
+        "bytes": 211778
+      }
+    ]
+  }
+}

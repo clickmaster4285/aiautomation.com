@@ -55,6 +55,8 @@ export default function PillarPage({
           badge={badge}
           formLabel={crumbs[crumbs.length - 1]?.label || 'AI automation'}
           offer={data.leadOffer}
+          formIntro={data.conversion?.formIntro}
+          messagePlaceholder={data.conversion?.messagePlaceholder}
         />
       )}
 
@@ -98,7 +100,7 @@ export default function PillarPage({
         {/* lg+: sticky contents bar in the right gutter, aligned with the content container's edge */}
         <aside className="pointer-events-none absolute inset-y-0 right-[calc(8vw+1.5rem)] hidden w-64 lg:block xl:w-80">
           <div className="pointer-events-auto sticky top-24 pt-8">
-            <PillarToc items={toc} />
+            <PillarToc items={toc} ctaText={data.conversion?.barText} />
           </div>
         </aside>
       </div>
@@ -129,7 +131,11 @@ export default function PillarPage({
         />
       )}
 
-      <PillarMobileCta href={cta?.cta?.link || '/free-automation-audit'} text="Book a Free Audit" />
+      <PillarMobileCta
+        href={cta?.cta?.link || '/free-automation-audit'}
+        text={data.conversion?.barText || 'Book a Free Audit'}
+        note={data.conversion?.barNote}
+      />
     </div>
   );
 }

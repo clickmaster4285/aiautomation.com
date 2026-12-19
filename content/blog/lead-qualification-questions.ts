@@ -272,7 +272,7 @@ export const leadQualificationQuestions: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'On a call, read back names, numbers and addresses before saving them, and ask for spellings. Keep the call short: capture need, timing and a callback time, then hand over or book. Our page on [AI voice agents](/services/ai-voice-agents) explains how phone agents are designed and tested.',
+              text: 'On a call, read back names, numbers and addresses before saving them, and ask for spellings. Keep the call short: capture need, timing and a callback time, then hand over or book. Our page on [AI voice agent development](/services/ai-voice-agents) explains how phone agents are designed and tested.',
             },
           ],
         },
@@ -523,7 +523,7 @@ export const leadQualificationQuestions: BlogArticle = {
     { label: 'Lead Generation Automation', href: '/solutions/lead-generation-automation' },
     { label: 'AI Chatbot Testing', href: '/blog/ai-chatbot-testing' },
     { label: 'AI Lead Generation Tools', href: '/products/ai-sales-crm/ai-lead-generation-tools' },
-    { label: 'AI Voice Agents', href: '/services/ai-voice-agents' },
+    { label: 'AI Voice Agent Development', href: '/services/ai-voice-agents' },
   ],
   sources: [
     { label: 'FCC 24-17 Declaratory Ruling: AI-generated voices and the TCPA', url: 'https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf', checked: '2026-12-15' },

@@ -436,7 +436,7 @@ export const inboundLeadFunnelAudit: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Custom automation earns its place where the reply itself matters: answering a question out of hours from approved facts, through [AI chatbots](/services/ai-chatbots) or [AI voice agents](/services/ai-voice-agents). For fixes inside the CRM, see [CRM automation](/solutions/crm-automation).',
+          text: 'Custom automation earns its place where the reply itself matters: answering a question out of hours from approved facts, through [AI chatbots](/services/ai-chatbots) or [AI voice agent development](/services/ai-voice-agents). For fixes inside the CRM, see [CRM automation](/solutions/crm-automation).',
         },
       ],
     },

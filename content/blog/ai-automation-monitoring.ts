@@ -492,7 +492,7 @@ export const aiAutomationMonitoring: BlogArticle = {
   related: [
     { href: '/services/ai-workflow-automation', label: 'AI workflow automation services' },
     { href: '/services/ai-reporting-automation', label: 'AI reporting automation' },
-    { href: '/services/ai-agent-development', label: 'AI agent development' },
+    { href: '/services/ai-agent-development', label: 'AI agent development services' },
     { href: '/blog/ai-agent-evaluation-checklist', label: 'AI agent evaluation checklist' },
     { href: '/blog/n8n-vs-zapier-vs-make', label: 'n8n vs Zapier vs Make' },
     { href: '/blog/crm-erp-integration', label: 'CRM and ERP integration' },

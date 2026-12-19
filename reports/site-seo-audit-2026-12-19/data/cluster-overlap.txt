@@ -1,0 +1,252 @@
+
+## AI agents
+- /services/ai-agent-development
+    kw: ai agent development services | title: AI Agent Development Services for Business | Clickmasters | H1: AI Agent Development Services: Custom Agents With Human Approval | words 4331
+    top anchors: "ai agent development"×33, "ai agent development services"×9, "ai agent"×7, "ai agent development ai agent development services: custom a"×6
+- /services/ai-agents-and-assistants
+    kw: ai agents and assistants | title: AI Agents & Assistants Development Services | Clickmasters | H1: AI Agents and Assistants for Chat, Phone, Support and Knowledge | words 6002
+    top anchors: "ai agents and assistants"×30, "see all ai agents and assistants →"×4, "ai agents & assistants service ai agents and assistants buil"×3, "07 ai agents & assistants overview: chatbots, voice agents, "×1
+- /solutions/ai-agents
+    kw: ai agents | title: AI Agents: Examples and Use Cases | Clickmasters | H1: AI Agents: Worked Examples, Use Cases and How to Choose the First Task | words 6413
+    top anchors: "ai agents"×19, "ai agents ai agents explained with examples by department an"×5, "ai agents solutions ai agents explained with examples by dep"×4, "examples of ai agents by department"×2
+- /products/ai-agents-platforms
+    kw: AI agents for business | title: AI Agents for Business, Built and Governed | Clickmasters | H1: AI Agents for Business, With Every Agent Accounted For | words 6937
+    top anchors: "ai agents for business"×13, "ai agents"×9, "ai agents & platforms"×4, "ai agents & platforms agents that look up, decide, and act i"×3
+- /products/ai-agents-platforms/ai-agent-development
+    kw: AI agent development | title: AI Agent Development Process and Testing | Clickmasters | H1: AI Agent Development: How Agents Are Scoped, Tested and Run | words 4865
+    top anchors: "ai agent development"×7, "ai agent development custom agents designed around your tool"×6, "our ai agent development process"×2, "ai agent observability"×2
+- /products/ai-agents-platforms/autonomous-ai-agents
+    kw: autonomous AI agents | title: Autonomous AI Agents With Scoped Guardrails | Clickmasters | H1: Autonomous AI Agents That Finish the Work Within the Limits You Set | words 3516
+    top anchors: "autonomous ai agents agents that plan and complete multi-ste"×5, "autonomous ai agents"×3, "how much autonomy an agent should have"×1, "autonomous ai agents levels of autonomy, guardrails, and whe"×1
+- /products/ai-agents-platforms/multi-agent-systems
+    kw: multi-agent systems | title: Multi-Agent Systems and Agent Orchestration | Clickmasters | H1: Multi-Agent Systems, Designed Only Where One Agent Is Not Enough | words 3238
+    top anchors: "multi-agent systems"×6, "multi-agent systems teams of specialized agents that coordin"×5, "multi-agent systems when coordinated specialist agents help "×1, "coordinated multi-agent systems"×1
+- /products/ai-agents-platforms/enterprise-ai-agents
+    kw: enterprise AI agents | title: Enterprise AI Agents With Governance Built In | Clickmasters | H1: Enterprise AI Agents Your IT, Security and Process Owners Can Sign Off | words 3312
+    top anchors: "enterprise ai agents"×6, "enterprise ai agents secure, governed agents built for enter"×6, "enterprise ai agents ownership, role-based access, approvals"×1
+  OVERLAP 5.5% /services/ai-agent-development <> /services/ai-agents-and-assistants | shared H2: When We Are Not the Right Fit / Software We Build for This
+  OVERLAP 5.5% /services/ai-agent-development <> /solutions/ai-agents
+  OVERLAP 2.7% /services/ai-agent-development <> /products/ai-agents-platforms/ai-agent-development | shared FAQ: how long does it take to build an ai agent
+  OVERLAP 3.7% /services/ai-agents-and-assistants <> /solutions/ai-agents
+  OVERLAP 0.9% /solutions/ai-agents <> /products/ai-agents-platforms | shared H2: When an AI Agent Is the Wrong Answer
+  OVERLAP 2.0% /products/ai-agents-platforms <> /products/ai-agents-platforms/ai-agent-development | shared H2: Sources
+  OVERLAP 4.3% /products/ai-agents-platforms/ai-agent-development <> /products/ai-agents-platforms/autonomous-ai-agents | shared H2: The Service and Solution Behind It
+  OVERLAP 4.1% /products/ai-agents-platforms/ai-agent-development <> /products/ai-agents-platforms/multi-agent-systems | shared H2: The Service and Solution Behind It
+  OVERLAP 4.2% /products/ai-agents-platforms/ai-agent-development <> /products/ai-agents-platforms/enterprise-ai-agents | shared H2: The Service and Solution Behind It
+  OVERLAP 6.6% /products/ai-agents-platforms/autonomous-ai-agents <> /products/ai-agents-platforms/multi-agent-systems | shared H2: The Service and Solution Behind It
+  OVERLAP 5.9% /products/ai-agents-platforms/autonomous-ai-agents <> /products/ai-agents-platforms/enterprise-ai-agents | shared H2: The Service and Solution Behind It
+  OVERLAP 5.8% /products/ai-agents-platforms/multi-agent-systems <> /products/ai-agents-platforms/enterprise-ai-agents | shared H2: The Service and Solution Behind It
+
+## Lead gen and growth
+- /services/ai-lead-generation
+    kw: ai lead generation services | title: AI Lead Generation Services & Qualification | Clickmasters | H1: AI Lead Generation Services That Reply, Qualify and Route Leads | words 7110
+    top anchors: "ai lead generation"×22, "ai lead generation service ai lead generation services that "×6, "ai lead generation services"×5, "ai lead generation services ai lead generation services that"×2
+- /solutions/lead-generation-automation
+    kw: lead generation automation | title: Lead Generation Automation Examples | Clickmasters | H1: Lead Generation Automation: Examples and Where Your Leads Leak | words 6270
+    top anchors: "lead generation automation"×28, "lead generation automation lead generation automation explai"×9, "01 instant reply to forms and emails a reply that answers th"×1, "03 enquiry intake new callers are asked the questions your t"×1
+- /products/ai-sales-crm/ai-lead-management-software
+    kw: AI lead management software | title: AI Lead Management Software for Sales Teams | Clickmasters | H1: AI Lead Management Software That Gives Every Lead an Owner | words 2480
+    top anchors: "ai lead management software"×10, "ai lead management software capture, score, and route every "×7, "04 enrichment and lead scoring company, role and size added "×1, "lead capture, scoring and routing"×1
+- /services/business-growth-automation
+    kw: business growth automation | title: Business Growth Automation Services | Clickmasters | H1: Business Growth Automation for Leads, Sales, CRM and Bookings | words 5573
+    top anchors: "business growth automation"×18, "business growth automation service business growth automatio"×3, "13 business growth automation overview: lead generation, sal"×1, "see all growth automation services →"×1
+- /solutions/sales-automation
+    kw: sales automation | title: Sales Automation Services for B2B Teams | Clickmasters | H1: Sales Automation That Gives Your Reps Their Selling Time Back | words 5846
+    top anchors: "sales automation"×25, "sales automation sales automation in your crm: meeting follo"×4, "sales automation solutions sales automation in your crm: mee"×2, "sales automation we automate lead capture, qualification and"×1
+- /solutions/marketing-automation
+    kw: marketing automation | title: Marketing Automation Services and Agency | Clickmasters | H1: Marketing Automation That Sends Less and Sells More | words 6000
+    top anchors: "marketing automation"×33, "marketing automation marketing automation on your platform: "×5, "marketing automation solutions marketing automation on your "×4, "marketing automation we connect ai to your marketing stack t"×1
+- /products/ai-sales-crm/ai-sales-automation-software
+    kw: AI sales automation software | title: AI Sales Automation Software for Sales Teams | Clickmasters | H1: AI Sales Automation Software for the Busywork Between Calls | words 2293
+    top anchors: "ai sales automation software automate follow-ups, logging, a"×6, "ai sales automation software"×6, "02 stage tasks and exit criteria the right tasks created at "×1, "automating outreach and follow-up sequences"×1
+- /products/ai-marketing-automation/ai-marketing-automation-software
+    kw: AI marketing automation software | title: Choosing AI Marketing Automation Software | Clickmasters | H1: AI Marketing Automation Software, Chosen and Run Well | words 4551
+    top anchors: "ai marketing automation software"×8, "ai marketing automation software run nurture journeys, segme"×5, "02 segments that mean something segments built on behaviour,"×1, "ai marketing automation software the whole marketing system "×1
+- /products/ai-marketing-automation
+    kw: AI marketing automation | title: AI Marketing Automation on Your Own Stack | Clickmasters | H1: AI Marketing Automation That Drafts, Sorts and Reports | words 5740
+    top anchors: "ai marketing automation"×15, "ai marketing automation plan, create, and run campaigns with"×3, "ai marketing automation software"×1, "explore ai marketing automation ›"×1
+  OVERLAP 4.0% /services/ai-lead-generation <> /solutions/lead-generation-automation
+  OVERLAP 3.8% /services/ai-lead-generation <> /products/ai-sales-crm/ai-lead-management-software
+  OVERLAP 8.4% /services/ai-lead-generation <> /services/business-growth-automation | shared H2: When We Are Not the Right Fit / Software We Build for This
+  OVERLAP 7.5% /services/ai-lead-generation <> /solutions/sales-automation | shared H2: When We Are Not the Right Fit
+  OVERLAP 6.3% /services/ai-lead-generation <> /solutions/marketing-automation | shared H2: When We Are Not the Right Fit
+  OVERLAP 3.4% /services/ai-lead-generation <> /products/ai-sales-crm/ai-sales-automation-software
+  OVERLAP 3.8% /solutions/lead-generation-automation <> /services/business-growth-automation
+  OVERLAP 4.6% /solutions/lead-generation-automation <> /solutions/sales-automation
+  OVERLAP 4.6% /solutions/lead-generation-automation <> /solutions/marketing-automation
+  OVERLAP 3.2% /products/ai-sales-crm/ai-lead-management-software <> /services/business-growth-automation
+  OVERLAP 6.3% /products/ai-sales-crm/ai-lead-management-software <> /products/ai-sales-crm/ai-sales-automation-software | shared H2: More from AI Sales & CRM / The Service and Solution Behind It
+  OVERLAP 3.0% /products/ai-sales-crm/ai-lead-management-software <> /products/ai-marketing-automation/ai-marketing-automation-software | shared H2: The Service and Solution Behind It
+  OVERLAP 5.4% /services/business-growth-automation <> /solutions/sales-automation | shared H2: When We Are Not the Right Fit
+  OVERLAP 5.2% /services/business-growth-automation <> /solutions/marketing-automation | shared H2: When We Are Not the Right Fit
+  OVERLAP 3.5% /services/business-growth-automation <> /products/ai-sales-crm/ai-sales-automation-software
+  OVERLAP 10.6% /solutions/sales-automation <> /solutions/marketing-automation | shared H2: When We Are Not the Right Fit
+  OVERLAP 4.6% /products/ai-sales-crm/ai-sales-automation-software <> /products/ai-marketing-automation/ai-marketing-automation-software | shared H2: The Service and Solution Behind It
+
+## Workflow and BPA
+- /services/ai-workflow-automation
+    kw: AI workflow automation services | title: AI Workflow Automation Services | Clickmasters | H1: AI Workflow Automation Services for Multi-Step Work Across Your Apps | words 8356
+    top anchors: "ai workflow automation"×70, "ai workflow automation services"×21, "ai workflow automation ai workflow automation services from "×13, "ai workflow automation services ai workflow automation servi"×8
+- /solutions/ai-workflow-automation
+    kw: ai workflow automation | title: AI Workflow Automation: Examples, Use Cases | Clickmasters | H1: AI Workflow Automation: Examples of Where AI Helps and Rules Win | words 5901
+    top anchors: "ai workflow automation"×22, "ai workflow automation ai workflow automation explained with"×8, "ai workflow automation solutions ai workflow automation expl"×4, "ai workflow automation examples"×2
+- /products/ai-workflow-business-process-automation
+    kw: AI workflow and business process automation | title: AI Workflow and Business Process Automation | Clickmasters | H1: AI Workflow and Business Process Automation, Matched to Each Process | words 5356
+    top anchors: "ai workflow and business process automation"×13, "ai workflow & business process automation"×5, "ai workflow & business process automation connect your tools"×3, "workflow and process automation"×2
+- /products/ai-workflow-business-process-automation/ai-workflow-automation-software
+    kw: AI workflow automation software | title: AI Workflow Automation Software Across Apps | Clickmasters | H1: AI Workflow Automation Software for Multi-Step Work Across Apps | words 2907
+    top anchors: "ai workflow automation software"×14, "ai workflow automation software connect apps and run multi-s"×6, "06 prioritise flag urgency, sentiment or risk so rules can r"×1, "ai workflow automation software multi-step workflows across "×1
+- /services/business-process-automation
+    kw: business process automation services | title: Business Process Automation Services | Clickmasters | H1: Business Process Automation Services Across Teams and Systems | words 9163
+    top anchors: "business process automation services"×39, "business process automation"×8, "business process automation services business process automa"×6, "business process automation service business process automat"×5
+- /solutions/business-process-automation
+    kw: business process automation | title: Business Process Automation Examples | Clickmasters | H1: Business Process Automation Examples by Department, and Where to Start | words 5613
+    top anchors: "business process automation"×28, "business process automation business process automation expl"×9, "business process automation solutions business process autom"×3, "which process to automate first"×2
+- /products/ai-workflow-business-process-automation/business-process-automation-software
+    kw: business process automation software | title: Business Process Automation Software Guide | Clickmasters | H1: Business Process Automation Software for Processes That Take Days | words 4791
+    top anchors: "business process automation software"×9, "business process automation software automate a whole repeat"×7, "business process automation software whole processes automat"×1
+- /services/robotic-process-automation
+    kw: robotic process automation service | title: Robotic Process Automation Services | Clickmasters | H1: Robotic Process Automation Service for Legacy Systems and Portals | words 4821
+    top anchors: "robotic process automation"×50, "robotic process automation (rpa) service robotic process aut"×4, "robotic process automation services"×3, "robotic process automation (rpa)"×2
+- /services/ai-automation
+    kw: ai process automation | title: AI Process Automation Services | Clickmasters | H1: AI Process Automation Services: Workflows, Bots, Reports, Custom AI | words 5492
+    top anchors: "ai process automation services"×35, "ai process automation"×10, "ai automation service ai process automation: workflows, rpa "×6, "ai automation"×3
+- /products/ai-workflow-business-process-automation/intelligent-process-automation
+    kw: intelligent process automation | title: Intelligent Process Automation (IPA) | Clickmasters | H1: Intelligent Process Automation for the Steps That Need Judgment | words 2772
+    top anchors: "intelligent process automation"×16, "intelligent process automation combine ai and rpa to handle "×7, "intelligent process automation product page"×1, "intelligent process automation ai combined with rules and rp"×1
+- /products/general-ai-automation/ai-process-optimization
+    kw: AI process optimization | title: AI Process Optimization Before You Automate | Clickmasters | H1: AI Process Optimization: Fix the Process, Then Automate It | words 5708
+    top anchors: "ai process optimization"×16, "ai process optimization find bottlenecks and redesign proces"×8, "fix the process before you automate it"×2, "01 process discovery and assessment interviews and walkthrou"×1
+- /services/business-growth-automation
+    kw: business growth automation | title: Business Growth Automation Services | Clickmasters | H1: Business Growth Automation for Leads, Sales, CRM and Bookings | words 5573
+    top anchors: "business growth automation"×18, "business growth automation service business growth automatio"×3, "13 business growth automation overview: lead generation, sal"×1, "see all growth automation services →"×1
+  OVERLAP 4.8% /services/ai-workflow-automation <> /services/business-process-automation | shared H2: Software We Build for This
+  OVERLAP 3.3% /services/ai-workflow-automation <> /services/robotic-process-automation | shared H2: Software We Build for This
+  OVERLAP 6.1% /services/ai-workflow-automation <> /services/ai-automation | shared H2: Software We Build for This
+  OVERLAP 4.9% /services/ai-workflow-automation <> /services/business-growth-automation | shared H2: Software We Build for This
+  OVERLAP 6.8% /solutions/ai-workflow-automation <> /solutions/business-process-automation
+  OVERLAP 3.7% /solutions/ai-workflow-automation <> /services/ai-automation
+  OVERLAP 3.3% /solutions/ai-workflow-automation <> /services/business-growth-automation
+  OVERLAP 2.9% /products/ai-workflow-business-process-automation <> /products/ai-workflow-business-process-automation/ai-workflow-automation-software | shared FAQ: how do we get started
+  OVERLAP 2.6% /products/ai-workflow-business-process-automation <> /products/ai-workflow-business-process-automation/intelligent-process-automation | shared FAQ: how do we get started
+  OVERLAP 3.8% /products/ai-workflow-business-process-automation/ai-workflow-automation-software <> /products/ai-workflow-business-process-automation/business-process-automation-software | shared H2: More from AI Workflow & Business Process Automation / The Service and Solution Behind It
+  OVERLAP 4.3% /products/ai-workflow-business-process-automation/ai-workflow-automation-software <> /products/ai-workflow-business-process-automation/intelligent-process-automation | shared FAQ: how do we get started | shared H2: More from AI Workflow & Business Process Automation / The Service and Solution Behind It
+  OVERLAP 2.7% /products/ai-workflow-business-process-automation/ai-workflow-automation-software <> /products/general-ai-automation/ai-process-optimization | shared H2: The Service and Solution Behind It
+  OVERLAP 3.0% /services/business-process-automation <> /solutions/business-process-automation | shared FAQ: which processes should we automate first | shared H2: After Launch: How to Tell If an Automated Process Is Working
+  OVERLAP 4.3% /services/business-process-automation <> /services/robotic-process-automation | shared FAQ: what happens in the free automation audit | shared H2: Software We Build for This
+  OVERLAP 5.7% /services/business-process-automation <> /services/ai-automation | shared H2: Software We Build for This
+  OVERLAP 4.7% /services/business-process-automation <> /services/business-growth-automation | shared H2: Software We Build for This
+  OVERLAP 3.6% /solutions/business-process-automation <> /services/ai-automation
+  OVERLAP 3.6% /solutions/business-process-automation <> /services/business-growth-automation
+  OVERLAP 4.7% /products/ai-workflow-business-process-automation/business-process-automation-software <> /products/ai-workflow-business-process-automation/intelligent-process-automation | shared H2: More from AI Workflow & Business Process Automation / The Service and Solution Behind It
+  OVERLAP 3.7% /products/ai-workflow-business-process-automation/business-process-automation-software <> /products/general-ai-automation/ai-process-optimization | shared H2: Sources / The Service and Solution Behind It
+  OVERLAP 1.7% /services/robotic-process-automation <> /services/ai-automation | shared H2: Software We Build for This
+  OVERLAP 1.7% /services/robotic-process-automation <> /services/business-growth-automation | shared H2: Software We Build for This
+  OVERLAP 10.6% /services/ai-automation <> /services/business-growth-automation | shared H2: When We Are Not the Right Fit / Software We Build for This
+  OVERLAP 4.4% /products/ai-workflow-business-process-automation/intelligent-process-automation <> /products/general-ai-automation/ai-process-optimization | shared H2: The Service and Solution Behind It
+
+## Chatbots and assistants
+- /services/ai-chatbots
+    kw: ai chatbot development services | title: Custom AI Chatbot Development Services | Clickmasters | H1: AI Chatbot Development Services: Custom Chatbots on Your Content | words 7261
+    top anchors: "ai chatbot development"×22, "ai chatbots"×16, "ai chatbot development services"×4, "ai chatbots service ai chatbot development services: custom "×4
+- /solutions/ai-chatbots
+    kw: ai chatbots | title: AI Chatbots: Examples and Use Cases | Clickmasters | H1: AI Chatbots: Worked Examples, Use Cases and How to Pick the First One | words 6095
+    top anchors: "ai chatbots"×19, "ai chatbots ai chatbots explained with examples by use case "×5, "chatbot"×2, "ai chatbots solutions ai chatbots explained with examples by"×2
+- /products/ai-customer-support/ai-chatbot-software
+    kw: AI chatbot software | title: AI Chatbot Software: How to Choose It | Clickmasters | H1: AI Chatbot Software, Chosen by Testing It on Your Own Questions | words 6502
+    top anchors: "ai chatbot software"×16, "ai chatbot software chatbots trained on your content for web"×8, "03 answers from your own content common questions answered f"×1, "ai chatbot software chat for your website and messaging apps"×1
+- /services/ai-voice-agents
+    kw: ai voice agent development | title: AI Voice Agent Development Services | Clickmasters | H1: AI Voice Agent Development: Phone Agents That Answer and Book | words 6698
+    top anchors: "ai voice agents"×27, "ai voice agent development"×14, "ai voice agents ai voice agent development: phone agents tha"×3, "voice agent"×2
+- /solutions/ai-voice-agents
+    kw: ai voice agents | title: AI Voice Agents: Examples and Use Cases | Clickmasters | H1: AI Voice Agents: Worked Examples, Use Cases and Calls to Start With | words 5883
+    top anchors: "ai voice agents"×18, "ai voice agents ai voice agents explained with call examples"×4, "examples"×1, "ai voice agents solutions ai voice agents explained with cal"×1
+- /products/ai-customer-support/ai-voice-agent
+    kw: AI voice agent | title: AI Voice Agent Software: How to Choose One | Clickmasters | H1: AI Voice Agent Software Matched to the Calls You Take | words 4943
+    top anchors: "ai voice agent"×9, "ai voice agent answer and place calls with a natural voice w"×7, "ai voice agent software explore →"×2, "ai voice agent a phone agent that answers calls, handles rou"×1
+- /services/ai-knowledge-assistants
+    kw: ai knowledge assistant development | title: AI Knowledge Assistant Development Services | Clickmasters | H1: AI Knowledge Assistant Development: Answers From Your Documents | words 7731
+    top anchors: "ai knowledge assistants"×45, "ai knowledge assistants ai knowledge assistant development: "×6, "knowledge assistant"×5, "ai knowledge assistant"×3
+- /solutions/customer-support-automation
+    kw: customer support automation | title: Customer Support Automation Services | Clickmasters | H1: Customer Support Automation That Your Customers and Agents Both Trust | words 6206
+    top anchors: "customer support automation"×44, "customer support automation customer support automation in y"×5, "customer support automation solutions customer support autom"×2, "05 customer support automation triage, automatic answers, su"×1
+- /products/ai-customer-support
+    kw: AI customer support | title: AI Customer Support for Your Help Desk | Clickmasters | H1: AI Customer Support That Knows When to Hand Over | words 5445
+    top anchors: "ai customer support"×19, "ai customer support answer customers around the clock and ha"×3, "ai customer support software page"×1, "explore ai customer support ›"×1
+- /products/ai-customer-support/ai-customer-service-automation
+    kw: AI customer service automation | title: AI Customer Service Automation, Done Safely | Clickmasters | H1: AI Customer Service Automation That Checks Before It Acts | words 5039
+    top anchors: "ai customer service automation"×15, "ai customer service automation automate triage, replies, and"×6, "case handling"×1, "04 support resolution agent looks up orders and account hist"×1
+- /products/ai-customer-support/ai-customer-support-software
+    kw: AI customer support software | title: AI Customer Support Software: A Team Guide | Clickmasters | H1: AI Customer Support Software for the People Answering Tickets | words 4450
+    top anchors: "ai customer support software resolve routine tickets automat"×7, "ai customer support software"×7, "03 support team assist agents ask about policies, products a"×1, "01 one inbox for every channel email, forms, chat, phone, wh"×1
+  OVERLAP 4.7% /services/ai-chatbots <> /solutions/ai-chatbots
+  OVERLAP 6.5% /services/ai-chatbots <> /services/ai-voice-agents | shared H2: What You Receive and What You Own / When We Are Not the Right Fit / Software We Build for This
+  OVERLAP 3.8% /services/ai-chatbots <> /solutions/ai-voice-agents
+  OVERLAP 6.8% /services/ai-chatbots <> /services/ai-knowledge-assistants | shared FAQ: is our data used to train ai models | shared H2: When We Are Not the Right Fit / Software We Build for This
+  OVERLAP 5.7% /services/ai-chatbots <> /solutions/customer-support-automation | shared H2: When We Are Not the Right Fit
+  OVERLAP 4.0% /solutions/ai-chatbots <> /services/ai-voice-agents
+  OVERLAP 9.1% /solutions/ai-chatbots <> /solutions/ai-voice-agents
+  OVERLAP 3.7% /solutions/ai-chatbots <> /services/ai-knowledge-assistants
+  OVERLAP 4.8% /solutions/ai-chatbots <> /solutions/customer-support-automation
+  OVERLAP 2.4% /products/ai-customer-support/ai-chatbot-software <> /products/ai-customer-support/ai-voice-agent | shared H2: Sources / More from AI Customer Support / The Service and Solution Behind It
+  OVERLAP 2.2% /products/ai-customer-support/ai-chatbot-software <> /products/ai-customer-support/ai-customer-service-automation | shared FAQ: can customers always reach a person | shared H2: Sources / More from AI Customer Support / The Service and Solution Behind It
+  OVERLAP 2.7% /products/ai-customer-support/ai-chatbot-software <> /products/ai-customer-support/ai-customer-support-software | shared H2: Sources / More from AI Customer Support / The Service and Solution Behind It
+  OVERLAP 5.3% /services/ai-voice-agents <> /solutions/ai-voice-agents
+  OVERLAP 1.9% /services/ai-voice-agents <> /products/ai-customer-support/ai-voice-agent | shared FAQ: what is an ai voice agent / can an ai voice agent make outbound calls / are calls recorded
+  OVERLAP 6.7% /services/ai-voice-agents <> /services/ai-knowledge-assistants | shared FAQ: how long does it take to build | shared H2: When We Are Not the Right Fit / Software We Build for This
+  OVERLAP 5.3% /services/ai-voice-agents <> /solutions/customer-support-automation | shared H2: When We Are Not the Right Fit
+  OVERLAP 3.6% /solutions/ai-voice-agents <> /services/ai-knowledge-assistants
+  OVERLAP 4.8% /solutions/ai-voice-agents <> /solutions/customer-support-automation
+  OVERLAP 4.6% /products/ai-customer-support/ai-voice-agent <> /products/ai-customer-support/ai-customer-service-automation | shared H2: Sources / More from AI Customer Support / The Service and Solution Behind It
+  OVERLAP 3.6% /products/ai-customer-support/ai-voice-agent <> /products/ai-customer-support/ai-customer-support-software | shared H2: Sources / More from AI Customer Support / The Service and Solution Behind It
+  OVERLAP 5.0% /services/ai-knowledge-assistants <> /solutions/customer-support-automation | shared H2: When We Are Not the Right Fit
+  OVERLAP 1.4% /solutions/customer-support-automation <> /products/ai-customer-support | shared FAQ: do we have to tell customers they are talking to ai
+  OVERLAP 1.4% /products/ai-customer-support <> /products/ai-customer-support/ai-customer-service-automation | shared H2: How We Build It
+  OVERLAP 5.2% /products/ai-customer-support/ai-customer-service-automation <> /products/ai-customer-support/ai-customer-support-software | shared H2: Sources / More from AI Customer Support / The Service and Solution Behind It
+
+## Data and integration
+- /services/data-and-integration
+    kw: data and integration services | title: Data and Integration Services | Clickmasters | H1: Data and Integration Services for Documents, Business Systems and AI | words 5957
+    top anchors: "data and integration"×55, "data and integration services"×48, "data and integration services data and integration services "×21, "integration"×2
+- /products/general-ai-automation/ai-integration-services
+    kw: AI integration services | title: AI Integration Services for Your Systems | Clickmasters | H1: AI Integration Services That Connect AI to Your Systems Safely | words 5732
+    top anchors: "ai integration services"×48, "ai integration services connect ai models to your crm, erp, "×7, "ai integration services explore →"×3, "02 ai integration services controlled access for gpt, claude"×1
+- /solutions/document-automation
+    kw: document automation | title: Document Automation Services for Business | Clickmasters | H1: Document Automation Services That Draft, Sign and File Your Documents | words 5704
+    top anchors: "document automation"×43, "document automation document automation that drafts contract"×8, "document automation solutions document automation that draft"×4, "document automation with n8n"×2
+- /solutions/invoice-automation
+    kw: invoice automation | title: Invoice Automation Services for Finance Teams | Clickmasters | H1: Invoice Automation Services for Supplier Bills and Customer Invoices | words 5641
+    top anchors: "invoice automation"×41, "invoice automation invoice automation for supplier bills and"×6, "invoice automation solutions invoice automation for supplier"×3, "03 invoice automation supplier invoices read, matched agains"×1
+- /products/ai-document-data-intelligence
+    kw: AI document and data intelligence | title: AI Document and Data Intelligence Solutions | Clickmasters | H1: AI Document and Data Intelligence, Checked Before It Counts | words 5738
+    top anchors: "ai document and data intelligence"×11, "ai document & data intelligence"×4, "ai document & data intelligence turn documents and unstructu"×3, "04 document and data intelligence the software side: ocr, da"×1
+- /products/ai-document-data-intelligence/intelligent-document-processing
+    kw: intelligent document processing | title: Intelligent Document Processing (IDP) | Clickmasters | H1: Intelligent Document Processing (IDP) With Human Review | words 3559
+    top anchors: "intelligent document processing"×18, "intelligent document processing end-to-end idp: capture, und"×7, "02 order and document intake agent turns emailed purchase or"×1, "intelligent document processing the idp approach explained, "×1
+- /products/ai-document-data-intelligence/ai-document-processing-software
+    kw: AI document processing software | title: AI Document Processing Software, End to End | Clickmasters | H1: AI Document Processing Software, From Inbox to Filed Record | words 7356
+    top anchors: "ai document processing software"×11, "ai document processing software classify, extract, and route"×6, "ai document processing"×2, "06 reading incoming documents forms, contracts and files rec"×1
+- /products/ai-finance-accounting/ai-invoice-processing-software
+    kw: AI invoice processing software | title: AI Invoice Processing Software for AP Teams | Clickmasters | H1: AI Invoice Processing Software: Checked, Approved and Posted | words 3376
+    top anchors: "ai invoice processing software"×21, "ai invoice processing software extract, validate, and post i"×9, "supplier invoice processing workflow"×2, "01 bill capture and reading bills collected from a shared in"×1
+- /services/ai-reporting-automation
+    kw: AI reporting automation | title: AI Reporting Automation Services | Automated Business Reports | H1: AI Reporting Automation Services for Management and Client Reports | words 8768
+    top anchors: "ai reporting automation"×28, "ai reporting automation ai reporting automation services for"×8, "ai reporting automation service ai reporting automation serv"×4, "ai reporting automation services"×3
+- /solutions/reporting-automation
+    kw: reporting automation | title: Reporting Automation Examples | Clickmasters | H1: Reporting Automation: Examples by Department and a First Report | words 5929
+    top anchors: "reporting automation"×41, "reporting automation reporting automation explained with exa"×7, "reporting automation examples by department"×2, "reporting automation with n8n"×2
+  OVERLAP 5.4% /services/data-and-integration <> /solutions/document-automation | shared H2: When We Are Not the Right Fit
+  OVERLAP 5.1% /services/data-and-integration <> /solutions/invoice-automation | shared H2: When We Are Not the Right Fit
+  OVERLAP 5.0% /services/data-and-integration <> /services/ai-reporting-automation | shared H2: Software We Build for This
+  OVERLAP 3.6% /services/data-and-integration <> /solutions/reporting-automation
+  OVERLAP 1.2% /products/general-ai-automation/ai-integration-services <> /products/ai-document-data-intelligence | shared H2: Sources
+  OVERLAP 1.0% /products/general-ai-automation/ai-integration-services <> /products/ai-document-data-intelligence/ai-document-processing-software | shared H2: Sources
+  OVERLAP 8.1% /solutions/document-automation <> /solutions/invoice-automation | shared H2: When We Are Not the Right Fit
+  OVERLAP 0.7% /solutions/document-automation <> /products/ai-document-data-intelligence | shared FAQ: which documents can be automated
+  OVERLAP 4.7% /solutions/document-automation <> /solutions/reporting-automation
+  OVERLAP 4.2% /solutions/invoice-automation <> /solutions/reporting-automation
+  OVERLAP 1.5% /products/ai-document-data-intelligence <> /products/ai-document-data-intelligence/ai-document-processing-software | shared H2: Sources
+  OVERLAP 2.3% /products/ai-document-data-intelligence <> /products/ai-finance-accounting/ai-invoice-processing-software | shared FAQ: how do we get started
+  OVERLAP 3.2% /products/ai-document-data-intelligence/intelligent-document-processing <> /products/ai-document-data-intelligence/ai-document-processing-software | shared H2: More from AI Document & Data Intelligence / The Service and Solution Behind It
+  OVERLAP 3.1% /products/ai-document-data-intelligence/intelligent-document-processing <> /products/ai-finance-accounting/ai-invoice-processing-software | shared H2: The Service and Solution Behind It
+  OVERLAP 2.7% /products/ai-document-data-intelligence/ai-document-processing-software <> /products/ai-finance-accounting/ai-invoice-processing-software | shared H2: The Service and Solution Behind It

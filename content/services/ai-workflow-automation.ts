@@ -28,8 +28,15 @@ export const aiWorkflowAutomation: ServiceContent = {
   ogImage: `${IMG}/og.jpg`,
   ogImageAlt: 'AI Workflow Automation Services from Clickmasters AI Automation: workflows across your apps on Zapier, Make, n8n or code, with AI steps and human approval.',
   schema: { serviceType: 'AI workflow automation', areaServed: ['United States', 'United Kingdom', 'Pakistan'] },
-  lastReviewed: '2026-12-17',
+  lastReviewed: '2026-12-19',
   singleTables: true,
+  leadOffer: 'workflow automation audit',
+  conversion: {
+    "formIntro": "No pitch. We arrange a free 30-minute call to map one workflow with you: what starts it, the apps it crosses and where a person must approve.",
+    "messagePlaceholder": "Which workflow? e.g. job notes to invoices, web leads to CRM (optional)",
+    "barNote": "Free 30-minute audit of one workflow",
+    "barText": "Discuss a Workflow"
+  },
   title: 'AI Workflow Automation Services | Clickmasters',
   metaDescription:
     'AI workflow automation services from Clickmasters: custom workflows across your apps on Zapier, Make, n8n or code, with AI steps and human approval.',
@@ -49,8 +56,8 @@ export const aiWorkflowAutomation: ServiceContent = {
         { label: 'START', value: 'Free 30-minute audit of one workflow' },
       ],
       ctas: [
-        { text: 'Book a Free Automation Audit', link: '/free-automation-audit', primary: true },
-        { text: 'See all AI automation services', link: '/services/ai-automation' },
+        { text: 'Discuss a Workflow Opportunity', link: '/free-automation-audit', primary: true },
+        { text: 'See a worked example', link: '#example-a-job-to-invoice-workflow-step-by-step' },
       ],
     },
 
@@ -170,6 +177,122 @@ export const aiWorkflowAutomation: ServiceContent = {
       eyebrow: 'Worked example',
       tone: 'ink',
       heading: 'Example: A Job-to-Invoice Workflow, Step by Step',
+      // Illustrative example, not a client project. TODO(evidence): replace or supplement with a client-approved
+      // case study for this service when one exists; never fill this with an unapproved or invented project.
+      example: {
+        "label": "Illustrative example",
+        "situation": "A plumbing and HVAC company whose technicians close jobs in a field service app, with one office manager doing the invoicing.",
+        "challenge": "Invoices are typed by hand from technician notes, Friday jobs wait until the next week, and parts missing from the notes are never billed.",
+        "approach": "A workflow started by each completed job: AI structures the notes, your price list and rules build the invoice, and the office manager approves it before it is sent.",
+        "systems": [
+          "Field service app",
+          "AI model chosen for the task",
+          "Accounting system, such as QuickBooks or Xero",
+          "Email",
+          "Workflow platform or code",
+          "Run log and error alerts"
+        ],
+        "checks": [
+          "Extracted fields checked for gaps: a missing field is reported, never guessed",
+          "Every part matched to the price list and every customer to the accounting record",
+          "Labor far outside the usual range for the job type is flagged",
+          "Lines and totals calculated by rules, never by the model",
+          "Each run logged with the values it used"
+        ],
+        "benefits": [
+          "A draft invoice exists as soon as a job is marked complete, instead of waiting for office time",
+          "Parts mentioned in the notes are priced and billed rather than missed",
+          "The office manager reviews drafts and exceptions instead of typing invoices",
+          "A wrong line can be traced back to the note it came from"
+        ],
+        "oversight": [
+          "Nothing reaches a customer without the office manager’s approval",
+          "The AI step reads and structures notes; it never sets prices",
+          "Unclear notes still need a person, and the workflow says so rather than guessing",
+          "The price list and rules have to be kept current by the business"
+        ]
+      },
+      visuals: [
+        {
+          "kind": "before-after",
+          "title": "Job to invoice: the same work, before and after automation",
+          "before": {
+            "title": "Today: by hand",
+            "items": [
+              "Technician closes the job with free-text notes",
+              "Office manager reads the notes when there is time",
+              "Parts and labor are worked out from the notes and memory",
+              "Invoice is typed into the accounting system",
+              "Invoice is emailed and payment is chased by hand"
+            ]
+          },
+          "after": {
+            "title": "Automated, with one approval",
+            "items": [
+              "A job marked complete starts the workflow",
+              "AI turns the notes into fields and marks anything missing",
+              "Rules price each line from the price list and flag unknown parts",
+              "The draft invoice waits in the accounting system for approval",
+              "The approved invoice is sent and a reminder is set for the due date"
+            ]
+          },
+          "note": "Illustrative comparison drawn from the example above. It shows where the steps move, not measured time savings."
+        },
+        {
+          "kind": "run-log",
+          "title": "Workflow run log: one completed job",
+          "meta": [
+            "Job J-1048 (synthetic)",
+            "Trigger: job marked complete, Friday 16:42",
+            "Status: waiting for approval"
+          ],
+          "steps": [
+            {
+              "label": "Trigger received",
+              "actor": "Rules",
+              "detail": "Job J-1048 marked complete in the field service app.",
+              "status": "done"
+            },
+            {
+              "label": "Read technician notes",
+              "actor": "AI",
+              "detail": "Work done, two parts and 1.5 labor hours extracted. \"What the customer was told\" is empty, so it is marked missing.",
+              "status": "done"
+            },
+            {
+              "label": "Match parts and customer",
+              "actor": "Rules",
+              "detail": "Customer matched. The part \"TXV valve, 3-ton\" is not on the price list, so its line is highlighted.",
+              "status": "review"
+            },
+            {
+              "label": "Create draft invoice",
+              "actor": "Rules",
+              "detail": "Known lines priced from the price list; the unmatched part is left unpriced and marked.",
+              "status": "done"
+            },
+            {
+              "label": "Approve the draft",
+              "actor": "Person",
+              "detail": "Office manager prices the valve line, checks the wording and approves or rejects.",
+              "status": "waiting"
+            },
+            {
+              "label": "Send and schedule reminder",
+              "actor": "Rules",
+              "detail": "Runs only after approval.",
+              "status": "skipped"
+            },
+            {
+              "label": "Write run log",
+              "actor": "Rules",
+              "detail": "Inputs, extracted values and the flagged part are recorded against the job.",
+              "status": "done"
+            }
+          ],
+          "note": "Synthetic data for demonstration: the job, part and times are invented. It shows what a run log records, not a client system."
+        }
+      ],
       content: [
         'This example is an illustration, not a client case. Take a plumbing and HVAC company whose technicians close jobs in a field service app. Today the office manager reads each technician\'s notes, works out the parts and labor used, types the invoice into the accounting system and emails it to the customer. Jobs finished on Friday afternoon are not invoiced until the next week, and parts left out of the notes are never billed.',
         '1. **Trigger:** a job marked complete in the field service app starts the workflow.\n2. **AI step:** a model, for example from OpenAI, Anthropic or Google, chosen for the task, reads the technician\'s notes and returns structured fields: work done, parts used with quantities, labor hours and anything the customer was told. If a field is missing or unclear, it says so rather than guessing.\n3. **Checks:** every part is matched against your price list and every customer against the record in the accounting system. A part that is not on the list, or labor far outside the usual range for that job type, goes to the office manager with the problem highlighted.\n4. **Invoice draft:** your price list and rules, not the model, calculate the lines and totals. The draft invoice is created in your accounting system, such as QuickBooks or Xero, with the job notes attached.\n5. **Approval:** the office manager approves, edits or rejects the draft in one place. Nothing is sent to the customer without that step.\n6. **Send and follow up:** the approved invoice is emailed, and a payment reminder is scheduled for the due date.\n7. **Log:** every run is logged with the values it used, so a wrong line can be traced back to the note it came from.',
@@ -342,7 +465,7 @@ export const aiWorkflowAutomation: ServiceContent = {
       type: 'text',
       eyebrow: 'Should you automate it?',
       tone: 'secondary',
-      heading: 'Is This Workflow Worth Automating? Five Questions',
+      heading: 'Is This Workflow Worth Automating?',
       content: [
         'Not every workflow should be automated, and the ones that should are not always the most annoying ones. We ask these questions about each candidate in the audit, in this order. A workflow that fails the first two is better written down and simplified than automated.',
         '1. **Is the process stable?** If it changes every month, document and fix it first.\n2. **Does it run often enough?** A task done a few times a month is usually better served by a checklist.\n3. **Is every input structured?** Form fields, deal stages and dates can be handled by plain rules, with no AI.\n4. **Are inputs free text or documents?** Then an AI step reads them, and its output is checked before use.\n5. **Does any step commit money or speak for the business?** Then a person approves that step.',
@@ -504,7 +627,7 @@ export const aiWorkflowAutomation: ServiceContent = {
       type: 'grid',
       eyebrow: 'Our process',
       tone: 'paper',
-      heading: 'Our AI Workflow Automation Process: Six Phases, Each With a Gate',
+      heading: 'Our AI Workflow Automation Process, From Discovery to Monitoring',
       subheading:
         'Nothing moves to the next phase until its gate is met. Timelines depend on the number of apps and steps, AI steps and how quickly access is granted, so they are set in your proposal rather than quoted here.',
       columns: ['Phase', 'What happens', 'Gate before the next phase'],
@@ -594,10 +717,10 @@ export const aiWorkflowAutomation: ServiceContent = {
       type: 'text',
       eyebrow: 'Not a fit',
       tone: 'ink',
-      heading: 'When We Are Not the Right Fit',
+      heading: 'When to Use an Agent, a Chatbot or a Specialist Instead',
       content: [
         'We would rather say no early than build a workflow you cannot trust. Beyond workflows that fail the five questions above, we are probably not the right partner if:',
-        '• **You want AI to run the business unsupervised.** We build workflows where people approve what matters. Fully autonomous agents need a different conversation; see [AI agent development](/services/ai-agent-development).\n• **You need a large ERP or CRM implementation.** We automate around the systems you have; replacing a core platform needs a specialist implementation partner.\n• **You want a chatbot that talks with your customers.** That is a conversation rather than a workflow; see [AI chatbot development services](/services/ai-chatbots).\n• **You want messages sent to people who have not agreed to receive them.** We will not build that.',
+        '• **You want AI to run the business unsupervised.** We build workflows where people approve what matters. Fully autonomous agents need a different conversation; see [AI agent development services](/services/ai-agent-development).\n• **You need a large ERP or CRM implementation.** We automate around the systems you have; replacing a core platform needs a specialist implementation partner.\n• **You want a chatbot that talks with your customers.** That is a conversation rather than a workflow; see [AI chatbot development services](/services/ai-chatbots).\n• **You want messages sent to people who have not agreed to receive them.** We will not build that.',
       ],
     },
 
@@ -608,7 +731,7 @@ export const aiWorkflowAutomation: ServiceContent = {
       tone: 'secondary',
       heading: 'Related Services and Guides',
       content: [
-        '• **The wider service:** [AI process automation services](/services/ai-automation), and its other parts: [business process automation services](/services/business-process-automation), [robotic process automation](/services/robotic-process-automation) and [AI reporting automation](/services/ai-reporting-automation).\n• **Other AI services:** [AI agents and assistants](/services/ai-agents-and-assistants), [business growth automation](/services/business-growth-automation) and [data and integration services](/services/data-and-integration).\n• **Workflow solutions and software:** [AI workflow automation](/solutions/ai-workflow-automation), [workflow automation with n8n](/platforms/n8n-automation-services), [workflow automation with Zapier](/platforms/zapier-automation-services), [AI task automation](/products/ai-workflow-business-process-automation/ai-task-automation) and [enterprise workflow automation](/products/ai-workflow-business-process-automation/enterprise-workflow-automation).\n• **Common workflows by topic:** [CRM workflow automation](/solutions/crm-automation), [marketing automation](/solutions/marketing-automation), [AI CRM software](/products/ai-sales-crm/ai-crm-software), [AI finance and accounting automation](/products/ai-finance-accounting) and [AI agents](/solutions/ai-agents).\n• **By industry:** [finance and accounting](/industries/ai-automation-for-finance-accounting), [law firms](/industries/ai-automation-for-law-firms), [SaaS](/industries/ai-automation-for-saas) and [professional services](/industries/ai-automation-for-professional-services).\n• **Guides:** [how to calculate workflow automation ROI](/blog/workflow-automation-roi), the [AI implementation roadmap](/blog/ai-implementation-roadmap), [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make) and [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation).',
+        '• **The wider service:** [AI process automation services](/services/ai-automation), and its other parts: [business process automation services](/services/business-process-automation), [robotic process automation](/services/robotic-process-automation) and [AI reporting automation](/services/ai-reporting-automation).\n• **Other AI services:** [AI agents and assistants](/services/ai-agents-and-assistants), [business growth automation](/services/business-growth-automation), [data and integration services](/services/data-and-integration), [custom AI development](/services/custom-ai-development) when one step needs its own AI application, and [AI strategy consulting](/services/ai-strategy-advisory) if you are not yet sure which workflow to start with.\n• **Workflow solutions and software:** [AI workflow automation](/solutions/ai-workflow-automation), [workflow automation with n8n](/platforms/n8n-automation-services), [workflow automation with Zapier](/platforms/zapier-automation-services), [AI task automation](/products/ai-workflow-business-process-automation/ai-task-automation) and [enterprise workflow automation](/products/ai-workflow-business-process-automation/enterprise-workflow-automation).\n• **Common workflows by topic:** [CRM workflow automation](/solutions/crm-automation), [marketing automation](/solutions/marketing-automation), [AI CRM software](/products/ai-sales-crm/ai-crm-software), [AI finance and accounting automation](/products/ai-finance-accounting) and [AI agents](/solutions/ai-agents).\n• **By industry:** [finance and accounting](/industries/ai-automation-for-finance-accounting), [law firms](/industries/ai-automation-for-law-firms), [SaaS](/industries/ai-automation-for-saas) and [professional services](/industries/ai-automation-for-professional-services).\n• **Guides:** [how to calculate workflow automation ROI](/blog/workflow-automation-roi), the [AI implementation roadmap](/blog/ai-implementation-roadmap), [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make) and [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation).',
       ],
     },
 
@@ -702,7 +825,7 @@ export const aiWorkflowAutomation: ServiceContent = {
       subheading:
         'Book a free 30-minute automation audit. We map one workflow with you and cover how it runs today, which steps are worth automating, the integrations involved, the approach and platform we would use, and what drives the cost. If there is a fit, you get a scoped proposal. If the workflow is not worth automating, we will tell you.',
       cta: {
-        text: 'Book a Free Automation Audit',
+        text: 'Book a Free Workflow Audit',
         link: '/free-automation-audit',
         primary: true,
       },

@@ -2,7 +2,7 @@
 
 export const SOLUTION_SERVICE_PAGE: Record<string, { href: string; label: string }> = {
   "ai-chatbots": { href: "/services/ai-chatbots", label: "AI Chatbots service" },
-  "ai-agents": { href: "/services/ai-agent-development", label: "AI Agent Development" },
+  "ai-agents": { href: "/services/ai-agent-development", label: "AI Agent Development Services" },
   "ai-voice-agents": { href: "/services/ai-voice-agents", label: "AI Voice Agents service" },
   "ai-workflow-automation": {
     href: "/services/ai-workflow-automation",
@@ -165,9 +165,9 @@ export const SERVICE_SOLUTION_LINKS: Record<string, { href: string; label: strin
 };
 
 export const BLOG_RESOURCE_LINKS = [
-  { href: "/services/ai-workflow-automation", label: "AI Workflow Automation" },
-  { href: "/services/ai-chatbots", label: "AI Chatbots" },
-  { href: "/services/ai-agent-development", label: "AI Agent Development" },
+  { href: "/services/ai-workflow-automation", label: "AI Workflow Automation Services" },
+  { href: "/services/ai-chatbots", label: "AI Chatbot Development" },
+  { href: "/services/ai-agent-development", label: "AI Agent Development Services" },
   { href: "/solutions/crm-automation", label: "CRM Automation" },
   { href: "/solutions/document-automation", label: "Document Automation" },
   { href: "/solutions/customer-support-automation", label: "Customer Support Automation" },

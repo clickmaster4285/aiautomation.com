@@ -11,6 +11,8 @@
 // The client onboarding process is an illustrative example, not a client case. No durations, prices, statistics, client
 // names or results for Clickmasters. Platform facts are quoted from the help pages in `sources`, opened 12 Dec 2026.
 // No links inside FAQ answers.
+// 19 Dec 2026: Search Console queries "how to automate business processes" and "automate business processes" worked in
+// (about 7 and 10 visible uses; the second phrase is inside the first).
 import type { BlogArticle } from './types';
 
 const IMG = '/images/blog/how-to-automate-a-business-process';
@@ -29,11 +31,11 @@ export const howToAutomateABusinessProcess: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-12',
+  dateModified: '2026-12-19',
   readMinutes: 14,
   intro: [
     'Most guides on how to automate a business process list the steps in the abstract: identify, map, choose a tool, build, test, monitor. The steps are right, but they skip the parts that decide whether the automation still works three months later: who owns it, what happens to the odd cases, how it was tested, and who hears about it when it breaks.',
-    'This guide takes one process and carries it through every step, written for a small team without an IT department. The example is **new client onboarding at a 12-person accounting or consulting firm**. It is an illustration, not a client case, and the tools are named generically ("your e-signature tool", "your CRM") so you can swap in your own. The same steps work for any process that crosses a few people and a few apps.',
+    'This guide takes one process and carries it through every step, written for a small team without an IT department. The example is **new client onboarding at a 12-person accounting or consulting firm**. It is an illustration, not a client case, and the tools are named generically ("your e-signature tool", "your CRM") so you can swap in your own. If you are working out how to automate business processes more widely, the same steps apply to any process that crosses a few people and a few apps.',
   ],
   keyTakeaways: [
     '**Start from three real cases**, not the written procedure, and record two numbers before you change anything.',
@@ -81,7 +83,7 @@ export const howToAutomateABusinessProcess: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'If you have not picked a process yet, start with [which process to automate first](/solutions/business-process-automation): how often it runs, how stable it is and what a mistake costs matter more than how annoying it feels.',
+          text: 'If you have not picked a process yet, start with [which process to automate first](/solutions/business-process-automation): when you automate business processes, how often each one runs, how stable it is and what a mistake costs matter more than how annoying it feels.',
         },
       ],
     },
@@ -152,7 +154,7 @@ export const howToAutomateABusinessProcess: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Automating a step that should not exist just makes it faster. Go through the written cases and ask of each step whether it adds anything now that a system can do the hand-off. In the example, the partner’s email to the office manager disappears, because the signed letter itself starts the process. Typing the client into the billing tool disappears too, replaced by one sync from the CRM; the guide to [connecting your CRM and accounting system](/blog/crm-erp-integration) covers which system should own which fields.',
+          text: 'Automating a step that should not exist just makes it faster, and it is the most common waste when teams automate business processes. Go through the written cases and ask of each step whether it adds anything now that a system can do the hand-off. In the example, the partner’s email to the office manager disappears, because the signed letter itself starts the process. Typing the client into the billing tool disappears too, replaced by one sync from the CRM; the guide to [connecting your CRM and accounting system](/blog/crm-erp-integration) covers which system should own which fields.',
         },
         {
           type: 'p',
@@ -227,7 +229,7 @@ export const howToAutomateABusinessProcess: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Only now pick the tool, because the rules tell you what it has to do. If the terms are unclear, [BPA vs RPA vs workflow automation](/blog/bpa-vs-rpa-vs-workflow-automation) explains how the options differ. A rough order to work through:',
+          text: 'Only now pick the tool, because the rules tell you what it has to do. Starting with the tool is the most common mistake when people work out how to automate business processes. If the terms are unclear, [BPA vs RPA vs workflow automation](/blog/bpa-vs-rpa-vs-workflow-automation) explains how the options differ. A rough order to work through:',
         },
         {
           type: 'list',
@@ -394,7 +396,7 @@ export const howToAutomateABusinessProcess: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'A one-page run sheet is enough for one process. Write it while the build is fresh:',
+          text: 'This is the step most often skipped by people learning how to automate business processes, and the one that decides whether the automation outlives its builder. A one-page run sheet is enough for one process. Write it while the build is fresh:',
         },
         {
           type: 'list',
@@ -493,7 +495,7 @@ export const howToAutomateABusinessProcess: BlogArticle = {
         {
           type: 'list',
           items: [
-            'If you would rather not do this alone, you can [have us automate it for you](/services/business-process-automation), starting with one process.',
+            'If you now know how to automate business processes but would rather not do it alone, you can [have us automate it for you](/services/business-process-automation), starting with one process.',
             'Running a firm like the one in the example? See [automation for professional services firms](/industries/ai-automation-for-professional-services) and our page for [accounting firms](/industries/ai-automation-for-finance-accounting).',
             'Not sure which process to start with? A [free automation audit](/free-automation-audit) maps one workflow and shows where the time goes.',
           ],
@@ -513,14 +515,14 @@ export const howToAutomateABusinessProcess: BlogArticle = {
         'It depends on how many systems are involved, how many exceptions the process has and how quickly the owner can agree the rules, so there is no reliable typical figure. A single process across a few apps with a clear owner moves much faster than one spanning several teams and an old system without an API.',
     },
     {
-      question: 'Can I automate a business process without coding or an IT team?',
+      question: 'Can I automate business processes without coding or an IT team?',
       answer:
         'Often, yes. Workflow platforms such as Zapier, Make and Power Automate connect common apps without code, and many CRMs have built-in automation. Code, or a tool you can host yourself such as n8n, makes sense when volume, data rules or complex logic outgrow those platforms. The harder parts are the rules, exceptions, testing and ownership, and those need no code.',
     },
     {
       question: 'Which business process should I automate first?',
       answer:
-        'Choose one that runs often, follows mostly stable rules, has a clear owner and costs something real when it goes wrong or waits. Avoid starting with a process that changes every few weeks or needs fresh judgement on every case.',
+        'When working out how to automate business processes, choose one that runs often, follows mostly stable rules, has a clear owner and costs something real when it goes wrong or waits. Avoid starting with a process that changes every few weeks or needs fresh judgement on every case.',
     },
     {
       question: 'How do I test an automation before it goes live?',

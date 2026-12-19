@@ -42,8 +42,14 @@ export const roboticProcessAutomation: ServiceContent = {
   ogImageAlt:
     'Robotic Process Automation Services from Clickmasters AI Automation: custom RPA bots for legacy systems, ERPs and portals, built, integrated and managed after an API check.',
   schema: { serviceType: 'Robotic process automation', areaServed: ['United States', 'United Kingdom', 'Pakistan'] },
-  lastReviewed: '2026-12-18',
+  lastReviewed: '2026-12-19',
   singleTables: true,
+  conversion: {
+    "formIntro": "No pitch. A free 30-minute call about one repetitive screen task: the systems, how often it runs and rough volumes. We check for an API first.",
+    "messagePlaceholder": "Which systems? e.g. supplier portal to desktop ERP (optional)",
+    "barNote": "Free audit: bot, integration or neither",
+    "barText": "Discuss a Task"
+  },
   title: 'Robotic Process Automation Services | Clickmasters',
   metaDescription:
     'Robotic process automation services from Clickmasters: custom RPA bots for legacy systems, ERPs and portals, built and managed after an API check.',
@@ -63,8 +69,8 @@ export const roboticProcessAutomation: ServiceContent = {
         { label: 'START', value: 'A free 30-minute automation audit of one process: bot, integration or leave it' },
       ],
       ctas: [
-        { text: 'Book a Free Automation Audit', link: '/free-automation-audit', primary: true },
-        { text: 'See how we implement RPA', link: '#our-rpa-development-and-implementation-process-eight-stages' },
+        { text: 'Discuss a Legacy-System Task', link: '/free-automation-audit', primary: true },
+        { text: 'See a worked example', link: '#example-order-entry-from-a-supplier-portal-into-a-legacy-erp' },
       ],
     },
 
@@ -178,7 +184,7 @@ export const roboticProcessAutomation: ServiceContent = {
         {
           title: 'Contact center after-call work',
           columns: [
-            'An attended bot, started by the agent, gathers account details into one view and writes the confirmed call outcome into each system. It never speaks to customers; for that, see [AI voice agents](/services/ai-voice-agents).',
+            'An attended bot, started by the agent, gathers account details into one view and writes the confirmed call outcome into each system. It never speaks to customers; for that, see [AI voice agent development](/services/ai-voice-agents).',
             'The conversation itself, and refunds or credits.',
           ],
         },
@@ -191,6 +197,122 @@ export const roboticProcessAutomation: ServiceContent = {
       eyebrow: 'Worked example',
       tone: 'secondary',
       heading: 'Example: Order Entry From a Supplier Portal Into a Legacy ERP',
+      // Illustrative example, not a client project. TODO(evidence): replace or supplement with a client-approved
+      // case study for this service when one exists; never fill this with an unapproved or invented project.
+      example: {
+        "label": "Illustrative example",
+        "situation": "A wholesaler whose customers order on a trading portal, while the warehouse runs on a desktop ERP with no API.",
+        "challenge": "Two people spend each morning copying orders from the portal into the ERP by hand.",
+        "approach": "Once it is confirmed there is no feed or import and the portal’s terms allow it, an unattended bot collects new orders, validates them and enters them in the ERP.",
+        "systems": [
+          "Trading portal (web)",
+          "Desktop ERP with no API",
+          "Credential vault",
+          "RPA platform and work queue",
+          "Customer and product master data",
+          "Exception inbox for the sales administrator"
+        ],
+        "checks": [
+          "API, feed and import options checked before any bot is built",
+          "Each order checked against the customer list, product codes and the address on file",
+          "Totals on the ERP screen compared with the portal after entry",
+          "A screen that fails to load, or a rejected value, stops that item with a screenshot",
+          "Logins come from the vault, never from the bot script"
+        ],
+        "benefits": [
+          "Orders are entered without two people copying them each morning",
+          "Mismatched orders reach the sales administrator with the reason attached",
+          "Every order has a log entry, and every exception a screenshot",
+          "Staff time moves to the orders that need judgment"
+        ],
+        "oversight": [
+          "The bot never fixes data it does not recognize; a person does",
+          "Screen changes in the portal or the ERP mean bot maintenance",
+          "If the portal adds an order feed, an integration should replace the bot",
+          "Access stays within the portal’s terms for the customer’s own account"
+        ]
+      },
+      visuals: [
+        {
+          "kind": "before-after",
+          "title": "Order entry, before and after the bot",
+          "before": {
+            "title": "Today: copied by hand",
+            "items": [
+              "Staff sign in to the portal each morning",
+              "Each order is read and copied by hand",
+              "Product codes and addresses are checked by eye",
+              "Orders are typed into the ERP",
+              "Errors surface when the goods ship"
+            ]
+          },
+          "after": {
+            "title": "Bot with exceptions to a person",
+            "items": [
+              "The bot signs in with vaulted credentials",
+              "New orders go into a work queue",
+              "Each order is validated against master data",
+              "The bot enters it and compares the on-screen totals",
+              "Exceptions go to the sales administrator with a screenshot"
+            ]
+          },
+          "note": "Illustrative comparison drawn from the example above. It shows how the work moves, not measured results."
+        },
+        {
+          "kind": "run-log",
+          "title": "Bot run log: morning order queue",
+          "meta": [
+            "Queue run 07:00 (synthetic)",
+            "Four orders found",
+            "Unattended bot"
+          ],
+          "steps": [
+            {
+              "label": "Sign in to the portal",
+              "actor": "Bot",
+              "detail": "Credentials retrieved from the vault; session opened.",
+              "status": "done"
+            },
+            {
+              "label": "Order ORD-5531",
+              "actor": "Bot",
+              "detail": "Validated and entered; the ERP total matches the portal.",
+              "status": "done"
+            },
+            {
+              "label": "Order ORD-5532",
+              "actor": "Bot",
+              "detail": "Validated and entered; the ERP total matches the portal.",
+              "status": "done"
+            },
+            {
+              "label": "Order ORD-5533",
+              "actor": "Bot",
+              "detail": "Product code not found in the ERP. Item stopped and a screenshot saved.",
+              "status": "stopped"
+            },
+            {
+              "label": "Order ORD-5533",
+              "actor": "Person",
+              "detail": "Sales administrator checks the code with the customer and enters the order.",
+              "status": "waiting"
+            },
+            {
+              "label": "Order ORD-5534",
+              "actor": "Bot",
+              "detail": "Validated and entered; the ERP total matches the portal.",
+              "status": "done"
+            },
+            {
+              "label": "Close the run",
+              "actor": "Bot",
+              "detail": "Log written: three entered, one passed to a person. Session closed.",
+              "status": "done"
+            }
+          ],
+          "note": "Synthetic data for demonstration: order numbers and times are invented. It shows what a bot run log records, not a client system."
+        }
+      ],
       content: [
         'This example is an illustration, not a client case. A wholesaler\'s customers place orders on a trading portal, while the warehouse runs on a desktop ERP with no API, and two people spend each morning copying orders across.',
         '1. **Check for a better route:** the portal has no order feed, the ERP has no usable import, and the portal\'s terms allow automated access for the customer\'s own account.\n2. **Collect:** an unattended bot signs in with credentials from the vault and adds each new order to a work queue.\n3. **Validate:** each order is checked against the customer list, product codes and the address on file; mismatches go to the sales administrator.\n4. **Enter:** the bot creates the order in the ERP and checks the totals on screen match the portal.\n5. **Handle exceptions:** if a screen does not load or a value is rejected, the bot stops that item, saves a screenshot and passes it to a person.',
@@ -217,7 +339,7 @@ export const roboticProcessAutomation: ServiceContent = {
         },
         {
           title: 'AI workflow automation',
-          columns: ['Reading or writing language within a defined workflow. See [AI workflow automation](/services/ai-workflow-automation)', 'Probabilistic: outputs need checks and low-confidence results go to a person'],
+          columns: ['Reading or writing language within a defined workflow. See [AI workflow automation services](/services/ai-workflow-automation)', 'Probabilistic: outputs need checks and low-confidence results go to a person'],
         },
         {
           title: 'Intelligent document processing',
@@ -225,7 +347,7 @@ export const roboticProcessAutomation: ServiceContent = {
         },
         {
           title: 'AI agents',
-          columns: ['Varied multi-step tasks that need some judgment. See [AI agent development](/services/ai-agent-development)', 'The least predictable option. Needs tight permissions and logging'],
+          columns: ['Varied multi-step tasks that need some judgment. See [AI agent development services](/services/ai-agent-development)', 'The least predictable option. Needs tight permissions and logging'],
         },
       ],
     },
@@ -235,7 +357,7 @@ export const roboticProcessAutomation: ServiceContent = {
       type: 'text',
       eyebrow: 'Should you use RPA?',
       tone: 'paper',
-      heading: 'Is RPA the Right Tool for This Task? Five Questions',
+      heading: 'Is RPA the Right Tool for This Task?',
       content: [
         'A common cause of RPA disappointment is using a bot where something sturdier would have worked. We ask these questions about each task in the free audit, in this order:',
         '1. **Does the system have an API, import or vendor feature?** If yes, integrate instead.\n2. **Are the screens stable?** If they change every few weeks, a bot would cost more to maintain than it saves.\n3. **Does the task run often enough?** A task that runs a few times a month is usually better served by a checklist.\n4. **Do the portal’s terms allow automated access?** If not, we do not automate it.\n5. **Are the inputs documents or free text?** Add an AI step that reads them and checks the values; the bot enters the result, and uncertain items go to a person.',
@@ -286,6 +408,22 @@ export const roboticProcessAutomation: ServiceContent = {
             'Needs developers to maintain it. See [custom AI development](/services/custom-ai-development).',
           ],
         },
+      ],
+    },
+
+    // ========== ENTERPRISE SYSTEMS ==========
+    // Evidence: content/seo-content/robotic-process-automation-seo/13-enterprise-systems-evidence-2026-12-19.md
+    // (Microsoft Learn pages, quotes seen in full on 19 Dec 2026). Salesforce left out: no primary quote obtained.
+    {
+      type: 'text',
+      eyebrow: 'Enterprise systems',
+      tone: 'paper',
+      heading: 'RPA for SAP, Oracle and Microsoft Dynamics',
+      content: [
+        'Large business systems are where bots and APIs most often meet, and the order we work in is the same each time: use the system\'s own API where it has one, and put a bot only on the screens that have none.',
+        '• **SAP GUI for Windows.** Power Automate has SAP actions that launch the SAP GUI app, start and end transactions and work with screen elements by their SAP ID. They depend on SAP GUI scripting: Microsoft notes you "can\'t use SAP automation actions" without it. Scripting is switched on at the SAP server, which then needs a restart, and on each user\'s client, so your SAP Basis team is involved from the first week.\n• **Java-based desktop applications.** Power Automate for desktop supports UI automation in Java apps, but specific settings have to be enabled when it is installed. Older Java screens in Oracle and other suites fall here; we test them on your machines before quoting.\n• **Oracle cloud applications.** Oracle publishes REST APIs for Oracle Financials Cloud, so for cloud modules an integration usually beats a bot.\n• **Microsoft Dynamics 365.** Apps such as Dynamics 365 Sales and Customer Service store their data in Dataverse, whose Web API is a standard OData REST API, so records are read and written through it rather than through screens.',
+        'Bots on any of these still break when screens change, so each one gets the monitoring and exception handling described below, and an owner on your side who hears about SAP or Oracle upgrades before they go live.',
+        '**Sources, checked 19 December 2026:** [Microsoft: SAP actions in Power Automate](https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/sap), [Microsoft: enable SAP GUI scripting](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/sap-gui-scripting-configuration), [Microsoft: SAP prerequisites](https://learn.microsoft.com/en-us/power-automate/guidance/rpa-sap-playbook/prerequisites), [Microsoft: automate Java applications](https://learn.microsoft.com/en-us/power-automate/desktop-flows/how-to/java), [Oracle: REST APIs for Financials Cloud](https://docs.oracle.com/en/cloud/saas/financials/26c/farfa/index.html), [Microsoft: what is Dataverse](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-intro) and [Microsoft: Dataverse Web API overview](https://learn.microsoft.com/en-us/power-apps/developer/data-platform/webapi/overview).',
       ],
     },
 
@@ -374,7 +512,7 @@ export const roboticProcessAutomation: ServiceContent = {
       type: 'text',
       eyebrow: 'Not a fit',
       tone: 'secondary',
-      heading: 'When We Are Not the Right Fit',
+      heading: 'When an API, a Rebuild or No Bot Is the Better Answer',
       content: [
         '• **The systems already have APIs.** We will build an [integration](/services/data-and-integration) instead, and tell you why.\n• **You want a bot to get around a site\'s terms.** We do not automate access that a portal prohibits.\n• **You need an enterprise automation center of excellence** with hundreds of bots.\n• **The screens change every few weeks.** The bot would cost more to maintain than it saves.\n• **You want bots to make decisions about customers or staff.** Bots prepare and record the work; people decide.',
       ],
@@ -387,7 +525,7 @@ export const roboticProcessAutomation: ServiceContent = {
       tone: 'paper',
       heading: 'Related Services and Guides',
       content: [
-        '• **The wider service:** [AI process automation services](/services/ai-automation), [business process automation services](/services/business-process-automation), [AI workflow automation](/services/ai-workflow-automation) and [AI reporting automation](/services/ai-reporting-automation).\n• **Other AI services:** [data and integration services](/services/data-and-integration), [AI agent development](/services/ai-agent-development) and [custom AI development](/services/custom-ai-development).\n• **Documents:** [AI data extraction software](/products/ai-document-data-intelligence/ai-data-extraction-software) and [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing).\n• **By industry:** [finance and accounting](/industries/ai-automation-for-finance-accounting), [healthcare](/industries/ai-automation-for-healthcare) and [e-commerce](/industries/ai-automation-for-ecommerce).\n• **Guides:** [processes suitable for RPA](/blog/processes-suitable-for-rpa), [BPA vs RPA vs workflow automation](/blog/bpa-vs-rpa-vs-workflow-automation) and [how to automate a business process](/blog/how-to-automate-a-business-process).\n• **About us:** [how we work](/about), or [contact the team](/contact) with a question.',
+        '• **The wider service:** [AI process automation services](/services/ai-automation), [business process automation services](/services/business-process-automation), [AI workflow automation services](/services/ai-workflow-automation) and [AI reporting automation](/services/ai-reporting-automation).\n• **Other AI services:** [data and integration services](/services/data-and-integration), [AI agent development services](/services/ai-agent-development), [custom AI development](/services/custom-ai-development), and [AI strategy consulting](/services/ai-strategy-advisory) to rank candidate processes before choosing between bots, integrations and AI.\n• **Documents:** [AI data extraction software](/products/ai-document-data-intelligence/ai-data-extraction-software) and [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing).\n• **By industry:** [finance and accounting](/industries/ai-automation-for-finance-accounting), [healthcare](/industries/ai-automation-for-healthcare), [e-commerce](/industries/ai-automation-for-ecommerce), [law firms](/industries/ai-automation-for-law-firms), [real estate](/industries/ai-automation-for-real-estate), [professional services](/industries/ai-automation-for-professional-services) and [logistics](/products/industry-specific-ai-automation/ai-logistics-automation).\n• **Guides:** [processes suitable for RPA](/blog/processes-suitable-for-rpa), [BPA vs RPA vs workflow automation](/blog/bpa-vs-rpa-vs-workflow-automation) and [how to automate a business process](/blog/how-to-automate-a-business-process).\n• **About us:** [how we work](/about), or [contact the team](/contact) with a question.',
       ],
     },
 
@@ -466,7 +604,7 @@ export const roboticProcessAutomation: ServiceContent = {
       subheading:
         'Send a short description of one process: the software involved, how often it runs and rough volumes. We arrange a 30-minute call, map the process with you, and tell you whether it suits a bot, an integration, both or neither. If there is a fit, you get a scoped proposal. There is no obligation.',
       cta: {
-        text: 'Book a Free Automation Audit',
+        text: 'Book a Free RPA Audit',
         link: '/free-automation-audit',
         primary: true,
       },

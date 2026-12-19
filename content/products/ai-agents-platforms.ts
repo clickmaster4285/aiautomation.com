@@ -160,7 +160,7 @@ export const aiAgentsPlatforms: ProductPageContent = {
     eyebrow: 'Capabilities',
     heading: 'What Business AI Agents Can Handle',
     intro:
-      'Each agent is built for one clearly scoped job and given only the tools and data that job needs. These are the capabilities we combine most often, chosen per agent rather than switched on by default. Agents that answer staff questions from your documents are covered on our [AI knowledge assistants](/services/ai-knowledge-assistants) page, and agents that answer the phone on our [AI voice agents](/services/ai-voice-agents) page.',
+      'Each agent is built for one clearly scoped job and given only the tools and data that job needs. These are the capabilities we combine most often, chosen per agent rather than switched on by default. Agents that answer staff questions from your documents are covered on our [AI knowledge assistants](/services/ai-knowledge-assistants) page, and agents that answer the phone on our [AI voice agent development](/services/ai-voice-agents) page.',
     items: [
       { title: 'Request Understanding', description: 'Reads emails, tickets, chat messages and form notes written in ordinary language and works out what is being asked.' },
       { title: 'Information Gathering', description: 'Looks up records in your CRM, ERP, help desk or database so it acts on current facts, not assumptions.' },

@@ -67,7 +67,78 @@ export interface Section {
   tone?: 'paper' | 'secondary' | 'ink';
   /** Diagram shown under a text section (services TextSec). Separate from `image`, which TextSec ignores. */
   figure?: { src: string; srcSet?: string; alt: string; width: number; height: number; caption?: string };
+  /**
+   * Pillar template, text sections only: a labelled brief for an illustrative example (not a client project).
+   * The situation strip renders under the heading, the rest after the section's steps.
+   */
+  example?: ExampleBrief;
+  /** Pillar template, text sections only: HTML demonstrations built from synthetic data, rendered after the text. */
+  visuals?: PillarVisual[];
 }
+
+/** Illustrative example brief. Every field describes a sample implementation, never a client result. */
+export interface ExampleBrief {
+  /** Badge text, e.g. "Illustrative example". */
+  label: string;
+  situation: string;
+  challenge: string;
+  approach: string;
+  /** System categories involved (e.g. "Field service app", "Accounting system"). */
+  systems: string[];
+  checks: string[];
+  /** Expected operational benefits, in words. No percentages or invented results. */
+  benefits: string[];
+  /** Limitations and where people stay in control. */
+  oversight: string[];
+}
+
+/** Status of one step in a run-log demonstration; always shown as text as well as colour. */
+export type RunStatus = 'done' | 'review' | 'waiting' | 'stopped' | 'skipped';
+
+export type PillarVisual =
+  | {
+      kind: 'before-after';
+      title: string;
+      before: { title: string; items: string[] };
+      after: { title: string; items: string[] };
+      note?: string;
+    }
+  | {
+      kind: 'run-log';
+      title: string;
+      /** Short facts shown in the log header, e.g. ["Job J-1048", "Started 16:42"]. */
+      meta: string[];
+      /** Who does each step: shown as a tag. */
+      steps: { label: string; actor: string; detail: string; status: RunStatus }[];
+      note?: string;
+    }
+  | {
+      kind: 'dashboard';
+      title: string;
+      period: string;
+      kpis: { label: string; value: string; change: string; flag?: string }[];
+      bars: { title: string; unit?: string; rows: { label: string; value: number; display: string }[] };
+      checks: { label: string; status: RunStatus }[];
+      summary: { title: string; text: string; status: string };
+      note?: string;
+    }
+  | {
+      kind: 'assistant';
+      title: string;
+      context: string[];
+      requirements: { label: string; status: RunStatus }[];
+      sources: { ref: string; title: string }[];
+      draft: { heading: string; text: string };
+      checks: { label: string; status: RunStatus }[];
+      status: string;
+      note?: string;
+    }
+  | {
+      kind: 'roadmap';
+      title: string;
+      lanes: { title: string; tag: string; items: { title: string; detail: string }[] }[];
+      note?: string;
+    };
 
 export interface ServiceContent {
   slug: string;
@@ -95,6 +166,20 @@ export interface ServiceContent {
   singleTables?: boolean;
   /** Pillar template only: name of the free offer in the hero form heading, e.g. 'AI strategy audit'. Default 'automation audit'. */
   leadOffer?: string;
+  /**
+   * Pillar template only: service-specific wording for the next step. All of it still leads to the same working
+   * form and /free-automation-audit, so tracking (generate_lead, data-cta-position) is unchanged.
+   */
+  conversion?: {
+    /** Hero form line under its heading. Default: the generic "No pitch…" line. */
+    formIntro?: string;
+    /** Placeholder for the hero form's message box. */
+    messagePlaceholder?: string;
+    /** Mobile bottom bar note, e.g. "Free 30-minute audit of one process". */
+    barNote?: string;
+    /** Button text in the mobile bottom bar and the contents bar. Default "Book a Free Audit". */
+    barText?: string;
+  };
   sections: Section[];
 }
 

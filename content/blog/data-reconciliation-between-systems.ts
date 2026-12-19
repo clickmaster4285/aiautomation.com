@@ -382,7 +382,7 @@ export const dataReconciliationBetweenSystems: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'The queue and approvals are workflow steps like any other. Our [AI workflow automation](/services/ai-workflow-automation) service builds that routing, with a person approving the repairs that need one. The daily summary is a scheduled report. Our guide on [how to automate business reporting](/blog/how-to-automate-business-reporting) explains the checks that should hold a report back when its own data is incomplete.',
+          text: 'The queue and approvals are workflow steps like any other. Our [AI workflow automation service](/services/ai-workflow-automation) builds that routing, with a person approving the repairs that need one. The daily summary is a scheduled report. Our guide on [how to automate business reporting](/blog/how-to-automate-business-reporting) explains the checks that should hold a report back when its own data is incomplete.',
         },
       ],
       subsections: [
@@ -577,7 +577,7 @@ export const dataReconciliationBetweenSystems: BlogArticle = {
   ],
   related: [
     { href: '/services/data-and-integration', label: 'Data and integration services' },
-    { href: '/services/ai-workflow-automation', label: 'AI workflow automation' },
+    { href: '/services/ai-workflow-automation', label: 'AI workflow automation services' },
     { href: '/services/ai-reporting-automation', label: 'AI reporting automation' },
     { href: '/blog/crm-erp-integration', label: 'CRM and ERP integration guide' },
     { href: '/blog/ai-automation-monitoring', label: 'AI automation monitoring guide' },

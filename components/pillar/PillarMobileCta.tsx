@@ -10,7 +10,16 @@ import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { useEffect, useState } from 'react';
 
-export default function PillarMobileCta({ href, text }: { href: string; text: string }) {
+export default function PillarMobileCta({
+  href,
+  text,
+  note = 'Free 30-minute audit of one workflow',
+}: {
+  href: string;
+  text: string;
+  /** Line beside the button (ServiceContent.conversion.barNote). */
+  note?: string;
+}) {
   const [show, setShow] = useState(false);
 
   useEffect(() => {
@@ -46,7 +55,7 @@ export default function PillarMobileCta({ href, text }: { href: string; text: st
     >
       <div className="mx-auto flex max-w-xl items-center justify-between gap-3">
         <p className="text-[13px] leading-snug text-white/70">
-          Free 30-minute audit of one workflow
+          {note}
         </p>
         <Link
           href={href}

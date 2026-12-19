@@ -514,7 +514,7 @@ export const b2bLeadRouting: BlogArticle = {
               type: 'p',
               text: 'In practice, give each incoming lead event a unique key and skip events already processed. Check whether the lead already has an owner before assigning. Update existing records instead of creating new ones. Stripe’s API documentation adds a useful warning: “Avoid using sensitive data (for example, email addresses or personal identifiers) as idempotency keys” ([Stripe documentation](' +
                 STRIPE_IDEMPOTENCY +
-                ')). Use an event ID instead. Connecting intake, routing, CRM updates and failure alerts into one reliable flow is what our [AI workflow automation](/services/ai-workflow-automation) service builds.',
+                ')). Use an event ID instead. Connecting intake, routing, CRM updates and failure alerts into one reliable flow is what our [AI workflow automation service](/services/ai-workflow-automation) builds.',
             },
           ],
         },
@@ -790,7 +790,7 @@ export const b2bLeadRouting: BlogArticle = {
   related: [
     { href: '/services/ai-lead-generation', label: 'AI lead generation' },
     { href: '/solutions/crm-automation', label: 'CRM automation' },
-    { href: '/services/ai-workflow-automation', label: 'AI workflow automation' },
+    { href: '/services/ai-workflow-automation', label: 'AI workflow automation services' },
     { href: '/blog/inbound-lead-funnel-audit', label: 'Inbound lead funnel audit' },
     { href: '/blog/lead-qualification-questions', label: 'Lead qualification questions' },
   ],

@@ -558,8 +558,8 @@ export const aiMeetingActionItemTracking: BlogArticle = {
     },
   ],
   related: [
-    { href: '/services/ai-workflow-automation', label: 'AI workflow automation' },
-    { href: '/services/ai-agent-development', label: 'AI agent development' },
+    { href: '/services/ai-workflow-automation', label: 'AI workflow automation services' },
+    { href: '/services/ai-agent-development', label: 'AI agent development services' },
     { href: '/services/ai-reporting-automation', label: 'AI reporting automation' },
     { href: '/blog/how-to-automate-a-business-process', label: 'How to automate a business process' },
     { href: '/blog/ai-agent-evaluation-checklist', label: 'AI agent evaluation checklist' },

@@ -125,7 +125,7 @@ export const businessGrowthAutomation: ServiceContent = {
         {
           title: 'Answer enquiries by chat or phone in a conversation',
           columns: [
-            'See [AI agents and assistants](/services/ai-agents-and-assistants), including [AI voice agents](/services/ai-voice-agents)',
+            'See [AI agents and assistants](/services/ai-agents-and-assistants), including [AI voice agent development](/services/ai-voice-agents)',
             'A voice agent answers after-hours calls, qualifies and books into the sales calendar',
           ],
         },

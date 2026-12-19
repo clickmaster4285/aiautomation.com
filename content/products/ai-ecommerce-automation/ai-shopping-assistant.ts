@@ -360,7 +360,7 @@ export const aiShoppingAssistant: ProductPageContent = {
       accentWords: 4,
       paragraphs: [
         'Shoppers also ask assistants that are not yours. OpenAI says product data for Shopify merchants is already integrated into ChatGPT through Shopify Catalog, with no extra work needed. In March 2026 it changed course on Instant Checkout, letting merchants use their own checkout while it focuses on product discovery, and in November 2026 it began letting eligible businesses build a Business Agent in ChatGPT. Google’s agentic checkout buys on the merchant’s site at the customer’s direction and is available for select merchants.',
-        'If you want to sell on ChatGPT or Google’s AI surfaces, the work is the same as for your own assistant: complete, accurate product data and clear policies. The channels and their rules are covered on [AI e-commerce automation](/products/ai-ecommerce-automation); agents more generally on [AI agents](/products/ai-agents-platforms).',
+        'If you want to sell on ChatGPT or Google’s AI surfaces, the work is the same as for your own assistant: complete, accurate product data and clear policies. The channels and their rules are covered on [AI e-commerce automation](/products/ai-ecommerce-automation); agents more generally on [AI agents for business](/products/ai-agents-platforms).',
       ],
       points: [
         { title: 'ChatGPT', description: 'Shopify product data reaches it through Shopify Catalog.' },

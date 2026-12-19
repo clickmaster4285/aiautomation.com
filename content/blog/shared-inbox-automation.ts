@@ -609,9 +609,9 @@ export const sharedInboxAutomation: BlogArticle = {
     },
   ],
   related: [
-    { href: '/services/ai-workflow-automation', label: 'AI workflow automation' },
+    { href: '/services/ai-workflow-automation', label: 'AI workflow automation services' },
     { href: '/services/data-and-integration', label: 'Data and integration services' },
-    { href: '/services/business-process-automation', label: 'Business process automation' },
+    { href: '/services/business-process-automation', label: 'Business process automation services' },
     { href: '/blog/support-ticket-triage-automation', label: 'Support ticket triage automation guide' },
     { href: '/blog/ai-automation-monitoring', label: 'AI automation monitoring guide' },
   ],

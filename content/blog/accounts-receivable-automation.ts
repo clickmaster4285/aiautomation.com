@@ -180,7 +180,7 @@ export const accountsReceivableAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Build these guard rules into the workflow, not into the email template. That workflow layer is what our [AI workflow automation](/services/ai-workflow-automation) service builds around an accounting system: the triggers, the status check before each send, reply routing, escalation to an account owner, approvals and an exception queue for anything the rules cannot settle.',
+          text: 'Build these guard rules into the workflow, not into the email template. That workflow layer is what our [AI workflow automation service](/services/ai-workflow-automation) builds around an accounting system: the triggers, the status check before each send, reply routing, escalation to an account owner, approvals and an exception queue for anything the rules cannot settle.',
         },
         {
           type: 'list',
@@ -584,7 +584,7 @@ export const accountsReceivableAutomation: BlogArticle = {
     },
   ],
   related: [
-    { href: '/services/ai-workflow-automation', label: 'AI workflow automation' },
+    { href: '/services/ai-workflow-automation', label: 'AI workflow automation services' },
     { href: '/services/data-and-integration', label: 'Data and integration services' },
     { href: '/services/ai-reporting-automation', label: 'AI reporting automation' },
     { href: '/blog/crm-erp-integration', label: 'CRM and ERP integration guide' },

@@ -369,6 +369,14 @@ The 21 redirected `/solutions/*/with-*` URLs (308, not part of the noindex count
 
 ## E. Validation results
 
+**Re-check, 19 Dec 2026 (later the same day).** The same crawl brief was supplied again with the same counts. The local production build (which also includes the new /blog/ai-security-questionnaire-automation) was re-crawled: 380 routes.
+
+- Every metric matches the post-fix crawl above: H1 over 70 = 0, alt over 100 = 0, images missing size = 0, descriptions over 155 = 0, repeated H2 within a page = 0, JSON-LD parse errors = 0, duplicate title or description tags = 0, noindex = 188 (unchanged and intentional).
+- The only differences are 1 new route (the new post) and 74 pages with more than 10 external links instead of 73 (the new post, whose links are primary-source citations).
+- The 21 non-200 routes are the intentional 308 redirects of the with-* URLs, the same as before.
+- The crawler counts will only fall after these changes are deployed and the site is re-crawled. No new code changes were needed.
+
+
 All results are from the local production build (`next build`, then `next start`), after the changes.
 
 | Check | Result |

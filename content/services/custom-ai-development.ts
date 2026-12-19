@@ -33,8 +33,14 @@ export const customAiDevelopment: ServiceContent = {
   ogImageAlt:
     'Custom AI Development Services from Clickmasters AI Automation: AI applications built on your data and systems, tested on your real cases before launch.',
   schema: { serviceType: 'Custom AI development', areaServed: ['United States', 'United Kingdom', 'Pakistan'] },
-  lastReviewed: '2026-12-17',
+  lastReviewed: '2026-12-19',
   singleTables: true,
+  conversion: {
+    "formIntro": "No pitch. A free 30-minute call about one AI requirement: the task, the data you have and the tools you already pay for. If a product already does it, we will say so.",
+    "messagePlaceholder": "What should the AI do? e.g. draft proposals from past bids (optional)",
+    "barNote": "Free 30-minute call: build, buy or integrate",
+    "barText": "Discuss a Requirement"
+  },
   title: 'Custom AI Development Services | Clickmasters',
   metaDescription:
     'Custom AI development services for small and mid-sized businesses: AI applications built on your data and systems, tested on your real cases before launch.',
@@ -54,7 +60,8 @@ export const customAiDevelopment: ServiceContent = {
         { label: 'HANDED OVER', value: 'Code, prompts, test sets and accounts, under your contract' },
       ],
       ctas: [
-        { text: 'Book a Free Automation Audit', link: '/free-automation-audit', primary: true },
+        { text: 'Discuss a Custom AI Requirement', link: '/free-automation-audit', primary: true },
+        { text: 'See a worked example', link: '#example-a-proposal-drafting-tool-for-an-engineering-consultancy' },
         { text: 'Start with AI strategy', link: '/services/ai-strategy-advisory' },
       ],
     },
@@ -147,6 +154,110 @@ export const customAiDevelopment: ServiceContent = {
       eyebrow: 'Worked example',
       tone: 'ink',
       heading: 'Example: A Proposal Drafting Tool for an Engineering Consultancy',
+      // Illustrative example, not a client project. TODO(evidence): replace or supplement with a client-approved
+      // case study for this service when one exists; never fill this with an unapproved or invented project.
+      example: {
+        "label": "Illustrative example",
+        "situation": "An engineering consultancy with 60 staff whose senior engineers write a long proposal for every bid.",
+        "challenge": "Most of the time goes on finding and adapting past proposal text. A general chat assistant did not know the firm’s work, and staff pasted client documents into personal accounts.",
+        "approach": "A drafting tool inside the intranet that extracts tender requirements, retrieves past proposals the user may open, drafts sections with citations and checks them against rules before the bid lead reviews.",
+        "systems": [
+          "Intranet and single sign-on",
+          "Library of past proposals and project sheets",
+          "Document extraction",
+          "Permission-aware retrieval",
+          "Language model API",
+          "Rule-check service",
+          "Bid template export",
+          "Test set and logging"
+        ],
+        "checks": [
+          "A test set of twenty past bids, scored by bid leads, run before launch and after every change",
+          "Retrieval limited to documents the user may open; confidential client files excluded",
+          "Every claim in the draft cites the past proposal it came from",
+          "Software checks requirement coverage, word limits, cited projects and client names",
+          "Edits and rejected sections are logged"
+        ],
+        "benefits": [
+          "Bid leads start from a reviewable draft instead of a blank page",
+          "Past work is reused consistently, with its source shown",
+          "Client documents stay in an approved tool instead of personal accounts",
+          "The test set shows whether the tool still works after a change"
+        ],
+        "oversight": [
+          "The bid lead approves every section; nothing is submitted automatically",
+          "The AI writes text; the software checks rules; a person decides",
+          "Draft quality depends on the proposal library being kept current",
+          "A model or provider change means re-running the test set"
+        ]
+      },
+      visuals: [
+        {
+          "kind": "assistant",
+          "title": "Proposal drafting tool: section review screen",
+          "context": [
+            "Tender: bridge inspection framework (synthetic)",
+            "Section 2 of 5: relevant experience",
+            "Signed in as: bid lead"
+          ],
+          "requirements": [
+            {
+              "label": "R1 Structural inspection experience in the last five years",
+              "status": "done"
+            },
+            {
+              "label": "R2 Named lead engineer with chartered status",
+              "status": "done"
+            },
+            {
+              "label": "R3 Approach to lane closures and traffic management",
+              "status": "done"
+            },
+            {
+              "label": "R4 Format of digital inspection records",
+              "status": "review"
+            }
+          ],
+          "sources": [
+            {
+              "ref": "1",
+              "title": "Proposal P-0412, highway structures framework (synthetic)"
+            },
+            {
+              "ref": "2",
+              "title": "Project sheet PS-118, footbridge inspections (synthetic)"
+            },
+            {
+              "ref": "3",
+              "title": "Staff profile, proposed lead engineer (synthetic)"
+            }
+          ],
+          "draft": {
+            "heading": "Relevant experience",
+            "text": "Over the last five years the team has carried out principal and general inspections of highway structures under a regional framework [1], including footbridge inspections at night under lane closures [2]. The proposed lead engineer is chartered and led both commissions [3]."
+          },
+          "checks": [
+            {
+              "label": "Every tender requirement addressed: 3 of 4, R4 not covered",
+              "status": "review"
+            },
+            {
+              "label": "Within the 500-word limit for this section",
+              "status": "done"
+            },
+            {
+              "label": "Every cited project exists in the library",
+              "status": "done"
+            },
+            {
+              "label": "No client named without approval",
+              "status": "done"
+            }
+          ],
+          "status": "Waiting for the bid lead to review · not submitted",
+          "note": "Synthetic data for demonstration: the tender, proposals and staff are invented and this is not a client system. It shows the review steps the example describes: cited sources, rule checks by software and a person who approves."
+        }
+      ],
       content: [
         'This example is an illustration, not a client case. Take an engineering consultancy with 60 staff. Senior engineers spend hours on each bid, mostly finding and adapting text from past proposals. A general chat assistant was tried, but it did not know the firm\'s past work and staff were pasting client documents into a personal account. Off-the-shelf proposal tools were checked first; none could use the firm\'s own project library well. The task is a first draft of the method statement and relevant experience sections, measured by time to a reviewable draft and the share of drafts the bid lead uses without major rework.',
         '1. **Business data in:** the bid lead uploads the tender documents and picks the sector and client type.\n2. **Extraction:** the software extracts the requirements, deadlines and evaluation criteria from the tender into fields the bid lead can correct.\n3. **Retrieval:** it searches past proposals and project sheets for the most relevant sections, using only documents the user is allowed to open. Confidential client files are excluded.\n4. **AI draft:** the model writes a first draft of each section from the retrieved text, citing the past proposal each claim came from. This is the only step the AI generates.\n5. **Rule checks:** the software, not the AI, checks the draft against business rules: every requirement addressed, word limits met, every cited project present in the library, and no client named without approval. Failures are flagged on the screen.\n6. **Human review:** the bid lead edits the draft, checks the flagged items and the sources, and approves each section. Nothing is submitted without that step.\n7. **Final output:** the approved sections are exported into the firm\'s bid template, inside its existing intranet.\n8. **Monitoring and improvement:** edits and rejected sections are logged; the test set of twenty past bids, scored by bid leads, is re-run whenever the model, prompts or library change; and the bid team owns the tool with documentation and training.',
@@ -206,7 +317,7 @@ export const customAiDevelopment: ServiceContent = {
       type: 'text',
       eyebrow: 'Before you build',
       tone: 'secondary',
-      heading: 'Should You Build Custom AI? Five Questions First',
+      heading: 'Should You Build Custom AI? Check These First',
       content: [
         'Every custom AI idea goes through the same five questions, in this order. A "yes" to any of them sends the idea to a cheaper or safer route first. Ideas that pass all five are good candidates for a custom build.',
         'Buying is the common answer, even for large companies. In Menlo Ventures\' December 2025 report, based on a survey of 495 US enterprise AI decision-makers, 76% of AI use cases were purchased rather than built internally, up from 53% in 2024. Menlo is a venture investor in AI companies and the sample is large US firms, so treat it as a direction rather than a rule for your business.',
@@ -240,7 +351,7 @@ export const customAiDevelopment: ServiceContent = {
       type: 'grid',
       eyebrow: 'Our process',
       tone: 'paper',
-      heading: 'How We Build Custom AI: Six Phases, Each With a Gate',
+      heading: 'How We Build Custom AI, From Scope and Test Set to Hand-Over',
       subheading:
         'Each phase ends with something you approve. The prototype is tested on your real cases before the full build, and launch starts small with people checking output. The timeline depends on the task, data, systems and review time, so it is set in your proposal.',
       columns: ['Phase', 'What we do', 'What you approve before the next phase'],
@@ -394,7 +505,7 @@ export const customAiDevelopment: ServiceContent = {
       type: 'text',
       eyebrow: 'Not a fit',
       tone: 'paper',
-      heading: 'When We Are Not the Right Fit',
+      heading: 'When to Buy a Tool or Hire a Larger Team Instead',
       content: [
         'We would rather say no early than build something that will not be used. We are probably not the right partner if:',
         '• **You need a new foundation model** or machine learning research. We build applications on existing models.\n• **A tool already does the job.** If an off-the-shelf product fits, we will tell you and help you set it up or connect it instead.\n• **There is no task yet.** If you are still deciding where AI fits, start with [AI strategy consulting](/services/ai-strategy-advisory).\n• **You want AI to make decisions about people unchecked,** such as hiring, credit or medical decisions without human review.\n• **You need a large engineering team** for a long programme across many products and countries.',
@@ -448,7 +559,7 @@ export const customAiDevelopment: ServiceContent = {
       tone: 'ink',
       heading: 'Related Services and Guides',
       content: [
-        '• **Before you build:** [AI strategy consulting](/services/ai-strategy-advisory) and the [free automation audit](/free-automation-audit).\n• **AI agents and assistants:** [AI agents and assistants](/services/ai-agents-and-assistants), [AI agent development](/services/ai-agent-development), [AI knowledge assistants](/services/ai-knowledge-assistants), [AI chatbot development](/services/ai-chatbots) and [AI voice agents](/services/ai-voice-agents).\n• **Automation:** [AI automation](/services/ai-automation), [AI workflow automation](/services/ai-workflow-automation), [business process automation services](/services/business-process-automation) and [custom AI automation software](/products/general-ai-automation/custom-ai-automation-software).\n• **Data and integration:** [data and integration](/services/data-and-integration), [AI integration services](/products/general-ai-automation/ai-integration-services) and [AI document and data intelligence](/products/ai-document-data-intelligence).\n• **Guides:** [how to scope an AI project](/blog/how-to-scope-an-ai-project), the [AI implementation roadmap](/blog/ai-implementation-roadmap) and [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation).',
+        '• **Before you build:** [AI strategy consulting](/services/ai-strategy-advisory) and the [free automation audit](/free-automation-audit).\n• **AI agents and assistants:** [AI agents and assistants](/services/ai-agents-and-assistants), [AI agent development services](/services/ai-agent-development), [AI knowledge assistants](/services/ai-knowledge-assistants), [AI chatbot development](/services/ai-chatbots) and [AI voice agent development](/services/ai-voice-agents).\n• **Automation:** [AI automation](/services/ai-automation), [AI workflow automation services](/services/ai-workflow-automation), [business process automation services](/services/business-process-automation) and [custom AI automation software](/products/general-ai-automation/custom-ai-automation-software).\n• **Data and integration:** [data and integration](/services/data-and-integration), [AI integration services](/products/general-ai-automation/ai-integration-services) and [AI document and data intelligence](/products/ai-document-data-intelligence).\n• **Guides:** [how to scope an AI project](/blog/how-to-scope-an-ai-project), the [AI implementation roadmap](/blog/ai-implementation-roadmap) and [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation).',
       ],
     },
 
@@ -532,7 +643,7 @@ export const customAiDevelopment: ServiceContent = {
       subheading:
         'Book a free automation audit: a 30-minute call about one task. We look at the requirement, your data and the tools you already pay for, then tell you whether a custom build makes sense and what a first milestone and its measure would be. If a build makes sense, we send a scoped proposal; if a tool you can buy already does the job, we will tell you. There is no obligation to go further.',
       cta: {
-        text: 'Book a Free Automation Audit',
+        text: 'Discuss Your AI Requirement',
         link: '/free-automation-audit',
         primary: true,
       },

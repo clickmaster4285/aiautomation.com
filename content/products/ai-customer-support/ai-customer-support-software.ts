@@ -291,7 +291,7 @@ export const aiCustomerSupportSoftware: ProductPageContent = {
       accentWords: 6,
       paragraphs: [
         'There is no single best AI customer support software; there is the right fit for your volume, channels, languages and content. The first decision is whether to switch help desk or add AI to the one you have. Switching makes sense when your current help desk lacks features your team needs regardless of AI. Adding AI makes sense when your help desk already includes it, which is now common. A third route, building workflows around your help desk, fits gaps that neither covers, such as pulling order data from another system into a suggested reply.',
-        'Support AI readiness comes down to a few checks: enough ticket history for the features that learn from it, a help centre worth quoting, consistent past tagging, the languages your customers write in, and the channels you need covered. Customer-facing tools are separate decisions: a website bot built with our [AI chatbots](/services/ai-chatbots) service, or an [AI virtual assistant](/products/ai-customer-support/ai-virtual-assistant) that handles requests across channels.',
+        'Support AI readiness comes down to a few checks: enough ticket history for the features that learn from it, a help centre worth quoting, consistent past tagging, the languages your customers write in, and the channels you need covered. Customer-facing tools are separate decisions: a website bot built with our [AI chatbots service](/services/ai-chatbots), or an [AI virtual assistant](/products/ai-customer-support/ai-virtual-assistant) that handles requests across channels.',
       ],
       points: [
         { title: 'Switch or Add', description: 'Switch only for reasons beyond AI.' },

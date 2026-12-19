@@ -52,11 +52,11 @@ const caseStudies = [
       'A reference design for an AI receptionist that answers, qualifies and books jobs for trades by call, text and email, with the system prompt, data schema, test method and pass thresholds. Measured results are not yet published.',
     tag: 'Voice · SMS · Email',
     parts: 10,
-    image: '/case-study/ai-reception.jpeg',
+    image: '/case-study/steps.jpeg',
     imageWidth: 1408,
     imageHeight: 768,
     imageAlt:
-      'AI receptionist dashboard of handled calls, qualified leads and booked appointments',
+      'Flow of calls, texts and emails through an AI receptionist to responded, qualified or booked',
   },
   // {
   //   slug: 'next-case-study',
