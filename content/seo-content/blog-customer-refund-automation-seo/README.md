@@ -25,7 +25,7 @@ Status: implemented locally, not committed by this session, not deployed, not li
 - Headless Chrome over CDP at 390/820/1440: no overflow, 8/8 tables in scroll containers, diagram loads, 0 console errors
 
 ## Inbound links
-None added (brief: do not change existing content). Candidates: ecommerce-returns-automation (refunds section), chargeback-dispute-automation (refund-or-fight FAQ area), shipment-exception-management-automation.
+Added 21 Dec 2026 after the owner said "fix all": one sentence each in ecommerce-returns-automation (refunds section) and chargeback-dispute-automation (returns vs chargebacks paragraph). Both scored 100 afterwards.
 
 ## Open
 - Keyword metrics unavailable (no keyword tool connected); nothing estimated.
