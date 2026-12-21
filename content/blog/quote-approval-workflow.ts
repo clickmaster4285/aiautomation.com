@@ -236,7 +236,7 @@ export const quoteApprovalWorkflow: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Once a version is approved, the workflow generates or releases the customer document, sends it through the approved channel, and records which version went out and when. Where the system allows, block sending of any version that is not approved, whether by automation or by a rep emailing a PDF. Where it does not, at least flag sent documents that do not match an approved version. Generating the document from approved templates is covered by our [document automation](/solutions/document-automation) work.',
+          text: 'Once a version is approved, the workflow generates or releases the customer document, sends it through the approved channel, and records which version went out and when. Where the system allows, block sending of any version that is not approved, whether by automation or by a rep emailing a PDF. Where it does not, at least flag sent documents that do not match an approved version. Generating the document from approved templates is covered by our [document automation](/solutions/document-automation) work. How the proposal itself, with its scope, assumptions and exclusions, moves from the CRM to a signed version is covered in our guide to [sales proposal automation](/blog/sales-proposal-automation).',
         },
         {
           type: 'p',

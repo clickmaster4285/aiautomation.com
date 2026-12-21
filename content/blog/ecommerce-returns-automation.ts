@@ -57,7 +57,7 @@ export const ecommerceReturnsAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'AI Workflow Automation',
   datePublished: '2026-12-16',
-  dateModified: '2026-12-16',
+  dateModified: '2026-12-21',
   readMinutes: 17,
   intro: [
     'A customer writes: “The lamp arrived cracked and I’d like to send the napkins back too.” That one message touches the order, two return reasons and the return policy. It also involves a photo, a label, a parcel, a warehouse check, a replacement, a refund, stock levels and several emails. Usually several people and systems handle those steps, and nobody owns the whole return.',
@@ -386,7 +386,7 @@ export const ecommerceReturnsAutomation: BlogArticle = {
             WOO_REFUNDS +
             '); automatic refunds need a compatible gateway. BigCommerce lists [“Refunding items via return request is not supported”](' +
             BC_REFUNDS +
-            ') among its limitations. An automated refund step can only run if the connected platform, its permissions and your rules allow it. That permission should be narrow and held by the workflow, not the AI model. The support-side view is covered on our page on [automated refunds and cancellations](/products/ai-customer-support/ai-customer-service-automation).',
+            ') among its limitations. An automated refund step can only run if the connected platform, its permissions and your rules allow it. That permission should be narrow and held by the workflow, not the AI model. The support-side view is covered on our page on [automated refunds and cancellations](/products/ai-customer-support/ai-customer-service-automation). Refunds that need no return, refund authority limits and waiting for confirmed refund status are covered in our guide to [customer refund automation](/blog/customer-refund-automation).',
         },
       ],
     },

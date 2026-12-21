@@ -52,7 +52,7 @@ export const crmDataQualityAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Data and Integration',
   datePublished: '2026-12-16',
-  dateModified: '2026-12-16',
+  dateModified: '2026-12-21',
   readMinutes: 21,
   intro: [
     'Most CRMs get cleaned the same way. Someone exports the contacts, fixes what they can in a spreadsheet, merges the obvious duplicates and imports the result. For a few weeks the reports look better. Then new forms, imports, reps and integrations start adding problems again. Nobody notices until a campaign goes to the wrong people or a forecast stops adding up.',
@@ -555,7 +555,7 @@ export const crmDataQualityAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'The same rules apply when a record starts outside sales. The handover after a deal is signed is covered in [customer onboarding automation](/blog/customer-onboarding-automation), and supplier records follow the same pattern in [vendor onboarding automation](/blog/vendor-onboarding-automation).',
+          text: 'The same rules apply when a record starts outside sales. The handover after a deal is signed is covered in [customer onboarding automation](/blog/customer-onboarding-automation), and supplier records follow the same pattern in [vendor onboarding automation](/blog/vendor-onboarding-automation). To watch quality across the CRM, accounting and reporting systems together, see our guide to [automated data quality monitoring](/blog/automated-data-quality-monitoring).',
         },
       ],
     },

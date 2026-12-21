@@ -38,7 +38,7 @@ export const customerOnboardingAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Growth Automation',
   datePublished: '2026-12-15',
-  dateModified: '2026-12-19',
+  dateModified: '2026-12-21',
   readMinutes: 12,
   intro: [
     'The deal is signed and everyone is pleased. Then the new customer waits a week for a welcome email, fills in a form that asks for details they already gave the salesperson, and meets an account manager who has not seen the proposal. Nothing went badly wrong. It just took longer than it should and felt disorganized, at the moment the customer is deciding whether they chose well.',
@@ -79,7 +79,7 @@ export const customerOnboardingAutomation: BlogArticle = {
         {
           type: 'list',
           items: [
-            '**Start:** one recorded event that means the customer is confirmed, such as the deal moving to won, the agreement being fully signed, or a first payment being received. Pick one, or combine them deliberately (signed and paid). In [HubSpot](https://knowledge.hubspot.com/object-settings/set-up-and-customize-pipelines), for example, "Won and Lost are closed stages" of a deal pipeline, which makes the won stage a natural trigger.',
+            '**Start:** one recorded event that means the customer is confirmed, such as the deal moving to won, the agreement being fully signed, or a first payment being received. Pick one, or combine them deliberately (signed and paid). In [HubSpot](https://knowledge.hubspot.com/object-settings/set-up-and-customize-pipelines), for example, "Won and Lost are closed stages" of a deal pipeline, which makes the won stage a natural trigger. When that event is a proposal signed in an e-signature tool, the steps leading up to it are covered in our guide to [sales proposal automation](/blog/sales-proposal-automation).',
             '**End:** the customer has completed required setup, your team has the information it needs, an owner is named, and the first meaningful delivery milestone has been reached and handed to whoever manages the account from then on.',
           ],
         },

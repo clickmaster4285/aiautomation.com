@@ -48,7 +48,7 @@ export const dataReconciliationBetweenSystems: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Data and Integration',
   datePublished: '2026-12-18',
-  dateModified: '2026-12-18',
+  dateModified: '2026-12-21',
   readMinutes: 14,
   intro: [
     'The sales team says a customer is active. The billing system says they canceled three weeks ago. Every run of the integration between the two shows as successful, and nobody can say when they started to disagree.',
@@ -449,7 +449,7 @@ export const dataReconciliationBetweenSystems: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'The first two belong on an operations dashboard. Recurrence and re-break rate belong in a monthly review with whoever owns the integration, because they show the fixes that need to happen upstream. Our [AI reporting automation](/services/ai-reporting-automation) service builds these reports from the queue and both systems. The [reporting automation](/solutions/reporting-automation) page shows how such dashboards are delivered.',
+          text: 'The first two belong on an operations dashboard. Recurrence and re-break rate belong in a monthly review with whoever owns the integration, because they show the fixes that need to happen upstream. Our [AI reporting automation](/services/ai-reporting-automation) service builds these reports from the queue and both systems. The [reporting automation](/solutions/reporting-automation) page shows how such dashboards are delivered. For rules, anomaly checks and issue tracking across every connected system, not only two, see our guide to [automated data quality monitoring](/blog/automated-data-quality-monitoring).',
         },
       ],
     },
