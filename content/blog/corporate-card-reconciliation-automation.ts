@@ -106,7 +106,7 @@ export const corporateCardReconciliationAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Each problem below is small. Together they are why month-end stalls.',
+          text: 'Each problem below is small. Together they are why month-end stalls. For how card reconciliation fits into the wider close, see our guide to an [automated month-end close](/blog/month-end-close-process-automation).',
         },
         {
           type: 'list',

@@ -363,7 +363,7 @@ export const prepareDocumentsForAiKnowledgeBase: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'What the team has at the end is not an assistant yet. It is an inventory sheet, a short list of blockers that are now fixed, and 40 questions with known answers that can be used to test the assistant once it is built. If you are preparing an HR assistant specifically, our page on [AI HR automation](/products/ai-hr-recruitment/ai-hr-automation) covers HR policy questions in more depth.',
+          text: 'What the team has at the end is not an assistant yet. It is an inventory sheet, a short list of blockers that are now fixed, and 40 questions with known answers that can be used to test the assistant once it is built. If you are preparing an HR assistant specifically, our page on [AI HR automation](/products/ai-hr-recruitment/ai-hr-automation) covers HR policy questions in more depth. If some questions are really about orders, accounts or invoices, the answers live in your CRM or ERP, not in documents; see our guide to an [AI assistant connected to company data](/blog/ai-assistant-connected-to-company-data).',
         },
       ],
     },

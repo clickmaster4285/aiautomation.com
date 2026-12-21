@@ -240,7 +240,7 @@ export const crmErpIntegration: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'The ERP CRM integration described here is the practical part most growing businesses need: a reliable link between the CRM and the back office they already use. That is what our [data integration services](/services/data-and-integration) cover: field maps, matching, sync rules, monitoring and alerts, built on a platform or in code. If you also want AI to read from or write to these systems, see [AI integration services](/products/general-ai-automation/ai-integration-services).',
+          text: 'The ERP CRM integration described here is the practical part most growing businesses need: a reliable link between the CRM and the back office they already use. That is what our [data integration services](/services/data-and-integration) cover: field maps, matching, sync rules, monitoring and alerts, built on a platform or in code. If you also want AI to read from or write to these systems, see [AI integration services](/products/general-ai-automation/ai-integration-services), and our guide to an [AI assistant connected to your CRM and ERP](/blog/ai-assistant-connected-to-company-data).',
         },
       ],
     },

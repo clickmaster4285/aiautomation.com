@@ -138,7 +138,7 @@ export const b2bLeadRouting: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Routing rules can only be as good as the fields they read. Before writing rules, list the inputs each rule needs and what should happen when one is missing.',
+          text: 'Routing rules can only be as good as the fields they read. Before writing rules, list the inputs each rule needs and what should happen when one is missing. Our guide to [automated lead qualification](/blog/automated-lead-qualification-chat-phone) explains how chat, phone and form answers become those fields.',
         },
         {
           type: 'table',

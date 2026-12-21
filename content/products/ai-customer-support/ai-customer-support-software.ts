@@ -69,6 +69,7 @@ export const internalLinks = [
   { anchor: 'AI knowledge assistants', href: '/services/ai-knowledge-assistants', section: 'AI Knowledge Base Software and Content Gaps' },
   { anchor: 'customer support automation', href: '/solutions/customer-support-automation', section: 'AI Ticket Triage, Briefly' },
   { anchor: 'AI employee management software', href: '/products/ai-hr-recruitment/ai-employee-management-software', section: 'AI Quality Assurance for Customer Support' },
+  { anchor: 'customer service QA automation', href: '/blog/customer-service-qa-automation', section: 'AI Quality Assurance for Customer Support' },
   { anchor: 'AI strategy and advisory', href: '/services/ai-strategy-advisory', section: 'AI Training on Support Data' },
   { anchor: 'AI chatbots', href: '/services/ai-chatbots', section: 'Choosing the Best AI Customer Support Software for Your Team' },
   { anchor: 'AI virtual assistant', href: '/products/ai-customer-support/ai-virtual-assistant', section: 'Choosing the Best AI Customer Support Software for Your Team' },
@@ -260,7 +261,7 @@ export const aiCustomerSupportSoftware: ProductPageContent = {
       heading: 'AI Quality Assurance for Customer Support',
       accentWords: 3,
       paragraphs: [
-        'AI quality assurance for customer support, often called auto QA scoring, rates conversations against categories such as greeting, empathy, spelling and grammar, closing, solution offered, tone, readability and comprehension, the defaults Zendesk QA lists. For text conversations, Zendesk scores only after a ticket is solved or closed. The benefit is coverage: patterns across thousands of conversations, not a handful of samples. The risk is that a score becomes a judgment about a person.',
+        'AI quality assurance for customer support, often called auto QA scoring, rates conversations against categories such as greeting, empathy, spelling and grammar, closing, solution offered, tone, readability and comprehension, the defaults Zendesk QA lists. For text conversations, Zendesk scores only after a ticket is solved or closed. The benefit is coverage: patterns across thousands of conversations, not a handful of samples. The risk is that a score becomes a judgment about a person. Our guide to [customer service QA automation](/blog/customer-service-qa-automation) covers scorecards, calibration and disputes step by step.',
         'That risk is recognised in law. The EU AI Act lists AI systems intended to monitor and evaluate the performance and behaviour of workers as high-risk, with those obligations applying from 2 December 2027. In the UK, a significant decision about a person based solely on automated processing, with no meaningful human involvement, must come with safeguards including the right to make representations, obtain human intervention and contest it. So in what we set up, AI QA scores guide coaching and sampling, are calibrated against human reviews, and are never used on their own for decisions about pay, discipline or dismissal. Staff records and reviews more generally are covered on our [AI employee management software](/products/ai-hr-recruitment/ai-employee-management-software) page. This is not legal advice.',
       ],
       points: [

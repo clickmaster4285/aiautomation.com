@@ -1,0 +1,23 @@
+# /blog/quote-approval-workflow: implementation report (21 Dec 2026)
+
+Local only. It is not committed and not deployed. The live URL returns 404 until it is deployed.
+
+1. **Title:**
+   - `<title>`: "Quote Approval Workflow for B2B Sales | Clickmasters" (52 characters)
+   - H1: "Quote Approval Workflow: Control Discounts Without Slowing Deals" (64 characters)
+   - Meta description: 152 characters
+2. **URL:** /blog/quote-approval-workflow, self canonical. Category: Business Growth Automation. The brief's slug `sales-quote-approval-automation` was changed (see 3).
+3. **Keywords:** primary "quote approval workflow". The brief's "sales quote approval automation" contains "quote approval automation", which /solutions/sales-automation already lists in its keywords (with "discount approval workflow"); both stay out of this post. Secondary: sales quote approval process, discount approval process, discount approval matrix, quote changes after approval, CRM quote approval workflow; deal desk once. See 03-keywords.md.
+4. **Intent:** informational with commercial investigation; B2B sales managers, RevOps, finance and owners.
+5. **Uniqueness gate: passed.** No post covers seller-side quote approval (53 live posts = repo). The sales automation hub covers it at summary level (one card, one table row, one example step, one FAQ), with no matrix, versioning, reapproval, margin formula, routing design or KPIs. Overlap measured on built pages: hub 0.0%, supplier quote comparison 3.0%, field service post 2.5%, requisition post 1.2%.
+6. **What it adds** (gaps in 02): five steps kept separate (creation, validation, discount approval, quote approval, acceptance); missing data vs pricing exception; discount and margin formulas with a finance-owned cost basis; illustrative matrix with one request per approver when rules overlap; sequential vs parallel; approver context; three outcomes; version control (snapshot, lock, reapproval fields, expiry, superseded versions); release controls; handoff after acceptance; KPI formulas paired with compliance.
+7. **Sources** (read 21 Dec 2026, quotes re-checked with curl; 06-evidence.md): HubSpot KB (5 pages), Microsoft Learn (Dynamics 365 Sales; Business Central approval users and workflows), Salesforce Trailhead, AWS Builders' Library. 10 inline external links, all 200. HubSpot plan names dated December 2026.
+8. **Internal links in the body (18 contextual):** services business-growth-automation (CTA), business-process-automation, ai-workflow-automation, data-and-integration, ai-reporting-automation; solutions sales-automation, document-automation; blogs purchase-requisition-approval-workflow, ai-supplier-quote-comparison-automation, contract-obligation-tracking, customer-onboarding-automation, document-extraction-accuracy, data-reconciliation-between-systems, crm-erp-integration, ai-automation-monitoring, workflow-automation-roi, how-to-automate-a-business-process; /free-automation-audit. No links in FAQ answers.
+9. **Metadata and schema:** title, description, keywords, canonical (one), Open Graph (og.webp 1200×630). BlogPosting (author Amjad Khan, default), BreadcrumbList, FAQPage (6 questions). No noindex.
+10. **Files:** new content/blog/quote-approval-workflow.ts, scripts/content-images/pages/blog-quote-approval-workflow.mjs, public/images/blog/quote-approval-workflow/ (lifecycle 960/1920/2560 + master, og), this folder (README, 02, 03, 06, 10). Modified: content/blog/index.ts (import and array entry), content/seo-content/blog.md (URL line). No existing page, component or SEO setting changed by this brief.
+11. **Verification:** tsc and eslint clean; `next build` exit 0 (402 pages); 1 H1, 15 content H2s; all 24 rendered internal links resolve; in sitemap_blogs.xml and on /blog; headless Chrome at 1440/820/390: no overflow, 0 console errors, image loads with alt, 7 tables in scroll containers. Prose 2,167 words (tables 742, FAQ 291, takeaways 100). Flesch 46.5. Scripted score (scripts/seo/score-all-pages.mjs against all built pages): **100/100**.
+12. **Limitations:**
+    - No search volumes (Ubersuggest not signed in).
+    - Zoho, ServiceNow and SAP reapproval behaviour not used (not verified verbatim).
+    - Worked example (software company, Q-2041, 60% floor, 10%/25% authority, 30-day terms) is fictional and labeled; arithmetic checked: v1 $25,200, margin 57.1%; v2 $27,120, 9.6% overall discount, margin 60.2%.
+    - No inbound links added (brief forbade editing existing pages). Candidates: the hub's "Discount and Deal Approvals" card and approvals FAQ, the business growth service sales item, the requisition post's boundary line, the BPA service lead-to-client row ("quote approvals").

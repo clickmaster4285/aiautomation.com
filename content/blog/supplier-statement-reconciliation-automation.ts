@@ -76,7 +76,7 @@ export const supplierStatementReconciliationAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'The first two controls are covered in our guides to [three-way invoice matching](/blog/ai-three-way-invoice-matching) and [duplicate invoice detection](/blog/duplicate-invoice-detection-automation). The last one comes from auditing. ISA 505, in its New Zealand adoption ([ISA (NZ) 505](https://standards.xrb.govt.nz/standards-navigator/isa-nz-505/)), defines an external confirmation as "Audit evidence obtained as a direct written response to the auditor from a third party." Routine statement reconciliation is your own monthly version of that question, asked without waiting for the auditor.',
+          text: 'The first two controls are covered in our guides to [three-way invoice matching](/blog/ai-three-way-invoice-matching) and [duplicate invoice detection](/blog/duplicate-invoice-detection-automation). The last one comes from auditing. ISA 505, in its New Zealand adoption ([ISA (NZ) 505](https://standards.xrb.govt.nz/standards-navigator/isa-nz-505/)), defines an external confirmation as "Audit evidence obtained as a direct written response to the auditor from a third party." Routine statement reconciliation is your own monthly version of that question, asked without waiting for the auditor. All of these checks feed the close; our guide to [month-end close process automation](/blog/month-end-close-process-automation) shows how they connect.',
         },
       ],
     },

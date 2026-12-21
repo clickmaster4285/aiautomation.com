@@ -319,7 +319,7 @@ export const ecommerceReturnsAutomation: BlogArticle = {
             SHOP_RETURNS +
             ') describes issuing “refunds after inspecting the returned items.” Its guide says: “After you receive and inspect your return items, you need to [process your return](' +
             SHOP_PROCESS +
-            ').” The refund can be issued when the return is processed or later.',
+            ').” The refund can be issued when the return is processed or later. What happens to the stock after inspection, including restock locations, ERP records and matching refunds to returned units, is covered in our guide to [returned inventory management](/blog/returned-inventory-management).',
         },
       ],
       subsections: [

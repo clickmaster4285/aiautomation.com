@@ -148,7 +148,7 @@ export const aiAgentsVsAiAssistants: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'The model itself does not reach into your CRM. With **function calling**, also called tool use, the model returns a structured request naming the tool and its inputs. Your application runs that request, applies its own permission checks, and passes the result back to the model. That is the right place to enforce what the agent may and may not do, because the rules live in your code and your systems, not in the prompt.',
+              text: 'The model itself does not reach into your CRM. With **function calling**, also called tool use, the model returns a structured request naming the tool and its inputs. Your application runs that request, applies its own permission checks, and passes the result back to the model. That is the right place to enforce what the agent may and may not do, because the rules live in your code and your systems, not in the prompt. Our guide to an [AI assistant connected to company data](/blog/ai-assistant-connected-to-company-data) shows how that works across documents, CRM and ERP.',
             },
             {
               type: 'p',
