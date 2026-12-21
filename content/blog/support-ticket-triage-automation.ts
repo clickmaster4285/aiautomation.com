@@ -204,7 +204,7 @@ export const supportTicketTriageAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Keep the list short enough that two agents reading the same ticket pick the same category. If they disagree often, merge the categories or write a clearer definition before training or prompting any model. “Other” should be a real queue with an owner, reviewed each week, not a place where tickets disappear.',
+          text: 'Keep the list short enough that two agents reading the same ticket pick the same category. If they disagree often, merge the categories or write a clearer definition before training or prompting any model. “Other” should be a real queue with an owner, reviewed each week, not a place where tickets disappear. Feature requests leave the support queue at this point; how the product team collects, matches and prioritizes them is covered in our guide to [feature request management automation](/blog/feature-request-management-automation).',
         },
       ],
     },

@@ -1,5 +1,5 @@
-// scripts/content-images/pages/blog-product-feedback-analysis-automation.mjs
-// Diagram for the feature request management automation blog post (content/blog/product-feedback-analysis-automation.ts).
+// scripts/content-images/pages/blog-feature-request-management-automation.mjs
+// Diagram for the feature request management automation blog post (content/blog/feature-request-management-automation.ts).
 // 1280px canvas for the article column. Nine stages from collection to closing the loop on the left, each tagged with
 // who does it. On the right, what stays attached to every record, and the decisions that wait for a person.
 // No statistics, vendor or company claims. Keep the `height` in the article file in sync (1920 * h / 1280).
@@ -128,8 +128,8 @@ const WORKFLOW_ALT =
   'Feature request management automation in nine stages: integration collects feedback from support, sales notes, surveys and reviews; AI suggests the extracted request, problem, product area and workaround; AI suggests a neutral title while the original words are kept; a person confirms duplicate matches, which may be exact, similar or only related; integration enriches the request with account, plan and usage where permitted; a person prioritizes with RICE or weighted scoring; integration links or creates the backlog item once, after approval; reporting counts from the records with a labeled summary; and a person closes the loop with status messages and no unapproved dates. The source system and record ID, the customer\u2019s own words, the account and date, and a link back to the original are kept with every record. Merging similar requests, impact, effort and weights, what goes on the roadmap and what customers are told wait for a person. Count accounts, not mentions.';
 
 const page = {
-  slug: 'blog/product-feedback-analysis-automation',
-  contentDir: 'content/seo-content/blog-product-feedback-analysis-automation-seo',
+  slug: 'blog/feature-request-management-automation',
+  contentDir: 'content/seo-content/blog-feature-request-management-automation-seo',
   images: [
     { file: 'workflow.webp', heading: 'Feature request management automation from collection to closing the loop', w: W, h: workflow.h, svg: workflow.svg, alt: WORKFLOW_ALT },
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,

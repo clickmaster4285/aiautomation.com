@@ -1,5 +1,5 @@
-// content/blog/product-feedback-analysis-automation.ts
-// Research, keyword ownership and sources: content/seo-content/blog-product-feedback-analysis-automation-seo/
+// content/blog/feature-request-management-automation.ts
+// Research, keyword ownership and sources: content/seo-content/blog-feature-request-management-automation-seo/
 // (README report and score, 02 competitors and SERP, 03 keywords, 06 evidence, 10 images).
 // Uniqueness gate (21 Dec 2026): no page or post targets feature requests or product feedback prioritization.
 // /blog/support-ticket-triage-automation has a "Feature request" category that routes to Product and stops there; this
@@ -9,7 +9,8 @@
 // Primary "feature request management automation": the US SERP for it (and "automated feature request tracking") is
 // feature-request guides plus Zapier/Make/Activepieces templates. "Product feedback analysis automation" returns general
 // customer-feedback and sentiment guides (HubSpot, Airtable), the intent the brief excludes, so it is a secondary term
-// used in the intro, meta and keywords. Slug kept as proposed in the brief.
+// used in the intro, meta and keywords. The brief proposed the slug product-feedback-analysis-automation; changed
+// before publication (owner: "up to you", 21 Dec 2026) so the URL matches the primary keyword. No redirect: never live.
 // Supports /services/data-and-integration, /services/custom-ai-development, /services/ai-reporting-automation.
 // Search volume and difficulty: unavailable (no keyword tool in session); nothing estimated.
 // Facts only from primary pages read 21 Dec 2026 and re-checked with curl (see 06-evidence.md). The worked example and
@@ -28,11 +29,11 @@ const ZENDESK_LIMITS = 'https://developer.zendesk.com/api-reference/introduction
 const OPENAI_EMBED = 'https://developers.openai.com/api/docs/guides/embeddings';
 const SBERT_STS = 'https://sbert.net/docs/sentence_transformer/usage/semantic_textual_similarity.html';
 
-const IMG = '/images/blog/product-feedback-analysis-automation';
+const IMG = '/images/blog/feature-request-management-automation';
 const srcSet = (name: string) => `${IMG}/${name}-960.webp 960w, ${IMG}/${name}-1920.webp 1920w, ${IMG}/${name}-2560.webp 2560w`;
 
-export const productFeedbackAnalysisAutomation: BlogArticle = {
-  slug: 'product-feedback-analysis-automation',
+export const featureRequestManagementAutomation: BlogArticle = {
+  slug: 'feature-request-management-automation',
   title: 'Feature Request Management Automation | Clickmasters',
   metaDescription:
     'Feature request management automation for SaaS teams: collect requests, find duplicates, keep the evidence, prioritize with RICE and report.',
