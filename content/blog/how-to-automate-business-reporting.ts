@@ -422,6 +422,7 @@ export const howToAutomateBusinessReporting: BlogArticle = {
             'Want it built? Our [AI reporting automation services](/services/ai-reporting-automation) cover the spec, connections, checks, AI summaries and delivery, in tools you own.',
             'Not sure it is worth it? See [how to calculate automation ROI](/blog/workflow-automation-roi) before you start.',
             'Finance reporting has its own controls: see [automated financial reporting](/products/ai-finance-accounting/ai-financial-automation).',
+            'Reporting at month end? Our guide to [month-end close process automation](/blog/month-end-close-process-automation) covers the reconciliations, approvals and sign-off that come before the pack.',
             'Not sure where to start? A [free automation audit](/free-automation-audit) reviews the reports your team builds by hand and says which to automate, merge or stop.',
           ],
         },

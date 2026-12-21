@@ -117,7 +117,7 @@ export const ecommerce: ServiceContent = {
         {
           title: 'Returns and refunds',
           columns: [
-            'Return requests taken, checked against your policy, routed for approval and tracked; refund status and restock notices sent.',
+            'Return requests taken, checked against your policy, routed for approval and tracked; refund status and restock notices sent. What happens to returned stock is covered in [returned inventory management](/blog/returned-inventory-management).',
             'Approving exceptions and releasing refunds outside the agreed rules.',
           ],
         },

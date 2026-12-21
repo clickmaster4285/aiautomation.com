@@ -276,7 +276,7 @@ export const warrantyClaimAutomation: BlogArticle = {
         {
           type: 'list',
           items: [
-            '**Repair**, by your own team or an authorized partner, with a work order and parts.',
+            '**Repair**, by your own team or an authorized partner, with a work order and parts. See [field service work order automation](/blog/field-service-work-order-automation) for how that job is prepared and closed.',
             '**Replacement**, with dispatch and, if needed, collection of the failed unit.',
             '**Spare-part dispatch** for the customer or dealer to fit.',
             '**Refund or credit**, where your terms allow it.',

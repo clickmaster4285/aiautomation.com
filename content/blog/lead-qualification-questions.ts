@@ -224,7 +224,7 @@ export const leadQualificationQuestions: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'The same lead can meet your business on a form, an instant reply, a chat, a text or a phone call. Each channel tolerates a different number of questions, so spread the bank across them rather than asking everything in one place.',
+          text: 'The same lead can meet your business on a form, an instant reply, a chat, a text or a phone call. Each channel tolerates a different number of questions, so spread the bank across them rather than asking everything in one place. To keep one record when a lead moves between channels, see our guide to [automated lead qualification](/blog/automated-lead-qualification-chat-phone).',
         },
         {
           type: 'table',

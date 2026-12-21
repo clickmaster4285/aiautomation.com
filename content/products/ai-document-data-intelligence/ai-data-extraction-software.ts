@@ -29,6 +29,8 @@
 // Inline links use [anchor text](/path) and only work in rich fields: paragraphs, features.intro,
 // gettingStarted.intro and integrations paragraphs. Every link used is listed in `internalLinks`.
 // No links to noindex /solutions/*/for-* pages. No links in FAQs.
+// 21 Dec 2026: Search Console query "automatic data extraction" worked in (about 8 visible uses, one FAQ), always in the
+// documents-to-systems sense; never web scraping. "ai data extraction" already appears 17 times: not increased.
 
 import type { HubSeo } from '@/lib/hub-seo';
 import type { ProductPageContent } from '@/content/products/types';
@@ -51,6 +53,7 @@ export const aiDataExtractionSoftwareSeo: HubSeo = {
 export const aiDataExtractionSoftwareKeywords = [
   'AI data extraction software',
   'automated data extraction software',
+  'automatic data extraction',
   'AI document data extraction',
   'document data extraction software',
   'PDF data extraction software',
@@ -170,7 +173,7 @@ export const aiDataExtractionSoftware: ProductPageContent = {
     eyebrow: 'Data Out of Documents',
     heading: 'What Is AI Data Extraction Software?',
     paragraphs: [
-      'AI data extraction software turns documents into records. It reads a supplier invoice, a customer purchase order, a scanned delivery note, an application form or a partner’s spreadsheet, finds the values your business needs, such as reference numbers, dates, parties, amounts and line items, and puts them into a fixed structure. Before anything reaches your systems, each value is checked: required fields present, totals that add up, customers and products matched to records you already hold. What passes is delivered to the CRM, ERP, accounting software or database where your team works. What fails goes to a person with the problem field highlighted.',
+      'AI data extraction software turns documents into records. It reads a supplier invoice, a customer purchase order, a scanned delivery note, an application form or a partner’s spreadsheet, finds the values your business needs, such as reference numbers, dates, parties, amounts and line items, and puts them into a fixed structure. Before anything reaches your systems, each value is checked: required fields present, totals that add up, customers and products matched to records you already hold. What passes is delivered to the CRM, ERP, accounting software or database where your team works. What fails goes to a person with the problem field highlighted. That is automatic data extraction with a check in the middle: nothing reaches your systems on a model’s word alone.',
       'There are two ways to get there. You can buy an off-the-shelf extraction product, with its own interface, its own document models and its own connectors, which suits teams whose documents and destinations fit what the product supports. Or you can have custom AI data extraction built around your existing systems, using a workflow platform, an AI model or a document AI service, with your fields, your validation rules and your review steps. Clickmasters does the second. We are an automation agency, not a software vendor: we design, build and hand over extraction workflows on platforms you own. Where an existing product would serve you better, we say so.',
       'This page is about the data itself: which fields, from which documents, checked how and delivered where. It is part of our [AI document and data intelligence](/products/ai-document-data-intelligence) range. Running document AI as a wider programme, with evaluation and confidence scoring across many document types, is covered under [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing).',
     ],
@@ -187,7 +190,7 @@ export const aiDataExtractionSoftware: ProductPageContent = {
     eyebrow: 'Defining the Output',
     heading: 'From Document to Data Model: What Gets Extracted',
     paragraphs: [
-      'Good extraction starts with the destination, not the document. Before building anything we agree a target schema with you: the fields your system needs, their formats, which ones are mandatory and what counts as a valid value. A field that is extracted but never checked is just faster retyping, with the same errors.',
+      'Good extraction starts with the destination, not the document. Before building anything we agree a target schema with you: the fields your system needs, their formats, which ones are mandatory and what counts as a valid value. Automatic data extraction without checks is just faster retyping, with the same errors.',
       'Business data arrives in three shapes. Structured data already sits in rows and columns, as in a spreadsheet or CSV export, and mostly needs mapping and cleaning. Semi-structured data, such as invoices and purchase orders, has predictable fields in unpredictable places. Unstructured data, such as an email asking to move a delivery or a clause in a contract, is free text where the value has to be interpreted. AI document data extraction turns all three into the same thing: a structured record with named fields, types and a link back to the source.',
       'Inside a document there are usually single values such as dates and reference numbers, repeating tables such as line items, and free text such as special instructions. Each is mapped to the schema in its own way. Sources can be digital PDFs, email bodies, form submissions or spreadsheets. When the source is a scan or photo, [AI OCR software](/products/ai-document-data-intelligence/ai-ocr-software) makes the page readable before extraction begins.',
     ],
@@ -205,7 +208,7 @@ export const aiDataExtractionSoftware: ProductPageContent = {
     eyebrow: 'Capabilities',
     heading: 'What Our Automated Data Extraction Software Does',
     intro:
-      'Each build is shaped around the documents you receive and the systems the data has to reach, and is delivered as part of our [AI workflow automation service](/services/ai-workflow-automation). These are the capabilities we combine, depending on where your data starts and where it needs to end up.',
+      'Each build is shaped around the documents you receive and the systems the data has to reach, and is delivered as part of our [AI workflow automation service](/services/ai-workflow-automation). Automatic data extraction is only one of them; the rest clean, check and deliver the data. These are the capabilities we combine, depending on where your data starts and where it needs to end up.',
     items: [
       { title: 'Multi-Source Capture', description: 'Documents and messages are picked up from email inboxes, web forms, uploads and cloud folders as soon as they arrive.' },
       { title: 'Field Extraction by Meaning', description: 'A language model or document AI service finds fields by what they mean rather than where they sit, across layouts from different senders.' },
@@ -255,7 +258,7 @@ export const aiDataExtractionSoftware: ProductPageContent = {
     paragraphs: [
       'The model handles what fixed rules cannot: working out that “12 x 6” on an order line means twelve cases of six, that the delivery change you need is buried in the third paragraph of an email, or that “Acme Ltd” and “ACME Limited” are the same customer. Interpretation like this varies from one document to the next, which is exactly where a template breaks.',
       'Rules then apply the checks that should behave the same way every time: required fields, value ranges, totals, duplicates and matches against your records. Where extracted data feeds an approval step, as in a [supplier invoice processing workflow](/products/ai-finance-accounting/ai-invoice-processing-software), the checked values are handed to the people who sign them off rather than posted straight through.',
-      'Models also make mistakes that look plausible. OpenAI’s documentation says plainly that structured outputs “can still contain mistakes”, and Google tells developers to “always validate values in your application”. A schema guarantees the shape of an answer, not its truth, which is why the rules and the review step exist.',
+      'Models also make mistakes that look plausible. OpenAI’s documentation says plainly that structured outputs “can still contain mistakes”, and Google tells developers to “always validate values in your application”. A schema guarantees the shape of an answer, not its truth, which is why every automatic data extraction workflow we build has rules and a review step.',
     ],
     aiDoes: [
       'Finds fields by meaning across different layouts',
@@ -542,7 +545,7 @@ export const aiDataExtractionSoftware: ProductPageContent = {
       heading: 'Signs Your Data Is Ready for Automated Extraction',
       accentWords: 2,
       paragraphs: [
-        'Extraction pays off when the same kinds of data arrive repeatedly and end up in the same systems. It struggles when every document is unique, when nobody can say which fields are needed, or when the source is so poor that a person would have to guess too.',
+        'Automatic data extraction pays off when the same kinds of data arrive repeatedly and end up in the same systems. It struggles when every document is unique, when nobody can say which fields are needed, or when the source is so poor that a person would have to guess too.',
         'We assess fit during the audit using samples of your actual documents. Sometimes the honest answer is that a simpler change, such as a web form that captures structured data at the source, is worth more than extraction.',
       ],
       points: [
@@ -606,7 +609,7 @@ export const aiDataExtractionSoftware: ProductPageContent = {
     eyebrow: 'Getting Started',
     heading: 'How We Set Up Your Data Extraction',
     intro:
-      'We start with one document type and one destination, prove it on real samples, then add more. You approve the field mapping before anything is built. When extraction is one step in a longer process, it is planned as part of wider [business process automation](/solutions/business-process-automation).',
+      'We start automatic data extraction with one document type and one destination, prove it on real samples, then add more. You approve the field mapping before anything is built. When extraction is one step in a longer process, it is planned as part of wider [business process automation](/solutions/business-process-automation).',
     steps: [
       { title: 'Free Audit', description: 'We review sample documents, list the fields that can be extracted, propose validation rules, identify the systems involved and sketch the workflow.' },
       { title: 'Sample Collection', description: 'You share a representative set of documents, including unusual layouts and poor copies.' },
@@ -634,6 +637,11 @@ export const aiDataExtractionSoftware: ProductPageContent = {
       question: 'What is AI data extraction software?',
       answer:
         'It is software that pulls specific fields, tables and line items out of documents, emails, forms and spreadsheets, converts them into a consistent structure, checks them and delivers them into your systems. Clickmasters builds it as custom workflows inside tools you already use, not as a separate app.',
+    },
+    {
+      question: 'What is automatic data extraction?',
+      answer:
+        'It is software reading documents and messages your business receives, such as orders, invoices, forms and spreadsheets, and turning the values you need into structured records without anyone retyping them. Useful automatic data extraction also checks each value against rules and your records, and sends anything uncertain to a person before it reaches your systems.',
     },
     {
       question: 'How does AI data extraction work?',
@@ -703,7 +711,7 @@ export const aiDataExtractionSoftware: ProductPageContent = {
     {
       question: 'Do you scrape data from websites?',
       answer:
-        'No. This work covers documents, emails, forms and spreadsheets that your business receives or already holds. Web scraping is not part of the service.',
+        'No. Our automatic data extraction covers documents, emails, forms and spreadsheets that your business receives or already holds. Web scraping is not part of the service.',
     },
   ],
 };

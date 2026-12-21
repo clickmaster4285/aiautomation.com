@@ -72,6 +72,7 @@ export const aiInventoryManagementSoftwareKeywords = [
 
 // Contextual internal links used in the copy below (all indexable; checked 10 Dec 2026).
 export const internalLinks = [
+  { anchor: 'returned inventory management', href: '/blog/returned-inventory-management', section: 'Shopify Native Inventory vs an Inventory App' },
   { anchor: 'AI e-commerce automation', href: '/products/ai-ecommerce-automation', section: 'Can AI Manage Inventory?' },
   { anchor: 'AI ecommerce automation software', href: '/products/ai-ecommerce-automation/ai-ecommerce-automation-software', section: 'Can AI Manage Inventory?' },
   { anchor: 'AI order processing automation', href: '/products/ai-ecommerce-automation/ai-order-processing-automation', section: 'Can AI Manage Inventory?' },
@@ -134,7 +135,7 @@ export const aiInventoryManagementSoftware: ProductPageContent = {
     eyebrow: 'Native or App',
     heading: 'Shopify Native Inventory vs an Inventory App',
     paragraphs: [
-      'Shopify now does more inventory work natively than most small stores realise. It tracks five inventory states: on hand, available, committed, unavailable and incoming, with unavailable covering stock set aside for reasons such as damage, quality control or safety stock. You can manage inventory quantities, transfers and purchase orders directly from the Shopify admin, record stock counts against on-hand quantities, and run inventory reports including ABC analysis and days of inventory remaining. Since 1 October 2026 those reports measure stock by on-hand quantity rather than available quantity. Stores on Basic need an app for ABC analysis.',
+      'Shopify now does more inventory work natively than most small stores realise. It tracks five inventory states: on hand, available, committed, unavailable and incoming, with unavailable covering stock set aside for reasons such as damage, quality control or safety stock. You can manage inventory quantities, transfers and purchase orders directly from the Shopify admin, record stock counts against on-hand quantities, and run inventory reports including ABC analysis and days of inventory remaining. Since 1 October 2026 those reports measure stock by on-hand quantity rather than available quantity. Stores on Basic need an app for ABC analysis. Returned items should stay out of available stock until they are inspected; our guide to [returned inventory management](/blog/returned-inventory-management) covers that step.',
       'On WooCommerce, turning on stock management makes WooCommerce subtract items as sales are made or orders are returned, with a low stock threshold, an out of stock threshold and a hold stock setting that releases unpaid pending orders after a set number of minutes. For a single store with one location and a few suppliers, these native tools are often enough. The case for Shopify native inventory vs an inventory app changes when you sell the same stock on several channels, hold it in several places, build kits or bundles, manufacture, or need forecasting and supplier management that the store does not offer.',
     ],
     points: [

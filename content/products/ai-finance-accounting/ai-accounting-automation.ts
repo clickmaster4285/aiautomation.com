@@ -72,6 +72,7 @@ export const internalLinks = [
   { anchor: 'AI strategy and advisory', href: '/services/ai-strategy-advisory', section: 'Audit Trail for Automated Entries' },
   { anchor: 'reporting automation', href: '/solutions/reporting-automation', section: 'Month-End Close Automation' },
   { anchor: 'AI reporting automation', href: '/services/ai-reporting-automation', section: 'Month-End Close Automation' },
+  { anchor: 'month-end close process automation', href: '/blog/month-end-close-process-automation', section: 'Month-End Close Automation' },
   { anchor: 'robotic process automation', href: '/services/robotic-process-automation', section: 'Where the Accounting Workflow Runs' },
   { anchor: 'AI financial automation', href: '/products/ai-finance-accounting/ai-financial-automation', section: 'Example: An Engineering Services Firm Closing Faster' },
   { anchor: 'accounting firms', href: '/industries/ai-automation-for-finance-accounting', section: 'What Is AI Accounting Automation?' },
@@ -264,7 +265,7 @@ export const aiAccountingAutomation: ProductPageContent = {
       heading: 'Month-End Close Automation and the Close Checklist',
       accentWords: 3,
       paragraphs: [
-        'Month-end close automation is less about clever software than about a checklist that runs itself. NetSuite’s Period Close Checklist lists tasks in the order they should be completed and requires transactions posting to payables, receivables and payroll to be locked before the period is closed; Sage Intacct’s Close Workspace builds checklists from task templates, with a different template recommended for each close interval and an optional checklist owner. Close checklist automation brings the same discipline to teams without those tools: each task has an owner, a due day, a dependency and the evidence that proves it is done.',
+        'Month-end close automation is less about clever software than about a checklist that runs itself. NetSuite’s Period Close Checklist lists tasks in the order they should be completed and requires transactions posting to payables, receivables and payroll to be locked before the period is closed; Sage Intacct’s Close Workspace builds checklists from task templates, with a different template recommended for each close interval and an optional checklist owner. Close checklist automation brings the same discipline to teams without those tools: each task has an owner, a due day, a dependency and the evidence that proves it is done. Our guide to [month-end close process automation](/blog/month-end-close-process-automation) sets out the gates, exception paths and testing for the whole close.',
         'The workflow reminds owners, shows the controller what is late, collects the evidence in one place and drafts the management pack from the closed figures. Recurring reports themselves are covered by our [reporting automation](/solutions/reporting-automation) work and, where AI summaries are wanted, our [AI reporting automation](/services/ai-reporting-automation) service. Sage Intacct also offers GL Outlier Detection, which flags new journals that exceed historical patterns once there are at least 1,000 posted journal lines, so approvers can decide whether to approve, correct or decline them.',
       ],
       points: [

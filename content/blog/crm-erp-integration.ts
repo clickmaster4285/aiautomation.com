@@ -2,6 +2,10 @@
 // Research, keyword ownership and sources: content/seo-content/blog-crm-erp-integration-seo/README.md (11 Dec 2026).
 // Primary keyword: "CRM and ERP integration" (with "how to integrate CRM and ERP", "ERP CRM integration").
 // 19 Dec 2026: Search Console queries "crm erp integration" and "erp crm integration" worked in (about 8 each).
+// 21 Dec 2026: Search Console query "crm to erp" worked in (section "What moves from CRM to ERP", readiness check,
+// amendments after the order exists, one FAQ). Owner asked for 8 to 9 natural uses.
+// 21 Dec 2026 (owner: "complete and fix"): title, meta and one H2 now say "CRM and ERP integration" (the primary);
+// "CRM ERP integration" stays in three H2s and the body. Inline links added to the IBM, Microsoft, Stripe and HubSpot quotes.
 // Supports /services/data-and-integration (commercial owner of "data and integration services", "data integration
 // services", "API integration services", "data sync between systems"). Do NOT target those here; link instead.
 // "CRM automation" belongs to /solutions/crm-automation, "AI integration services" to the general-ai-automation product.
@@ -17,18 +21,18 @@ const srcSet = (name: string) => `${IMG}/${name}-960.webp 960w, ${IMG}/${name}-1
 
 export const crmErpIntegration: BlogArticle = {
   slug: 'crm-erp-integration',
-  title: 'CRM ERP Integration: A Practical Guide | Clickmasters',
+  title: 'CRM and ERP Integration: A Practical Guide | Clickmasters',
   metaDescription:
-    'CRM ERP integration explained: which system owns which data, one-way or two-way sync, timing, the ways to connect them, and how to plan for failures.',
+    'CRM and ERP integration explained: which system owns which data, one-way or two-way sync, timing, ways to connect them, and planning for failures.',
   keywords:
-    'crm and erp integration, how to integrate crm and erp, crm erp integration, erp crm integration, integrate crm with erp, crm erp sync, two-way sync between crm and erp',
+    'crm and erp integration, how to integrate crm and erp, crm erp integration, erp crm integration, integrate crm with erp, crm erp sync, two-way sync between crm and erp, crm to erp integration',
   h1: 'CRM and ERP Integration: How to Connect Them Without Breaking Data',
   excerpt:
     'CRM and ERP integration is mostly about decisions, not software: which system owns each piece of data, how records are matched, which way changes flow, how fast, and what happens when a sync fails.',
   ogImage: `${IMG}/og.webp`,
   category: 'Data and Integration',
   datePublished: '2026-12-11',
-  dateModified: '2026-12-19',
+  dateModified: '2026-12-21',
   readMinutes: 13,
   intro: [
     'Sales lives in the CRM, whether that is a classic system or an [AI CRM](/products/ai-sales-crm/ai-crm-software). Orders, stock, invoices and payments live in the ERP or the accounting system. When the two do not talk, people fill the gap by hand: a won deal is retyped as a sales order, a salesperson emails finance to ask whether a customer has paid, and a customer’s new address reaches one system but not the other.',
@@ -47,11 +51,11 @@ export const crmErpIntegration: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'CRM ERP integration, also written CRM and ERP integration, means connecting your customer relationship management system and your enterprise resource planning system so that the data both need, such as customers, products, orders and invoices, is created once and copied automatically to the other side. IBM describes data integration in general as "the process of combining and harmonizing data from multiple sources"; between a CRM and an ERP, that mostly means keeping a small set of shared records consistent.',
+          text: 'CRM ERP integration, also written CRM and ERP integration, means connecting your customer relationship management system and your enterprise resource planning system so that the data both need, such as customers, products, orders and invoices, is created once and copied automatically to the other side. [IBM describes data integration](https://www.ibm.com/think/topics/data-integration) in general as "the process of combining and harmonizing data from multiple sources"; between a CRM and an ERP, that mostly means keeping a small set of shared records consistent.',
         },
         {
           type: 'p',
-          text: 'The typical flow is simple to describe. A salesperson wins a deal in the CRM; the integration creates or updates the customer account and the sales order in the ERP. The ERP then sends back what sales needs to see: prices, stock, order status, invoices and whether the customer has paid. The hard part is not the connection itself but agreeing the rules: who owns each field, how records are matched, and what happens when the two disagree. Everything before the won deal, from first enquiry to signed contract, is covered in [sales automation vs marketing automation](/blog/sales-automation-vs-marketing-automation); CRM ERP integration starts where the deal turns into an order.',
+          text: 'The typical flow is simple to describe. A salesperson wins a deal in the CRM; the CRM to ERP side of the integration creates or updates the customer account and the sales order in the ERP. The ERP then sends back what sales needs to see: prices, stock, order status, invoices and whether the customer has paid. The hard part is not the connection itself but agreeing the rules: who owns each field, how records are matched, and what happens when the two disagree. Everything before the won deal, from first enquiry to signed contract, is covered in [sales automation vs marketing automation](/blog/sales-automation-vs-marketing-automation); CRM ERP integration starts where the deal turns into an order.',
         },
         {
           type: 'callout',
@@ -96,6 +100,36 @@ export const crmErpIntegration: BlogArticle = {
         {
           type: 'p',
           text: 'The answer can differ field by field inside one record. A customer’s phone number may belong to the CRM while the same customer’s payment terms belong to the ERP. Write the decisions in a field map: each field, its owner, its direction, its format in each system, and who fixes it when it is wrong.',
+        },
+      ],
+    },
+    {
+      heading: 'What moves from CRM to ERP, and what comes back',
+      blocks: [
+        {
+          type: 'p',
+          text: 'Most of the traffic in a CRM to ERP integration happens at one moment: the deal is won. Until then, a deal is a sales record that changes every week, and copying it to the ERP early fills the back office with orders that never happen. Send it from CRM to ERP when the deal stage changes to won, not before.',
+        },
+        {
+          type: 'p',
+          text: 'Check the deal before it leaves. An ERP may reject an order with an unknown product code or, worse, accept one with a missing tax number or a badly formatted billing address. A short readiness check in the CRM catches these while the salesperson still remembers the deal:',
+        },
+        {
+          type: 'list',
+          items: [
+            '**Customer:** legal name, billing address, tax or VAT number where needed, and the ERP customer number if the customer already exists.',
+            '**Order lines:** product codes that exist in the ERP price list, quantities, and any discount within the limits finance has agreed.',
+            '**Terms:** currency, payment terms, and the delivery date or contract start date.',
+            '**People:** the salesperson, and whoever approved any exception to price or terms.',
+          ],
+        },
+        {
+          type: 'p',
+          text: 'If the check fails, the deal stays in the CRM with a clear reason and nothing is sent. If it passes, the CRM to ERP sync creates or updates the customer first, then the sales order, and writes the ERP numbers back to the deal.',
+        },
+        {
+          type: 'p',
+          text: 'Changes after the order exists are where many CRM to ERP setups go wrong. Once the ERP has the order, the ERP owns it. A salesperson editing quantities on a won deal should not silently change an order the warehouse is already picking. Send amendments and cancellations as requests that someone on the ERP side accepts, and show the result in the CRM. What comes back from the ERP is mostly read-only: order status, delivery, invoices and payments.',
         },
       ],
     },
@@ -148,7 +182,7 @@ export const crmErpIntegration: BlogArticle = {
           type: 'list',
           items: [
             '**Event-driven (seconds to minutes):** a won deal becoming an order, a stock level shown to a salesperson quoting delivery dates, a payment that unlocks a customer. These usually rely on webhooks, where one system notifies the other the moment something changes.',
-            '**Near real-time (minutes):** many connectors check for changes on a short cycle. HubSpot says that after the initial sync, records sync "within 10 minutes of a change". That is fine for contact updates and most order statuses.',
+            '**Near real-time (minutes):** many connectors check for changes on a short cycle. [HubSpot says](https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync) that after the initial sync, records sync "within 10 minutes of a change". That is fine for contact updates and most order statuses.',
             '**Scheduled (hourly or nightly):** price lists, product catalogues, account balances for reporting. A batch is easier to check as a whole before it is applied and puts less load on both systems. Reports built on synced data need their own timing and checks; see [how to automate business reporting](/blog/how-to-automate-business-reporting).',
           ],
         },
@@ -159,7 +193,7 @@ export const crmErpIntegration: BlogArticle = {
       ],
     },
     {
-      heading: 'Four ways to set up CRM ERP integration',
+      heading: 'Four ways to set up CRM and ERP integration',
       blocks: [
         {
           type: 'table',
@@ -174,7 +208,7 @@ export const crmErpIntegration: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Vendor-built links can go deep when both systems come from one family. Microsoft’s dual-write, for example, "provides tightly coupled, bidirectional integration" between Dynamics 365 finance and operations apps and Dataverse, with "near-real-time interaction" with its customer engagement apps. For mixed stacks, an integration platform is often the middle ground: [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services) and [n8n](/platforms/n8n-automation-services) each suit different teams, compared in [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make). When none of those fit, [custom AI development](/services/custom-ai-development) and code against the APIs is the remaining route.',
+          text: 'Vendor-built links can go deep when both systems come from one family. Microsoft’s [dual-write](https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/data-entities/dual-write/dual-write-overview), for example, "provides tightly coupled, bidirectional integration" between Dynamics 365 finance and operations apps and Dataverse, with "near-real-time interaction" with its customer engagement apps. For mixed stacks, an integration platform is often the middle ground: [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services) and [n8n](/platforms/n8n-automation-services) each suit different teams, compared in [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make). When none of those fit, [custom AI development](/services/custom-ai-development) and code against the APIs is the remaining route.',
         },
         {
           type: 'p',
@@ -193,7 +227,7 @@ export const crmErpIntegration: BlogArticle = {
           type: 'list',
           items: [
             '**Retries:** messages get resent after a failure. Shopify, for instance, retries a failed webhook "8 times over the next 4 hours", and its documentation says an app "might receive the same webhook more than once". Your integration must be ready for both.',
-            '**Duplicate protection:** processing the same message twice must not create two orders. The usual technique is an idempotency key, a unique reference sent with each request; Stripe describes it as a way to safely repeat a request "without risk of creating a second object or performing the update twice".',
+            '**Duplicate protection:** processing the same message twice must not create two orders. The usual technique is an idempotency key, a unique reference sent with each request; [Stripe describes it](https://docs.stripe.com/api/idempotent_requests) as a way to safely repeat a request "without risk of creating a second object or performing the update twice".',
             '**Order of events:** messages do not always arrive in sequence. Shopify notes it "doesn’t guarantee ordering" of webhooks, so an integration should check timestamps rather than assume the last message is the newest.',
             '**Rate limits:** APIs cap how many requests you can make. HubSpot’s limits for private apps start at 100 requests per 10 seconds and 250,000 a day on Free and Starter, rising to 190 per 10 seconds and 625,000 or 1,000,000 a day on Professional and Enterprise, and the daily limit is shared by every app in the account. A first full load of thousands of records has to be paced.',
             '**Alerts and a failed-records list:** anything that cannot be processed goes to a list a named person reviews, with an alert, instead of disappearing silently.',
@@ -227,7 +261,7 @@ export const crmErpIntegration: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'A quote-to-cash example shows how the pieces of an ERP CRM integration fit together. A deal is won in the CRM; the integration finds the customer in the ERP by its stored ID, or creates it; it creates the sales order with prices taken from the ERP’s own price list; the ERP raises the invoice, and [invoice automation](/solutions/invoice-automation) or your accounting system handles the rest; the invoice status and payment flow back to the CRM, so the salesperson can see the customer has paid without asking finance. Online orders follow the same pattern, covered in [AI order processing automation](/products/ai-ecommerce-automation/ai-order-processing-automation).',
+          text: 'A quote-to-cash example shows how the pieces of an ERP CRM integration fit together. A deal is won in the CRM; the CRM to ERP step finds the customer in the ERP by its stored ID, or creates it; it creates the sales order with prices taken from the ERP’s own price list; the ERP raises the invoice, and [invoice automation](/solutions/invoice-automation) or your accounting system handles the rest; the invoice status and payment flow back to the CRM, so the salesperson can see the customer has paid without asking finance. Online orders follow the same pattern, covered in [AI order processing automation](/products/ai-ecommerce-automation/ai-order-processing-automation).',
         },
       ],
     },
@@ -240,7 +274,7 @@ export const crmErpIntegration: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'The ERP CRM integration described here is the practical part most growing businesses need: a reliable link between the CRM and the back office they already use. That is what our [data integration services](/services/data-and-integration) cover: field maps, matching, sync rules, monitoring and alerts, built on a platform or in code. If you also want AI to read from or write to these systems, see [AI integration services](/products/general-ai-automation/ai-integration-services).',
+          text: 'The ERP CRM integration described here is the practical part most growing businesses need: a reliable link between the CRM and the back office they already use. That is what our [data integration services](/services/data-and-integration) cover: field maps, matching, sync rules, monitoring and alerts, built on a platform or in code. If you also want AI to read from or write to these systems, see [AI integration services](/products/general-ai-automation/ai-integration-services), and our guide to an [AI assistant connected to your CRM and ERP](/blog/ai-assistant-connected-to-company-data).',
         },
       ],
     },
@@ -250,6 +284,11 @@ export const crmErpIntegration: BlogArticle = {
       question: 'What is CRM and ERP integration?',
       answer:
         'It is connecting your CRM, where sales and customer contact live, with your ERP, where orders, products, stock, invoices and payments live, so that shared records are created once and copied automatically. A won deal becomes a sales order without retyping, and sales can see prices, stock and payment status without asking finance.',
+    },
+    {
+      question: 'What data should move from CRM to ERP?',
+      answer:
+        'Usually only what the ERP needs to fulfill and bill a won deal: the customer account and billing details, the order lines with product codes, prices and terms, and the CRM record ID. Leads, open deals and sales activity stay in the CRM. Order status, invoices and payments then flow back to the CRM as read-only information.',
     },
     {
       question: 'Which system should be the source of truth, the CRM or the ERP?',
@@ -301,12 +340,12 @@ export const crmErpIntegration: BlogArticle = {
     { href: '/free-automation-audit', label: 'Free automation audit' },
   ],
   sources: [
-    { label: 'IBM: What is data integration?', url: 'https://www.ibm.com/think/topics/data-integration', checked: '2026-12-11' },
-    { label: 'HubSpot Knowledge Base: Connect and use HubSpot data sync', url: 'https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync', checked: '2026-12-11' },
+    { label: 'IBM: What is data integration?', url: 'https://www.ibm.com/think/topics/data-integration', checked: '2026-12-21' },
+    { label: 'HubSpot Knowledge Base: Connect and use HubSpot data sync', url: 'https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync', checked: '2026-12-21' },
     { label: 'HubSpot Developers: API usage guidelines and limits', url: 'https://developers.hubspot.com/docs/developer-tooling/platform/usage-guidelines', checked: '2026-12-11' },
     { label: 'Shopify Dev: About webhooks', url: 'https://shopify.dev/docs/apps/build/webhooks', checked: '2026-12-11' },
     { label: 'Shopify Dev: Verify webhook deliveries', url: 'https://shopify.dev/docs/apps/build/webhooks/verify-deliveries', checked: '2026-12-11' },
-    { label: 'Stripe API: Idempotent requests', url: 'https://docs.stripe.com/api/idempotent_requests', checked: '2026-12-11' },
-    { label: 'Microsoft Learn: Dual-write overview', url: 'https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/data-entities/dual-write/dual-write-overview', checked: '2026-12-11' },
+    { label: 'Stripe API: Idempotent requests', url: 'https://docs.stripe.com/api/idempotent_requests', checked: '2026-12-21' },
+    { label: 'Microsoft Learn: Dual-write overview', url: 'https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/data-entities/dual-write/dual-write-overview', checked: '2026-12-21' },
   ],
 };

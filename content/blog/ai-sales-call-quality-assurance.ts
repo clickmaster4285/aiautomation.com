@@ -113,7 +113,7 @@ export const aiSalesCallQualityAssurance: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'These layers work together. Conversation intelligence and sales conversation analysis find the patterns. QA judges calls against agreed standards. Coaching changes behavior. If some calls are handled by an [AI voice agent](/services/ai-voice-agents) that answers, routes and logs calls, those calls can enter the same review loop with their own scorecard. A voice agent does not, by itself, evaluate your human reps. Testing the agent itself is a separate job, covered in [AI voice agent testing](/blog/ai-voice-agent-testing).',
+          text: 'These layers work together. Conversation intelligence and sales conversation analysis find the patterns. QA judges calls against agreed standards. Coaching changes behavior. If some calls are handled by an [AI voice agent](/services/ai-voice-agents) that answers, routes and logs calls, those calls can enter the same review loop with their own scorecard. A voice agent does not, by itself, evaluate your human reps. Testing the agent itself is a separate job, covered in [AI voice agent testing](/blog/ai-voice-agent-testing). Support teams that review calls, chats and emails can follow our guide to [customer service QA automation](/blog/customer-service-qa-automation), which adds score disputes and scorecard versions.',
         },
       ],
     },

@@ -282,7 +282,7 @@ const pillar: ServiceContent = {
       content: [
         'Automation is only as good as the record it creates. Before building, we agree the fields every lead must carry and which system owns each one:',
         '• **Source and campaign.** Where the lead came from, down to the ad, keyword or page, plus the click ID from Google, Meta or LinkedIn where there is one. Without it, you cannot tell which spending works.\n• **Consent.** What the person agreed to, when, on which form and with what wording, kept with the record. Canada\'s regulator, the CRTC, has said the date consent was obtained is essential to proving it.\n• **Match keys.** Email, phone number in one format and company domain, so new leads are matched to existing contacts and accounts instead of duplicated.\n• **Owner and status.** One owner at all times, and a status that says where the lead is, not just "new".\n• **Outcome and reason.** Won, lost or not a fit, with a reason from a fixed list, so reporting and ad feedback work.',
-        'Our [CRM automation](/solutions/crm-automation) page covers keeping these fields accurate after the lead is created.',
+        'Our [CRM automation](/solutions/crm-automation) page covers keeping these fields accurate after the lead is created. For leads who arrive through chat or a phone call, our guide to [multichannel lead qualification](/blog/automated-lead-qualification-chat-phone) shows how each channel fills the same record.',
       ],
     },
 

@@ -210,7 +210,7 @@ export const aiAgentDevelopment: ServiceContent = {
       tone: 'paper',
       heading: 'How We Connect AI Agents for Business Automation to Your Systems',
       content: [
-        'Every agent we build has a pinned model, narrow tools, a short memory, a workflow that runs the fixed steps, guardrails and logs. Connecting the agent to your systems is where most of the engineering goes:',
+        'Every agent we build has a pinned model, narrow tools, a short memory, a workflow that runs the fixed steps, guardrails and logs. Many teams start with an assistant that only reads, then drafts, before any agent acts; our guide to an [AI assistant connected to company data](/blog/ai-assistant-connected-to-company-data) walks through those stages. Connecting the agent to your systems is where most of the engineering goes:',
         '• **Scoped access.** Each connection gets its own OAuth client or API key with only the scopes it needs. Where a system offers an MCP server, we check it first: the MCP specification says authorization is "OPTIONAL" for MCP implementations.\n• **Checked inputs.** Every tool call is checked against a schema and your business rules before it reaches your system.\n• **Rate limits and safe retries.** Calls are queued near a system\'s API limit, and where the API supports it each write carries a unique request key, so a retry does not create a second order or payment.\n• **Errors become hand-overs.** A failed tool call goes to a person with the context, instead of looping.',
       ],
     },

@@ -296,7 +296,7 @@ export const aiWorkflowAutomation: ServiceContent = {
       content: [
         'This example is an illustration, not a client case. Take a plumbing and HVAC company whose technicians close jobs in a field service app. Today the office manager reads each technician\'s notes, works out the parts and labor used, types the invoice into the accounting system and emails it to the customer. Jobs finished on Friday afternoon are not invoiced until the next week, and parts left out of the notes are never billed.',
         '1. **Trigger:** a job marked complete in the field service app starts the workflow.\n2. **AI step:** a model, for example from OpenAI, Anthropic or Google, chosen for the task, reads the technician\'s notes and returns structured fields: work done, parts used with quantities, labor hours and anything the customer was told. If a field is missing or unclear, it says so rather than guessing.\n3. **Checks:** every part is matched against your price list and every customer against the record in the accounting system. A part that is not on the list, or labor far outside the usual range for that job type, goes to the office manager with the problem highlighted.\n4. **Invoice draft:** your price list and rules, not the model, calculate the lines and totals. The draft invoice is created in your accounting system, such as QuickBooks or Xero, with the job notes attached.\n5. **Approval:** the office manager approves, edits or rejects the draft in one place. Nothing is sent to the customer without that step.\n6. **Send and follow up:** the approved invoice is emailed, and a payment reminder is scheduled for the due date.\n7. **Log:** every run is logged with the values it used, so a wrong line can be traced back to the note it came from.',
-        'The same pattern, read, check, act, approve, log, applies to most workflows we build. The next section shows how it looks in different industries. To see it mapped on one of your own workflows, [book a free automation audit](/free-automation-audit).',
+        'The invoice is the last step of a longer job record. For the whole path, from service request to verified closeout, see our guide to [field service work order automation](/blog/field-service-work-order-automation). The same pattern, read, check, act, approve, log, applies to most workflows we build. The next section shows how it looks in different industries. To see it mapped on one of your own workflows, [book a free automation audit](/free-automation-audit).',
       ],
     },
 
@@ -314,7 +314,7 @@ export const aiWorkflowAutomation: ServiceContent = {
           title: '[Finance and accounting](/industries/ai-automation-for-finance-accounting)',
           columns: [
             'Chasing clients for documents, keying receipts and invoices, and month-end checklists tracked by email',
-            'Document requests that chase automatically, with uploads sorted by type by an AI step and filed to the right client for a person to check',
+            'Document requests that chase automatically, with uploads sorted by type by an AI step and filed to the right client for a person to check. For in-house teams, see [how to automate the month-end close process](/blog/month-end-close-process-automation)',
           ],
         },
         {
