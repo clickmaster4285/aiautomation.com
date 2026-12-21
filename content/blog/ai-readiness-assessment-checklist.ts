@@ -31,7 +31,7 @@ export const aiReadinessAssessmentChecklist: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'AI Strategy',
   datePublished: '2026-12-15',
-  dateModified: '2026-12-15',
+  dateModified: '2026-12-21',
   readMinutes: 14,
   intro: [
     'AI money is often lost before anything is built. A business buys licenses before it knows what they are for, starts a pilot on data nobody can reach, or puts a chatbot in front of customers before anyone has decided who checks its answers. None of these is a technology problem. Each one would have shown up in an hour of honest questions.',
@@ -141,7 +141,7 @@ export const aiReadinessAssessmentChecklist: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Training can also be a legal duty. Under Article 4 of the EU AI Act, as amended in 2026, deployers as well as providers must "take measures to support the development of AI literacy" of staff who operate or use AI systems on their behalf. The Act can reach US businesses too: Article 2 covers deployers located in the EU, and providers and deployers elsewhere "where the output produced by the AI system is used in the Union". Find out, too, which AI tools staff already use. Informal use with company data happens in many businesses, and the assessment is the moment to bring it into the open.',
+          text: 'Training can also be a legal duty. Under [Article 4 of the EU AI Act](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4), as amended in 2026, deployers as well as providers must "take measures to support the development of AI literacy" of staff who operate or use AI systems on their behalf. The Act can reach US businesses too: Article 2 covers deployers located in the EU, and providers and deployers elsewhere "where the output produced by the AI system is used in the Union". Find out, too, which AI tools staff already use. Informal use with company data happens in many businesses, and the assessment is the moment to bring it into the open.',
         },
       ],
     },

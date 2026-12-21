@@ -31,7 +31,7 @@ export const ragEvaluation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'AI Knowledge Assistants',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-12',
+  dateModified: '2026-12-21',
   readMinutes: 15,
   intro: [
     'RAG evaluation is how you find out, with evidence, whether a knowledge assistant built on retrieval-augmented generation finds the right passages, writes answers those passages support, and shows each person only what they are allowed to open. A demo answers ten friendly questions. An evaluation answers a few hundred, including the awkward ones, and is run again every time something changes.',
@@ -136,7 +136,7 @@ export const ragEvaluation: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'Elastic’s ranking evaluation documentation describes precision at k as "the proportion of relevant results in the top k search results". Recall at k is the other side: of all the passages that answer the question, the share that made it into the top k. For a staff assistant, recall matters more. A passage that never reaches the model cannot be used, however good the model is.',
+              text: 'Elastic’s [ranking evaluation documentation](https://www.elastic.co/docs/reference/elasticsearch/rest-apis/search-rank-eval) describes precision at k as "the proportion of relevant results in the top k search results". Recall at k is the other side: of all the passages that answer the question, the share that made it into the top k. For a staff assistant, recall matters more. A passage that never reaches the model cannot be used, however good the model is.',
             },
           ],
         },

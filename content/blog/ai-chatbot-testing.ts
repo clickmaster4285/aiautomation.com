@@ -31,7 +31,7 @@ export const aiChatbotTesting: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'AI Chatbots',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-19',
+  dateModified: '2026-12-21',
   readMinutes: 12,
   intro: [
     'A chatbot that handles the demo questions well can still tell a customer the wrong refund window at 11 at night. For a customer-facing chatbot, the product is the answer. AI chatbot testing means checking that each answer is right, comes from your own content, and that the chatbot says "I don’t know" or hands over to a person when it should.',
@@ -151,7 +151,7 @@ export const aiChatbotTesting: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'Customers misspell, use slang, ask two things in one message and switch language. Zendesk’s testing guidance puts it simply: "Ask the same question in different ways." Write two or three versions of your most common questions, and include every language you will support.',
+              text: 'Customers misspell, use slang, ask two things in one message and switch language. Zendesk’s [testing guidance](https://support.zendesk.com/hc/en-us/articles/8357751802138-Best-practices-for-testing-AI-agents) puts it simply: "Ask the same question in different ways." Write two or three versions of your most common questions, and include every language you will support.',
             },
           ],
         },

@@ -31,7 +31,7 @@ export const aiVoiceAgentTesting: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'AI Voice Agents',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-12',
+  dateModified: '2026-12-21',
   readMinutes: 13,
   intro: [
     'A voice agent can sound perfect in a browser demo and still fail its first real caller: a pause long enough that the caller says "hello?", a cut-off while someone reads out their phone number, a transfer that rings a voicemail box, or a date of birth heard wrong. None of these shows up in a transcript review. They happen in the audio, in the timing and on the phone network.',
@@ -74,7 +74,7 @@ export const aiVoiceAgentTesting: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'A voice agent is a chatbot with three extra layers: speech recognition turning the caller’s words into text, a synthetic voice turning the reply into speech, and the phone network carrying both. Twilio describes the usual set-up as "Speech-to-Text (STT) => Large Language Model (LLM) => Text-to-Speech (TTS)", and notes that such an agent needs "at least ten network traversals" on every turn. Each layer adds delay and its own ways to fail.',
+          text: 'A voice agent is a chatbot with three extra layers: speech recognition turning the caller’s words into text, a synthetic voice turning the reply into speech, and the phone network carrying both. Twilio [describes the usual set-up](https://www.twilio.com/en-us/blog/developers/best-practices/guide-core-latency-ai-voice-agents) as "Speech-to-Text (STT) => Large Language Model (LLM) => Text-to-Speech (TTS)", and notes that such an agent needs "at least ten network traversals" on every turn. Each layer adds delay and its own ways to fail.',
         },
         {
           type: 'p',

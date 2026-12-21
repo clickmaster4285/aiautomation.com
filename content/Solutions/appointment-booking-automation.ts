@@ -192,7 +192,7 @@ const pillar: ServiceContent = {
           title: 'Google Calendar appointment schedules',
           columns: [
             'Booking pages straight from Google Calendar; multiple schedules and email reminders on Business Standard, Business Plus, Enterprise and some personal plans',
-            'Not available on Workspace Essentials or Frontline, and Business Starter gets a single booking page. Taking payments needs Workspace Individual, Business Standard, Plus or Enterprise',
+            'Not available on Workspace Essentials or Frontline, and Business Starter gets a single booking page. [Taking payments needs Workspace Individual, Business Standard, Plus or Enterprise](https://support.google.com/calendar/answer/16287038)',
             'Text and WhatsApp reminders, intake routing, waitlists and CRM records',
           ],
         },

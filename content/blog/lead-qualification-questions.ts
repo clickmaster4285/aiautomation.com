@@ -30,7 +30,7 @@ export const leadQualificationQuestions: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Growth Automation',
   datePublished: '2026-12-15',
-  dateModified: '2026-12-15',
+  dateModified: '2026-12-21',
   readMinutes: 14,
   intro: [
     'Lead qualification questions decide who your salespeople talk to first. Most of the published lists we read are written for a rep on a discovery call. This guide is for the minutes after someone fills in a form, starts a chat, sends a text or calls, when a form, an instant reply, a chat assistant or a voice agent asks the questions instead.',
@@ -407,7 +407,7 @@ export const leadQualificationQuestions: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Questions collect facts; scoring ranks leads using those facts and others, such as pages visited or emails opened. Good questions make scoring better, because they give it clean fields to work with. HubSpot, for example, describes fit scores as qualifying records "based on their demographic information through property values", which are exactly the fields your questions fill. For how scoring works in CRM software, see [AI lead management software](/products/ai-sales-crm/ai-lead-management-software); for tools that combine questions and scoring, see [AI lead generation tools](/products/ai-sales-crm/ai-lead-generation-tools).',
+          text: 'Questions collect facts; scoring ranks leads using those facts and others, such as pages visited or emails opened. Good questions make scoring better, because they give it clean fields to work with. HubSpot, for example, [describes fit scores](https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool) as qualifying records "based on their demographic information through property values", which are exactly the fields your questions fill. For how scoring works in CRM software, see [AI lead management software](/products/ai-sales-crm/ai-lead-management-software); for tools that combine questions and scoring, see [AI lead generation tools](/products/ai-sales-crm/ai-lead-generation-tools).',
         },
       ],
     },

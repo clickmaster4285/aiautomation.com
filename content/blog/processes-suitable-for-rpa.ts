@@ -30,7 +30,7 @@ export const processesSuitableForRpa: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-19',
+  dateModified: '2026-12-21',
   readMinutes: 14,
   intro: [
     'Most lists of processes suitable for RPA say the same thing: repetitive, rule-based, high volume. That is true, but it is not enough to pick a task. Two tasks can both be repetitive and rule-based, and one will run for years while the other breaks every month, because the screens it works on keep changing or because half its cases need a person anyway.',
@@ -152,7 +152,7 @@ export const processesSuitableForRpa: BlogArticle = {
             '**Volume and frequency.** How many items, how often. A task done twice a month rarely repays the build and upkeep; one done every day usually can. MuleSoft’s documentation puts the cost side simply: "A process is costly if either one manual execution takes a lot of time or if it is carried out very often."',
             '**Clear rules.** Could you write every decision as "if this, then that"? If the person doing it says "it depends" more than now and then, score it low.',
             '**Structured, digital input.** Spreadsheets, form fields and files with a fixed layout score high. Scanned paper, free-text emails and PDFs in many layouts score low, because something has to read them first.',
-            '**Exception rate.** How many cases end up with a person anyway. UiPath defines a business exception as "an error rooted in the fact that certain data which the automation project depends on is incomplete or missing". Retrying will not fix those, so every one still costs a person’s time. Count them on real past items rather than guessing.',
+            '**Exception rate.** How many cases end up with a person anyway. UiPath [defines a business exception](https://docs.uipath.com/orchestrator/automation-cloud/latest/user-guide/business-exception-vs-application-exception) as "an error rooted in the fact that certain data which the automation project depends on is incomplete or missing". Retrying will not fix those, so every one still costs a person’s time. Count them on real past items rather than guessing.',
             '**Screen and application stability.** How often the screens change. Desktop applications that update once a year score high; websites that are redesigned often score low. MuleSoft’s documentation is blunt: "You can only automate a process if it always runs predictably, that is, if it is stable."',
             '**Number of applications and screens.** Each extra application is another login, another set of screens and another thing that can change. Two applications score high; five or more score low.',
             '**Cost of a mistake.** What happens if the bot enters a wrong value. A wrong internal field that someone will spot scores high; a wrong payment, filing or customer-facing figure scores low unless a person reviews it first.',

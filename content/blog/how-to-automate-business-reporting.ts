@@ -28,7 +28,7 @@ export const howToAutomateBusinessReporting: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Data and Integration',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-12',
+  dateModified: '2026-12-21',
   readMinutes: 15,
   intro: [
     'Most guides on how to automate business reporting stop at "connect your sources and schedule the report". That part is the easy bit. The hard part is what happens on the Monday a source fails to sync, a field is renamed or a branch manager receives a copy showing another branch’s figures. A report that builds itself is only useful if it is still right when nobody is watching it.',
@@ -188,7 +188,7 @@ export const howToAutomateBusinessReporting: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'Leave a gap between each step, because schedulers are not exact. Google’s Apps Script documentation says of time-driven triggers that "The time might be slightly randomized", and for a recurring 9 AM trigger, Apps Script "chooses a time between 9 AM and 10 AM, then keeps that timing consistent from day to day". Refreshes also fail: Power BI emails the owner "when the service disables a scheduled refresh due to consecutive failures". A gap of an hour or two before the send gives someone time to fix a failure without missing the cut-off.',
+              text: 'Leave a gap between each step, because schedulers are not exact. Google’s Apps Script documentation says of time-driven triggers that "The time might be slightly randomized", and for a recurring 9 AM trigger, Apps Script "chooses a time between 9 AM and 10 AM, then keeps that timing consistent from day to day". Refreshes also fail: [Power BI emails the owner](https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-data) "when the service disables a scheduled refresh due to consecutive failures". A gap of an hour or two before the send gives someone time to fix a failure without missing the cut-off.',
             },
           ],
         },
