@@ -29,7 +29,7 @@ export const inboundLeadFunnelAudit: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Growth Automation',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-12',
+  dateModified: '2026-12-21',
   readMinutes: 14,
   intro: [
     'An inbound lead funnel audit answers one question with evidence: of the enquiries people sent you last quarter, how many reached your CRM, how quickly each got a useful reply, who owned it, and what happened next. Most teams can answer roughly. Few can show it, lead by lead, and the gaps are usually in places nobody looks: a directory inbox, an ad form connection that stopped working, a salesperson on leave still receiving new leads.',
@@ -136,7 +136,7 @@ export const inboundLeadFunnelAudit: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'Check that the source field on each record is filled and consistent. In HubSpot, Original Traffic Source records "the first known web source through which a contact interacted with your business", and for seeing how a record was created HubSpot recommends the Record Source property, so use the right one for the question. For campaign tracking, Google says to always use utm_source, utm_medium and utm_campaign, warns that values are case sensitive, so "google" and "Google" count separately, and notes that missing parameters show up as "(not set)" in reports. For ad leads, check that the Google Click Identifier (GCLID) is stored on the record; without it, you cannot import that lead’s outcome against the ad click with a GCLID-based offline conversion import. Our [lead generation automation](/solutions/lead-generation-automation) page covers sending outcomes back.',
+              text: 'Check that the source field on each record is filled and consistent. In HubSpot, [Original Traffic Source](https://knowledge.hubspot.com/properties/understand-traffic-source-properties) records "the first known web source through which a contact interacted with your business", and for seeing how a record was created HubSpot recommends the Record Source property, so use the right one for the question. For campaign tracking, Google says to always use utm_source, utm_medium and utm_campaign, warns that values are case sensitive, so "google" and "Google" count separately, and notes that missing parameters show up as "(not set)" in reports. For ad leads, check that the Google Click Identifier (GCLID) is stored on the record; without it, you cannot import that lead’s outcome against the ad click with a GCLID-based offline conversion import. Our [lead generation automation](/solutions/lead-generation-automation) page covers sending outcomes back.',
             },
           ],
         },

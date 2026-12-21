@@ -29,7 +29,7 @@ export const aiAgentEvaluationChecklist: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'AI Agents',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-12',
+  dateModified: '2026-12-21',
   readMinutes: 13,
   intro: [
     'An AI agent that worked in the demo is not ready to act in your business. A demo shows it can handle five tidy examples once. Go-live means hundreds of real cases inside your CRM, ERP, inbox or help desk: some messy, some outside its job and a few written to trick it. The question before launch is not "does it work?" but "does it keep working, stay inside its limits and stop when it should?"',
@@ -87,7 +87,7 @@ export const aiAgentEvaluationChecklist: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'Define the task by the state it should leave behind: a draft claim with the right serial number, a ticket in the right queue, an order line with the right quantity. Anthropic’s engineering team defines the outcome of a test as "the final state in the environment at the end of the trial". The τ-bench benchmark, which introduced the pass^k measure used below, grades agents by comparing "the database state at the end of a conversation with the annotated goal state". Checking the end state is more reliable than judging how good a reply sounds.',
+              text: 'Define the task by the state it should leave behind: a draft claim with the right serial number, a ticket in the right queue, an order line with the right quantity. Anthropic’s engineering team [defines the outcome of a test](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) as "the final state in the environment at the end of the trial". The τ-bench benchmark, which introduced the pass^k measure used below, grades agents by comparing "the database state at the end of a conversation with the annotated goal state". Checking the end state is more reliable than judging how good a reply sounds.',
             },
           ],
         },

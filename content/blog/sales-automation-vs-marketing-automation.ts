@@ -26,7 +26,7 @@ export const salesAutomationVsMarketingAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Growth Automation',
   datePublished: '2026-12-11',
-  dateModified: '2026-12-12',
+  dateModified: '2026-12-21',
   readMinutes: 11,
   intro: [
     'Ask five software vendors about sales automation vs marketing automation and you will get five answers, each shaped around the product they sell. Underneath the sales pitch, the split is simple: the two tools work with different people at different moments, and they are run by different teams.',
@@ -49,7 +49,7 @@ export const salesAutomationVsMarketingAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'A common way to picture it is the lifecycle stages most CRMs use. HubSpot’s default lifecycle stages, for example, run Subscriber, Lead, Marketing Qualified Lead, Sales Qualified Lead, Opportunity, Customer and Evangelist. Its definitions draw the line neatly: a marketing qualified lead is one "your marketing team has qualified as ready for the sales team", and a sales qualified lead is one "your sales team has qualified as a potential customer". Marketing automation does most of its work before that line, sales automation after it.',
+          text: 'A common way to picture it is the lifecycle stages most CRMs use. HubSpot’s [default lifecycle stages](https://knowledge.hubspot.com/records/use-lifecycle-stages), for example, run Subscriber, Lead, Marketing Qualified Lead, Sales Qualified Lead, Opportunity, Customer and Evangelist. Its definitions draw the line neatly: a marketing qualified lead is one "your marketing team has qualified as ready for the sales team", and a sales qualified lead is one "your sales team has qualified as a potential customer". Marketing automation does most of its work before that line, sales automation after it.',
         },
         {
           type: 'figure',

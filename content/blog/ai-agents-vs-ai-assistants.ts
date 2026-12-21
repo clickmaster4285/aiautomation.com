@@ -21,7 +21,7 @@ export const aiAgentsVsAiAssistants: BlogArticle = {
   ogImage: '/images/blog/ai-agents-vs-ai-assistants/og.webp',
   category: 'AI Agents',
   datePublished: '2026-12-11',
-  dateModified: '2026-12-12',
+  dateModified: '2026-12-21',
   readMinutes: 11,
   intro: [
     'The AI agents vs AI assistants question sounds like a vendor naming debate, and partly it is. The same product can be sold as an assistant one year and an agent the next. But underneath the labels there is a real difference that matters to a business: whether the software only answers and drafts for a person, or whether it is allowed to act in your systems on its own.',
@@ -44,7 +44,7 @@ export const aiAgentsVsAiAssistants: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'The companies that build the underlying models draw the line in a similar place. OpenAI’s practical guide to building agents defines agents as "systems that independently accomplish tasks on your behalf", and says applications that use a language model without letting it control how a workflow runs, such as simple chatbots, are not agents. Anthropic separates **workflows**, where models and tools follow predefined code paths, from **agents**, where the model directs its own process and tool use.',
+          text: 'The companies that build the underlying models draw the line in a similar place. OpenAI’s practical guide to building agents defines agents as "systems that independently accomplish tasks on your behalf", and says applications that use a language model without letting it control how a workflow runs, such as simple chatbots, are not agents. [Anthropic separates](https://www.anthropic.com/research/building-effective-agents) **workflows**, where models and tools follow predefined code paths, from **agents**, where the model directs its own process and tool use.',
         },
         {
           type: 'list',

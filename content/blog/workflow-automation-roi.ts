@@ -29,7 +29,7 @@ export const workflowAutomationRoi: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'AI Workflow Automation',
   datePublished: '2026-12-11',
-  dateModified: '2026-12-12',
+  dateModified: '2026-12-21',
   readMinutes: 12,
   intro: [
     'Before anyone builds an automation, someone asks whether it will pay for itself. The usual answer is a quick sum: hours saved, times an hourly rate, against the build price. That sum is a start, but it leaves out most of what an automated workflow costs to run, and it counts every hour saved as money in the bank.',
@@ -151,7 +151,7 @@ export const workflowAutomationRoi: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'Automation platforms charge by usage, and each counts it differently, so the same workflow can cost very different amounts on different tools. Zapier counts **tasks**: a task is any successful action that runs, while triggers do not use tasks. Make counts **credits**, which replaced operations as its billing unit; by default one operation, a single module run, equals one credit. n8n counts **executions**: one execution is a single run of the whole workflow, however many steps it has. To estimate the cost, multiply your monthly volume by the number of billable units one run uses, then check which plan that lands you on.',
+              text: 'Automation platforms charge by usage, and each counts it differently, so the same workflow can cost very different amounts on different tools. Zapier counts **tasks**: [a task is any successful action that runs](https://help.zapier.com/hc/en-us/articles/8496196837261-How-is-task-usage-measured-in-Zapier), while triggers do not use tasks. Make counts **credits**, which replaced operations as its billing unit; by default one operation, a single module run, equals one credit. n8n counts **executions**: one execution is a single run of the whole workflow, however many steps it has. To estimate the cost, multiply your monthly volume by the number of billable units one run uses, then check which plan that lands you on.',
             },
             {
               type: 'p',

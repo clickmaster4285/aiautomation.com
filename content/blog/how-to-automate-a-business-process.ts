@@ -31,7 +31,7 @@ export const howToAutomateABusinessProcess: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-19',
+  dateModified: '2026-12-21',
   readMinutes: 14,
   intro: [
     'Most guides on how to automate a business process list the steps in the abstract: identify, map, choose a tool, build, test, monitor. The steps are right, but they skip the parts that decide whether the automation still works three months later: who owns it, what happens to the odd cases, how it was tested, and who hears about it when it breaks.',
@@ -344,7 +344,7 @@ export const howToAutomateABusinessProcess: BlogArticle = {
               items: [
                 '**Zapier**: each run has a status, and each step has its own status with the data in and out. Step logs are only available for up to 7 days after a step runs.',
                 '**Make**: the scenario’s History tab shows each run’s date and time, status (success, warning or error), duration and credits used. How long entries are kept depends on your plan.',
-                '**n8n**: an execution is a single run of a workflow, and you can list them per workflow or across all workflows.',
+                '**n8n**: [an execution is a single run of a workflow](https://docs.n8n.io/workflows/executions/), and you can list them per workflow or across all workflows.',
                 '**Power Automate**: a 28-day run history for each cloud flow, where you can open a failed run by its date.',
               ],
             },

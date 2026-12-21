@@ -8,7 +8,7 @@
 //   unless the primary page is not online (say so in 06).
 // - Open the URL before adding it. Sites that block automated checks (EUR-Lex, eCFR, gartner.com) are left
 //   out until someone has opened them by hand.
-// Last checked: 9 December 2026.
+// Last checked: 9 December 2026 (entries added 21 December 2026 checked that day).
 
 export type ProductSource = {
   /** What the document is, in plain words. Used as the link text. */
@@ -1555,5 +1555,51 @@ export const PRODUCT_SOURCES: Record<string, ProductSource[]> = {
     { label: 'Creating a record instance (REST web services)', publisher: 'Oracle NetSuite Help', href: 'https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_1545141395.html' },
     { label: 'Xero Accounting API specification', publisher: 'Xero (official GitHub)', href: 'https://github.com/XeroAPI/Xero-OpenAPI' },
     { label: 'Power Automate for desktop', publisher: 'Microsoft Learn', href: 'https://learn.microsoft.com/en-us/training/modules/robotic-process-automation/2-pad' },
+  ],
+  // Added 21 Dec 2026: one source per page, each backing a fact the page already states. URLs opened that day.
+  [`${P}/ai-sales-crm`]: [
+    { label: 'Article 50: Transparency obligations for providers and deployers of certain AI systems', publisher: 'European Commission, AI Act Service Desk', href: 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50' },
+  ],
+  [`${P}/ai-sales-crm/ai-sales-automation-software`]: [
+    { label: 'Create workflows', publisher: 'HubSpot Knowledge Base', href: 'https://knowledge.hubspot.com/workflows/create-workflows' },
+  ],
+  [`${P}/ai-sales-crm/ai-crm-software`]: [
+    { label: 'Deduplicate records in HubSpot', publisher: 'HubSpot Knowledge Base', href: 'https://knowledge.hubspot.com/records/deduplication-of-records' },
+  ],
+  [`${P}/ai-sales-crm/ai-lead-management-software`]: [
+    { label: 'Overview of the lead scoring tool', publisher: 'HubSpot Knowledge Base', href: 'https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool' },
+  ],
+  [`${P}/ai-customer-support`]: [
+    { label: 'Article 50: Transparency obligations for providers and deployers of certain AI systems', publisher: 'European Commission, AI Act Service Desk', href: 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50' },
+  ],
+  [`${P}/ai-marketing-automation`]: [
+    { label: 'Google Search\'s guidance about AI-generated content', publisher: 'Google Search Central', href: 'https://developers.google.com/search/blog/2023/02/google-search-and-ai-content' },
+  ],
+  [`${P}/ai-hr-recruitment`]: [
+    { label: 'AI Act Annex III: high-risk AI systems', publisher: 'European Commission, AI Act Service Desk', href: 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3' },
+  ],
+  [`${P}/ai-workflow-business-process-automation`]: [
+    { label: 'Article 4: AI literacy', publisher: 'European Commission, AI Act Service Desk', href: 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4' },
+  ],
+  [`${P}/ai-workflow-business-process-automation/ai-workflow-automation-software`]: [
+    { label: 'n8n plans and pricing', publisher: 'n8n', href: 'https://n8n.io/pricing/' },
+  ],
+  [`${P}/ai-workflow-business-process-automation/intelligent-process-automation`]: [
+    { label: 'Introduction to desktop flows', publisher: 'Microsoft Learn', href: 'https://learn.microsoft.com/en-us/power-automate/desktop-flows/introduction' },
+  ],
+  [`${P}/ai-finance-accounting/ai-invoice-processing-software`]: [
+    { label: 'Three-way matching policies', publisher: 'Microsoft Learn (Dynamics 365 Finance)', href: 'https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/three-way-matching-policies' },
+  ],
+  [`${P}/ai-document-data-intelligence/intelligent-document-processing`]: [
+    { label: 'Host n8n', publisher: 'n8n Docs', href: 'https://docs.n8n.io/hosting/' },
+  ],
+  [`${P}/ai-agents-platforms/autonomous-ai-agents`]: [
+    { label: 'Microsoft Agent Framework overview', publisher: 'Microsoft Learn', href: 'https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview' },
+  ],
+  [`${P}/ai-agents-platforms/multi-agent-systems`]: [
+    { label: 'microsoft/autogen repository (archived; points to Microsoft Agent Framework)', publisher: 'Microsoft (GitHub)', href: 'https://github.com/microsoft/autogen' },
+  ],
+  [`${P}/ai-agents-platforms/enterprise-ai-agents`]: [
+    { label: 'What is the Model Context Protocol (MCP)?', publisher: 'Model Context Protocol', href: 'https://modelcontextprotocol.io/docs/getting-started/intro' },
   ],
 };
