@@ -33,6 +33,7 @@
 //
 // Keyword ownership: this page owns "AI logistics automation" and the freight office terms in
 // `aiLogisticsAutomationKeywords`. "AI data extraction software" belongs to the document intelligence child.
+// "Proof of delivery automation" belongs to /blog/proof-of-delivery-automation (21 Dec 2026): body text and link only.
 //
 // Inline links use [anchor text](/path) and only work in rich fields: paragraphs, features.intro and
 // gettingStarted.intro. howItWorks/benefits/whyUs intros and every point or item description are plain text.
@@ -63,7 +64,6 @@ export const aiLogisticsAutomationKeywords = [
   'AI for freight forwarders',
   'logistics document automation',
   'bill of lading data extraction',
-  'proof of delivery automation',
   'rate confirmation automation',
   'shipment status update automation',
   'where is my shipment emails',
@@ -92,6 +92,7 @@ export const internalLinks = [
   { anchor: 'custom AI automation software', href: '/products/general-ai-automation/custom-ai-automation-software', section: 'TMS Integration: What Each System Opens Up' },
   { anchor: 'robotic process automation', href: '/services/robotic-process-automation', section: 'TMS Integration: What Each System Opens Up' },
   { anchor: 'AI OCR software', href: '/products/ai-document-data-intelligence/ai-ocr-software', section: 'Freight Documents: Bills of Lading, PODs and Rate Confirmations' },
+  { anchor: 'Proof of delivery automation', href: '/blog/proof-of-delivery-automation', section: 'Freight Documents: Bills of Lading, PODs and Rate Confirmations' },
   { anchor: 'customer support automation', href: '/solutions/customer-support-automation', section: 'Shipment Status Updates and “Where Is My Shipment” Emails' },
   { anchor: 'AI voice agents', href: '/services/ai-voice-agents', section: 'Shipment Status Updates and “Where Is My Shipment” Emails' },
   { anchor: 'AI customer support', href: '/products/ai-customer-support', section: 'Shipment Status Updates and “Where Is My Shipment” Emails' },
@@ -165,7 +166,7 @@ export const aiLogisticsAutomation: ProductPageContent = {
       { title: 'Bill of Lading Data Extraction', description: 'References, parties, pieces, weights and notes are pulled from BOLs and matched to the shipment record.' },
       { title: 'Carrier Email Automation', description: 'Carrier messages are sorted by load, pickups and delays logged, and changes sent to the dispatcher.' },
       { title: 'Shipment Status Update Automation', description: 'Milestones from the TMS, EDI 214 or a visibility feed become customer updates from approved templates.' },
-      { title: 'Proof of Delivery Automation', description: 'PODs are requested, collected, read and matched to the load, with damage or shortage notes sent to a person.' },
+      { title: 'POD Collection and Matching', description: 'PODs are requested, collected, read and matched to the load, with damage or shortage notes sent to a person.' },
       { title: 'Freight Invoicing Automation', description: 'Invoices are drafted from the load, the agreed rate and approved extras, with the POD attached, for billing to approve.' },
       { title: 'Logistics Exception Alerts', description: 'Missed pickups, late check-ins, missing documents and mismatched data are flagged to the right person.' },
     ],
@@ -246,7 +247,7 @@ export const aiLogisticsAutomation: ProductPageContent = {
       heading: 'Freight Documents: Bills of Lading, PODs and Rate Confirmations',
       accentWords: 4,
       paragraphs: [
-        'Most freight documents arrive as attachments. Rate confirmation automation reads the carrier’s signed copy and compares it with the load: rate, accessorials, pickup and delivery windows, equipment and payment terms. Bill of lading data extraction pulls references, shipper and consignee, pieces, weight and special instructions. Proof of delivery automation reads the delivery date, the receiver’s name and any exception notes, such as damage, shortage or refusal. In each case the record in your TMS stays the truth. The document is checked against it, not copied over it. For poor scans and photos, our page on [AI OCR software](/products/ai-document-data-intelligence/ai-ocr-software) covers the text recognition step.',
+        'Most freight documents arrive as attachments. Rate confirmation automation reads the carrier’s signed copy and compares it with the load: rate, accessorials, pickup and delivery windows, equipment and payment terms. Bill of lading data extraction pulls references, shipper and consignee, pieces, weight and special instructions. [Proof of delivery automation](/blog/proof-of-delivery-automation) reads the delivery date, the receiver’s name and any exception notes, such as damage, shortage or refusal. In each case the record in your TMS stays the truth. The document is checked against it, not copied over it. For poor scans and photos, our page on [AI OCR software](/products/ai-document-data-intelligence/ai-ocr-software) covers the text recognition step.',
         'Electronic bills of lading are a different matter. In the UK, the Electronic Trade Documents Act 2023 came into force on 20 September 2023. It says an electronic trade document has the same effect as the paper one, but only if a reliable system is used to tell it apart from copies, protect it from unauthorised change, and make sure only one person can control it at a time. A PDF copy of a bill of lading in an inbox does not meet that test. Ocean carriers are also moving to shared standards: DCSA released its final Bill of Lading 3.0 standard in February 2025, adding a digital signature to the electronic bill of lading. We do not build title registries for electronic bills of lading. Workflows read the data from them, or from paper copies, and leave transfer of title to the platform that holds it.',
         'Europe is also changing how freight data reaches authorities. Under the eFTI Regulation, the European Commission says authorities in every member state will have to accept freight information shared electronically by operators through certified eFTI platforms, with the Regulation applying in full from 9 July 2027. Workflows we build keep the structured data from each shipment in one place, so it can be passed to a certified platform later without retyping.',
       ],

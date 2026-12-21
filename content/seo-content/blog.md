@@ -64,3 +64,4 @@ https://clickmastersaiautomation.com/blog/feature-request-management-automation
 https://clickmastersaiautomation.com/blog/sales-proposal-automation
 https://clickmastersaiautomation.com/blog/automated-data-quality-monitoring
 https://clickmastersaiautomation.com/blog/customer-refund-automation
+https://clickmastersaiautomation.com/blog/proof-of-delivery-automation
