@@ -28,7 +28,7 @@ Intro and key takeaways; what it covers (quote vs proposal vs contract); why pro
 - Headless Chrome over CDP at 390/820/1440: no horizontal overflow, 9/9 tables in scroll containers, diagram loads, 0 console errors
 
 ## Inbound links
-None added (brief: do not rewrite existing articles or modify service pages). Candidates: quote-approval-workflow (release and handoff section), customer-onboarding-automation (trigger), /solutions/document-automation, /industries/ai-automation-for-professional-services.
+Added 21 Dec 2026 after the owner said "comp and fix": one sentence each in quote-approval-workflow (release and handoff section) and customer-onboarding-automation (start trigger). Both scored 100 afterwards.
 
 ## Open
 - Keyword metrics unavailable (Ubersuggest not connected); nothing estimated.
