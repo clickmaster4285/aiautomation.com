@@ -19,13 +19,13 @@ function compose(head, body) {
 
 // 1. Services map: three stretches into one system of record ------------------
 const STRETCHES = [
+  ['Systems in step', 'API and app integration', 'CRM, ERP, accounting, shop, helpdesk and databases kept in step on Zapier, Make, n8n or code.'],
   ['Documents into data', 'Document Automation', 'Invoices, forms, contracts and emails read, checked and filed.'],
-  ['Systems in step', 'App-to-app integration', 'CRM, ERP, accounting, shop and helpdesk kept in step on Zapier, Make, n8n or code.'],
   ['AI connected to data', 'AI Integration Services', 'GPT, Claude or Gemini given controlled access to live records, results validated.'],
 ];
 const servicesMap = compose(
   {
-    kicker: 'Data and integration',
+    kicker: 'Data integration',
     title: 'Three stretches of work, one source of truth',
     subtitle: 'Data is captured once, checked, and written to the system that owns it. Everything else reads from there.',
   },
@@ -58,7 +58,7 @@ const servicesMap = compose(
 const layers = compose(
   {
     kicker: 'How it works',
-    title: 'The six layers of a data and integration system',
+    title: 'The six layers of a data integration system',
     subtitle: 'Whatever the tools, each build has the same layers. Most bad data traces back to one of them.',
   },
   (top) => {
@@ -89,7 +89,7 @@ const decision = compose(
       { q: 'Do two systems disagree about the same customer, product or price?', yes: 'Agree the source of truth', yesNote: 'Field owners, clean-up, then sync' },
       { q: 'Does the data arrive in PDFs, scans, emails or forms?', yes: 'Document automation', yesNote: 'Read, check, review, file' },
       { q: 'Must the same records match across two or more apps?', yes: 'App-to-app integration', yesNote: 'Zapier, Make, n8n or code' },
-      { q: 'Do people or AI need to read, summarise or answer from the data?', yes: 'AI integration', yesNote: 'Controlled access, validated output' },
+      { q: 'Do people or AI need to read, summarize or answer from the data?', yes: 'AI integration', yesNote: 'Controlled access, validated output' },
       { q: 'Do people rebuild the same reports by hand from several systems?', yes: 'Reporting automation', yesNote: 'Once the data underneath agrees' },
     ];
     const rowH = 140;
@@ -102,21 +102,22 @@ const decision = compose(
 const process = compose(
   {
     kicker: 'Our process',
-    title: 'Six phases from audit to live, each with a gate',
-    subtitle: 'You approve the field map and plan before anything is built. Timelines are set in the proposal.',
+    title: 'Seven steps from discovery to live, each with a gate',
+    subtitle: 'You approve the architecture and field map before anything is built. Timelines are set in the proposal.',
   },
   (top) => {
     const steps = [
-      { title: 'Discovery', subtitle: 'Systems, documents, available APIs and exports, and data sensitivity.', foot: 'Gate: source of truth agreed' },
-      { title: 'Strategy & mapping', subtitle: 'Fields, matching rules, validation, review points and failure handling.', foot: 'Gate: you approve the plan' },
-      { title: 'Development', subtitle: 'Connections, extraction, validation, logs and alerts in your accounts.', foot: 'Gate: runs on test data' },
-      { title: 'Testing', subtitle: 'Real samples, poor scans, duplicates, timeouts and API errors.', foot: 'Gate: your team signs off' },
+      { title: 'Discovery', subtitle: 'Systems, APIs, exports, database access and data sensitivity.', foot: 'Gate: source of truth agreed' },
+      { title: 'Architecture', subtitle: 'Connector, platform or code; real-time or batch; one-way or two-way.', foot: 'Gate: approach approved' },
+      { title: 'API & data mapping', subtitle: 'Fields, formats, matching, validation and failure handling.', foot: 'Gate: field map signed off' },
+      { title: 'Development', subtitle: 'Connections, transforms, validation, logs and alerts in your accounts.', foot: 'Gate: runs on test data' },
+      { title: 'Testing', subtitle: 'Real records, duplicates, timeouts, API errors and safe retries.', foot: 'Gate: your team signs off' },
       { title: 'Deployment', subtitle: 'Switched on in stages. Documentation and access handed over.', foot: 'Gate: named owner, alerts on' },
-      { title: 'Monitoring', subtitle: 'Failures, exception rates, duplicates and usage, with rules adjusted.', foot: 'Ongoing: next flow to fix' },
+      { title: 'Monitoring', subtitle: 'Failures, exceptions, duplicates and usage, with rules adjusted.', foot: 'Ongoing: next flow to fix' },
     ];
-    const boxH = 290;
+    const boxH = 330;
     const gapY = 70;
-    return { svg: sequence({ x: PAD, y: top, w: W - PAD * 2, steps, perRow: 3, boxH, gapY }), height: 2 * boxH + gapY };
+    return { svg: sequence({ x: PAD, y: top, w: W - PAD * 2, steps, perRow: 4, boxH, gapX: 40, gapY }), height: 2 * boxH + gapY };
   }
 );
 
@@ -152,9 +153,9 @@ const og = {
   h: 630,
   svg: () => {
     const p = pill(70, 70, 'CLICKMASTERS AI AUTOMATION', { size: 18 });
-    const title = textBlock(70, 210, 'Data and Integration Services', 1060, { size: 64, weight: 700, family: SERIF });
-    const sub = textBlock(70, 210 + title.height + 20, 'Document automation, app-to-app integration and AI connected to your data, in your own systems.', 1000, { size: 28, fill: C.muted });
-    const chips = ['Documents', 'APIs', 'Sync', 'AI', 'Audit trail'];
+    const title = textBlock(70, 210, 'Data Integration Services', 1060, { size: 64, weight: 700, family: SERIF });
+    const sub = textBlock(70, 210 + title.height + 20, 'CRM, ERP, databases, cloud apps and AI tools connected, in your own systems.', 1000, { size: 28, fill: C.muted });
+    const chips = ['APIs', 'CRM & ERP', 'Databases', 'Sync', 'AI'];
     let cx = 70;
     let chipSvg = '';
     for (const c of chips) {
@@ -173,10 +174,10 @@ const og = {
 };
 
 const H2 = {
-  map: 'What Data and Integration Services Cover, and What They Do Not',
-  layers: 'How a Data and Integration System Works',
+  map: 'What Data Integration Services Cover, and What They Do Not',
+  layers: 'How a Data Integration System Works',
   decision: 'Where to Start: Finding Where Your Data Breaks',
-  process: 'Our Data and Integration Process: Six Phases, Each With a Gate',
+  process: 'Our Data Integration Process: Seven Steps, Each With a Gate',
   failures: 'Three Common Data Integration Mistakes and How to Avoid Them',
 };
 
@@ -185,16 +186,16 @@ export default {
   contentDir: 'content/seo-content/data-and-integration-seo',
   images: [
     { file: 'services-map.webp', heading: H2.map, w: W, h: servicesMap.h, svg: servicesMap.svg,
-      alt: 'How data moves in a connected business: documents such as invoices, forms and contracts go through document automation, apps such as CRM, e-commerce and helpdesk are kept in step by integrations, and AI models connect through AI integration services, all writing into an agreed system of record with validation, logs and human review underneath.' },
+      alt: 'How data moves in a connected business: CRM, ERP, accounting, e-commerce and helpdesk apps are kept in step by API and application integrations, documents such as invoices and forms go through document automation, and AI models connect through AI integration services, all writing into an agreed system of record with validation, logs and human review underneath.' },
     { file: 'system-layers.webp', heading: H2.layers, w: W, h: layers.h, svg: layers.svg,
-      alt: 'The six layers of a data and integration system: sources, capture and connection, understanding with OCR and AI, validation and human review, the system of record and sync, and monitoring and audit.' },
+      alt: 'The six layers of a data integration system: sources, capture and connection, understanding with OCR and AI, validation and human review, the system of record and sync, and monitoring and audit.' },
     { file: 'data-decision.webp', heading: H2.decision, w: W, h: decision.h, svg: decision.svg,
       alt: 'Decision chain for where to start: if the volume is low and infrequent, keep a documented manual step or export; if two systems disagree on the same record, agree the source of truth first; if data arrives in documents, document automation; if the same records must match across apps, an app-to-app integration; if people or AI need to read and answer from the data, AI integration; if people rebuild reports by hand, reporting automation.' },
     { file: 'process-phases.webp', heading: H2.process, w: W, h: process.h, svg: process.svg,
-      alt: 'Six phases of a data and integration project with the gate after each: discovery (source of truth agreed), strategy and mapping (you approve the field map and plan), development (runs on test data), testing with real samples, duplicates and failures (your team signs off), staged deployment (named owner and alerts on) and monitoring of failures and exceptions.' },
+      alt: 'Seven steps of a data integration project with the gate after each: business and system discovery (source of truth agreed), integration architecture planning (approach and timing approved), API and data mapping (field map signed off), development and configuration (runs on test data), validation and testing with real records and failures (your team signs off), staged deployment (named owner and alerts on) and monitoring and ongoing optimization.' },
     { file: 'failure-modes.webp', heading: H2.failures, w: W, h: failures.h, svg: failures.svg,
       alt: 'Three common data integration mistakes: no agreed source of truth, which makes systems overwrite each other, avoided by naming one owner system per field; silent failures, which leave gaps found weeks later, avoided with logs, alerts and re-runnable failed items; and connections with too much access, which expose everything if a token leaks, avoided with least-privilege access and token rotation.' },
     { file: 'og.webp', og: true, heading: 'Open Graph', w: 1200, h: 630, svg: og.svg,
-      alt: 'Data and Integration Services by Clickmasters: document automation, app-to-app integration and AI connected to your data.' },
+      alt: 'Data Integration Services from Clickmasters: CRM, ERP, databases, cloud apps and AI tools connected, with validation, logs and alerts.' },
   ],
 };

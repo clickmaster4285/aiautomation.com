@@ -528,7 +528,7 @@ export const dataReconciliationBetweenSystems: BlogArticle = {
         {
           type: 'callout',
           title: 'Not sure where your systems disagree?',
-          text: 'Our [data and integration services](/services/data-and-integration) connect business systems and keep them in step after launch, including the checks that tell you when they drift. The [free automation audit](/free-automation-audit) is a 30-minute call: we map one workflow with you and give you a straight answer on whether it is worth automating. If your CRM is part of the problem, see how we approach [CRM automation](/solutions/crm-automation).',
+          text: 'Our [data integration services](/services/data-and-integration) connect business systems and keep them in step after launch, including the checks that tell you when they drift. The [free automation audit](/free-automation-audit) is a 30-minute call: we map one workflow with you and give you a straight answer on whether it is worth automating. If your CRM is part of the problem, see how we approach [CRM automation](/solutions/crm-automation).',
         },
       ],
     },
@@ -576,7 +576,7 @@ export const dataReconciliationBetweenSystems: BlogArticle = {
     },
   ],
   related: [
-    { href: '/services/data-and-integration', label: 'Data and integration services' },
+    { href: '/services/data-and-integration', label: 'Data integration services' },
     { href: '/services/ai-workflow-automation', label: 'AI workflow automation services' },
     { href: '/services/ai-reporting-automation', label: 'AI reporting automation' },
     { href: '/blog/crm-erp-integration', label: 'CRM and ERP integration guide' },

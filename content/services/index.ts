@@ -107,7 +107,7 @@ export const serviceCategories: ServiceCategory[] = [
       { title: 'Business Process Automation', slug: 'business-process-automation', description: 'End-to-end automation of business processes.' },
       { title: 'Robotic Process Automation (RPA)', slug: 'robotic-process-automation', description: 'Deploy software robots to handle rule-based tasks.' },
       { title: 'AI Reporting Automation', slug: 'ai-reporting-automation', description: 'Automated reports and dashboards with AI summaries.' },
-      { title: 'Data & Integration', slug: 'data-and-integration', description: 'Overview: document automation, app-to-app integration and AI connected to your data, and where to start.' },
+      { title: 'Data Integration Services', slug: 'data-and-integration', description: 'API, CRM, ERP, database and cloud data integration, plus document automation and AI connected to your data.' },
     ],
   },
   {

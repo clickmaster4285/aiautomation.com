@@ -14,6 +14,10 @@
 // API), FDA QMSR page (effective 2 Feb 2026, ISO 13485:2016 by reference), NIST metrological traceability policy page,
 // ILAC guidance series page (G24:2022 description; PDF download failed), AWS idempotency. ISO 9001/17025 text is paywalled:
 // named, never quoted. No universal interval, no benchmarks, no claim that automation assures compliance or accuracy.
+// PRICING SECTION: price ranges recommended by Claude and published at the owner's request (22 Dec 2026), replacing
+// the earlier dummy values. Basis: estimated build hours x a blended rate of about $40-$50/hour, plus monthly support
+// of roughly 8-15% of setup. Not yet confirmed as prices the company will honor: the owner must confirm or adjust before
+// deployment. No Offer/price schema is emitted. This supersedes the 19 Dec "no published prices" decision for this post only.
 // Hypothetical example labeled. Company facts (founded 2022, 1,000+ projects) owner-confirmed. No links in FAQ answers.
 import type { BlogArticle } from './types';
 
@@ -645,6 +649,35 @@ export const equipmentCalibrationManagementAutomation: BlogArticle = {
         {
           type: 'p',
           text: 'Our [business process automation](/services/business-process-automation) service coordinates calibration requests, approvals, scheduling, assignments, escalation and return-to-service workflows. For the general method, see [how to automate a business process](/blog/how-to-automate-a-business-process).',
+        },
+      ],
+    },
+    {
+      heading: 'Calibration management automation pricing',
+      blocks: [
+        {
+          type: 'p',
+          text: 'What a calibration workflow costs depends mostly on scope: how many equipment categories and sites it covers, and how many systems it must connect to. These are our typical price ranges for each package. Where your project falls in a range depends on the number of instruments, how clean the current register is, and how each system can be accessed.',
+        },
+        {
+          type: 'table',
+          caption: 'Clickmasters calibration automation packages (USD, typical ranges)',
+          head: ['Package', 'What is included', 'One-time setup', 'Monthly support'],
+          rows: [
+            ['Pilot', 'One equipment category at one site; register, due dates, reminders and certificate intake', '$2,500 to $4,000', '$250 to $400'],
+            ['Standard', 'All categories at one site; certificate review, status control and the out-of-tolerance workflow', '$6,000 to $10,000', '$600 to $1,000'],
+            ['Connected', 'Standard plus links to ERP, CMMS or production records for affected-record queries', '$12,000 to $18,000', '$1,000 to $1,800'],
+            ['Multi-site', 'Several sites with one equipment register, shared reporting and per-site owners', 'From $20,000', 'From $2,000'],
+          ],
+        },
+        {
+          type: 'callout',
+          title: 'How the price is set',
+          text: 'You get a fixed written quote after the free audit, before any work starts. Monthly support covers monitoring, fixes when a connected system changes, and small rule updates. Platform, software and AI usage fees are paid directly to the providers, not marked up by us.',
+        },
+        {
+          type: 'p',
+          text: 'Costs that sit outside any automation package include the calibration work itself, lab fees, reference standards and the licenses for your existing ERP, CMMS or quality system. To find out which package fits, start with the free automation audit described below.',
         },
       ],
     },

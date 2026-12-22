@@ -202,7 +202,7 @@ export const n8nVsZapierVsMake: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'The choice is not always either/or. Many teams end up with two platforms: Zapier or Make for quick departmental automations, and n8n for high-volume or sensitive workflows. That is fine as long as each workflow has an owner and alerts go to one place. If one of those workflows keeps a CRM and a finance system in step, read our guide to [CRM and ERP integration](/blog/crm-erp-integration) first: the sync rules matter more than the platform.',
+          text: 'The choice is not always either/or. Many teams end up with two platforms: Zapier or Make for quick departmental automations, and n8n for high-volume or sensitive workflows. That is fine as long as each workflow has an owner and alerts go to one place. If one of those workflows keeps a CRM and a finance system in step, read our guide to [CRM and ERP integration](/blog/crm-erp-integration) first: the sync rules matter more than the platform. When the job is several systems kept in step rather than one workflow, our [data integration services](/services/data-and-integration) cover the mapping, sync rules and monitoring on whichever platform fits.',
         },
       ],
     },

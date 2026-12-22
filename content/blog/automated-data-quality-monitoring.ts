@@ -457,7 +457,7 @@ export const automatedDataQualityMonitoring: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Our [data and integration services](/services/data-and-integration) connect these sources, map fields, run the syncs and API integrations, and add the cross-system validation and source-of-truth rules around them. How won deals and customer records move between sales and finance systems is covered in our guide to [CRM and ERP integration](/blog/crm-erp-integration).',
+          text: 'Our [data integration services](/services/data-and-integration) connect these sources, map fields, run the syncs and API integrations, and add the cross-system validation and source-of-truth rules around them. How won deals and customer records move between sales and finance systems is covered in our guide to [CRM and ERP integration](/blog/crm-erp-integration).',
         },
       ],
     },
@@ -572,7 +572,7 @@ export const automatedDataQualityMonitoring: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Adding more integrations does not make data more trustworthy; it moves bad data faster. What helps is validation where data enters, monitoring where it moves, clear ownership of every field, and a controlled way to correct and verify. Our [data and integration](/services/data-and-integration) team connects and validates the systems, [AI reporting automation](/services/ai-reporting-automation) turns check results into reports people use, and [custom AI development](/services/custom-ai-development) handles matching and classification that standard tools cannot. For the reporting side, see our [reporting automation solution](/solutions/reporting-automation). To find where your data breaks first, request a [free automation audit](/free-automation-audit).',
+          text: 'Adding more integrations does not make data more trustworthy; it moves bad data faster. What helps is validation where data enters, monitoring where it moves, clear ownership of every field, and a controlled way to correct and verify. Our [data integration](/services/data-and-integration) team connects and validates the systems, [AI reporting automation](/services/ai-reporting-automation) turns check results into reports people use, and [custom AI development](/services/custom-ai-development) handles matching and classification that standard tools cannot. For the reporting side, see our [reporting automation solution](/solutions/reporting-automation). To find where your data breaks first, request a [free automation audit](/free-automation-audit).',
         },
       ],
     },
@@ -630,7 +630,7 @@ export const automatedDataQualityMonitoring: BlogArticle = {
     },
   ],
   related: [
-    { href: '/services/data-and-integration', label: 'Data and integration' },
+    { href: '/services/data-and-integration', label: 'Data integration services' },
     { href: '/services/ai-reporting-automation', label: 'AI reporting automation' },
     { href: '/services/custom-ai-development', label: 'Custom AI development' },
     { href: '/blog/crm-data-quality-automation', label: 'CRM data quality automation' },
