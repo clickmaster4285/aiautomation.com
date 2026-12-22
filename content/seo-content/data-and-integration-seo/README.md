@@ -63,3 +63,62 @@
 ## Blog support (11 Dec 2026)
 
 New post /blog/crm-erp-integration (informational how-to) supports this page, which keeps the commercial terms. A Guides link to it was added to the Related section. Research and competitor notes: content/seo-content/blog-crm-erp-integration-seo/README.md.
+
+## Retarget to "data integration services" (22 Dec 2026)
+
+Local only; not committed or deployed.
+
+**Research files**
+- Keywords and mapping: `03b-keywords-2026-12-22.md`, with the Trends JSON and autocomplete text next to it.
+- Competitors: `12-competitor-research-2026-12-22.md`.
+
+**Metadata**
+
+| Field | Old | New |
+|---|---|---|
+| Title | Data and Integration Services \| Clickmasters | Data Integration Services for Business & AI \| Clickmasters (58 chars) |
+| Meta description | (old) | The brief's wording (157 chars) |
+| H1 | Data and Integration Services for Documents, Business Systems and AI | Data Integration Services for Business Systems and AI Automation |
+
+- The brief proposed a 64-character title; it was shortened to fit Google's usual ~60-character display.
+- The brand is written "Clickmasters", per the site-wide decision of 18 Dec.
+
+**New sections**
+- Services we provide (9 cards).
+- API integration and application integration services.
+- CRM, ERP and business system integration (table).
+- Cloud data integration and database integration.
+- Real-time vs batch (table).
+- Security and data governance controls (table).
+- What connected systems change for your business.
+
+**Changed sections**
+- The process went from 6 phases to 7 steps; the diagram was regenerated.
+- The security section is now US-focused: FTC Safeguards Rule 16 CFR 314.4(c)(3) and (8), and HIPAA 45 CFR 164.312(b) and (e), both read on eCFR on 22 Dec. The EU e-invoicing, Data Act and GDPR article bullets were dropped; GDPR is now one line.
+
+**Fact check (22 Dec)**
+- Re-verified on primary pages: Google Threat Intelligence (the window is "as early as Aug. 8 ... through at least Aug. 18"), OWASP API1:2023, OWASP LLM 2026, IBM 2026 ($4.99M; APIs, apps or plug-ins joint top at 27%), RFC 6749 and RFC 9110 §9.2.2.
+- New links point to these primary pages.
+
+**Schema**
+- Added `serviceType`, `areaServed` and `lastReviewed`, which emit WebPage with `dateModified` 2026-12-22.
+- FAQ: 13 questions, matching the visible FAQ.
+
+**Spelling:** changed to American English throughout.
+
+**Inbound links**
+- Anchors changed to "data integration services" in data-reconciliation-between-systems and automated-data-quality-monitoring.
+- A new contextual link was added in n8n-vs-zapier-vs-make. Its dateModified was not changed, per the rule in its header.
+- The /services listing card title is now "Data Integration Services". This also feeds the breadcrumb and the schema name.
+
+**Verified on the local production build**
+- tsc and build pass. ESLint shows two warnings that predate this work.
+- Score 100: title, meta, H1, schema, canonical, alt text, readability and overlap all pass.
+- 90 internal links and 10 external links return 200.
+- No page overflow at 1440, 820 or 390 px, and no console errors.
+- HTML grew from about 359 KB (live) to 441 KB.
+
+**[CONFIRM] for the owner**
+- Database integration (SQL views or replicas), SFTP and cloud storage file drops, and self-hosted n8n as offered services.
+- The GoHighLevel and HubSpot lead-source rows.
+- Whether the HTML weight is acceptable.
