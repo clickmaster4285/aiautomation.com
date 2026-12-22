@@ -39,7 +39,7 @@ export const fieldServiceWorkOrderAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-21',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-22',
   readMinutes: 15,
   intro: [
     'A customer emails to say a machine has stopped. Someone copies the details into the field service app, but not the serial number. The technician arrives without the right part, because nobody checked stock. The repair takes two visits, the photos stay on a phone, and the invoice waits a week while the office chases the job sheet.',
@@ -74,6 +74,7 @@ export const fieldServiceWorkOrderAutomation: BlogArticle = {
             ['Work order lifecycle', 'What work is authorized, whether it is ready, and whether it was done and recorded properly'],
             ['Scheduling and routing', 'Which technician goes when, and in what order. It uses the work order’s requirements'],
             ['Preventive maintenance planning', 'Which inspections and services are due. Due visits create work orders'],
+            ['Calibration management', 'Whether a measuring instrument may be used, and what a failed calibration means. See [equipment calibration management](/blog/equipment-calibration-management-automation)'],
             ['Spare-parts forecasting', 'How much stock to hold. See [AI demand forecasting](/blog/ai-demand-forecasting)'],
             ['Support ticket triage', 'Who answers a question and how fast. See [support ticket triage automation](/blog/support-ticket-triage-automation)'],
             ['Warranty claims', 'Whether a failure is covered. See [warranty claim automation](/blog/warranty-claim-automation)'],
@@ -271,7 +272,7 @@ export const fieldServiceWorkOrderAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Additional work must never silently change the original scope or add charges nobody approved. The technician proposes it, the customer’s approval is captured on the record, and only approved lines flow to billing. If the approval is above an internal limit, a manager signs off as well.',
+          text: 'Additional work must never silently change the original scope or add charges nobody approved. The technician proposes it, the customer’s approval is captured on the record, and only approved lines flow to billing. If the approval is above an internal limit, a manager signs off as well. On construction projects the same rule becomes formal change control, with contract amendments and owner sign-off; see [construction change order automation](/blog/construction-change-order-automation).',
         },
       ],
     },

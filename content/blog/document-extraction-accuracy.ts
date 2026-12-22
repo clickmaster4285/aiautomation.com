@@ -32,7 +32,7 @@ export const documentExtractionAccuracy: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Data and Integration',
   datePublished: '2026-12-15',
-  dateModified: '2026-12-15',
+  dateModified: '2026-12-22',
   readMinutes: 13,
   intro: [
     'The promise of [AI document processing](/products/ai-document-data-intelligence/ai-document-processing-software) is simple: invoices, receipts, purchase orders and forms arrive, and the data lands in your systems without anyone typing it again. The catch is just as simple. If nobody can show the extracted data is right, someone ends up checking every field, and the re-entry has only changed its name.',
@@ -188,6 +188,10 @@ export const documentExtractionAccuracy: BlogArticle = {
                 ['Onboarding documents', 'Expiry dates, formats', 'Identity and eligibility decisions', 'With care'],
                 ['Contracts', 'Few: dates and parties only', 'Meaning of clauses, obligations, risk', 'Extract key dates only; people read the rest'],
               ],
+            },
+            {
+              type: 'p',
+              text: 'Insurance claim forms and contractor estimates belong in the “with care” group: extraction can fill a claim file, but the loss itself is assessed by an adjuster. Our guide to [preparing claim files from first notice of loss](/blog/insurance-claims-intake-automation) shows the checks around them.',
             },
             {
               type: 'p',

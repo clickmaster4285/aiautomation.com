@@ -8,7 +8,7 @@
 // management in general (the ai-expense-management-software product page owns claims, policy checks and approvals, and
 // excludes card feeds), not receipt OCR (document-extraction-accuracy), not bank reconciliation (ai-accounting-automation),
 // not supplier invoices (invoice-automation, duplicate-invoice-detection, ai-three-way-invoice-matching), not system-to-system
-// drift (data-reconciliation-between-systems).
+// drift (data-reconciliation-between-systems). Out-of-pocket claims: /blog/employee-expense-reimbursement-automation (linked 22 Dec 2026).
 // Evidence rules: every platform behaviour is from that vendor's own documentation read on 19 Dec 2026 (06-evidence.md) and
 // is attributed to the vendor. Visa applies the authorization-time rate (not the processing-date rate). IRS Pub 463 is
 // quoted as a US federal example only, never as universal rule or tax advice. No market statistics: the figures in the
@@ -53,7 +53,7 @@ export const corporateCardReconciliationAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-19',
-  dateModified: '2026-12-19',
+  dateModified: '2026-12-22',
   readMinutes: 14,
   intro: [
     'It is the third working day of the month. Finance has imported last month’s corporate card transactions. Some cardholders uploaded receipts weeks ago; others have uploaded nothing. Six receipts do not agree with their charges. A hotel refund appears as its own line. Two people on the same trip submitted the same dinner receipt. Before anything can be posted, someone has to decide which charges are supported, which need an answer from the cardholder, and which are ready for the ledger.',
@@ -92,12 +92,12 @@ export const corporateCardReconciliationAutomation: BlogArticle = {
             ['Corporate card reconciliation', 'Each card charge to its receipt, coding and ledger record', 'This guide'],
             ['Bank reconciliation', 'The bank or card statement balance to the ledger account', 'Accounting automation'],
             ['Supplier invoice matching', 'Supplier bills to purchase orders and goods received', 'Invoice automation'],
-            ['Expense reimbursement', 'Out-of-pocket claims to policy, approval and payment', 'Expense management'],
+            ['Expense reimbursement', 'Out-of-pocket claims to policy, approval and payment', 'Expense reimbursement guide'],
           ],
         },
         {
           type: 'p',
-          text: 'Out-of-pocket claims, policy checks and approvals are covered on our [AI expense management software](/products/ai-finance-accounting/ai-expense-management-software) page, and statement-to-ledger matching on [AI accounting automation](/products/ai-finance-accounting/ai-accounting-automation). Supplier bills follow a different path, described on [invoice automation](/solutions/invoice-automation) and in our guide to [three-way invoice matching](/blog/ai-three-way-invoice-matching).',
+          text: 'Out-of-pocket claims, from submission and policy checks to approval and a confirmed payment, are covered in our guide to [employee expense reimbursement automation](/blog/employee-expense-reimbursement-automation), and statement-to-ledger matching on [AI accounting automation](/products/ai-finance-accounting/ai-accounting-automation). Supplier bills follow a different path, described on [invoice automation](/solutions/invoice-automation) and in our guide to [three-way invoice matching](/blog/ai-three-way-invoice-matching).',
         },
       ],
     },

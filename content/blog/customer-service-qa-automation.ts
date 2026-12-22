@@ -33,7 +33,7 @@ export const customerServiceQaAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'AI Workflow Automation',
   datePublished: '2026-12-21',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-22',
   readMinutes: 15,
   intro: [
     'A support manager reviews a handful of conversations per agent each month, picked more or less at random. One week she notices that three agents gave the same wrong answer about refunds. By then the answer has gone out for weeks, the help article it came from is still wrong, and nobody can say how many customers were affected.',
@@ -64,7 +64,7 @@ export const customerServiceQaAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Automation addresses coverage and speed. It does not by itself fix inconsistency: an unclear scorecard produces unclear AI scores, only faster. The scorecard and calibration matter more than the model.',
+          text: 'Automation addresses coverage and speed. It does not by itself fix inconsistency: an unclear scorecard produces unclear AI scores, only faster. The scorecard and calibration matter more than the model. The same is true of location audits across a franchise network, covered in our guide to [franchise compliance audit automation](/blog/franchise-compliance-audit-automation).',
         },
       ],
     },

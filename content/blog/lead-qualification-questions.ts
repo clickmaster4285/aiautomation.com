@@ -30,7 +30,7 @@ export const leadQualificationQuestions: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Growth Automation',
   datePublished: '2026-12-15',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-22',
   readMinutes: 14,
   intro: [
     'Lead qualification questions decide who your salespeople talk to first. Most of the published lists we read are written for a rep on a discovery call. This guide is for the minutes after someone fills in a form, starts a chat, sends a text or calls, when a form, an instant reply, a chat assistant or a voice agent asks the questions instead.',
@@ -215,7 +215,7 @@ export const leadQualificationQuestions: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'For professional firms, our page on [AI automation for professional services](/industries/ai-automation-for-professional-services) covers intake in more depth.',
+          text: 'For professional firms, our page on [AI automation for professional services](/industries/ai-automation-for-professional-services) covers intake in more depth, and law firms can follow [what to collect before a conflict check](/blog/law-firm-client-intake-matter-opening-automation) through to an opened matter.',
         },
       ],
     },

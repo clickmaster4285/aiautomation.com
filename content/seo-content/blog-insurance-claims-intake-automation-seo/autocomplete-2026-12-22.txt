@@ -1,0 +1,56 @@
+### insurance claims intake
+G: ["insurance claims intake",["insurance claims intake jobs","insurance claims intake","insurance claims intake specialist","insurance claim intake form","skyward specialty insurance claims intake specialist","is insurance claims a good career"],[],{"google:suggestsubtypes":[[512],[22,30],[22,30],[22,30],[22,30],[512,650,390]]}]
+B: 
+D: [{"phrase":"insurance claims intake specialist"},{"phrase":"auto insurance claims intake coordinator"}]
+### fnol automation
+G: ["fnol automation",["fnol automation","auto delete software","automation services near me"],[],{"google:suggestsubtypes":[[512],[512,650,390],[512,650,390]]}]
+B: 
+D: [{"phrase":"fnol automation"}]
+### first notice of loss
+G: ["first notice of loss",["first notice of loss","first notice of loss acord form","first notice of loss jobs","first notice of loss jobs remote","first notice of loss insurance jobs","first notice of loss form","first notice of loss insurance","first notice of loss (fnol)","first notice of loss acord","first notice of loss associate njm"],[],{"google:suggestsubtypes":[[512],[512,948],[512],[512],[512],[512],[512],[512],[512],[512]]}]
+B: 
+D: [{"phrase":"first notice of loss"},{"phrase":"first notice of loss actec systems"},{"phrase":"first notice of loss form"},{"phrase":"first notice of loss - home"},{"phrase":"first notice of loss fnol"},{"phrase":"first notice of loss jobs"},{"phrase":"first notice of loss images"},{"phrase":"first notice of loss insurance"}]
+### claims intake
+G: ["claims intake",["claims intake specialist remote","claims intake specialist","claims intake center va","claims intake center","claims intake","claims intake jobs","claims intake specialist ii","claims intake center po box 4444 janesville wi 53547","claims intake representative","claims intake specialist jobs"],[],{"google:suggestsubtypes":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]
+B: 
+D: [{"phrase":"claims intake actec systems"},{"phrase":"claims intake"},{"phrase":"claims intake specialist"},{"phrase":"claims intake center janesville wi"},{"phrase":"claims intake center"},{"phrase":"claims intake form"},{"phrase":"claims intake specialist remote jobs"},{"phrase":"claims intake jobs"}]
+### insurance claim intake
+G: ["insurance claim intake",["insurance claim intake jobs","insurance claim intake","insurance claim intake form","insurance claim amount"],[],{"google:suggestsubtypes":[[22,30],[22,30],[22,30],[512,650,390]]}]
+B: 
+D: [{"phrase":"insurance claims intake specialist"},{"phrase":"insurance claim interview questions"}]
+### automated fnol
+G: ["automated fnol",["automated fnol","what is a fnol","auto delete software"],[],{"google:suggestsubtypes":[[22,30],[512,650,390],[512,650,390]]}]
+B: 
+D: [{"phrase":"automatic folding machine"},{"phrase":"automatic folder type discovery"},{"phrase":"automated follow up system"},{"phrase":"automatic folding door"},{"phrase":"automatic folder"},{"phrase":"automatic folding mobility scooters uk"},{"phrase":"automatic folding umbrella"},{"phrase":"automatic folding mobility scooters australia"}]
+### fnol
+G: ["fnol",["fnol","fnol meaning","fnol progressive","fnol insurance","fnol remote jobs","fnol progressive text","fnol jobs","fnol report","fnol claims","fnol insurance jobs"],[],{"google:suggestsubtypes":[[512,433],[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]
+B: 
+D: [{"phrase":"fnol full form"},{"phrase":"fnol insurance meaning"},{"phrase":"fnol meaning"},{"phrase":"fnol claims"},{"phrase":"fnol in insurance"},{"phrase":"fnol actec systems"},{"phrase":"fnol olomouc"},{"phrase":"fnol uniqa"}]
+### insurance claims automation
+G: ["insurance claims automation",["insurance claims automation","insurance claims automation software","insurance claim automation ai","insurance claims processing automation","health insurance claims automation"],[],{"google:suggestsubtypes":[[22,30],[22,30],[22,30],[22,30],[22,30]]}]
+B: 
+D: [{"phrase":"insurance claims automation"},{"phrase":"insurance claims automation solutions"}]
+### claims intake automation
+G: ["claims intake automation",[]]
+B: 
+D: []
+### insurance claim automation
+G: ["insurance claim automation",["insurance claims automation","insurance claim automation ai","insurance claims automation software","insurance claim process automation","health insurance claims automation","insurance claim rate"],[],{"google:suggestsubtypes":[[22,30,10],[22,30],[22,30],[22,30],[22,30],[512,650,390]]}]
+B: 
+D: [{"phrase":"insurance claims automation"},{"phrase":"insurance claims automation solutions"}]
+### claims intake software
+G: ["claims intake software",[]]
+B: 
+D: []
+### fnol software
+G: ["fnol software",["fnol software","what is fnol","insite software cost"],[],{"google:suggestsubtypes":[[22,30],[512,650,390],[512,650,390]]}]
+B: 
+D: [{"phrase":"fnol software"}]
+### insurance document processing
+G: ["insurance document processing",["insurance document processing","insurance policy processing jobs","insurance policy processing clerk","insurance policy processing","insurance policy processing clerk jobs","insurance document processor","insurance document management system","insurance document management","insurance document management software","document processing fee"],[],{"google:suggestsubtypes":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[512,650,390]]}]
+B: 
+D: [{"phrase":"document processing for insurance companies"}]
+### how to automate insurance claims
+G: ["how to automate insurance claims",[]]
+B: 
+D: [{"phrase":"automated insurance claims processing"},{"phrase":"how to do insurance claims"},{"phrase":"how to work in insurance claims"},{"phrase":"how to make insurance claim"},{"phrase":"how to file an auto insurance claim"},{"phrase":"auto insurance get a claim"},{"phrase":"auto owners insurance claims process"},{"phrase":"auto repair insurance claims"}]

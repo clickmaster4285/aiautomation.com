@@ -50,7 +50,7 @@ export const healthcareAppointmentNoShowReduction: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'AI Workflow Automation',
   datePublished: '2026-12-16',
-  dateModified: '2026-12-16',
+  dateModified: '2026-12-22',
   readMinutes: 13,
   intro: [
     'A patient gets a reminder for a follow-up on Wednesday and replies: "Can’t make it, is Thursday possible?" The reply lands in a shared inbox that nobody checks until Wednesday afternoon. The slot passes empty, Thursday is full, and the record says no-show. The reminder was sent and delivered. It just was not connected to anything.',
@@ -434,7 +434,7 @@ export const healthcareAppointmentNoShowReduction: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Reducing no-shows depends less on the reminder than on what happens after it: captured replies, checked schedule updates, easy cancelling and rescheduling, released slots offered to the waitlist, and attendance measured instead of messages. Start with one appointment type, measure before and after, and expand what works.',
+          text: 'Reducing no-shows depends less on the reminder than on what happens after it: captured replies, checked schedule updates, easy cancelling and rescheduling, released slots offered to the waitlist, and attendance measured instead of messages. Start with one appointment type, measure before and after, and expand what works. If the appointment comes from a referral, the cancellation or no-show should also reopen the referral itself; our guide to [patient referral management automation](/blog/patient-referral-management-automation) shows how to keep the two in step.',
         },
         {
           type: 'callout',

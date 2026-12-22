@@ -154,7 +154,7 @@ const pillar: ServiceContent = {
         {
           title: 'Insurance and finance',
           columns: [
-            'First notice of loss intake, policy document requests, callback booking, routing to the right team',
+            'First notice of loss intake, policy document requests, callback booking, routing to the right team. See [claims intake automation for insurers](/blog/insurance-claims-intake-automation)',
             'Policy or CRM system, claims system, phone system',
             'Advice, claim decisions, payments and vulnerable customers',
           ],

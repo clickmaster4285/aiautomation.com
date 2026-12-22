@@ -170,7 +170,7 @@ export const roboticProcessAutomation: ServiceContent = {
         {
           title: 'HR onboarding and payroll changes',
           columns: [
-            'Creates accounts and records in several systems from the approved starter form, and enters approved payroll changes. See [AI HR automation](/products/ai-hr-recruitment/ai-hr-automation).',
+            'Creates accounts and records in several systems from the approved starter form, and enters approved payroll changes. See [AI HR automation](/products/ai-hr-recruitment/ai-hr-automation). In apps with no API, a bot can also read user and role screens for a [user access review](/blog/user-access-review-automation).',
             'Missing documents, access outside the role template, pay calculations and sign-off.',
           ],
         },

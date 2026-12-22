@@ -43,7 +43,7 @@ export const contractObligationTracking: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Data and Integration',
   datePublished: '2026-12-16',
-  dateModified: '2026-12-16',
+  dateModified: '2026-12-22',
   readMinutes: 13,
   intro: [
     'Most contract problems start after the signatures. A supplier sends a quarterly report late and nobody asks for it. An insurance certificate expires in a shared folder. A software agreement renews for another year because the notice had to arrive 90 days before the end date, and the only reminder was set for the end date itself.',
@@ -295,7 +295,7 @@ export const contractObligationTracking: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Extension options work the same way in reverse. The contract usually states the period in which the buyer can exercise the option. The US federal rule [FAR 17.204](' + FAR_17_204 + ') requires the contract to state it. Australian guidance warns that once a contract has expired, an unused option to extend cannot be exercised. Record option deadlines as obligations with owners, not as notes on the contract record.',
+          text: 'Extension options work the same way in reverse. The contract usually states the period in which the buyer can exercise the option. The US federal rule [FAR 17.204](' + FAR_17_204 + ') requires the contract to state it. Australian guidance warns that once a contract has expired, an unused option to extend cannot be exercised. Record option deadlines as obligations with owners, not as notes on the contract record. Change clauses carry notice periods too: under the US federal construction changes clause, costs incurred more than 20 days before the contractor gives written notice are not adjusted (except for defective specifications), which is why [tracking construction change orders](/blog/construction-change-order-automation) needs the same dated reminders.',
         },
       ],
     },

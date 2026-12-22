@@ -48,7 +48,7 @@ export const dataReconciliationBetweenSystems: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Data and Integration',
   datePublished: '2026-12-18',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-22',
   readMinutes: 14,
   intro: [
     'The sales team says a customer is active. The billing system says they canceled three weeks ago. Every run of the integration between the two shows as successful, and nobody can say when they started to disagree.',
@@ -135,7 +135,7 @@ export const dataReconciliationBetweenSystems: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Reconciling everything is expensive and noisy. Start with the system pairs where a difference costs money or trust, and with the few fields that matter. Typical first candidates are CRM and subscription billing (status, plan, seats, billing contact), an online store and the inventory system (stock available to sell, order status) and CRM and accounting (customer record and open balance). If the pair is a CRM and an ERP, the ownership decisions are covered in our [CRM and ERP integration guide](/blog/crm-erp-integration). For HR and identity systems, the people-and-access version of this problem is covered in our guide to [employee lifecycle automation](/blog/employee-lifecycle-automation).',
+          text: 'Reconciling everything is expensive and noisy. Start with the system pairs where a difference costs money or trust, and with the few fields that matter. Typical first candidates are CRM and subscription billing (status, plan, seats, billing contact), an online store and the inventory system (stock available to sell, order status) and CRM and accounting (customer record and open balance). If the pair is a CRM and an ERP, the ownership decisions are covered in our [CRM and ERP integration guide](/blog/crm-erp-integration). For HR and identity systems, the people-and-access version of this problem is covered in our guide to [employee lifecycle automation](/blog/employee-lifecycle-automation), and the scheduled check of who still holds what in our guide to [periodic access reviews](/blog/user-access-review-automation).',
         },
         {
           type: 'p',

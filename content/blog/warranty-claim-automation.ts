@@ -21,6 +21,7 @@
 // products; B2B warranties are contract terms: the article says so and gives no legal advice.
 // The worked example is fictional and labeled; figures, limits and roles are illustrative, not a client case or a
 // benchmark. No statistics, prices, durations, clients or results for Clickmasters. No links in FAQ answers.
+// Insurance claims (a different process) link to /blog/insurance-claims-intake-automation from the related-processes table (22 Dec 2026).
 import type { BlogArticle } from './types';
 
 const IMG = '/images/blog/warranty-claim-automation';
@@ -39,7 +40,7 @@ export const warrantyClaimAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-19',
-  dateModified: '2026-12-19',
+  dateModified: '2026-12-22',
   readMinutes: 14,
   intro: [
     'A dealer emails a warranty claim for a failed unit: three photos, a short fault description and no serial number. Someone asks for the serial. It arrives two days later, but the service report is missing, so someone asks again. Meanwhile nobody can say whether the unit is covered, the end customer calls the dealer, and the dealer calls you.',
@@ -71,6 +72,7 @@ export const warrantyClaimAutomation: BlogArticle = {
             ['Return of an unwanted item', 'Whether a purchase can come back under the return policy. See [ecommerce returns automation](/blog/ecommerce-returns-automation)'],
             ['Support ticket', 'Who should answer a question or problem, and how urgently. See [support ticket triage automation](/blog/support-ticket-triage-automation)'],
             ['Supplier recovery claim', 'Whether a supplier should reimburse warranty costs because its part caused the failure'],
+            ['Insurance claim', 'Whether an insurance policy responds to a reported loss, decided by the insurer’s adjusters. See [insurance claims intake from first notice of loss](/blog/insurance-claims-intake-automation)'],
           ],
         },
         {
@@ -281,6 +283,7 @@ export const warrantyClaimAutomation: BlogArticle = {
             '**Spare-part dispatch** for the customer or dealer to fit.',
             '**Refund or credit**, where your terms allow it.',
             '**A request for inspection or further evidence**, with the claim kept open.',
+            '**A nonconformance report** in your quality system when the returned unit shows a defect your own process caused, so the cause is investigated through [NCR and CAPA workflows](/blog/manufacturing-nonconformance-capa-automation) rather than only paid for.',
             '**Rejection**, after an authorized and documented decision.',
           ],
         },

@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-22",
+ "geo": "US",
+ "time": "today 5-y",
+ "groups": [
+  [
+   {
+    "keyword": "insurance claims automation",
+    "avg": 10.84,
+    "weeksNonZero": 63,
+    "weeks": 262
+   },
+   {
+    "keyword": "fnol automation",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "keyword": "insurance claims intake",
+    "avg": 1.25,
+    "weeksNonZero": 15,
+    "weeks": 262
+   },
+   {
+    "keyword": "claims intake automation",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "keyword": "insurance claims intake automation",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   }
+  ],
+  [
+   {
+    "keyword": "insurance claims automation",
+    "avg": 1.85,
+    "weeksNonZero": 63,
+    "weeks": 262
+   },
+   {
+    "keyword": "claims automation",
+    "avg": 8.32,
+    "weeksNonZero": 96,
+    "weeks": 262
+   },
+   {
+    "keyword": "insurance claims processing automation",
+    "avg": 0.03,
+    "weeksNonZero": 2,
+    "weeks": 262
+   },
+   {
+    "keyword": "fnol software",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "keyword": "first notice of loss",
+    "avg": 2.54,
+    "weeksNonZero": 122,
+    "weeks": 262
+   }
+  ],
+  [
+   {
+    "keyword": "insurance claims automation",
+    "avg": 6.21,
+    "weeksNonZero": 64,
+    "weeks": 262
+   },
+   {
+    "keyword": "fnol",
+    "avg": 4.95,
+    "weeksNonZero": 93,
+    "weeks": 262
+   },
+   {
+    "keyword": "claims intake",
+    "avg": 15.91,
+    "weeksNonZero": 185,
+    "weeks": 262
+   },
+   {
+    "keyword": "insurance document processing",
+    "avg": 3.91,
+    "weeksNonZero": 58,
+    "weeks": 262
+   },
+   {
+    "keyword": "claims processing automation",
+    "avg": 1.52,
+    "weeksNonZero": 26,
+    "weeks": 262
+   }
+  ]
+ ],
+ "related": {
+  "fnol": {
+   "topics": [],
+   "queries": [
+    [
+     "fnol insurance (100)",
+     "fnol claims (53)",
+     "fnol meaning (40)",
+     "fnol in insurance (33)",
+     "fnol insurance meaning (12)"
+    ],
+    [
+     "fnol insurance meaning (+350%)",
+     "fnol meaning (+140%)",
+     "fnol in insurance (+140%)",
+     "fnol claims (+90%)"
+    ]
+   ]
+  },
+  "insurance claims automation": {
+   "topics": [],
+   "queries": [
+    [
+     "automation of insurance claims (100)",
+     "insurance claims processing automation (30)",
+     "robotic process automation insurance claims (4)"
+    ],
+    [
+     "automation of insurance claims (+130%)"
+    ]
+   ]
+  },
+  "claims intake": {
+   "topics": [],
+   "queries": [
+    [
+     "medical claims intake coordinator (100)"
+    ],
+    [
+     "medical claims intake coordinator (Breakout)"
+    ]
+   ]
+  }
+ }
+}
