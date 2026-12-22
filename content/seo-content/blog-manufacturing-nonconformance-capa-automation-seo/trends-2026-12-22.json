@@ -1,0 +1,135 @@
+{
+ "date": "2026-12-22",
+ "geo": "US",
+ "time": "today 5-y",
+ "groups": [
+  [
+   {
+    "keyword": "corrective action",
+    "avg": 44.98,
+    "weeksNonZero": 262,
+    "weeks": 262
+   },
+   {
+    "keyword": "capa workflow",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "keyword": "capa automation",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "keyword": "nonconformance report automation",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "keyword": "corrective action management",
+    "avg": 4.03,
+    "weeksNonZero": 200,
+    "weeks": 262
+   }
+  ],
+  [
+   {
+    "keyword": "corrective action",
+    "avg": 44.98,
+    "weeksNonZero": 262,
+    "weeks": 262
+   },
+   {
+    "keyword": "nonconformance report",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "keyword": "nonconformance management",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "keyword": "capa software",
+    "avg": 0.5,
+    "weeksNonZero": 32,
+    "weeks": 262
+   },
+   {
+    "keyword": "ncr tracking",
+    "avg": 0.01,
+    "weeksNonZero": 1,
+    "weeks": 262
+   }
+  ],
+  [
+   {
+    "keyword": "corrective action",
+    "avg": 44.98,
+    "weeksNonZero": 262,
+    "weeks": 262
+   },
+   {
+    "keyword": "corrective and preventive action",
+    "avg": 0.29,
+    "weeksNonZero": 23,
+    "weeks": 262
+   },
+   {
+    "keyword": "capa process",
+    "avg": 0.24,
+    "weeksNonZero": 18,
+    "weeks": 262
+   },
+   {
+    "keyword": "quality management system",
+    "avg": 28.87,
+    "weeksNonZero": 262,
+    "weeks": 262
+   },
+   {
+    "keyword": "quality incident management",
+    "avg": 1.3,
+    "weeksNonZero": 70,
+    "weeks": 262
+   }
+  ]
+ ],
+ "related": {
+  "nonconformance report": {
+   "topics": [],
+   "queries": [
+    [],
+    []
+   ]
+  },
+  "capa process": {
+   "topics": [],
+   "queries": [
+    [],
+    []
+   ]
+  },
+  "corrective and preventive action": {
+   "topics": [],
+   "queries": [
+    [
+     "what is corrective action and preventive action (100)",
+     "capa corrective and preventive action (83)",
+     "corrective and preventive action plan (46)",
+     "difference between corrective and preventive action (28)",
+     "difference between corrective action and preventive action (28)",
+     "corrective and preventive action procedure (17)"
+    ],
+    [
+     "what is corrective action and preventive action (+190%)"
+    ]
+   ]
+  }
+ }
+}

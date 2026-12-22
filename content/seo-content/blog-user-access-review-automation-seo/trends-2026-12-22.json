@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-22",
+ "geo": "US",
+ "time": "today 5-y",
+ "groups": [
+  [
+   {
+    "keyword": "user access review",
+    "avg": 8.94,
+    "weeksNonZero": 223,
+    "weeks": 262
+   },
+   {
+    "keyword": "user access review automation",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "keyword": "access review automation",
+    "avg": 2.64,
+    "weeksNonZero": 64,
+    "weeks": 262
+   },
+   {
+    "keyword": "user access recertification",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "keyword": "access certification",
+    "avg": 23.47,
+    "weeksNonZero": 262,
+    "weeks": 262
+   }
+  ],
+  [
+   {
+    "keyword": "user access review",
+    "avg": 13.72,
+    "weeksNonZero": 223,
+    "weeks": 262
+   },
+   {
+    "keyword": "access recertification",
+    "avg": 1.32,
+    "weeksNonZero": 77,
+    "weeks": 262
+   },
+   {
+    "keyword": "periodic access review",
+    "avg": 0.46,
+    "weeksNonZero": 25,
+    "weeks": 262
+   },
+   {
+    "keyword": "privileged access review",
+    "avg": 0.9,
+    "weeksNonZero": 37,
+    "weeks": 262
+   },
+   {
+    "keyword": "user access review process",
+    "avg": 0.42,
+    "weeksNonZero": 27,
+    "weeks": 262
+   }
+  ],
+  [
+   {
+    "keyword": "user access review",
+    "avg": 0.38,
+    "weeksNonZero": 66,
+    "weeks": 262
+   },
+   {
+    "keyword": "access review",
+    "avg": 11.02,
+    "weeksNonZero": 262,
+    "weeks": 262
+   },
+   {
+    "keyword": "user entitlement review",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "keyword": "user access audit",
+    "avg": 0.02,
+    "weeksNonZero": 4,
+    "weeks": 262
+   },
+   {
+    "keyword": "user access review template",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   }
+  ]
+ ],
+ "related": {
+  "user access review": {
+   "topics": [],
+   "queries": [
+    [],
+    []
+   ]
+  },
+  "access certification": {
+   "topics": [],
+   "queries": [
+    [
+     "access control certification (100)",
+     "microsoft access certification (84)",
+     "microsoft access (83)",
+     "vascular access certification (37)",
+     "identity access management certification (34)",
+     "identity and access management certification (25)"
+    ],
+    []
+   ]
+  }
+ }
+}

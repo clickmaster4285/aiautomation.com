@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-22",
+ "geo": "US",
+ "time": "today 5-y",
+ "groups": [
+  [
+   {
+    "keyword": "expense reimbursement",
+    "avg": 23.18,
+    "weeksNonZero": 262,
+    "weeks": 262
+   },
+   {
+    "keyword": "employee expense reimbursement automation",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "keyword": "expense reimbursement workflow",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "keyword": "automated expense reimbursement",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "keyword": "expense reimbursement process",
+    "avg": 0.09,
+    "weeksNonZero": 8,
+    "weeks": 262
+   }
+  ],
+  [
+   {
+    "keyword": "expense reimbursement",
+    "avg": 23.18,
+    "weeksNonZero": 262,
+    "weeks": 262
+   },
+   {
+    "keyword": "expense report automation",
+    "avg": 0.34,
+    "weeksNonZero": 23,
+    "weeks": 262
+   },
+   {
+    "keyword": "expense approval workflow",
+    "avg": 0.11,
+    "weeksNonZero": 8,
+    "weeks": 262
+   },
+   {
+    "keyword": "expense management automation",
+    "avg": 2.08,
+    "weeksNonZero": 62,
+    "weeks": 262
+   },
+   {
+    "keyword": "reimbursement automation",
+    "avg": 1.33,
+    "weeksNonZero": 58,
+    "weeks": 262
+   }
+  ],
+  [
+   {
+    "keyword": "expense reimbursement",
+    "avg": 23.18,
+    "weeksNonZero": 262,
+    "weeks": 262
+   },
+   {
+    "keyword": "expense reimbursement software",
+    "avg": 0.61,
+    "weeksNonZero": 34,
+    "weeks": 262
+   },
+   {
+    "keyword": "expense reimbursement policy",
+    "avg": 1.38,
+    "weeksNonZero": 99,
+    "weeks": 262
+   },
+   {
+    "keyword": "employee reimbursement",
+    "avg": 23.98,
+    "weeksNonZero": 262,
+    "weeks": 262
+   },
+   {
+    "keyword": "duplicate expense",
+    "avg": 0.58,
+    "weeksNonZero": 37,
+    "weeks": 262
+   }
+  ]
+ ],
+ "related": {
+  "expense reimbursement": {
+   "topics": [],
+   "queries": [
+    [
+     "employee expense reimbursement (100)",
+     "travel expense reimbursement (84)",
+     "expense reimbursement policy (67)",
+     "expense reimbursement form (66)",
+     "expense reimbursement software (33)",
+     "moving expense reimbursement (25)",
+     "medical expense reimbursement plan (24)",
+     "expense reimbursement template (20)",
+     "1099 expense reimbursement (11)",
+     "travel expense reimbursement form (10)",
+     "irs expense reimbursement guidelines 2022 (3)",
+     "irs expense reimbursement guidelines 2023 (2)",
+     "los angeles expense reimbursement lawyer (1)"
+    ],
+    [
+     "irs expense reimbursement guidelines 2022 (Breakout)",
+     "irs expense reimbursement guidelines 2023 (Breakout)",
+     "los angeles expense reimbursement lawyer (Breakout)",
+     "expense reimbursement software (+140%)"
+    ]
+   ]
+  },
+  "expense report automation": {
+   "topics": [],
+   "queries": [
+    [],
+    []
+   ]
+  }
+ }
+}

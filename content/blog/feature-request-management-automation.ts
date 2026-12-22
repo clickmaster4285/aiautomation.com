@@ -1,20 +1,4 @@
-// content/blog/feature-request-management-automation.ts
-// Research, keyword ownership and sources: content/seo-content/blog-feature-request-management-automation-seo/
-// (README report and score, 02 competitors and SERP, 03 keywords, 06 evidence, 10 images).
-// Uniqueness gate (21 Dec 2026): no page or post targets feature requests or product feedback prioritization.
-// /blog/support-ticket-triage-automation has a "Feature request" category that routes to Product and stops there; this
-// post starts at that hand-off. /blog/saas-customer-health-score owns account risk scoring (health score, churn warning
-// signs, renewal risk); this post uses account context only to weigh product evidence. The SaaS industry page owns
-// "saas automation" and "customer success automation"; dashboard terms belong to the reporting solution and service.
-// Primary "feature request management automation": the US SERP for it (and "automated feature request tracking") is
-// feature-request guides plus Zapier/Make/Activepieces templates. "Product feedback analysis automation" returns general
-// customer-feedback and sentiment guides (HubSpot, Airtable), the intent the brief excludes, so it is a secondary term
-// used in the intro, meta and keywords. The brief proposed the slug product-feedback-analysis-automation; changed
-// before publication (owner: "up to you", 21 Dec 2026) so the URL matches the primary keyword. No redirect: never live.
-// Supports /services/data-and-integration, /services/custom-ai-development, /services/ai-reporting-automation.
-// Search volume and difficulty: unavailable (no keyword tool in session); nothing estimated.
-// Facts only from primary pages read 21 Dec 2026 and re-checked with curl (see 06-evidence.md). The worked example and
-// every score in it are fictional and labeled. No links in FAQ answers.
+
 import type { BlogArticle } from './types';
 
 const RICE = 'https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/';

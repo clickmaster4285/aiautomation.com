@@ -72,6 +72,7 @@ export const internalLinks = [
   { anchor: 'customer support automation', href: '/solutions/customer-support-automation', section: 'Patient Message Triage' },
   { anchor: 'AI chatbot software', href: '/products/ai-customer-support/ai-chatbot-software', section: 'Patient Message Triage' },
   { anchor: 'AI document processing software', href: '/products/ai-document-data-intelligence/ai-document-processing-software', section: 'Referral Intake Automation' },
+  { anchor: 'patient referral tracking from receipt to closed loop', href: '/blog/patient-referral-management-automation', section: 'Referral Intake Automation' },
   { anchor: 'document automation', href: '/solutions/document-automation', section: 'Patient Intake Automation' },
   { anchor: 'AI integration services', href: '/products/general-ai-automation/ai-integration-services', section: 'Connecting to Your Practice Systems' },
   { anchor: 'n8n', href: '/platforms/n8n-automation-services', section: 'Patient Data, Vendors and the Minimum Necessary Standard' },
@@ -275,7 +276,7 @@ export const aiHealthcareAutomation: ProductPageContent = {
       accentWords: 3,
       paragraphs: [
         'Referral intake automation is most useful for specialist practices receiving referrals by fax, email and portal. The workflow reads each referral into fields such as patient name, date of birth, referrer, reason and urgency marked by the referrer, matches it to an existing patient or prepares a new record, and puts it in a queue for staff to check. Nothing is matched or booked without a person confirming the patient is the right one.',
-        'The workflow also tracks what happens next: whether the patient was contacted, booked and seen, and whether the referrer was told. Referrals that stall are flagged. The reading step uses the same methods as our [AI document processing software](/products/ai-document-data-intelligence/ai-document-processing-software), with unclear fields sent to a person.',
+        'The workflow also tracks what happens next: whether the patient was contacted, booked and seen, and whether the referrer was told. Referrals that stall are flagged. The reading step uses the same methods as our [AI document processing software](/products/ai-document-data-intelligence/ai-document-processing-software), with unclear fields sent to a person. For the full lifecycle after intake, including statuses, owners, cancellations and updates to the referrer, see our guide to [patient referral tracking from receipt to closed loop](/blog/patient-referral-management-automation).',
       ],
       points: [
         { title: 'Every Format', description: 'Fax, email and portal referrals in one queue.' },

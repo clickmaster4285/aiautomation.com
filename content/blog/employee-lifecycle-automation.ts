@@ -22,6 +22,7 @@
 // HR/API-driven inbound provisioning, Microsoft 365 former-employee step 1 ("up to 24 hours"), Okta HR-driven
 // provisioning, SCIM RFC 7643/7644, NIST SP 800-53 AC-2/AC-5/AC-6. Re-check the Microsoft pages on any update.
 // This post's example (accounts payable clerk moving to payroll) is illustrative, not a client case.
+// Periodic reviews of existing access: /blog/user-access-review-automation (linked from the controls list, 22 Dec 2026).
 // No statistics, prices, durations, clients or results for Clickmasters. No links in FAQ answers. Not legal advice.
 import type { BlogArticle } from './types';
 
@@ -41,7 +42,7 @@ export const employeeLifecycleAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'AI Workflow Automation',
   datePublished: '2026-12-16',
-  dateModified: '2026-12-16',
+  dateModified: '2026-12-22',
   readMinutes: 13,
   intro: [
     'A new salesperson starts on Monday, but the laptop is still boxed and the CRM licence was never requested. A finance assistant moves to payroll and keeps the right to approve supplier payments. Someone leaves, and their file-sharing account stays active for months. Each problem starts the same way: HR changed a record, and the systems that depend on it did not follow.',
@@ -277,7 +278,7 @@ export const employeeLifecycleAutomation: BlogArticle = {
             '**Approval for elevated access:** admin rights, finance approvals and sensitive data need a named approver.',
             '**Expiry for temporary access:** cover, projects and handovers get an end date when granted.',
             '**Contractor limits:** an account end date from day one and narrower standard access.',
-            '**Periodic access reviews:** managers or app owners confirm that each person still needs what they have.',
+            '**Periodic access reviews:** managers or app owners confirm that each person still needs what they have. Our guide to [running access reviews across applications](/blog/user-access-review-automation) covers scope, reviewer tasks and checking that removals took effect.',
             '**Audit evidence:** for every change, the HR event, action, system, actor or service account, approver, time and verification result.',
             '**Reconciliation:** compare the HR system with the identity provider and key apps on a schedule to find orphaned accounts, active accounts with no current employee behind them.',
           ],

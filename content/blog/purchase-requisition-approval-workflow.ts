@@ -33,7 +33,7 @@ export const purchaseRequisitionApprovalWorkflow: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-16',
-  dateModified: '2026-12-16',
+  dateModified: '2026-12-22',
   readMinutes: 12,
   intro: [
     'A team lead emails finance asking for a new laptop. Finance replies asking which budget it comes from. The lead forwards the thread to their manager, who approves it from a phone two days later, but the approval sits in a reply nobody copied to purchasing. Meanwhile someone else orders the same laptop with a company card. Nobody did anything wrong. The request simply had no single place to live, no clear approver and no visible status.',
@@ -166,7 +166,7 @@ export const purchaseRequisitionApprovalWorkflow: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'No single matrix fits every organization. Thresholds depend on your size, your margins, your appetite for risk and how easy each approver is to reach. Give the matrix a named owner, usually the finance lead. Review it at least once a year, and whenever the business changes.',
+          text: 'No single matrix fits every organization. Thresholds depend on your size, your margins, your appetite for risk and how easy each approver is to reach. Give the matrix a named owner, usually the finance lead. Review it at least once a year, and whenever the business changes. The same pattern of roles, limits and delegates also routes [approvals for construction change orders](/blog/construction-change-order-automation), where the matrix has to include the owner’s approvers as well as your own.',
         },
       ],
     },

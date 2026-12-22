@@ -124,7 +124,7 @@ const pillar: ServiceContent = {
           columns: [
             'An employee submits a claim with receipts',
             'Employee, manager, finance; expense tool, accounting, payroll',
-            'Managers approve; finance checks anything outside policy',
+            'Managers approve; finance checks anything outside policy. See the full [expense reimbursement workflow](/blog/employee-expense-reimbursement-automation)',
           ],
         },
         {

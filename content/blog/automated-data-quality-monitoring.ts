@@ -40,7 +40,7 @@ export const automatedDataQualityMonitoring: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Data and Integration',
   datePublished: '2026-12-21',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-22',
   readMinutes: 18,
   intro: [
     'On Monday the revenue dashboard shows a customer as churned. Finance says the customer paid last week. The CRM says the account is active, the accounting platform has two customer records for the same company, and the reporting database last refreshed on Saturday night. Each system looks fine on its own. Together they produce a wrong number that reaches a leadership meeting before anyone notices.',
@@ -172,6 +172,10 @@ export const automatedDataQualityMonitoring: BlogArticle = {
             {
               type: 'p',
               text: 'Uniqueness covers duplicate customers, companies and contacts, and repeated transactions such as the same invoice imported twice. Exact matching on a stable key (tax ID, email, external ID, invoice number plus supplier) finds the clear cases. Near-duplicates need probabilistic or semantic matching that scores how similar two records are. The framework’s example is a school with “Fred Smith and Freddy Smith as separate records” for one student. The reverse also happens: two companies with almost the same name can be different legal entities. A similar name is a reason to review, never proof. How to match and merge safely is covered in our [CRM data quality](/blog/crm-data-quality-automation) guide, and repeated supplier invoices in our guide to [duplicate invoice detection](/blog/duplicate-invoice-detection-automation).',
+            },
+            {
+              type: 'p',
+              text: 'Operational records need the same rule. In manufacturing quality, for example, an inspector and an operator often report the same defect separately; matching on part, lot and characteristic within a time window links the two reports, as described in our guide to [nonconformance and CAPA workflow automation](/blog/manufacturing-nonconformance-capa-automation).',
             },
           ],
         },

@@ -65,7 +65,7 @@ export const vendorOnboardingAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-16',
-  dateModified: '2026-12-16',
+  dateModified: '2026-12-22',
   readMinutes: 16,
   intro: [
     'A department needs a new supplier by Friday. Someone emails the supplier for “your details”. A tax form and a bank letter come back as attachments. Accounts payable keys them into the ERP, and the first purchase order goes out. Nobody can say later who approved the supplier, which checks were done, or why there are now two records for the same company.',
@@ -444,7 +444,7 @@ export const vendorOnboardingAutomation: BlogArticle = {
       ],
     },
     {
-      heading: 'Vendor bank account change verification and payment controls',
+      heading: 'Bank details at onboarding and when they change',
       blocks: [
         {
           type: 'p',
@@ -470,7 +470,7 @@ export const vendorOnboardingAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'No model can establish who owns a bank account from a document alone. Ownership is confirmed by a person, through a channel you trust, or by a verification service designed for it. For how finance controls fit around automation more broadly, see [AI finance and accounting automation](/products/ai-finance-accounting).',
+          text: 'No model can establish who owns a bank account from a document alone. Ownership is confirmed by a person, through a channel you trust, or by a verification service designed for it. When an existing supplier asks to change its account, follow the full process in our guide to [vendor bank account change verification](/blog/vendor-bank-account-change-verification-automation). For how finance controls fit around automation more broadly, see [AI finance and accounting automation](/products/ai-finance-accounting).',
         },
       ],
     },
