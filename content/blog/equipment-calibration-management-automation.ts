@@ -47,7 +47,7 @@ export const equipmentCalibrationManagementAutomation: BlogArticle = {
   intro: [
     'Most calibration programs start as a spreadsheet of due dates. That works until something goes wrong. A gauge is used for two weeks after its due date because nobody checked. A certificate arrives from the lab and is filed without anyone reading the as-found results. Or a temperature probe fails calibration. Now the quality team must work out which batches it measured since it was last known to be good.',
     'At that point, the question is no longer “when is it due?” It is “can we trust the measurements this instrument made?” Answering it needs more than a reminder. Equipment records must link to calibration results. Calibration results must link to the production, inspection and test records that relied on them.',
-    'Equipment calibration management automation is a controlled process that connects those pieces: equipment records, calibration events, results, exceptions and authorized decisions. This guide is for US manufacturing, laboratory and quality leaders. It explains how the workflow runs, with most attention on what happens when an instrument is found out of tolerance. Automation manages records, reminders, routing and evidence. Qualified people remain responsible for technical assessments, acceptance decisions, impact assessments and return to service. This is general information about process design, not legal or metrology advice.',
+    'Equipment calibration management automation is a controlled process that connects those pieces: equipment records, calibration events, results, exceptions and authorized decisions. This guide is for US manufacturing, laboratory and quality leaders. It explains how the workflow runs. Most attention goes to what happens when an instrument is found out of tolerance. Automation manages records, reminders, routing and evidence. Qualified people remain responsible for technical assessments, acceptance decisions, impact assessments and return to service. This is general information about process design, not legal or metrology advice.',
   ],
   keyTakeaways: [
     'Calibration management is about **measurement validity**, not just due dates.',
@@ -167,11 +167,11 @@ export const equipmentCalibrationManagementAutomation: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'For each instrument, or each category, the organization defines the measurement range that matters and the accuracy needed for the intended use. It also sets the acceptance criteria, the calibration procedure and the interval. Where relevant, it adds environmental conditions, the reference standards to use, and whether calibration is done in-house or by an external laboratory.',
+              text: 'For each instrument or category, the company defines the range that matters. It also sets the accuracy needed for the intended use. It also sets the acceptance criteria, the calibration procedure and the interval. Where relevant, it adds environmental conditions and the reference standards to use. It also says whether calibration is done in-house or by an outside lab.',
             },
             {
               type: 'p',
-              text: 'Intervals should have a documented technical rationale. Inputs include manufacturer recommendations, how critical the measurement is, how heavily the instrument is used and its calibration history. There is no single interval that fits every instrument. ILAC publishes G24:2022, which gives “guidance on methods to determine and review the recalibration intervals of measuring equipment” ([ILAC](' +
+              text: 'Intervals should have a written technical reason. Inputs include manufacturer recommendations, how critical the measurement is, how heavily the instrument is used and its calibration history. There is no single interval that fits every instrument. ILAC publishes G24:2022, which gives “guidance on methods to determine and review the recalibration intervals of measuring equipment” ([ILAC](' +
                 ILAC_GUIDANCE +
                 ')). When an interval changes, record why and who approved it.',
             },
@@ -199,7 +199,7 @@ export const equipmentCalibrationManagementAutomation: BlogArticle = {
             },
             {
               type: 'p',
-              text: 'Reminders go to the equipment owner and the calibration coordinator, with escalation to a manager if an instrument goes overdue. A due-date extension, where your procedure allows one, needs a reason and an approver.',
+              text: 'Reminders go to the equipment owner and the calibration coordinator. If an instrument goes overdue, a manager is told. A due-date extension, where your procedure allows one, needs a reason and an approver.',
             },
           ],
         },
@@ -208,7 +208,7 @@ export const equipmentCalibrationManagementAutomation: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'When an instrument falls due, the workflow creates a calibration request. It records the equipment ID, the required procedure and the requested scope, such as the points or ranges to calibrate. For external work it also records the provider and the dispatch and expected return dates. It keeps the shipping or handover record, the service status and any follow-up.',
+              text: 'When an instrument falls due, the workflow creates a calibration request. It records the equipment ID and the required procedure. It also records the scope, such as the points or ranges to calibrate. For external work it also records the provider and the dispatch and expected return dates. It keeps the shipping or handover record, the service status and any follow-up.',
             },
             {
               type: 'p',
@@ -221,7 +221,7 @@ export const equipmentCalibrationManagementAutomation: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'Each certificate is attached to the correct equipment record. The workflow captures the certificate number, instrument identifier and serial number, and the calibration date. It also captures the provider, the procedure used, the reference standards, the results, the acceptance criteria, any limitations, the reviewer and the review status.',
+              text: 'Each certificate is attached to the correct equipment record. The workflow captures the certificate number, instrument identifier and serial number, and the calibration date. It also captures the provider, the procedure used and the reference standards. Then come the results, the acceptance criteria and any limitations. Last come the reviewer and the review status.',
             },
             {
               type: 'p',
@@ -245,7 +245,7 @@ export const equipmentCalibrationManagementAutomation: BlogArticle = {
             },
             {
               type: 'p',
-              text: 'The workflow checks that required fields are present, that results cover the required points, and that values are within the acceptance criteria. Missing or inconsistent values are flagged for the reviewer. The presence of a certificate does not prove the instrument is suitable for its intended use. A designated reviewer compares the results with the requirements and decides.',
+              text: 'The workflow checks that required fields are present and that results cover the required points. It also checks values against the acceptance criteria. Missing or inconsistent values are flagged for the reviewer. The presence of a certificate does not prove the instrument is suitable for its intended use. A designated reviewer compares the results with the requirements and decides.',
             },
           ],
         },
@@ -279,7 +279,7 @@ export const equipmentCalibrationManagementAutomation: BlogArticle = {
               type: 'figure',
               src: `${IMG}/oot-1920.webp`,
               srcSet: srcSet('oot'),
-              alt: 'Out-of-tolerance response: a timeline runs from the last acceptable result to the failed as-found result, and every batch, inspection, test or job that used the instrument in that lookback window is potentially affected. Seven steps follow: the reviewer records the failed result with as-found values, criteria and certificate; the equipment owner restricts use under the quarantine or do-not-use procedure; a workflow query finds the lookback window from the last acceptable calibration or check; a workflow query lists linked records as potentially affected, not yet judged; qualified people assess the impact by comparing the measurement need with the size of the error; authorized people decide disposition, corrective action and follow-up; and a designated person verifies recalibration and review before authorizing release. Potentially affected is not confirmed affected: a query can list every linked record, but only a documented technical assessment can say whether any result was wrong.',
+              alt: 'Out-of-tolerance response and lookback window for a failed instrument: a timeline runs from the last acceptable result to the failed as-found result, and every batch, inspection, test or job that used the instrument in that lookback window is potentially affected. Seven steps follow: the reviewer records the failed result with as-found values, criteria and certificate; the equipment owner restricts use under the quarantine or do-not-use procedure; a workflow query finds the lookback window from the last acceptable calibration or check; a workflow query lists linked records as potentially affected, not yet judged; qualified people assess the impact by comparing the measurement need with the size of the error; authorized people decide disposition, corrective action and follow-up; and a designated person verifies recalibration and review before authorizing release. Potentially affected is not confirmed affected: a query can list every linked record, but only a documented technical assessment can say whether any result was wrong.',
               width: 1920,
               height: 2687,
             },
@@ -302,7 +302,7 @@ export const equipmentCalibrationManagementAutomation: BlogArticle = {
             },
             {
               type: 'p',
-              text: 'The workflow can do steps 1 to 7 quickly and consistently. It holds the links between the instrument and the records it touched. It cannot decide whether those earlier measurements were valid. That depends on the size of the error, the tolerance each measurement needed and the risk of the product or test. Qualified people decide it, and an authorized person decides any product action. AI does not make product-release, safety or quality decisions.',
+              text: 'The workflow can do steps 1 to 7 quickly and consistently. It holds the links between the instrument and the records it touched. It cannot decide whether those earlier measurements were valid. That depends on the size of the error and the tolerance each measurement needed. It also depends on the risk of the product or test. Qualified people decide it, and an authorized person decides any product action. AI does not make product-release, safety or quality decisions.',
             },
           ],
         },
@@ -327,7 +327,7 @@ export const equipmentCalibrationManagementAutomation: BlogArticle = {
             },
             {
               type: 'p',
-              text: 'With those links, “what did this probe measure since March?” becomes a query instead of a week of searching. Keep the two outcomes distinct. The query returns **potentially affected** work: everything the instrument touched in the window. **Confirmed affected** product is what remains after qualified people have assessed it. Often that is far fewer records, and sometimes none. When product is affected, the investigation can continue in a nonconformance and CAPA process like the one in our guide to [CAPA workflow automation](/blog/manufacturing-nonconformance-capa-automation).',
+              text: 'With those links, “what did this probe measure since March?” becomes a query instead of a week of searching. Keep the two outcomes distinct. The query returns **potentially affected** work: everything the instrument touched in the window. **Confirmed affected** product is what remains after qualified people have assessed it. Often that is far fewer records, and sometimes none. If product is affected, the investigation can move into a nonconformance and CAPA process. See our guide to [CAPA workflow automation](/blog/manufacturing-nonconformance-capa-automation).',
             },
           ],
         },
@@ -336,7 +336,7 @@ export const equipmentCalibrationManagementAutomation: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'Repair or adjustment creates a new event in the equipment history. It does not overwrite the failed calibration. The sequence is a repair request, a work assignment, repair documentation, a recalibration request, new results, certificate review and, finally, authorized return-to-service approval. Repairs handled by maintenance can run as ordinary jobs, as in our guide to [field service work order automation](/blog/field-service-work-order-automation).',
+              text: 'Repair or adjustment creates a new event in the equipment history. It does not overwrite the failed calibration. First come a repair request, a work assignment and repair records. Then come a recalibration request, new results and certificate review. Last comes approval to return to service. Repairs handled by maintenance can run as ordinary jobs, as in our guide to [field service work order automation](/blog/field-service-work-order-automation).',
             },
             {
               type: 'p',
@@ -439,15 +439,15 @@ export const equipmentCalibrationManagementAutomation: BlogArticle = {
             '**The failed result.** A hypothetical maker of coated metal parts sends temperature probe TP-0412 for its annual calibration. The probe monitors curing oven 2, and its acceptance criterion is ±1.0 °C. The lab’s as-found result at 180 °C is 2.4 °C low. The as-left result, after adjustment, is within criteria.',
             '**Status and restriction.** The certificate is matched to TP-0412 by serial number. The reviewer confirms the failed as-found value and records it. Under the company’s procedure the status becomes out of tolerance. A spare, in-calibration probe is fitted, and TP-0412 is tagged do-not-use.',
             '**The lookback window.** The previous acceptable point is not the last annual calibration. It is the in-house check against a reference thermometer three months ago, which passed. The window runs from that check to today.',
-            '**Linked records.** Because oven batch records carry the probe ID, the query returns 38 batches cured in the window, with their recorded oven temperatures. These are listed as potentially affected.',
+            '**Linked records.** Oven batch records carry the probe ID. So the query returns 38 batches cured in the window, with their recorded oven temperatures. These are listed as potentially affected.',
             '**Impact assessment.** The quality engineer and the process engineer compare the error with the process window. With the probe reading 2.4 °C low, the real temperature was higher than recorded. For 31 batches, the corrected temperature is still inside the cure window. Seven batches ran near the top of the window. Those are placed on hold, and retained samples are tested under the company’s procedure.',
-            '**Decision and corrective action.** After testing, the quality manager decides the disposition of the seven held batches and records it. Corrective actions are assigned: shorten the in-house check from quarterly to monthly for this probe type, and review the drift history of similar probes.',
+            '**Decision and corrective action.** After testing, the quality manager decides the disposition of the seven held batches and records it. Two corrective actions are assigned. The in-house check for this probe type moves from quarterly to monthly. The drift history of similar probes is reviewed.',
             '**Recalibration and return to service.** The adjusted probe’s as-left results are reviewed and accepted. The metrology lead, the designated person, authorizes return to service. The history now shows the failed calibration, the investigation, the decisions and the release, each with a name and date.',
           ],
         },
         {
           type: 'p',
-          text: 'The workflow found the 38 batches in minutes. Deciding that 31 were fine and seven needed testing was a technical judgment by qualified people, and so was the final disposition.',
+          text: 'The workflow found the 38 batches in minutes. Deciding that 31 were fine and seven needed testing was a technical judgment. Qualified people made it, and they made the final disposition too.',
         },
         {
           type: 'table',
@@ -496,7 +496,7 @@ export const equipmentCalibrationManagementAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'An AI summary of a failed certificate is a convenience, not a record. It must keep a link to the original certificate and values, because the reviewer, an auditor or a customer may need the source. Store the summary beside the original and label it as generated. Our [AI workflow automation](/services/ai-workflow-automation) service builds these supporting steps: certificate intake, document extraction, administrative validation, exception routing and report preparation. It does not make technical acceptance decisions.',
+          text: 'An AI summary of a failed certificate is a convenience, not a record. It must keep a link to the original certificate and values. The reviewer, an auditor or a customer may need the source. Store the summary beside the original and label it as generated. Our [AI workflow automation](/services/ai-workflow-automation) service builds these support steps. They are certificate intake, document extraction, admin checks, exception routing and report preparation. It does not make technical acceptance decisions.',
         },
       ],
     },
@@ -653,7 +653,7 @@ export const equipmentCalibrationManagementAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Effective equipment calibration management connects five things: reliable equipment records, correct due dates, complete calibration evidence, reviewed results and a controlled response when something fails. Automation keeps those connections intact. People make the technical decisions.',
+          text: 'Good equipment calibration management links five things. They are reliable equipment records, correct due dates and complete evidence. They also include reviewed results and a controlled response when something fails. Automation keeps those connections intact. People make the technical decisions.',
         },
         {
           type: 'p',
@@ -661,7 +661,7 @@ export const equipmentCalibrationManagementAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Clickmasters AI Automation is part of Clickmasters, which was founded in 2022 and has delivered 1,000+ projects across its business. Those are company facts, not calibration-specific results, and we do not provide calibration or metrology services. If you would like a second view of the workflow around them, our [free automation audit](/free-automation-audit) is a 30-minute call with no obligation. We map one workflow with you and give you a straight answer on what to automate first.',
+          text: 'Clickmasters AI Automation is part of Clickmasters, which was founded in 2022 and has delivered 1,000+ projects across its business. Those are company facts, not calibration-specific results, and we do not provide calibration or metrology services. For a second view of the workflow around them, our [free automation audit](/free-automation-audit) is a 30-minute call with no obligation. We map one workflow with you and give you a straight answer on what to automate first.',
         },
       ],
     },
@@ -710,7 +710,7 @@ export const equipmentCalibrationManagementAutomation: BlogArticle = {
     {
       question: 'Can AI extract information from calibration certificates?',
       answer:
-        'Yes. OCR and AI can read fields such as certificate number, serial number, dates and results. Extracted values still need validation against the equipment record and review by a person, and AI should not decide whether results are acceptable.',
+        'Yes. OCR and AI can read fields such as certificate number, serial number, dates and results. Extracted values still need checking against the equipment record and review by a person. AI should not decide whether results pass.',
     },
     {
       question: 'How often should measuring equipment be calibrated?',
