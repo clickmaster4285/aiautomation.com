@@ -49,7 +49,7 @@ export const b2bLeadRouting: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Growth Automation',
   datePublished: '2026-12-16',
-  dateModified: '2026-12-16',
+  dateModified: '2026-12-22',
   readMinutes: 20,
   intro: [
     'A demo request arrives on a Friday afternoon. The form creates a new lead and the rotation gives it to the next rep in the list. That rep is on leave. The company is already a customer, and its account manager never hears about the request. On Monday a second rep spots the lead in a report and emails the prospect, an hour after the account manager has called them about something else.',
@@ -426,7 +426,7 @@ export const b2bLeadRouting: BlogArticle = {
         },
         {
           type: 'p',
-          text: '**Automated lead reassignment** should be the last step, not the first. Remind the owner, then escalate to a manager, then reassign. Limit the number of times a lead can move, so it does not bounce around the team. Keep the original owner and the reason on the record. Never reassign an existing account’s lead automatically: a manager should decide.',
+          text: '**Automated lead reassignment** should be the last step, not the first. Remind the owner, then escalate to a manager, then reassign. Limit the number of times a lead can move, so it does not bounce around the team. Keep the original owner and the reason on the record. Never reassign an existing account’s lead automatically: a manager should decide. That history matters later too, because [sales commission automation](/blog/sales-commission-automation) credits deals by owner, and an unrecorded reassignment becomes a commission dispute.',
         },
       ],
     },

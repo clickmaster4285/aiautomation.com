@@ -36,7 +36,7 @@ export const quoteApprovalWorkflow: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Growth Automation',
   datePublished: '2026-12-21',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-22',
   readMinutes: 15,
   intro: [
     'A rep builds a quote at list price. The customer asks for 20% off and 90-day payment terms. The rep messages a manager, who says "fine" in chat. Finance hears about the margin a week later. Meanwhile the rep edits the quote twice, and the version the customer signs has a discount nobody approved and terms nobody checked.',
@@ -240,7 +240,7 @@ export const quoteApprovalWorkflow: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Customer acceptance is the buyer’s decision, not yours. When it arrives, the workflow updates the opportunity and records the accepted version. It starts contract preparation where needed, creates the order or delivery handoff, and updates billing or ERP records. The approval and acceptance history stay together. Contract duties after signature are a separate job: see [contract obligation tracking](/blog/contract-obligation-tracking). The post-sale handoff is covered in [customer onboarding automation](/blog/customer-onboarding-automation).',
+          text: 'Customer acceptance is the buyer’s decision, not yours. When it arrives, the workflow updates the opportunity and records the accepted version. It starts contract preparation where needed, creates the order or delivery handoff, and updates billing or ERP records. The approval and acceptance history stay together. Contract duties after signature are a separate job: see [contract obligation tracking](/blog/contract-obligation-tracking). The post-sale handoff is covered in [customer onboarding automation](/blog/customer-onboarding-automation). The approved discount also feeds commissions: see [sales commission automation](/blog/sales-commission-automation) for how eligibility checks use it.',
         },
       ],
     },
