@@ -53,7 +53,7 @@ export const sharedInboxAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'AI Workflow Automation',
   datePublished: '2026-12-19',
-  dateModified: '2026-12-19',
+  dateModified: '2026-12-23',
   readMinutes: 15,
   intro: [
     'A customer emails orders@ to change a delivery date. Two people read it. One assumes the other will handle it, the other forwards it to the warehouse, and the warehouse replies to the forward. Three days later the customer calls to ask why the order shipped on the old date. Every person did something. Nobody owned it.',
@@ -238,7 +238,7 @@ export const sharedInboxAutomation: BlogArticle = {
         {
           type: 'callout',
           title: 'Keep the original',
-          text: 'Store a link to the original message, its attachments and the extracted values side by side. When someone asks why the order changed, the answer is the email, not the model’s summary of it.',
+          text: 'Store a link to the original message, its attachments and the extracted values side by side. When someone asks why the order changed, the answer is the email, not the model’s summary of it. What happens after an order change is classified, from matching the order to updating the warehouse, is covered in our guide to [changing accepted sales orders](/blog/sales-order-change-management-automation).',
         },
       ],
     },

@@ -31,7 +31,7 @@ export const monthEndCloseProcessAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-21',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-23',
   readMinutes: 16,
   intro: [
     'On the third working day of the month, the controller is still waiting. Two bank accounts are not reconciled because a payment processor report is missing. An accrual journal sits in someone’s inbox for approval. The sales figures in the management pack do not match the general ledger, and nobody knows which one is right. Each task on the close checklist may already be partly automated, yet the close as a whole still runs on email and memory.',
@@ -132,7 +132,7 @@ export const monthEndCloseProcessAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'The pattern is the same at every stage: automation prepares and checks, a person decides. Nothing in this list lets software approve a journal, accept an estimate or sign off the close.',
+          text: 'The pattern is the same at every stage: automation prepares and checks, a person decides. Nothing in this list lets software approve a journal, accept an estimate or sign off the close. For consumer brands, one of those estimates is the trade promotion accrual; comparing it with the deductions actually accepted against each promotion is covered in our guide to [trade promotion deductions](/blog/trade-promotion-deduction-automation).',
         },
       ],
     },

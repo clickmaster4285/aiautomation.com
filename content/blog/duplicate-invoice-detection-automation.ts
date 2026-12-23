@@ -50,7 +50,7 @@ export const duplicateInvoiceDetectionAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-16',
-  dateModified: '2026-12-16',
+  dateModified: '2026-12-23',
   readMinutes: 17,
   intro: [
     'A supplier emails an invoice to accounts payable. A week later, with no payment yet, they upload the same invoice to your supplier portal. Someone keys the first copy as “INV-20417” and the second as “20417”. The accounting system compares invoice numbers, sees two different values, and lets both through. Both get approved. Both get paid.',
@@ -369,7 +369,7 @@ export const duplicateInvoiceDetectionAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Keep a register of cleared pairs. When a reviewer confirms two invoices are both legitimate, store the pair, the reason and the reviewer. The check should not flag that pair again unless something new appears, such as a changed amount or new bank details. For recurring charges, compare against the agreed schedule: a contract or obligation register makes this much easier, as our guide to [contract obligation tracking](/blog/contract-obligation-tracking) explains.',
+          text: 'Keep a register of cleared pairs. When a reviewer confirms two invoices are both legitimate, store the pair, the reason and the reviewer. The check should not flag that pair again unless something new appears, such as a changed amount or new bank details. For recurring charges, compare against the agreed schedule: a contract or obligation register makes this much easier, as our guide to [contract obligation tracking](/blog/contract-obligation-tracking) explains. Carrier bills are a special case: the same lane and amount can repeat every week, so the deciding key is the carrier and PRO number, as our guide to [auditing freight invoices before payment](/blog/freight-invoice-audit-automation) shows.',
         },
       ],
     },

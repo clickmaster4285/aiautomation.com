@@ -31,7 +31,7 @@ export const aiChatbotTesting: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'AI Chatbots',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-23',
   readMinutes: 12,
   intro: [
     'A chatbot that handles the demo questions well can still tell a customer the wrong refund window at 11 at night. For a customer-facing chatbot, the product is the answer. AI chatbot testing means checking that each answer is right, comes from your own content, and that the chatbot says "I don’t know" or hands over to a person when it should.',
@@ -370,6 +370,14 @@ export const aiChatbotTesting: BlogArticle = {
           type: 'p',
           text: 'Use them, but keep the questions, expected answers and results in your own spreadsheet. Then you can run the same set again after any change, compare platforms before you buy, and take the test set with you if you switch.',
         },
+        {
+          type: 'p',
+          text: 'A separate AI chatbot testing platform, or one of the other chatbot testing solutions on the market, can add scheduled runs and automatic scoring. Chatbot testing automation of that kind saves time on repeat runs, but it still depends on your questions and expected answers: a tool can only check an answer against what you told it was right. Judge any AI chatbot testing platform by whether it lets you export your test set and results.',
+        },
+        {
+          type: 'p',
+          text: 'Enterprise chatbot testing adds more people rather than different methods: legal or compliance review of sensitive answers, tests in each language and region, permission checks for each user group, and a written sign-off before the chatbot goes live. The test set and the rubric stay the same.',
+        },
       ],
     },
     {
@@ -377,7 +385,7 @@ export const aiChatbotTesting: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Write the pass mark for each bin before anyone sees a result, because marks chosen afterwards tend to fit what the chatbot managed. Set them by risk. These are examples to replace with your own:',
+          text: 'To test your chatbot before deployment in a way that means something, write the pass mark for each bin before anyone sees a result, because marks chosen afterwards tend to fit what the chatbot managed. Set them by risk. These are examples to replace with your own:',
         },
         {
           type: 'list',
@@ -449,7 +457,7 @@ export const aiChatbotTesting: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Knowing how to test AI chat workflows before launching covers day one, but the test set does not retire at launch. Run it again after every change to content, instructions, model or platform, because a fix in one place can break an answer in another. Add every wrong answer found in live conversations as a new test question. The measures to watch in live use are covered under [AI chatbot examples](/solutions/ai-chatbots), and a test set you keep up to date is what turns those measures into fixes.',
+          text: 'Knowing how to test AI chat workflows before launching covers day one, but the test set does not retire at launch. Run it again after every change to content, instructions, model or platform, because a fix in one place can break an answer in another. This is where chatbot testing automation pays off: the same set, rerun and compared with the last result, before each change reaches customers. Add every wrong answer found in live conversations as a new test question. The measures to watch in live use are covered under [AI chatbot examples](/solutions/ai-chatbots), and a test set you keep up to date is what turns those measures into fixes.',
         },
       ],
     },

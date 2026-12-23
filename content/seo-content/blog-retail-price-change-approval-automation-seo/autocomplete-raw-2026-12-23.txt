@@ -1,0 +1,80 @@
+### retail price change approval workflow
+G: ["retail price change approval workflow",[]]
+YT: ["retail price change approval workflow",[]]
+DDG: ["retail price change approval workflow",["approval workflow software pricing","workflow for approval process","what is an approval workflow","approval workflow in business central","invoice approval workflow software pricing","purchase order approval workflow","item approval workflow in business central","approval workflow setup in business central"]]
+### retail price change
+G: ["retail price change",["what is price change in retail","sale.price change","retail price increase","retail price increase calculator","retail price adjustment","retail price increase 2025","retail price increase 2026","retail price increase notice to customers","retail.price adjustment.policy","retail price index change"],[],{"google:suggestsubtypes":[[22,30,10],[22,30,10],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30,10],[22,30]]}]
+YT: ["retail price change",[]]
+DDG: ["retail price change",["retail price change","retail price change reports","real price change","xbox hardware retail price changes","usps retail price change","retail price index changes"]]
+### price change approval
+G: ["price change approval",["price change approval","price increase approval letter","price increase approval","reason upgrade price"],[],{"google:suggestsubtypes":[[22,30],[22,30],[22,30],[512,650,390]]}]
+YT: ["price change approval",[]]
+DDG: ["price change approval",[]]
+### price change process
+G: ["price change process",["price change process","price adjustment process","cost change process ofwat","cost change process","cost change process guidance","price adjustment process a level","cost change process consultation","price adjustment process economics","price increase process","how much does it cost to make change"],[],{"google:suggestsubtypes":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[512,650,390]]}]
+YT: ["price change process",["meesho price change process"],[],{"google:suggestsubtypes":[[22,30]]}]
+DDG: ["price change process",["price change process"]]
+### price change management
+G: ["price change management",["price change management","value change management","cost change management","price increase management","change control price","price pritchett change management","change price control from s to v sap","change price control from v to s","price control change tcode in sap","change price control sap"],[],{"google:suggestsubtypes":[[22,30],[22,30],[22,30],[22,30],[22,30,10],[22,30],[22,30],[22,30],[22,30],[22,30]]}]
+YT: ["price change management",[]]
+DDG: []
+### retail pricing automation
+G: ["retail pricing automation",[]]
+YT: ["retail pricing automation",[]]
+DDG: ["retail pricing automation",["retail price automation"]]
+### retail price management
+G: ["retail price management",["retail price management","retail price management software","resale price management","retail cost management","what is price control in retail","oracle retail price management","oracle retail price management documentation","retail management for dummies","price list management software","price list management"],[],{"google:suggestsubtypes":[[512],[22,30],[22,30],[22,30],[22,30,10],[22,30],[22,30],[22,30],[22,30],[22,30]]}]
+YT: ["retail price management",[]]
+DDG: ["retail price management",["retail price management","retail print management","oracle retail price management","oracle retail price management documentation","retail management system software price"]]
+### pricing approval workflow
+G: ["pricing approval workflow",["pricing approval workflow","pricing approval process","sap pricing approval workflow"],[],{"google:suggestsubtypes":[[22,30],[22,30],[22,30]]}]
+YT: ["pricing approval workflow",[]]
+DDG: ["pricing approval workflow",["pricing approval workflow","approval workflow software pricing","invoice approval workflow software pricing"]]
+### price approval process
+G: ["price approval process",["price approval process","cost approval process"],[],{"google:suggestsubtypes":[[22,30],[22,30]]}]
+YT: ["price approval process",[]]
+DDG: ["price approval process",["price approval process","price increase approval process","apac regional special price approval process"]]
+### pos price update
+G: ["pos price update",[]]
+YT: ["pos price update",[]]
+DDG: ["pos price update",["sap po price update","sap mass update po price"]]
+### price synchronization
+G: ["price synchronization",["stock price synchronization","sym prices"],[],{"google:suggestsubtypes":[[22,30],[512,650,390]]}]
+YT: ["price synchronization",[]]
+DDG: ["price synchronization",["dg synchronization panel price","cbg cgd synchronization scheme price"]]
+### multi store pricing
+G: ["multi store pricing",["multi storage price","what is multiple product pricing"],[],{"google:suggestsubtypes":[[22,30],[512,650,390]]}]
+YT: ["multi store pricing",[]]
+DDG: ["multi store pricing",["quickbooks multi store pos pricing"]]
+### pricing governance
+G: ["pricing governance",["pricing governance","pricing governance framework","pricing governance meaning","pricing governance deutsch","transfer pricing governance","watsonx governance pricing","box governance pricing","identity governance pricing","purview governance pricing","rencore governance pricing"],[],{"google:suggestsubtypes":[[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]
+YT: ["pricing governance",[]]
+DDG: ["pricing governance",["pricing governance","pricing governance framework","watsonx governance pricing","entra governance pricing","insurance pricing governance","id governance pricing","rencore governance pricing","identity governance pricing"]]
+### markdown approval
+G: ["markdown approval",["markdown approvals power automate","markdown approvals","approvals markdown support","microsoft approvals markdown","teams approval markdown","difference between markdown and markup","difference between markup and markdown margin","what is markup and markdown"],[],{"google:suggestsubtypes":[[22,30],[22,30],[22,30],[22,30],[22,30],[512,650,390],[512,650,390],[512,650,390]]}]
+YT: ["markdown approval",[]]
+DDG: ["markdown approval",["markdown approval details","markdown approvals power automate","markdown approval","markdown approval automation - power apps","power automate approval markdown","power automate approval markdown table","teams approval markdown","markdown supported approval details"]]
+### price change request
+G: ["price change request",["price change request form","price change request","price change request letter","price increase request letter to customer","price increase request letter","price adjustment request","price adjustment request costco","price increase request","price increase request letter format","price adjustment request nordstrom"],[],{"google:suggestsubtypes":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]
+YT: ["price change request",[]]
+DDG: ["price change request",["price change request form","price change request","hypermax-oman change price request - v2","amazon price change refund request","hypermax-oman change price request-v1"]]
+### how to change prices in pos
+G: ["how to change prices in pos",["how to change price in pos","how to change price in clover pos system","how to change prices on pos system","how to change price of postage on vinted","how to change price on poshmark","how to change prices on square pos","how to change prices on toast pos","how to change postage price on ebay","how to change shipping price on poshmark","how to change postage price on depop"],[],{"google:suggestsubtypes":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]
+YT: ["how to change prices in pos",["how to change price in pos","how to change postage price on vinted"],[],{"google:suggestsubtypes":[[22,30],[22,30]]}]
+DDG: ["how to change prices in pos",["how to change prices in post it in opera","posh oil change prices","postalmate how to change prices","how often do postage prices change","how to change currency in square pos","how to change start pos in gd","how much does a pos cost","pos store pricing plan"]]
+### price change notification
+G: ["price change notification",["price change notification","price change notification amazon","price change notification letter sample","price change notification template","price drop notification","price increase notification","price drop notification amazon","price increase notification letter","price increase notification law uk","price increase notification to customers"],[],{"google:suggestsubtypes":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]
+YT: ["price change notification",["price drop notification"],[],{"google:suggestsubtypes":[[22,30]]}]
+DDG: ["price change notification",["price change notification","price exchange notification","amazon price change notification"]]
+### price change audit
+G: ["price change audit",["lpg price change","price change log report in sap","how much does an audit cost","how much should an audit cost"],[],{"google:suggestsubtypes":[[22,30,10],[22,30],[512,650,390],[512,650,390]]}]
+YT: ["price change audit",[]]
+DDG: ["price change audit",["mr price auditor change"]]
+### retail price change software
+G: ["retail price change software",[]]
+YT: ["retail price change software",[]]
+DDG: ["retail price change software",["new retail software pricing","retail price change reports","retail pricing program software","store retail software pricing","price calculation software for retail","management retail software pricing","pricing software for retail industry","retail systems software pricing"]]
+### price management software retail
+G: ["price management software retail",["retail price management software","what is retail pricing"],[],{"google:suggestsubtypes":[[22,30],[512,650,390]]}]
+YT: ["price management software retail",[]]
+DDG: ["price management software retail",["retail management system software price","retail store management software","retail business management software pricing","retail management system software pricing","retail property management software pricing","price monitoring retail software","retail pricing program software","pricing software for retail industry"]]

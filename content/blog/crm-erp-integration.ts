@@ -32,11 +32,11 @@ export const crmErpIntegration: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Data and Integration',
   datePublished: '2026-12-11',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-23',
   readMinutes: 13,
   intro: [
     'Sales lives in the CRM, whether that is a classic system or an [AI CRM](/products/ai-sales-crm/ai-crm-software). Orders, stock, invoices and payments live in the ERP or the accounting system. When the two do not talk, people fill the gap by hand: a won deal is retyped as a sales order, a salesperson emails finance to ask whether a customer has paid, and a customer’s new address reaches one system but not the other.',
-    'CRM ERP integration closes that gap by keeping the records both systems need in step automatically. Most guides stop at the benefits. This one covers the decisions that make or break the project: which system owns each piece of data, how records are matched, whether changes flow one way or both, how quickly they need to arrive, the ways to connect the two, and how to plan for the day a sync fails.',
+    'CRM ERP integration closes that gap by keeping the records both systems need in step automatically. Most guides stop at the benefits. This one shows how to integrate CRM with ERP in practice and covers the decisions that make or break the project: which system owns each piece of data, how records are matched, whether changes flow one way or both, how quickly they need to arrive, the ways to connect the two, and how to plan for the day a sync fails.',
   ],
   keyTakeaways: [
     'Give **every field one owner**: usually the CRM for contacts, deals and quotes, and the ERP for products, prices, stock, orders, invoices and payments.',
@@ -60,7 +60,7 @@ export const crmErpIntegration: BlogArticle = {
         {
           type: 'callout',
           title: 'ERP CRM integration or CRM ERP integration?',
-          text: 'Both names describe the same work. Teams that start from the back office, such as finance or an ERP vendor, tend to say ERP CRM integration; sales teams tend to put the CRM first. The order of the words does not decide which system leads. The field map in the next section does: each field gets one owner, whatever you call the project.',
+          text: 'Both names describe the same work. Teams that start from the back office, such as finance or an ERP vendor, tend to say ERP CRM integration or ERP integration with CRM; sales teams tend to put the CRM first. The order of the words does not decide which system leads. The field map in the next section does: each field gets one owner, whatever you call the project.',
         },
         {
           type: 'callout',
@@ -117,7 +117,7 @@ export const crmErpIntegration: BlogArticle = {
         {
           type: 'list',
           items: [
-            '**Customer:** legal name, billing address, tax or VAT number where needed, and the ERP customer number if the customer already exists.',
+            '**Customer:** legal name, billing address, tax or VAT number where needed, and the ERP customer number if the customer already exists. Later changes to these fields, such as a new legal name, should go through a [controlled customer master change request](/blog/customer-master-data-change-automation), not a sync overwrite.',
             '**Order lines:** product codes that exist in the ERP price list, quantities, and any discount within the limits finance has agreed.',
             '**Terms:** currency, payment terms, and the delivery date or contract start date.',
             '**People:** the salesperson, and whoever approved any exception to price or terms.',
@@ -129,7 +129,7 @@ export const crmErpIntegration: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Changes after the order exists are where many CRM to ERP setups go wrong. Once the ERP has the order, the ERP owns it. A salesperson editing quantities on a won deal should not silently change an order the warehouse is already picking. Send amendments and cancellations as requests that someone on the ERP side accepts, and show the result in the CRM. What comes back from the ERP is mostly read-only: order status, delivery, invoices and payments.',
+          text: 'Changes after the order exists are where many CRM to ERP setups go wrong. Once the ERP has the order, the ERP owns it. A salesperson editing quantities on a won deal should not silently change an order the warehouse is already picking. Send amendments and cancellations as requests that someone on the ERP side accepts, and show the result in the CRM. Our guide to [sales order change management](/blog/sales-order-change-management-automation) explains how each amendment is checked against the order’s fulfillment state before it is applied. What comes back from the ERP is mostly read-only: order status, delivery, invoices and payments.',
         },
       ],
     },
@@ -247,6 +247,10 @@ export const crmErpIntegration: BlogArticle = {
           height: 2789,
         },
         {
+          type: 'p',
+          text: 'Whether you integrate CRM with ERP on an automation platform, through middleware or in code, the order of work is the same. Skipping the early steps is what turns a quick connection into months of clean-up.',
+        },
+        {
           type: 'list',
           ordered: true,
           items: [
@@ -274,7 +278,7 @@ export const crmErpIntegration: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'The ERP CRM integration described here is the practical part most growing businesses need: a reliable link between the CRM and the back office they already use. That is what our [data integration services](/services/data-and-integration) cover: field maps, matching, sync rules, monitoring and alerts, built on a platform or in code. If you also want AI to read from or write to these systems, see [AI integration services](/products/general-ai-automation/ai-integration-services), and our guide to an [AI assistant connected to your CRM and ERP](/blog/ai-assistant-connected-to-company-data).',
+          text: 'The ERP CRM integration described here is the practical part most growing businesses need: a reliable ERP integration with CRM, linking the sales system to the back office they already use. If you only need to integrate CRM with ERP systems you already run, an implementation partner is usually more than the job requires. That is what our [data integration services](/services/data-and-integration) cover: field maps, matching, sync rules, monitoring and alerts, built on a platform or in code. If you also want AI to read from or write to these systems, see [AI integration services](/products/general-ai-automation/ai-integration-services), and our guide to an [AI assistant connected to your CRM and ERP](/blog/ai-assistant-connected-to-company-data).',
         },
       ],
     },

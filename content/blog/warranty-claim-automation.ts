@@ -40,7 +40,7 @@ export const warrantyClaimAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-19',
-  dateModified: '2026-12-22',
+  dateModified: '2026-12-23',
   readMinutes: 14,
   intro: [
     'A dealer emails a warranty claim for a failed unit: three photos, a short fault description and no serial number. Someone asks for the serial. It arrives two days later, but the service report is missing, so someone asks again. Meanwhile nobody can say whether the unit is covered, the end customer calls the dealer, and the dealer calls you.',
@@ -284,6 +284,7 @@ export const warrantyClaimAutomation: BlogArticle = {
             '**Refund or credit**, where your terms allow it.',
             '**A request for inspection or further evidence**, with the claim kept open.',
             '**A nonconformance report** in your quality system when the returned unit shows a defect your own process caused, so the cause is investigated through [NCR and CAPA workflows](/blog/manufacturing-nonconformance-capa-automation) rather than only paid for.',
+            '**A supplier corrective action request** when a supplied part caused the failure, so the supplier removes the cause as well as paying for it. See [supplier corrective action request automation](/blog/supplier-quality-incident-scar-automation).',
             '**Rejection**, after an authorized and documented decision.',
           ],
         },

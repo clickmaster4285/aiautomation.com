@@ -38,7 +38,7 @@ export const customerOnboardingAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Growth Automation',
   datePublished: '2026-12-15',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-23',
   readMinutes: 12,
   intro: [
     'The deal is signed and everyone is pleased. Then the new customer waits a week for a welcome email, fills in a form that asks for details they already gave the salesperson, and meets an account manager who has not seen the proposal. Nothing went badly wrong. It just took longer than it should and felt disorganized, at the moment the customer is deciding whether they chose well.',
@@ -142,6 +142,10 @@ export const customerOnboardingAutomation: BlogArticle = {
             ['Folder and workspace creation from templates', 'A summary of a long intake for the account manager', 'Relationship conversations, kickoff and problem calls'],
             ['Scheduling links and calendar invites', 'Payment follow-up drafted for finance to send', 'Decisions to pause or cancel onboarding'],
           ],
+        },
+        {
+          type: 'p',
+          text: 'Credit terms set at onboarding are not permanent. Once the account is running, its limit should be reviewed when payment behavior or order volume changes; see our guide to [customer credit limit review automation](/blog/customer-credit-limit-review-automation).',
         },
         {
           type: 'p',

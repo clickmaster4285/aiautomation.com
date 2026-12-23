@@ -35,7 +35,7 @@ export const chargebackDisputeAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'AI Workflow Automation',
   datePublished: '2026-12-19',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-23',
   readMinutes: 14,
   intro: [
     'A customer tells their bank they never received an order. The bank reverses the payment, your processor takes the money and a fee from your balance, and a clock starts. Somewhere in your store, shipping system and help desk is the evidence that settles the question: a tracking record, a delivery photo, an email in which the customer thanked you for the parcel. Whether anyone finds it, attaches the right pieces and responds before the deadline is mostly a matter of process.',
@@ -63,7 +63,7 @@ export const chargebackDisputeAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Chargebacks are related to returns but are a different process. A return starts with the customer asking you; a chargeback starts with the customer asking their bank. How returns, refunds and exchanges should run is covered in our guide to [ecommerce returns automation](/blog/ecommerce-returns-automation), and the refund step itself, including the dispute check before any money moves, in our guide to [customer refund automation](/blog/customer-refund-automation).',
+          text: 'Chargebacks are related to returns but are a different process. A return starts with the customer asking you; a chargeback starts with the customer asking their bank. How returns, refunds and exchanges should run is covered in our guide to [ecommerce returns automation](/blog/ecommerce-returns-automation), and the refund step itself, including the dispute check before any money moves, in our guide to [customer refund automation](/blog/customer-refund-automation). In retail and wholesale, the word chargeback is also used for amounts a retailer deducts from a supplier’s payment; that supplier-side process is covered in our guide to [trade promotion deductions](/blog/trade-promotion-deduction-automation).',
         },
       ],
     },
@@ -115,7 +115,7 @@ export const chargebackDisputeAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Before building anything, check what your processor does on its own, because a custom workflow must not fight it:',
+          text: 'Before building any payment dispute automation, check what your processor does on its own, because a custom workflow must not fight it:',
         },
         {
           type: 'list',
@@ -134,6 +134,10 @@ export const chargebackDisputeAutomation: BlogArticle = {
     {
       heading: 'The chargeback dispute automation workflow, step by step',
       blocks: [
+        {
+          type: 'p',
+          text: 'Payment dispute automation is mostly dispute tracking done reliably: one case per dispute, one deadline, one owner and one record of what was sent. The twelve steps below build that case and keep it moving until the outcome is recorded.',
+        },
         {
           type: 'figure',
           src: `${IMG}/workflow-1920.webp`,
@@ -322,6 +326,10 @@ export const chargebackDisputeAutomation: BlogArticle = {
     {
       heading: 'Metrics that show whether it works',
       blocks: [
+        {
+          type: 'p',
+          text: 'Good dispute tracking makes these numbers easy to produce, because every case already carries its dates, reason, decision and outcome. If a metric needs a manual count, the payment dispute automation is not recording enough.',
+        },
         {
           type: 'table',
           caption: 'Chargeback dispute automation metrics',

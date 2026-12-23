@@ -36,11 +36,11 @@ export const supplierStatementReconciliationAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-19',
-  dateModified: '2026-12-19',
+  dateModified: '2026-12-23',
   readMinutes: 14,
   intro: [
     'A supplier’s month-end statement says you owe $18,740. Your accounts payable ledger says $12,315. Nobody on either side is necessarily wrong. A payment may still be on its way, an invoice may be sitting unopened in a mailbox, and a credit note may never have reached you. Or there may be a keying error, a duplicate or an invoice you rejected that the supplier still expects you to pay.',
-    'Supplier statement reconciliation, often called vendor statement reconciliation in the US, is the check that finds out which. Supplier statement reconciliation automation does the reading and matching for you: it extracts the statement lines, pulls your ledger as of the same date, pairs the items and sorts every difference by cause. People then query the supplier, correct what needs correcting and sign off. This guide shows how to build it, where AI helps, and the one rule that matters most: a statement is never a reason to pay.',
+    'Supplier statement reconciliation, often called vendor statement reconciliation in the US, is the check that finds out which. Supplier statement reconciliation automation, also searched as vendor statement reconciliation automation, does the reading and matching for you: it extracts the statement lines, pulls your ledger as of the same date, pairs the items and sorts every difference by cause. People then query the supplier, correct what needs correcting and sign off. This guide shows how to build it, where AI helps, and the one rule that matters most: a statement is never a reason to pay.',
   ],
   keyTakeaways: [
     'Reconcile **the supplier’s view to your ledger as of the same date**, item by item, not just the two balances.',
@@ -115,7 +115,7 @@ export const supplierStatementReconciliationAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'You do not need to reconcile every supplier every month. A risk-based list is usually enough:',
+          text: 'You do not need to reconcile every supplier every month. Supplier reconciliation pays off most where errors are likely or expensive, so a risk-based list is usually enough:',
         },
         {
           type: 'list',
@@ -437,7 +437,31 @@ export const supplierStatementReconciliationAutomation: BlogArticle = {
       ],
     },
     {
-      heading: 'When to automate, and when a spreadsheet is enough',
+      heading: 'Choosing supplier statement reconciliation software',
+      blocks: [
+        {
+          type: 'p',
+          text: 'Statement matching may already be part of your ERP or accounts payable platform, or you may be looking at standalone supplier statement reconciliation software. Whichever you consider, or whether you build the workflow on the systems you already run, judge a supplier statement reconciliation tool on what it does with the hard cases, not on its match rate in a demo:',
+        },
+        {
+          type: 'list',
+          items: [
+            '**Reads any statement layout:** PDFs, spreadsheets and portal exports, with every extracted line linked back to the page it came from.',
+            '**Uses an as-of date:** pulls your vendor ledger at the statement date, not today, so timing differences are not reported as errors.',
+            '**Shows its matching rules:** exact, normalized and suggested matches are labeled, and a person confirms the suggestions.',
+            '**Classifies every difference:** timing, missing invoice, unrecorded credit, amount difference, duplicate or dispute, each with an owner.',
+            '**Never pays from a statement:** missing invoices go back through normal intake, and new bank details trigger a verification step.',
+            '**Keeps the evidence:** the statement, the ledger extract, the matches and the sign-off are filed together for audit.',
+          ],
+        },
+        {
+          type: 'p',
+          text: 'Automated supplier statement reconciliation that fails these tests only moves the work: analysts end up re-checking matches they cannot see the reasons for. Supplier reconciliation is useful because it explains every difference, so the tool has to make those explanations visible.',
+        },
+      ],
+    },
+    {
+      heading: 'When supplier statement reconciliation automation is worth it',
       blocks: [
         {
           type: 'p',
@@ -445,7 +469,7 @@ export const supplierStatementReconciliationAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'It is premature when invoice numbers are entered inconsistently, the vendor master has duplicates, nobody owns the differences, or statements are rarely received at all. Fix those first. And if you reconcile a handful of suppliers a month with clean statements, a well-built spreadsheet with a normalized reference column may be all you need.',
+          text: 'It is premature when invoice numbers are entered inconsistently, the vendor master has duplicates, nobody owns the differences, or statements are rarely received at all. Fix those first. And if you reconcile a handful of suppliers a month with clean statements, a well-built spreadsheet with a normalized reference column may be all you need until volume justifies automated statement reconciliation.',
         },
       ],
     },
@@ -454,7 +478,7 @@ export const supplierStatementReconciliationAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Supplier statement reconciliation is a check on your whole payables process from the outside. Done well, it finds the invoice nobody received, the credit nobody posted and the payment the supplier never applied, before they turn into reminders, holds or overpayments. Automation does the reading and matching; people decide what to correct, query or pay. More finance workflows are on our [AI automation for finance and accounting](/industries/ai-automation-for-finance-accounting) page.',
+          text: 'Supplier statement reconciliation is a check on your whole payables process from the outside. Automated supplier statement reconciliation makes it routine instead of a year-end scramble. Done well, it finds the invoice nobody received, the credit nobody posted and the payment the supplier never applied, before they turn into reminders, holds or overpayments. Automation does the reading and matching; people decide what to correct, query or pay. More finance workflows are on our [AI automation for finance and accounting](/industries/ai-automation-for-finance-accounting) page.',
         },
         {
           type: 'callout',

@@ -36,7 +36,7 @@ export const quoteApprovalWorkflow: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Growth Automation',
   datePublished: '2026-12-21',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-23',
   readMinutes: 15,
   intro: [
     'A rep builds a quote at list price. The customer asks for 20% off and 90-day payment terms. The rep messages a manager, who says "fine" in chat. Finance hears about the margin a week later. Meanwhile the rep edits the quote twice, and the version the customer signs has a discount nobody approved and terms nobody checked.',
@@ -103,7 +103,7 @@ export const quoteApprovalWorkflow: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Before anything is routed, rules check the quote. Customer details must be complete, product codes valid and quantities sensible. Prices must come from the current price list, in one currency, with the right tax treatment where it applies. There must be no duplicate or conflicting open quote for the same deal. Payment terms, delivery terms and an expiry date must be present.',
+          text: 'Before anything is routed, rules check the quote. Customer details must be complete, product codes valid and quantities sensible. Prices must come from the current price list, in one currency, with the right tax treatment where it applies. There must be no duplicate or conflicting open quote for the same deal. Payment terms, delivery terms and an expiry date must be present. Changing the list price itself is a separate process; for stores and online shops, see our guide to [retail price change approval automation](/blog/retail-price-change-approval-automation).',
         },
         {
           type: 'p',
@@ -240,7 +240,7 @@ export const quoteApprovalWorkflow: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Customer acceptance is the buyer’s decision, not yours. When it arrives, the workflow updates the opportunity and records the accepted version. It starts contract preparation where needed, creates the order or delivery handoff, and updates billing or ERP records. The approval and acceptance history stay together. Contract duties after signature are a separate job: see [contract obligation tracking](/blog/contract-obligation-tracking). The post-sale handoff is covered in [customer onboarding automation](/blog/customer-onboarding-automation).',
+          text: 'Customer acceptance is the buyer’s decision, not yours. When it arrives, the workflow updates the opportunity and records the accepted version. It starts contract preparation where needed, creates the order or delivery handoff, and updates billing or ERP records. The approval and acceptance history stay together. Contract duties after signature are a separate job: see [contract obligation tracking](/blog/contract-obligation-tracking). The post-sale handoff is covered in [customer onboarding automation](/blog/customer-onboarding-automation). The approved discount also feeds commissions: see [sales commission automation](/blog/sales-commission-automation) for how eligibility checks use it.',
         },
       ],
     },
@@ -326,7 +326,7 @@ export const quoteApprovalWorkflow: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Not every business uses all of these, and no integration should be assumed to work out of the box: it depends on your platforms, APIs, permissions and data quality. Many CRMs include approvals on some plans. HubSpot, for example, offered quote approvals with Revenue Hub Professional or Enterprise when we checked in December 2026. Our [sales automation](/solutions/sales-automation) page compares what HubSpot, Salesforce and others include. Whatever the tools, build in these safeguards:',
+          text: 'Not every business uses all of these, and no integration should be assumed to work out of the box: it depends on your platforms, APIs, permissions and data quality. Many CRMs include approvals on some plans. HubSpot, for example, offered quote approvals with Revenue Hub Professional or Enterprise when we checked in December 2026. Our [sales automation](/solutions/sales-automation) page compares what HubSpot, Salesforce and others include. A large quote can also push a customer past its credit limit; that check belongs to finance, and our guide to [customer credit limit review automation](/blog/customer-credit-limit-review-automation) covers it. Whatever the tools, build in these safeguards:',
         },
         {
           type: 'list',

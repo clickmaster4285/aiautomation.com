@@ -31,10 +31,10 @@ export const howToAutomateABusinessProcess: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-23',
   readMinutes: 14,
   intro: [
-    'Most guides on how to automate a business process list the steps in the abstract: identify, map, choose a tool, build, test, monitor. The steps are right, but they skip the parts that decide whether the automation still works three months later: who owns it, what happens to the odd cases, how it was tested, and who hears about it when it breaks.',
+    'Most guides on how to automate a business process list the steps in the abstract: identify, map, choose a tool, build, test, monitor. The steps are right, but most advice on how to automate processes skips the parts that decide whether the automation still works three months later: who owns it, what happens to the odd cases, how it was tested, and who hears about it when it breaks.',
     'This guide takes one process and carries it through every step, written for a small team without an IT department. The example is **new client onboarding at a 12-person accounting or consulting firm**. It is an illustration, not a client case, and the tools are named generically ("your e-signature tool", "your CRM") so you can swap in your own. If you are working out how to automate business processes more widely, the same steps apply to any process that crosses a few people and a few apps.',
   ],
   keyTakeaways: [
@@ -51,7 +51,7 @@ export const howToAutomateABusinessProcess: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'To automate a business process, write down how it really runs today, agree what "done" looks like and who owns it, cut the steps that add nothing, turn the rest into rules with named owners for the exceptions, build it in small tested pieces, run it alongside the old way, then monitor it and hand it over. These are the steps to automate a business process in the order they pay off:',
+          text: 'To automate a business process, write down how it really runs today, agree what "done" looks like and who owns it, cut the steps that add nothing, turn the rest into rules with named owners for the exceptions, build it in small tested pieces, run it alongside the old way, then monitor it and hand it over. These are the steps to automate a business process in the order they pay off, and they hold whether you automate your business processes one at a time or several in a year:',
         },
         {
           type: 'list',
@@ -495,9 +495,10 @@ export const howToAutomateABusinessProcess: BlogArticle = {
         {
           type: 'list',
           items: [
-            'If you now know how to automate business processes but would rather not do it alone, you can [have us automate it for you](/services/business-process-automation), starting with one process.',
+            'If you now know how to automate business processes but would rather not automate your business processes alone, you can [have us automate it for you](/services/business-process-automation), starting with one process.',
             'Running a firm like the one in the example? See [automation for professional services firms](/industries/ai-automation-for-professional-services) and our page for [accounting firms](/industries/ai-automation-for-finance-accounting).',
-            'Not sure which process to start with? A [free automation audit](/free-automation-audit) maps one workflow and shows where the time goes.',
+            'Not sure which process to start with? A [free automation audit](/free-automation-audit) maps one workflow and shows where the time goes, before you automate your business processes more widely.',
+            'Comparing approaches first? [BPA vs RPA vs workflow automation](/blog/bpa-vs-rpa-vs-workflow-automation) explains how to automate processes that touch systems with and without an API.',
           ],
         },
       ],

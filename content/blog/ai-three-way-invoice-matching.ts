@@ -53,7 +53,7 @@ export const aiThreeWayInvoiceMatching: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-16',
-  dateModified: '2026-12-16',
+  dateModified: '2026-12-23',
   readMinutes: 16,
   intro: [
     'A supplier invoice arrives for 80 cartons. The purchase order is for 200 cartons at the agreed price, so it looks fine. But only 170 cartons have been received, and 120 of those were already billed on an earlier invoice. Only 50 cartons are received and not yet billed. Checking the invoice against the PO alone would pay for 30 cartons nobody has received.',
@@ -443,7 +443,7 @@ export const aiThreeWayInvoiceMatching: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'The arithmetic is simple and must be exact: 98 hoses at $42.00 is $4,116, so the invoice line is $84 too high. AI helped with step 5 and step 8 only. Every decision about money was made by a rule or a named person.',
+          text: 'The arithmetic is simple and must be exact: 98 hoses at $42.00 is $4,116, so the invoice line is $84 too high. AI helped with step 5 and step 8 only. Every decision about money was made by a rule or a named person. Freight billed by the supplier is checked here against the delivery terms. Invoices from the carrier itself need a different check against rates, fuel and accessorial evidence, covered in our [freight invoice audit guide](/blog/freight-invoice-audit-automation).',
         },
       ],
     },

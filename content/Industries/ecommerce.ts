@@ -124,7 +124,7 @@ export const ecommerce: ServiceContent = {
         {
           title: 'Product catalogue',
           columns: [
-            'Descriptions and attributes drafted, missing fields checked before publishing, listings prepared and marketplace content kept in step where the channel allows.',
+            'Descriptions and attributes drafted, missing fields checked before publishing, listings prepared and marketplace content kept in step where the channel allows. Price changes follow their own route: see [retail price change approval automation](/blog/retail-price-change-approval-automation).',
             'Reviewing every AI draft before it goes live, especially safety, size and material details.',
           ],
         },

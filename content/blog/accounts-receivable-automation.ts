@@ -57,7 +57,7 @@ export const accountsReceivableAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'AI Workflow Automation',
   datePublished: '2026-12-17',
-  dateModified: '2026-12-17',
+  dateModified: '2026-12-23',
   readMinutes: 16,
   intro: [
     'Most guides to accounts receivable automation stop at reminder emails. Reminders matter, but they are only one part of the process. An invoice is created, delivered, tracked and chased. The customer replies and pays, and the payment has to be matched to the right invoice and reconciled before anyone can report on it.',
@@ -82,7 +82,7 @@ export const accountsReceivableAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'It is wider than invoicing. Invoicing produces and sends the bill. Receivables work starts when the bill leaves and ends when the cash is applied and reconciled. It is also the mirror of accounts payable: AR is money customers owe you, AP is money you owe suppliers, covered in our guides to [three-way invoice matching](/blog/ai-three-way-invoice-matching) and [duplicate invoice detection](/blog/duplicate-invoice-detection-automation).',
+          text: 'It is wider than invoicing. Invoicing produces and sends the bill. Receivables work starts when the bill leaves and ends when the cash is applied and reconciled. It is also the input many commission plans wait for: when a plan pays on cash received, [sales commission automation](/blog/sales-commission-automation) depends on the payment being applied to the right invoice. It is also the mirror of accounts payable: AR is money customers owe you, AP is money you owe suppliers, covered in our guides to [three-way invoice matching](/blog/ai-three-way-invoice-matching) and [duplicate invoice detection](/blog/duplicate-invoice-detection-automation).',
         },
         {
           type: 'p',
@@ -328,6 +328,10 @@ export const accountsReceivableAutomation: BlogArticle = {
           type: 'p',
           text: 'AI should never approve a write-off, change contract terms, grant credit or decide a dispute. Those are financial and commercial decisions, and they need a named person and a record.',
         },
+        {
+          type: 'p',
+          text: 'Brands that sell through retailers and distributors also see promotional deductions: billbacks, allowances and promoted-price claims taken from their payments. Checking those against the promotion that was actually approved is its own workflow, covered in our guide to [trade promotion deductions](/blog/trade-promotion-deduction-automation).',
+        },
       ],
     },
     {
@@ -396,6 +400,10 @@ export const accountsReceivableAutomation: BlogArticle = {
             ['Credit limits and terms', '', '', 'Always'],
             ['Reconciliation', 'Prepare and match', '', 'Sign-off'],
           ],
+        },
+        {
+          type: 'p',
+          text: 'People keep the decision on credit limits, but the review behind it can be prepared automatically: aging, exposure, open orders and the policy rules a customer has failed, gathered into one packet. Our guide to [customer credit limit review automation](/blog/customer-credit-limit-review-automation) explains how.',
         },
       ],
     },
