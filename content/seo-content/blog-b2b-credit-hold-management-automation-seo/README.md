@@ -1,6 +1,6 @@
 # /blog/b2b-credit-hold-management-automation: report (23 Dec 2026)
 
-Status: built and verified on the local production build. Not committed or deployed.
+Status: built and verified on the local production build. Committed beec118 and pushed; not yet deployed.
 
 ## Page
 
