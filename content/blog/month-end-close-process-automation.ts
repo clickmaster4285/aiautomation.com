@@ -248,7 +248,7 @@ export const monthEndCloseProcessAutomation: BlogArticle = {
             },
             {
               type: 'p',
-              text: 'An exception that is carried forward should reappear next month automatically, so it is never quietly forgotten.',
+              text: 'An exception that is carried forward should reappear next month automatically, so it is never quietly forgotten. Customer payments that cannot be matched to invoices follow the same path; our guide to [unapplied cash](/blog/unapplied-cash-management-automation) shows how to classify, own and clear them before the close.',
             },
           ],
         },

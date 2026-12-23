@@ -349,7 +349,7 @@ export const customerCreditLimitReviewAutomation: BlogArticle = {
               type: 'list',
               items: [
                 '**Duplicate customer records** split one customer’s exposure across two accounts, so neither looks large.',
-                '**Unapplied cash** makes a customer look further behind than it is. Matching payments quickly fixes this; see [accounts receivable automation](/blog/accounts-receivable-automation) for how payment application works.',
+                '**Unapplied cash** makes a customer look further behind than it is. Matching payments quickly fixes this; see [accounts receivable automation](/blog/accounts-receivable-automation) for how payment application works, and [clearing unapplied cash](/blog/unapplied-cash-management-automation) for the payments that cannot be matched straight away.',
                 '**Disputed invoices** can make a reliable payer look late. Show them separately, so the reviewer can tell a service dispute from a credit problem.',
                 '**Stale transactions,** such as cancelled orders still marked open, inflate exposure.',
                 '**Currency** differences matter for customers billed in several currencies. Convert at a documented rate and date.',

@@ -148,7 +148,7 @@ export const accountsReceivableAutomation: BlogArticle = {
             '**Chasing invoices that are already paid.** The payment arrived yesterday but has not been applied, so the reminder goes out anyway. It annoys a customer who did the right thing.',
             '**Replies lost in personal inboxes.** “We paid on Friday” or “the PO number is wrong” sits with whoever sent the reminder, and the next reminder goes out regardless.',
             '**Payments that arrive without a usable reference.** One transfer covers three invoices, or the reference is a customer’s own PO number. Someone has to work it out by hand.',
-            '**Unapplied cash.** Money sits in the bank but not against invoices. The aging report then overstates what customers owe.',
+            '**Unapplied cash.** Money sits in the bank but not against invoices. The aging report then overstates what customers owe. How to investigate and clear those items is covered in our guide to [unapplied cash management](/blog/unapplied-cash-management-automation).',
             '**Reports built by hand.** Aging is exported and reworked in a spreadsheet each week, so nobody trusts which version is current.',
           ],
         },
