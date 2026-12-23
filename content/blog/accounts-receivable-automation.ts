@@ -403,7 +403,7 @@ export const accountsReceivableAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'People keep the decision on credit limits, but the review behind it can be prepared automatically: aging, exposure, open orders and the policy rules a customer has failed, gathered into one packet. Our guide to [customer credit limit review automation](/blog/customer-credit-limit-review-automation) explains how.',
+          text: 'People keep the decision on credit limits, but the review behind it can be prepared automatically: aging, exposure, open orders and the policy rules a customer has failed, gathered into one packet. Our guide to [customer credit limit review automation](/blog/customer-credit-limit-review-automation) explains how. When an order is already blocked, [releasing it from credit hold](/blog/b2b-credit-hold-management-automation) is a separate, approval-controlled workflow.',
         },
       ],
     },

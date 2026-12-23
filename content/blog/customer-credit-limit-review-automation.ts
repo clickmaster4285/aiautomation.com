@@ -2,8 +2,9 @@
 // Research, keyword ownership and sources: content/seo-content/blog-customer-credit-limit-review-automation-seo/
 // (README report and score, 02 competitors and SERP, 03 keywords with autocomplete and Trends data, 06 evidence, 10 images).
 // Owns "customer credit limit review" (+ customer credit limit review automation, credit limit approval workflow,
-// customer credit exposure, credit hold release, credit limit increase and reduction requests, temporary credit limits,
-// periodic and event-triggered credit reviews). Existing B2B accounts only. Boundaries: invoice to cash, reminders and
+// customer credit exposure, credit limit increase and reduction requests, temporary credit limits,
+// periodic and event-triggered credit reviews). Existing B2B accounts only. Boundaries: the blocked-order workflow (hold
+// reasons, release approval, ERP release verification) belongs to /blog/b2b-credit-hold-management-automation; invoice to cash, reminders and
 // cash application belong to /blog/accounts-receivable-automation; new-customer setup to
 // /blog/customer-onboarding-automation; quote and purchase approvals to their own posts. Link to them, do not repeat them.
 // Not a software review: Clickmasters builds workflows and integrations; it has no credit-management product and no
@@ -364,7 +365,7 @@ export const customerCreditLimitReviewAutomation: BlogArticle = {
               type: 'p',
               text: 'Exposure monitoring usually runs through the ERP’s credit check on each order. Dynamics 365, for example, has blocking rules for days overdue, overdue amount, expired credit limits and credit limit used. When an order “increases the amount of the credit limit used above the percentage, the order is placed on hold” ([Microsoft Learn](' +
                 D365_HOLDS +
-                ')). Releasing a held order is a credit decision. The release, the person who made it and the reason belong in the same log as limit changes, because a pattern of releases is itself a review trigger.',
+                ')). Releasing a held order is a credit decision. The release, the person who made it and the reason belong in the same log as limit changes, because a pattern of releases is itself a review trigger. The day-to-day work of investigating a blocked order, routing it to an authorized approver and confirming the ERP release is covered in our guide to [managing sales orders on credit hold](/blog/b2b-credit-hold-management-automation).',
             },
           ],
         },
