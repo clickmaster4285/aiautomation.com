@@ -52,7 +52,7 @@ export const crmDataQualityAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Data and Integration',
   datePublished: '2026-12-16',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-23',
   readMinutes: 21,
   intro: [
     'Most CRMs get cleaned the same way. Someone exports the contacts, fixes what they can in a spreadsheet, merges the obvious duplicates and imports the result. For a few weeks the reports look better. Then new forms, imports, reps and integrations start adding problems again. Nobody notices until a campaign goes to the wrong people or a forecast stops adding up.',
@@ -775,7 +775,7 @@ export const crmDataQualityAutomation: BlogArticle = {
           items: [
             '**Minimize.** Do not enrich or keep fields you have no use for. More data means more to protect and more to keep accurate.',
             '**Role-based access.** Each person and each integration gets only the objects and fields it needs.',
-            '**Field-level permissions.** Lock fields owned by another system, such as billing details, so only that system can change them.',
+            '**Field-level permissions.** Lock fields owned by another system, such as billing details, so only that system can change them. Changes to those fields then arrive as approved requests; our guide to [governed customer master data changes](/blog/customer-master-data-change-automation) covers that flow.',
             '**Sensitive fields.** Keep them out of matching, AI prompts and bulk exports unless there is a clear need.',
             '**Enrichment sources.** Use only providers whose terms and data sources you have checked, and record where each enriched value came from. Not every record needs enriching.',
             '**Third-party processors.** Know which tools receive CRM data, where they store it, and under what agreement.',

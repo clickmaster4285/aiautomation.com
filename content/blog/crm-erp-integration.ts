@@ -32,7 +32,7 @@ export const crmErpIntegration: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Data and Integration',
   datePublished: '2026-12-11',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-23',
   readMinutes: 13,
   intro: [
     'Sales lives in the CRM, whether that is a classic system or an [AI CRM](/products/ai-sales-crm/ai-crm-software). Orders, stock, invoices and payments live in the ERP or the accounting system. When the two do not talk, people fill the gap by hand: a won deal is retyped as a sales order, a salesperson emails finance to ask whether a customer has paid, and a customer’s new address reaches one system but not the other.',
@@ -117,7 +117,7 @@ export const crmErpIntegration: BlogArticle = {
         {
           type: 'list',
           items: [
-            '**Customer:** legal name, billing address, tax or VAT number where needed, and the ERP customer number if the customer already exists.',
+            '**Customer:** legal name, billing address, tax or VAT number where needed, and the ERP customer number if the customer already exists. Later changes to these fields, such as a new legal name, should go through a [controlled customer master change request](/blog/customer-master-data-change-automation), not a sync overwrite.',
             '**Order lines:** product codes that exist in the ERP price list, quantities, and any discount within the limits finance has agreed.',
             '**Terms:** currency, payment terms, and the delivery date or contract start date.',
             '**People:** the salesperson, and whoever approved any exception to price or terms.',
@@ -129,7 +129,7 @@ export const crmErpIntegration: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Changes after the order exists are where many CRM to ERP setups go wrong. Once the ERP has the order, the ERP owns it. A salesperson editing quantities on a won deal should not silently change an order the warehouse is already picking. Send amendments and cancellations as requests that someone on the ERP side accepts, and show the result in the CRM. What comes back from the ERP is mostly read-only: order status, delivery, invoices and payments.',
+          text: 'Changes after the order exists are where many CRM to ERP setups go wrong. Once the ERP has the order, the ERP owns it. A salesperson editing quantities on a won deal should not silently change an order the warehouse is already picking. Send amendments and cancellations as requests that someone on the ERP side accepts, and show the result in the CRM. Our guide to [sales order change management](/blog/sales-order-change-management-automation) explains how each amendment is checked against the order’s fulfillment state before it is applied. What comes back from the ERP is mostly read-only: order status, delivery, invoices and payments.',
         },
       ],
     },

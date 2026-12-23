@@ -204,7 +204,7 @@ export const businessProcessAutomation: ServiceContent = {
           columns: [
             'Orders entered again into accounting, invoices sent late, and overdue accounts noticed only at month-end',
             'An order in an online store such as Shopify, or in a CRM, plus accounting, stock and shipping tools',
-            'Orders checked and entered, stock reserved, invoices raised, payment reminders, overdue accounts flagged',
+            'Orders checked and entered, [customer order changes](/blog/sales-order-change-management-automation) checked against fulfillment status, stock reserved, invoices raised, payment reminders, overdue accounts flagged',
             'Credit holds, disputed invoices and write-offs. Result: invoices go out when orders ship, and overdue accounts are flagged as they fall due',
           ],
         },
@@ -222,7 +222,7 @@ export const businessProcessAutomation: ServiceContent = {
           columns: [
             'Requests sit in inboxes and chat threads, and nobody can see who is holding them up',
             'A request form, an email, or a message in Slack or Microsoft Teams, plus accounting and supplier records',
-            'Automated approval workflows for [purchase requisitions](/blog/purchase-requisition-approval-workflow) and change requests, [supplier onboarding](/blog/vendor-onboarding-automation) documents collected and checked, escalation when approvers do not respond. For on-site work, service requests become checked work orders: see [field service work order automation](/blog/field-service-work-order-automation)',
+            'Automated approval workflows for [purchase requisitions](/blog/purchase-requisition-approval-workflow), [customer record changes](/blog/customer-master-data-change-automation) and other change requests, [supplier onboarding](/blog/vendor-onboarding-automation) documents collected and checked, escalation when approvers do not respond. For on-site work, service requests become checked work orders: see [field service work order automation](/blog/field-service-work-order-automation)',
             'Approving new suppliers, spend and policy exceptions. Result: every request has a visible status and a named owner',
           ],
         },

@@ -79,3 +79,5 @@ https://clickmastersaiautomation.com/blog/sales-commission-automation
 https://clickmastersaiautomation.com/blog/customer-credit-limit-review-automation
 https://clickmastersaiautomation.com/blog/retail-price-change-approval-automation
 https://clickmastersaiautomation.com/blog/supplier-quality-incident-scar-automation
+https://clickmastersaiautomation.com/blog/sales-order-change-management-automation
+https://clickmastersaiautomation.com/blog/customer-master-data-change-automation
