@@ -44,7 +44,7 @@ export const manufacturingNonconformanceCapaAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-22',
-  dateModified: '2026-12-22',
+  dateModified: '2026-12-23',
   readMinutes: 19,
   intro: [
     'An inspector finds a bore out of tolerance and writes it on a paper form. The second-shift operator logs the same problem in a spreadsheet. The CMM report sits in a network folder, the photos on a phone, and the supplier’s certificate in someone’s inbox. Three weeks later a corrective action is “in progress” in a tracker nobody updates, and when the customer’s auditor asks how the issue was verified, the answer takes two days to assemble.',
@@ -224,7 +224,7 @@ export const manufacturingNonconformanceCapaAutomation: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: '**Trigger:** a classified NCR. **Data:** an ownership matrix by defect type, line, product family and supplier, with backups. **Automation:** route to the named owner, set the due date from the severity, and notify. Supplier-caused NCRs go to supplier quality, which can issue a supplier corrective action request. **Human:** the owner accepts or reassigns with a reason. **If unowned:** an NCR with no matching owner goes to the quality manager’s queue; it never waits in a shared inbox.',
+              text: '**Trigger:** a classified NCR. **Data:** an ownership matrix by defect type, line, product family and supplier, with backups. **Automation:** route to the named owner, set the due date from the severity, and notify. Supplier-caused NCRs go to supplier quality, which can issue a [supplier corrective action request](/blog/supplier-quality-incident-scar-automation). **Human:** the owner accepts or reassigns with a reason. **If unowned:** an NCR with no matching owner goes to the quality manager’s queue; it never waits in a shared inbox.',
             },
           ],
         },

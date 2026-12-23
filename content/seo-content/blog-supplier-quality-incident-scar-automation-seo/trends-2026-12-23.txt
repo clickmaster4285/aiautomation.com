@@ -1,0 +1,15 @@
+supplier corrective action               2.2
+supplier corrective action request       0.0
+supplier quality incident management     0.0
+supplier nonconformance                  0.0
+supplier corrective action process       0.0
+supplier corrective action               0.5
+8d corrective action                     0.0
+8d report                                1.9
+supplier quality management              21.2
+supplier quality issues                  0.5
+supplier corrective action               2.2
+scar vs capa                             0.0
+supplier 8d                              0.0
+supplier corrective action report        0.0
+supplier defect tracking                 0.0

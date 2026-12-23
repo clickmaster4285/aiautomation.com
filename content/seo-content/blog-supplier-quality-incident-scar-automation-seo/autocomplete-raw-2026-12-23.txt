@@ -1,0 +1,80 @@
+### supplier quality incident management
+G: ["supplier quality incident management",[]]
+YT: ["supplier quality incident management",[]]
+DDG: ["supplier quality incident management",["what is a quality incident","incident management solutions uk","incident management solutions ltd","incident management framework audit tool","supplier quality management system","supplier quality management training","large scale incident management","incident management solutions limited"]]
+### supplier corrective action request
+G: ["supplier corrective action request",["supplier corrective action request","supplier corrective action request (scar)","supplier corrective action request template","supplier corrective action request template excel","supplier corrective action request form","supplier corrective action request scar template","supplier corrective action request procedure","supplier corrective action request definition","supplier corrective action request form template","supplier corrective action request deutsch"],[],{"google:suggestsubtypes":[[512],[512],[512],[512],[512],[512],[22,30],[22,30],[22,30],[22,30]]}]
+YT: ["supplier corrective action request",["supplier corrective action request (car)","supplier corrective action request"],[],{"google:suggestsubtypes":[[512],[512]]}]
+DDG: ["supplier corrective action request",["supplier corrective action request","supplier corrective action request template","supplier corrective action request form","supplier corrective action request scar","supplier corrective action request definition","supplier corrective action request sop","supplier corrective action request process","supplier corrective action request procedure"]]
+### scar quality
+G: ["scar quality",["scar quality meaning","scar quality","scar quality assurance","scar quality management","scar quality definition","scar quality engineering","scar quality report","scar quality control","scar quality acronym","scar quality system"],[],{"google:suggestsubtypes":[[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]
+YT: ["scar quality",["scar quality"],[],{"google:suggestsubtypes":[[512]]}]
+DDG: ["scar quality",["scar quality","scar quality meaning","scar quality control","scar quality process","scar quality acronym","scar quality audit","scar quality management system","scar quality management"]]
+### scar workflow
+G: ["scar workflow",["scar workflow","scar schedule","scar fading process","how do scars work"],[],{"google:suggestsubtypes":[[22,30],[512,650,390],[512,650,390],[512,650,390]]}]
+YT: ["scar workflow",[]]
+DDG: ["scar workflow",[]]
+### supplier nonconformance
+G: ["supplier nonconformance",["supplier nonconformance","non-conformance or nonconformance","nonconformance costs"],[],{"google:suggestsubtypes":[[22,30],[512,650,390],[512,650,390]]}]
+YT: ["supplier nonconformance",[]]
+DDG: ["supplier nonconformance",["supplier non conformance","supplier nonconformance report","supplier non conformance report template","supplier conformance","supplier conformance assessment list scal","supplier conformance assessment list","blue origin supplier nonconformance report"]]
+### supplier corrective action
+G: ["supplier corrective action",["supplier corrective action request","supplier corrective action request (scar)","supplier corrective action report","supplier corrective action request template","supplier corrective action","supplier corrective action report template","supplier corrective action request template excel","supplier corrective action request form","supplier corrective action request scar template","supplier corrective action form"],[],{"google:suggestsubtypes":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[22,30]]}]
+YT: ["supplier corrective action",["supplier corrective action request (car)","supplier corrective action request"],[],{"google:suggestsubtypes":[[512],[512]]}]
+DDG: ["supplier corrective action",["supplier corrective action request","supplier corrective action report","supplier corrective action","supplier corrective action form","supplier corrective action request template","supplier corrective action plan","supplier corrective action request scar","supplier corrective action request form"]]
+### 8d corrective action
+G: ["8d corrective action",["8d corrective action","8d corrective action process","8d corrective action form","8d corrective action report","8d corrective action template","8d corrective action examples","8d corrective action report template","8d corrective action form template","8d corrective action plan","8d corrective action training"],[],{"google:suggestsubtypes":[[512],[512],[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30]]}]
+YT: ["8d corrective action",["8d corrective action process"],[],{"google:suggestsubtypes":[[512]]}]
+DDG: ["8d corrective action",["8d corrective action","8d corrective action form","8d corrective action report","8d corrective action process","8d corrective action steps","8d corrective action template","8d corrective action plan","8d corrective action method"]]
+### 8d report
+G: ["8d report",["8d report","8d report template","8d report meaning","8d report example","8d report quality","8d report format","8d report steps","8d report template excel","8d report sample pdf","8d report format in excel"],[],{"google:suggestsubtypes":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]
+YT: ["8d report",["8d report","8d report with example","8d report training","8d report format excel","8d report quality","8d report quality in tamil","8d report in tamil","8d report kaise banaye","8d report quality in hindi","8d report quality example"],[],{"google:suggestsubtypes":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]
+DDG: ["8d report",["8d report","8d report format","8d report template","8d report meaning","8d report steps","8d report sample","8d report pdf","8d report template excel"]]
+### supplier defect tracking
+G: ["supplier defect tracking",[]]
+YT: ["supplier defect tracking",[]]
+DDG: ["supplier defect tracking",[]]
+### supplier quality management
+G: ["supplier quality management",["supplier quality management","supplier quality management system","supplier quality management training","supplier quality management software","supplier quality management jobs","supplier quality management pdf","supplier quality management course","supplier quality management investment inspection and incentives","supplier quality management in pharmaceutical industry","supplier quality management sqm"],[],{"google:suggestsubtypes":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[22,30]]}]
+YT: ["supplier quality management",["supplier quality management","vendor quality management","supplier quality assurance","supplier quality assurance interview questions","supplier quality assurance tamil","supply chain quality management"],[],{"google:suggestsubtypes":[[512],[22,30],[22,30],[22,30],[22,30],[22,30]]}]
+DDG: ["supplier quality management",["supplier quality management","supplier quality management system","supplier quality management pdf","supplier quality management training","supplier quality management definition","supplier quality management software","supplier quality management deutsch","supplier quality management services"]]
+### scar process
+G: ["scar process",["scar process","scar process quality","scar process healing","scar process manufacturing","scar process meaning","scar process medical device","scar healing process photos","scar healing process photos before and after","scar formation process","scar maturation process"],[],{"google:suggestsubtypes":[[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]
+YT: ["scar process",["scarring process","scar healing process","scar removal process","scar healing process time lapse","scar revision process","scar formation process","scar tissue formation process","scar revision surgery process","scar tissue healing process","scar revision healing process"],[],{"google:suggestsubtypes":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]
+DDG: ["scar process",["scar process","scar process quality","scar process steps","scar process stages","scar process in skin repair","scar process meaning","scar tissue healing process","scar transformation process"]]
+### supplier corrective action effectiveness
+G: ["supplier corrective action effectiveness",[]]
+YT: ["supplier corrective action effectiveness",[]]
+DDG: ["supplier corrective action effectiveness",["supplier corrective action report","supplier corrective action form","supplier corrective action request","supplier corrective action template","supplier corrective action request definition","supplier corrective action request process","supplier corrective action request procedure","supplier corrective action report form"]]
+### scar vs capa
+G: ["scar vs capa",["scar vs capa","soft case vs snap case vs tough case"],[],{"google:suggestsubtypes":[[512],[512,650,390]]}]
+YT: ["scar vs capa",[]]
+DDG: ["scar vs capa",["scar vs capa"]]
+### how to write a scar
+G: ["how to write a scar",["how to write a scary story","how to write a scary short story","how to write a scary story for kids","how to write a scary scene","how to write a scary villain","how to write a scary character","how to write a scary sound","how to write a scary poem","how to write a scary laugh","how to write a scary"],[],{"google:suggestsubtypes":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[22,30]]}]
+YT: ["how to write a scar",["how to write a scary story","how to write a scary villain","how to write a scary short story","how to write a scary book","how to write a scary character","how to write a scary movie","how to write a scary scene","how to write a scary protagonist","how to write a scary monster","how to write a scary song"],[],{"google:suggestsubtypes":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]
+DDG: ["how to write a scar",["how to write a scary story","how to write a scary book","how to write a scary villain","how to write a scary short story","how to write a scary character","how to write a scary story kids","how to write a script","write cartoon"]]
+### supplier quality engineer
+G: ["supplier quality engineer",["supplier quality engineer","supplier quality engineer jobs","supplier quality engineer salary","supplier quality engineer jobs remote","supplier quality engineer jobs near me","supplier quality engineer job description","supplier quality engineer remote","supplier quality engineer certification","supplier quality engineer interview questions","supplier quality engineer lockheed martin"],[],{"google:suggestsubtypes":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]
+YT: ["supplier quality engineer",["supplier quality engineer","supplier quality engineer responsibilities","supplier quality engineer interview","supplier quality engineer course","supplier quality engineer interview questions and answers","supplier quality engineer roles and responsibilities","supplier quality engineer interview questions and answers tamil","supplier quality engineer responsibilities in tamil","supplier quality engineer tamil"],[],{"google:suggestsubtypes":[[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]
+DDG: ["supplier quality engineer",["supplier quality engineer","supplier quality engineer job description","supplier quality engineer jobs","supplier quality engineer salary","supplier quality engineer certification","supplier quality engineer training","supplier quality engineer skills","supplier quality engineer resume"]]
+### scar template
+G: ["scar template",["scar template","scar template document","scar template meme","scar template ema","scars template skz","scar map template","scar chart template","scar report template","scar form template","oc scar template"],[],{"google:suggestsubtypes":[[512],[22,30],[22,30],[22,30],[22,30,10],[22,30],[22,30],[22,30],[22,30],[22,30]]}]
+YT: ["scar template",[]]
+DDG: ["scar template",["scar template","scra template","sar template","scra template letter","sar template letter uk","sar template letter","sar template for school","sar template uk"]]
+### scar response
+G: ["scar response",["scar response","scar response time","hypertrophic scar response","immune response scar tissue","scar report example","what if scar was good","scar vs scare","scar tissue book summary"],[],{"google:suggestsubtypes":[[22,30],[22,30],[22,30],[22,30],[512,650,390],[512,650,390],[512,650,390],[512,650,390]]}]
+YT: ["scar response",[]]
+DDG: ["scar response",["scar response","sar response time","sar response","sar response template","sar response deadline","sar response timeframe","sar response letter template","sar response guidelines"]]
+### supplier 8d
+G: ["supplier 8d",["supplier 8d","supplier 8d report","supplier 8d report evaluation sheet","8d supplier corrective action","8dnz supplier","supplier quality 8d","8d form example","8d quality process","8d quality method"],[],{"google:suggestsubtypes":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[512,650,390],[512,650,390],[512,650,390]]}]
+YT: ["supplier 8d",[]]
+DDG: ["supplier 8d",["supplier 8d","supplier 8d report","supplier 81205","what is a supplier 8d"]]
+### incoming inspection rejection
+G: ["incoming inspection rejection",[]]
+YT: ["incoming inspection rejection",[]]
+DDG: ["incoming inspection rejection",[]]
+### supplier quality issue
+G: ["supplier quality issue",["supplier quality issues","supplier quality problem report","how to handle supplier quality issues","packaging supplier quality issues"],[],{"google:suggestsubtypes":[[22,30],[22,30],[22,30],[22,30]]}]
+YT: ["supplier quality issue",[]]
+DDG: ["supplier quality issue",["supplier quality issues","pharma group sues supplier for quality issues","quality issue mail to supplier","mail to supplier for quality issues"]]

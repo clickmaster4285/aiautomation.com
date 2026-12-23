@@ -57,7 +57,7 @@ export const accountsReceivableAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'AI Workflow Automation',
   datePublished: '2026-12-17',
-  dateModified: '2026-12-22',
+  dateModified: '2026-12-23',
   readMinutes: 16,
   intro: [
     'Most guides to accounts receivable automation stop at reminder emails. Reminders matter, but they are only one part of the process. An invoice is created, delivered, tracked and chased. The customer replies and pays, and the payment has to be matched to the right invoice and reconciled before anyone can report on it.',
@@ -396,6 +396,10 @@ export const accountsReceivableAutomation: BlogArticle = {
             ['Credit limits and terms', '', '', 'Always'],
             ['Reconciliation', 'Prepare and match', '', 'Sign-off'],
           ],
+        },
+        {
+          type: 'p',
+          text: 'People keep the decision on credit limits, but the review behind it can be prepared automatically: aging, exposure, open orders and the policy rules a customer has failed, gathered into one packet. Our guide to [customer credit limit review automation](/blog/customer-credit-limit-review-automation) explains how.',
         },
       ],
     },
