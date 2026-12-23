@@ -33,7 +33,7 @@ export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-23',
   readMinutes: 13,
   intro: [
     'Business process automation vs RPA vs workflow automation sounds like a choice between three products. It is not. The three terms answer different questions: BPA is about how much of the work you automate, while workflow automation and RPA are two different ways of getting a computer to do a step. Much of the confusion around these terms comes from treating them as rivals.',
@@ -82,7 +82,7 @@ export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'The difference between RPA and BPA is not size alone. BPA answers "which process are we automating, and how should it run?". RPA answers "how does a computer do this one step on a system we cannot connect to?". That is why the two are not really alternatives: one can contain the other. So the useful BPA vs RPA question is not which one to buy, but which steps of your process need a robot at all.',
+          text: 'The difference between RPA and BPA is not size alone. BPA answers "which process are we automating, and how should it run?". RPA answers "how does a computer do this one step on a system we cannot connect to?". That is why the two are not really alternatives: one can contain the other, and the difference between BPA and RPA is one of scope, not quality. So the useful BPA vs RPA question is not which one to buy, but which steps of your process need a robot at all.',
         },
       ],
       subsections: [
@@ -109,7 +109,7 @@ export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'Yes, when it is used inside a wider process. [IBM puts it plainly](https://www.ibm.com/think/topics/business-process-automation): "RPA falls under the umbrella of BPA, but is focused on automating routine, repetitive tasks that mimic human interactions with software applications, like data entry or transferring data between applications." It adds that, "due to its narrower focus, RPA can often be implemented more quickly than broader BPA initiatives". A bot on its own automates a task. The same bot inside a process with an owner, rules and an exception queue is one part of BPA. That is the practical answer to most BPA vs RPA debates: you rarely pick one instead of the other. In most projects RPA and BPA sit together: the process is the BPA, and the bot is one of its steps.',
+              text: 'Yes, when it is used inside a wider process. [IBM puts it plainly](https://www.ibm.com/think/topics/business-process-automation): "RPA falls under the umbrella of BPA, but is focused on automating routine, repetitive tasks that mimic human interactions with software applications, like data entry or transferring data between applications." It adds that, "due to its narrower focus, RPA can often be implemented more quickly than broader BPA initiatives". BPA and RPA work at different levels: a bot on its own automates a task. The same bot inside a process with an owner, rules and an exception queue is one part of BPA. That is the practical answer to most BPA vs RPA debates: you rarely pick one instead of the other. In most projects RPA and BPA sit together: the process is the BPA, and the bot is one of its steps.',
             },
           ],
         },
@@ -323,7 +323,7 @@ export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'In a typical small or mid-sized business, BPA, RPA and workflow automation fit together like this: a workflow platform as the backbone, connecting the CRM, accounting system, inbox and chat; one bot for the system that cannot be connected; a document-reading step where inputs arrive as PDFs or emails; a named owner; and a log showing where each case stands. When the CRM and accounting system have to agree on the same customer, [CRM and ERP integration](/blog/crm-erp-integration) covers which system owns which data.',
+          text: 'In a typical small or mid-sized business, BPA and RPA fit together with workflow automation like this: a workflow platform as the backbone, connecting the CRM, accounting system, inbox and chat; one bot for the system that cannot be connected; a document-reading step where inputs arrive as PDFs or emails; a named owner; and a log showing where each case stands. When the CRM and accounting system have to agree on the same customer, [CRM and ERP integration](/blog/crm-erp-integration) covers which system owns which data.',
         },
         {
           type: 'p',
@@ -341,7 +341,7 @@ export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Quotes and job titles often bundle the terms: an “RPA/BPA developer”, a job ad for an “RPA BPA analyst”, or a quote for “BPA, RPA and integration work”. The labels tell you little on their own. Before you accept a proposal that mentions RPA and BPA, ask for a step-by-step map of your process that shows, for each step:',
+          text: 'Quotes and job titles often bundle the terms: an “RPA/BPA developer”, a job ad for an “RPA BPA analyst”, or a quote for “BPA, RPA and integration work”. The labels tell you little on their own. Whether a proposal is framed as RPA vs BPA or as BPA and RPA together, ask for a step-by-step map of your process that shows, for each step:',
         },
         {
           type: 'list',
@@ -383,7 +383,7 @@ export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
     {
       question: 'What is the difference between RPA and BPA?',
       answer:
-        'BPA automates a whole process from start to finish, including its owner, rules, approvals, exceptions and records. RPA is one technique for automating a step: a software robot works an application’s screen the way a person would. A BPA project may use RPA for a step that cannot be connected any other way.',
+        'The difference between BPA and RPA is scope. BPA automates a whole process from start to finish, including its owner, rules, approvals, exceptions and records. RPA is one technique for automating a step: a software robot works an application’s screen the way a person would. A BPA project may use RPA for a step that cannot be connected any other way.',
     },
     {
       question: 'Can RPA and BPA be used together?',

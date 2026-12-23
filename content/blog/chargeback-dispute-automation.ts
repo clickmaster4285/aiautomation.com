@@ -115,7 +115,7 @@ export const chargebackDisputeAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Before building anything, check what your processor does on its own, because a custom workflow must not fight it:',
+          text: 'Before building any payment dispute automation, check what your processor does on its own, because a custom workflow must not fight it:',
         },
         {
           type: 'list',
@@ -134,6 +134,10 @@ export const chargebackDisputeAutomation: BlogArticle = {
     {
       heading: 'The chargeback dispute automation workflow, step by step',
       blocks: [
+        {
+          type: 'p',
+          text: 'Payment dispute automation is mostly dispute tracking done reliably: one case per dispute, one deadline, one owner and one record of what was sent. The twelve steps below build that case and keep it moving until the outcome is recorded.',
+        },
         {
           type: 'figure',
           src: `${IMG}/workflow-1920.webp`,
@@ -322,6 +326,10 @@ export const chargebackDisputeAutomation: BlogArticle = {
     {
       heading: 'Metrics that show whether it works',
       blocks: [
+        {
+          type: 'p',
+          text: 'Good dispute tracking makes these numbers easy to produce, because every case already carries its dates, reason, decision and outcome. If a metric needs a manual count, the payment dispute automation is not recording enough.',
+        },
         {
           type: 'table',
           caption: 'Chargeback dispute automation metrics',

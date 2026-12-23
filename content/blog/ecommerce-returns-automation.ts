@@ -57,7 +57,7 @@ export const ecommerceReturnsAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'AI Workflow Automation',
   datePublished: '2026-12-16',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-23',
   readMinutes: 17,
   intro: [
     'A customer writes: “The lamp arrived cracked and I’d like to send the napkins back too.” That one message touches the order, two return reasons and the return policy. It also involves a photo, a label, a parcel, a warehouse check, a replacement, a refund, stock levels and several emails. Usually several people and systems handle those steps, and nobody owns the whole return.',
@@ -107,6 +107,10 @@ export const ecommerceReturnsAutomation: BlogArticle = {
         },
         {
           type: 'p',
+          text: 'You will also see it called returns management automation, when the focus is the whole return lifecycle, or returns processing automation, when the focus is receiving, inspection and refunds. This guide covers both, because an automated return process only works when the two halves share one record.',
+        },
+        {
+          type: 'p',
           text: 'It helps to separate three layers that are often blurred together:',
         },
         {
@@ -138,6 +142,10 @@ export const ecommerceReturnsAutomation: BlogArticle = {
     {
       heading: 'The returns workflow from request to resolution',
       blocks: [
+        {
+          type: 'p',
+          text: 'To automate ecommerce returns reliably, every request follows the same six stages, and each stage has a way out to a person. The stages hold whichever store platform, returns app or helpdesk you use.',
+        },
         {
           type: 'figure',
           src: `${IMG}/returns-workflow-1920.webp`,
@@ -305,7 +313,7 @@ export const ecommerceReturnsAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'An RMA is most useful in three cases: the warehouse needs to know what is coming, items are expensive or serialized, or one order can have several returns. The RMA links the request, the label, the parcel and the inspection record. Without it, the warehouse opens a parcel and has to guess which order it belongs to.',
+          text: 'An RMA is most useful in three cases: the warehouse needs to know what is coming, items are expensive or serialized, or one order can have several returns. The RMA links the request, the label, the parcel and the inspection record. Without it, the warehouse opens a parcel and has to guess which order it belongs to. Returns processing automation earns much of its value here, at the dock, where an unmatched parcel otherwise waits for someone to investigate.',
         },
         {
           type: 'p',
@@ -534,7 +542,7 @@ export const ecommerceReturnsAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Measure resolution quality as well as speed. A workflow that closes cases fast but refunds the wrong amounts is not working.',
+          text: 'Measure resolution quality as well as speed. Returns management automation that closes cases fast but refunds the wrong amounts is not working.',
         },
         {
           type: 'table',
@@ -562,6 +570,10 @@ export const ecommerceReturnsAutomation: BlogArticle = {
     {
       heading: 'How to implement ecommerce returns automation in phases',
       blocks: [
+        {
+          type: 'p',
+          text: 'Returns automation for ecommerce works best when it is introduced in phases, starting with the steps that carry the least risk and adding refunds and AI only once the basics run cleanly:',
+        },
         {
           type: 'list',
           ordered: true,

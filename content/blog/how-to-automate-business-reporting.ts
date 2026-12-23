@@ -28,11 +28,11 @@ export const howToAutomateBusinessReporting: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Data and Integration',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-23',
   readMinutes: 15,
   intro: [
     'Most guides on how to automate business reporting stop at "connect your sources and schedule the report". That part is the easy bit. The hard part is what happens on the Monday a source fails to sync, a field is renamed or a branch manager receives a copy showing another branch’s figures. A report that builds itself is only useful if it is still right when nobody is watching it.',
-    'This guide is for a small or mid-sized business that has picked a recurring report and wants it to run on its own. It works through each layer in the order you build it: the spec, the data sources, where metric definitions live, the timing of refresh, checks and send, the checks that hold a report back, AI summaries and access. A worked example follows one weekly report at an illustrative three-branch home services company. If you would rather have it built for you, that is what our [AI reporting automation services](/services/ai-reporting-automation) do.',
+    'This guide is for a small or mid-sized business that has picked a recurring report and wants it to run on its own. The same method answers how to automate reports of any kind, from sales and operations to finance. It works through each layer in the order you build it: the spec, the data sources, where metric definitions live, the timing of refresh, checks and send, the checks that hold a report back, AI summaries and access. A worked example follows one weekly report at an illustrative three-branch home services company. If you would rather have it built for you, that is what our [AI reporting automation services](/services/ai-reporting-automation) do.',
   ],
   keyTakeaways: [
     'Write a **one-page spec** first: the reader, the decision, the **cut-off time**, how fresh the data must be and the **hold rule**.',
@@ -49,7 +49,7 @@ export const howToAutomateBusinessReporting: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'To automate business reporting, you replace each manual step with a scheduled one and add the checks a careful person used to do by eye:',
+          text: 'To automate business reporting, you replace each manual step with a scheduled one and add the checks a careful person used to do by eye. Report automation without those checks only produces wrong numbers faster:',
         },
         {
           type: 'list',
@@ -135,6 +135,15 @@ export const howToAutomateBusinessReporting: BlogArticle = {
           ],
         },
         {
+          heading: 'Automated sales reporting from the CRM',
+          blocks: [
+            {
+              type: 'p',
+              text: 'Automated sales reporting is often the first report a business automates, and it has two traps. First, the CRM shows the pipeline as it is now, so weekly movement needs the snapshots described above. Second, a deal marked won in the CRM is not yet revenue: invoiced and paid figures come from the billing or accounting system, and the spec should say which one each line uses. Targets that live in a spreadsheet need the same read-only connection as everything else, or automating reports just moves the copy-and-paste to a different step.',
+            },
+          ],
+        },
+        {
           heading: 'Give the report its own read-only access',
           blocks: [
             {
@@ -197,7 +206,7 @@ export const howToAutomateBusinessReporting: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'Where the tool allows it, tie the send to the refresh rather than to a time. Scheduled report delivery works differently in each tool:',
+              text: 'Where the tool allows it, tie the send to the refresh rather than to a time, so automated report distribution never goes out with stale data. Scheduled report delivery works differently in each tool:',
             },
             {
               type: 'list',
@@ -337,7 +346,7 @@ export const howToAutomateBusinessReporting: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Scheduled copies are where it goes wrong. Microsoft warns that the image in a Power BI subscription email "displays data based on the owner of the subscription", and that sensitivity labels are not applied to the email or preview image. So a subscription created by a manager who sees every branch can send every branch’s figures to someone who should see one. Tableau requires each recipient to have "View and Download Image/PDF permissions". Google’s Data Studio documentation notes, for delivery to Google Chat, that schedules run with the credentials of whoever last saved them.',
+          text: 'Automated report distribution is where it goes wrong. Microsoft warns that the image in a Power BI subscription email "displays data based on the owner of the subscription", and that sensitivity labels are not applied to the email or preview image. So a subscription created by a manager who sees every branch can send every branch’s figures to someone who should see one. Tableau requires each recipient to have "View and Download Image/PDF permissions". Google’s Data Studio documentation notes, for delivery to Google Chat, that schedules run with the credentials of whoever last saved them.',
         },
         {
           type: 'list',
@@ -423,7 +432,8 @@ export const howToAutomateBusinessReporting: BlogArticle = {
             'Not sure it is worth it? See [how to calculate automation ROI](/blog/workflow-automation-roi) before you start.',
             'Finance reporting has its own controls: see [automated financial reporting](/products/ai-finance-accounting/ai-financial-automation).',
             'Reporting at month end? Our guide to [month-end close process automation](/blog/month-end-close-process-automation) covers the reconciliations, approvals and sign-off that come before the pack.',
-            'Not sure where to start? A [free automation audit](/free-automation-audit) reviews the reports your team builds by hand and says which to automate, merge or stop.',
+            'Reporting across many departments and systems? To automate enterprise reporting, the same spec, checks and access rules apply, but a shared data store and one set of metric definitions usually come first; see [data and integration services](/services/data-and-integration).',
+            'Not sure where to start? A [free automation audit](/free-automation-audit) reviews the reports your team builds by hand and says which to automate, merge or stop, and where report automation would save the most time.',
           ],
         },
       ],
