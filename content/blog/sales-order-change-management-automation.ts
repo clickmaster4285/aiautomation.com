@@ -537,7 +537,7 @@ export const salesOrderChangeManagementAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'The step that matters is the bracket increase. The workflow did not tell the customer "done" and did not promise 260. It found the shortfall, a person offered real options, and the confirmation stated the agreed result: 240 on March 19, 20 on backorder for March 22. If the buyer had needed all 260 by March 19, the reviewer could have checked another warehouse or refused that part, and the other three changes would still have gone ahead.',
+          text: 'The step that matters is the bracket increase. The workflow did not tell the customer "done" and did not promise 260. It found the shortfall, a person offered real options, and the confirmation stated the agreed result: 240 on March 19, 20 on backorder for March 22. If the buyer had needed all 260 by March 19, the reviewer could have checked another warehouse or refused that part, and the other three changes would still have gone ahead. Tracking the 20 units until they ship, and deciding who gets stock when several orders compete for it, is covered in our guide to [backorder management for B2B orders](/blog/b2b-backorder-management-automation).',
         },
         {
           type: 'p',

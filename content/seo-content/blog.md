@@ -81,3 +81,6 @@ https://clickmastersaiautomation.com/blog/retail-price-change-approval-automatio
 https://clickmastersaiautomation.com/blog/supplier-quality-incident-scar-automation
 https://clickmastersaiautomation.com/blog/sales-order-change-management-automation
 https://clickmastersaiautomation.com/blog/customer-master-data-change-automation
+https://clickmastersaiautomation.com/blog/b2b-backorder-management-automation
+https://clickmastersaiautomation.com/blog/freight-invoice-audit-automation
+https://clickmastersaiautomation.com/blog/trade-promotion-deduction-automation

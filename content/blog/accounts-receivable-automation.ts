@@ -328,6 +328,10 @@ export const accountsReceivableAutomation: BlogArticle = {
           type: 'p',
           text: 'AI should never approve a write-off, change contract terms, grant credit or decide a dispute. Those are financial and commercial decisions, and they need a named person and a record.',
         },
+        {
+          type: 'p',
+          text: 'Brands that sell through retailers and distributors also see promotional deductions: billbacks, allowances and promoted-price claims taken from their payments. Checking those against the promotion that was actually approved is its own workflow, covered in our guide to [trade promotion deductions](/blog/trade-promotion-deduction-automation).',
+        },
       ],
     },
     {

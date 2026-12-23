@@ -38,7 +38,7 @@ export const aiDemandForecasting: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Data and Integration',
   datePublished: '2026-12-15',
-  dateModified: '2026-12-15',
+  dateModified: '2026-12-23',
   readMinutes: 13,
   intro: [
     'A forecast says a product will sell about 120 units a week. That does not tell you whether to order today, how many to order, or whether you can afford them. The answer also depends on stock on the shelf, orders promised to customers, goods on the way, the supplier’s lead time, your buffer and the supplier’s minimums.',
@@ -197,7 +197,7 @@ export const aiDemandForecasting: BlogArticle = {
         {
           type: 'list',
           items: [
-            '**Approaching stockout:** days of stock left are fewer than the lead time plus the review period.',
+            '**Approaching stockout:** days of stock left are fewer than the lead time plus the review period. If customer orders already exceed what you can ship, the question becomes who gets the stock, which our guide to [B2B backorder management](/blog/b2b-backorder-management-automation) covers.',
             '**Excess inventory:** stock covers far more weeks of forecast demand than your policy allows.',
             '**Slow-moving stock:** no sales, or very few, over an agreed number of days.',
             '**Sudden spikes or drops:** actual sales fall outside the forecast range for one or two periods.',
