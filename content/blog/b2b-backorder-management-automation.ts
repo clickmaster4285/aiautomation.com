@@ -378,7 +378,7 @@ export const b2bBackorderManagementAutomation: BlogArticle = {
           items: [
             '**Demand linked to supply.** Each backorder line shows which purchase order, transfer or production order is expected to fill it.',
             '**Expedite signals.** When backordered quantity against a supply line is high or aging, the buyer receives a request to expedite or find another source.',
-            '**Supplier confirmations.** A supplier acknowledgment or ship notice moves the supply to a promiseable state. A missing confirmation keeps it out of customer dates.',
+            '**Supplier confirmations.** A supplier acknowledgment or ship notice moves the supply to a promiseable state. A missing confirmation keeps it out of customer dates. How to check each acknowledgement against the PO before it counts is covered in our guide to [supplier purchase order acknowledgements](/blog/supplier-purchase-order-acknowledgement-automation).',
             '**Re-promise on slip.** When a supplier moves a date, the workflow recalculates every affected line in policy order, updates the estimated dates and tells customer service which customers need a new date.',
             '**Short receipts.** When fewer units arrive than expected, the allocation runs again in policy order, not in the order lines happen to be processed.',
           ],

@@ -329,7 +329,7 @@ export const purchaseRequisitionApprovalWorkflow: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'A reliable purchase requisition approval workflow rests on five things. Authority is written in a matrix someone owns. Requests are complete before routing. Rules route the same way every time. Returns, absences and emergencies have defined paths. And everyone can see where each request is waiting. Automation makes those consistent; it does not replace the decisions they protect.',
+          text: 'A reliable purchase requisition approval workflow rests on five things. Authority is written in a matrix someone owns. Requests are complete before routing. Rules route the same way every time. Returns, absences and emergencies have defined paths. And everyone can see where each request is waiting. Automation makes those consistent; it does not replace the decisions they protect. Once the PO is issued, the supplier’s reply needs its own check: see how to [validate supplier order confirmations](/blog/supplier-purchase-order-acknowledgement-automation) before they reach planning.',
         },
         {
           type: 'callout',
