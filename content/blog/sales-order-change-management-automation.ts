@@ -327,7 +327,7 @@ export const salesOrderChangeManagementAutomation: BlogArticle = {
                 '**Inventory:** available-to-promise at the shipping location for increases, additions and substitutions. Reductions release stock.',
                 '**Warehouse:** whether pick, pack or load work exists, and whether the warehouse can still stop or adjust it.',
                 '**Price:** price breaks, contract prices and discounts recalculated on the new quantities.',
-                '**Credit:** the new order total against the customer’s limit. An increase can cross it. Our guide to [automating credit limit reviews](/blog/customer-credit-limit-review-automation) covers credit holds and their release.',
+                '**Credit:** the new order total against the customer’s limit. An increase can cross it. Our guide to [automating credit limit reviews](/blog/customer-credit-limit-review-automation) covers the limits themselves, and our guide to [credit hold management](/blog/b2b-credit-hold-management-automation) covers investigating and releasing a held order.',
                 '**Freight and tax:** a new ship-to or weight can change both.',
                 '**Dates:** whether the new date is achievable, and whether delaying lets stock go to another order.',
               ],

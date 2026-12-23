@@ -84,3 +84,5 @@ https://clickmastersaiautomation.com/blog/customer-master-data-change-automation
 https://clickmastersaiautomation.com/blog/b2b-backorder-management-automation
 https://clickmastersaiautomation.com/blog/freight-invoice-audit-automation
 https://clickmastersaiautomation.com/blog/trade-promotion-deduction-automation
+https://clickmastersaiautomation.com/blog/unapplied-cash-management-automation
+https://clickmastersaiautomation.com/blog/b2b-credit-hold-management-automation
