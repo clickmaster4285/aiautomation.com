@@ -46,7 +46,7 @@ export const b2bBackorderManagementAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Data and Integration',
   datePublished: '2026-12-23',
-  dateModified: '2026-12-23',
+  dateModified: '2026-12-28',
   readMinutes: 23,
   intro: [
     'Backorder management starts the moment accepted demand is larger than the stock you can ship. Four customers order the same valve this week. You have 580 on the shelf, but 30 are on quality hold, 200 are already promised to earlier orders and 50 are protected for a contract customer. A purchase order is due next week, and another has no confirmed date at all.',
@@ -378,7 +378,7 @@ export const b2bBackorderManagementAutomation: BlogArticle = {
           items: [
             '**Demand linked to supply.** Each backorder line shows which purchase order, transfer or production order is expected to fill it.',
             '**Expedite signals.** When backordered quantity against a supply line is high or aging, the buyer receives a request to expedite or find another source.',
-            '**Supplier confirmations.** A supplier acknowledgment or ship notice moves the supply to a promiseable state. A missing confirmation keeps it out of customer dates.',
+            '**Supplier confirmations.** A supplier acknowledgment or ship notice moves the supply to a promiseable state. A missing confirmation keeps it out of customer dates. How to check each acknowledgement against the PO before it counts is covered in our guide to [supplier purchase order acknowledgements](/blog/supplier-purchase-order-acknowledgement-automation).',
             '**Re-promise on slip.** When a supplier moves a date, the workflow recalculates every affected line in policy order, updates the estimated dates and tells customer service which customers need a new date.',
             '**Short receipts.** When fewer units arrive than expected, the allocation runs again in policy order, not in the order lines happen to be processed.',
           ],
@@ -629,7 +629,7 @@ export const b2bBackorderManagementAutomation: BlogArticle = {
             ['Inventory platform', 'Consolidates stock across locations', 'Network availability view'],
             ['Purchasing and procurement', 'Issues and tracks purchase orders', 'Supply quantities, dates and confirmation state'],
             ['Supplier systems or portals', 'Send acknowledgments and ship notices', 'Supplier-confirmed dates'],
-            ['Production planning', 'Schedules manufactured supply', 'Planned completion dates'],
+            ['Production planning', 'Schedules manufactured supply, and [reschedules it after a disruption](/blog/manufacturing-production-rescheduling-automation)', 'Planned completion dates'],
             ['CRM', 'Shows account context to sales', 'Account owner and relationship notes, not stock'],
             ['Customer service platform', 'Handles customer messages and cases', 'The conversation and case status'],
             ['Reporting and analytics', 'Measures backorders and fulfillment', 'Nothing; reads only'],

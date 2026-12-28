@@ -86,3 +86,8 @@ https://clickmastersaiautomation.com/blog/freight-invoice-audit-automation
 https://clickmastersaiautomation.com/blog/trade-promotion-deduction-automation
 https://clickmastersaiautomation.com/blog/unapplied-cash-management-automation
 https://clickmastersaiautomation.com/blog/b2b-credit-hold-management-automation
+https://clickmastersaiautomation.com/blog/supplier-purchase-order-acknowledgement-automation
+https://clickmastersaiautomation.com/blog/manufacturing-production-rescheduling-automation
+https://clickmastersaiautomation.com/blog/construction-rfi-management-automation
+https://clickmastersaiautomation.com/blog/construction-submittal-management-automation
+https://clickmastersaiautomation.com/blog/construction-project-closeout-automation

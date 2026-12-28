@@ -76,7 +76,7 @@ export const aiThreeWayInvoiceMatching: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Each record answers a different question. The **purchase order** records what was authorized for purchase. The **goods receipt** (or receiving record) records what actually arrived and was accepted. The **supplier invoice** records what the supplier wants to be paid for. Any two can agree while the third does not, which is why three-way matching in accounts payable compares all three.',
+          text: 'Each record answers a different question. The **purchase order** records what was authorized for purchase. The **goods receipt** (or receiving record) records what actually arrived and was accepted. The **supplier invoice** records what the supplier wants to be paid for. Any two can agree while the third does not, which is why three-way matching in accounts payable compares all three. Price and quantity differences are cheaper to catch earlier, when the supplier first [acknowledges the purchase order](/blog/supplier-purchase-order-acknowledgement-automation).',
         },
         {
           type: 'p',

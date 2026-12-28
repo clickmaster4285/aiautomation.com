@@ -460,7 +460,7 @@ export const roboticProcessAutomation: ServiceContent = {
       heading: 'Why a Good Bot Stops Instead of Guessing',
       content: [
         'A bot that carries on after something unexpected can enter the wrong value into hundreds of records before anyone notices. So every step checks its result, and anything unexpected stops that item and sends it to a person with a screenshot and the reason.',
-        '• **Business and system exceptions.** A problem with the data, such as an unknown customer, goes to a person; a technical failure, such as a timeout, can be retried a set number of times.\n• **Retries that could duplicate work.** Before repeating any step that creates an order, invoice or payment request, the bot searches for the record. If it cannot tell, it stops and asks a person.\n• **Screens that change.** Power Automate can try fallback selectors, and UiPath\'s Object Repository keeps screen elements in one place, so a moved field is fixed once. Monitoring shows the failure the same day.\n• **Virtual desktops.** Microsoft supports virtual desktop automation only in Windows remote desktop (RDP), RemoteApp, Citrix Desktop and Citrix Virtual Apps, so we test your environment first.',
+        '• **Business and system exceptions.** A problem with the data, such as an unknown customer, goes to a person; a technical failure, such as a timeout, can be retried a set number of times.\n• **Retries that could duplicate work.** Before repeating any step that creates an order, invoice or payment request, the bot searches for the record. If it cannot tell, it stops and asks a person.\n• **Screens that change.** Power Automate can try fallback selectors, and UiPath\'s Object Repository keeps screen elements in one place, so a moved field is fixed once. Monitoring shows the failure the same day.\n• **A bot run log for every run.** The bot run log records each item the bot handled: start and end time, the result of every check, and the reason and screenshot for any item sent to a person. When something fails, it shows which item and which step.\n• **Virtual desktops.** Microsoft supports virtual desktop automation only in Windows remote desktop (RDP), RemoteApp, Citrix Desktop and Citrix Virtual Apps, so we test your environment first.',
         '**Sources, checked 17 December 2026:** [Microsoft: run unattended desktop flows](https://learn.microsoft.com/en-us/power-automate/desktop-flows/run-unattended-desktop-flows), [Microsoft: automate virtual desktops](https://learn.microsoft.com/en-us/power-automate/desktop-flows/virtual-desktops), [Microsoft: custom and fallback selectors](https://learn.microsoft.com/en-us/power-automate/desktop-flows/build-custom-selectors), [UiPath: credential stores](https://docs.uipath.com/orchestrator/automation-cloud/latest/user-guide/about-credential-stores), [UiPath: Object Repository](https://docs.uipath.com/studio/standalone/latest/user-guide/about-object-repository), [OWASP: LLM01:2026 prompt injection](https://genai.owasp.org/llm2026/llm012026-prompt-injection/), [Power Automate pricing](https://www.microsoft.com/en-us/power-platform/products/power-automate/pricing) and [UiPath pricing](https://www.uipath.com/pricing).',
       ],
     },
@@ -472,8 +472,8 @@ export const roboticProcessAutomation: ServiceContent = {
       tone: 'secondary',
       heading: 'Managed RPA Services: Support and Maintenance After Launch',
       content: [
-        'There are two ways to own bots. In a **project**, we build, test and deploy the bot and hand over the documentation for your team to run. With **managed RPA services**, also called RPA as a service, we keep running the bots: monitoring every run, fixing bots when a screen, portal or login changes, rotating credentials, and reporting success rates, exception reasons, failures and bots that could be retired in favour of an API. Response and fix expectations are agreed in writing before go-live.',
-        'Either way, the bot designs, documentation and run logs are yours, and bots can run on machines you control.',
+        'There are two ways to own bots. In a **project**, we build, test and deploy the bot and hand over the documentation for your team to run. With **managed RPA services**, also called RPA as a service, we keep running the bots: monitoring every run, fixing bots when a screen, portal or login changes, rotating credentials, and reporting success rates, exception reasons, failures and bots that could be retired in favour of an API, all taken from the bot run log. Response and fix expectations are agreed in writing before go-live.',
+        'Either way, the bot designs, documentation and the full bot run log history are yours, and bots can run on machines you control.',
       ],
     },
 
@@ -588,6 +588,11 @@ export const roboticProcessAutomation: ServiceContent = {
           title: 'Which RPA platform should a business choose?',
           description:
             'The one that fits your systems, volumes, security rules and team. Power Automate is often natural for Microsoft 365 businesses; UiPath, Automation Anywhere and Blue Prism suit larger programs; coded automation suits developer teams. If you already pay for a platform, start there.',
+        },
+        {
+          title: 'What is a bot run log?',
+          description:
+            'A bot run log is the record a bot writes on every run: when it started and finished, each item it processed, the result of every check, and why any item went to a person, with a screenshot. It lets you prove what the bot did, find the step that failed and measure success rates. We store the bot run log where you choose, and it stays yours.',
         },
         {
           title: 'What is managed RPA, or RPA as a service?',

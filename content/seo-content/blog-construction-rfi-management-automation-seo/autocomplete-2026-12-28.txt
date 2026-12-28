@@ -1,0 +1,72 @@
+## construction rfi management
+G: ["construction rfi management",["construction rfi management","construction administration rfi","construction rfi examples","what is rfi in construction"],[],{"google:suggestsubtypes":[[22,30],[22,30],[512,650,390],[512,650,390]]}]
+D: [{"phrase":"rfi construction management"},{"phrase":"what is an rfi in construction management"}]
+## rfi management
+G: ["rfi management",["rfi management","rfi management meaning","rfi management software","rfi management system","rfi management tool","rfi management ltd","rfi project management","rfi construction management","rfi property management","rfi project management meaning"],[],{"google:suggestsubtypes":[[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]
+D: [{"phrase":"rfi management"},{"phrase":"rfi management process"},{"phrase":"rfi management system"},{"phrase":"rfi management software"},{"phrase":"rfi management tools"},{"phrase":"rfi management training"},{"phrase":"rfi management bsrdcl"},{"phrase":"rfi in project management"}]
+## rfi management construction
+G: ["rfi management construction",["rfi construction management","rfi meaning in construction management","construction rfi examples","what is rfi in construction","how to do rfi in construction"],[],{"google:suggestsubtypes":[[22,30],[22,30],[512,650,390],[512,650,390],[512,650,390]]}]
+D: [{"phrase":"rfi construction management"},{"phrase":"what is an rfi in construction management"}]
+## construction rfi process
+G: ["construction rfi process",["construction rfi process flow chart","construction rfi process","construction rfi examples","what is rfi in construction","how to do rfi in construction"],[],{"google:suggestsubtypes":[[22,30],[22,30],[512,650,390],[512,650,390],[512,650,390]]}]
+D: [{"phrase":"construction rfi process"},{"phrase":"construction rfi process flow chart"},{"phrase":"what is the rfi process in construction"}]
+## rfi process
+G: ["rfi process",["rfi process","rfi process in construction","rfi process procurement","rfi process meaning","rfi process steps","rfi process flow chart","rfi process in concentrix","rfi processor","rfi process vs rfp","process rfi rfp"],[],{"google:suggestsubtypes":[[512],[512],[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30]]}]
+D: [{"phrase":"rfi process"},{"phrase":"rfi process steps"},{"phrase":"rfi process meaning"},{"phrase":"rfi process management"},{"phrase":"rfi process flow chart"},{"phrase":"rfi process in construction"},{"phrase":"rfi process map"},{"phrase":"rfi document process"}]
+## rfi tracking
+G: ["rfi tracking",["rfi tracking","rfi tracking log","rfi tracking template","rfi tracking meaning","rfi tracking software","rfi tracking system","rfi tracking sheet","rfi tracking log template","api rfi tracking","rfi and submittal tracking software"],[],{"google:suggestsubtypes":[[512],[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]
+D: [{"phrase":"rfi tracking"},{"phrase":"rfi tracking system"},{"phrase":"rfi tracking log"},{"phrase":"rfi tracking software"},{"phrase":"rfi tracking log template"},{"phrase":"rfi tracking portal"},{"phrase":"rfi tracking template"},{"phrase":"rfi tracking spreadsheet"}]
+## rfi tracking in construction
+G: ["rfi tracking in construction",["rfi tracker construction","what is rfi in construction","construction rfi examples","what is an rfi tracker","what does a construction rfi look like"],[],{"google:suggestsubtypes":[[22,30],[512,650,390],[512,650,390],[512,650,390],[512,650,390]]}]
+D: [{"phrase":"what is rfi tracking"},{"phrase":"how to do rfi in construction"},{"phrase":"rfi in construction management"},{"phrase":"sample of rfi in construction"},{"phrase":"rfi process in construction"},{"phrase":"rfi in construction terms"},{"phrase":"what is a construction rfi"},{"phrase":"what is rfi in construction project"}]
+## rfi tracking log
+G: ["rfi tracking log",["rfi tracking log","rfi tracking log template","rfi log tracker","rfi tracking sheet","rfid logistics tracking","what is an rfi log","what is an rfi tracker","rfi log meaning"],[],{"google:suggestsubtypes":[[512],[22,30],[22,30],[22,30],[22,30],[512,650,390],[512,650,390],[512,650,390]]}]
+D: [{"phrase":"rfi tracking log"},{"phrase":"rfi tracking log template"}]
+## automate rfi
+G: ["automate rfi",["automatic rfid cat feeder","automatic rfid feeder","automatic rfid pet feeder","automated rfid","automatic rfid reader","automatic rfid wallet","automatic rfid dog feeder","automatic rfid label printer applicator","automatic rfid","automatic rfid scanner"],[],{"google:suggestsubtypes":[[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]
+D: [{"phrase":"automate rfid"},{"phrase":"automate financial reports"},{"phrase":"automate file backup"},{"phrase":"automate first"},{"phrase":"automate finance processes"},{"phrase":"automate filter array"},{"phrase":"automate file transfer"},{"phrase":"automate file downloads"}]
+## rfi workflow
+G: ["rfi workflow",["rfi workflow","rfi workflow procore","rfi workflow acc","autodesk rfi workflow","kahua rfi workflow","aconex rfi workflow","autodesk build rfi workflow","autodesk forma rfi workflow","acc build rfi workflow","purpose of an rfi"],[],{"google:suggestsubtypes":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[512,650,390]]}]
+D: [{"phrase":"rfi workflow"},{"phrase":"rfi workflow process"},{"phrase":"rfi workflow management"},{"phrase":"rfi workflow procore"},{"phrase":"rfi approval workflow"},{"phrase":"acc rfi workflow"},{"phrase":"autodesk rfi workflow"},{"phrase":"kahua rfi workflow"}]
+## construction rfi workflow
+G: ["construction rfi workflow",["autodesk construction cloud rfi workflow","construction rfi examples","what is rfi in construction"],[],{"google:suggestsubtypes":[[22,30],[512,650,390],[512,650,390]]}]
+D: [{"phrase":"autodesk construction cloud rfi workflow"}]
+## rfi response time
+G: ["rfi response time",["rfi response time","rfi response timeline","request for information response time","rfi turnaround time","typical rfi response time","perm rfi response time","standard rfi response time","aia rfi response time","jct rfi response time","average rfi response time"],[],{"google:suggestsubtypes":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]
+D: [{"phrase":"rfi response time"},{"phrase":"typical rfi response time"},{"phrase":"industry standard for rfi response time"},{"phrase":"perm rfi response time"},{"phrase":"what is the response time for an rfi"}]
+## rfi approval process
+G: ["rfi approval process",[]]
+D: [{"phrase":"rfi approval procedure"}]
+## rfi in construction
+G: ["rfi in construction",["rfi in construction","rfi in construction meaning","rfi in construction example","rfi in construction example pdf","rfi in construction management","rfi in construction full form","rfi in construction template","rfi in construction format","rfi in construction work","rfi in construction terms"],[],{"google:suggestsubtypes":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[22,30]]}]
+D: [{"phrase":"rfi in construction"},{"phrase":"rfi in construction meaning"},{"phrase":"rfi in construction projects"},{"phrase":"rfi in construction terms"},{"phrase":"rfi in construction industry"},{"phrase":"rfi in construction example pdf"},{"phrase":"rfi in construction management"},{"phrase":"rfi in construction template"}]
+## rfi vs submittal
+G: ["rfi vs submittal",["rfi vs submittal","rfi vs submittal construction","rfi and submittals","rfi and submittal process","rfi and submittal tracking software","submittal and rfi log","rfi and submittal management","rfi and submittal software","rfi vs submittal vs change order","difference between rfi and submittal"],[],{"google:suggestsubtypes":[[512],[512],[22,30],[22,30],[22,30],[22,30,10],[22,30],[22,30],[22,30],[512,650,390]]}]
+D: [{"phrase":"rfi vs submittal"},{"phrase":"rfi vs submittal construction"},{"phrase":"construction rfi vs submittals"}]
+## rfi vs change order
+G: ["rfi vs change order",["rfi vs change order","rfi and change orders","rfi vs submittal vs change order","change order vs change request","change order vs variation order"],[],{"google:suggestsubtypes":[[512],[22,30],[22,30],[512,650,390],[512,650,390]]}]
+D: [{"phrase":"rfi vs change order"},{"phrase":"change order of wifi networks"}]
+## how to write an rfi construction
+G: ["how to write an rfi construction",["how to write an rfi construction example","how to write an rfi construction","how to make an rfi in construction","how to write a good construction rfi","construction rfi examples"],[],{"google:suggestsubtypes":[[512],[22,30],[22,30],[22,30],[512,650,390]]}]
+D: [{"phrase":"how to write an rfi construction example"},{"phrase":"how to write rfi in construction"},{"phrase":"how to write an rfi"},{"phrase":"sample of rfi in construction"},{"phrase":"example of an rfi in construction"},{"phrase":"rfi format for construction"},{"phrase":"rfi form for construction pdf"},{"phrase":"rfi form for construction"}]
+## rfi ball in court
+G: ["rfi ball in court",["rfi ball in court","what is a mention hearing in court","what happens at deposition hearing","what does exhibits mean in court","what is pw2 in court","what happens at an examination hearing"],[],{"google:suggestsubtypes":[[22,30],[512,650,390],[512,650,390],[512,650,390],[512,650,390],[512,650,390]]}]
+D: [{"phrase":"rfi ball in court procore"},{"phrase":"how to change ball in court in procore rfi"},{"phrase":"what is an rfi in law"},{"phrase":"rfi meaning in court"},{"phrase":"rfi meaning in law"},{"phrase":"is an rfi a statement of case"}]
+## rfi log
+G: ["rfi log",["rfi log","rfi login","rfi log template","rfi log template excel","rfi log example","rfi logistics","rfi log meaning","rfi logo","rfi logo png","rfi log format"],[],{"google:suggestsubtypes":[[512],[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]
+D: [{"phrase":"rfi log template"},{"phrase":"rfi login"},{"phrase":"rfi logo"},{"phrase":"rfi log template excel"},{"phrase":"rfi logistics"},{"phrase":"rfi log meaning"},{"phrase":"rfi logo png"},{"phrase":"rfi logo download"}]
+## construction document workflow automation
+G: ["construction document workflow automation",[]]
+D: [{"phrase":"workflow and document automation"},{"phrase":"best enterprise document workflow automation"},{"phrase":"workflow automation system design"},{"phrase":"workflow and document creation"},{"phrase":"workflow automation system implementation"},{"phrase":"what is a workflow automation"},{"phrase":"contract automation workflow tools"},{"phrase":"workflow automation system features"}]
+## construction project communication automation
+G: ["construction project communication automation",[]]
+D: [{"phrase":"automation and communication technology"},{"phrase":"construction automation and robotics"},{"phrase":"project on business service automation"},{"phrase":"successful construction project communication"},{"phrase":"automation in project management"},{"phrase":"automation project management methodology"},{"phrase":"building automation communication protocols"},{"phrase":"communication construction and engineering"}]
+## rfi software
+G: ["rfi software",["rfi software","rfi software meaning","rfi software development","software rfi template","rfi management software","rfi in software project management","best rfi software","construction rfi software","rfi mapper software","rfi tracking software"],[],{"google:suggestsubtypes":[[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]
+D: [{"phrase":"rfi software"},{"phrase":"rfi software solutions"},{"phrase":"rfi software development"},{"phrase":"rfi software tools"},{"phrase":"rfi examples in software development"},{"phrase":"rfi full form in software"},{"phrase":"software rfi template"},{"phrase":"rfi mapper software"}]
+## what is an rfi in construction
+G: ["what is an rfi in construction",["what is an rfi in construction","what is an rfi in construction management","what is an rfi in construction terms","what is an rfi in construction example","what is an rfi in construction bidding","what is an rfi log in construction","what is an rfi in a construction project","what is an rfi in commercial construction","what is an rfi form in construction","what is rfi in construction mean"],[],{"google:suggestsubtypes":[[512],[512],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30],[22,30]]}]
+D: [{"phrase":"what is an rfi in construction"},{"phrase":"what is an rfi in construction terms"},{"phrase":"what is an rfi in construction management"},{"phrase":"rfi construction meaning"},{"phrase":"construction rfi template"},{"phrase":"rfi construction process"}]
+## rfi response
+G: ["rfi response",["rfi response","rfi response template","rfi response meaning","rfi responses email","rfi response examples","rfi response time","rfi response stamp","rfi response template word","rfi responses background check"],[],{"google:suggestsubtypes":[[512],[512],[512],[512],[512],[512],[512],[512],[512]]}]
+D: [{"phrase":"rfi response"},{"phrase":"rfi response process"},{"phrase":"rfi response template"},{"phrase":"rfi response meaning"},{"phrase":"rfi response format"},{"phrase":"rfi response guidelines"},{"phrase":"rfi responses cisive"},{"phrase":"rfi response examples"}]

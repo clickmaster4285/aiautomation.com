@@ -1,0 +1,929 @@
+# Autocomplete expansion, US, 2026-12-28. Columns: engines count, engines (G=Google, D=DuckDuckGo; Bing endpoint returned nothing), suggestion, seed(s). Seeds + a-z and question modifiers.
+2	DG	approved as noted	approved as noted
+2	DG	approved as noted abbreviation	approved as noted
+2	DG	approved as noted meaning	approved as noted
+2	DG	approved as noted stamp	approved as noted
+2	DG	approved as noted stamp template	approved as noted
+2	DG	approved as noted submittal	approved as noted
+2	DG	approved as noted vs approved	approved as noted
+2	DG	approved as noted vs revise and resubmit	approved as noted
+2	DG	architect submittal review stamp	construction submittal|submittal review
+2	DG	construction submittal categories	construction submittal
+2	DG	construction submittal checklist	construction submittal
+2	DG	construction submittal codes	construction submittal
+2	DG	construction submittal cover page	construction submittal
+2	DG	construction submittal cover page template	construction submittal
+2	DG	construction submittal definition	construction submittal
+2	DG	construction submittal divisions	construction submittal
+2	DG	construction submittal example	construction submittal
+2	DG	construction submittal form	construction submittal
+2	DG	construction submittal form pdf	construction submittal
+2	DG	construction submittal form template	construction submittal
+2	DG	construction submittal format	construction submittal
+2	DG	construction submittal log	construction submittal|submittal log
+2	DG	construction submittal log example	construction submittal|submittal log
+2	DG	construction submittal log excel	construction submittal|submittal log
+2	DG	construction submittal log template excel	construction submittal|submittal log
+2	DG	construction submittal management software	construction submittal
+2	DG	construction submittal numbering system	construction submittal
+2	DG	construction submittal package	construction submittal
+2	DG	construction submittal package example	construction submittal
+2	DG	construction submittal process	construction submittal|submittal process
+2	DG	construction submittal process flowchart	construction submittal|submittal process
+2	DG	construction submittal register	construction submittal
+2	DG	construction submittal responses	construction submittal
+2	DG	construction submittal review	construction submittal
+2	DG	construction submittal review stamp	construction submittal|submittal review
+2	DG	construction submittal schedule	construction submittal
+2	DG	construction submittal schedule template	construction submittal
+2	DG	construction submittal stamp	construction submittal
+2	DG	construction submittal stamp template	construction submittal
+2	DG	construction submittal template	construction submittal
+2	DG	construction submittal template excel	construction submittal
+2	DG	construction submittal template pdf	construction submittal
+2	DG	construction submittal tracker	construction submittal
+2	DG	construction submittal transmittal template	construction submittal
+2	DG	construction submittal types	construction submittal
+2	DG	construction submittals	construction submittal
+2	DG	construction submittals examples	construction submittal
+2	DG	difference between submission and submittal	submittal|submittal process
+2	DG	difference between submittal and rfi	submittal
+2	DG	difference between submittal and submission	submittal|submittal review
+2	DG	difference between submittal and transmittal	submittal|submittal log
+2	DG	free submittal log template	submittal log
+2	DG	how to do a submittal for construction	construction submittal
+2	DG	how to process a submittal in procore	submittal process
+2	DG	letter with noted by and approved by	approved as noted
+2	DG	material submittal log sheet	submittal log
+2	DG	meaning of approved as noted	approved as noted
+2	DG	procore submittal best practices	submittal
+2	DG	submittable login	submittal|submittal log
+2	DG	submittal	submittal
+2	DG	submittal abbreviation	submittal
+2	DG	submittal ai	submittal
+2	DG	submittal approval	submittal
+2	DG	submittal approval stamp	submittal
+2	DG	submittal builder	submittal
+2	DG	submittal checklist	submittal
+2	DG	submittal construction	submittal
+2	DG	submittal cover page	submittal
+2	DG	submittal cover sheet	submittal
+2	DG	submittal cover sheet template	submittal
+2	DG	submittal date	submittal
+2	DG	submittal definition	submittal|submittal process
+2	DG	submittal definition construction	submittal
+2	DG	submittal documents	submittal
+2	DG	submittal drawings	submittal
+2	DG	submittal engineer	submittal
+2	DG	submittal example construction	submittal
+2	DG	submittal exchange	submittal
+2	DG	submittal exchange cost	submittal
+2	DG	submittal exchange login	submittal|submittal log
+2	DG	submittal factory	submittal
+2	DG	submittal folder	submittal
+2	DG	submittal form	submittal
+2	DG	submittal form template	submittal
+2	DG	submittal format	submittal
+2	DG	submittal generator	submittal
+2	DG	submittal generator hilti	submittal
+2	DG	submittal guidelines	submittal
+2	DG	submittal holdings	submittal
+2	DG	submittal hvac	submittal
+2	DG	submittal in construction	submittal|construction submittal
+2	DG	submittal in spanish	submittal
+2	DG	submittal information	submittal
+2	DG	submittal letter	submittal
+2	DG	submittal log	submittal|submittal log
+2	DG	submittal log construction	submittal|submittal log
+2	DG	submittal log example	submittal log
+2	DG	submittal log excel	submittal log
+2	DG	submittal log excel template	submittal|submittal log
+2	DG	submittal log for construction	submittal|submittal log
+2	DG	submittal log format	submittal log
+2	DG	submittal log generator	submittal log
+2	DG	submittal log in	submittal|submittal log
+2	DG	submittal log in construction	construction submittal|submittal log
+2	DG	submittal log in procore	submittal log
+2	DG	submittal log meaning	submittal log
+2	DG	submittal log on procore	submittal log
+2	DG	submittal log procore	submittal|submittal log
+2	DG	submittal log sample	submittal log
+2	DG	submittal log template	submittal|submittal log
+2	DG	submittal log template excel	submittal log
+2	DG	submittal log template excel free	submittal log
+2	DG	submittal manager	submittal
+2	DG	submittal manager procore	submittal
+2	DG	submittal material	submittal
+2	DG	submittal meaning	submittal
+2	DG	submittal meaning in construction	submittal|construction submittal
+2	DG	submittal meaning in urdu	submittal
+2	DG	submittal naming convention	submittal
+2	DG	submittal notes	submittal
+2	DG	submittal numbering system	submittal
+2	DG	submittal or submission	submittal|submittal process
+2	DG	submittal pro	submittal
+2	DG	submittal process	submittal|submittal process
+2	DG	submittal process construction	submittal|submittal process
+2	DG	submittal process flowchart	submittal process
+2	DG	submittal process in construction	submittal|construction submittal|submittal process
+2	DG	submittal process in procore	submittal process
+2	DG	submittal procore	submittal
+2	DG	submittal register	submittal
+2	DG	submittal register template	submittal|submittal log
+2	DG	submittal registry	submittal
+2	DG	submittal responses	submittal
+2	DG	submittal review ai	submittal review
+2	DG	submittal review checklist	submittal review
+2	DG	submittal review cover page	submittal review
+2	DG	submittal review cover sheet	submittal review
+2	DG	submittal review form	submittal review
+2	DG	submittal review no exceptions taken	submittal review
+2	DG	submittal review responses	submittal review
+2	DG	submittal review stamp	submittal|submittal review
+2	DG	submittal review stamp for bluebeam	submittal review
+2	DG	submittal review stamp pdf	submittal review
+2	DG	submittal review stamp template	submittal|submittal review
+2	DG	submittal review template	submittal|submittal review
+2	DG	submittal review time	submittal review
+2	DG	submittal reviews	submittal review
+2	DG	submittal schedule	submittal
+2	DG	submittal sheet	submittal
+2	DG	submittal stamp	submittal
+2	DG	submittal template	submittal
+2	DG	submittal tracker	submittal
+2	DG	submittal tracking log	submittal log
+2	DG	submittal transmittal	submittal
+2	DG	submittal transmittal template	submittal
+2	DG	submittal types	submittal
+2	DG	submittal vs deliverable	submittal
+2	DG	submittal vs rfi	submittal
+2	DG	submittal vs shop drawing	submittal
+2	DG	submittal vs spec sheet	submittal
+2	DG	submittal vs submission	submittal|submittal review
+2	DG	submittal vs transmittal	submittal
+2	DG	submittal waiver	submittal
+2	DG	submittal website	submittal
+2	DG	submittal wizard	submittal
+2	DG	submittal word	submittal
+2	DG	submittal workflow	submittal
+2	DG	submittal workflow procore	submittal
+2	DG	submittals in construction	submittal|construction submittal
+2	DG	usace submittal review codes	submittal|submittal review
+2	DG	what does approved as noted mean	approved as noted
+2	DG	what is a construction submittal	construction submittal
+2	DG	what is a construction submittal package	construction submittal
+2	DG	what is a submittal log	submittal log
+2	DG	what is a submittal log in construction	submittal log
+2	DG	what is approved as noted	approved as noted
+2	DG	what is construction submittals	construction submittal
+2	DG	what is submittal exchange	submittal
+2	DG	what is submittals in construction	submittal
+2	DG	what is the submittal process	submittal process
+2	DG	what is the submittal process in construction	submittal process
+2	DG	when does the submittal process start	submittal|submittal process
+2	DG	when to use noted by and approved by	approved as noted
+2	DG	who is the submittal manager in procore	submittal
+2	DG	who manages the submittal process	submittal|submittal process
+1	G	abbreviation for approved as noted	approved as noted
+1	G	acc submittal log	submittal log
+1	G	accepted as noted meaning	approved as noted
+1	D	adobe approved as noted stamp	approved as noted
+1	D	ai construction submittal review	construction submittal
+1	G	ai submittal log	submittal log
+1	G	aia standard submittal review time	submittal review
+1	G	aia submittal log	submittal log
+1	G	aia submittal review time	submittal review
+1	G	approval note for payment	approved as noted
+1	G	approval note format	approved as noted
+1	G	approval note format for purchase	approved as noted
+1	G	approval note format in word	approved as noted
+1	G	approval note in hindi	approved as noted
+1	G	approval note meaning in hindi	approved as noted
+1	G	approval note sample	approved as noted
+1	G	approval note sheet	approved as noted
+1	G	approval note sheet format	approved as noted
+1	G	approval note template	approved as noted
+1	D	approve by or approved by	approved as noted
+1	G	approved and noted by	approved as noted
+1	G	approved as noted meaning in urdu	approved as noted
+1	G	approved as noted pdf stamp	approved as noted
+1	G	approved as noted resubmit	approved as noted
+1	G	approved as noted stamp adobe	approved as noted
+1	G	approved as noted stamp bluebeam	approved as noted
+1	G	approved as noted stamp for adobe	approved as noted
+1	D	approved as noted stamp pdf	approved as noted
+1	G	approved as noted vs approved with comments	approved as noted
+1	G	approved as noted vs no exceptions taken	approved as noted
+1	G	approved as noted vs reviewed as noted	approved as noted
+1	G	approved by or approved from	approved as noted
+1	D	approved by vs noted by	approved as noted
+1	D	approved by who or whom	approved as noted
+1	D	approved document k england	approved as noted
+1	D	approved document part h	approved as noted
+1	D	approved document part j	approved as noted
+1	D	approved document part k	approved as noted
+1	G	approved except as noted	approved as noted
+1	G	approved except as noted meaning	approved as noted
+1	G	approved or approved of	approved as noted
+1	G	approved or noted	approved as noted
+1	D	approved vs approved as noted	approved as noted
+1	D	approved vs not approved	approved as noted
+1	G	approved with noted	approved as noted
+1	G	architectural submittal	construction submittal
+1	G	architectural submittal log	submittal log
+1	G	autodesk submittal log	submittal log
+1	D	best approval for personal use	approved as noted
+1	G	best block submittals	submittal
+1	G	best construction submittal software	submittal|construction submittal
+1	G	best practices submittal packages procore	submittal
+1	G	bluebeam submittal review	submittal review
+1	G	bluebeam submittal review stamp download	submittal review
+1	G	brighton best submittals	submittal
+1	D	cbs material submittal process	submittal process
+1	D	cde submittal review	submittal review
+1	D	cdrl submittal process	submittal process
+1	D	cemco submittal process	submittal process
+1	D	city of aurora civil submittal process	submittal process
+1	D	city of richmond texas plan submittal process	submittal process
+1	D	clarkdietrich submittal process	submittal process
+1	G	cmic submittal process	submittal process
+1	D	commercial construction submittal log	construction submittal
+1	G	construction and specification	construction submittal
+1	G	construction deferred submittal	construction submittal
+1	G	construction job specification	construction submittal
+1	G	construction joint specification	construction submittal
+1	G	construction management submittals	construction submittal
+1	G	construction master specification divisions	construction submittal
+1	G	construction material specification	construction submittal
+1	G	construction material submittal	construction submittal
+1	G	construction material submittal form	construction submittal
+1	D	construction material submittal form template	construction submittal
+1	G	construction material submittal template	construction submittal
+1	G	construction outline specification nz	construction submittal
+1	G	construction permit submittal checklist	construction submittal
+1	D	construction plan submittal form	construction submittal
+1	G	construction project submittal log	construction submittal
+1	D	construction project submittal log template	construction submittal
+1	G	construction specification and quantity surveying pdf	construction submittal
+1	G	construction specification book	construction submittal
+1	G	construction specification division codes	construction submittal
+1	G	construction specification divisions	construction submittal
+1	G	construction specification divisions and subdivisions	construction submittal
+1	G	construction specification divisions list	construction submittal
+1	G	construction specification document	construction submittal
+1	G	construction specification document example	construction submittal
+1	G	construction specification example	construction submittal
+1	G	construction specification example pdf	construction submittal
+1	G	construction specification format	construction submittal
+1	G	construction specification format types	construction submittal
+1	G	construction specification guide	construction submittal
+1	G	construction specification index	construction submittal
+1	G	construction specification institute	construction submittal
+1	G	construction specification institute certification	construction submittal
+1	G	construction specification institute csi	construction submittal
+1	G	construction specification institute csi format	construction submittal
+1	G	construction specification institute divisions	construction submittal
+1	G	construction specification institute format	construction submittal
+1	G	construction specification institute masterformat	construction submittal
+1	G	construction specification institute pdf	construction submittal
+1	G	construction specification list	construction submittal
+1	G	construction specification manual	construction submittal
+1	G	construction specification meaning	construction submittal
+1	G	construction specification notes	construction submittal
+1	G	construction specification numbering system	construction submittal
+1	G	construction specification numbers	construction submittal
+1	G	construction specification pdf	construction submittal
+1	G	construction specification practice guide	construction submittal
+1	G	construction specification sections	construction submittal
+1	G	construction specification sections list	construction submittal
+1	G	construction specification software	construction submittal
+1	G	construction specification writer	construction submittal
+1	G	construction specification writer jobs	construction submittal
+1	G	construction specification writing	construction submittal
+1	G	construction specification writing book	construction submittal
+1	G	construction specification writing course	construction submittal
+1	G	construction specification writing pdf	construction submittal
+1	G	construction specification writing principles and procedures	construction submittal
+1	G	construction specification writing software	construction submittal
+1	G	construction submit a guest post	construction submittal
+1	G	construction submit blog post	construction submittal
+1	G	construction submit guest post	construction submittal
+1	G	construction submit listing	construction submittal
+1	D	construction submittal abbreviations	construction submittal
+1	G	construction submittal ai	construction submittal
+1	G	construction submittal ai tool	construction submittal
+1	G	construction submittal approval stamp	construction submittal
+1	G	construction submittal builder	construction submittal
+1	G	construction submittal company	construction submittal
+1	G	construction submittal coordinator	construction submittal
+1	D	construction submittal cover letter	construction submittal
+1	D	construction submittal cover sheet	construction submittal
+1	G	construction submittal cover sheet example	construction submittal
+1	D	construction submittal cover sheet template	construction submittal
+1	G	construction submittal cover sheet template word	construction submittal
+1	G	construction submittal coversheet	construction submittal
+1	G	construction submittal documents	construction submittal
+1	D	construction submittal flow chart	construction submittal
+1	G	construction submittal for record only	construction submittal
+1	G	construction submittal form word	construction submittal
+1	G	construction submittal generator	construction submittal
+1	G	construction submittal jobs	submittal|construction submittal
+1	G	construction submittal list	construction submittal
+1	D	construction submittal log template	construction submittal
+1	G	construction submittal meaning	construction submittal
+1	G	construction submittal naming convention	construction submittal
+1	D	construction submittal numbering	construction submittal
+1	G	construction submittal numbers	construction submittal
+1	G	construction submittal package template	construction submittal
+1	G	construction submittal program	construction submittal
+1	G	construction submittal register template	construction submittal
+1	G	construction submittal review ai	construction submittal|submittal review
+1	G	construction submittal review checklist	construction submittal
+1	G	construction submittal review form	construction submittal|submittal review
+1	D	construction submittal review stamp template	construction submittal|submittal review
+1	D	construction submittal review template	construction submittal
+1	G	construction submittal sample	construction submittal
+1	D	construction submittal sections	construction submittal
+1	G	construction submittal services	construction submittal
+1	G	construction submittal sheet	construction submittal
+1	D	construction submittal software	construction submittal
+1	D	construction submittal spreadsheet	construction submittal
+1	G	construction submittal template word	construction submittal
+1	D	construction submittal tracking log	construction submittal
+1	G	construction submittal tracking software	construction submittal
+1	G	construction submittal tracking template	construction submittal
+1	G	construction submittal training	construction submittal
+1	D	construction submittal transmittal	construction submittal
+1	G	construction submittal vs rfi	construction submittal
+1	D	construction submittal vs transmittal	construction submittal
+1	G	construction submittal workflow	construction submittal
+1	G	construction submittal writer	construction submittal
+1	D	construction submittals and rfis	construction submittal
+1	G	construction submittals and transmittals	construction submittal
+1	D	construction submittals best practices	construction submittal
+1	G	construction submittals examples pdf	construction submittal
+1	G	construction submittals explained	construction submittal
+1	G	construction submittals in spanish	construction submittal
+1	D	construction submittals meaning	construction submittal
+1	G	construction transmittal example	construction submittal
+1	G	construction transmittal form	construction submittal
+1	G	construction transmittal letter	construction submittal
+1	G	construction transmittal letter template	construction submittal
+1	G	construction transmittal vs submittal	construction submittal
+1	G	construction what is a submittal	construction submittal
+1	G	contractor submittal	construction submittal
+1	G	contractor submittal form	construction submittal
+1	G	contractor submittal log	construction submittal|submittal log
+1	G	contractor submittal review stamp	construction submittal|submittal review
+1	G	create submittal log in procore	submittal log
+1	D	csi submittal process	submittal process
+1	G	deferred submittal	submittal
+1	G	deferred submittal meaning	submittal
+1	G	deferred submittal process	submittal process
+1	D	deferred submittals in construction	construction submittal
+1	D	define submittal in construction	construction submittal
+1	G	definition of submittal	submittal
+1	D	definition of submittal in construction	construction submittal
+1	D	denver water submittal process	submittal process
+1	D	dewalt submittal generator	submittal
+1	D	difference between approved and accepted	approved as noted
+1	G	difference between approved and approved as noted	approved as noted
+1	D	difference between cut sheet and submittal	submittal
+1	G	difference between noted and approved	approved as noted
+1	D	difference between noted by and approved by	approved as noted
+1	G	difference between procurement log and submittal log	submittal log
+1	G	difference between rfi and submittal construction	construction submittal
+1	G	difference between submission and obedience	submittal
+1	G	difference between submission and surrender	submittal
+1	G	difference between submit and deposit	submittal
+1	G	difference between submit and summit	submittal
+1	D	difference between submittal and shop drawing	submittal
+1	G	difference between submittal and spec sheet	submittal
+1	G	difference between submittal and transmittal in construction	submittal
+1	G	difference between submittals and specifications	submittal
+1	D	difference between transmittal and submittal	submittal log|submittal process
+1	D	difference of noted by and approved by	approved as noted
+1	G	different types of construction submittals	construction submittal
+1	G	digital submittal review stamp	submittal review
+1	G	document submittal log	submittal log
+1	G	does noted mean accepted	approved as noted
+1	G	drawing submittal.log	submittal log
+1	G	dsa submittal process	submittal process
+1	G	ecocirc xl submittal	submittal
+1	D	electronic review comments - view submittal	submittal review
+1	D	engineering submittal log	submittal log
+1	G	engineering submittal review stamp	submittal review
+1	G	esa plan review submittal form	submittal review
+1	D	example of construction submittal	construction submittal
+1	D	example of submittal log	submittal log
+1	D	example submittal log construction	submittal log
+1	G	excel submittal log template	submittal
+1	G	expansion joint submittal	submittal
+1	D	free construction submittal log template	construction submittal
+1	D	free construction submittal template	construction submittal
+1	D	furnish as corrected vs approved as noted	approved as noted
+1	G	gaf submittal builder	submittal
+1	G	gc submittal review stamp	submittal review
+1	D	general contracting submittal process	submittal process
+1	G	government submittal codes	submittal
+1	G	government submittal review codes	submittal review
+1	G	gripple submittal	submittal
+1	D	gsa submittal matrix	submittal
+1	G	hardware submittal	submittal
+1	D	has approved or had approved	approved as noted
+1	G	hcai submittal process	submittal process
+1	G	hcai submittal requirements	submittal
+1	G	hilti submittal	submittal
+1	G	hilti submittal builder	submittal
+1	G	hilti submittal generator	submittal
+1	G	how do construction submittals work	construction submittal
+1	G	how does the submittal process work in construction	submittal process
+1	G	how to build a submittal log	construction submittal
+1	D	how to create a construction submittal	construction submittal
+1	D	how to create a submittal log	submittal log
+1	D	how to create a submittal log in procore	submittal log
+1	G	how to create submittal log from specifications in procore	submittal log
+1	G	how to create submittal log in procore	submittal log
+1	D	how to do a construction submittal	construction submittal
+1	G	how to do construction submittals	construction submittal
+1	G	how to do submittals	submittal process
+1	D	how to do submittals for construction	construction submittal
+1	D	how to generate a submittal log in procore	submittal log
+1	D	how to make a submittal in construction	construction submittal
+1	D	how to process a submittal	submittal process
+1	D	how to properly review construction submittal	construction submittal|submittal review
+1	D	how to review a submittal	submittal review
+1	D	how to review a submittal in procore	submittal review
+1	G	how to review construction submittals	construction submittal
+1	D	how to review submittals in construction	construction submittal
+1	G	how to submit a pokestop	submittal
+1	D	how to submit alabama form 2848a	submittal
+1	D	how to submit alphalist	submittal
+1	D	how to submit alphalist in eafs submission	submittal
+1	D	how to submit alphalist of employees	submittal
+1	D	how to submit alphalist of payees	submittal
+1	D	how to submit alphalist thru e submission	submittal
+1	D	how to submit alphalist to bir	submittal
+1	D	how to submit alphalist to bir online	submittal
+1	G	how to submit an appeal on tiktok	submittal
+1	G	how to submit construction sst	construction submittal
+1	G	how to submit ignou assignment	submittal
+1	G	how to submit life certificate online	submittal
+1	G	how to submit log	submittal log
+1	G	how to submit logbook	submittal log
+1	G	how to submit logbook for driving test	submittal log
+1	G	how to submit logbook hours	submittal log
+1	G	how to submit logbook nsw	submittal log
+1	G	how to submit logbook on roundtrip	submittal log
+1	G	how to submit logbook online	submittal log
+1	G	how to submit logbook qld	submittal log
+1	G	how to submit logo for trademark	submittal log
+1	G	how to submit premium processing	submittal process
+1	G	how to submit review	submittal review
+1	G	how to submit review on airbnb	submittal review
+1	G	how to submit review on amazon	submittal review
+1	G	how to submit review on app store	submittal review
+1	G	how to submit review on etsy	submittal review
+1	G	how to submit review on facebook	submittal review
+1	G	how to submit review on google	submittal review
+1	G	how to submit review on instagram	submittal review
+1	G	how to submit review paper	submittal review
+1	G	how to submit review request on instagram	submittal review
+1	G	how to submit sir form online	submittal
+1	G	how to submit sss acop online	submittal
+1	G	how to submit tax return	submittal
+1	G	how to submit tax return on efiling	submittal
+1	G	how to submit tax return online	submittal
+1	G	how to submit ticket in gcash	submittal
+1	G	how to upload submittal log in procore	submittal log
+1	G	how to write a construction submittal	construction submittal
+1	D	how to write a submittal for construction	construction submittal
+1	G	hubbell submittal builder	submittal
+1	G	hvac submittal example	submittal
+1	D	if approved or if approve	approved as noted
+1	G	import submittal log procore	submittal log
+1	D	industry standard submittal review time	submittal review
+1	G	is submittable legit	submittal review
+1	G	is submittal a noun	submittal
+1	G	jm submittal	submittal
+1	G	jm submittal wizard	submittal
+1	G	knuab121a submittal	submittal
+1	G	knuab181a submittal	submittal
+1	G	lg knuab121a submittal	submittal
+1	D	make corrections noted vs approved as noted	approved as noted
+1	G	master submittal log	submittal log
+1	G	material submittal form	submittal
+1	G	material submittal format	submittal
+1	G	material submittal log	submittal log
+1	G	material submittal log excel	submittal log
+1	G	material submittal log template	submittal log
+1	G	material submittal process	submittal process
+1	G	material submittal review	submittal review
+1	G	material submittal review checklist	submittal review
+1	D	mep submittal process	submittal process
+1	D	mep submittal review	submittal review
+1	D	mndot process b submittal	submittal process
+1	D	most advanced yet acceptable	approved as noted
+1	D	mytdec forms electronic submittal process	submittal process
+1	G	national xp submittal	submittal
+1	D	no exceptions taken vs approved as noted	approved as noted
+1	G	no submittal	submittal
+1	D	nodded discretly in approval	approved as noted
+1	G	non-submittal	submittal
+1	D	noted by and approved by	approved as noted
+1	D	noted by or approved by	approved as noted
+1	D	noted by vs approved by	approved as noted
+1	D	noted versus approved	approved as noted
+1	G	noted vs approved	approved as noted
+1	G	ocfa submittal	submittal
+1	G	ogs submittal exchange	submittal
+1	G	oracle submittal exchange	submittal
+1	G	oracle submittal exchange login	submittal
+1	G	original submittal	submittal
+1	G	plan review submittal form	submittal review
+1	D	post submittal process	submittal process
+1	D	pre approval venture x	approved as noted
+1	G	pre qualification submittal	submittal
+1	G	procore approved as noted	approved as noted
+1	G	procore submittal log generator	submittal log
+1	G	procore submittal log import	submittal log
+1	D	procore submittal log template	submittal log
+1	D	procore submittal process	submittal process
+1	G	procore submittal review	submittal review
+1	G	procore submittal review options	submittal review
+1	D	professional submittal document review	submittal review
+1	D	professional submittal process	submittal process
+1	G	project submittal log	submittal log
+1	G	qbs submittal documents illinois gov	submittal
+1	G	qualification submittal	submittal
+1	G	quietflex submittal	submittal
+1	G	quikrete submittal	submittal
+1	G	quikrete submittal sheet	submittal
+1	G	quotation submittal	submittal
+1	G	remy submittal review	submittal review
+1	G	rfi submittal process	submittal process
+1	D	sample construction submittal log	submittal log
+1	D	sample letter with noted by and approved by	approved as noted
+1	G	shop drawing submittal review stamp	submittal review
+1	G	simple submittal log	submittal log
+1	D	simpson submittal generator	submittal
+1	G	smartsheet submittal log	submittal log
+1	G	standard submittal review time	submittal review
+1	G	submit a log	submittal log
+1	G	submit a log wyze	submittal log
+1	G	submit a review	submittal review
+1	G	submit a review facebook	submittal review
+1	G	submit a review on google	submittal review
+1	G	submit a review on yelp	submittal review
+1	G	submit a review paper	submittal review
+1	G	submit a review rogers	submittal review
+1	G	submit amazon review	submittal review
+1	G	submit and process	submittal process
+1	G	submit review article	submittal review
+1	G	submittable review	submittal review
+1	G	submittal a word	submittal
+1	G	submittal and rfi log	submittal log
+1	G	submittal and transmittal difference	submittal
+1	G	submittal and transmittal meaning	submittal
+1	D	submittal application form	submittal
+1	D	submittal application process	submittal|submittal process
+1	G	submittal approval form	submittal
+1	G	submittal approval process	submittal process
+1	G	submittal approval stamp bluebeam	submittal
+1	G	submittal approval stamp pdf	submittal
+1	D	submittal approval workflow	submittal
+1	D	submittal approved as noted meaning	approved as noted
+1	G	submittal autodesk construction cloud	construction submittal
+1	D	submittal automation tools	submittal
+1	D	submittal best practices	submittal
+1	D	submittal blank	submittal
+1	D	submittal book	submittal
+1	D	submittal box	submittal
+1	D	submittal builder procore	submittal
+1	D	submittal builder tool	submittal
+1	G	submittal clerk	submittal
+1	G	submittal clerk job description	submittal
+1	D	submittal codes	submittal
+1	D	submittal codes usace	submittal
+1	G	submittal construction example	submittal
+1	D	submittal construction meaning	submittal
+1	G	submittal coordinator	submittal
+1	G	submittal coordinator job description	submittal
+1	G	submittal coordinator jobs	submittal
+1	D	submittal cover	submittal
+1	G	submittal cover page template	submittal
+1	G	submittal cover sheet template word	submittal
+1	G	submittal dashboard	submittal
+1	D	submittal definition in construction	construction submittal
+1	D	submittal definition in engineering	submittal process
+1	D	submittal details	submittal
+1	D	submittal disposition	submittal
+1	G	submittal divisions	submittal
+1	D	submittal document review	submittal review
+1	G	submittal documents for review	submittal review
+1	D	submittal drawing requirements	submittal
+1	D	submittal drawing review	submittal review
+1	G	submittal drawings are usually prepared by	submittal
+1	G	submittal en español	submittal
+1	G	submittal engineer job description	submittal
+1	D	submittal example	submittal
+1	G	submittal examples	submittal|submittal log|submittal review|submittal process
+1	D	submittal exchange api	submittal
+1	G	submittal exchange log in	submittal log
+1	G	submittal exchange oracle	submittal
+1	D	submittal exchange pricing	submittal
+1	D	submittal exchange process	submittal|submittal process
+1	D	submittal exchange sign up	submittal
+1	G	submittal file	submittal
+1	D	submittal files	submittal
+1	G	submittal for approval	submittal
+1	G	submittal for construction	submittal
+1	G	submittal for record only	submittal
+1	G	submittal form for construction	submittal
+1	G	submittal game	submittal
+1	G	submittal genius	submittal
+1	G	submittal grant	submittal
+1	D	submittal grant management	submittal
+1	D	submittal graphic	submittal
+1	G	submittal guide	submittal
+1	D	submittal header	submittal
+1	G	submittal help	submittal
+1	D	submittal hilti	submittal
+1	D	submittal icon	submittal
+1	G	submittal in a sentence	submittal
+1	D	submittal in construction example	construction submittal
+1	G	submittal in construction meaning	submittal
+1	D	submittal in engineering	submittal
+1	G	submittal in french	submittal
+1	D	submittal in procore	submittal
+1	G	submittal is it a word	submittal
+1	D	submittal items	submittal
+1	G	submittal jobs	submittal
+1	G	submittal letter template	submittal
+1	G	submittal link	submittal
+1	G	submittal link login	submittal log
+1	D	submittal list	submittal
+1	G	submittal log construction template	submittal log
+1	G	submittal log examples	submittal|submittal log
+1	D	submittal log for construction approval	submittal|construction submittal|submittal log
+1	D	submittal log for construction contract	submittal|construction submittal|submittal log
+1	D	submittal log for construction documents	submittal log
+1	D	submittal log for construction drawings	submittal log
+1	D	submittal log for construction in excel	submittal log
+1	D	submittal log for construction management	submittal log
+1	D	submittal log for construction materials	submittal log
+1	D	submittal log for construction project	submittal log
+1	D	submittal log for construction schedule	submittal log
+1	D	submittal log from procore	submittal log
+1	G	submittal log in excel	submittal log
+1	D	submittal log schedule	submittal log
+1	G	submittal log sheet	submittal log
+1	G	submittal log software	submittal log
+1	D	submittal log spreadsheet	submittal log
+1	G	submittal log template construction	submittal log
+1	G	submittal log template excel free download	submittal log
+1	D	submittal log template for construction	submittal log
+1	D	submittal log template free	submittal log
+1	D	submittal log template on acc	submittal log
+1	G	submittal log template procore	submittal log
+1	G	submittal log vs procurement log	submittal log
+1	G	submittal log vs register	submittal log
+1	D	submittal logs	submittal log
+1	D	submittal logs for construction	submittal log
+1	G	submittal manager job description	submittal
+1	D	submittal manager trimble	submittal
+1	D	submittal matrix	submittal
+1	G	submittal meaning in hindi	submittal
+1	G	submittal name	submittal
+1	D	submittal no	submittal
+1	D	submittal no exception taken	submittal
+1	G	submittal no exceptions taken	submittal
+1	D	submittal notice	submittal
+1	G	submittal number	submittal
+1	D	submittal numbering	submittal
+1	G	submittal of documents	submittal
+1	G	submittal of material	submittal
+1	G	submittal on procore	submittal
+1	G	submittal or submittal	submittal
+1	D	submittal order	submittal
+1	D	submittal package	submittal
+1	G	submittal package construction	submittal
+1	D	submittal package examples	submittal
+1	G	submittal package meaning	submittal
+1	G	submittal package procore	submittal
+1	G	submittal permissions procore	submittal
+1	D	submittal plan	submittal
+1	D	submittal procedures	submittal process
+1	D	submittal process flow diagram	submittal process
+1	D	submittal process for mechanical contractor	submittal process
+1	D	submittal process in buildops	submittal process
+1	G	submittal process meaning	submittal process
+1	G	submittal process procore	submittal process
+1	G	submittal procurement log	submittal log
+1	D	submittal pronunciation	submittal
+1	D	submittal qualification data	submittal
+1	G	submittal que significa	submittal
+1	G	submittal quote	submittal
+1	G	submittal register construction	submittal|submittal log
+1	G	submittal register er 415 1 10	submittal log
+1	G	submittal register example	submittal|submittal log
+1	G	submittal register in procore	submittal log
+1	G	submittal register log	submittal log
+1	G	submittal register meaning	submittal log
+1	G	submittal register procore	submittal log
+1	G	submittal register template excel	submittal log
+1	G	submittal register usace	submittal log
+1	D	submittal register vs submittal log	submittal log
+1	D	submittal request form	submittal
+1	G	submittal requirements	submittal|submittal process
+1	D	submittal response template	submittal
+1	D	submittal review	submittal|submittal review
+1	D	submittal review codes	submittal review
+1	D	submittal review codes usace	submittal review
+1	G	submittal review comments	submittal review
+1	D	submittal review cover	submittal review
+1	G	submittal review disclaimer	submittal review
+1	D	submittal review examples	submittal review
+1	G	submittal review in construction	submittal review
+1	G	submittal review meaning	submittal review
+1	D	submittal review notes	submittal review
+1	D	submittal review page	submittal review
+1	D	submittal review process	submittal review
+1	D	submittal review sheet	submittal review
+1	G	submittal review stamp bluebeam	submittal|submittal review
+1	D	submittal review stamp disclaimer	submittal review
+1	D	submittal review stamp template pdf	submittal review
+1	D	submittal review stamps	submittal review
+1	G	submittal review status	submittal review
+1	D	submittal reviewed as noted	submittal review
+1	G	submittal reviewed for information only	submittal review
+1	D	submittal reviewer	submittal review
+1	G	submittal schedule example	submittal
+1	G	submittal schedule template	submittal
+1	D	submittal sheet process	submittal process
+1	D	submittal software	submittal
+1	D	submittal software options	submittal
+1	D	submittal spelling	submittal
+1	G	submittal stamp template	submittal
+1	G	submittal stamp template free	submittal
+1	G	submittal status	submittal
+1	G	submittal status reviewed not selected	submittal review
+1	G	submittal status under review	submittal review
+1	G	submittal substitution request form	submittal
+1	D	submittal summary report	submittal
+1	G	submittal synonym	submittal
+1	D	submittal template construction	submittal
+1	G	submittal template pdf	submittal
+1	G	submittal tracker template	submittal
+1	D	submittal tracking form	submittal
+1	G	submittal tracking log excel	submittal|submittal log
+1	D	submittal tracking process	submittal process
+1	D	submittal tracking system	submittal
+1	G	submittal transmittal form	submittal
+1	D	submittal types in construction	construction submittal
+1	D	submittal updates	submittal
+1	D	submittal variation in ecms	submittal
+1	D	submittal versus submission	submittal
+1	G	submittal vs cut sheet	submittal
+1	G	submittal vs proposal	submittal
+1	G	submittal vs quote	submittal
+1	D	submittal vs rfi in construction	submittal|construction submittal
+1	D	submittal vs submission definition	submittal|submittal review|submittal process
+1	D	submittal vs submission meaning	submittal review|submittal process
+1	G	submittal vs submittal	submittal
+1	G	submittal vs transmittal construction	submittal
+1	D	submittal wizard 3m	submittal
+1	D	submittal workflow image	submittal
+1	D	submittal workflow process	submittal process
+1	G	submittal workflow template	submittal
+1	G	submittal workflow template procore	submittal
+1	G	submittal writing	submittal
+1	G	submittal y rfi	submittal
+1	G	submittal y transmittal	submittal
+1	G	submittal y transmittal que es	submittal
+1	G	submittal znacenje	submittal
+1	G	submittal.number meaning	submittal
+1	G	submittals en procore	submittal
+1	D	submittals in construction meaning	construction submittal
+1	D	submittals in construction process	construction submittal
+1	G	submittals meaning in construction	submittal
+1	G	submittals vs submissions	submittal review
+1	D	submitted auf deutsch	submittal
+1	D	submitted by meaning	submittal
+1	D	submitted confirmation	submittal
+1	D	submitted contract	submittal
+1	D	submitted for approval	submittal
+1	D	submitted for approval please in hindi	submittal
+1	D	submitted google forms	submittal
+1	D	submitted icon	submittal
+1	D	submitted ideas	submittal
+1	D	submitted in hindi	submittal
+1	D	submitted items	submittal
+1	D	submitted japanese names	submittal
+1	D	submitted journal	submittal
+1	D	submitted meaning	submittal
+1	D	submitted spelling	submittal
+1	D	submitted successfully	submittal
+1	D	submitted synonym	submittal
+1	D	submitted under separate cover	submittal
+1	D	submitted yesterday	submittal
+1	G	tceq plan review submittal form	submittal review
+1	G	tceq submittal process	submittal process
+1	G	technical submittal	submittal
+1	G	the submittal process	submittal process
+1	G	the submittal process is managed by	submittal process
+1	D	this has been approved	approved as noted
+1	D	this is approved meaning	approved as noted
+1	D	transmittal vs submittal construction	construction submittal
+1	D	txdot submittal process	submittal process
+1	G	types of construction submittals	construction submittal
+1	G	typical submittal review time	submittal review
+1	G	unistrut submittal	submittal
+1	G	unistrut submittal pdf	submittal
+1	G	upload submittal log to procore	submittal log
+1	G	uponor submittal	submittal
+1	D	usace construction submittal playbook	construction submittal
+1	G	usace submittal codes	submittal
+1	G	usace submittal codes pdf	submittal
+1	D	usace submittal process	submittal process
+1	G	usace submittal register	submittal
+1	G	usace submittal register excel	submittal
+1	G	usg submittal	submittal
+1	G	usg submittal builder	submittal
+1	D	va construction submittal form	construction submittal
+1	D	was approved or is approved	approved as noted
+1	G	wdnr submittal portal	submittal
+1	D	what are submittals in construction	construction submittal
+1	D	what are submittals in construction projects	construction submittal
+1	G	what do construction submittals look like	construction submittal
+1	G	what does a submittal log look like	submittal log
+1	G	what does approved as noted mean in construction	approved as noted
+1	G	what does approved as noted mean in procore	approved as noted
+1	G	what does approved as noted mean on a submittal	approved as noted
+1	G	what does formally approved mean	approved as noted
+1	G	what does in progress mean on submittable	submittal process
+1	G	what is a construction project submittal	construction submittal
+1	D	what is a construction submittal log	construction submittal
+1	D	what is a deferred submittal in construction	construction submittal
+1	D	what is a submittal in construction	construction submittal
+1	G	what is a submittal package in construction	construction submittal
+1	D	what is a submittal review	submittal review
+1	D	what is a submittal used for in construction	construction submittal
+1	D	what is a transmittal vs a submittal	submittal process
+1	D	what is approved document k	approved as noted
+1	D	what is approved document r	approved as noted
+1	G	what is construction specification	construction submittal
+1	G	what is construction specification institute	construction submittal
+1	G	what is included in a construction submittal	construction submittal
+1	G	what is log s	submittal log
+1	D	what is material submittal in construction	construction submittal
+1	G	what is process specification	submittal process
+1	G	what is process specification in software engineering	submittal process
+1	G	what is processor specification	submittal process
+1	G	what is submission in marriage	submittal
+1	G	what is submission process	submittal process
+1	G	what is submission process in insurance	submittal process
+1	G	what is submission processing center	submittal process
+1	G	what is submission processing from the irs	submittal process
+1	G	what is submission processing from the irs letter	submittal process
+1	D	what is submittal	submittal
+1	D	what is submittal data	submittal|submittal log
+1	G	what is submittal form	submittal
+1	D	what is submittal information	submittal
+1	G	what is submittal log	submittal|submittal log
+1	D	what is submittal mean	submittal log
+1	G	what is submittal meaning	submittal
+1	G	what is submittal package	submittal
+1	G	what is submittal register	submittal|submittal log
+1	D	what is submittal tracking	submittal|submittal log
+1	D	what is submittalreport template	submittal
+1	G	what is submittals	submittal
+1	D	what is submittals for a project	submittal
+1	G	what is submittals in procore	submittal
+1	G	what is the difference between approved and approved as noted	approved as noted
+1	G	what is the purpose of construction submittals	construction submittal
+1	D	when submit tax return 2026	submittal
+1	D	when to use an rfi vs a submittal	submittal
+1	D	which comes first noted by or approved by	approved as noted
+1	G	which is higher noted by or approved by	approved as noted
+1	G	who approves construction submittals	construction submittal
+1	G	who approves submittals	submittal
+1	G	who approves submittals in construction	submittal
+1	D	who approves the law	approved as noted
+1	G	who does submittals in construction	submittal
+1	G	who makes submittals	submittal
+1	D	who provides a submittal	submittal
+1	G	who reviews submittals	submittal|submittal review
+1	G	who should initiate submittals	submittal
+1	G	who submits submittals	submittal
+1	D	who submitted charles oliveira	submittal
+1	D	who submitted the virginia plan	submittal
+1	G	who typically approves submittals	submittal
+1	G	why are submittals important	submittal
+1	G	why are submittals important in construction	submittal
+1	D	why do i need approval	approved as noted
+1	D	why submit fafsa early	submittal
+1	D	why submit to god's rulership now	submittal
+1	G	zlabgp04a submittal	submittal
+1	G	zoning submittal	submittal
+1	G	zoomlock submittal	submittal

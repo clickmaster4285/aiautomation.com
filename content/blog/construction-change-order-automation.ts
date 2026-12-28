@@ -54,7 +54,7 @@ export const constructionChangeOrderAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-22',
-  dateModified: '2026-12-22',
+  dateModified: '2026-12-28',
   readMinutes: 19,
   intro: [
     'The drywall crew opens a wall and finds framing that does not match the drawings. The foreman texts three photos to the superintendent. The superintendent forwards them to the project manager with one line of explanation. The electrical subcontractor emails its own price two days later, referencing a different sheet. The estimator builds a number in a spreadsheet, the owner’s representative replies to an older thread, and by the time someone asks whether the work was approved, the answer depends on which inbox you check.',
@@ -362,7 +362,7 @@ export const constructionChangeOrderAutomation: BlogArticle = {
           ordered: true,
           items: [
             '**Capture.** The superintendent submits the field form from a phone: project P-2307, grid lines C/4 to C/6, four photos, and a note that work in that bay has stopped. The workflow logs the time received and replies with change record CR-0412.',
-            '**Matching.** Rules match P-2307 to the prime contract and to the drywall and electrical subcontracts. A search finds an open RFI about the same grid line; the coordinator confirms the link.',
+            '**Matching.** Rules match P-2307 to the prime contract and to the drywall and electrical subcontracts. A search finds an open RFI about the same grid line (our separate guide explains [how RFIs are routed, answered and distributed](/blog/construction-rfi-management-automation)); the coordinator confirms the link.',
             '**Missing information.** The form lacks the drawing sheet number. The workflow asks the superintendent for it and attaches the RFI. The superintendent adds sheet A-201, revision 2.',
             '**Extraction and validation.** AI drafts a summary from the photos’ captions and the RFI thread. Validation confirms that A-201 revision 2 is the current sheet. The estimator accepts the summary with one edit.',
             '**Routing.** The change type is “unforeseen condition”, so the record goes to the project manager and estimator with a review due date three working days out, a period the contractor chose for this project.',

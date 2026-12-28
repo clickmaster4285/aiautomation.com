@@ -84,7 +84,7 @@ export const vendorOnboardingAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: '**Vendor onboarding automation uses workflow, integration and, where useful, AI tools to move a new supplier from an internal request to an approved, active supplier record.** Each check, approval and record update happens in a set order and is logged. It sits between choosing a supplier and paying one.',
+          text: '**Vendor onboarding automation uses workflow, integration and, where useful, AI tools to move a new supplier from an internal request to an approved, active supplier record.** Each check, approval and record update happens in a set order and is logged. It sits between choosing a supplier and paying one. Many teams call the same thing supplier onboarding automation; this guide treats the two terms as one process.',
         },
         {
           type: 'p',
@@ -107,7 +107,7 @@ export const vendorOnboardingAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Manual onboarding rarely fails in one step. It fails through small gaps that add up:',
+          text: 'Manual onboarding rarely fails in one step. It fails through small gaps that add up, and each one is a gap supplier onboarding automation is meant to close:',
         },
         {
           type: 'list',
@@ -131,6 +131,10 @@ export const vendorOnboardingAutomation: BlogArticle = {
     {
       heading: 'The complete vendor onboarding automation workflow',
       blocks: [
+        {
+          type: 'p',
+          text: 'The workflow below is the core of supplier onboarding automation: six gates, each with an exit path, so every case either moves forward or stops with a clear reason and an owner.',
+        },
         {
           type: 'figure',
           src: `${IMG}/vendor-onboarding-flow-1920.webp`,
@@ -509,7 +513,7 @@ export const vendorOnboardingAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Measure speed and control together. A shorter cycle time is not an improvement if it came from skipping checks. Compare like with like, by tier, because a critical supplier should take longer than an office supplier.',
+          text: 'Measure speed and control together. A shorter cycle time is not an improvement if it came from skipping checks, so judge supplier onboarding automation on both. Compare like with like, by tier, because a critical supplier should take longer than an office supplier.',
         },
         {
           type: 'table',
@@ -540,7 +544,7 @@ export const vendorOnboardingAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Start with one supplier category or one business unit. A single category, such as facilities contractors, lets you test tiers, documents, approvals and the ERP write on a small volume. You can fix the rules before every supplier type depends on them.',
+          text: 'Start supplier onboarding automation with one supplier category or one business unit. A single category, such as facilities contractors, lets you test tiers, documents, approvals and the ERP write on a small volume. You can fix the rules before every supplier type depends on them.',
         },
         {
           type: 'list',
@@ -598,6 +602,11 @@ export const vendorOnboardingAutomation: BlogArticle = {
       question: 'What is vendor onboarding automation?',
       answer:
         'It is the use of workflow, integration and, where useful, AI tools to move a new supplier from an internal request to an approved, active supplier record. The workflow collects what the supplier’s risk tier needs and runs checks. It routes approvals and writes the approved data to the ERP, logging each step.',
+    },
+    {
+      question: 'Is supplier onboarding automation the same as vendor onboarding automation?',
+      answer:
+        'Yes. Supplier and vendor are used interchangeably for the businesses you buy from, so supplier onboarding automation and vendor onboarding automation describe the same workflow: collect, check, approve and activate a new supplier record.',
     },
     {
       question: 'What is the difference between vendor onboarding and supplier qualification?',
