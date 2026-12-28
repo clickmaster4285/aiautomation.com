@@ -1,6 +1,6 @@
 # /blog/manufacturing-production-rescheduling-automation: report (28 Dec 2026)
 
-Status: built and verified on the local production build. Not committed, not deployed.
+Status: built and verified on the local production build. Committed ee76d58 on seo/final-remediation-2026-12-18; not pushed or deployed.
 
 ## Page
 
