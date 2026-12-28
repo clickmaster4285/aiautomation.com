@@ -45,7 +45,7 @@ export const supplierQualityIncidentScarAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-23',
-  dateModified: '2026-12-23',
+  dateModified: '2026-12-28',
   readMinutes: 22,
   intro: [
     'A receiving inspector at a pump manufacturer measures a sample from a new delivery of machined brackets. Seven of the 50 parts are out of tolerance on one flange dimension. The lot has 1,200 brackets. Some brackets from an earlier lot from the same supplier went to the assembly line yesterday. Two finished pumps may already be on a truck.',
@@ -672,7 +672,7 @@ export const supplierQualityIncidentScarAutomation: BlogArticle = {
             '**Not monitoring for recurrence.** Without a watch period, nobody notices the defect coming back.',
             '**Disconnected documents.** Supplier files stored in email cannot be found at the next audit.',
             '**No escalation for overdue responses.** Deadlines without consequences are suggestions.',
-            '**No link to supplier performance records.** Repeat incidents should show up in supplier reviews and sourcing decisions.',
+            '**No link to supplier performance records.** Repeat incidents should show up in supplier reviews and sourcing decisions; our guide to [supplier performance management](/blog/supplier-performance-scorecard-automation) covers those recurring reviews.',
           ],
         },
       ],

@@ -430,7 +430,7 @@ export const freightClaimsManagementAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Freight claims processing touches most of the systems a shipper runs. The workflow does not replace them; it reads from them and writes back only what it is allowed to.',
+          text: 'Freight claims processing touches most of the systems a shipper runs. The workflow does not replace them; it reads from them and writes back only what it is allowed to. Most of the shipment facts a claim needs, such as the carrier, the agreed rate and the pickup details, were first recorded when the load was tendered, which is why a clean [load tender workflow](/blog/load-tender-management-automation) makes claims easier later.',
         },
         {
           type: 'table',

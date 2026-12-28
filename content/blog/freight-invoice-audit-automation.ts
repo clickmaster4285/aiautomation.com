@@ -43,7 +43,7 @@ export const freightInvoiceAuditAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-23',
-  dateModified: '2026-12-23',
+  dateModified: '2026-12-28',
   readMinutes: 24,
   intro: [
     'A freight invoice audit answers one question before money leaves the business: does this carrier bill match what was agreed and what actually happened to the shipment? An LTL invoice can carry a line-haul charge, a discount, a fuel surcharge and one or more accessorials. Each one depends on a different record: the rate agreement, the fuel index for that week, the bill of lading, the delivery record or a reweigh certificate.',
@@ -261,7 +261,7 @@ export const freightInvoiceAuditAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'The shipment record itself often comes from several systems: the TMS for the tender and rate quote, the warehouse for the ship confirmation and weight, the ERP for the order and bill-to, and tracking or [proof of delivery records](/blog/proof-of-delivery-automation) for delivery times and exceptions. Join them on the same shipment ID before the invoice arrives, so the audit has one record to compare with.',
+          text: 'The shipment record itself often comes from several systems: the TMS for the tender and rate quote, the warehouse for the ship confirmation and weight, the ERP for the order and bill-to, and tracking or [proof of delivery records](/blog/proof-of-delivery-automation) for delivery times and exceptions. Join them on the same shipment ID before the invoice arrives, so the audit has one record to compare with. The accepted tender is the cleanest source of the expected rate; our guide to [load tender management automation](/blog/load-tender-management-automation) shows how that acceptance gets recorded.',
         },
       ],
     },
