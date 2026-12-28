@@ -1,0 +1,86 @@
+{
+ "note": "Google Trends related queries, US, today 5-y, run 2026-12-28. Top = relative to the top related query (100); rising = growth. Strings like \"related HTTP 429\" = rate limited.",
+ "data": {
+  "submittal": {
+   "top": [
+    "submittal construction (100)",
+    "what is a submittal (74)",
+    "submittal exchange (60)",
+    "submittal form (59)",
+    "submittal meaning (41)",
+    "deferred submittal (25)",
+    "submittal process (25)",
+    "submittal log (25)",
+    "what is a submittal in construction (17)",
+    "submittal definition (17)",
+    "what does submittal mean (12)",
+    "submittal exchange login (10)",
+    "submittal vs submission (9)",
+    "procore submittal workflow (8)"
+   ],
+   "rising": [
+    "procore submittal workflow (+190%)",
+    "what is a submittal in construction (+150%)",
+    "what is a submittal (+130%)",
+    "what does submittal mean (+80%)",
+    "submittal meaning (+60%)",
+    "submittal construction (+50%)"
+   ]
+  },
+  "construction submittals": {
+   "top": [
+    "submittals in construction (100)",
+    "submittals for construction (68)",
+    "what are submittals in construction (35)",
+    "construction submittals examples (7)"
+   ],
+   "rising": [
+    "submittals for construction (+70%)",
+    "what are submittals in construction (+70%)"
+   ]
+  },
+  "submittal review": {
+   "top": [],
+   "rising": []
+  },
+  "submittal log": {
+   "top": [],
+   "rising": []
+  },
+  "shop drawings": {
+   "top": [
+    "construction shop drawings (100)",
+    "what are shop drawings (93)",
+    "steel shop drawings (62)",
+    "shop drawings in construction (62)",
+    "shop drawings meaning (35)",
+    "structural shop drawings (35)",
+    "what are shop drawings in construction (28)",
+    "architectural shop drawings (25)",
+    "shop drawings definition (24)",
+    "shop drawings software (21)",
+    "millwork shop drawings (18)",
+    "structural steel shop drawings (15)"
+   ],
+   "rising": [
+    "what are shop drawings in construction (+300%)",
+    "shop drawings in construction (+200%)",
+    "shop drawings meaning (+140%)",
+    "structural shop drawings (+80%)",
+    "what are shop drawings (+80%)",
+    "architectural shop drawings (+70%)",
+    "construction shop drawings (+70%)"
+   ]
+  },
+  "submittal process": {
+   "top": [
+    "construction submittal process (100)"
+   ],
+   "rising": []
+  },
+  "approved as noted": {
+   "top": [],
+   "rising": []
+  }
+ }
+}

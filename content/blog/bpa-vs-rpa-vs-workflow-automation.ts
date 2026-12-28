@@ -26,7 +26,7 @@ export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
   metaDescription:
     'BPA vs RPA vs workflow automation, explained with one process built three ways, a decision table by situation, and how each is billed and maintained.',
   keywords:
-    'bpa vs rpa, business process automation vs rpa, rpa vs bpa, difference between rpa and bpa, rpa vs workflow automation, bpa vs rpa vs workflow automation, is zapier rpa, desktop flows vs cloud flows, rpa and bpa',
+    'bpa vs rpa, business process automation vs rpa, rpa vs bpa, difference between rpa and bpa, rpa vs workflow automation, bpa vs rpa vs workflow automation, is zapier rpa, bpa suite vs workflow tool, desktop flows vs cloud flows, rpa and bpa',
   h1: 'BPA vs RPA vs Workflow Automation: Which Does Your Process Need?',
   excerpt:
     'BPA vs RPA vs workflow automation in plain terms: one is the whole process, the other two are ways of doing its steps. One invoice process built three ways, a decision table, and how each is billed and maintained.',
@@ -187,6 +187,34 @@ export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
           text: 'Automating each step faster will not fix any of these. The process needs an owner, agreed rules and an exception queue first, and then the steps can be built. Some processes also run for weeks, waiting on people or documents, which is where [business process automation software](/products/ai-workflow-business-process-automation/business-process-automation-software) built for long-running cases can matter more than a workflow platform.',
         },
       ],
+      subsections: [
+        {
+          heading: 'BPA suite vs workflow tool: which one to buy',
+          blocks: [
+            {
+              type: 'p',
+              text: 'The same question often arrives as a buying decision: a BPA suite vs workflow tool. A workflow tool, such as Zapier, Make or n8n, connects apps through their APIs and runs a trigger and its actions. A BPA suite, also sold as business process management (BPM) or process orchestration software, models the whole process: cases, roles, approvals, deadlines, exception queues and one status for every case, often over weeks.',
+            },
+            {
+              type: 'table',
+              caption: 'BPA suite vs workflow tool at a glance',
+              head: ['', 'Workflow tool', 'BPA suite'],
+              rows: [
+                ['Unit of work', 'One trigger and its actions', 'One case, from start to finish'],
+                ['Typical duration', 'Seconds to minutes', 'Hours to weeks, waiting on people or documents'],
+                ['People in the loop', 'Optional approval steps', 'Roles, task queues, deadlines and escalation'],
+                ['Status and audit', 'Run history per workflow', 'One status and history per case'],
+                ['How it is built', 'Quickly, by operations staff or a partner', 'Usually a project with a named process owner'],
+                ['What it costs to start', 'Low; billed by how much runs', 'Higher; depends on the vendor and plan'],
+              ],
+            },
+            {
+              type: 'p',
+              text: 'The process decides a BPA suite vs workflow tool choice, not the feature list. If none of the signs above apply, a workflow tool is enough and much cheaper to run. If they do apply, a workflow tool alone will not give you a case status or an exception queue, so you need a BPA suite or a process designed around your existing systems. Many businesses end up with both: the BPA suite owns the case, and workflow tools do the app-to-app steps inside it.',
+            },
+          ],
+        },
+      ],
     },
     {
       heading: 'One process, built three ways: supplier invoice to payment',
@@ -250,6 +278,7 @@ export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
             ['The work crosses teams, waits on approvals and loses exceptions', 'BPA: fix the process first, then build', 'Faster steps will not fix hand-offs nobody owns'],
             ['The inputs are emails, PDFs or scans', 'Workflow automation with a document-reading step', 'Reading is the hard part; see [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing)'],
             ['Each case needs judgement and the path changes case by case', 'Rules first; consider an AI agent only for the judgement', 'See [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation)'],
+            ['You are comparing a BPA suite vs workflow tool before buying', 'Map the process first', 'One team and a few apps: a workflow tool. Cases that cross teams and wait for weeks: a BPA suite'],
             ['It happens a few times a month', 'A written checklist, not automation', 'The build and upkeep are unlikely to pay back'],
           ],
         },
@@ -312,7 +341,7 @@ export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'Before buying anything for RPA, BPA or workflows, check what you have. Your CRM, accounting system and help desk probably have built-in automation for steps inside each one. If you use Microsoft 365, check which Power Automate rights your licences include. Specialists such as [Zapier automation services](/platforms/zapier-automation-services), [Make automation services](/platforms/make-automation-services) and [n8n automation services](/platforms/n8n-automation-services) can usually tell quickly whether a platform you already pay for covers the job.',
+              text: 'Before buying anything for RPA, BPA or workflows, or weighing a BPA suite vs workflow tool, check what you have. Your CRM, accounting system and help desk probably have built-in automation for steps inside each one. If you use Microsoft 365, check which Power Automate rights your licences include. Specialists such as [Zapier automation services](/platforms/zapier-automation-services), [Make automation services](/platforms/make-automation-services) and [n8n automation services](/platforms/n8n-automation-services) can usually tell quickly whether a platform you already pay for covers the job.',
             },
           ],
         },
@@ -419,6 +448,11 @@ export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
       question: 'Do small businesses need RPA?',
       answer:
         'Usually only for one or two steps. Most apps a small business uses can be connected through their APIs. RPA earns its place when a key system, such as an old desktop package or a supplier portal, has no API and no export, and a person is currently typing the data in.',
+    },
+    {
+      question: 'BPA suite vs workflow tool: which should a business choose?',
+      answer:
+        'Choose a workflow tool when the work is a trigger and a few actions between apps. Choose a BPA suite when the work is a case that crosses teams, waits on approvals and needs one status and an exception queue. In a BPA suite vs workflow tool decision, the process decides, and many businesses use workflow tools for the steps inside a BPA process.',
     },
     {
       question: 'When does workflow automation become business process automation?',

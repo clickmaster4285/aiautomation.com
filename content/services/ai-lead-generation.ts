@@ -33,7 +33,7 @@ export const aiLeadGeneration: ServiceContent = {
   metaDescription:
     'AI lead generation services that reply to new inquiries in seconds, qualify and score them, and route them to the right rep, all of it logged in your CRM.',
   keywords:
-    'ai lead generation services, ai lead generation agency, ai lead qualification, ai lead qualification services, ai lead scoring, speed to lead automation, automated lead follow up, inbound lead response, ai sdr, conversational lead qualification',
+    'ai lead generation services, ai lead generation agency, ai lead qualification, ai lead qualification automation, ai lead qualification services, ai lead scoring, speed to lead automation, automated lead follow up, inbound lead response, ai sdr, conversational lead qualification',
   sections: [
     // ========== HERO ==========
     {
@@ -72,7 +72,7 @@ export const aiLeadGeneration: ServiceContent = {
       heading: 'What AI Lead Generation Services Include',
       content: [
         'The phrase "AI lead generation" is used for three different things: buying contact lists, sending cold email at volume, and handling the inquiries a business already receives. Our service is the third. It does not invent demand. It makes sure the leads your marketing, referrals and reputation already produce get a fast, relevant answer and reach a salesperson while they are still interested.',
-        'Three related terms are often mixed up. Lead generation attracts inquiries. Lead qualification decides which of them fit and how ready they are to buy. Lead management keeps each one owned, followed up and tracked until it is won or closed. This service builds the qualification and the response, routing and follow-up around it.',
+        'Three related terms are often mixed up. Lead generation attracts inquiries. Lead qualification decides which of them fit and how ready they are to buy. Lead management keeps each one owned, followed up and tracked until it is won or closed. This service builds the qualification and the response, routing and follow-up around it. AI lead qualification automation is the core of it: every lead is asked the same agreed questions and scored the same way, at any hour.',
         'An AI lead generation system has six working parts, and each one replaces a step that usually depends on someone remembering to do it:',
         '• **Capture:** every inquiry, from every source, becomes one CRM record with its source and consent stored, and duplicates are merged on entry.\n• **Respond:** the lead gets a reply that answers what they actually asked, seconds after the inquiry reaches your systems, at any hour.\n• **Qualify:** an AI assistant asks the few questions that decide fit, such as need, timing, budget range and location, in a conversation rather than a longer form.\n• **Enrich and score:** company and role details are added from sources you are entitled to use, each marked with where it came from, and the lead is scored against your ideal customer, with the reasons shown.\n• **Route:** sales-ready leads go to the right rep or straight to their calendar, with the conversation and research attached.\n• **Nurture:** leads who are not ready yet get useful follow-up that stops the moment they reply, book or opt out.',
         'Every step is logged in your CRM, so pipeline reports reflect what happened rather than what someone typed later. To compare the software side, see our [AI lead generation tools](/products/ai-sales-crm/ai-lead-generation-tools) and [AI lead management software](/products/ai-sales-crm/ai-lead-management-software) pages. For the ready-made workflows by industry, see [lead generation automation](/solutions/lead-generation-automation).',
@@ -210,7 +210,7 @@ export const aiLeadGeneration: ServiceContent = {
       tone: 'secondary',
       heading: 'AI Lead Qualification and Scoring: Rules, AI or Both?',
       content: [
-        'Qualification decides who a salesperson talks to first, so it has to be right and it has to be explainable. A score nobody understands gets ignored within a month. The questions come first: we read your recent won and lost deals and a sample of past inquiries, and keep only questions whose answer changes who gets the lead or how soon. Our guide to [lead qualification questions](/blog/lead-qualification-questions) shows what that looks like by channel. Then we build scoring in two layers:',
+        'Qualification decides who a salesperson talks to first, so it has to be right and it has to be explainable. A score nobody understands gets ignored within a month, which is why AI lead qualification automation should never be a black box. The questions come first: we read your recent won and lost deals and a sample of past inquiries, and keep only questions whose answer changes who gets the lead or how soon. Our guide to [lead qualification questions](/blog/lead-qualification-questions) shows what that looks like by channel. Then we build scoring in two layers:',
         '• **Fit, from rules.** Industry, company size, location, role and budget range, weighted by what your won and lost deals actually show. Rules are easy to check and change, and your sales lead approves them.\n• **Intent, from AI.** A language model reads the free text people write, such as "our current contract ends in March" or "just comparing prices", and turns it into structured answers for need, timing and urgency.\n• **Reasons, not just a number.** Every score shows the facts behind it, so a rep can see why a lead ranked high and correct it when it is wrong.\n• **Unknown stays unknown.** If the lead has not said their budget, company size or role, and no approved source has it, the field stays empty. The AI is not allowed to guess it.\n• **Thresholds you approve.** The scores that send a lead to a rep, to nurture or to a person for review are set with your sales lead and changed only with their approval.\n• **People make the final call.** The score orders the queue and decides the next automatic step. It does not reject anyone a rep has not had the chance to review, unless your rules say so clearly, such as an area you do not serve.',
         'Your CRM may already include scoring. HubSpot, for example, offers engagement, fit and combined lead scores on its Marketing Hub and Sales Hub Professional and Enterprise plans, with contact scores needing Marketing Hub and deal scores needing Sales Hub. AI-built contact scores need Marketing Hub Enterprise and a sample of at least 50 contacts, 25 that converted and 25 that did not, as of December 2026. Salesforce and GoHighLevel have their own options, which depend on edition and plan. We use what you already pay for where it fits, and build a scoring step in your workflow tool where it does not. For scoring across the whole sales process, see [AI sales automation](/solutions/sales-automation).',
       ],
@@ -223,7 +223,7 @@ export const aiLeadGeneration: ServiceContent = {
       tone: 'paper',
       heading: 'Is AI Lead Qualification Right for You Yet? Five Questions',
       content: [
-        'Automating lead response on top of an unclear process makes the confusion faster. We ask these questions in the audit, in this order, before recommending anything. The first one stops more projects than any other.',
+        'Automating lead response on top of an unclear process makes the confusion faster, and AI lead qualification automation is no exception. We ask these questions in the audit, in this order, before recommending anything. The first one stops more projects than any other.',
         'If you are choosing between workflow tools for the build, see [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make). For where an AI agent fits compared with fixed workflow steps, see [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation).',
       ],
       figure: fig(
@@ -335,9 +335,9 @@ export const aiLeadGeneration: ServiceContent = {
       tone: 'ink',
       heading: 'After Launch: How to Tell If Your Lead System Is Working',
       content: [
-        'Offers, staff and lead sources change, and so does how people ask questions. These are the measures we review with clients, because each one points to a specific fix:',
+        'Offers, staff and lead sources change, and so does how people ask questions, so AI lead qualification automation needs regular review after launch. These are the measures we review with clients, because each one points to a specific fix:',
         '• **Time to first reply:** by source, channel and time of day. Any lead that waited longer than your target is worth a look.\n• **Qualified to booked:** the share of qualified leads that book a call or visit, and where the rest drop out of the conversation.\n• **Score accuracy:** whether high-scoring leads actually turn into deals, and which low-scoring ones did. Reps\' corrections feed the next update.\n• **Hand-overs:** how often the assistant passes a conversation to a person, why, and how fast the person picks it up.\n• **Opt-outs and complaints:** unsubscribes, STOP replies and spam complaints by message. A rise means a message or its timing needs to change.\n• **Data quality:** duplicates created, records without an owner and leads with no next step.',
-        'Monitoring and improvement after launch are part of our process, and scope and terms are agreed per project.',
+        'Monitoring and improving your AI lead qualification automation after launch is part of our process, and scope and terms are agreed per project.',
       ],
     },
 
@@ -524,7 +524,12 @@ export const aiLeadGeneration: ServiceContent = {
         {
           title: 'What do AI lead generation services include?',
           description:
-            'They cover capturing every inquiry as one CRM record, replying within seconds, qualifying through a short conversation, enriching and scoring the lead, routing it to the right rep or calendar, and nurturing leads who are not ready yet. We also handle testing, a supervised go-live and monitoring afterwards, all inside the CRM you already use.',
+            'They cover capturing every inquiry as one CRM record, replying within seconds, qualifying through a short conversation, enriching and scoring the lead, routing it to the right rep or calendar, and nurturing leads who are not ready yet. The qualifying and scoring steps together are AI lead qualification automation. We also handle testing, a supervised go-live and monitoring afterwards, all inside the CRM you already use.',
+        },
+        {
+          title: 'What is AI lead qualification automation?',
+          description:
+            'AI lead qualification automation asks each new lead a short set of qualifying questions by email, text, chat or phone, reads the free-text answers, scores the lead on fit and intent with the reasons shown, and routes it to the right rep in your CRM. Your team agrees the questions and scoring rules first, and a person takes over for complex or high-value leads. Good AI lead qualification automation records every answer and score, so reps can check and correct it.',
         },
         {
           title: 'Does AI lead generation create new leads or handle the ones we already get?',

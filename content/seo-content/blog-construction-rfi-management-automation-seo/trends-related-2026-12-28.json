@@ -1,0 +1,49 @@
+{
+ "note": "Google Trends related queries, US, today 5-y, run 2026-12-28. Top = relative to the top related query (100); rising = growth. Strings like \"related HTTP 429\" = rate limited.",
+ "data": {
+  "rfi construction": {
+   "top": [
+    "rfi in construction (100)",
+    "rfi construction meaning (34)",
+    "what is rfi in construction (31)",
+    "rfi meaning in construction (21)",
+    "what is an rfi in construction (18)",
+    "what does rfi stand for in construction (9)",
+    "what does rfi mean in construction (5)"
+   ],
+   "rising": [
+    "rfi meaning in construction (+140%)",
+    "what is an rfi in construction (+80%)",
+    "rfi in construction (+80%)",
+    "rfi construction meaning (+80%)",
+    "what is rfi in construction (+50%)"
+   ]
+  },
+  "rfi management": {
+   "top": [
+    "rfi in project management (100)"
+   ],
+   "rising": []
+  },
+  "rfi log": {
+   "top": [],
+   "rising": []
+  },
+  "rfi process": {
+   "top": [],
+   "rising": []
+  },
+  "rfi response": {
+   "top": [],
+   "rising": []
+  },
+  "rfi in construction": {
+   "top": [
+    "what is rfi in construction (100)",
+    "rfi meaning in construction (68)",
+    "what does rfi mean in construction (16)"
+   ],
+   "rising": []
+  }
+ }
+}

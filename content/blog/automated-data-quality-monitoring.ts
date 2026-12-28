@@ -87,7 +87,7 @@ export const automatedDataQualityMonitoring: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Automated data quality monitoring is a standing process that checks business data against agreed rules, watches for unusual changes, turns every failure into an owned issue and reports quality over time. It has six parts:',
+          text: 'Automated data quality monitoring is a standing process that checks business data against agreed rules, watches for unusual changes, turns every failure into an owned issue and reports quality over time. Data quality automation is the practical side of it: the checks, alerts and issue routing run without someone reviewing spreadsheets by hand. It has six parts:',
         },
         {
           type: 'list',
@@ -209,7 +209,7 @@ export const automatedDataQualityMonitoring: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'A practical monitoring setup has eight stages. The first three set up the checks; the rest decide what happens to the results.',
+          text: 'A practical data quality automation setup has eight stages. The first three set up the checks; the rest decide what happens to the results. Skipping the later stages is the most common reason data quality automation produces alerts that nobody acts on.',
         },
         {
           type: 'figure',
@@ -540,7 +540,7 @@ export const automatedDataQualityMonitoring: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Start with the data behind one important report or process, then widen the scope. The general approach to mapping and piloting a process is in our guide on [how to automate business reporting](/blog/how-to-automate-business-reporting).',
+          text: 'Start data quality automation with the data behind one important report or process, then widen the scope. The general approach to mapping and piloting a process is in our guide on [how to automate business reporting](/blog/how-to-automate-business-reporting).',
         },
         {
           type: 'table',
@@ -596,7 +596,7 @@ export const automatedDataQualityMonitoring: BlogArticle = {
     {
       question: 'How can data quality checks be automated?',
       answer:
-        'Write each rule with its condition, severity and owner, then run it at the right time: when a record changes, before a batch loads, on a schedule for cross-system comparisons and freshness, and before a report refreshes. Failed checks create issue records that are routed, fixed and re-checked.',
+        'Write each rule with its condition, severity and owner, then run it at the right time: when a record changes, before a batch loads, on a schedule for cross-system comparisons and freshness, and before a report refreshes. Failed checks create issue records that are routed, fixed and re-checked. That loop, not the checks alone, is what makes data quality automation useful.',
     },
     {
       question: 'What is the difference between data quality and data observability?',
