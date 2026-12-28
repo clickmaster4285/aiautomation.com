@@ -93,7 +93,8 @@ export default function ContactPage({
         utm_content: new URLSearchParams(window.location.search).get('utm_content') || '',
       };
 
-      const res = await fetch('https://crm.clickmasters.pk/api/leads', {
+      // Posts to our own server route, which relays the lead to the Clickmasters ERP (app/api/leads/route.ts).
+      const res = await fetch('/api/leads', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formDataObj),

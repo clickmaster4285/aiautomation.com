@@ -3,13 +3,14 @@
 // Glass-style lead form used on product pages (hero + mid-page).
 // Visual style follows the case-study hero form (app/case-studies/[slug]/page.tsx):
 // eyebrow labels, transparent rounded inputs, brand submit button — adapted to the light product theme.
-// Posts to the same CRM endpoint and payload shape as the contact page (components/contact/pageContact.tsx).
+// Posts to the same lead route and payload shape as the contact page (components/contact/pageContact.tsx);
+// app/api/leads/route.ts relays it to the Clickmasters ERP with the server-side website key.
 
 import { useId, useState } from 'react';
 import { ArrowRight, CheckCircle2, Loader2 } from 'lucide-react';
 import { trackEvent } from '@/lib/analytics';
 
-const CRM_ENDPOINT = 'https://crm.clickmasters.pk/api/leads';
+const LEAD_ENDPOINT = '/api/leads';
 
 type Status = 'idle' | 'sending' | 'sent' | 'error';
 
@@ -65,7 +66,7 @@ export default function ProductLeadForm({
     setStatus('sending');
     const params = new URLSearchParams(window.location.search);
     try {
-      const res = await fetch(CRM_ENDPOINT, {
+      const res = await fetch(LEAD_ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

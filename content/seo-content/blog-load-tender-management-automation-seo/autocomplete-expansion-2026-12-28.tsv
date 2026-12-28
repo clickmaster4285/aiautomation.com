@@ -1,0 +1,898 @@
+2	DG	204 in edi	edi 204
+2	DG	990 edi message	edi 990
+2	DG	990 edi transaction	edi 990
+2	DG	acceptance of tender	tender acceptance
+2	DG	anixter routing guide	routing guide
+2	DG	best buy routing guide	routing guide
+2	DG	carrier load tender	carrier tender
+2	DG	carrier tender	carrier tender
+2	DG	do it best routing guide	routing guide
+2	DG	eastman routing guide	routing guide
+2	DG	edi 204	edi 204
+2	DG	edi 204 and 214	edi 204
+2	DG	edi 204 and 990	edi 204|edi 990
+2	DG	edi 204 definition	edi 204
+2	DG	edi 204 document	edi 204
+2	DG	edi 204 example	edi 204
+2	DG	edi 204 flasher	edi 204
+2	DG	edi 204 implementation guide	edi 204
+2	DG	edi 204 l11	edi 204
+2	DG	edi 204 l11 segment	edi 204
+2	DG	edi 204 load tender	edi 204
+2	DG	edi 204 message	edi 204
+2	DG	edi 204 sample file	edi 204
+2	DG	edi 204 specification	edi 204
+2	DG	edi 204 specification pdf	edi 204
+2	DG	edi 204 specs	edi 204
+2	DG	edi 204 transaction	edi 204
+2	DG	edi 204 vs 214	edi 204
+2	DG	edi 990	edi 990
+2	DG	edi 990 document	edi 990
+2	DG	edi 990 specification	edi 990
+2	DG	edi 990 specification pdf	edi 990
+2	DG	edi 990 vs 997	edi 990
+2	DG	edi x12 204 specification	edi 204
+2	DG	fire tender load as per is code	load tender
+2	DG	first tender acceptance	tender acceptance
+2	DG	freight tender login	freight tendering
+2	DG	freight tender rejection	freight tendering|tender rejection
+2	DG	freight tendering	freight tendering
+2	DG	freight tendering meaning	freight tendering
+2	DG	freight tendering process	freight tendering
+2	DG	freight tenders australia	freight tendering
+2	DG	freightwaves tender rejection index	tender rejection
+2	DG	graybar routing guide	routing guide
+2	DG	how to write a tender rejection letter	tender rejection
+2	DG	kehe routing guide	routing guide
+2	DG	kroger routing guide	routing guide
+2	DG	load tender document	load tender|load tendering
+2	DG	load tender edi	load tender|load tendering
+2	DG	load tender form	load tender|load tendering
+2	DG	load tender meaning	load tender
+2	DG	load tender template	load tender|load tendering
+2	DG	load tendering	load tender|load tendering
+2	DG	load tendering meaning	load tender|load tendering
+2	DG	load tenders	load tender
+2	DG	motor carrier load tender	load tender|carrier tender
+2	DG	outbound tender rejection index	tender rejection
+2	DG	outbound tender rejection index otri	tender rejection
+2	DG	primary tender acceptance	tender acceptance
+2	DG	ross routing guide	routing guide
+2	DG	route guide nz	routing guide
+2	DG	routing guide	routing guide
+2	DG	routing guide carrier	routing guide
+2	DG	routing guide compliance	routing guide
+2	DG	routing guide easements	routing guide
+2	DG	routing guide examples	routing guide
+2	DG	routing guide home depot	routing guide
+2	DG	routing guide in vlsi	routing guide
+2	DG	routing guide meaning	routing guide
+2	DG	routing guide national rail	routing guide
+2	DG	routing guide shipping	routing guide
+2	DG	routing guide template	routing guide
+2	DG	routing guide tracking	routing guide
+2	DG	routing guide walmart	routing guide
+2	DG	routing guidelines	routing guide
+2	DG	routing guides textron	routing guide
+2	DG	single tender acceptance	tender acceptance
+2	DG	sonar tender rejection index	tender rejection
+2	DG	tender a load meaning	load tender|load tendering
+2	DG	tender acceptance	tender acceptance
+2	DG	tender acceptance form	tender acceptance
+2	DG	tender acceptance letter	tender acceptance
+2	DG	tender acceptance letter format	tender acceptance
+2	DG	tender acceptance letter sample	tender acceptance
+2	DG	tender acceptance letter template	tender acceptance
+2	DG	tender acceptance letter word	tender acceptance
+2	DG	tender acceptance period	tender acceptance
+2	DG	tender letter of acceptance	tender acceptance
+2	DG	tender rejection email	tender rejection
+2	DG	tender rejection index	tender rejection
+2	DG	tender rejection letter	tender rejection
+2	DG	tender rejection rates	tender rejection
+2	DG	tender rejection rates freightwaves	tender rejection
+2	DG	tender rejections	tender rejection
+2	DG	tender rejections trucking	tender rejection
+2	DG	tender to carrier	carrier tender
+2	DG	what is a 990 edi document	edi 990
+2	DG	what is a routing guide in shipping	routing guide
+2	DG	what is edi 204	edi 204
+2	DG	what is fire tender load	load tender
+2	DG	what is freight tendering	freight tendering
+2	DG	what is load tender	load tender|load tendering
+2	DG	what is outbound tender rejection index	tender rejection
+2	DG	what is routing guide	routing guide
+2	DG	what is tender acceptance	tender acceptance
+2	DG	what is tender rejection	tender rejection
+2	DG	zappos routing guide	routing guide
+1	G	204 edi code	edi 204
+1	D	204 edi document	edi 204
+1	G	204 edi document type	edi 204
+1	D	204 edi specification pdf	edi 204
+1	D	204 edi transaction	edi 204
+1	G	204 motor carrier load tender	carrier tender
+1	D	990 edi document	edi 990
+1	G	990 edi file	edi 990
+1	G	990 in edi	edi 990
+1	G	aa route guide uk	routing guide
+1	G	aafes routing guide	routing guide
+1	G	academy routing guide	routing guide
+1	D	acceptance letter for tender award	tender acceptance
+1	G	acceptance of tender award letter	tender acceptance
+1	G	acceptance of tender meaning	tender acceptance
+1	G	acceptance of tender meaning in hindi	tender acceptance
+1	D	acceptance of tender of defense	tender acceptance
+1	G	acceptance of tender terms and conditions	tender acceptance
+1	G	air route guide vn	routing guide
+1	G	aircraft carrier tender	carrier tender
+1	G	albertsons routing guide	routing guide
+1	G	altec routing guide	routing guide
+1	G	altium route guide layer	routing guide
+1	G	amazon routing guide	routing guide
+1	G	amtrak routing guide	routing guide
+1	G	anixter routing guide canada	routing guide
+1	D	anixter.com routing guide	routing guide
+1	G	atoc routing guide	routing guide
+1	D	attribute routing vs conventional routing	routing guide
+1	G	battery tender load tester	load tender
+1	D	bealls routing guide	routing guide
+1	D	best buy canada routing guide	routing guide
+1	D	best edit 2026	edi 204
+1	G	best haute route guides	routing guide
+1	D	best ide 2025	edi 204
+1	D	best ide 2026	edi 204
+1	G	best route 66 guide	routing guide
+1	G	best route 66 guide book	routing guide
+1	G	best route 66 guided tours	routing guide
+1	G	best route guide	routing guide
+1	G	best route guide apps	routing guide
+1	G	bid day rejection	tender rejection
+1	G	bid freight llc	freight tendering
+1	G	bid load meaning	load tendering
+1	G	bid rejection email	tender rejection
+1	G	bid rejection letter	tender rejection
+1	G	bid rejection letter sample	tender rejection
+1	G	bid rejection letter template	tender rejection
+1	G	bid rejection reasons	tender rejection
+1	G	bids iu acceptance rate	tender acceptance
+1	D	boeing routing guide	routing guide
+1	G	boneless tenders in oven	load tender
+1	G	brd route guide wow forever	routing guide
+1	D	burlington routing guide	routing guide
+1	G	cai route guide fire emblem	routing guide
+1	G	cai route guide fortunes weave	routing guide
+1	D	can legal tender be refused	tender rejection
+1	D	career center ua	carrier tender
+1	D	career center utrgv	carrier tender
+1	G	career counselling tender	carrier tender
+1	D	career tenaris	carrier tender
+1	D	career tension	carrier tender
+1	D	career tenure cfr	carrier tender
+1	G	carrier 11 tender spirits	carrier tender
+1	G	carrier bid communications	carrier tender
+1	G	carrier corporation interview questions	carrier tender
+1	G	carrier courier difference	carrier tender
+1	G	carrier customer care	carrier tender
+1	D	carrier derrimut	carrier tender
+1	D	carrier enterprise	carrier tender
+1	D	carrier enterprise careers	carrier tender
+1	D	carrier enterprise charlotte nc	carrier tender
+1	G	carrier enterprise contact number	carrier tender
+1	D	carrier enterprise llc	carrier tender
+1	D	carrier enterprise login	carrier tender
+1	D	carrier enterprise long island city	carrier tender
+1	D	carrier enterprise website	carrier tender
+1	G	carrier hiring process	carrier tender
+1	G	carrier load tender mc number	load tender|load tendering|carrier tender
+1	G	carrier open positions	carrier tender
+1	G	carrier performance vs carrier infinity	carrier tender
+1	G	carrier rates may apply	carrier tender
+1	G	carrier signature meaning	carrier tender
+1	G	carrier tender meaning	carrier tender
+1	G	carrier tender notification	carrier tender
+1	G	carrier tender spirits	carrier tender
+1	G	carrier tender spirits bandcamp	carrier tender
+1	G	carrier tender spirits vinyl	carrier tender
+1	D	carrier tenerife	carrier tender
+1	D	carrier term485	carrier tender
+1	D	carrier terminal	carrier tender
+1	D	carrier terminal block	carrier tender
+1	D	carrier termination letter	carrier tender
+1	D	carrier termostatos	carrier tender
+1	D	carrier terms and conditions	carrier tender
+1	D	carrier terms msc	carrier tender
+1	D	carrier trendsource login	carrier tender
+1	D	carrier under carrier	carrier tender
+1	D	carrier under ceiling	carrier tender
+1	D	carrier under ceiling inverter	carrier tender
+1	D	carrier vendor	carrier tender
+1	D	carrier vendor portal	carrier tender
+1	D	carrier vendors near me	carrier tender
+1	G	carrier vs carrier battles	carrier tender
+1	G	carrier vs courier	carrier tender
+1	D	carrierenterprise.com	carrier tender
+1	G	checkers loaded tender wrap calories	load tender
+1	G	cisco routing ordering guide	routing guide
+1	G	clark easy load seed tender	load tender
+1	G	comedy route guide hundred line	routing guide
+1	G	common carrier vs contract carrier	carrier tender
+1	G	corner routing guide set	routing guide
+1	D	costco routing guide	routing guide
+1	D	costco routing guide 2026	routing guide
+1	D	courier tenders	carrier tender
+1	D	courier tenders south africa	carrier tender
+1	D	courier tenders uk	carrier tender
+1	D	courier vendor registration	carrier tender
+1	G	current tender rejection rate	tender rejection
+1	D	cvs routing guide	routing guide
+1	D	cvs routing guide 2026	routing guide
+1	D	dc routing guide	routing guide
+1	D	ddr routing guidelines	routing guide
+1	G	ddr3 routing guidelines micron	routing guide
+1	D	ddr4 routing guidelines	routing guide
+1	G	define load tender	load tender
+1	D	delayed tender and late tender	tender rejection
+1	G	deltarune best route guide	routing guide
+1	D	descartes routing guide	routing guide
+1	D	difference between bidding and tender	load tender|tender acceptance
+1	D	difference between bidding and tendering	load tendering|freight tendering
+1	G	difference between common carrier and contract carrier	carrier tender
+1	D	difference between it-204 and it-204-ll	edi 204
+1	D	difference between route and rout	routing guide
+1	D	dillard's routing guide	routing guide
+1	G	dna routing ordering guide	routing guide
+1	D	dollar general routing guide	routing guide
+1	D	dollar tree routing guide	routing guide
+1	G	dungeon route guide wow forever	routing guide
+1	G	easi load seed tender parts	load tender
+1	G	easy load seed tender	load tender
+1	D	eaton routing guide	routing guide
+1	D	edi 204 214	edi 204
+1	G	edi 204 b2 segment	edi 204
+1	D	edi 204 b2a	edi 204
+1	G	edi 204 b2a segment	edi 204
+1	D	edi 204 edi 214	edi 204
+1	D	edi 204 explained	edi 204
+1	G	edi 204 file	edi 204
+1	G	edi 204 format	edi 204
+1	D	edi 204 g62	edi 204
+1	G	edi 204 g62 segment	edi 204
+1	D	edi 204 guide	edi 204
+1	D	edi 204 l3	edi 204
+1	G	edi 204 meaning	edi 204
+1	G	edi 204 motor carrier load tender	edi 204
+1	G	edi 204 n7 segment	edi 204
+1	G	edi 204 oid segment	edi 204
+1	D	edi 204 pdf	edi 204
+1	D	edi 204 s5	edi 204
+1	G	edi 204 s5 segment	edi 204
+1	G	edi 204 sample	edi 204
+1	G	edi 204 segments	edi 204
+1	G	edi 204 standard	edi 204
+1	G	edi 204 tender	edi 204
+1	G	edi 204 transaction set	edi 204
+1	G	edi 204 vs 211	edi 204
+1	G	edi 204 x12	edi 204
+1	G	edi 210 example	edi 204
+1	D	edi 211 vs 204	edi 204
+1	D	edi 214	edi 204
+1	D	edi 214 definition	edi 204
+1	D	edi 214 document	edi 204
+1	G	edi 214 example	edi 204
+1	D	edi 214 freight	edi 204
+1	D	edi 214 means	edi 204
+1	D	edi 214 messages	edi 204
+1	D	edi 214 purpose	edi 204
+1	D	edi 214 vs 210	edi 204
+1	D	edi 214 x6	edi 204
+1	D	edi 214 x6 code	edi 204
+1	D	edi 304 transaction set	edi 204
+1	D	edi 900 series	edi 990
+1	D	edi 940	edi 990
+1	D	edi 940 example	edi 990
+1	D	edi 940 implementation guide	edi 990
+1	D	edi 940 in sap	edi 990
+1	D	edi 940 purpose	edi 990
+1	D	edi 940 specification pdf	edi 990
+1	D	edi 940 vs 850	edi 990
+1	D	edi 940 vs 945	edi 990
+1	D	edi 940 vs edi 945	edi 990
+1	D	edi 99 recambios y accesorios	edi 990
+1	G	edi 990 code	edi 990
+1	D	edi 990 definition	edi 990
+1	G	edi 990 example	edi 990
+1	D	edi 990 implementation guide	edi 990
+1	G	edi 990 meaning	edi 990
+1	G	edi 990 sample file	edi 990
+1	D	edi 990 transaction	edi 990
+1	D	edi 990s	edi 990
+1	D	edi 997 code	edi 990
+1	D	edi 997 error codes	edi 990
+1	D	edi 997 guide	edi 990
+1	D	edi 997 implementation guide	edi 990
+1	D	edi 997 in sap	edi 990
+1	D	edi 997 pdf	edi 990
+1	D	edi 997 rejection	edi 990
+1	D	edi 997 rejection codes	edi 990
+1	D	edi 997 specification	edi 990
+1	D	edi 997 specification pdf	edi 990
+1	D	edi 997 vs 855	edi 990
+1	D	edi 997 vs 999	edi 990
+1	D	edi 999 error codes	edi 990
+1	D	edi 999 example	edi 990
+1	D	edi 999 implementation guide	edi 990
+1	D	edi 999 layout	edi 990
+1	D	edi 999 response	edi 990
+1	D	edi 999 specifications	edi 990
+1	D	edi codes 990	edi 990
+1	D	edi enterprise software comparison	edi 990
+1	D	edi invoicing system comparison	edi 990
+1	G	edi load tender 204	load tender
+1	D	edi routing guide	routing guide
+1	D	edi software comparison 2021	edi 204
+1	D	edi software comparison by features	edi 990
+1	D	edi software review 2020	edi 204
+1	D	edi stands for electronic data interchange	edi 990
+1	G	edi tender acceptance	tender acceptance
+1	G	edi vs non edi	edi 204|edi 990
+1	G	edi x12 990	edi 990
+1	G	edi x12 990 specifications	edi 990
+1	D	enercon shipment routing guide	routing guide
+1	D	enersys routing guide	routing guide
+1	G	entegris routing guide	routing guide
+1	G	fire tender load as per nbc	load tender
+1	G	fire tender load on slab	load tender
+1	D	fire tender truck load	load tender
+1	D	fire tender vehicle axle load	load tender
+1	D	fire tender vehicle load	load tender
+1	D	fire tender vehicle load as per is code	load tender
+1	D	fire tender vehicle load in india	load tender
+1	G	fisher routing guide	routing guide
+1	G	flatbed outbound tender rejection index	tender rejection
+1	G	flatbed tender rejection	tender rejection
+1	G	flatbed tender rejection rates spike	tender rejection
+1	G	freight bid boards	freight tendering
+1	G	freight bid website	freight tendering
+1	G	freight broker bid board	freight tendering
+1	G	freight forwarder procurement	freight tendering
+1	G	freight forwarding tenders	freight tendering
+1	G	freight forwarding tenders in india	freight tendering
+1	G	freight forwarding tenders in pakistan	freight tendering
+1	G	freight in procurement	freight tendering
+1	G	freight load tendering	load tendering|freight tendering
+1	G	freight management procurement adalah	freight tendering
+1	G	freight not tendered	freight tendering
+1	G	freight not tendered meaning	freight tendering
+1	G	freight procurement deutsch	freight tendering
+1	G	freight procurement jobs	freight tendering
+1	G	freight procurement manager	freight tendering
+1	G	freight procurement meaning	freight tendering
+1	G	freight procurement platform	freight tendering
+1	G	freight procurement process	freight tendering
+1	G	freight procurement scope world sa	freight tendering
+1	G	freight procurement software	freight tendering
+1	G	freight procurement specialist	freight tendering
+1	G	freight procurement system	freight tendering
+1	G	freight procurement transporeon	freight tendering
+1	G	freight rate procurement	freight tendering
+1	G	freight tender company	freight tendering
+1	G	freight tender management	freight tendering
+1	G	freight tender platform	freight tendering
+1	G	freight tender rejection rate	freight tendering|tender rejection
+1	G	freight tender rejection rate increase	freight tendering|tender rejection
+1	G	freight tender rejections	freight tendering
+1	G	freight tender software	freight tendering
+1	G	freight tender template	freight tendering
+1	G	freight tender tool	freight tendering
+1	G	freight tendering deutsch	freight tendering
+1	G	freight wagon tender	freight tendering
+1	D	freight waves tender rejection	tender rejection
+1	G	freight- tender deutsch	freight tendering
+1	D	freightwaves tender rejection	tender rejection
+1	G	front load tender	load tender
+1	G	front loaded tender meaning	load tender
+1	G	front loaded tender offer	load tender
+1	G	garden route guide book	routing guide
+1	G	genocide route guide undertale	routing guide
+1	G	genocide route guide undertale yellow	routing guide
+1	G	genocide route guide waterfall	routing guide
+1	G	glycemic load of tender coconut	load tender
+1	G	glycemic load of tender coconut water	load tender
+1	G	gnomeregan route guide wow forever	routing guide
+1	G	grainger routing guide	routing guide
+1	G	grainger routing guide pdf	routing guide
+1	G	graybar routing guide pdf	routing guide
+1	G	guide route genocide undertale	routing guide
+1	D	hamricks routing guide	routing guide
+1	G	hanako route guide katawa shoujo	routing guide
+1	D	hapag lloyd routing guide	routing guide
+1	G	harbor freight tender charger	freight tendering
+1	G	haute route guide book	routing guide
+1	G	heb routing guide	routing guide
+1	G	high tender acceptance rate	tender acceptance
+1	G	hikikomori route guide omori	routing guide
+1	G	hinge routing guide	routing guide
+1	D	home depot routing guide 2026	routing guide
+1	G	how to bid freight lanes	freight tendering
+1	D	how to do 2048	edi 204
+1	D	how to load ender 3 printer	load tender
+1	D	how to load ender 3 pro filament	load tender
+1	D	how to load tandem mobi cartridge	load tender
+1	D	how to load terrain in hutber tts	load tender
+1	D	how to load terraria mods	load tender
+1	D	how to load undertale yellow	load tender
+1	G	how to make a routing guide	routing guide
+1	G	how to make a tender juicy roast in the oven	load tender
+1	G	how to reject tender invitation	tender rejection
+1	G	how to respond to a tender rejection letter	tender rejection
+1	G	how to upload tender documents in eprocurement	load tender
+1	G	how to upload tender documents in gem portal	load tender
+1	G	how to upload tender documents on egp portal	load tender
+1	G	how to upload tender documents on ifmis	load tender
+1	G	how to upload tender documents online	load tender
+1	G	how to upload tender in cppp portal	load tender
+1	G	how to upload tender in eprocurement	load tender
+1	G	how to upload tender on epads	load tender
+1	G	how to upload tender on gem portal	load tender
+1	G	how to upload tender on ppra website	load tender
+1	G	how to write tender acceptance letter	tender acceptance
+1	D	hsbcnet routing guide	routing guide
+1	G	imo routing guide	routing guide
+1	G	ingram routing guide	routing guide
+1	G	intel routing guide	routing guide
+1	G	jcpenney routing guide	routing guide
+1	G	jcpenney routing guide pdf	routing guide
+1	G	jets rooting guide	routing guide
+1	D	kgp routing guide	routing guide
+1	D	kohl's routing guide 2026	routing guide
+1	D	kohls routing guide	routing guide
+1	D	kohls vendor routing guide	routing guide
+1	D	kreg corner routing guide set	routing guide
+1	G	kreg routing guide set	routing guide
+1	D	ktpp act single tender acceptance	tender acceptance
+1	D	letter of acceptance for tender award	tender acceptance
+1	G	leveling route guide wow forever	routing guide
+1	D	limited tender vs open tender	load tender
+1	G	load bank tender	load tender|load tendering
+1	G	load bid board	load tendering
+1	G	load cell tenders	load tender|load tendering
+1	D	load extender for pickup trucks	load tender
+1	D	load extender hitch	load tender
+1	D	load extender truck hitch support	load tender
+1	G	load king seed tender	load tender
+1	G	load of fire tender	load tender
+1	D	load tender	load tender
+1	G	load tender agreement	load tender
+1	G	load tender en español	load tender|load tendering
+1	G	load tender example	load tender|load tendering
+1	D	load tender express	load tender|load tendering
+1	G	load tender in spanish	load tender|load tendering
+1	G	load tender issued	load tender|load tendering
+1	D	load tender que es	load tender|load tendering
+1	G	load tender rejection rate	load tender|load tendering|tender rejection
+1	G	load tender request meaning	load tender|load tendering
+1	G	load tender vs bill of lading	load tender|load tendering
+1	D	load tendered	load tender
+1	D	load tendering method	load tender|load tendering
+1	D	load tenders meaning	load tender
+1	G	load testing tenders	load tendering
+1	D	load vender dll fail install vga driver	load tender
+1	D	load vender dll please install vga driver	load tender
+1	G	loaded chicken tender	load tender
+1	G	loaded chicken tender bowl	load tender
+1	G	loaded chicken tender fries	load tender
+1	G	loaded chicken tenders magic kingdom	load tender
+1	G	loaded chicken tenders mcdonald's	load tender
+1	G	loaded chicken tenders near me	load tender
+1	G	loaded chicken tenders recipe	load tender
+1	G	loaded tender fries	load tender
+1	G	loaded tender fries clutch city	load tender
+1	G	loaded tender sandwich wings over	load tender
+1	G	loaded tender wrap	load tender
+1	G	loaded tender wrap at checkers	load tender
+1	G	loaded tender wrap checkers	load tender
+1	G	loaded tender wrap rallys	load tender
+1	G	loaded tenders and fries	load tender
+1	G	loaded tenders wingstop	load tender
+1	G	loaded truffle tender sweet fries	load tender
+1	G	loading problems	load tender
+1	G	loading unloading tender	load tender
+1	G	lowes routing guide	routing guide
+1	G	ltl loads near me	load tender
+1	G	masonry routing kit guide rectangular.pdf	routing guide
+1	D	minute of acceptance of tender	tender acceptance
+1	D	msc routing guide	routing guide
+1	G	mystery route guide hundred line	routing guide
+1	G	national rail routeing guide	routing guide
+1	G	national tender rejection	tender rejection
+1	G	national tender rejection rates	tender rejection
+1	G	neutral route guide undertale	routing guide
+1	D	nexcom routing guide	routing guide
+1	D	nexus routing guide	routing guide
+1	D	ng express routing guide	routing guide
+1	D	nomad routing guide	routing guide
+1	D	nordstrom routing guide	routing guide
+1	D	nordstrom routing guide 2026	routing guide
+1	D	nordstrom routing guide for vendors	routing guide
+1	D	outbound tender reject index	tender rejection
+1	D	outbound tender rejection	tender rejection
+1	G	outbound tender rejection rate	tender rejection
+1	G	pacifist route guide undertale	routing guide
+1	D	pcb routing guidelines	routing guide
+1	D	pdf routing guide	routing guide
+1	D	pentair routing guide	routing guide
+1	D	pmi routing guide	routing guide
+1	G	pokemon route guide fire red	routing guide
+1	G	pokemon route guide leaf green	routing guide
+1	D	port routing guide	routing guide
+1	G	procurement freight services	freight tendering
+1	D	publix routing guide	routing guide
+1	G	qorvo routing guide	routing guide
+1	G	qualcomm routing guide	routing guide
+1	G	qvc routing guide	routing guide
+1	G	rail routeing guide	routing guide
+1	D	rails guide routing	routing guide
+1	G	ray route guide mystic messenger	routing guide
+1	G	reasons for tender rejection south africa	tender rejection
+1	D	reasons to decline a tender	tender rejection
+1	G	reject tender invitation email	tender rejection
+1	G	reject tender offer	tender rejection
+1	G	reject tender offer letter sample	tender rejection
+1	D	rejection format for tender	tender rejection
+1	G	rejection of tender	tender rejection
+1	G	rejection of tender letter sample	tender rejection
+1	G	rejection tender letter sample	tender rejection
+1	G	reload vs hard reload	load tender
+1	G	ren route guide dmmd	routing guide
+1	G	render carrier board	carrier tender
+1	G	richard route guide extracurricular activities	routing guide
+1	G	rin route guide katawa shoujo	routing guide
+1	G	ronin route guide killer chat	routing guide
+1	D	ross routing guide 2025	routing guide
+1	G	ross routing guide pdf	routing guide
+1	G	route 13 guide endfield	routing guide
+1	G	route 132 guide emerald	routing guide
+1	G	route 24 guide fire red	routing guide
+1	G	route 3 guide fire red	routing guide
+1	G	route 66 guide book	routing guide
+1	G	route 66 guide book john weiss	routing guide
+1	G	route 66 guide map	routing guide
+1	G	route 66 guide oklahoma	routing guide
+1	G	route 9 guide leaf green	routing guide
+1	G	route c guide nier automata	routing guide
+1	G	route dispersal guidelines	routing guide
+1	G	route dispersal guidelines india	routing guide
+1	G	route guide 100 line	routing guide
+1	G	route guide aa	routing guide
+1	G	route guide bdsp	routing guide
+1	G	route guide clannad	routing guide
+1	G	route guide dies irae	routing guide
+1	G	route guide dmmd	routing guide
+1	G	route guide elden ring	routing guide
+1	G	route guide emerald	routing guide
+1	G	route guide fire red	routing guide
+1	G	route guide hollow knight	routing guide
+1	G	route guide hundred line	routing guide
+1	D	route guide hungary	routing guide
+1	G	route guide katawa shoujo	routing guide
+1	G	route guide last defense academy	routing guide
+1	G	route guide leaf green	routing guide
+1	G	route guide majikoi	routing guide
+1	G	route guide muramasa	routing guide
+1	G	route guide not active	routing guide
+1	G	route guide not active vw	routing guide
+1	G	route guide omega ruby	routing guide
+1	G	route guide pokemmo	routing guide
+1	G	route guide pokemon	routing guide
+1	G	route guide pokemon emerald	routing guide
+1	G	route guide pokemon fire red	routing guide
+1	G	route guide pokemon leaf green	routing guide
+1	G	route guide pokemon platinum	routing guide
+1	G	route guide pokemon ultra moon	routing guide
+1	G	route guide pokemon unbound	routing guide
+1	G	route guide pokemon white	routing guide
+1	G	route guide pokemon x	routing guide
+1	G	route guide resident lover	routing guide
+1	G	route guide sign	routing guide
+1	G	route guide slay the princess	routing guide
+1	G	route guide slow damage	routing guide
+1	G	route guide steins gate	routing guide
+1	G	route guide subahibi	routing guide
+1	G	route guide togainu no chi	routing guide
+1	G	route guide tsukihime	routing guide
+1	G	route guide ultra moon	routing guide
+1	G	route guide ultra sun	routing guide
+1	G	route guide wow	routing guide
+1	G	route guide wow forever	routing guide
+1	G	route kanal guide	routing guide
+1	G	route napoléon guide	routing guide
+1	G	route recording guide rouvy	routing guide
+1	G	route setting guide	routing guide
+1	D	routed vs routing protocol	routing guide
+1	D	routeing guide calculator	routing guide
+1	D	router guide bar	routing guide
+1	D	router guide bit	routing guide
+1	D	router guide bush 30mm	routing guide
+1	D	router guide bushing	routing guide
+1	D	router guide bushing kit	routing guide
+1	D	router guide bushing set	routing guide
+1	D	router guide bushing types	routing guide
+1	D	router guide insert	routing guide
+1	D	router guide kit	routing guide
+1	D	router guide part number 14-2512	routing guide
+1	D	router guide plate	routing guide
+1	D	router guide rail	routing guide
+1	D	router guide rail adapter	routing guide
+1	D	router guide rail system	routing guide
+1	D	router guide rockler	routing guide
+1	D	router guide set	routing guide
+1	D	routes guide hoyolab	routing guide
+1	D	routine guide hub	routing guide
+1	D	routing guard in angular	routing guide
+1	D	routing guidance	routing guide
+1	D	routing guide - power apps	routing guide
+1	D	routing guide anixter	routing guide
+1	D	routing guide belk	routing guide
+1	G	routing guide boeing	routing guide
+1	D	routing guide canex	routing guide
+1	D	routing guide carrier tracking	routing guide
+1	G	routing guide chart	routing guide
+1	G	routing guide com	routing guide
+1	G	routing guide definition	routing guide
+1	G	routing guide depth	routing guide
+1	D	routing guide direct - ph /4	routing guide
+1	D	routing guide dtr	routing guide
+1	G	routing guide hd	routing guide
+1	G	routing guide logistics	routing guide
+1	D	routing guide map	routing guide
+1	G	routing guide maps	routing guide
+1	G	routing guide nightreign	routing guide
+1	G	routing guide que es	routing guide
+1	D	routing guide ross stores	routing guide
+1	G	routing guide sap	routing guide
+1	G	routing guide tracking number	routing guide
+1	G	routing guide.pdf	routing guide
+1	D	routing guideline check list format example	routing guide
+1	D	routing guidelines - usa	routing guide
+1	D	routing guidelines for beginners	routing guide
+1	D	routing guidelines for networks	routing guide
+1	G	routing guidelines for pcb	routing guide
+1	D	routing guidelines walmart	routing guide
+1	D	routing guides	routing guide
+1	D	routing guides - documents	routing guide
+1	D	routing guides amtrak	routing guide
+1	D	routing guides home depot	routing guide
+1	D	routing guides in vlsi	routing guide
+1	D	routing guides logistics	routing guide
+1	D	routing guides msc	routing guide
+1	G	routing instructions bank	routing guide
+1	G	routing instructions bank meaning	routing guide
+1	G	routing instructions for disbursements	routing guide
+1	G	routing instructions in opera cloud	routing guide
+1	G	routing instructions meaning	routing guide
+1	G	routing instructions opera	routing guide
+1	G	routing instructions opera cloud	routing guide
+1	G	routing instructions opera pms	routing guide
+1	G	routing instructions template	routing guide
+1	D	routing lab guide	routing guide
+1	G	routing number guide	routing guide
+1	G	routing table guide	routing guide
+1	D	routing technical guide	routing guide
+1	G	routing tool guide	routing guide
+1	G	routing with guide bushings	routing guide
+1	D	sample acceptance letter for tender award	tender acceptance
+1	D	sample edi 204 file	edi 204
+1	D	sap edi 990	edi 990
+1	G	sap freight tendering	freight tendering
+1	G	sap tm freight tendering	freight tendering
+1	G	sd routing ordering guide	routing guide
+1	G	sf route guide hundred line	routing guide
+1	G	shipment is tendering	freight tendering
+1	G	shipment is tendering to third party	freight tendering
+1	G	shipment is tendering to third party carrier	freight tendering
+1	G	shipment tendering meaning	freight tendering
+1	G	shipping routing guide template	routing guide
+1	D	should i accept a tender offer	tender acceptance
+1	G	slasher route guide hundred line	routing guide
+1	G	snowgrave route guide no spoilers	routing guide
+1	G	solstice route guide oneshot	routing guide
+1	G	sonar outbound tender rejection index	tender rejection
+1	G	sonar tender rejection	tender rejection
+1	D	squid routing guide	routing guide
+1	D	start tendering failed for up freight orders	freight tendering
+1	D	stedi edi 204	edi 204
+1	G	sword route guide deltarune	routing guide
+1	G	taiga route guide camp buddy	routing guide
+1	D	target routing guide	routing guide
+1	D	telecaster routing guide	routing guide
+1	G	tender a load	load tender
+1	G	tender acceptance certificate	tender acceptance
+1	G	tender acceptance committee	tender acceptance
+1	G	tender acceptance date	tender acceptance
+1	G	tender acceptance email	tender acceptance
+1	G	tender acceptance format	tender acceptance
+1	G	tender acceptance letter gem	tender acceptance
+1	G	tender acceptance letter kenya	tender acceptance
+1	G	tender acceptance letter pdf	tender acceptance
+1	G	tender acceptance letter word format	tender acceptance
+1	G	tender acceptance meaning	tender acceptance
+1	G	tender acceptance power	tender acceptance
+1	G	tender acceptance power in railway	tender acceptance
+1	G	tender acceptance rate	tender acceptance
+1	D	tender acceptance rates	tender acceptance
+1	G	tender acceptance with reservation of rights	tender acceptance
+1	D	tender accepting authority	tender acceptance
+1	G	tender and acceptance	tender acceptance
+1	G	tender and refusal	tender rejection
+1	G	tender approval committee	tender acceptance
+1	G	tender approval deutsch	tender acceptance
+1	G	tender approval form	tender acceptance
+1	G	tender approval letter	tender acceptance
+1	G	tender approval meaning	tender acceptance
+1	G	tender approval process	tender acceptance
+1	G	tender award acceptance letter	tender acceptance
+1	G	tender award acceptance letter sample	tender acceptance
+1	G	tender board approval	tender acceptance
+1	G	tender conditions acceptance certificate	tender acceptance
+1	G	tender conditions acceptance letter	tender acceptance
+1	G	tender for acceptance	tender acceptance
+1	G	tender love carrier	carrier tender
+1	G	tender moist roast beef recipe	load tender
+1	G	tender offer acceptance	tender acceptance
+1	G	tender offer acceptance letter	tender acceptance
+1	G	tender offer and acceptance	tender acceptance
+1	G	tender rejection freightwaves	tender rejection
+1	G	tender rejection letter template	tender rejection
+1	G	tender rejection meaning	tender rejection
+1	G	tender rejection rate chart	tender rejection
+1	G	tender rejection rates flatbed	tender rejection
+1	G	tender rejection rates meaning	tender rejection
+1	G	tender rejection rates sonar	tender rejection
+1	G	tender rejection rates today	tender rejection
+1	G	tender rejection reasons	tender rejection
+1	D	tender rejection trends	tender rejection
+1	G	tender rejection trucking	tender rejection
+1	G	tender rejections freightwaves	tender rejection
+1	D	tender revocation meaning	tender rejection
+1	D	tender revocation meaning in hindi	tender rejection
+1	G	tender the load	load tender
+1	G	tender the load meaning	load tender
+1	G	tender to carrier meaning	carrier tender
+1	G	tender upload process	load tender
+1	D	tender vs non tender	load tender|tender rejection
+1	D	tendered to carrier meaning	carrier tender
+1	G	tendering a load	load tendering
+1	G	tendering cargo meaning	freight tendering
+1	G	tendering freight definition	freight tendering
+1	G	test route guide uk	routing guide
+1	D	textron routing guide	routing guide
+1	D	thd routing guide	routing guide
+1	D	tjx routing guide	routing guide
+1	G	truck load tender	load tender
+1	D	truck load tendering	load tendering
+1	D	truck load tendering app	load tendering
+1	G	truck tender rejection rates	tender rejection
+1	G	truckload tender rejection	tender rejection
+1	G	truckload tender rejection rates	tender rejection
+1	G	tsukihime route guide remake	routing guide
+1	G	upload tender documents	load tender
+1	G	v route guide killer chat	routing guide
+1	G	v route guide mystic messenger	routing guide
+1	G	v2rayn routing guide	routing guide
+1	G	vallen routing guide	routing guide
+1	G	variety routing guide	routing guide
+1	G	vendor routing guide	routing guide
+1	G	vistar routing guide	routing guide
+1	G	vwr routing guide	routing guide
+1	G	weird route guide chapter 2	routing guide
+1	G	weird route guide chapter 4	routing guide
+1	G	weird route guide deltarune	routing guide
+1	G	weird route guide no spoilers	routing guide
+1	D	what are tender rejection rates	tender rejection
+1	D	what does accepting tender mean	tender acceptance
+1	D	what does it mean to accept tender	tender acceptance
+1	D	what does it mean to tender a load	load tender
+1	D	what does it mean to tender freight	freight tendering
+1	D	what does it mean when a load is tendered	load tender
+1	D	what does load tender mean	load tender
+1	D	what does tender a load in logistics mean	load tender
+1	D	what does tender a load mean	load tender|load tendering
+1	D	what does tender accept mean	tender acceptance
+1	D	what does tender mean in transportation	carrier tender
+1	D	what does tendered mean in shipping	freight tendering
+1	D	what does tendered to carrier mean	carrier tender
+1	G	what does tendering freight mean	freight tendering
+1	D	what does tendering mean in freight	load tendering|freight tendering
+1	D	what does tendering mean in trucking	load tendering|freight tendering
+1	G	what is a 204 edi code	edi 204
+1	G	what is a 204 edi document	edi 204
+1	G	what is a 940 edi document	edi 990
+1	G	what is a carrier load tender	load tender|carrier tender
+1	D	what is a customer routing guide	routing guide
+1	D	what is a load tender	load tender|load tendering
+1	G	what is a load tender in logistics	load tender|load tendering
+1	D	what is a load tender in transportation	load tender|load tendering
+1	G	what is a load tender in trucking	load tender|load tendering
+1	G	what is a loaded tender wrap	load tender
+1	G	what is a loaded tender wrap at checkers	load tender
+1	D	what is a routing	routing guide
+1	D	what is a routing guide	routing guide
+1	D	what is a routing guide in logistics	routing guide
+1	D	what is a tender acceptance	tender rejection
+1	G	what is a tender acceptance letter	tender acceptance
+1	D	what is a tender in freight	load tender|freight tendering|carrier tender
+1	D	what is a tender in logistics	carrier tender
+1	D	what is a tender in shipping	carrier tender
+1	D	what is a tender on a ship	carrier tender
+1	D	what is a tender rejection	tender rejection
+1	D	what is a tender rejection rate	tender rejection
+1	G	what is a vendor guide	routing guide
+1	D	what is an edi 204	edi 204
+1	D	what is an edi 214	edi 204
+1	D	what is an edi 990	edi 990
+1	G	what is bid load	load tendering
+1	D	what is carrier enterprise	carrier tender
+1	G	what is carrier tendering	carrier tender
+1	G	what is e tendering	load tendering
+1	D	what is edi 204 transaction	edi 204
+1	D	what is edi 940	edi 990
+1	D	what is edi 940 and 945	edi 990
+1	D	what is edi 940 in sap	edi 990
+1	D	what is edi 945	edi 990
+1	D	what is edi 990	edi 990
+1	D	what is edi 996	edi 990
+1	D	what is edi 997	edi 990
+1	D	what is edi 998	edi 990
+1	D	what is edi 999	edi 990
+1	D	what is edi and non edi	edi 204|edi 990
+1	D	what is edi capable	edi 990
+1	G	what is first tender acceptance	tender acceptance
+1	G	what is freight procurement	freight tendering
+1	G	what is load tender meaning	load tendering
+1	G	what is load tender request	load tender|load tendering
+1	G	what is load tendering	load tendering
+1	G	what is manual routing	routing guide
+1	G	what is mariners routeing guide	routing guide
+1	G	what is outbound tender rejection	tender rejection
+1	G	what is routing and types of routing	routing guide
+1	D	what is routing guard in angular	routing guide
+1	G	what is routing instructions	routing guide
+1	G	what is shipment tendering	freight tendering
+1	G	what is tdr loading	load tender
+1	G	what is tender acceptance rate	tender acceptance
+1	G	what is tender approval	tender acceptance
+1	G	what is tender rejection in trucking	tender rejection
+1	G	what is tender rejection rate	tender rejection
+1	D	what is tender type	carrier tender
+1	D	what is tendering in logistics	load tendering|freight tendering
+1	D	what is tendering in supply chain	freight tendering
+1	G	what is the current tender rejection rate	tender rejection
+1	D	when did 2042 come out	edi 204
+1	D	when did 2042 release	edi 204
+1	D	when did 2048 come out	edi 204
+1	D	when did 9903.01.01 go into effect	edi 990
+1	D	when did 9903.03.08 go into effect	edi 990
+1	D	when did 9903.05.31 go into effect	edi 990
+1	D	when did 9903.81.91 expire	edi 990
+1	D	when did 9903.88.03 start	edi 990
+1	D	when do 990 need to be filed deadline	edi 990
+1	D	when do 990s become public	edi 990
+1	D	when do 990s have to be filed	edi 990
+1	G	who carries tender belly bacon	carrier tender
+1	G	who carries tender quick	carrier tender
+1	G	who is carrier and shipper	carrier tender
+1	G	why does rejection hurt	tender rejection
+1	G	why won't my webmail load	load tender
+1	G	wingstop crispy tenders calories	load tender
+1	G	wingstop tenders calories	load tender
+1	G	wingstop tenders price	load tender
+1	G	withdrawal of tender after acceptance	tender acceptance
+1	G	withdrawal of tender before acceptance	tender acceptance
+1	D	www.anixter.com routing guide	routing guide
+1	G	x32 routing guide	routing guide
+1	G	xpo routing guide	routing guide
+1	G	yoichi route guide bad ending	routing guide
+1	D	youngland routing guide	routing guide
+1	G	zen route guide mystic messenger	routing guide
+1	D	zip 4 routing guide	routing guide
+1	D	zoro routing guide	routing guide

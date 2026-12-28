@@ -28,11 +28,11 @@ export const howToAutomateBusinessReporting: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Data and Integration',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-23',
+  dateModified: '2026-12-28',
   readMinutes: 15,
   intro: [
     'Most guides on how to automate business reporting stop at "connect your sources and schedule the report". That part is the easy bit. The hard part is what happens on the Monday a source fails to sync, a field is renamed or a branch manager receives a copy showing another branch’s figures. A report that builds itself is only useful if it is still right when nobody is watching it.',
-    'This guide is for a small or mid-sized business that has picked a recurring report and wants it to run on its own. The same method answers how to automate reports of any kind, from sales and operations to finance. It works through each layer in the order you build it: the spec, the data sources, where metric definitions live, the timing of refresh, checks and send, the checks that hold a report back, AI summaries and access. A worked example follows one weekly report at an illustrative three-branch home services company. If you would rather have it built for you, that is what our [AI reporting automation services](/services/ai-reporting-automation) do.',
+    'This guide is for a small or mid-sized business that has picked a recurring report and wants it to run on its own. The same method answers how to automate reports of any kind, from sales and operations to finance, and to supplier scorecards (see our guide to [supplier performance management automation](/blog/supplier-performance-scorecard-automation)). It works through each layer in the order you build it: the spec, the data sources, where metric definitions live, the timing of refresh, checks and send, the checks that hold a report back, AI summaries and access. A worked example follows one weekly report at an illustrative three-branch home services company. If you would rather have it built for you, that is what our [AI reporting automation services](/services/ai-reporting-automation) do.',
   ],
   keyTakeaways: [
     'Write a **one-page spec** first: the reader, the decision, the **cut-off time**, how fresh the data must be and the **hold rule**.',

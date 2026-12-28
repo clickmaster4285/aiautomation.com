@@ -16,6 +16,7 @@
 // every ERP works the same way; no loss statistics (the finance hub uses them); no legal or tax advice beyond what the
 // IRS, OFAC and GAO pages say; TIN matching, sanctions searches, certificates of insurance and OCR never presented as
 // proof of legitimacy. No Clickmasters clients, results or prices. Examples illustrative. No links in FAQs.
+// 28 Dec 2026: "supplier onboarding automation" worked in (about 8); periodic reviews and vendor offboarding section plus two FAQs added. No new third-party facts.
 import type { BlogArticle } from './types';
 
 const IMG = '/images/blog/vendor-onboarding-automation';
@@ -509,6 +510,50 @@ export const vendorOnboardingAutomation: BlogArticle = {
       ],
     },
     {
+      heading: 'After onboarding: periodic reviews and vendor offboarding',
+      blocks: [
+        {
+          type: 'p',
+          text: 'Onboarding ends when the supplier record goes live, but the record still needs an owner. Documents expire, ownership and bank details change, and some suppliers simply stop being used. An active record with valid bank details is enough to receive a payment, so a record nobody watches is a risk in itself.',
+        },
+        {
+          type: 'list',
+          items: [
+            '**Expiry tracking:** certificates, insurance and licenses are re-requested before they expire and checked the same way as at onboarding.',
+            '**Reviews by risk tier:** higher-risk suppliers are reviewed again on a set schedule; lower-risk suppliers when something about them changes.',
+            '**Changes go through the same gates:** a new legal name, address, owner or bank account is a controlled change, verified as it was at onboarding. Bank changes follow the call-back rules described above.',
+            '**Dormant supplier report:** a monthly list of active suppliers with no purchase orders or payments in a period you choose, sent to each supplier’s owner to keep or close.',
+          ],
+        },
+      ],
+      subsections: [
+        {
+          heading: 'Vendor offboarding: closing a supplier record safely',
+          blocks: [
+            {
+              type: 'p',
+              text: 'When a contract ends, or the owner confirms a dormant supplier is no longer needed, offboarding closes the loop:',
+            },
+            {
+              type: 'list',
+              ordered: true,
+              items: [
+                '**Check what is still open:** purchase orders, unpaid or disputed invoices, credits and returns.',
+                '**Block, do not delete:** stop new purchase orders and payments in the ERP but keep the record, so the history and audit trail stay intact.',
+                '**Remove access:** end the supplier’s access to portals, systems and shared data, and confirm return or deletion of your data where the contract requires it.',
+                '**Record the decision:** the reason, the date and who approved it.',
+                '**Reactivate through onboarding:** a returning supplier goes back through the checks, with current documents and verified bank details, not a one-click unblock.',
+              ],
+            },
+            {
+              type: 'p',
+              text: 'The same workflow that onboards suppliers can run the expiry reminders, the dormant supplier report and the offboarding steps, so the supplier list stays as clean as the day each record was approved.',
+            },
+          ],
+        },
+      ],
+    },
+    {
       heading: 'How to measure vendor onboarding performance',
       blocks: [
         {
@@ -647,6 +692,11 @@ export const vendorOnboardingAutomation: BlogArticle = {
       question: 'How should businesses handle changes to supplier bank details?',
       answer:
         'Treat every change as unverified until confirmed through contact details you already hold, never those in the request. Hold payments to the new account and require a second person to approve the change. Keep the history. The person who changes bank details should not release payments.',
+    },
+    {
+      question: 'What is vendor offboarding?',
+      answer:
+        'It is the controlled closing of a supplier record when a contract ends or the supplier is no longer used. Open orders, invoices and disputes are settled, the supplier is blocked for new orders and payments rather than deleted, system and data access is removed, and the decision is recorded. Reactivation goes back through onboarding checks.',
     },
     {
       question: 'How can a company measure vendor onboarding performance?',

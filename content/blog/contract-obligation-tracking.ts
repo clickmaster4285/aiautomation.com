@@ -43,7 +43,7 @@ export const contractObligationTracking: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Data and Integration',
   datePublished: '2026-12-16',
-  dateModified: '2026-12-22',
+  dateModified: '2026-12-28',
   readMinutes: 13,
   intro: [
     'Most contract problems start after the signatures. A supplier sends a quarterly report late and nobody asks for it. An insurance certificate expires in a shared folder. A software agreement renews for another year because the notice had to arrive 90 days before the end date, and the only reminder was set for the end date itself.',
@@ -316,7 +316,7 @@ export const contractObligationTracking: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Two cautions from the Australian guide are worth building into the workflow. First, a shortfall may be caused by your own side, such as late approvals or missing access. Check your own obligations before blaming the supplier. Second, it warns that failing to act on known underperformance can weaken your rights over time, depending on the contract and the applicable law. Log each issue and each decision not to act, with a reason and a review date.',
+          text: 'Two cautions from the Australian guide are worth building into the workflow. First, a shortfall may be caused by your own side, such as late approvals or missing access. Check your own obligations before blaming the supplier. Second, it warns that failing to act on known underperformance can weaken your rights over time, depending on the contract and the applicable law. Log each issue and each decision not to act, with a reason and a review date. For recurring KPI scorecards across many suppliers, see our guide to [supplier performance scorecard automation](/blog/supplier-performance-scorecard-automation).',
         },
       ],
     },

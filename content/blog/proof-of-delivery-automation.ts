@@ -380,7 +380,7 @@ export const proofOfDeliveryAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Shortage and damage notes deserve care. Under federal claim rules, notations of shortage or damage on delivery receipts, standing alone, are [not to be treated by carriers as a claim](' + CFR_370_3 + '). So a damage remark on a POD is a prompt to start your claims process, not a substitute for it. The exception should go to whoever files claims, with the POD and photos attached. For parcel shipments that go wrong in transit, our guide to [shipment exception management automation](/blog/shipment-exception-management-automation) covers the carrier side.',
+          text: 'Shortage and damage notes deserve care. Under federal claim rules, notations of shortage or damage on delivery receipts, standing alone, are [not to be treated by carriers as a claim](' + CFR_370_3 + '). So a damage remark on a POD is a prompt to start your claims process, not a substitute for it. The exception should go to whoever files claims, with the POD and photos attached; our guide to [automating freight claims from the first damage report to recovery](/blog/freight-claims-management-automation) covers the rest of that process. For parcel shipments that go wrong in transit, our guide to [shipment exception management automation](/blog/shipment-exception-management-automation) covers the carrier side.',
         },
       ],
     },

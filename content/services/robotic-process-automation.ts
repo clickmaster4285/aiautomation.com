@@ -21,6 +21,7 @@
 // plural); cut to about 3,000 words: tables reduced to the columns buyers need, the eight-stage table turned into a
 // list, the in-house/freelancer/us comparison removed, security, reliability, managed RPA and cost condensed. The
 // RPA vs BPA FAQ now links to the comparison post. Every fact that remains is unchanged from the checked version.
+// 28 Dec 2026: "bot run log" worked in (reliability bullet, managed RPA, FAQ); "How to Compare RPA Service Providers" questions section added (neutral, no claims); primary keyword moved first in keywords; opening sentence uses the plural. H1 stays singular (AIA-03).
 import { ServiceContent } from '../type';
 
 const IMG = '/images/services/robotic-process-automation';
@@ -54,14 +55,14 @@ export const roboticProcessAutomation: ServiceContent = {
   metaDescription:
     'Robotic process automation services from Clickmasters: custom RPA bots for legacy systems, ERPs and portals, built and managed after an API check.',
   keywords:
-    'robotic process automation service, robotic process automation services, RPA services, RPA development services, RPA consulting services, RPA implementation services, managed RPA services, RPA support and maintenance, RPA integration services, custom RPA solutions, attended and unattended RPA, legacy system automation, RPA development company',
+    'robotic process automation services, robotic process automation service, RPA services, RPA development services, RPA consulting services, RPA implementation services, managed RPA services, RPA support and maintenance, RPA integration services, custom RPA solutions, attended and unattended RPA, legacy system automation, RPA development company',
   sections: [
     // ========== HERO ==========
     {
       type: 'hero',
       heading: 'Robotic Process Automation Service for Legacy Systems and Portals',
       subheading:
-        'Our robotic process automation service builds and runs software bots that do repetitive, rule-based screen work, such as copying data between systems and entering invoices and orders, in legacy applications, ERPs and portals with no usable API. We check for an API or import first, then build production bots with secure logins and exceptions sent to a person.',
+        'Our robotic process automation services build and run software bots that do repetitive, rule-based screen work, such as copying data between systems and entering invoices and orders, in legacy applications, ERPs and portals with no usable API. We check for an API or import first, then build production bots with secure logins and exceptions sent to a person.',
       stats: [
         { label: 'API CHECK FIRST', value: 'A bot only where no API or import will do' },
         { label: 'BUILT TO RUN', value: 'Vaulted logins, checks after every step, exceptions to people' },
@@ -487,6 +488,19 @@ export const roboticProcessAutomation: ServiceContent = {
         'We do not publish fixed prices, because one bot can be a simple portal download and another a task across several systems with many exceptions. You pay the platform vendor for licenses, us for discovery, design, the build and any managed service, and for the machines unattended bots run on. Your people\'s time on exceptions is a running cost too.',
         'The cost rises with the number of applications, screens and exceptions, messy inputs, multi-factor sign-in, virtual desktops and screens that change often, and falls with every step that can use an API instead.',
         'To judge the return, measure the task as it runs today: items per month, minutes per item, the error and rework rate and the share of exceptions. **Manual effort saved** = items per year × minutes per item × the share the bot can complete × the loaded hourly cost, minus the time people spend on exceptions. Compare that with licenses, infrastructure, maintenance and the build cost spread over the bot\'s life, as in our guide to [workflow automation ROI](/blog/workflow-automation-roi).',
+      ],
+    },
+
+    // ========== CHOOSING A PROVIDER ==========
+    {
+      type: 'text',
+      eyebrow: 'Choosing a provider',
+      tone: 'secondary',
+      heading: 'How to Compare RPA Service Providers: Questions to Ask Any of Them',
+      content: [
+        'Whether you speak to us, a platform vendor’s partner or a freelancer, the same questions separate a provider who builds bots that last from one who builds demos. Ask each of them:',
+        '• **Do you check for an API, import or vendor feature first?** A provider who never says "you do not need a bot for this" is selling bots, not solving the task.\n• **Which platforms do you work with, and why this one for us?** The answer should start from your systems, licenses and team, not from the provider’s favourite tool.\n• **How do bots handle exceptions?** Ask to see how a bot stops on an unexpected screen or value, and who receives the item and the screenshot.\n• **Where do credentials live?** Logins should sit in a vault or credential store, with bot accounts separate from people’s accounts.\n• **What do we get to keep?** Bot designs, documentation and the bot run log should be yours, and bots should be able to run on machines you control.\n• **What happens when a screen changes?** Ask who fixes it, how quickly, and whether that is in the price or billed separately.\n• **How will we measure the result?** A good provider measures the task before the build, so the return can be checked afterwards.',
+        'Our answers to each of these are on this page. If a provider cannot answer them clearly, that tells you more than any case study.',
       ],
     },
 

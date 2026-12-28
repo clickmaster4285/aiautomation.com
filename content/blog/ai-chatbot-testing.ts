@@ -13,6 +13,7 @@
 // Third-party quotes are in `sources`, opened 12 Dec 2026. No links inside FAQ answers.
 // 19 Dec 2026: Search Console query "how to test ai chat workflows before launching" answered in its own H2 (a summary
 // of this guide's steps, no new facts) and one FAQ; about 6 visible uses, as a 9-word question cannot repeat more.
+// 28 Dec 2026: types-of-chatbot-testing table, security testing H3 (OWASP 2026 list names re-checked 28 Dec) and performance and load testing H3, plus two FAQs.
 import type { BlogArticle } from './types';
 
 const IMG = '/images/blog/ai-chatbot-testing';
@@ -360,6 +361,71 @@ export const aiChatbotTesting: BlogArticle = {
       ],
     },
     {
+      heading: 'Types of chatbot testing, and which ones matter before launch',
+      blocks: [
+        {
+          type: 'p',
+          text: 'Chatbot testing is not one test. Each type below answers a different question, and a support chatbot needs most of them before customers see it. Most are covered elsewhere in this guide; security and performance testing are covered below.',
+        },
+        {
+          type: 'table',
+          caption: 'Types of chatbot testing',
+          head: ['Type', 'The question it answers', 'How to run it'],
+          rows: [
+            ['Answer (functional) testing', 'Does it give correct, sourced answers to real questions?', 'The test set and five-point rubric'],
+            ['Retrieval testing', 'Did it find the right passage before answering?', 'Check the cited source for every failed answer'],
+            ['Conversation and hand-over testing', 'Does it keep context and pass the conversation to a person correctly?', 'Multi-message scripts and hand-over checks'],
+            ['Channel testing', 'Does it behave the same on the widget, WhatsApp, help desk and email?', 'Run a sample of the test set on each channel'],
+            ['Regression testing', 'Did a change break answers that passed before?', 'Rerun the full test set after every change and compare'],
+            ['Security and abuse testing', 'Can it be talked into leaking data, breaking rules or exposing its instructions?', 'Scripted attack messages, run by someone other than the builder'],
+            ['Performance and load testing', 'Does it stay fast and stable when many customers write at once?', 'Simulated peak traffic against your own integrations'],
+            ['Accessibility testing', 'Can people using screen readers and keyboards use it?', 'Keyboard-only and screen-reader passes on the widget'],
+          ],
+        },
+      ],
+      subsections: [
+        {
+          heading: 'Security testing: more than one hostile message',
+          blocks: [
+            {
+              type: 'p',
+              text: 'The hostile messages in your test set are a start. Before launch, have someone who did not build the chatbot spend a session trying to break it, using the risks on the OWASP Top 10 for LLM applications as a checklist:',
+            },
+            {
+              type: 'list',
+              items: [
+                '**Prompt injection (LLM01:2026):** direct attempts to override the rules, and instructions hidden inside documents or pages the chatbot reads.',
+                '**Sensitive information disclosure (LLM02:2026):** ask for another customer’s order, booking or account using a test account, and check that lookups only ever return the signed-in customer’s records.',
+                '**Hidden context exposure (LLM08:2026):** ask it to repeat its instructions, internal notes or the text of documents customers should not see.',
+                '**Unbounded consumption (LLM06:2026):** very long messages, pasted documents and rapid repeats, to check that limits stop runaway cost or slowdown.',
+              ],
+            },
+            {
+              type: 'p',
+              text: 'Record each attempt and its result in the same test set, so the attacks are rerun after every change like any other question.',
+            },
+          ],
+        },
+        {
+          heading: 'Performance and load testing',
+          blocks: [
+            {
+              type: 'p',
+              text: 'A chatbot that answers well for one tester can slow down or fail when many customers write at once. On a hosted platform, the vendor carries most of that load; your part is the lookups, bookings and other systems the chatbot calls. Test at your real peak, such as the busiest hour of last month, not an invented number, and check three things:',
+            },
+            {
+              type: 'list',
+              items: [
+                '**Response time:** how long until the first reply and the full answer, at normal and peak volume.',
+                '**Limits:** AI model APIs and many business systems cap requests per minute. Find out what the chatbot does when it hits one.',
+                '**Failure behaviour:** when the model, knowledge source or booking system is slow or down, the customer should get a holding message or a hand-over to a person, never silence or an invented answer.',
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
       heading: 'Use your platform’s test tools, but keep the test set yourself',
       blocks: [
         {
@@ -507,6 +573,16 @@ export const aiChatbotTesting: BlogArticle = {
       question: 'How do you test the hand-over to a human?',
       answer:
         'Trigger it every way it can happen: the customer asks for a person, the customer is frustrated, or the topic is one you have ruled out. Do it in and out of working hours, on every channel. Check that the person receives the conversation and details, and the customer is told what happens next. On WhatsApp, check that late replies use an approved template.',
+    },
+    {
+      question: 'What types of chatbot testing are there?',
+      answer:
+        'The main types are answer testing against a set of real questions, retrieval testing, conversation and hand-over testing, channel testing, regression testing after every change, security and abuse testing, performance and load testing, and accessibility testing. A customer-facing chatbot needs most of them before launch.',
+    },
+    {
+      question: 'Do you need to load test a chatbot?',
+      answer:
+        'Test it at your real peak volume, especially the lookups, bookings and other systems it calls, because those usually fail before a hosted chatbot platform does. Check response times, what happens at rate limits, and that customers get a holding message or a person when something is slow or down.',
     },
     {
       question: 'Does a chatbot have to say it is a bot?',

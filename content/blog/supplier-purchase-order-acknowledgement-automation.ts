@@ -111,7 +111,7 @@ export const supplierPurchaseOrderAcknowledgementAutomation: BlogArticle = {
               type: 'p',
               text: 'An acknowledgement is a promise about the future. A ship notice reports something that has happened. X12 describes the 856 as listing "the contents of a shipment of goods" ([X12](' +
                 X12_SETS +
-                ')). Treat a confirmed date on an acknowledgement as a commitment to monitor, not as proof that goods are moving.',
+                ')). Treat a confirmed date on an acknowledgement as a commitment to monitor, not as proof that goods are moving. Those confirmed dates later become the baseline for on-time delivery in [automated supplier scorecards](/blog/supplier-performance-scorecard-automation).',
             },
           ],
         },
@@ -153,7 +153,7 @@ export const supplierPurchaseOrderAcknowledgementAutomation: BlogArticle = {
               type: 'p',
               text: 'An 855 is not automatically an acceptance either. It can carry changes, and X12 notes the 865 is used by the seller "to accept, reject, or modify a purchase order" ([X12](' +
                 X12_SETS +
-                ')). The rule for automation is simple: a technical acknowledgement can close a transmission check, but only a validated business acknowledgement can move a PO line to confirmed.',
+                ')). The rule for automation is simple: a technical acknowledgement can close a transmission check, but only a validated business acknowledgement can move a PO line to confirmed. Transportation has the same trap with carriers, where a 997 can arrive long before the carrier’s actual answer to a load tender; our guide to [automating load tenders from release to carrier acceptance](/blog/load-tender-management-automation) covers that side.',
             },
           ],
         },
