@@ -64,7 +64,7 @@ export const freightInvoiceAuditAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'A freight invoice audit, also called a freight bill audit, is the check of a carrier’s invoice against the shipment it covers, the contracted rates and rules, and the evidence for each additional service, before the invoice is approved for payment. A freight audit can also be done after payment to find refunds, but a pre-payment audit stops errors before they become claims.',
+          text: 'A freight invoice audit, also called a freight bill audit, is the check of a carrier’s invoice against the shipment it covers, the contracted rates and rules, and the evidence for each additional service, before the invoice is approved for payment. A freight audit can also be done after payment to find refunds, but a pre-payment audit stops errors before they become claims. Claims for lost, damaged or short freight are a separate process, covered in our guide to [freight claims management automation](/blog/freight-claims-management-automation).',
         },
         {
           type: 'p',

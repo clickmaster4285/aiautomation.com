@@ -289,7 +289,7 @@ export const shipmentExceptionManagementAutomation: BlogArticle = {
             '**Redelivery or hold for pickup,** using the options the carrier offers for that service. The USPS "Notice Left" event, for example, tells recipients they "may arrange redelivery" or collect the item, and that "If this item is unclaimed by RETURN DATE then it will be returned to sender."',
             '**Carrier escalation,** with a summary of events and references attached.',
             '**Customs documents,** requested from the right person with the deadline the carrier gives.',
-            '**Damage claim preparation:** photos, packaging details and the carrier’s record, kept with the case.',
+            '**Damage claim preparation:** photos, packaging details and the carrier’s record, kept with the case. What happens after that is covered in our guide to [freight claims management from damage report to carrier recovery](/blog/freight-claims-management-automation).',
             '**Lost shipment investigation,** started only after the threshold for that service has passed.',
             '**Replacement or refund,** referred to your approval workflow, never issued automatically by the exception workflow.',
           ],

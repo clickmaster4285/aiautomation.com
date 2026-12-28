@@ -11,6 +11,7 @@
 // Round 2 (12 Dec 2026): FCC 26-67 opt-out rules, HubSpot scoring sample, Art. 50 / Art. 22 wording, failure handling,
 // deliverables, "within seconds" defined, case study relabelled as method only. Facts: research-round-2-2026-12-12.md.
 // Owner confirmation still open: the deliverables list, quiet hours and attempt caps, AI-provider data use.
+// 28 Dec 2026: "AI lead qualification automation" worked in (about 8) and an agentic AI section (agent may / may not, logging, hand-over) plus FAQ added. No new facts.
 import { ServiceContent } from '../type';
 
 const IMG = '/images/services/ai-lead-generation';
@@ -213,6 +214,20 @@ export const aiLeadGeneration: ServiceContent = {
         'Qualification decides who a salesperson talks to first, so it has to be right and it has to be explainable. A score nobody understands gets ignored within a month, which is why AI lead qualification automation should never be a black box. The questions come first: we read your recent won and lost deals and a sample of past inquiries, and keep only questions whose answer changes who gets the lead or how soon. Our guide to [lead qualification questions](/blog/lead-qualification-questions) shows what that looks like by channel. Then we build scoring in two layers:',
         '• **Fit, from rules.** Industry, company size, location, role and budget range, weighted by what your won and lost deals actually show. Rules are easy to check and change, and your sales lead approves them.\n• **Intent, from AI.** A language model reads the free text people write, such as "our current contract ends in March" or "just comparing prices", and turns it into structured answers for need, timing and urgency.\n• **Reasons, not just a number.** Every score shows the facts behind it, so a rep can see why a lead ranked high and correct it when it is wrong.\n• **Unknown stays unknown.** If the lead has not said their budget, company size or role, and no approved source has it, the field stays empty. The AI is not allowed to guess it.\n• **Thresholds you approve.** The scores that send a lead to a rep, to nurture or to a person for review are set with your sales lead and changed only with their approval.\n• **People make the final call.** The score orders the queue and decides the next automatic step. It does not reject anyone a rep has not had the chance to review, unless your rules say so clearly, such as an area you do not serve.',
         'Your CRM may already include scoring. HubSpot, for example, offers engagement, fit and combined lead scores on its Marketing Hub and Sales Hub Professional and Enterprise plans, with contact scores needing Marketing Hub and deal scores needing Sales Hub. AI-built contact scores need Marketing Hub Enterprise and a sample of at least 50 contacts, 25 that converted and 25 that did not, as of December 2026. Salesforce and GoHighLevel have their own options, which depend on edition and plan. We use what you already pay for where it fits, and build a scoring step in your workflow tool where it does not. For scoring across the whole sales process, see [AI sales automation](/solutions/sales-automation).',
+      ],
+    },
+
+    // ========== AGENTIC QUALIFICATION ==========
+    {
+      type: 'text',
+      eyebrow: 'Agentic AI',
+      tone: 'ink',
+      heading: 'Agentic AI for Lead Qualification: What the Agent Decides and What It Does Not',
+      content: [
+        'A fixed workflow asks the same questions in the same order. An AI agent for lead qualification works more like a conversation: it chooses the next question from what the lead has already said, looks up the CRM to see whether the person is an existing customer, checks the calendar and books a slot. That flexibility helps when inquiries vary a lot, arrive as free text, or need a follow-up question before they make sense.',
+        'The same flexibility is the risk, so we set the limits in writing before anything goes live:',
+        '• **The agent may:** ask the agreed qualifying questions, answer from your approved content, look up existing records, propose times and book within your calendar rules, and write answers to agreed CRM fields.\n• **The agent may not:** quote prices or discounts you have not approved, mark a lead as disqualified without the rules or a person agreeing, change other CRM fields, or carry on when a lead asks for a person.\n• **Every step is logged:** each question, answer, lookup and booking is recorded on the lead, so a rep can see why the agent did what it did.\n• **People take over on rules:** high-value leads, complaints, legal or medical questions and anything outside the agreed scope go to a named person with the conversation attached.',
+        'A fixed workflow is still the better choice when volumes are low, forms already capture what sales needs, or every message must follow approved wording. Many systems use both: a workflow for capture, routing and follow-up, and an agent only for the conversation in the middle. Before launch we test the agent against real past inquiries, using the method in our [AI agent evaluation checklist](/blog/ai-agent-evaluation-checklist).',
       ],
     },
 
@@ -530,6 +545,11 @@ export const aiLeadGeneration: ServiceContent = {
           title: 'What is AI lead qualification automation?',
           description:
             'AI lead qualification automation asks each new lead a short set of qualifying questions by email, text, chat or phone, reads the free-text answers, scores the lead on fit and intent with the reasons shown, and routes it to the right rep in your CRM. Your team agrees the questions and scoring rules first, and a person takes over for complex or high-value leads. Good AI lead qualification automation records every answer and score, so reps can check and correct it.',
+        },
+        {
+          title: 'Can an AI agent qualify leads on its own?',
+          description:
+            'It can run the qualifying conversation, look up the CRM and book a call within agreed rules, but it should not set prices, disqualify leads outside the agreed rules or carry on when someone asks for a person. Every step is logged, and high-value or unusual leads go to a named member of your team.',
         },
         {
           title: 'Does AI lead generation create new leads or handle the ones we already get?',

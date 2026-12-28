@@ -91,3 +91,4 @@ https://clickmastersaiautomation.com/blog/manufacturing-production-rescheduling-
 https://clickmastersaiautomation.com/blog/construction-rfi-management-automation
 https://clickmastersaiautomation.com/blog/construction-submittal-management-automation
 https://clickmastersaiautomation.com/blog/construction-project-closeout-automation
+https://clickmastersaiautomation.com/blog/freight-claims-management-automation

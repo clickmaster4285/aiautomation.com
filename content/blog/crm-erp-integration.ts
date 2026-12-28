@@ -14,6 +14,7 @@
 // Rules: no prices, durations, statistics, client names or results for Clickmasters. Third-party facts are in `sources`,
 // opened 11 Dec 2026. Not used (could not be read): Salesforce upsert docs (403), NetSuite article (403), Pipedrive (404),
 // and vendor cost or timeline figures. No links inside FAQ answers.
+// 28 Dec 2026: examples-by-business-type table, one-suite H3 (Odoo CRM app page quote, opened 28 Dec) and an examples FAQ added.
 import type { BlogArticle } from './types';
 
 const IMG = '/images/blog/crm-erp-integration';
@@ -270,6 +271,42 @@ export const crmErpIntegration: BlogArticle = {
       ],
     },
     {
+      heading: 'CRM ERP integration examples by type of business',
+      blocks: [
+        {
+          type: 'p',
+          text: 'The method stays the same, but what matters most in a CRM ERP integration depends on what the business sells. These examples show where the effort usually goes.',
+        },
+        {
+          type: 'table',
+          caption: 'Where the effort goes, by business type',
+          head: ['Business', 'What sales needs from the ERP', 'What the ERP needs from the CRM', 'The rule that matters most'],
+          rows: [
+            ['Manufacturer', 'Stock, lead times and order status, so reps can promise realistic dates', 'Won deals with the exact product configuration and customer reference', 'Quotes use the ERP’s item codes and price lists, never free text'],
+            ['Wholesale and distribution', 'Customer-specific prices, credit limits and open orders', 'New accounts, delivery addresses and orders', 'Credit status shows in the CRM before a rep promises an order'],
+            ['Professional services', 'Invoiced and paid amounts per client and project', 'Signed engagements with rates and billing contacts', 'One client record, matched by stored ID, not by name'],
+            ['Subscription business', 'Invoices, payments and failed payments', 'New, upgraded and cancelled subscriptions with start dates', 'Changes after signing are amendments, not new orders'],
+            ['Ecommerce with B2B accounts', 'Order history and stock across channels', 'Account details and negotiated terms for trade customers', 'Web orders and rep orders reach the ERP through the same rules'],
+          ],
+        },
+        {
+          type: 'p',
+          text: 'In each case, start with the one flow that causes the most re-keying or the most errors, usually won deal to sales order, and add the return flow of invoice and payment status next.',
+        },
+      ],
+      subsections: [
+        {
+          heading: 'When CRM and ERP are already one system',
+          blocks: [
+            {
+              type: 'p',
+              text: 'Some suites include both. Odoo, for example, offers a CRM app alongside sales, inventory and accounting apps, and its Sales app is described as a way to "[connect quotes and sales orders to opportunities](https://www.odoo.com/app/crm)". Inside one suite like this, there is nothing to sync between CRM and ERP; the integration work moves to the edges, such as the website, ecommerce store, payment provider or a separate marketing tool. If you run a separate CRM next to an all-in-one ERP, decide which CRM is the real one before connecting anything, or the same customer will live in two sales systems.',
+            },
+          ],
+        },
+      ],
+    },
+    {
       heading: 'When you need an ERP partner instead',
       blocks: [
         {
@@ -330,6 +367,11 @@ export const crmErpIntegration: BlogArticle = {
         'No. A warehouse collects data from many systems for analysis. Keeping live customers, orders and invoices in step between two operational systems is a direct integration between them. A warehouse can be added later if you need history and reporting across many sources.',
     },
     {
+      question: 'What are examples of CRM ERP integration?',
+      answer:
+        'Common examples are a won deal in the CRM creating a sales order in the ERP, stock levels and lead times shown to sales reps, credit limits and overdue invoices visible before a rep takes an order, and invoice and payment status flowing back to the customer record. Manufacturers focus on item codes and lead times; distributors on prices and credit.',
+    },
+    {
       question: 'Is CRM and ERP integration the same as an ERP implementation?',
       answer:
         'No. Implementation means setting up or replacing the ERP itself. Integration connects systems you already run. If the ERP no longer fits the business or you are migrating to a new one, start with an implementation partner, and do the integration afterwards.',
@@ -344,6 +386,7 @@ export const crmErpIntegration: BlogArticle = {
     { href: '/free-automation-audit', label: 'Free automation audit' },
   ],
   sources: [
+    { label: 'Odoo: CRM app', url: 'https://www.odoo.com/app/crm', checked: '2026-12-28' },
     { label: 'IBM: What is data integration?', url: 'https://www.ibm.com/think/topics/data-integration', checked: '2026-12-21' },
     { label: 'HubSpot Knowledge Base: Connect and use HubSpot data sync', url: 'https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync', checked: '2026-12-21' },
     { label: 'HubSpot Developers: API usage guidelines and limits', url: 'https://developers.hubspot.com/docs/developer-tooling/platform/usage-guidelines', checked: '2026-12-11' },

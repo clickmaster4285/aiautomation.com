@@ -15,6 +15,7 @@
 // 21 Dec 2026 (owner: "complete and fix"): inline links added to the IBM, Zapier and UiPath quotes (rechecked with curl).
 // 21 Dec 2026: Search Console queries "bpa rpa", "rpa bpa" and "rpa and bpa" worked in (about 8 each) with a new section
 // "Reading a proposal that mentions RPA and BPA", one mistake, one FAQ and list-style mentions. Owner asked for 8 to 9 uses.
+// 28 Dec 2026: "BPA suite vs workflow tool" H3 with table, decision row and FAQ; BPA vs BPI vs BPR H3; "Is RPA still relevant?" FAQ. No new third-party facts.
 import type { BlogArticle } from './types';
 
 const IMG = '/images/blog/bpa-vs-rpa-vs-workflow-automation';
@@ -110,6 +111,27 @@ export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
             {
               type: 'p',
               text: 'Yes, when it is used inside a wider process. [IBM puts it plainly](https://www.ibm.com/think/topics/business-process-automation): "RPA falls under the umbrella of BPA, but is focused on automating routine, repetitive tasks that mimic human interactions with software applications, like data entry or transferring data between applications." It adds that, "due to its narrower focus, RPA can often be implemented more quickly than broader BPA initiatives". BPA and RPA work at different levels: a bot on its own automates a task. The same bot inside a process with an owner, rules and an exception queue is one part of BPA. That is the practical answer to most BPA vs RPA debates: you rarely pick one instead of the other. In most projects RPA and BPA sit together: the process is the BPA, and the bot is one of its steps.',
+            },
+          ],
+        },
+        {
+          heading: 'BPA vs BPI vs BPR: automating, improving or redesigning',
+          blocks: [
+            {
+              type: 'p',
+              text: 'Three more abbreviations often turn up next to BPA. They describe how much of the process changes, not which tool is used:',
+            },
+            {
+              type: 'list',
+              items: [
+                '**Business process improvement (BPI):** small, continuous changes to an existing process, such as removing a duplicate approval or a re-keying step.',
+                '**Business process reengineering (BPR):** redesigning a process from scratch, often changing who does the work and which systems are involved.',
+                '**Business process automation (BPA):** making software run the steps of a process, whether that process is unchanged, improved or redesigned.',
+              ],
+            },
+            {
+              type: 'p',
+              text: 'The order matters. Automating a process that needs improving makes its flaws run faster, so most projects improve the process first, and automate it second. RPA then sits inside that work as one technique, used only for the steps that have no better route.',
             },
           ],
         },
@@ -443,6 +465,11 @@ export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
       question: 'Which is cheaper, RPA or workflow automation?',
       answer:
         'It depends on volume and upkeep. Workflow platforms charge by usage, in tasks, credits or executions. Unattended RPA is often charged per bot, as Power Automate does, and bots often need more maintenance because screens can change without notice. For steps in modern cloud apps that can be connected, workflow automation is usually the lower-upkeep choice.',
+    },
+    {
+      question: 'Is RPA still relevant?',
+      answer:
+        'Yes, for a narrower job than it once had. More business software now offers APIs and built-in automation, and AI agents can handle steps that need judgement, so fewer tasks need a bot clicking through screens. But legacy desktop systems, portals and virtual desktops without an API still exist, and RPA remains the practical way to automate them.',
     },
     {
       question: 'Do small businesses need RPA?',

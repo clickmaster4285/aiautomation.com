@@ -16,6 +16,7 @@
 // Search volume and difficulty: unavailable (no keyword tool in session); nothing estimated.
 // Facts only from primary pages read 21 Dec 2026 and re-checked with curl (see 06-evidence.md). The example business,
 // records, intervals, thresholds and severity targets are fictional and labeled. No links in FAQ answers.
+// 28 Dec 2026: "data quality automation" worked in (about 9); data quality roles and improvement section (UK DQF quotes, re-opened 28 Dec) and two FAQs added.
 import type { BlogArticle } from './types';
 
 const UK_DQF = 'https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework';
@@ -568,6 +569,41 @@ export const automatedDataQualityMonitoring: BlogArticle = {
       ],
     },
     {
+      heading: 'Who owns data quality, and how to improve it over time',
+      blocks: [
+        {
+          type: 'p',
+          text: 'Data quality fails when everyone assumes someone else owns it. The UK government’s data quality framework asks organisations to make sure "accountability for data quality is present at all levels" ([UK Government Data Quality Framework](' + UK_DQF + ')). In a business running a CRM, an ERP and an accounting system, that usually comes down to four roles:',
+        },
+        {
+          type: 'table',
+          caption: 'Data quality roles in a typical business',
+          head: ['Role', 'Usually', 'Responsible for'],
+          rows: [
+            ['Data owner', 'The head of the team that creates the data, such as sales for customer records or finance for invoices', 'Deciding what good data means, approving rules and severity targets'],
+            ['Data steward', 'An experienced user or analyst in that team', 'Working the issue queue, correcting records and spotting repeat causes'],
+            ['System administrator', 'The CRM, ERP or integration admin', 'Validation at entry, field settings, integrations and access'],
+            ['Data consumer', 'Report owners, finance and operations staff', 'Reporting suspected problems and confirming that fixes worked'],
+          ],
+        },
+        {
+          type: 'p',
+          text: 'Monitoring finds problems; improving data quality means removing their causes. The same framework says to "use root cause analysis to solve data quality issues at source, rather than apply temporary fixes". In practice, work in this order:',
+        },
+        {
+          type: 'list',
+          ordered: true,
+          items: [
+            '**Prevent at entry:** required fields, picklists and validation in the system where the data is created, so the most common errors cannot be saved.',
+            '**Find the repeat causes:** group the issue register by rule, source and team. A small number of causes often produce most issues.',
+            '**Fix the cause, not only the record:** change the form, import, integration or habit that creates the bad data.',
+            '**Check changes before they go live:** a new field, integration or system should come with its own rules. The framework asks teams to "integrate quality processes into the design of new data systems".',
+            '**Report the trend:** a monthly view of pass rates and open issues for each data owner keeps attention on causes rather than clean-ups.',
+          ],
+        },
+      ],
+    },
+    {
       heading: 'Reliable automation depends on reliable data',
       blocks: [
         {
@@ -622,6 +658,16 @@ export const automatedDataQualityMonitoring: BlogArticle = {
       question: 'What is the difference between data validation and data cleansing?',
       answer:
         'Validation tests whether data breaks a rule and reports the result. Cleansing corrects or removes records that are wrong. Monitoring runs validation continuously, and cleansing deals with what validation finds.',
+    },
+    {
+      question: 'Who is responsible for data quality in a business?',
+      answer:
+        'Responsibility is shared but named. The data owner, usually the head of the team that creates the data, decides what good data means. A data steward works the issue queue and corrects records. System administrators set validation and manage integrations, and report owners flag problems they find.',
+    },
+    {
+      question: 'How can a business improve data quality?',
+      answer:
+        'Prevent errors where data is entered, with required fields and validation. Then group recurring issues by cause and fix the form, import or integration that creates them, rather than correcting records one by one. Check every new field or integration for quality before it goes live, and report the trend monthly.',
     },
     {
       question: 'How do you measure data quality?',
