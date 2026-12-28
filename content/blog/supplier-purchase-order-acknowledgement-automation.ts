@@ -60,7 +60,7 @@ export const supplierPurchaseOrderAcknowledgementAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-23',
-  dateModified: '2026-12-23',
+  dateModified: '2026-12-28',
   readMinutes: 23,
   intro: [
     'A buyer at a pump manufacturer issues a four-line purchase order on Monday. On Tuesday the supplier replies with a PDF titled "Order Acknowledgement". Someone in purchasing files it in the PO folder, ticks "acknowledged" in the ERP and moves on. Three weeks later the planner finds that only 800 of 1,200 bearings are coming, the gasket kits arrive two weeks after the assembly date, and the invoice for the fittings is 7% above the contract price. Every one of those changes was in Tuesday’s PDF. Nobody compared it with the order.',
@@ -189,7 +189,7 @@ export const supplierPurchaseOrderAcknowledgementAutomation: BlogArticle = {
             ['Quantity change', 'Fewer (or more) units confirmed than ordered', 'Material shortfall, or excess stock and cost'],
             ['Partial acceptance', 'Some units now, the rest later or never', 'Planning must know what is firm and what is open'],
             ['Price difference', 'A higher unit price, a new surcharge or a removed discount', 'Margin and budget impact, and a later invoice exception'],
-            ['Revised delivery date', 'A promise later (or earlier) than the requested date', 'Production schedules and customer promises may slip'],
+            ['Revised delivery date', 'A promise later (or earlier) than the requested date', 'Customer promises may slip, and the production schedule may need [rescheduling around the late material](/blog/manufacturing-production-rescheduling-automation)'],
             ['Backorder', 'A line accepted but not available', 'Open demand with no firm supply date'],
             ['Substitution', 'A different part number or brand', 'Quality, specification and approval implications'],
             ['Rejected line', 'The supplier will not supply this item', 'Re-sourcing is needed, often urgently'],

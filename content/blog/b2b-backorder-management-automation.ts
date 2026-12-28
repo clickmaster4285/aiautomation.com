@@ -46,7 +46,7 @@ export const b2bBackorderManagementAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Data and Integration',
   datePublished: '2026-12-23',
-  dateModified: '2026-12-23',
+  dateModified: '2026-12-28',
   readMinutes: 23,
   intro: [
     'Backorder management starts the moment accepted demand is larger than the stock you can ship. Four customers order the same valve this week. You have 580 on the shelf, but 30 are on quality hold, 200 are already promised to earlier orders and 50 are protected for a contract customer. A purchase order is due next week, and another has no confirmed date at all.',
@@ -629,7 +629,7 @@ export const b2bBackorderManagementAutomation: BlogArticle = {
             ['Inventory platform', 'Consolidates stock across locations', 'Network availability view'],
             ['Purchasing and procurement', 'Issues and tracks purchase orders', 'Supply quantities, dates and confirmation state'],
             ['Supplier systems or portals', 'Send acknowledgments and ship notices', 'Supplier-confirmed dates'],
-            ['Production planning', 'Schedules manufactured supply', 'Planned completion dates'],
+            ['Production planning', 'Schedules manufactured supply, and [reschedules it after a disruption](/blog/manufacturing-production-rescheduling-automation)', 'Planned completion dates'],
             ['CRM', 'Shows account context to sales', 'Account owner and relationship notes, not stock'],
             ['Customer service platform', 'Handles customer messages and cases', 'The conversation and case status'],
             ['Reporting and analytics', 'Measures backorders and fulfillment', 'Nothing; reads only'],
