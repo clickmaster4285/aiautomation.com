@@ -96,3 +96,4 @@ https://clickmastersaiautomation.com/blog/load-tender-management-automation
 https://clickmastersaiautomation.com/blog/supplier-performance-scorecard-automation
 https://clickmastersaiautomation.com/blog/customer-remittance-advice-automation
 https://clickmastersaiautomation.com/blog/inventory-discrepancy-resolution-automation
+https://clickmastersaiautomation.com/blog/non-po-invoice-processing-automation

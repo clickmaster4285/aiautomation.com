@@ -67,6 +67,9 @@
   --border: oklch(0.9 0 0);
 
   --brand: oklch(0.62 0.22 25);
+  /* Same hue, slightly deeper: over 4.5:1 on white, light grey and brand-tinted white (--brand is 4.06:1 on white, below WCAG AA for small text).
+     Use for small text on light surfaces and for buttons with white labels; keep --brand on ink (4.79:1). */
+  --brand-strong: oklch(0.56 0.22 25);
 }
 
 /* ----------------------------------
@@ -135,6 +138,14 @@
 
 @utility bg-brand {
   background-color: var(--brand);
+}
+
+@utility text-brand-strong {
+  color: var(--brand-strong);
+}
+
+@utility bg-brand-strong {
+  background-color: var(--brand-strong);
 }
 
 @utility bg-ink {
@@ -305,7 +316,7 @@
   }
 
   .faq-question {
-    @apply text-sm font-semibold text-gray-900 transition-colors group-open:text-brand sm:text-base;
+    @apply text-sm font-semibold text-gray-900 transition-colors group-open:text-brand-strong sm:text-base;
   }
 
   .faq-toggle {
@@ -735,7 +746,10 @@ code, pre {
 -----------------------------------*/
 @layer components {
   /* Section frame (PillarPage) and header (shared.tsx SectionHeader) */
-  .pl-sec { @apply scroll-mt-24 py-16 md:py-24; }
+  /* Sections below the screen are not laid out or painted until the reader gets near them. The text stays in the
+     HTML and find-in-page still works. On /services/ai-agent-development this cut main-thread work by about a
+     fifth in Lighthouse mobile (29 Dec 2026). "auto" keeps the real height once a section has been rendered. */
+  .pl-sec { @apply scroll-mt-24 py-16 md:py-24; content-visibility: auto; contain-intrinsic-size: auto 1100px; }
   .pl-wrap { @apply mx-auto max-w-[84vw] px-6; }
   .pl-gutter { @apply lg:pr-[calc(16rem+2rem)] xl:pr-[calc(20rem+3rem)]; }
   .pl-sh { @apply mb-10 flex flex-col gap-5 md:mb-14 md:grid md:grid-cols-12 md:items-end md:gap-10; }
@@ -763,7 +777,7 @@ code, pre {
   .pl-tbody { @apply grid grid-cols-1 gap-px; }
   .pl-tr { @apply block p-5 align-top transition-colors; }
   .pl-th { @apply mb-4 block font-normal; }
-  .pl-num { @apply eyebrow pt-1 text-xs text-brand tabular-nums; }
+  .pl-num { @apply eyebrow pt-1 text-xs tabular-nums; }
   .pl-title { @apply display text-xl leading-snug transition-colors group-hover:text-brand; }
   .pl-td { @apply mt-3 block text-sm leading-relaxed; }
   .pl-label { @apply eyebrow mb-1 block text-[11px]; }

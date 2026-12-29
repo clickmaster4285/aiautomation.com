@@ -30,6 +30,7 @@ export const aiChatbotAutomation: ServiceContent = {
   template: 'pillar',
   faqSchema: true,
   ogImage: `${IMG}/og.webp`,
+  lastModified: '2026-12-21',
   title: 'Custom AI Chatbot Development Services | Clickmasters',
   metaDescription:
     'AI chatbot development services: custom chatbots that answer from your own content, look up orders, book slots and hand over to your team with context.',

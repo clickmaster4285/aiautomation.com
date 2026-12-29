@@ -16,6 +16,8 @@ import { HeroSection } from '@/components/solutions/sections/Hero';
 import Image from 'next/image';
 import { SectionLabel } from '@/components/landingPage/Shared';
 import CtaBand from '@/components/landingPage/CtaBand';
+import ConceptProjects from '@/components/projects/ConceptProjects';
+import { PROJECT_SLUGS } from '@/content/projects/data';
 import { canonicalUrl } from '@/lib/canonical';
 import { withSocialDefaults } from '@/lib/seo';
 import { PageJsonLd } from '@/components/seo/PageJsonLd';
@@ -155,6 +157,8 @@ export default function CaseStudiesPage() {
           )}
         </div>
       </section>
+
+      <ConceptProjects slugs={PROJECT_SLUGS} />
 
       {/* ── 02 HOW EVERY BUILD IS DOCUMENTED (homepage dark grid) ── */}
       <section className="bg-ink py-16 text-white md:py-24">

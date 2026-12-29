@@ -1,6 +1,8 @@
 'use client';
 
 import Link from 'next/link';
+import ConceptProjects from '@/components/projects/ConceptProjects';
+import { PROJECT_SLUGS } from '@/content/projects/data';
 import { HubJsonLd } from '@/components/seo/HubJsonLd';
 import { hubSeo } from '@/lib/hub-seo';
 import { m as motion, Variants } from 'framer-motion';
@@ -309,6 +311,8 @@ export default function IndustriesClient() {
       </motion.section>
 
       {/* ── CTA ── */}
+      <ConceptProjects slugs={PROJECT_SLUGS} />
+
       <motion.section
         initial="hidden"
         whileInView="visible"

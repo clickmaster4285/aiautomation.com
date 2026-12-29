@@ -2,6 +2,8 @@ import type { Metadata } from 'next';
 import ContactPage from '@/components/contact/pageContact';
 import { canonicalUrl } from '@/lib/canonical';
 import { withSocialDefaults } from '@/lib/seo';
+import ConceptProjects from '@/components/projects/ConceptProjects';
+import { PROJECT_SLUGS } from '@/content/projects/data';
 import { PageJsonLd } from '@/components/seo/PageJsonLd';
 
 export const metadata: Metadata = withSocialDefaults({
@@ -62,6 +64,7 @@ export default function FreeAutomationAuditPage() {
             </p>
           </div>
         </section>
+        <ConceptProjects slugs={PROJECT_SLUGS} />
       </ContactPage>
     </>
   );

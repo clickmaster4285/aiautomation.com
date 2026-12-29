@@ -179,7 +179,7 @@ export const aiGovernanceFramework: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'A tier is a routing decision, not a safety guarantee. It tells you how much checking a use gets; it does not prove the checking works. Promote a use to a higher tier when it starts touching new data, new people or new actions. For agents that act in your systems, run the checks in our [AI agent evaluation checklist](/blog/ai-agent-evaluation-checklist) before approving them.',
+          text: 'A tier is a routing decision, not a safety guarantee. It tells you how much checking a use gets; it does not prove the checking works. Promote a use to a higher tier when it starts touching new data, new people or new actions. For agents that act in your systems, run the checks in our [AI agent evaluation checklist](/blog/ai-agent-evaluation-checklist) before approving them. The [permissions and approval points we set for AI agents](/services/ai-agent-development) show what those limits look like in practice.',
         },
       ],
     },

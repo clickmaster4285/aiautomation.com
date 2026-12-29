@@ -150,6 +150,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/projects" className="footer-link">
+                  Projects
+                </Link>
+              </li>
+              <li>
                 <Link href="/case-studies" className="footer-link">
                   Case studies
                 </Link>
@@ -227,17 +232,17 @@ export default function Footer() {
                 <Phone className="h-4 w-4 text-brand mt-0.5 flex-shrink-0" />
                 <div className="space-y-3">
                   <div className="flex items-center gap-2">
-                    <span className="text-xs font-medium text-gray-500 min-w-[28px]">UK</span>
+                    <span className="text-xs font-medium text-gray-600 min-w-[28px]">UK</span>
                     <Gb className="w-5 h-4 flex-shrink-0" />
                     <a href="tel:+447988576086" className="hover:text-brand transition-colors whitespace-nowrap">+44 7988 576086</a>
                   </div>
                   <div className="flex items-center gap-2">
-                    <span className="text-xs font-medium text-gray-500 min-w-[28px]">US</span>
+                    <span className="text-xs font-medium text-gray-600 min-w-[28px]">US</span>
                     <Us className="w-5 h-4 flex-shrink-0" />
                     <a href="tel:+13252024074" className="hover:text-brand transition-colors whitespace-nowrap">+1 325 202 4074</a>
                   </div>
                   <div className="flex items-center gap-2">
-                    <span className="text-xs font-medium text-gray-500 min-w-[28px]">PK</span>
+                    <span className="text-xs font-medium text-gray-600 min-w-[28px]">PK</span>
                     <Pk className="w-5 h-4 flex-shrink-0" />
                     <a href="tel:+923325394285" className="hover:text-brand transition-colors whitespace-nowrap">+92 332 5394285</a>
                   </div>
@@ -253,7 +258,7 @@ export default function Footer() {
             </h2>
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 bg-brand hover:bg-brand-dark text-white font-medium px-6 py-3 rounded-none transition-all shadow-lg shadow-brand/25 hover:shadow-brand/40 group"
+              className="inline-flex items-center gap-2 bg-brand-strong hover:bg-ink text-white font-medium px-6 py-3 rounded-none transition-all shadow-lg shadow-brand/25 hover:shadow-brand/40 group"
             >
               Contact Us
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

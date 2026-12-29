@@ -5,6 +5,8 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 
 import ProductPage from '@/components/products/ProductPage';
+import ConceptProjects from '@/components/projects/ConceptProjects';
+import { projectsForPath } from '@/content/projects/data';
 import { productMetadata } from '@/lib/product-metadata';
 import { getChildPage, childParams } from '@/content/products/registry';
 import { getRelatedProducts } from '@/content/products';
@@ -40,6 +42,7 @@ export default async function ChildProductPage({ params }: Props) {
       relatedProducts={getRelatedProducts(service, slug)}
       relatedServices={behind}
       sources={PRODUCT_SOURCES[path]}
+      proof={<ConceptProjects slugs={projectsForPath(path)} />}
     />
   );
 }

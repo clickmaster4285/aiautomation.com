@@ -12,6 +12,7 @@
 // - /solutions/<type>/for-<industry> pages are noindexed (lib/solution-indexing.ts); never link them here.
 import {
   Workflow,
+  Layers,
   RefreshCw,
   Bot,
   BarChart3,
@@ -278,6 +279,7 @@ export const NAV_MENUS: NavMenu[] = [
         cols: 2,
         links: [
           { label: 'Blog', href: '/blog', description: 'Practical guides on AI and workflow automation', icon: Newspaper },
+          { label: 'Projects', href: '/projects', description: 'Four AI automation concept designs, in full', icon: Layers },
           { label: 'Case Studies', href: '/case-studies', description: 'Documented builds, with what changed and why', icon: Award },
           { label: 'Free Automation Audit', href: '/free-automation-audit', description: 'We map one workflow with you, free', icon: ClipboardCheck },
         ],

@@ -22,6 +22,7 @@ export const businessGrowthAutomation: ServiceContent = {
   template: 'pillar',
   faqSchema: true,
   ogImage: `${IMG}/og.webp`,
+  lastModified: '2026-12-21',
   title: 'Business Growth Automation Services | Clickmasters',
   metaDescription:
     'Business growth automation for leads, sales, marketing, CRM and booking, built as one pipeline in your own CRM, with consent and stop rules built in.',

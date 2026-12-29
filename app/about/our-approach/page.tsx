@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import ConceptProjects from '@/components/projects/ConceptProjects';
+import { PROJECT_SLUGS } from '@/content/projects/data';
 import Link from 'next/link';
 
 import AboutSubPage from '@/components/about/AboutSubPage';
@@ -32,6 +34,7 @@ export default function OurApproachPage() {
         titleAccent="AI automation."
         intro="Four principles decide what we build, which tools we build it on and what you are left with at the end: a working system, chosen honestly, aimed at the work that matters most, and owned by you."
         formProduct="AI automation (our approach page)"
+        proof={<ConceptProjects slugs={PROJECT_SLUGS} />}
         sections={[
           {
             kind: 'cards',

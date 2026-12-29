@@ -22,11 +22,13 @@ export const aiAgentsAndAssistants: ServiceContent = {
   template: 'pillar',
   faqSchema: true,
   ogImage: `${IMG}/og.webp`,
-  title: 'AI Agents & Assistants Development Services | Clickmasters',
+  // 29 Dec 2026: "development services" left the title so it no longer competes with /services/ai-agent-development.
+  title: 'AI Agents and Assistants: Types and Uses | Clickmasters',
+  lastReviewed: '2026-12-29',
   metaDescription:
-    'AI agents and assistants built into your tools: chatbots, voice agents, knowledge assistants and support automation, with a person for hard cases.',
+    'AI agents and assistants explained: how chatbots, voice agents, knowledge assistants and AI agents differ, where each one fits and which to start with.',
   keywords:
-    'ai agents and assistants, ai assistant development services, ai agents and assistants for business, ai agent vs chatbot, chatbot vs voice agent, conversational ai for business, business ai assistant, ai assistant for customer service and staff',
+    'ai agents and assistants, types of ai assistants, ai agents and assistants for business, ai agent vs chatbot, chatbot vs voice agent, conversational ai for business, business ai assistant, ai assistant for customer service and staff',
   sections: [
     // ========== HERO ==========
     {
@@ -66,7 +68,7 @@ export const aiAgentsAndAssistants: ServiceContent = {
       content: [
         'An AI assistant is a language model connected to three things: a channel where people reach it, a body of approved content it answers from, and a short list of actions it is allowed to take. The model handles the conversation. Your content decides what it says. The list of actions decides what it can do. Everything else, including deciding when to stop and call a person, is design work.',
         'The labels on the market overlap, so it helps to separate them by who the assistant talks to and how much it is allowed to do. Our guide to [AI agents vs AI assistants](/blog/ai-agents-vs-ai-assistants) goes deeper into where one ends and the other begins:',
-        '• **AI chatbot:** answers customers in writing, on your website or in messaging apps, and can capture details or book a slot. Our [AI chatbot development](/services/ai-chatbots) page covers channels and examples.\n• **AI voice agent:** the same idea on the phone. It listens, answers, qualifies and books, and transfers the call when a person is needed. See [AI voice agent development](/services/ai-voice-agents).\n• **AI knowledge assistant:** answers staff questions from internal documents, respects who is allowed to see what, and shows where each answer came from. See [AI knowledge assistants](/services/ai-knowledge-assistants).\n• **AI agent:** works towards a goal across several steps and systems, choosing the next action itself within limits you set. See [AI agent development services](/services/ai-agent-development).\n• **Customer support automation:** the support operation around all of these: ticket triage, suggested replies, automatic answers and escalation rules. See [customer support automation](/solutions/customer-support-automation).',
+        '• **AI chatbot:** answers customers in writing, on your website or in messaging apps, and can capture details or book a slot. Our [AI chatbot development](/services/ai-chatbots) page covers channels and examples.\n• **AI voice agent:** the same idea on the phone. It listens, answers, qualifies and books, and transfers the call when a person is needed. See [AI voice agent development](/services/ai-voice-agents).\n• **AI knowledge assistant:** answers staff questions from internal documents, respects who is allowed to see what, and shows where each answer came from. See [AI knowledge assistants](/services/ai-knowledge-assistants).\n• **AI agent:** works towards a goal across several steps and systems, choosing the next action itself within limits you set. To have one built, see our [AI agent development services](/services/ai-agent-development).\n• **Customer support automation:** the support operation around all of these: ticket triage, suggested replies, automatic answers and escalation rules. See [customer support automation](/solutions/customer-support-automation).',
         'A modern assistant is not the decision-tree bot of a few years ago, which matched keywords and sent people round in circles. It is also not a general chatbot answering from whatever the model learned on the internet. A business assistant answers from your material, says so when it does not know, and hands over cleanly. If you mainly need work to move between systems with no conversation at all, that is [AI process automation](/services/ai-automation), the other half of our AI services.',
       ],
       figure: fig(

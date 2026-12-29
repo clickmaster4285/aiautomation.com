@@ -466,7 +466,7 @@ export const businessProcessAutomation: ServiceContent = {
           ],
         },
         {
-          title: '[AI agents](/services/ai-agent-development)',
+          title: '[Custom AI agents](/services/ai-agent-development)',
           columns: [
             'Software that chooses its own next step towards a goal, within the permissions it is given',
             'The path varies case by case and cannot be written as rules. Usually one step in a process, with approvals around it. Our overview of [AI agents for business](/products/ai-agents-platforms) covers the kinds of agent',

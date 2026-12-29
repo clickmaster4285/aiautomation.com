@@ -150,7 +150,7 @@ export const howToScopeAnAiProject: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'Write a verb, an input, an output and a user: "Check each new lease against our standard clause list and flag deviations for the property manager." Avoid naming a technology ("a chatbot", "an agent", "RAG") at this stage. If the task is answering staff questions from documents, it is an [AI knowledge assistant](/services/ai-knowledge-assistants); if it takes actions in other systems, it is closer to [AI agent development](/products/ai-agents-platforms/ai-agent-development). Either way, describe the task first.',
+              text: 'Write a verb, an input, an output and a user: "Check each new lease against our standard clause list and flag deviations for the property manager." Avoid naming a technology ("a chatbot", "an agent", "RAG") at this stage. If the task is answering staff questions from documents, it is an [AI knowledge assistant](/services/ai-knowledge-assistants); if it takes actions in other systems, it is closer to [AI agent development](/products/ai-agents-platforms/ai-agent-development), and the details to gather are the ones a builder needs for an [AI agent estimate](/services/ai-agent-development). Either way, describe the task first.',
             },
           ],
         },

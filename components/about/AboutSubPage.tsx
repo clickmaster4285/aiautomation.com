@@ -98,6 +98,7 @@ export default function AboutSubPage({
   intro,
   sections,
   formProduct,
+  proof,
 }: {
   path: string;
   /** Short page name: breadcrumb and eyebrow. */
@@ -108,6 +109,8 @@ export default function AboutSubPage({
   sections: AboutSection[];
   /** Lead form source label. */
   formProduct: string;
+  /** Optional block shown before the contact form. */
+  proof?: React.ReactNode;
 }) {
   const others = ABOUT_PAGES.filter((p) => p.href !== path);
   return (
@@ -158,6 +161,8 @@ export default function AboutSubPage({
           </div>
         </div>
       </section>
+
+      {proof}
 
       {/* Get in touch */}
       <section id="get-in-touch" className="scroll-mt-24 bg-paper py-16 sm:py-20 md:py-24">

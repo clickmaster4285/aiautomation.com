@@ -1,3 +1,5 @@
+import ConceptProjects from '@/components/projects/ConceptProjects';
+import { PROJECT_SLUGS } from '@/content/projects/data';
 import type { Metadata } from "next";
 
 import Hero from "@/components/landingPage/Hero";
@@ -76,6 +78,7 @@ export default function HomePage() {
       <Process data={data.process} marker="05" />
       <Integrations data={data.integrations} tools={data.tools} marker="06" />
       <Work data={data.proof} marker="07" />
+      <ConceptProjects slugs={PROJECT_SLUGS} />
       <Industries data={data.industries} marker="08" />
       <WhyChooseUs data={data.whyChooseUs} marker="09" />
       <FAQ data={data.faq} ctaPosition="faq" />

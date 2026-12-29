@@ -1,6 +1,8 @@
 'use client';
 
 import Link from 'next/link';
+import ConceptProjects from '@/components/projects/ConceptProjects';
+import { PROJECT_SLUGS } from '@/content/projects/data';
 import { HubJsonLd } from '@/components/seo/HubJsonLd';
 import HeroBreadcrumb from '@/components/shared/HeroBreadcrumb';
 import HeroCta from '@/components/shared/HeroCta';
@@ -279,6 +281,8 @@ export default function PlatformsClient() {
           </div>
         </div>
       </section>
+
+      <ConceptProjects slugs={PROJECT_SLUGS} />
 
       <CtaBand
         data={{

@@ -9,9 +9,9 @@ import { toneText, type Tone } from './shared';
 
 const STATUS: Record<RunStatus, { text: string; cls: string; mark: string }> = {
   done: { text: 'Done', cls: 'border-ink/20 text-ink/70', mark: '✓' },
-  review: { text: 'Flagged for review', cls: 'border-brand bg-brand/5 text-brand', mark: '!' },
+  review: { text: 'Flagged for review', cls: 'border-brand bg-[#fef5f5] text-brand-strong', mark: '!' },
   waiting: { text: 'Waiting for a person', cls: 'border-dashed border-ink/40 text-ink/75', mark: '…' },
-  stopped: { text: 'Stopped, passed to a person', cls: 'border-brand bg-brand text-white', mark: '■' },
+  stopped: { text: 'Stopped, passed to a person', cls: 'border-brand bg-brand-strong text-white', mark: '■' },
   skipped: { text: 'Not started', cls: 'border-border text-muted-foreground', mark: '–' },
 };
 
@@ -54,7 +54,7 @@ function Frame({
             </span>
             <p className="text-sm font-medium leading-snug">{title}</p>
           </div>
-          <span className="eyebrow border border-brand px-2 py-0.5 text-[10px] text-brand">{label}</span>
+          <span className="eyebrow border border-brand px-2 py-0.5 text-[10px] text-brand-strong">{label}</span>
         </div>
         {meta && meta.length > 0 && (
           <ul className="flex flex-wrap gap-x-5 gap-y-1 border-b border-border px-4 py-2 text-xs text-muted-foreground">
