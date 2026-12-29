@@ -207,7 +207,7 @@ export const ragEvaluation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Microsoft’s documentation says benchmark testing "indicates that hybrid retrieval with semantic ranker offers significant benefits in search relevance". That is a reasonable default, not a result for your documents. Run the same labelled set through each set-up and fill in a table like this one.',
+          text: 'Microsoft’s documentation says benchmark testing "indicates that hybrid retrieval with semantic ranker offers significant benefits in search relevance". That is a reasonable default, not a result for your documents. In [our own small test](/services/ai-chatbots#does-a-chatbot-find-the-right-page-before-it-answers-we-tested-it), combining both searches helped with product codes but hurt everyday questions. Run the same labelled set through each set-up and fill in a table like this one.',
         },
         {
           type: 'table',

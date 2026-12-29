@@ -111,7 +111,7 @@ export function Figure({ figure, tone }: { figure: NonNullable<Section['figure']
       {figure.caption && <figcaption className={`eyebrow mt-3 text-xs ${t.muted}`}>{figure.caption}</figcaption>}
       {alt.long && (
         <details className="group mt-3">
-          <summary className={`eyebrow inline-flex cursor-pointer list-none items-center gap-2 text-xs transition-colors hover:text-brand ${t.muted}`}>
+          <summary className={`eyebrow inline-flex cursor-pointer list-none items-center gap-2 py-1.5 text-xs transition-colors hover:text-brand ${t.muted}`}>
             <span className="inline-block transition-transform group-open:rotate-90" aria-hidden="true">›</span>
             Text version of this diagram
           </summary>

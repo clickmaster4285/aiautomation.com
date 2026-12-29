@@ -12,7 +12,12 @@
 // Third pass (17 Dec 2026): reports/custom-ai-development/. Single-markup tables, process prose merged into the phase
 // table, Common Mistakes removed (covered by routes, testing, measuring), model switching and ownership qualified,
 // prices and legal facts re-verified on primary sources, evaluation by application type, which-service-fits routing.
+// Fourth pass (29 Dec 2026): page shortened and proof added. The test-set figures are real output of
+// public/downloads/ai-test-set-size.mjs.txt (if it changes, run it again and update them here). "At a glance", measuring, "Not a
+// fit" and the related links were merged into other sections; security and legal text cut to what a buyer needs. Prices are the
+// model provider's list prices, dated; no Clickmasters prices.
 import { ServiceContent } from '../type';
+import { COMPANY_FACTS } from '@/lib/company-facts';
 
 const IMG = '/images/services/custom-ai-development';
 
@@ -33,7 +38,7 @@ export const customAiDevelopment: ServiceContent = {
   ogImageAlt:
     'Custom AI Development Services from Clickmasters AI Automation: AI applications built on your data and systems, tested on your real cases before launch.',
   schema: { serviceType: 'Custom AI development', areaServed: ['United States', 'United Kingdom', 'Pakistan'] },
-  lastReviewed: '2026-12-19',
+  lastReviewed: '2026-12-29',
   singleTables: true,
   conversion: {
     "formIntro": "No pitch. A free 30-minute call about one AI requirement: the task, the data you have and the tools you already pay for. If a product already does it, we will say so.",
@@ -56,7 +61,7 @@ export const customAiDevelopment: ServiceContent = {
       stats: [
         { label: 'WE BUILD', value: 'AI features, internal AI tools and document AI' },
         { label: 'ON', value: 'Your data, your systems, models chosen per task' },
-        { label: 'TESTED', value: 'On your real cases, before and after launch' },
+        { label: 'TESTED', value: 'On your real cases, with enough of them to mean something' },
         { label: 'HANDED OVER', value: 'Code, prompts, test sets and accounts, under your contract' },
       ],
       ctas: [
@@ -66,30 +71,16 @@ export const customAiDevelopment: ServiceContent = {
       ],
     },
 
-    // ========== AT A GLANCE ==========
-    {
-      type: 'text',
-      eyebrow: 'At a glance',
-      tone: 'ink',
-      heading: 'Custom AI Development at a Glance',
-      content: [
-        '• **What it is:** designing, building and running an AI application for one defined job, such as drafting proposals from past work, classifying and extracting data from documents, or adding AI features to your own software.\n• **What it is not:** training a new AI model from scratch, or simply calling an AI API. Almost every business application today is built on an existing model; the custom work is your data, business logic, interface, integrations and tests around it.\n• **Who it is for:** businesses with roughly 10 to 500 staff that have a clear, repeated task, the data to support it, and no tool that does it well enough.\n• **What makes it different:** we check build versus buy first, test on your real cases rather than demos, and hand over the code, documentation and test set, so the system can be maintained without us.\n• **Where it fits:** after [AI strategy](/services/ai-strategy-advisory) has found the task, or when a [free automation audit](/free-automation-audit), a 30-minute call about one task, shows that nothing off the shelf fits.',
-      ],
-    },
-
     // ========== WHAT IT INCLUDES ==========
     {
       type: 'text',
       eyebrow: 'What it is',
-      tone: 'paper',
+      tone: 'ink',
       heading: 'What Custom AI Development Includes',
       content: [
-        'A few years ago, custom AI usually meant training your own model. Today the models are bought as a service, and the engineering is everything around them: what the system is allowed to see, how it is asked, how its output is checked, and how it keeps working when the model or your data changes.',
-        'Our custom AI development services cover six parts:',
-        '• **Task and measure:** one job, real examples of it done well, and the number that will show whether the system works, such as time per document, error rate or share of drafts used without major edits.\n• **Data and retrieval:** the documents and records the system may use, how it finds the right ones for each request, and permissions so people only see what they are allowed to see.\n• **Model and prompts:** the model chosen per task on quality, speed, cost and data terms, with prompts and instructions kept in version control like code.\n• **Application and integrations:** the screens, APIs and connections to your CRM, document store, database or product, so the output lands where people work.\n• **Tests and guardrails:** a test set built from your real cases, automatic checks on output, and a person approving anything where a mistake would matter.\n• **Run and hand-over:** logging, cost monitoring, updates when models change, documentation and training, with all accounts in your name.',
-        'Some jobs fit a dedicated service better, and we will point you to it:',
-        '• **Actions across your systems:** an AI that works through tasks and takes actions on its own fits [AI agent development](/services/ai-agent-development); our guide to [AI agents for business](/products/ai-agents-platforms) compares built-in and custom agents first.\n• **Answers from your documents:** people asking questions of your documents and knowledge base fit [AI knowledge assistants](/services/ai-knowledge-assistants).\n• **Document processing at volume:** reading, classifying and extracting data from many documents fits [AI document and data intelligence](/products/ai-document-data-intelligence).\n• **Workflows between apps:** multi-step work across your business applications fits [AI workflow automation](/services/ai-workflow-automation).\n• **Connecting a model:** when a model only needs connecting to a system you already run, [AI integration services](/products/general-ai-automation/ai-integration-services) are enough.\n• **A standard tool:** if an off-the-shelf AI tool already does the job, we will say so and help you set it up.',
-        'This page covers the rest: custom AI applications and AI features built around a specific task, with your own business logic, interface and tests.',
+        'Custom AI rarely means training your own model. The models are bought as a service, and the engineering is everything around them: what the system may see, how it is asked, how its output is checked, and how it keeps working when the model or your data changes. It suits businesses with roughly 10 to 500 staff, one clear repeated task and no tool that does it well enough. Our custom AI development services cover six parts:',
+        '• **Task and measure:** one job, real examples of it done well, and the number that shows whether it works.\n• **Data and retrieval:** the records the system may use, how it finds the right ones, and who may see them.\n• **Model and prompts:** chosen per task on quality, speed, cost and data terms.\n• **Application and integrations:** screens and connections to your CRM, document store or product.\n• **Tests and guardrails:** a test set from your real cases, automatic checks, and a person approving where a mistake would matter.\n• **Run and hand-over:** logs, cost monitoring, model updates, documentation and training.',
+        'Some jobs fit another service better. An AI that takes actions on its own is [AI agent development](/services/ai-agent-development), and [AI agents for business](/products/ai-agents-platforms) compares built-in and custom agents. Answers from your documents fit [AI knowledge assistants](/services/ai-knowledge-assistants). Conversations fit [AI chatbots](/services/ai-chatbots) or [AI voice agents](/services/ai-voice-agents), and [AI agents and assistants](/services/ai-agents-and-assistants) explains the difference. Fixed steps between apps fit [AI workflow automation](/services/ai-workflow-automation). If you are still looking for the task, start with [AI strategy](/services/ai-strategy-advisory).',
       ],
       figure: fig(
         'custom-ai-anatomy',
@@ -97,6 +88,63 @@ export const customAiDevelopment: ServiceContent = {
         1117,
         'The model is one part. Most of the work is the task, the data, the tests and what happens after launch.'
       ),
+    },
+
+    // ========== TEST SET SIZE ==========
+    // Real output of public/downloads/ai-test-set-size.mjs.txt (29 Dec 2026, Node 24): exact one-sided 95% limits 13.9%, 12.1%; 59 and 299
+    // cases; 12.2% (0.9^20); 20.9% and 1.0% for a 5% version against a 15% one, each on its own cases.
+    {
+      type: 'grid',
+      eyebrow: 'What a test proves',
+      tone: 'paper',
+      heading: 'How Much Does an AI Test Prove? We Did the Math',
+      subheading:
+        'A builder shows you 20 test cases and every one is right. That sounds like proof, but a small test can hide a poor tool. These figures use standard statistics at 95% confidence, and we checked the chances by simulation.',
+      columns: ['Test result', 'What it can hide', 'What to ask for'],
+      items: [
+        {
+          title: '20 cases, all correct',
+          columns: [
+            'The real error rate could still be as high as **13.9%**. A tool that is wrong 1 time in 10 passes this test **12%** of the time',
+            'Treat it as a first check, not a launch decision',
+          ],
+        },
+        {
+          title: '50 cases, 2 wrong',
+          columns: [
+            'Measured at 4%, but the real rate could be as high as **12.1%**',
+            'Ask for the range, not only the score',
+          ],
+        },
+        {
+          title: '59 cases, all correct',
+          columns: [
+            'Supports an error rate **below 5%**',
+            'A sensible minimum when a person reviews every output',
+          ],
+        },
+        {
+          title: '299 cases, all correct',
+          columns: [
+            'Supports an error rate **below 1%**',
+            'Aim for this size before you reduce human review',
+          ],
+        },
+        {
+          title: 'A new version tested on 20 fresh cases',
+          columns: [
+            'If errors rose from 5% to 15%, it would still look no worse **21%** of the time. With 100 cases, 1%',
+            'Re-run a large test set after every change',
+          ],
+        },
+        {
+          title: 'Check your own result',
+          columns: [
+            'Enter the number of cases and errors to get the range. It assumes the cases are like your real work, awkward ones included',
+            '[Download the calculator](/downloads/ai-test-set-size.mjs.txt) (a short script)',
+          ],
+        },
+      ],
     },
 
     // ========== WHAT WE BUILD ==========
@@ -156,41 +204,6 @@ export const customAiDevelopment: ServiceContent = {
       heading: 'Example: A Proposal Drafting Tool for an Engineering Consultancy',
       // Illustrative example, not a client project. TODO(evidence): replace or supplement with a client-approved
       // case study for this service when one exists; never fill this with an unapproved or invented project.
-      example: {
-        "label": "Illustrative example",
-        "situation": "An engineering consultancy with 60 staff whose senior engineers write a long proposal for every bid.",
-        "challenge": "Most of the time goes on finding and adapting past proposal text. A general chat assistant did not know the firm’s work, and staff pasted client documents into personal accounts.",
-        "approach": "A drafting tool inside the intranet that extracts tender requirements, retrieves past proposals the user may open, drafts sections with citations and checks them against rules before the bid lead reviews.",
-        "systems": [
-          "Intranet and single sign-on",
-          "Library of past proposals and project sheets",
-          "Document extraction",
-          "Permission-aware retrieval",
-          "Language model API",
-          "Rule-check service",
-          "Bid template export",
-          "Test set and logging"
-        ],
-        "checks": [
-          "A test set of twenty past bids, scored by bid leads, run before launch and after every change",
-          "Retrieval limited to documents the user may open; confidential client files excluded",
-          "Every claim in the draft cites the past proposal it came from",
-          "Software checks requirement coverage, word limits, cited projects and client names",
-          "Edits and rejected sections are logged"
-        ],
-        "benefits": [
-          "Bid leads start from a reviewable draft instead of a blank page",
-          "Past work is reused consistently, with its source shown",
-          "Client documents stay in an approved tool instead of personal accounts",
-          "The test set shows whether the tool still works after a change"
-        ],
-        "oversight": [
-          "The bid lead approves every section; nothing is submitted automatically",
-          "The AI writes text; the software checks rules; a person decides",
-          "Draft quality depends on the proposal library being kept current",
-          "A model or provider change means re-running the test set"
-        ]
-      },
       visuals: [
         {
           "kind": "assistant",
@@ -259,9 +272,9 @@ export const customAiDevelopment: ServiceContent = {
         }
       ],
       content: [
-        'This example is an illustration, not a client case. Take an engineering consultancy with 60 staff. Senior engineers spend hours on each bid, mostly finding and adapting text from past proposals. A general chat assistant was tried, but it did not know the firm\'s past work and staff were pasting client documents into a personal account. Off-the-shelf proposal tools were checked first; none could use the firm\'s own project library well. The task is a first draft of the method statement and relevant experience sections, measured by time to a reviewable draft and the share of drafts the bid lead uses without major rework.',
-        '1. **Business data in:** the bid lead uploads the tender documents and picks the sector and client type.\n2. **Extraction:** the software extracts the requirements, deadlines and evaluation criteria from the tender into fields the bid lead can correct.\n3. **Retrieval:** it searches past proposals and project sheets for the most relevant sections, using only documents the user is allowed to open. Confidential client files are excluded.\n4. **AI draft:** the model writes a first draft of each section from the retrieved text, citing the past proposal each claim came from. This is the only step the AI generates.\n5. **Rule checks:** the software, not the AI, checks the draft against business rules: every requirement addressed, word limits met, every cited project present in the library, and no client named without approval. Failures are flagged on the screen.\n6. **Human review:** the bid lead edits the draft, checks the flagged items and the sources, and approves each section. Nothing is submitted without that step.\n7. **Final output:** the approved sections are exported into the firm\'s bid template, inside its existing intranet.\n8. **Monitoring and improvement:** edits and rejected sections are logged; the test set of twenty past bids, scored by bid leads, is re-run whenever the model, prompts or library change; and the bid team owns the tool with documentation and training.',
-        'The firm ends with one tool that does one job, a test set that shows whether it still works, and a policy staff can follow. The AI writes the words; the software checks them against the rules and sources; a person decides. Similar patterns apply in [professional services](/industries/ai-automation-for-professional-services) and [finance and accounting](/industries/ai-automation-for-finance-accounting).',
+        'This is an illustration, not a client case. An engineering consultancy has 60 staff, and its senior engineers spend hours on each bid finding and adapting old proposal text. A general chat assistant did not know the firm\'s work, and staff were pasting client documents into personal accounts. Proposal tools were checked first; none could use the firm\'s own project library well.',
+        'The custom tool sits inside the intranet. Software extracts the tender requirements and finds past proposals the user may open. The AI writes a first draft and cites the source of each claim. Then software, not the AI, checks the rules: every requirement addressed, word limits met, every cited project real, no client named without approval. The bid lead approves each section, and nothing is submitted automatically.',
+        'Success is measured by the time to a reviewable draft and the share of drafts used without major rework. The bid leads score a test set of 60 past proposal sections before launch and after every change. Similar patterns apply in [professional services](/industries/ai-automation-for-professional-services) and [finance and accounting](/industries/ai-automation-for-finance-accounting).',
       ],
     },
 
@@ -319,9 +332,9 @@ export const customAiDevelopment: ServiceContent = {
       tone: 'secondary',
       heading: 'Should You Build Custom AI? Check These First',
       content: [
-        'Every custom AI idea goes through the same five questions, in this order. A "yes" to any of them sends the idea to a cheaper or safer route first. Ideas that pass all five are good candidates for a custom build.',
-        'Buying is the common answer, even for large companies. In Menlo Ventures\' December 2025 report, based on a survey of 495 US enterprise AI decision-makers, 76% of AI use cases were purchased rather than built internally, up from 53% in 2024. Menlo is a venture investor in AI companies and the sample is large US firms, so treat it as a direction rather than a rule for your business.',
-        'The last question is the one most often skipped. A custom AI application is software: it needs someone in your business who owns the measure, reviews the logs and decides what changes. Without that owner, even a good build slowly stops working.',
+        'Every idea goes through the same five questions, in this order. A "yes" to any of them sends it to a cheaper or safer route first.',
+        'Buying is the common answer, even for large companies. In a [Menlo Ventures survey](https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/) of 495 US enterprise AI decision-makers in November 2025, 76% of AI use cases were purchased rather than built. Menlo invests in AI companies, so treat it as a direction, not a rule.',
+        'The last question is the one most often skipped. Without someone in your business who owns the measure and reviews the logs, even a good build slowly stops working. To prepare, see [how to scope an AI project](/blog/how-to-scope-an-ai-project), the [AI implementation roadmap](/blog/ai-implementation-roadmap) and [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation).',
       ],
       figure: fig(
         'build-questions',
@@ -337,12 +350,10 @@ export const customAiDevelopment: ServiceContent = {
       tone: 'ink',
       heading: 'How We Test Custom AI Before and After Launch',
       content: [
-        'AI output varies from one request to the next, so a few good examples in a demo prove very little. Grounding a model in your own documents helps, but it does not make it error-free. A Stanford study published in the Journal of Empirical Legal Studies in 2025 tested AI legal research tools built on the vendors\' own legal databases. They made fewer errors than a general chatbot, but each still hallucinated more than 17% of the time.',
-        'So we test custom AI the way you would test any system that can be wrong. We cannot promise perfect accuracy; we can measure it and decide in advance what is good enough:',
-        '• **A test set from your real cases.** Before building, we collect examples with known good answers, chosen by the people who do the work, including the awkward and unusual ones.\n• **A pass mark agreed in advance.** The scope says what score on the test set is good enough to launch, and what result means stop.\n• **Automatic checks on every output.** Format, required fields, sources cited, values within range, and nothing sent outside the system that should not be.\n• **People where it matters.** Anything that reaches a customer, moves money or affects a person is approved by someone before it is used, at least until the measured error rate justifies less review.\n• **Failure cases on purpose.** Missing data, documents in the wrong format, questions the system should refuse, and attempts to make it ignore its instructions.\n• **Permission tests.** Users are checked to see only results from documents and records they are allowed to open.\n• **Re-tests on every change.** The test set is run again as a regression test whenever the model, prompts, documents or code change, and the results are compared before the change goes live.\n• **Corrections feed back.** Errors found in live use are added to the test set, so the same mistake is caught next time, and live monitoring tracks error, review and cost rates.',
-        'What is measured depends on the application:',
-        '• **Document extraction:** accuracy per field against the correct values, and how often low-confidence items are sent for review.\n• **RAG applications:** whether the right sources are retrieved for each question, whether answers stay within those sources, and how often the system invents an answer (hallucination) or says it does not know.\n• **Agents and tool use:** whether the right tool is called with the right inputs, and that actions outside the permitted list are refused.\n• **Generated text:** reviewers score drafts against a rubric and against the version a person actually used.\n• **Conversation scoring:** agreement with trained reviewers on each criterion, and how often reviewers override the AI. Our guide to [customer service QA automation](/blog/customer-service-qa-automation) shows how this works for support calls, chats and emails.',
-        'This follows the providers\' own advice. OpenAI\'s guide to optimising accuracy says prompt engineering "is typically the best place to start" and recommends having "a solid evaluation set" to use as a baseline before trying retrieval or fine-tuning.',
+        'Grounding a model in your own documents helps, but it does not make it error-free. A [Stanford study](https://law.stanford.edu/publications/hallucination-free-assessing-the-reliability-of-leading-ai-legal-research-tools) of AI legal research tools found that each still hallucinated more than 17% of the time. We cannot promise perfect accuracy. We can measure it and agree in advance what is good enough:',
+        '• **Real cases.** Examples with known good answers, chosen by the people who do the work, including the awkward ones.\n• **A pass mark agreed first.** The scope says what score is good enough to launch, and what result means stop.\n• **Automatic checks on every output,** such as format, required fields, sources and values within range.\n• **Failure cases on purpose:** missing data, questions it should refuse and attempts to make it ignore its instructions.\n• **Permission tests.** Users see only results from records they may open.\n• **Re-tests on every change,** with errors found in live use added to the test set.',
+        'What we measure depends on the application:',
+        '• **Document extraction:** accuracy per field, and how often items go to review.\n• **Retrieval (RAG):** whether the right sources are found, and whether answers stay within them.\n• **Agents:** whether the right tool is called, and actions off the list are refused.\n• **Generated text:** reviewer scores against a rubric. Our guide to [customer service QA automation](/blog/customer-service-qa-automation) shows how scoring works for support conversations.',
       ],
     },
 
@@ -408,14 +419,14 @@ export const customAiDevelopment: ServiceContent = {
       tone: 'secondary',
       heading: 'Security, Privacy and AI Rules for Custom AI Applications',
       content: [
-        'A custom AI application can see your documents, your customers\' details and sometimes your systems, so security and privacy are designed in from the first phase rather than added at the end. These controls are standard on every build:',
-        '• **Least access.** The application can only read the data the task needs, and users only see results from documents they are already allowed to open.\n• **Inputs and outputs validated.** Inputs are checked before they reach the model, and model output is treated as untrusted: validated before it is shown, stored or passed to another system.\n• **Tools on an allowlist.** Where the AI can call tools, it can call only those approved for the task, with the task\'s permissions, and actions that change records or reach customers wait for a person.\n• **Logs and limits.** Requests, sources, outputs and approvals are logged, and rate and usage limits stop runaway costs.\n• **Secrets and accounts.** Keys are stored in secure configuration, and provider accounts are business accounts in your name.',
-        'We test against the OWASP Top 10 for LLM Applications 2026, released in August 2026. Its risks are prompt injection (LLM01), sensitive information disclosure (LLM02), excessive agency (LLM03), supply-chain weaknesses (LLM04), data and model poisoning (LLM05), unbounded consumption (LLM06), misinformation (LLM07), hidden context exposure such as leaked system prompts (LLM08), vector and embedding weaknesses (LLM09) and improper output handling (LLM10). Which apply, and how far testing goes, depends on what the system can see and do, so further controls are agreed per project: separating data between clients or departments, penetration testing, data residency, or approval steps your sector requires.',
-        'Provider data terms differ, and we record the ones that apply in the design:',
-        '• **OpenAI API:** data sent to the API "is not used to train or improve OpenAI models" unless you opt in. Abuse monitoring logs are kept for up to 30 days by default, and zero data retention is available to eligible customers with OpenAI\'s approval.\n• **Anthropic API:** the commercial terms say Anthropic "may not train models on Customer Content from Services". API inputs and outputs are deleted within 30 days by default, with exceptions such as content flagged in a policy review, and zero data retention is arranged through Anthropic\'s sales team, though not for every feature or model.\n• **Google Gemini API:** on paid services, prompts and responses are not used to improve Google\'s products, but are logged for a limited period to detect abuse. On unpaid services, they can be used to improve products and may be read by human reviewers, so we do not use the free tier for business data. In the EEA, Switzerland and the UK, only paid services may be used for applications offered to users there.\n• **Consumer apps are different.** Personal ChatGPT and Claude accounts have their own terms and may use chats for training unless you opt out, which is one reason staff should not paste client documents into them.',
-        'A business API does not by itself make an application compliant; it is one input to the design.',
+        'Security and privacy are designed in from the first phase. These controls are standard on every build:',
+        '• **Least access.** The application reads only what the task needs.\n• **Output treated as untrusted.** It is checked before it is shown, stored or passed on.\n• **Tools on an allowlist.** Actions that change records or reach customers wait for a person.\n• **Logs, limits and business accounts** in your name, with keys stored securely.',
+        'We test against the [OWASP Top 10 for LLM Applications 2026](https://genai.owasp.org/top-10-for-llm-applications-2026/), which starts with prompt injection. Further controls, such as data residency or penetration testing, are agreed per project.',
+        'Provider data terms differ, and we record the ones that apply:',
+        '• **OpenAI API:** data is not used for training unless you opt in, and abuse logs are kept for up to 30 days by default ([data controls](https://developers.openai.com/api/docs/guides/your-data)).\n• **Anthropic API:** it "may not train models on Customer Content" ([commercial terms](https://www.anthropic.com/legal/commercial-terms)).\n• **Google Gemini API:** on unpaid services, human reviewers may read your data, so we use only paid services for business data ([terms](https://ai.google.dev/gemini-api/terms)).',
         'The rules that most often apply:',
-        '• **GDPR and UK GDPR, Article 25:** controllers must build data protection in from the design stage and, by default, process only the personal data needed for each purpose. As the controller, your business carries this duty; we design to support it.\n• **GDPR, Article 22:** people have the right not to be subject to solely automated decisions with legal or similarly significant effects, unless an exception applies, such as a contract, a law or explicit consent; even then they must be able to obtain human intervention, give their view and contest the decision. In the UK, the Data (Use and Access) Act 2025 replaced this with Articles 22A to 22D from 5 February 2026. Not every AI-assisted decision falls under these rules, but we design for meaningful human review wherever a decision significantly affects a person.\n• **EU AI Act, Article 50:** since 2 August 2026, providers must design AI systems that interact directly with people so that those people know they are dealing with AI, unless it is obvious, and generative systems must mark synthetic audio, images, video and text in a machine-readable way. Deployers must disclose deepfakes, and AI-written text published to inform the public on matters of public interest unless a person holds editorial responsibility for it. Under Article 3(3), a business that has an AI system developed for it and puts it into service under its own name or trademark is its provider, so a custom system built for you may make you the provider rather than only a deployer.\n• **EU AI Act, high-risk systems:** after the Digital Omnibus on AI (Regulation (EU) 2026/1744), the high-risk requirements apply from 2 December 2027 for stand-alone systems listed in Annex III, such as recruitment or credit scoring, and from 2 August 2028 for AI built into products covered by EU product-safety law (Annex I). Most business applications are not high-risk, but the classification is checked in the scope.\n• **Your sector rules,** such as health, financial or legal confidentiality, set in the scope with your advisers. Obligations depend on what the system does and who uses it. We are not lawyers, we do not certify compliance, and this is not legal advice.',
+        '• **GDPR and UK GDPR:** data protection by design ([Article 25](https://www.legislation.gov.uk/eur/2016/679/article/25)), and limits on decisions made solely by automation that significantly affect people. We design for meaningful human review.\n• **EU AI Act, transparency:** people must be told when they are dealing with AI, unless it is obvious ([Article 50](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50)). A business that has a system developed and puts it into service under its own name counts as the provider ([Article 3](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-3)).\n• **EU AI Act, high-risk uses,** such as recruitment or credit scoring: the main requirements apply from 2 December 2027 ([Article 113](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113)). We check the classification in the scope.',
+        'Your sector may add its own rules. We are not lawyers, we do not certify compliance, and this is not legal advice. Sources on this page were checked on 29 December 2026.',
       ],
     },
 
@@ -426,23 +437,9 @@ export const customAiDevelopment: ServiceContent = {
       tone: 'ink',
       heading: 'Ownership, Model Changes and Running Costs',
       content: [
-        'A custom AI application keeps costing money and keeps depending on outside models after launch. Three things should be clear before you commit.',
-        '• **Who owns what.** Ownership is set by your contract, and different parts have different owners. Code written for your project, its prompts, test sets, configurations and documentation are normally assigned to you. Reusable components we bring from earlier work are licensed to you for the project rather than sold. Open-source libraries keep their own licences, and AI models and APIs stay with their providers under their terms. Material you provide stays yours. For outputs, OpenAI\'s and Anthropic\'s business terms say the customer owns them and assign the provider\'s rights "if any", to the extent the law allows. That is not the same as copyright: the US Copyright Office concluded in January 2025 that copyright "does not extend to purely AI-generated material", and that prompts alone do not make the user the author. Where it matters, such as product code or published content, people should shape and edit the result. This is not legal advice.\n• **Models change and retire.** OpenAI\'s policy is at least six months\' notice before retiring a generally available model, and Anthropic\'s is at least 60 days; preview models can go at much shorter notice. Anthropic, for example, retired Claude Sonnet 4.5 on 30 November 2026, 61 days after announcing it. We keep the model behind one layer in the code, which contains the work of a switch but does not remove it: providers differ in how they request structured output and tool calls, which files and images they accept, and their limits, so the adapter, prompts and integrations may need changes. The test set and regression tests are re-run, and the new model goes live only if the scores hold.\n• **Running costs.** Model providers charge per token, and input and output are priced separately. A token is a piece of a word: about three-quarters of an English word on OpenAI\'s models, and around half a word on Anthropic\'s current models, varying by model and language. As an example, on 17 December 2026 Anthropic listed Claude Haiku 5.5 at $0.10 per million input tokens and $0.50 per million output tokens, and Claude Sonnet 5.5 at $2 and $10. Batch processing halves those prices, and prompt caching cuts the cost of repeated input. Prices change often, so we estimate the monthly cost per task from your volumes using the provider\'s current pricing, set alerts, and choose the cheapest model that passes the test set.',
-        'Hosting, monitoring and support are separate from model usage, and are included in the running-cost estimate in your proposal.',
-        '**Sources, checked 17 December 2026:** [EU AI Act](https://eur-lex.europa.eu/eli/reg/2024/1689/oj), [Digital Omnibus on AI, Regulation (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj), [GDPR Article 22](https://www.legislation.gov.uk/eur/2016/679/article/22/2020-01-31), [UK commencement of the automated decision-making rules](https://www.legislation.gov.uk/uksi/2026/82/regulation/2/made), [OWASP Top 10 for LLM Applications 2026](https://genai.owasp.org/top-10-for-llm-applications-2026/), [OpenAI API data controls](https://developers.openai.com/api/docs/guides/your-data), [Anthropic commercial terms](https://www.anthropic.com/legal/commercial-terms), [Gemini API terms](https://ai.google.dev/gemini-api/terms), [Anthropic pricing](https://platform.claude.com/docs/en/about-claude/pricing), [Anthropic model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations), [OpenAI deprecations](https://developers.openai.com/api/docs/deprecations), [OpenAI: Optimizing LLM Accuracy](https://developers.openai.com/api/docs/guides/optimizing-llm-accuracy), [US Copyright Office: Copyrightability report](https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf), [Stanford: Hallucination-Free?](https://law.stanford.edu/publications/hallucination-free-assessing-the-reliability-of-leading-ai-legal-research-tools) and [Menlo Ventures: 2025 State of Generative AI in the Enterprise](https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/).',
-      ],
-    },
-
-    // ========== MEASURING ==========
-    {
-      type: 'text',
-      eyebrow: 'Measuring it',
-      tone: 'paper',
-      heading: 'How to Tell If Your Custom AI Is Working',
-      content: [
-        'A custom AI application is working when the measure agreed at scope moves and stays moved, not when the demo impresses. These are the signs we review with clients:',
-        '• **The measure moved.** Time per task, error rate or share of drafts used without major edits is better than the baseline on live work, not just on the test set.\n• **People use it.** The team it was built for uses it for the task without being chased, and their corrections are logged.\n• **Test scores hold.** The test set is re-run after every model, prompt or data change, and scores stay within the agreed range.\n• **Errors are caught.** Wrong or low-confidence outputs reach a person before they reach a customer, and each one is reviewed.\n• **Costs are predictable.** Model and hosting costs per task are tracked and stay within budget.\n• **Someone owns it.** A named person reports the measure and decides on changes.',
-        'Reviews after launch are part of our process, and support terms are agreed per project. The code, prompts, test sets and accounts belong to you.',
+        'A custom AI application keeps costing money and keeps depending on outside models. Be clear on these points before you commit:',
+        '• **Who owns what.** Your contract decides. Code written for your project, its prompts, test sets and documentation are normally assigned to you. Reusable components we bring are licensed to you, open-source libraries keep their licenses, and AI models stay with their providers. The US Copyright Office says copyright "does not extend to purely AI-generated material" ([2025 report](https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf)), so people should shape anything you need to protect.\n• **Models retire.** OpenAI gives at least 6 months\' notice for generally available models, with less for some variants and previews ([policy](https://developers.openai.com/api/docs/deprecations)). Anthropic gives at least 60 days ([policy](https://platform.claude.com/docs/en/about-claude/model-deprecations)). We keep the model behind one layer in the code. Prompts and tool calls may still need changes, and a new model goes live only if the test scores hold.\n• **Running costs.** Providers charge per token, a piece of a word. As an example, a draft that uses 10,000 tokens in and 1,500 out costs about 3.5 cents on Claude Sonnet 5.6 and under 0.2 cents on Claude Haiku 5.5, at [Anthropic\'s list prices](https://platform.claude.com/docs/en/about-claude/pricing) on 29 December 2026. Hosting and support are extra. We choose the cheapest model that passes your test set.',
+        'You will know it is working when the measure stays better than the baseline on live work, people use the tool without being chased, errors reach a person before a customer, and someone owns the result. Support terms are agreed per project.',
       ],
     },
 
@@ -450,65 +447,12 @@ export const customAiDevelopment: ServiceContent = {
     {
       type: 'text',
       eyebrow: 'Cost',
-      tone: 'secondary',
+      tone: 'paper',
       heading: 'What Custom AI Development Services Cost',
       content: [
-        'We do not publish fixed prices, because a drafting tool inside an existing system and a new application with several integrations and sensitive data are very different projects. Every proposal ties the fee to a defined first deliverable with a measure, and expansion is scoped only after it proves itself.',
-        'What moves the cost:',
-        '• **The task.** Narrow, repeated tasks with clear examples cost less to build and test than open-ended ones.\n• **State of your data.** Clean, reachable data costs less than documents spread across drives, inboxes and old systems.\n• **Integrations.** Each system the application reads from or writes to adds work, especially without a usable API.\n• **Risk and review.** Personal, financial or health data, and outputs that reach customers, need more testing, logging and review steps.\n• **Interface.** Using an existing screen or tool costs less than a new application.\n• **Costs after launch.** Model usage, hosting and support continue after launch, so we estimate them per task before you commit.',
-        'The cheapest way to start is the [free automation audit](/free-automation-audit): a 30-minute call about one task. We look at the business requirement, the software you already run, the data available and whether the idea is technically feasible, tell you whether to build, buy or integrate, suggest a sensible first milestone, and send a scoped proposal if a build makes sense.',
-      ],
-    },
-
-    // ========== WAYS TO WORK ==========
-    {
-      type: 'grid',
-      eyebrow: 'Ways to work',
-      tone: 'ink',
-      heading: 'Ways to Work With Us on Custom AI Development Services',
-      subheading: 'Every engagement starts with the free automation audit. Scope and terms are agreed per project.',
-      columns: ['Engagement', 'What you get', 'Best for'],
-      items: [
-        {
-          title: 'Free automation audit',
-          columns: [
-            'A 30-minute call about one task, with a plain answer on build, buy, integrate or wait, and a suggested first milestone',
-            'Teams that want an outside view before spending anything',
-          ],
-        },
-        {
-          title: 'Scope and prototype',
-          columns: [
-            'Phases 1 to 3: a written scope, a design and a prototype scored on your real cases',
-            'Businesses that want evidence before committing to a full build',
-          ],
-        },
-        {
-          title: 'Full build',
-          columns: [
-            'All six phases, from scope to a launched, measured application handed over as agreed in your contract',
-            'A clear task with data and an owner in place',
-          ],
-        },
-        {
-          title: 'Review of an existing AI app',
-          columns: [
-            'A test set, an error review and a fix, rebuild or stop recommendation for an AI tool that is not delivering',
-            'Teams whose first build or vendor tool did not work as hoped',
-          ],
-        },
-      ],
-    },
-
-    // ========== NOT A FIT ==========
-    {
-      type: 'text',
-      eyebrow: 'Not a fit',
-      tone: 'paper',
-      heading: 'When to Buy a Tool or Hire a Larger Team Instead',
-      content: [
-        'We would rather say no early than build something that will not be used. We are probably not the right partner if:',
-        '• **You need a new foundation model** or machine learning research. We build applications on existing models.\n• **A tool already does the job.** If an off-the-shelf product fits, we will tell you and help you set it up or connect it instead.\n• **There is no task yet.** If you are still deciding where AI fits, start with [AI strategy consulting](/services/ai-strategy-advisory).\n• **You want AI to make decisions about people unchecked,** such as hiring, credit or medical decisions without human review.\n• **You need a large engineering team** for a long programme across many products and countries.',
+        'We do not publish fixed prices, because a drafting tool inside an existing system and a new application with several integrations are very different projects. Every proposal ties the fee to a defined first deliverable with a measure. What moves the cost:',
+        '• **The task.** Narrow, repeated tasks with clear examples cost less to build and test.\n• **State of your data.** Documents spread across drives and old systems cost more, and [data and integration](/services/data-and-integration) work may come first.\n• **Integrations.** Each system adds work, especially without a usable API.\n• **Risk and review.** Sensitive data and customer-facing output need more testing.\n• **Interface.** Using an existing screen costs less than a new application.',
+        'The cheapest way to start is the [free automation audit](/free-automation-audit), a 30-minute call about one task. We tell you whether to build, buy, integrate or wait.',
       ],
     },
 
@@ -518,7 +462,8 @@ export const customAiDevelopment: ServiceContent = {
       eyebrow: 'Your options',
       tone: 'secondary',
       heading: 'In-House Team, Freelancer, Large Development Firm or Clickmasters',
-      subheading: 'Four common ways to get custom AI built, compared on the points buyers ask about most when choosing a custom AI development company.',
+      subheading:
+        'Four common ways to get custom AI built, compared on what buyers ask about most when choosing an AI development company.',
       columns: ['Option', 'Strengths', 'Trade-offs'],
       items: [
         {
@@ -539,27 +484,30 @@ export const customAiDevelopment: ServiceContent = {
           title: 'Large development firm',
           columns: [
             'Big teams, broad technology range and formal processes',
-            'Priced and staffed for large programmes; build-versus-buy advice may favour building',
+            'Priced and staffed for large programs; build-versus-buy advice may favor building',
           ],
         },
         {
-          title: 'Work with Clickmasters',
+          title: 'Clickmasters',
           columns: [
-            'Build-versus-buy checked first, real-case testing, integration with your tools, and code, documentation and accounts handed over as agreed in your contract',
+            `Build versus buy checked first, real-case testing, and code and accounts handed over as agreed in your contract. Founded in ${COMPANY_FACTS.foundingYear} and led by [${COMPANY_FACTS.founder.name}, ${COMPANY_FACTS.founder.jobTitle}](${COMPANY_FACTS.founder.profilePath}), with ${COMPANY_FACTS.projectsDeliveredText} across all company services, not only custom AI`,
             'Sized for small and mid-sized businesses and one task at a time. Needs time from the people who do the work',
           ],
         },
       ],
     },
 
-    // ========== RELATED ==========
+    // ========== WAYS TO WORK ==========
     {
       type: 'text',
-      eyebrow: 'Related',
+      eyebrow: 'Ways to work',
       tone: 'ink',
-      heading: 'Related Services and Guides',
+      heading: 'Ways to Work With Us, and When to Choose Something Else',
       content: [
-        '• **Before you build:** [AI strategy consulting](/services/ai-strategy-advisory) and the [free automation audit](/free-automation-audit).\n• **AI agents and assistants:** [AI agents and assistants](/services/ai-agents-and-assistants), [AI agent development services](/services/ai-agent-development), [AI knowledge assistants](/services/ai-knowledge-assistants), [AI chatbot development](/services/ai-chatbots) and [AI voice agent development](/services/ai-voice-agents).\n• **Automation:** [AI automation](/services/ai-automation), [AI workflow automation services](/services/ai-workflow-automation), [business process automation services](/services/business-process-automation) and [custom AI automation software](/products/general-ai-automation/custom-ai-automation-software).\n• **Data and integration:** [data and integration](/services/data-and-integration), [AI integration services](/products/general-ai-automation/ai-integration-services) and [AI document and data intelligence](/products/ai-document-data-intelligence).\n• **Guides:** [how to scope an AI project](/blog/how-to-scope-an-ai-project), the [AI implementation roadmap](/blog/ai-implementation-roadmap) and [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation).',
+        'Every engagement starts with the free automation audit. Scope and terms are agreed per project:',
+        '• **Scope and prototype:** a written scope, a design and a prototype scored on your real cases, before you commit to a full build.\n• **Full build:** all six phases, from scope to a launched and measured application.\n• **Review of an existing AI app:** a test set, an error review and a recommendation to fix, rebuild or stop.',
+        'Something else fits better if:',
+        '• **A tool already does the job.** We will say so and help you set it up.\n• **The work is mostly fixed rules.** See [AI automation](/services/ai-automation), [business process automation services](/services/business-process-automation) or [custom AI automation software](/products/general-ai-automation/custom-ai-automation-software).\n• **You need a new foundation model,** machine learning research or a large engineering team for a long program.\n• **You want AI to decide about people unchecked,** such as hiring, credit or medical decisions.',
       ],
     },
 
@@ -572,16 +520,6 @@ export const customAiDevelopment: ServiceContent = {
           title: 'What is custom AI development?',
           description:
             'Custom AI development is designing and building an AI application for a specific task in your business, using your own data and systems, when no off-the-shelf tool does it well enough. It usually means building on an existing AI model, with your data, logic, interface, tests and integrations around it, not training a new model.',
-        },
-        {
-          title: 'What do custom AI development services include?',
-          description:
-            'Ours include scoping the task and measure, checking build versus buy, data access and retrieval, model choice, the application and integrations, a test set from your real cases, guardrails and human review where it matters, a limited launch, monitoring, documentation and hand-over with everything in your name.',
-        },
-        {
-          title: 'Should we build custom AI or buy a tool?',
-          description:
-            'Buy or switch on a feature you already own if it does most of the job. Integrate a model into your systems if the capability exists but the connection is missing. Build custom only when the task depends on your own data, logic or interface and no tool does it well enough, and when someone will own it after launch.',
         },
         {
           title: 'Do we need to train our own AI model?',
@@ -604,11 +542,6 @@ export const customAiDevelopment: ServiceContent = {
             'It depends on the provider and the plan. The OpenAI, Anthropic and paid Google Gemini APIs say they do not train on API data by default, but each may keep it for a limited period, often up to 30 days, for abuse monitoring, and zero-retention options need the provider\'s approval. Consumer apps such as personal ChatGPT or Claude accounts have different terms and may use chats for training unless you opt out. We record the terms of the providers we propose in the design, and use business accounts in your name. A business API does not by itself make an application compliant.',
         },
         {
-          title: 'Who owns the code and the system?',
-          description:
-            'Ownership is set by your contract. Code written for your project, its prompts, test sets, configurations and documentation are normally assigned to you, and accounts are opened in your name. Reusable components we bring are licensed for your use, open-source libraries keep their own licences, and AI models stay with their providers under their terms. The design records which third-party services and licences are used.',
-        },
-        {
           title: 'Can custom AI work with our existing software?',
           description:
             'Usually, yes. We connect to CRMs, ERPs, document stores, databases and your own products through their APIs, and through database access or file exchange where there is no API. Where the task is mainly connecting a model to existing systems, an integration project is often enough.',
@@ -619,19 +552,14 @@ export const customAiDevelopment: ServiceContent = {
             'A 30-minute call about one task. We go through the business requirement, the software you already run, the data that is available, whether the idea is technically feasible, and whether to build, buy or integrate, and suggest a sensible first milestone. Bring a description of the task and a few real examples if you can. After you send the form, we contact you to arrange the call. If a build makes sense, we follow up with a scoped proposal. It is advice, not a technical audit: we do not need access to your systems, and there is no obligation.',
         },
         {
-          title: 'How much do custom AI development services cost?',
-          description:
-            'Cost depends on the task, the state of your data, the number of integrations, the level of risk and review, the interface and the running costs after launch. We do not publish fixed prices. The free automation audit ends with a scoped proposal for a defined first deliverable if a build makes sense.',
-        },
-        {
           title: 'How long does it take to build a custom AI application?',
           description:
             'It depends on the task, the data and the systems involved. We start with a prototype tested on your real cases, so you see results before committing to the full build, and launch to a limited group first. The timeline is agreed in your proposal.',
         },
         {
-          title: 'What happens when the AI model changes or is retired?',
+          title: 'How many real examples do we need to start?',
           description:
-            'Providers update and retire models regularly, with notice periods that differ by provider. The model sits behind one layer in the code, which keeps the change contained, but prompts, tool calls or output formats may need adapting. We re-run the test set and regression tests, compare the results with the current version and only switch when the scores hold. Support terms for this are agreed per project.',
+            'A few dozen are enough to scope the task and test a prototype. To launch with a person reviewing every output, we would aim for about 60 or more test cases, and several hundred before reducing that review. If you do not have that many, we can collect them during a limited launch, while people still check everything.',
         },
       ],
     },

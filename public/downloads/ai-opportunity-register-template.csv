@@ -1,0 +1,18 @@
+﻿Idea,Five questions: result,Route,Value,Feasibility,Data readiness,Ease of integration,Low effort,Low risk,Time to benefit,Ownership,Total out of 40,Baseline to measure,Success metric,Stop rule,Named owner,Decision
+Extract data from bank statements and receipts,go on to scoring,The bookkeeping tool's own feature plus a small workflow,5,4,4,4,4,3,5,4,=SUM(D2:K2),Hours keyed per month-end,Hours per month-end; share of entries corrected,Accuracy below what staff accept,,First project
+Draft replies to routine client emails,go on to scoring,AI drafting in the firm's office suite; every draft reviewed,4,4,4,4,4,3,4,3,=SUM(D3:K3),"Time on routine replies, sampled over two weeks",Time per reply; share sent with minor edits,No time saved in the trial,,Trial
+Summarize client meetings,go on to scoring,"Meeting notes feature in tools the firm owns, with client consent",3,4,4,5,5,3,4,3,=SUM(D4:K4),Minutes spent writing up a meeting,Minutes per meeting; corrections per summary,Errors in agreed actions,,Trial
+Suggest categories for the firm's own expenses,go on to scoring,A feature in the accounting tool; a person confirms,2,4,4,4,4,4,4,4,=SUM(D5:K5),Minutes per month,Share accepted without change,Not worth the set-up time,,Later
+Draft commentary on monthly figures,go on to scoring,AI drafts from final figures only; a manager edits,3,3,4,3,3,3,4,4,=SUM(D6:K6),Hours per client per month,Hours per client; edits per draft,Drafts take longer to fix than to write,,Later
+Remind clients about missing documents,a rule is enough,"Scheduled reminders in the practice software, no AI",3,5,4,5,5,4,5,4,=SUM(D7:K7),Reminders sent by hand per month,Days from request to documents received,None needed,,Do now
+Standard engagement letters,a rule is enough,"Templates and required fields in the current system, no AI",2,5,5,5,4,5,3,4,=SUM(D8:K8),Letters returned for correction per quarter,The same count one quarter later,None needed,,Do now
+Search past advice,fix the data first,"Sort and tidy the documents first, then a knowledge assistant",4,3,2,3,3,3,3,3,=SUM(D9:K9),Searches that end in asking a colleague,Not set until the data is ready,Not started,,Parked
+Predict which clients will leave,fix the data first,Record why clients leave first,2,2,1,2,2,4,1,2,=SUM(D10:K10),None: reasons are not recorded today,Not set until the data is ready,Not started,,Parked
+Screen job applications,too rare,None: a few hires a year,1,3,2,4,4,1,2,2,=SUM(D11:K11),Hires per year,None,Not started,,Dropped
+Public chatbot answering tax questions,a person must decide,None in public; perhaps drafts for staff to check,4,2,3,3,2,1,3,2,=SUM(D12:K12),Out-of-hours questions per month,None,Not started,,Rejected
+Prepare tax returns with no review,a person must decide,None without a qualified reviewer,5,2,3,2,1,1,2,2,=SUM(D13:K13),None,None,Not started,,Rejected
+
+"ILLUSTRATIVE EXAMPLE: the firm, the ideas and the scores are invented. Replace the rows with your own."
+"Scores run from 1 to 5, and 5 is always the good end: low effort, low risk and easy integration score high. All factors count equally here."
+"Ask the five questions first. An idea that fails one is not saved by a high total."
+"From Clickmasters AI Automation: https://clickmastersaiautomation.com/services/ai-strategy-advisory"

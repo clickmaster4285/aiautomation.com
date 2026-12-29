@@ -1,0 +1,153 @@
+// Do two connected systems still agree after 30 days?  Clickmasters, 29 December 2026.
+//
+// A simulation of a CRM kept in step with an ERP. Part 1 compares four ways to sync one way, from CRM to ERP. Part 2 compares
+// two rules for syncing both ways. Each figure is the average of 200 simulated months.
+//
+// Run it: rename to two-system-sync-test.mjs, then  node two-system-sync-test.mjs  (Node 20 or later, no packages, seconds).
+//
+// Why these faults: HubSpot, Stripe and Shopify each document that change notices (webhooks) can arrive more than once and out of
+// order, and Shopify says delivery is not always guaranteed.
+//   https://developers.hubspot.com/docs/api-reference/latest/webhooks/guide
+//   https://docs.stripe.com/webhooks
+//   https://shopify.dev/docs/apps/build/webhooks
+//
+// Limits: none of them publishes how OFTEN this happens, so the rates below are our assumptions. Change them and run it again.
+// No real system is called. Customers, edits and timings are invented, so this shows how each design behaves, not what you will see.
+import { pathToFileURL } from 'node:url';
+
+export const SETUP = {
+  customers: 1000, // at the start
+  days: 30,
+  newPerDay: 10,
+  editsPerDay: 190, // sales edits in the CRM
+  followUp: 0.3, // share of edits followed by a second edit of the same record 1 to 10 minutes later
+  financeEditsPerDay: 95, // part 2 only: finance edits in the ERP
+  lost: 0.005, // the notice never arrives
+  twice: 0.01, // the notice arrives twice
+  late: 0.02, // the notice arrives 5 to 120 minutes late
+  timeout: 0.01, // the ERP saves the record, but the reply is lost, so the sync tries again
+};
+const DAY = 1440, OPEN = 540, HOURS = 480, NIGHT = 120; // minutes; work runs 09:00 to 17:00, the nightly job at 02:00
+
+function random(seed) {
+  return () => {
+    seed = (seed + 0x6d2b79f5) | 0;
+    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+// ---------- Part 1: one way, CRM to ERP ----------
+function changesInCrm(c, r) {
+  const list = [];
+  let next = c.customers;
+  for (let d = 0; d < c.days; d++) {
+    const at = () => d * DAY + OPEN + r() * HOURS;
+    for (let i = 0; i < c.newPerDay; i++) list.push({ t: at(), id: next++, isNew: true });
+    for (let i = 0; i < c.editsPerDay; i++) {
+      const e = { t: at(), id: Math.floor(r() * c.customers) };
+      list.push(e);
+      if (r() < c.followUp) list.push({ t: e.t + 1 + r() * 9, id: e.id });
+    }
+  }
+  list.sort((a, b) => a.t - b.t);
+  const version = new Map(); // each save of a record gets the next version number
+  for (const e of list) version.set(e.id, (e.v = (version.get(e.id) || 0) + 1));
+  return list;
+}
+
+export function oneWay(design, c, seed) {
+  const r = random(seed), faults = random(seed + 1e6);
+  const crm = new Map(), erp = [], linked = new Map(), changedAt = new Map(), history = new Map();
+  for (let id = 0; id < c.customers; id++) { crm.set(id, 0); linked.set(id, erp.push({ id, v: 0 }) - 1); }
+  const queue = [];
+  for (const e of changesInCrm(c, r)) {
+    queue.push({ t: e.t, kind: 'edit', edit: e });
+    // The same faults hit every design.
+    const f = [faults(), faults(), faults(), faults(), faults(), faults()];
+    if (f[0] < c.lost) continue;
+    const delay = f[1] < c.late ? 5 + f[2] * 115 : 0.05;
+    queue.push({ t: e.t + delay, kind: 'notice', edit: e, timeout: f[4] < c.timeout });
+    if (f[3] < c.twice) queue.push({ t: e.t + delay + 1 + f[5] * 30, kind: 'notice', edit: e, timeout: false });
+  }
+  for (let d = 1; d < c.days; d++) queue.push({ t: d * DAY + NIGHT, kind: 'night' });
+  queue.sort((a, b) => a.t - b.t);
+
+  const waits = [];
+  const saved = (id, v, t) => { const open = history.get(id) || []; while (open.length && open[0].v <= v) waits.push(t - open.shift().t); };
+  const write = (id, v, t) => {
+    if (linked.has(id)) erp[linked.get(id)].v = v; else linked.set(id, erp.push({ id, v }) - 1);
+    saved(id, v, t);
+  };
+  for (const q of queue) {
+    if (q.kind === 'edit') {
+      const { id, v } = q.edit;
+      crm.set(id, v); changedAt.set(id, q.t);
+      if (!history.has(id)) history.set(id, []);
+      history.get(id).push({ v, t: q.t }); // changes the ERP has not caught up with yet
+    } else if (q.kind === 'notice' && design !== 'nightly') {
+      const { id, isNew, v } = q.edit;
+      if (design === 'simple') {
+        // Does what the notice says: "created" adds a record, "changed" writes the values inside the notice.
+        if (isNew) { linked.set(id, erp.push({ id, v }) - 1); if (q.timeout) linked.set(id, erp.push({ id, v }) - 1); saved(id, v, q.t); }
+        else if (linked.has(id)) { erp[linked.get(id)].v = v; saved(id, v, q.t); }
+      } else write(id, crm.get(id), q.t); // reads the current record first, and looks for an existing one by its CRM ID
+    } else if (q.kind === 'night' && (design === 'nightly' || design === 'both')) {
+      for (const [id, v] of crm) if (!linked.has(id) || erp[linked.get(id)].v !== v) write(id, v, q.t);
+    }
+  }
+  // Count only problems more than a day old at the end, so that no design is blamed for changes made today.
+  const end = c.days * DAY;
+  let wrong = 0, missing = 0;
+  for (const [id, v] of crm) {
+    if (end - (changedAt.get(id) ?? 0) < DAY) continue;
+    if (!linked.has(id)) missing++; else if (erp[linked.get(id)].v !== v) wrong++;
+  }
+  waits.sort((a, b) => a - b);
+  return { wrong, missing, duplicates: erp.length - linked.size, typicalWait: waits[Math.floor(waits.length / 2)] };
+}
+
+// ---------- Part 2: both ways ----------
+// Sales edits contact fields in the CRM. Finance edits billing fields in the ERP. Nobody edits the other team's fields.
+// No faults here: any lost edit is caused by the rule alone.
+export function bothWays(rule, every, c, seed) {
+  const r = random(seed);
+  const edits = [];
+  for (let d = 0; d < c.days; d++) {
+    for (let i = 0; i < c.editsPerDay; i++) edits.push({ t: d * DAY + OPEN + r() * HOURS, id: Math.floor(r() * c.customers), side: 'crm' });
+    for (let i = 0; i < c.financeEditsPerDay; i++) edits.push({ t: d * DAY + OPEN + r() * HOURS, id: Math.floor(r() * c.customers), side: 'erp' });
+  }
+  edits.sort((a, b) => a.t - b.t);
+  let lost = 0, i = 0;
+  for (let t = every; t <= c.days * DAY; t += every) {
+    const waiting = new Map();
+    for (; i < edits.length && edits[i].t <= t; i++) { const w = waiting.get(edits[i].id) || { crm: 0, erp: 0 }; w[edits[i].side]++; w.last = edits[i].side; waiting.set(edits[i].id, w); }
+    // "newest": the record saved last replaces the whole record on the other side. "owner": each side sends only its own fields.
+    if (rule === 'newest') for (const w of waiting.values()) lost += w.last === 'crm' ? w.erp : w.crm;
+  }
+  return { lost, edits: edits.length };
+}
+
+const average = (run, n = 200) => { const s = {}; for (let i = 0; i < n; i++) for (const [k, v] of Object.entries(run(i + 1))) s[k] = (s[k] || 0) + v / n; return s; };
+const n = (x) => x.toFixed(1).padStart(7);
+export function report(c, title) {
+  console.log(`\n${title}: lost ${c.lost * 100}%, twice ${c.twice * 100}%, late ${c.late * 100}%, timeout ${c.timeout * 100}%`);
+  console.log('  Design                        out of date  missing  duplicate   usual wait');
+  for (const [d, label] of [['simple', 'Real-time, trusts each notice'], ['careful', 'Real-time, checks the record'], ['nightly', 'Nightly comparison only'], ['both', 'Real-time with checks + nightly']]) {
+    const a = average((s) => oneWay(d, c, s));
+    console.log('  ' + label.padEnd(32), n(a.wrong), n(a.missing), n(a.duplicates), '  ', a.typicalWait < 1 ? 'seconds' : (a.typicalWait / 60).toFixed(1) + ' hours');
+  }
+}
+if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+  console.log('PART 1: CRM to ERP. Problems more than a day old after 30 days, average of 200 simulated months.');
+  report(SETUP, 'Assumed fault rates');
+  const scale = (k) => ({ ...SETUP, lost: SETUP.lost * k, twice: SETUP.twice * k, late: SETUP.late * k, timeout: SETUP.timeout * k });
+  report(scale(0.2), 'One fifth of those rates');
+  report(scale(0), 'No faults at all');
+  console.log('\nPART 2: both ways, no faults. Edits silently lost in 30 days.');
+  for (const [rule, label] of [['newest', 'Newest record wins'], ['owner', 'One owner per field']]) for (const [every, when] of [[15, 'every 15 minutes'], [DAY, 'nightly']]) {
+    const a = average((s) => bothWays(rule, every, SETUP, s));
+    console.log('  ' + `${label}, ${when}`.padEnd(40), n(a.lost), 'of', a.edits.toFixed(0));
+  }
+}

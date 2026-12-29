@@ -170,7 +170,7 @@ export const supplierStatementReconciliationAutomation: BlogArticle = {
           type: 'list',
           ordered: true,
           items: [
-            '**Receive the statement** in a dedicated mailbox, from a supplier portal, or in reply to a request you send on a schedule.',
+            '**Receive the statement** in a dedicated mailbox, from a supplier portal, or in reply to a request you send on a schedule. Where a portal has no export or API and its terms allow it, [an RPA bot](/services/robotic-process-automation) can download the statements.',
             '**Classify the document** as a statement, so it is never entered as a new bill. Mixed attachments are split.',
             '**Identify the supplier and legal entity** against your vendor master, using the supplier ID, your account number with them and the address. Anything ambiguous waits for a person.',
             '**Extract the statement lines** and the closing balance, with a source reference for each value, and check that the lines add up to the stated balance.',

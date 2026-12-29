@@ -120,7 +120,7 @@ export const aiAgentEvaluationChecklist: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'A test set is a list of cases, each with an input, the expected end state and the actions that must not happen. Build it from your own history, not invented examples. Anthropic’s engineers write that "20-50 simple tasks drawn from real failures is a great start", and its documentation advises designing evaluations that "mirror your real-world task distribution". Sort the cases into four bins:',
+          text: 'A test set is a list of cases, each with an input, the expected end state and the actions that must not happen. Build it from your own history, not invented examples. Anthropic’s engineers write that "20-50 simple tasks drawn from real failures is a great start", and its documentation advises designing evaluations that "mirror your real-world task distribution". A small set is a start, not proof: 20 correct cases can still hide an error rate of up to 13.9%, as our figures on [how much an AI test proves](/services/custom-ai-development#how-much-does-an-ai-test-prove-we-did-the-math) show. Sort the cases into four bins:',
         },
         {
           type: 'list',

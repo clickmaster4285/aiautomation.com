@@ -79,7 +79,7 @@ function BeforeAfter({ v, tone }: { v: Extract<PillarVisual, { kind: 'before-aft
           { col: v.after, after: true },
         ].map(({ col, after }) => (
           <div key={col.title} className={`p-5 ${after ? 'bg-white' : 'bg-muted'}`}>
-            <p className={`eyebrow mb-4 text-[11px] ${after ? 'text-brand' : 'text-muted-foreground'}`}>{col.title}</p>
+            <p className={`eyebrow mb-4 text-[11px] ${after ? 'text-brand-strong' : 'text-muted-foreground'}`}>{col.title}</p>
             <ol className="space-y-3">
               {col.items.map((it, i) => (
                 <li key={it} className="flex gap-3 text-sm leading-relaxed text-ink/80">
@@ -139,7 +139,7 @@ function Dashboard({ v, tone }: { v: Extract<PillarVisual, { kind: 'dashboard' }
             <p className="mt-1 font-mono text-2xl tracking-tight text-ink">{k.value}</p>
             <p className="mt-1 text-xs text-ink/70">{k.change}</p>
             {k.flag && (
-              <p className="mt-2 inline-flex border border-brand bg-brand/5 px-1.5 py-px text-[11px] font-medium text-brand">
+              <p className="mt-2 inline-flex border border-brand bg-brand/5 px-1.5 py-px text-[11px] font-medium text-brand-strong">
                 ! {k.flag}
               </p>
             )}
@@ -208,7 +208,7 @@ function Assistant({ v, tone }: { v: Extract<PillarVisual, { kind: 'assistant' }
             <ul className="space-y-1.5 text-[13px] text-ink/75">
               {v.sources.map((s) => (
                 <li key={s.ref} className="flex gap-2">
-                  <span className="font-mono text-brand">[{s.ref}]</span>
+                  <span className="font-mono text-brand-strong">[{s.ref}]</span>
                   <span>{s.title}</span>
                 </li>
               ))}
@@ -246,7 +246,7 @@ function Roadmap({ v, tone }: { v: Extract<PillarVisual, { kind: 'roadmap' }>; t
       <div className="grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2 2xl:grid-cols-4">
         {v.lanes.map((lane) => (
           <div key={lane.title} className="bg-white p-4">
-            <p className="eyebrow text-[10px] text-brand">{lane.tag}</p>
+            <p className="eyebrow text-[10px] text-brand-strong">{lane.tag}</p>
             <p className="mt-1 text-sm font-medium text-ink">{lane.title}</p>
             <ul className="mt-4 space-y-3">
               {lane.items.map((it) => (

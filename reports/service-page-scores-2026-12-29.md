@@ -6,11 +6,11 @@ Reviewed: 29 December 2026. Version: local production build, not yet deployed.
 |---|---|---|
 | AI Agent Development | `/services/ai-agent-development` | 84 (was 80, first 73) |
 | AI Workflow Automation | `/services/ai-workflow-automation` | 83 (was 72) |
-| AI Strategy & Advisory | `/services/ai-strategy-advisory` | 72 |
-| Custom AI Development | `/services/custom-ai-development` | 72 |
-| Robotic Process Automation | `/services/robotic-process-automation` | 72 |
-| Data & Integration | `/services/data-and-integration` | 71 |
-| AI Chatbots | `/services/ai-chatbots` | 70 |
+| AI Strategy & Advisory | `/services/ai-strategy-advisory` | 83 (was 72) |
+| Custom AI Development | `/services/custom-ai-development` | 84 (was 72) |
+| Robotic Process Automation | `/services/robotic-process-automation` | 84 (was 72) |
+| Data & Integration | `/services/data-and-integration` | 84 (was 71) |
+| AI Chatbots | `/services/ai-chatbots` | 84 (was 70) |
 | AI Voice Agents | `/services/ai-voice-agents` | 70 |
 | AI Knowledge Assistants | `/services/ai-knowledge-assistants` | 70 |
 | Business Process Automation | `/services/business-process-automation` | 70 |
@@ -20,7 +20,7 @@ Reviewed: 29 December 2026. Version: local production build, not yet deployed.
 | AI Agents & Assistants (overview) | `/services/ai-agents-and-assistants` | 62 |
 | Business Growth Automation (overview) | `/services/business-growth-automation` | 62 |
 | Services main page | `/services` | 60 |
-| **Average** | | **70** |
+| **Average** | | **74** |
 
 ## How to read these scores
 
@@ -63,3 +63,68 @@ The 72 was first given as one overall estimate; the split was added on this pass
 | Internal links | 15 | 13 | 14 | Nothing major |
 | Trust | 25 | 10 | 15 | No approved client result, independent reviews or named technical reviewer |
 | **Total** | **100** | **72** | **83** | |
+
+## AI Strategy & Advisory: where the points are
+
+The 72 was first given as one overall estimate; the split was added on this pass.
+
+| Part | Max | Before | Now | What limits it |
+|---|---|---|---|---|
+| Technical health | 20 | 18 | 18 | Live server: HTTP/1.1, first byte about 1.3 seconds, wrong-name certificate on https://www. |
+| Titles and headings | 15 | 14 | 14 | Nothing major |
+| Content | 25 | 18 | 23 | The example and its scores are invented |
+| Internal links | 15 | 13 | 14 | Nothing major |
+| Trust | 25 | 9 | 14 | No approved client result, independent reviews or named technical reviewer |
+| **Total** | **100** | **72** | **83** | |
+
+## Custom AI Development: where the points are
+
+The 72 was first given as one overall estimate; the split was added on this pass.
+
+| Part | Max | Before | Now | What limits it |
+|---|---|---|---|---|
+| Technical health | 20 | 18 | 18 | Live server: HTTP/1.1, first byte about 1.3 seconds, wrong-name certificate on https://www. |
+| Titles and headings | 15 | 14 | 14 | Nothing major |
+| Content | 25 | 18 | 23 | The worked example is invented |
+| Internal links | 15 | 13 | 14 | Nothing major |
+| Trust | 25 | 9 | 15 | No approved client result, independent reviews or named technical reviewer |
+| **Total** | **100** | **72** | **84** | |
+
+## Robotic Process Automation: where the points are
+
+The 72 was first given as one overall estimate; the split was added on this pass.
+
+| Part | Max | Before | Now | What limits it |
+|---|---|---|---|---|
+| Technical health | 20 | 18 | 18 | Live server: HTTP/1.1, first byte about 1.2 seconds, wrong-name certificate on https://www. |
+| Titles and headings | 15 | 14 | 14 | H1 says "Service", the target keyword is "services" (kept on purpose) |
+| Content | 25 | 18 | 23 | The worked example is invented |
+| Internal links | 15 | 13 | 14 | Nothing major |
+| Trust | 25 | 9 | 15 | No approved client result, independent reviews or named technical reviewer |
+| **Total** | **100** | **72** | **84** | |
+
+## Data & Integration: where the points are
+
+The 71 was first given as one overall estimate; the split was added on this pass.
+
+| Part | Max | Before | Now | What limits it |
+|---|---|---|---|---|
+| Technical health | 20 | 18 | 18 | Live server: HTTP/1.1, first byte about 1.4 seconds, wrong-name certificate on https://www. |
+| Titles and headings | 15 | 14 | 14 | Nothing major |
+| Content | 25 | 17 | 23 | The worked example is invented |
+| Internal links | 15 | 13 | 14 | Nothing major |
+| Trust | 25 | 9 | 15 | No approved client result, independent reviews or named technical reviewer |
+| **Total** | **100** | **71** | **84** | |
+
+## AI Chatbots: where the points are
+
+The 70 was first given as one overall estimate; the split was added on this pass.
+
+| Part | Max | Before | Now | What limits it |
+|---|---|---|---|---|
+| Technical health | 20 | 18 | 18 | Live server: HTTP/1.1, first byte about 1.5 seconds, wrong-name certificate on https://www. |
+| Titles and headings | 15 | 14 | 14 | Nothing major |
+| Content | 25 | 17 | 23 | The worked example is invented |
+| Internal links | 15 | 12 | 14 | Nothing major |
+| Trust | 25 | 9 | 15 | No approved client result, independent reviews or named technical reviewer |
+| **Total** | **100** | **70** | **84** | |
