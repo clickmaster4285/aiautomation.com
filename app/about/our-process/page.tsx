@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import ConceptProjects from '@/components/projects/ConceptProjects';
+import { PROJECT_SLUGS } from '@/content/projects/data';
 import Link from 'next/link';
 
 import AboutSubPage from '@/components/about/AboutSubPage';
@@ -33,6 +35,7 @@ export default function OurProcessPage() {
         titleAccent="production."
         intro="Every project follows the same six steps, whether it is one workflow or work across several departments. You approve the plan before anything is built, and you end with a tested system, its documentation and the access to run it."
         formProduct="AI automation (our process page)"
+        proof={<ConceptProjects slugs={PROJECT_SLUGS} />}
         sections={[
           {
             kind: 'steps',

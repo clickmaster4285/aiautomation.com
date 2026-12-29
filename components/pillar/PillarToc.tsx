@@ -56,7 +56,7 @@ export default function PillarToc({
           {items.map((item) => (
             <li key={item.id}>
               <a href={`#${item.id}`} className="pl-toc-i">
-                <span className="pl-toc-m text-brand">{item.marker}</span>
+                <span className="pl-toc-m text-brand-strong">{item.marker}</span>
                 {item.label}
               </a>
             </li>
@@ -97,7 +97,7 @@ export default function PillarToc({
                     : `border-transparent ${dark ? 'text-white/60 hover:text-white' : 'text-ink/70 hover:text-ink'}`
                 }`}
               >
-                <span className={`pl-toc-m ${on ? 'text-brand' : dark ? 'text-white/40' : 'text-muted-foreground'}`}>
+                <span className={`pl-toc-m ${on ? (dark ? 'text-white' : 'text-brand-strong') : dark ? 'text-white/60' : 'text-muted-foreground'}`}>
                   {item.marker}
                 </span>
                 {item.label}
@@ -110,7 +110,7 @@ export default function PillarToc({
         <Link
           href="/free-automation-audit"
           className={`flex items-center justify-center gap-2 py-3 text-sm font-medium transition-colors ${
-            dark ? 'bg-brand text-white hover:bg-brand/90' : 'bg-ink text-white hover:bg-brand'
+            dark ? 'bg-brand-strong text-white hover:bg-white hover:text-ink' : 'bg-ink text-white hover:bg-brand-strong'
           }`}
         >
           {ctaText}

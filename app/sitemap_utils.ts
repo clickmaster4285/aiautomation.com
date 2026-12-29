@@ -1,8 +1,10 @@
+import { PROJECT_SLUGS, projectPath } from '@/content/projects/data';
 import fs from 'fs';
 import path from 'path';
 import { LIVE_PRODUCT_PATH_LIST } from '@/content/products/routes';
 import { allSolutionPaths } from '@/content/Solutions/pages';
 import { blogArticles } from '@/content/blog';
+import { getServiceBySlug } from '@/content/services/index';
 import { isIndexableSolutionPath, isIndexableProductPath } from '@/lib/solution-indexing';
 
 // Get all routes from the app directory
@@ -124,11 +126,13 @@ export function getStaticPages(): string[] {
     '/terms-conditions',
     // Declared canonical for the live case study. Alias slugs 301 here.
     '/case-studies/ai-receptionist-lead-response-automation',
+    '/projects',
+    ...PROJECT_SLUGS.map(projectPath),
   ];
   
   // Product pages have their own sitemap (sitemap_products.xml, see getProducts).
   return mainPages.filter(route =>
-    allRoutes.includes(route) || route === '' || route.startsWith('/case-studies/')
+    allRoutes.includes(route) || route === '' || route.startsWith('/case-studies/') || route.startsWith('/projects/')
   );
 }
 
@@ -142,8 +146,9 @@ export function getProducts(): string[] {
 // Get services
 // All services now live at the root level (main category pages removed),
 // so we return a flat list of the 11 live service URLs with no sub-pages.
-export function getServices(): { path: string; subPages: string[] }[] {
-  return [
+// `date` is the page's own lastReviewed or lastModified date (content/services/*). Pages without one get no <lastmod>.
+export function getServices(): { path: string; subPages: string[]; date?: string }[] {
+  const services = [
     { path: '/services/ai-automation', subPages: [] },
     { path: '/services/ai-agents-and-assistants', subPages: [] },
     { path: '/services/business-growth-automation', subPages: [] },
@@ -160,6 +165,10 @@ export function getServices(): { path: string; subPages: string[] }[] {
     { path: '/services/ai-strategy-advisory', subPages: [] },
     { path: '/services/custom-ai-development', subPages: [] },
   ];
+  return services.map((s) => {
+    const content = getServiceBySlug(s.path.replace('/services/', ''));
+    return { ...s, date: content?.lastReviewed ?? content?.lastModified };
+  });
 }
 
 // Get solutions: every page below /solutions comes from the route registry

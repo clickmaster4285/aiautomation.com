@@ -61,7 +61,7 @@ export default function PillarMobileCta({
           href={href}
           tabIndex={show ? undefined : -1}
           data-cta-position="sticky-mobile"
-          className="inline-flex min-h-[44px] shrink-0 items-center gap-2 bg-white px-4 text-sm font-medium text-ink transition-colors hover:bg-brand hover:text-white"
+          className="inline-flex min-h-[44px] shrink-0 items-center gap-2 bg-white px-4 text-sm font-medium text-ink transition-colors hover:bg-brand-strong hover:text-white"
         >
           {text}
           <ArrowRight className="h-4 w-4" aria-hidden="true" />

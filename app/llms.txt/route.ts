@@ -1,6 +1,7 @@
 // /llms.txt (https://llmstxt.org): a plain-text map of the site for AI assistants and crawlers.
 // Built from the same lists as the sitemaps, so it only names live, indexable pages and stays current
 // with each deploy. The company description is the one used in the Organization schema.
+import { PROJECT_CARDS, PROJECT_SLUGS, projectPath } from '@/content/projects/data';
 import { canonicalUrl } from '@/lib/canonical';
 import { organizationNode } from '@/lib/organization';
 import { COMPANY_FACTS, COMPANY_FACTS_LINE } from '@/lib/company-facts';
@@ -56,6 +57,8 @@ export async function GET() {
     item('Free automation audit', '/free-automation-audit'),
     item('Contact', '/contact'),
     item('Case studies', '/case-studies'),
+    item('Projects', '/projects', 'Concept designs, not client case studies'),
+    ...PROJECT_SLUGS.map((s) => item(PROJECT_CARDS[s].name, projectPath(s), `Concept project: ${PROJECT_CARDS[s].kind}`)),
     '',
     '## Services',
     ...services,

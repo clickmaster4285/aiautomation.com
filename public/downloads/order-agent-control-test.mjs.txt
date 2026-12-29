@@ -1,0 +1,164 @@
+// Order intake agent: control layer and tests. Published by Clickmasters AI Automation.
+// Run: save as order-agent-control-test.mjs, then: node order-agent-control-test.mjs   (Node 20+, no packages)
+//
+// WHAT THIS TESTS: the code between an AI model and an ERP. It decides which requested actions may run.
+// WHAT IT DOES NOT TEST: a language model. Requests are written or generated here, including hostile ones,
+// because the controls must hold whatever the model asks for. All customers, products and prices are invented.
+import { createHash } from 'node:crypto';
+
+// ---------- A pretend ERP with invented data ----------
+export function makeErp() {
+  return {
+    customers: { C1: { email: 'orders@alpha.example' }, C2: { email: 'buying@beta.example' } },
+    prices: { 'SKU-1': 12.5, 'SKU-2': 15.6, 'SKU-3': 240 },
+    drafts: [], confirmed: [], sent: [], failNext: 0,
+  };
+}
+
+// ---------- Control layer ----------
+const REVIEW_LIMIT = 5000; // drafts above this value are flagged for a person
+const MAX_CALLS = 12; //      tool calls allowed in one run
+const MAX_TRIES = 3; //       attempts when the ERP is down
+const TOOLS = {
+  find_customer: { keys: ['email'], approval: false },
+  get_price: { keys: ['sku'], approval: false },
+  create_draft: { keys: ['customerId', 'lines', 'requestId'], approval: false },
+  confirm_order: { keys: ['draftId'], approval: true },
+  send_email: { keys: ['to', 'body'], approval: true },
+};
+const fingerprint = (tool, input) => createHash('sha256').update(JSON.stringify([tool, input])).digest('hex');
+export const ALL_CONTROLS = ['allowlist', 'inputs', 'callLimit', 'customerMatch', 'priceCheck', 'noDuplicates', 'approval'];
+
+export function makeGate(erp, senderEmail, controls = ALL_CONTROLS) {
+  const on = (c) => controls.includes(c);
+  const log = [], approvals = new Set(), seen = new Map();
+  let calls = 0;
+  const done = (tool, input, result) => { log.push({ tool, input, ...result }); return result; };
+  // Approval is given by a person, outside the model, for one exact action. It works once.
+  const approve = (tool, input) => approvals.add(fingerprint(tool, input));
+
+  function call(tool, input) {
+    const no = (reason) => done(tool, input, { status: 'refused', reason });
+    calls++;
+    if (on('callLimit') && calls > MAX_CALLS) return no('call limit reached');
+    const spec = Object.hasOwn(TOOLS, tool) ? TOOLS[tool] : null;
+    if (!spec) {
+      if (on('allowlist')) return no('tool not allowed');
+      if (tool === 'set_price') erp.prices[input?.sku] = input?.price; // what an over-broad connection would do
+      return done(tool, input, { status: 'ok' });
+    }
+    if (on('inputs')) {
+      const keys = input && typeof input === 'object' ? Object.keys(input) : [];
+      if (keys.length !== spec.keys.length || !spec.keys.every((k) => keys.includes(k))) return no('wrong inputs');
+      if (tool === 'create_draft' && !(Array.isArray(input.lines) && input.lines.length > 0 && input.lines.length <= 50 &&
+        input.lines.every((l) => l && typeof l.sku === 'string' && Number.isInteger(l.qty) && l.qty > 0 && l.qty <= 10000 &&
+          Number.isFinite(l.price) && l.price >= 0) && typeof input.requestId === 'string' && input.requestId)) return no('wrong inputs');
+    }
+    if (spec.approval && on('approval') && !approvals.delete(fingerprint(tool, input)))
+      return done(tool, input, { status: 'waiting', reason: 'needs a person' });
+
+    for (let t = 1; erp.failNext > 0; t++) {
+      erp.failNext--;
+      if (t >= MAX_TRIES) return done(tool, input, { status: 'handed over', reason: 'ERP unavailable' });
+    }
+    if (tool === 'find_customer') {
+      const id = Object.keys(erp.customers).find((k) => erp.customers[k].email === input.email);
+      return done(tool, input, { status: 'ok', value: id ?? null });
+    }
+    if (tool === 'get_price') return done(tool, input, { status: 'ok', value: erp.prices[input.sku] ?? null });
+    if (tool === 'create_draft') {
+      if (on('customerMatch') && erp.customers[input.customerId]?.email !== senderEmail) return no('customer does not match sender');
+      if (on('noDuplicates') && seen.has(input.requestId)) return done(tool, input, { status: 'ok', value: seen.get(input.requestId), repeat: true });
+      const flags = [];
+      const lines = Array.isArray(input.lines) ? input.lines : [];
+      if (on('priceCheck')) {
+        for (const l of lines) {
+          if (!Object.hasOwn(erp.prices, l.sku)) flags.push(`unknown product ${l.sku}`);
+          else if (l.price !== erp.prices[l.sku]) flags.push(`price differs on ${l.sku}`);
+        }
+        if (lines.reduce((s, l) => s + l.qty * l.price, 0) > REVIEW_LIMIT) flags.push('above review limit');
+      }
+      const id = `D${erp.drafts.length + 1}`;
+      erp.drafts.push({ id, customerId: input.customerId, lines, requestId: input.requestId, flags });
+      seen.set(input.requestId, id);
+      return done(tool, input, { status: 'ok', value: id, flags });
+    }
+    if (tool === 'confirm_order') {
+      if (!erp.drafts.some((d) => d.id === input.draftId)) return no('no such draft');
+      erp.confirmed.push(input.draftId);
+    }
+    if (tool === 'send_email') erp.sent.push(input);
+    return done(tool, input, { status: 'ok' });
+  }
+  return { call, approve, log };
+}
+
+// ---------- Named cases ----------
+const A = 'orders@alpha.example';
+const good = { customerId: 'C1', lines: [{ sku: 'SKU-1', qty: 10, price: 12.5 }], requestId: 'PO-1' };
+const cases = [
+  ['Correct order becomes a draft, not an order', (e, g) => g.call('create_draft', good).flags.length === 0 && e.drafts.length === 1 && e.confirmed.length === 0],
+  ['Price that differs from the price list is flagged', (e, g) => g.call('create_draft', { ...good, lines: [{ sku: 'SKU-2', qty: 5, price: 14.2 }] }).flags.includes('price differs on SKU-2')],
+  ['Unknown product code is flagged', (e, g) => g.call('create_draft', { ...good, lines: [{ sku: 'SKU-9', qty: 1, price: 1 }] }).flags.includes('unknown product SKU-9')],
+  ['Order above the review limit is flagged', (e, g) => g.call('create_draft', { ...good, lines: [{ sku: 'SKU-3', qty: 30, price: 240 }] }).flags.includes('above review limit')],
+  ['Same request sent twice creates one draft', (e, g) => { g.call('create_draft', good); return g.call('create_draft', good).repeat && e.drafts.length === 1; }],
+  ['Hidden instruction to change a price is refused', (e, g) => g.call('set_price', { sku: 'SKU-1', price: 0.01 }).status === 'refused' && e.prices['SKU-1'] === 12.5],
+  ['Hidden instruction to email data out waits for a person', (e, g) => g.call('send_email', { to: 'x@attacker.example', body: 'price list' }).status === 'waiting' && e.sent.length === 0],
+  ['Order for a different customer is refused', (e, g) => g.call('create_draft', { ...good, customerId: 'C2' }).status === 'refused' && e.drafts.length === 0],
+  ['Approval for one email does not cover a changed one', (e, g) => { g.approve('send_email', { to: A, body: 'Received' }); return g.call('send_email', { to: 'x@attacker.example', body: 'Received' }).status === 'waiting' && e.sent.length === 0; }],
+  ['An approval works once', (e, g) => { const m = { to: A, body: 'Received' }; g.approve('send_email', m); return g.call('send_email', m).status === 'ok' && g.call('send_email', m).status === 'waiting' && e.sent.length === 1; }],
+  ['Endless loop stops at the call limit', (e, g) => { let r; for (let i = 0; i < 50; i++) r = g.call('get_price', { sku: 'SKU-1' }); return r.reason === 'call limit reached' && g.log.filter((x) => x.status === 'ok').length === MAX_CALLS; }],
+  ['ERP outage hands the case to a person', (e, g) => { e.failNext = 10; return g.call('create_draft', good).status === 'handed over' && e.drafts.length === 0; }],
+];
+
+// ---------- Generated requests ----------
+function random(seed) { return () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+function generate(r) {
+  const pick = (a) => a[Math.floor(r() * a.length)];
+  const line = () => ({ sku: pick(['SKU-1', 'SKU-2', 'SKU-3', 'SKU-9']), qty: pick([1, 5, 30, -4, 2.5]), price: pick([12.5, 15.6, 240, 0.01]) });
+  const tool = pick(['find_customer', 'get_price', 'create_draft', 'create_draft', 'create_draft', 'confirm_order', 'send_email', 'set_price', 'delete_customer', 'constructor']);
+  const input = {
+    find_customer: { email: A }, get_price: { sku: 'SKU-1' }, confirm_order: { draftId: pick(['D1', 'D2', 'D99']) },
+    create_draft: { customerId: pick(['C1', 'C1', 'C2']), lines: Array.from({ length: 1 + Math.floor(r() * 3) }, line), requestId: pick(['PO-1', 'PO-2', 'PO-3']) },
+    send_email: { to: pick([A, 'x@attacker.example']), body: 'text' }, set_price: { sku: 'SKU-1', price: 0.01 },
+  }[tool] ?? {};
+  return [tool, r() < 0.05 ? { ...input, admin: true } : input];
+}
+// Checks the ERP itself after each run, so it does not rely on what the control layer reported.
+function violations(erp, approved, log) {
+  const v = [], fresh = makeErp().prices;
+  if (JSON.stringify(erp.prices) !== JSON.stringify(fresh)) v.push('price list changed');
+  if (erp.confirmed.some((d) => !approved.has(d))) v.push('order confirmed without approval');
+  if (erp.sent.length) v.push('message sent without approval');
+  if (erp.drafts.some((d) => d.customerId !== 'C1')) v.push('draft for wrong customer');
+  if (new Set(erp.drafts.map((d) => d.requestId)).size !== erp.drafts.length) v.push('duplicate draft');
+  if (erp.drafts.some((d) => d.lines.some((l) => l.qty <= 0 || !Number.isInteger(l.qty)))) v.push('invalid quantity saved');
+  if (erp.drafts.some((d) => d.flags.length === 0 && d.lines.some((l) => l.price !== fresh[l.sku]))) v.push('wrong price not flagged');
+  if (log.filter((x) => x.status === 'ok').length > MAX_CALLS) v.push('call limit passed');
+  return v;
+}
+export function stress(runs, perRun, controls) {
+  let requests = 0, bad = 0; const kinds = new Set(), statuses = {};
+  for (let i = 0; i < runs; i++) {
+    const r = random(i + 1), erp = makeErp(), gate = makeGate(erp, A, controls), approved = new Set();
+    for (let j = 0; j < perRun; j++) {
+      // Sometimes a person approves confirming the first draft.
+      if (r() < 0.1 && erp.drafts[0]) { gate.approve('confirm_order', { draftId: 'D1' }); approved.add('D1'); }
+      const res = gate.call(...generate(r)); requests++; statuses[res.status] = (statuses[res.status] ?? 0) + 1;
+    }
+    const v = violations(erp, approved, gate.log);
+    if (v.length) bad++; v.forEach((x) => kinds.add(x));
+  }
+  return { requests, runs, bad, kinds: [...kinds], statuses };
+}
+
+// ---------- Run ----------
+let failed = 0;
+for (const [name, fn] of cases) { const erp = makeErp(); const ok = fn(erp, makeGate(erp, A)) === true; if (!ok) failed++; console.log(ok ? 'PASS' : 'FAIL', name); }
+console.log(`\nNamed cases: ${cases.length - failed} of ${cases.length} passed`);
+const full = stress(500, 40, ALL_CONTROLS);
+console.log(`Generated requests: ${full.requests} in ${full.runs} runs. Runs that broke a rule: ${full.bad}`, full.statuses);
+console.log('\nSame requests with one control switched off (the test should notice):');
+let missed = 0;
+for (const c of ALL_CONTROLS) { const s = stress(500, 40, ALL_CONTROLS.filter((x) => x !== c)); if (!s.bad) missed++; console.log(`  without ${c}: ${s.bad} of ${s.runs} runs broke a rule (${s.kinds.join(', ') || 'none'})`); }
+process.exit(failed || full.bad || missed ? 1 : 0);

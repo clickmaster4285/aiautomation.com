@@ -7,6 +7,8 @@
 import type { ServiceContent, Section } from '@/content/type';
 import FAQ from '@/components/landingPage/FAQ';
 import CtaBand from '@/components/landingPage/CtaBand';
+import ConceptProjects from '@/components/projects/ConceptProjects';
+import { projectsForPath } from '@/content/projects/data';
 import PillarHero from './PillarHero';
 import PillarProse from './PillarProse';
 import PillarTable from './PillarTable';
@@ -44,6 +46,9 @@ export default function PillarPage({
     marker: pad(i + 1),
     dark: s.tone === 'ink',
   }));
+  // Concept projects that match this page (content/projects/data.ts); empty on the project pages themselves.
+  const projects = projectsForPath(crumbs[crumbs.length - 1]?.href ?? '');
+  if (projects.length) toc.push({ id: 'concept-projects', label: 'Projects', marker: pad(toc.length + 1) });
   if (faq) toc.push({ id: 'faq', label: 'FAQ', marker: pad(toc.length + 1) });
 
   return (
@@ -57,6 +62,7 @@ export default function PillarPage({
           offer={data.leadOffer}
           formIntro={data.conversion?.formIntro}
           messagePlaceholder={data.conversion?.messagePlaceholder}
+          lastReviewed={data.lastReviewed}
         />
       )}
 
@@ -104,6 +110,8 @@ export default function PillarPage({
           </div>
         </aside>
       </div>
+
+      <ConceptProjects slugs={projects} marker={pad(body.length + 1)} />
 
       {/* Marker for PillarMobileCta: the bar hides once the FAQ and closing CTA come into view. */}
       <div id="pillar-cta-zone" aria-hidden="true" />

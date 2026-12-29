@@ -64,7 +64,7 @@ export default function PillarTable({
                     c === 0 ? (
                       <th key={c} role="rowheader" scope="row" className="pl-th">
                         <span className="flex gap-3">
-                          <span className="pl-num">{String(r + 1).padStart(2, '0')}</span>
+                          <span className={`pl-num ${t.dark ? 'text-brand' : 'text-brand-strong'}`}>{String(r + 1).padStart(2, '0')}</span>
                           <span className="pl-title">
                             <RichText text={cell} linkClassName={link} />
                           </span>

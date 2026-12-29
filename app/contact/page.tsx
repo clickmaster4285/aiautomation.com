@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import ConceptProjects from '@/components/projects/ConceptProjects';
+import { PROJECT_SLUGS } from '@/content/projects/data';
 import ContactPage from '@/components/contact/pageContact';
 import { canonicalUrl } from '@/lib/canonical';
 import { withSocialDefaults } from '@/lib/seo';
@@ -16,7 +18,9 @@ export default function Contact() {
   return (
     <>
       <PageJsonLd type="ContactPage" name="Contact" path="/contact" description={String(metadata.description)} />
-      <ContactPage />
+      <ContactPage>
+        <ConceptProjects slugs={PROJECT_SLUGS} />
+      </ContactPage>
     </>
   );
 }

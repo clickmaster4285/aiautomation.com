@@ -30,6 +30,7 @@ export const aiLeadGeneration: ServiceContent = {
   template: 'pillar',
   faqSchema: true,
   ogImage: `${IMG}/og.webp`,
+  lastModified: '2026-12-29',
   title: 'AI Lead Generation Services & Qualification | Clickmasters',
   metaDescription:
     'AI lead generation services that reply to new inquiries in seconds, qualify and score them, and route them to the right rep, all of it logged in your CRM.',
@@ -227,7 +228,7 @@ export const aiLeadGeneration: ServiceContent = {
         'A fixed workflow asks the same questions in the same order. An AI agent for lead qualification works more like a conversation: it chooses the next question from what the lead has already said, looks up the CRM to see whether the person is an existing customer, checks the calendar and books a slot. That flexibility helps when inquiries vary a lot, arrive as free text, or need a follow-up question before they make sense.',
         'The same flexibility is the risk, so we set the limits in writing before anything goes live:',
         '• **The agent may:** ask the agreed qualifying questions, answer from your approved content, look up existing records, propose times and book within your calendar rules, and write answers to agreed CRM fields.\n• **The agent may not:** quote prices or discounts you have not approved, mark a lead as disqualified without the rules or a person agreeing, change other CRM fields, or carry on when a lead asks for a person.\n• **Every step is logged:** each question, answer, lookup and booking is recorded on the lead, so a rep can see why the agent did what it did.\n• **People take over on rules:** high-value leads, complaints, legal or medical questions and anything outside the agreed scope go to a named person with the conversation attached.',
-        'A fixed workflow is still the better choice when volumes are low, forms already capture what sales needs, or every message must follow approved wording. Many systems use both: a workflow for capture, routing and follow-up, and an agent only for the conversation in the middle. Before launch we test the agent against real past inquiries, using the method in our [AI agent evaluation checklist](/blog/ai-agent-evaluation-checklist).',
+        'A fixed workflow is still the better choice when volumes are low, forms already capture what sales needs, or every message must follow approved wording. Many systems use both: a workflow for capture, routing and follow-up, and an agent only for the conversation in the middle. Before launch we test the agent against real past inquiries, using the method in our [AI agent evaluation checklist](/blog/ai-agent-evaluation-checklist). For an agent that works beyond lead capture, such as across your CRM and order system, see [custom AI agent development](/services/ai-agent-development).',
       ],
     },
 

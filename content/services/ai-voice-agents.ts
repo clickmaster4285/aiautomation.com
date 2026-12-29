@@ -32,6 +32,7 @@ export const aiVoiceAgents: ServiceContent = {
   template: 'pillar',
   faqSchema: true,
   ogImage: `${IMG}/og.webp`,
+  lastModified: '2026-12-21',
   title: 'AI Voice Agent Development Services | Clickmasters',
   metaDescription:
     'AI voice agent development: phone agents that answer calls, book appointments and transfer to your team with context, say they are AI and log every call.',

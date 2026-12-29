@@ -52,6 +52,7 @@ export function HubJsonLd({
       inLanguage: "en",
       dateModified: hub.dateModified,
       isPartOf: { "@id": WEBSITE_ID },
+      publisher: { "@id": ORGANIZATION_ID },
       mainEntity: { "@id": `${canonicalUrl(hub.path)}#service` },
     });
   }

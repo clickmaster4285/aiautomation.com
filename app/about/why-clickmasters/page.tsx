@@ -3,6 +3,8 @@ import Link from 'next/link';
 import { Hammer, Scale, FileCheck, Plug, Target } from 'lucide-react';
 
 import AboutSubPage from '@/components/about/AboutSubPage';
+import ConceptProjects from '@/components/projects/ConceptProjects';
+import { PROJECT_SLUGS } from '@/content/projects/data';
 import { PageJsonLd } from '@/components/seo/PageJsonLd';
 import { canonicalUrl } from '@/lib/canonical';
 import { withSocialDefaults } from '@/lib/seo';
@@ -34,6 +36,7 @@ export default function WhyClickmastersPage() {
         titleAccent="and production."
         intro="Many AI initiatives stall in the gap between a strategy and a system in production. We exist to close that gap: to be the partner that actually builds, that tells you the truth about what is worth doing, and that hands you something you own and understand."
         formProduct="AI automation (why Clickmasters page)"
+        proof={<ConceptProjects slugs={PROJECT_SLUGS} />}
         sections={[
           {
             kind: 'prose',

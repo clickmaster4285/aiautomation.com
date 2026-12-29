@@ -305,6 +305,7 @@ export default function ProductPage({
   relatedProducts,
   relatedServices,
   sources,
+  proof,
 }: {
   content: ProductPageContent;
   seo: HubSeo;
@@ -314,6 +315,8 @@ export default function ProductPage({
   relatedServices?: RelatedCardItem[];
   /** Primary sources for the page's facts (content/products/sources.ts). */
   sources?: ProductSource[];
+  /** Server-rendered concept project cards, shown before the FAQ. */
+  proof?: ReactNode;
 }) {
   const AUDIT = c.hero.primaryCta.href;
   const heroTitle = splitHeading(c.hero.heading, c.hero.accentWords ?? 4);
@@ -649,6 +652,8 @@ export default function ProductPage({
           items={c.related.items}
         />
       )}
+
+      {proof}
 
       {/* ── FAQ (<details>, answers always in HTML) ──── */}
       <Faq tone={faqTone} heading={c.faqHeading} items={c.faqs} sideText={c.faqSideText} auditHref={AUDIT} />

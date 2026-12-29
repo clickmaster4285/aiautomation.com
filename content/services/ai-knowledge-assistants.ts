@@ -29,6 +29,7 @@ export const aiKnowledgeAssistants: ServiceContent = {
   template: 'pillar',
   faqSchema: true,
   ogImage: `${IMG}/og.webp`,
+  lastModified: '2026-12-21',
   title: 'AI Knowledge Assistant Development Services | Clickmasters',
   metaDescription:
     'AI knowledge assistant development: assistants that answer staff questions from your documents in Slack or Teams, cite sources and respect access.',

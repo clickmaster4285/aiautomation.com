@@ -233,7 +233,7 @@ export const aiImplementationRoadmap: BlogArticle = {
             },
             {
               type: 'p',
-              text: 'Each "yes" pushes you one step toward building. If all four are "no", buy or switch on. Also decide whether the task needs fixed steps with one AI step inside them, or a system that chooses its own steps; the difference between [AI agents and workflow automation](/blog/ai-agents-vs-workflow-automation) changes how much testing and approval you need. Our [custom AI development](/services/custom-ai-development) page compares the routes in more detail and explains when a custom application is worth it.',
+              text: 'Each "yes" pushes you one step toward building. If all four are "no", buy or switch on. Also decide whether the task needs fixed steps with one AI step inside them, or a system that chooses its own steps; the difference between [AI agents and workflow automation](/blog/ai-agents-vs-workflow-automation) changes how much testing and approval you need. If it has to choose its own steps, our page on [building a custom AI agent](/services/ai-agent-development) sets out cost levels and approval limits. Our [custom AI development](/services/custom-ai-development) page compares the routes in more detail and explains when a custom application is worth it.',
             },
           ],
         },

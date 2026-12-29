@@ -2,6 +2,8 @@
 // "All products" index. Lists every category and product from the navbar data;
 // only products with a built page (LIVE_PRODUCT_PATHS) are linked.
 import type { Metadata } from 'next';
+import ConceptProjects from '@/components/projects/ConceptProjects';
+import { PROJECT_SLUGS } from '@/content/projects/data';
 import Link from 'next/link';
 
 import { SectionLabel } from '@/components/landingPage/Shared';
@@ -136,6 +138,8 @@ export default function ProductsPage() {
       )}
 
       {/* CTA */}
+      <ConceptProjects slugs={PROJECT_SLUGS} />
+
       <section className="py-16 md:py-24 text-center">
         <div className="mx-auto max-w-3xl px-6">
           <h2 className="display text-4xl md:text-6xl">

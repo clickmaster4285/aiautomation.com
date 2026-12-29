@@ -1,5 +1,6 @@
 'use client';
 
+import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { m as motion } from 'framer-motion';
 import { fadeInUp, heroFadeInUp, heroStaggerContainer, staggerContainer } from '@/components/services/Shared/animation';
@@ -31,7 +32,7 @@ const work = [
   { href: '/solutions', label: 'Common starting points', desc: 'Lead response, document and invoice processing, CRM updates, appointment booking and customer support.' },
 ];
 
-export default function AboutPage({ showCaseStudy = false }: { showCaseStudy?: boolean }) {
+export default function AboutPage({ showCaseStudy = false, projects }: { showCaseStudy?: boolean; projects?: ReactNode }) {
   return (
     <div className="bg-paper text-ink overflow-hidden">
 
@@ -317,6 +318,8 @@ export default function AboutPage({ showCaseStudy = false }: { showCaseStudy?: b
           </motion.div>
         </div>
       </section>
+
+      {projects}
 
       {/* ====== CONTACT AND AUDIT FORM ====== */}
       <section id="get-in-touch" className="scroll-mt-24 bg-paper py-16 sm:py-20 md:py-24">

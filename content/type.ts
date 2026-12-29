@@ -158,6 +158,8 @@ export interface ServiceContent {
   schema?: { serviceType?: string; areaServed?: string[] };
   /** ISO date (YYYY-MM-DD) the content was last reviewed; emitted as WebPage dateModified. */
   lastReviewed?: string;
+  /** ISO date the content last changed (from git), for the sitemap on pages without a lastReviewed date. */
+  lastModified?: string;
   /**
    * Pillar template only: render each table once (cards, then a table from xl or 2xl; 5+ columns stay cards) instead of a
    * desktop table plus a separate set of mobile cards. On by default since 18 Dec 2026 (ticket PF-03/AIA-04: the

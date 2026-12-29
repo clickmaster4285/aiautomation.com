@@ -97,7 +97,7 @@ export default function ProductLeadForm({
 
   const label = 'eyebrow text-muted-foreground block mb-2 text-[11px]';
   const field =
-    'w-full bg-white/30 border border-ink/15 rounded-lg px-4 py-3 text-sm text-ink placeholder:text-ink/30 focus:border-brand focus:bg-white/60 focus:outline-none transition-colors';
+    'w-full bg-white/30 border border-ink/15 rounded-lg px-4 py-3 text-sm text-ink placeholder:text-ink/60 focus:border-brand focus:bg-white/60 focus:outline-none transition-colors';
 
   return (
     <div id={id} className={`relative scroll-mt-28 ${hero ? 'w-full md:max-w-xl' : 'mt-10'}`}>
@@ -110,7 +110,7 @@ export default function ProductLeadForm({
       />
       <div className="relative rounded-2xl border border-white/70 bg-white/40 backdrop-blur-xl shadow-xl shadow-black/5 p-6 md:p-8">
         <div className="mb-6">
-          <p className="eyebrow text-[11px] text-brand mb-2">Free audit</p>
+          <p className="eyebrow text-[11px] text-brand-strong mb-2">Free audit</p>
           {/* The hero card sits beside the H1 on 300+ pages. Its title is a form label, not a content section, so it is
               a styled paragraph: as an H2 it became every page's first H2 and repeated the same string site-wide. The
               mid-page card is a real section of the page and keeps its H2. */}
@@ -166,12 +166,12 @@ export default function ProductLeadForm({
               </div>
             </div>
 
-            {error && <p className="mt-4 text-sm text-brand" role="alert">{error}</p>}
+            {error && <p className="mt-4 text-sm text-brand-strong" role="alert">{error}</p>}
 
             <button
               type="submit"
               disabled={status === 'sending'}
-              className="group mt-6 w-full inline-flex items-center justify-center gap-2 bg-brand text-white text-sm px-6 py-3.5 rounded-lg hover:bg-ink disabled:opacity-60 transition-colors"
+              className="group mt-6 w-full inline-flex items-center justify-center gap-2 bg-brand-strong text-white text-sm px-6 py-3.5 rounded-lg hover:bg-ink disabled:opacity-60 transition-colors"
             >
               {status === 'sending' ? (
                 <>
@@ -183,7 +183,7 @@ export default function ProductLeadForm({
                 </>
               )}
             </button>
-            <p className="mt-4 text-[11px] text-center text-muted-foreground/80">
+            <p className="mt-4 text-[11px] text-center text-muted-foreground">
               We use your details only to reply to this request.
             </p>
           </form>

@@ -122,9 +122,10 @@ export const SERVICE_SOLUTION_LINKS: Record<string, { href: string; label: strin
   ],
   "ai-agent-development": [
     { href: "/solutions/ai-agents", label: "AI Agents" },
-    { href: "/solutions/ai-agents/for-saas", label: "AI Agents for SaaS" },
-    { href: "/solutions/ai-agents/for-healthcare", label: "AI Agents for Healthcare" },
-    { href: "/solutions/ai-agents/for-real-estate", label: "AI Agents for Real Estate" },
+    // Indexable solution pages only: for-<industry> cards are noindexed, so they rendered here without a link.
+    { href: "/solutions/customer-support-automation", label: "Customer Support Automation" },
+    { href: "/solutions/invoice-automation", label: "Invoice Automation" },
+    { href: "/solutions/crm-automation", label: "CRM Automation" },
   ],
   "ai-voice-agents": [
     { href: "/solutions/ai-voice-agents", label: "AI Voice Agents" },

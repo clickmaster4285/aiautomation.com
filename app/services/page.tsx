@@ -1,4 +1,6 @@
 // app/services/page.tsx
+import ConceptProjects from '@/components/projects/ConceptProjects';
+import { PROJECT_SLUGS } from '@/content/projects/data';
 import type { Metadata } from 'next';
 import type { ElementType } from 'react';
 import Link from 'next/link';
@@ -270,6 +272,8 @@ export default function ServicesPage() {
           </ol>
         </div>
       </section>
+
+      <ConceptProjects slugs={PROJECT_SLUGS} />
 
       <CtaBand
         data={{

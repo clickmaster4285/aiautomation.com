@@ -2,12 +2,16 @@ import { getStaticPages, getServices, getSolutions, getProducts, getIndustries, 
 
 const siteUrl = "https://clickmastersaiautomation.com";
 
-// Generated once at build time: the URL list only changes with a deploy, so lastmod is the build time
-// (not the request time, which told crawlers every URL changed on every fetch).
+// Generated once at build time. A child sitemap gets <lastmod> only where its pages have real content dates
+// (the newest one). The build time is never used: it marked every sitemap as changed on every deploy.
 export const dynamic = 'force-static';
 
+const lastmod = (dates: (string | undefined)[]) => {
+  const newest = dates.filter((d): d is string => !!d).sort().pop();
+  return newest ? `\n    <lastmod>${newest}</lastmod>` : '';
+};
+
 export async function GET() {
-  const lastModified = new Date().toISOString();
   
   // Get all dynamic data
   const services = getServices();
@@ -24,14 +28,12 @@ export async function GET() {
   sitemap += `
   <sitemap>
     <loc>${siteUrl}/sitemap_pages.xml</loc>
-    <lastmod>${lastModified}</lastmod>
   </sitemap>`;
 
   if (services.length > 0) {
     sitemap += `
   <sitemap>
-    <loc>${siteUrl}/sitemap_services.xml</loc>
-    <lastmod>${lastModified}</lastmod>
+    <loc>${siteUrl}/sitemap_services.xml</loc>${lastmod(services.map((s) => s.date))}
   </sitemap>`;
   }
 
@@ -39,7 +41,6 @@ export async function GET() {
     sitemap += `
   <sitemap>
     <loc>${siteUrl}/sitemap_solutions.xml</loc>
-    <lastmod>${lastModified}</lastmod>
   </sitemap>`;
   }
 
@@ -47,7 +48,6 @@ export async function GET() {
     sitemap += `
   <sitemap>
     <loc>${siteUrl}/sitemap_products.xml</loc>
-    <lastmod>${lastModified}</lastmod>
   </sitemap>`;
   }
 
@@ -55,15 +55,13 @@ export async function GET() {
     sitemap += `
   <sitemap>
     <loc>${siteUrl}/sitemap_industries.xml</loc>
-    <lastmod>${lastModified}</lastmod>
   </sitemap>`;
   }
 
   if (blogs.length > 0) {
     sitemap += `
   <sitemap>
-    <loc>${siteUrl}/sitemap_blogs.xml</loc>
-    <lastmod>${lastModified}</lastmod>
+    <loc>${siteUrl}/sitemap_blogs.xml</loc>${lastmod(blogs.map((b) => b.date))}
   </sitemap>`;
   }
 
@@ -71,7 +69,6 @@ export async function GET() {
     sitemap += `
   <sitemap>
     <loc>${siteUrl}/sitemap_platforms.xml</loc>
-    <lastmod>${lastModified}</lastmod>
   </sitemap>`;
   }
 

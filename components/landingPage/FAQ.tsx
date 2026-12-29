@@ -41,7 +41,7 @@ export default function FAQ({
           <div className="md:sticky md:top-24 w-full">
             <div className="flex items-center gap-3 mb-4">
               <div className="h-px w-12 bg-brand" aria-hidden="true" />
-              <span className="text-brand text-sm font-semibold tracking-widest uppercase font-sans">
+              <span className="text-brand-strong text-sm font-semibold tracking-widest uppercase font-sans">
                 FAQ
               </span>
             </div>
@@ -54,7 +54,7 @@ export default function FAQ({
             <a
               href={sideLink.link}
               data-cta-position={ctaPosition}
-              className="inline-block mt-6 bg-black hover:bg-brand text-white font-medium px-6 py-3 rounded-none transition-colors duration-200 text-sm sm:text-base"
+              className="inline-block mt-6 bg-black hover:bg-brand-strong text-white font-medium px-6 py-3 rounded-none transition-colors duration-200 text-sm sm:text-base"
             >
               {sideLink.text} <span aria-hidden="true">→</span>
             </a>

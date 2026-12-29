@@ -27,6 +27,7 @@ export default function PillarHero({
   offer,
   formIntro,
   messagePlaceholder,
+  lastReviewed,
 }: {
   section: Section;
   crumbs: { label: string; href: string }[];
@@ -35,6 +36,8 @@ export default function PillarHero({
   offer?: string;
   formIntro?: string;
   messagePlaceholder?: string;
+  /** ISO date, shown as text; the same date is in the page schema. */
+  lastReviewed?: string;
 }) {
   const { head, tail } = splitHeading(section.heading || '', 4);
   const ctas = section.ctas || [];
@@ -56,7 +59,7 @@ export default function PillarHero({
             >
               <motion.div
                 variants={heroIn}
-                className="eyebrow mb-5 inline-flex items-center gap-2 border border-brand px-3 py-1 text-xs text-brand md:mb-7 md:text-sm"
+                className="eyebrow mb-5 inline-flex items-center gap-2 border border-brand px-3 py-1 text-xs text-brand-strong md:mb-7 md:text-sm"
               >
                 <span>{badge}</span>
               </motion.div>
@@ -100,6 +103,14 @@ export default function PillarHero({
                   </Link>
                 ))}
               </motion.div>
+              {lastReviewed && (
+                <p className="mt-6 text-sm text-muted-foreground">
+                  Page last reviewed{' '}
+                  <time dateTime={lastReviewed}>
+                    {new Date(`${lastReviewed}T00:00:00Z`).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric' })}
+                  </time>
+                </p>
+              )}
             </motion.div>
 
             <motion.div

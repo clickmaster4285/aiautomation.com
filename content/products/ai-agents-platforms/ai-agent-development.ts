@@ -7,7 +7,8 @@
 //   criteria, proof of concept, tool design, evaluation and testing, security testing, observability, running
 //   cost, timeline drivers and maintenance. Do NOT target the service terms owned by /services/ai-agent-development
 //   ("AI agent development services/company", "custom AI agent development", "build AI agents for business",
-//   "AI agent developers"), frameworks and the agent stack (ai-agent-platform), autonomy levels and guardrails
+//   "AI agent developers", and since 29 Dec 2026 "AI agent development cost" and "how long does it take to build an
+//   AI agent"; this page keeps running cost per task and what sets the pace), frameworks and the agent stack (ai-agent-platform), autonomy levels and guardrails
 //   (autonomous-ai-agents), orchestration (multi-agent-systems), governance (enterprise-ai-agents), or "AI agents
 //   vs workflow automation" (blog). Link to them instead.
 // - Do NOT reuse the testimonials, case results or "leading company" claims on /services/ai-agent-development.
@@ -61,10 +62,9 @@ export const aiAgentDevelopmentKeywords = [
   'AI agent evaluation metrics',
   'AI agent security testing',
   'AI agent observability',
-  'AI agent development cost',
   'AI agent running costs',
   'AI agent maintenance',
-  'how long does it take to build an AI agent',
+  'AI agent cost per task',
 ];
 
 // Contextual internal links used in the copy below (all indexable; checked 9 Dec 2026).
@@ -81,8 +81,9 @@ export const internalLinks = [
   { anchor: 'data and integration', href: '/services/data-and-integration', section: 'AI Agent Tool Design' },
   { anchor: 'AI agent evaluation checklist', href: '/blog/ai-agent-evaluation-checklist', section: 'AI Agent Evaluation: How to Test AI Agents' },
   { anchor: 'enterprise AI agents', href: '/products/ai-agents-platforms/enterprise-ai-agents', section: 'AI Agent Observability' },
-  { anchor: 'AI automation tools for business', href: '/products/general-ai-automation/ai-automation-tools-for-businesses', section: 'AI Agent Development Cost and Running Costs' },
-  { anchor: 'n8n', href: '/platforms/n8n-automation-services', section: 'AI Agent Development Cost and Running Costs' },
+  { anchor: 'AI automation tools for business', href: '/products/general-ai-automation/ai-automation-tools-for-businesses', section: 'AI Agent Running Costs: Measuring Cost per Task' },
+  { anchor: 'AI agent development cost', href: '/services/ai-agent-development', section: 'AI Agent Running Costs: Measuring Cost per Task' },
+  { anchor: 'n8n', href: '/platforms/n8n-automation-services', section: 'AI Agent Running Costs: Measuring Cost per Task' },
   { anchor: 'custom AI development', href: '/services/custom-ai-development', section: 'AI Agent Maintenance After Launch' },
   { anchor: 'AI strategy advisory', href: '/services/ai-strategy-advisory', section: 'Rules That Shape How Agents Are Built' },
   { anchor: 'free automation audit', href: '/free-automation-audit', section: 'How to Start an AI Agent Project' },
@@ -268,7 +269,7 @@ export const aiAgentDevelopment: ProductPageContent = {
       accentWords: 4,
       paragraphs: [
         'Agents read text from outside the business: emails, web pages, documents. OWASP calls the resulting risk indirect prompt injection, which occurs when a model accepts input from external sources such as websites or files, and says it is unclear whether there are fool-proof methods of prevention. The UK’s National Cyber Security Centre wrote in December 2025 that prompt injection attacks may never be totally mitigated in the way SQL injection can be. The aim is therefore to reduce both the chance and the impact of an attack.',
-        'That shapes AI agent security testing. OWASP’s guidance on excessive agency is to limit the tools an agent can call, the functions inside them and their permissions to the minimum necessary, and to require a person to approve high-impact actions. Its Top 10 for Agentic Applications, published in December 2025, lists risks such as agent goal hijack, tool misuse and identity and privilege abuse. NIST’s AI safety team has shown that running each attack many times, rather than once, gives a truer picture of the risk. So before launch we try to hijack the agent through the content it reads, attempt to make it misuse its tools, repeat important attacks, and fix what we find.',
+        'That shapes AI agent security testing. OWASP’s guidance on excessive agency is to limit the tools an agent can call, the functions inside them and their permissions to the minimum necessary, and to require a person to approve high-impact actions. Its Top 10 for Agentic Applications, published in December 2025, lists risks such as agent goal hijack, tool misuse and identity and privilege abuse. NIST’s AI safety team has shown that running each attack many times, rather than once, gives a truer picture of the risk. So before launch we try to hijack the agent through the content it reads, attempt to make it misuse its tools, repeat important attacks, and fix what we find. We published [test results for the controls around an order agent](/services/ai-agent-development), with code you can run.',
       ],
       points: [
         { title: 'Injection Tests', description: 'Hostile instructions hidden in emails and documents.' },
@@ -294,10 +295,10 @@ export const aiAgentDevelopment: ProductPageContent = {
     },
     {
       eyebrow: 'Cost',
-      heading: 'AI Agent Development Cost and Running Costs',
-      accentWords: 3,
+      heading: 'AI Agent Running Costs: Measuring Cost per Task',
+      accentWords: 4,
       paragraphs: [
-        'AI agent development cost depends mostly on four things: how many systems the agent must connect to, how much access work those systems need, how large the evaluation set must be, and how much security testing and approval design the risk calls for. An agent that reads one inbox and drafts replies is a very different project from one that acts in a CRM, an ERP and a payment system. We scope each project after discovery and do not quote prices on this page.',
+        'The build effort depends mostly on four things: how many systems the agent must connect to, how much access work those systems need, how large the evaluation set must be, and how much security testing and approval design the risk calls for. Our service page sets out [AI agent development cost](/services/ai-agent-development) by level of complexity. This section covers what an agent costs to run.',
         'AI agent running costs are mainly model usage, measured in tokens, plus any platform and hosting fees, all paid directly by you to the providers. Anthropic notes that agentic systems often trade latency and cost for better task performance, so the cost per task is measured from the first prototype. The usual levers are smaller models for simpler steps, as OpenAI recommends once a baseline is set; prompt caching, which OpenAI and Anthropic both say reduces cost and processing time for repeated prompt prefixes; and tools that return only what the agent needs. Some agents are best run inside a low-code platform such as [n8n](/platforms/n8n-automation-services); our guide to [AI automation tools for business](/products/general-ai-automation/ai-automation-tools-for-businesses) compares the options.',
       ],
       points: [
@@ -309,10 +310,10 @@ export const aiAgentDevelopment: ProductPageContent = {
     },
     {
       eyebrow: 'Timeline',
-      heading: 'How Long Does It Take to Build an AI Agent?',
+      heading: 'What Sets the Pace of an AI Agent Build',
       accentWords: 4,
       paragraphs: [
-        'It depends less on the model than on the business around it. The things that most often slow AI agent development are access to systems and test environments, agreement on what a correct outcome is, collecting enough real examples, security review, and deciding who approves what. The model work itself is rarely the longest part.',
+        'The pace depends less on the model than on the business around it. The things that most often slow AI agent development are access to systems and test environments, agreement on what a correct outcome is, collecting enough real examples, security review, and deciding who approves what. The model work itself is rarely the longest part.',
         'Two habits keep timelines honest. A proof of concept comes first, so the main build starts only when the approach has been shown to work on real cases. And launch is staged, so the agent can start helping with approvals in place while its permissions are widened step by step. We give a timeline estimate after discovery, once systems, examples and approvals are known.',
       ],
       points: [

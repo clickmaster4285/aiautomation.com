@@ -30,7 +30,7 @@ export default function CtaBand({
         <a
           href={data.cta.link}
           data-cta-position={ctaPosition}
-          className="bg-brand text-white text-sm px-8 py-4 inline-flex items-center justify-center gap-2 whitespace-nowrap transition-transform duration-200 hover:scale-[1.04] active:scale-[0.97] motion-reduce:transform-none"
+          className="bg-brand-strong text-white text-sm px-8 py-4 inline-flex items-center justify-center gap-2 whitespace-nowrap transition-transform duration-200 hover:scale-[1.04] active:scale-[0.97] motion-reduce:transform-none"
         >
           {data.cta.text} <span aria-hidden="true">›</span>
         </a>

@@ -20,7 +20,14 @@
 // and the four FAQs that repeated the pillar (what is an agent, agent vs workflow, agent vs chatbot, which systems).
 // Definitions and agent-vs-chatbot/workflow explanations now live on the pillar; this page keeps build, permissions,
 // testing, connection, cost and engagement content. Every fact that remains is unchanged from the checked version.
+// 29 Dec 2026: positioned as the "hire a company to build it" page. The agent/chatbot/RPA comparison went (the pillar's
+// routing table owns it), "At a glance" and the six-part list were replaced by the services we offer, and an engineering
+// table, a run-log demonstration, cost levels, an estimate checklist and answers to the buyer questions were added.
+// Capabilities (frameworks, systems, retrieval, tracing) repeat only what /products/ai-agents-platforms/* already states.
+// Cost levels are relative on purpose: the owner's decision is not to publish prices.
+// 29 Dec 2026 (second pass): cost moved up, own control-test results added (public/downloads), link list cut, sources rechecked.
 import { ServiceContent } from '../type';
+import { COMPANY_FACTS } from '@/lib/company-facts';
 
 const IMG = '/images/services/ai-agent-development';
 
@@ -38,9 +45,18 @@ export const aiAgentDevelopment: ServiceContent = {
   template: 'pillar',
   faqSchema: true,
   ogImage: `${IMG}/og.webp`,
+  ogImageAlt: 'AI agent development services from Clickmasters: custom agents that work in your systems with human approval on risky steps',
+  schema: { serviceType: 'AI agent development', areaServed: ['United States', 'United Kingdom', 'Pakistan'] },
+  lastReviewed: '2026-12-29',
+  conversion: {
+    formIntro: 'No pitch. A free 30-minute call about one task: the steps, the systems it touches and whether an agent is the right tool at all.',
+    messagePlaceholder: 'Which task should the agent take on? e.g. enter emailed orders into our ERP (optional)',
+    barNote: 'Free 30-minute call about one task',
+    barText: 'Request an Estimate',
+  },
   title: 'AI Agent Development Services for Business | Clickmasters',
   metaDescription:
-    'AI agent development services: custom agents that read, decide and act in your CRM, inbox and help desk, with narrow access and approval on risky steps.',
+    'AI agent development services: we design, build, integrate and run custom agents in your CRM, inbox and ERP, with human approval and a scoped quote.',
   keywords:
     'ai agent development services, ai agent development company, custom ai agent development, agentic ai development services, ai agents for business automation, ai agents for business operations, ai agents for business applications, best ai agents for business automation, ai agent guardrails, human in the loop ai agent',
   sections: [
@@ -49,7 +65,7 @@ export const aiAgentDevelopment: ServiceContent = {
       type: 'hero',
       heading: 'AI Agent Development Services: Custom Agents With Human Approval',
       subheading:
-        'An AI agent is software that works towards a goal by deciding its next step and using tools, such as looking up a customer, drafting a reply or updating a record. Clickmasters builds agents for one clearly defined task, with access to only the tools that task needs, a person approving risky actions, and a log of every step.',
+        'We design, build and maintain custom AI agents that take one task off your team, such as entering emailed orders or triaging a shared inbox. Each agent works in your own systems, uses only the tools its task needs, and waits for a person before any risky step.',
       stats: [
         { label: 'WORKS IN', value: 'Your CRM, inbox, help desk and internal tools' },
         { label: 'ACCESS', value: 'Only the tools and data the task needs' },
@@ -57,32 +73,21 @@ export const aiAgentDevelopment: ServiceContent = {
         { label: 'START', value: 'Free audit before anything is built' },
       ],
       ctas: [
-        { text: 'Book a Free Automation Audit', link: '/free-automation-audit', primary: true },
-        { text: 'See all AI agents and assistants', link: '/services/ai-agents-and-assistants' },
-      ],
-    },
-
-    // ========== AT A GLANCE ==========
-    {
-      type: 'text',
-      eyebrow: 'At a glance',
-      tone: 'ink',
-      heading: 'AI Agent Development Services at a Glance',
-      content: [
-        '• **What we build:** agents that handle one task from start to finish inside the systems you already use, such as triaging a shared inbox, preparing orders from emailed purchase orders or updating leads in your CRM.\n• **When an agent is the right tool:** when a step needs judgment. Where every step can be written as a rule, [workflow automation](/services/ai-workflow-automation) is cheaper and more predictable, and we will say so.\n• **How risk is limited:** narrow tools, least-privilege access, human approval on payments, deletions and anything sent outside, and a log of every action.\n• **Where it fits:** one part of our [AI agents and assistants](/services/ai-agents-and-assistants) services. Start with a [free automation audit](/free-automation-audit).',
+        { text: 'Request a Project Estimate', link: '/free-automation-audit', primary: true },
+        { text: 'See what drives the cost', link: '#ai-agent-development-cost-four-levels-of-complexity' },
       ],
     },
 
     // ========== WHAT IT IS ==========
     {
       type: 'text',
-      eyebrow: 'What it is',
-      tone: 'paper',
-      heading: 'What AI Agent Development Services Include',
+      eyebrow: 'What you can hire us for',
+      tone: 'ink',
+      heading: 'What Our AI Agent Development Services Include',
       content: [
-        'Most of the work is not the AI model. It is deciding exactly what the agent may do, connecting it to your systems safely and proving it behaves on real cases. Whether it is called custom AI agent development or agentic AI development services, the work covers six parts:',
-        '• **Task and boundaries:** one task with a clear start, finish and list of things the agent must never do.\n• **Tools and integrations:** connections to your CRM, inbox, help desk, ERP or database through their APIs, or through MCP (Model Context Protocol) servers where they fit.\n• **Permissions:** separate credentials for the agent with the least access the task needs.\n• **Approvals and hand-over:** which actions wait for a person, who that person is, and how the case reaches them with full context.\n• **Testing:** a test set of real cases, including the awkward ones, run repeatedly.\n• **Logs and monitoring:** every tool call, approval and failure recorded, with cost per task.',
-        'If you are still working out what an agent is and which kind you need, start with our guide to [AI agents for business](/products/ai-agents-platforms), which compares the agents your staff already use, the ones built into your software and custom agents. This page is about building one.',
+        'An AI agent is software that works toward a goal by choosing its next step and using tools, such as looking up a customer or drafting a record. Most of the work is not the AI model. It is deciding exactly what the agent may do, connecting it to your systems safely and proving it behaves on real cases. You can bring us in for the whole build or for one part of it:',
+        '• **Custom AI agent development:** an agent for one task, built around your rules and systems, from design and build to launch.\n• **Agentic workflow automation:** a workflow that runs the fixed steps, with an agent handling only the step that needs judgment. If every step can be a rule, plain [workflow automation](/services/ai-workflow-automation) is cheaper.\n• **Agents on a platform you own:** set-up, permissions and testing for an agent in software you already license.\n• **Integrations and tools:** connections to your CRM, ERP, help desk, inbox or database through APIs, webhooks or MCP (Model Context Protocol) servers.\n• **Multi-agent designs:** several agents with separate roles, scoped only when one agent cannot do the job reliably. See [multi-agent systems](/products/ai-agents-platforms/multi-agent-systems).\n• **Review of an existing agent:** tests, logging, tighter permissions and documentation for a stalled pilot or an agent another team built.',
+        'Not sure an agent is what you need? Our [AI agents and assistants](/services/ai-agents-and-assistants) page compares agents with chatbots, voice agents and knowledge assistants.',
       ],
       figure: fig(
         'agent-anatomy',
@@ -92,31 +97,12 @@ export const aiAgentDevelopment: ServiceContent = {
       ),
     },
 
-    // ========== WHICH KIND OF AI ==========
-    {
-      type: 'grid',
-      eyebrow: 'Which kind of AI',
-      tone: 'ink',
-      heading: 'AI Agent, Chatbot, Knowledge Assistant, Workflow or RPA?',
-      subheading: 'We build all of these. An agent is the right one only when the next step changes from case to case.',
-      columns: ['Type', 'Choose it when'],
-      items: [
-        { title: 'AI chatbot', columns: ['Customers need answers and simple hand-offs. See [AI chatbot development](/services/ai-chatbots)'] },
-        { title: 'Knowledge assistant', columns: ['Staff need answers from policies, manuals or past work. See [AI knowledge assistants](/services/ai-knowledge-assistants)'] },
-        { title: 'Voice agent', columns: ['The work happens on the phone. See [AI voice agent development](/services/ai-voice-agents)'] },
-        { title: 'Workflow with an AI step', columns: ['Every step but one can be written as a rule. See [AI workflow automation services](/services/ai-workflow-automation)'] },
-        { title: 'Robotic process automation (RPA)', columns: ['A system has no API and the steps are fixed. See [processes suitable for RPA](/blog/processes-suitable-for-rpa)'] },
-        { title: 'AI agent', columns: ['The steps vary from case to case and need judgment, which is what this page covers'] },
-        { title: 'Multi-agent system', columns: ['One agent cannot reliably hold all the tools or roles. See [multi-agent systems](/products/ai-agents-platforms/multi-agent-systems)'] },
-      ],
-    },
-
     // ========== WHAT WE BUILD ==========
     {
       type: 'features',
       eyebrow: 'What we build',
-      tone: 'secondary',
-      heading: 'AI Agents for Business Operations We Build Most Often',
+      tone: 'paper',
+      heading: 'AI Agents for Business Operations: Six We Build',
       subheading:
         'AI agents for business processes work best on one task that is done often, follows known steps and has a person who owns the result. Most projects start there.',
       items: [
@@ -169,49 +155,56 @@ export const aiAgentDevelopment: ServiceContent = {
     {
       type: 'text',
       eyebrow: 'Worked example',
-      tone: 'ink',
+      tone: 'paper',
       heading: 'AI Agents for Business Applications: An Order Intake Example',
       content: [
         'Take a wholesale distributor that receives purchase orders by email from a few hundred trade customers, as PDFs, spreadsheets or typed emails, and two people spend their mornings keying them into the ERP.',
         '1. **Trigger:** a new email arrives in the orders inbox.\n2. **Read:** the agent identifies the customer, products, quantities and delivery date.\n3. **Look up:** it checks the customer\'s account, price list and product codes in the ERP. It has read access to these, and nothing else.\n4. **Draft:** it creates a draft sales order. It cannot confirm orders, change prices or email customers.\n5. **Exceptions:** an unknown product code, a price that differs from the price list or an order above an agreed value goes to the order desk with a one-line reason.\n6. **Approve and log:** a person confirms each draft in the ERP, and every step the agent took is in the log.',
         'The order desk now checks drafts and handles exceptions instead of typing. Similar patterns apply in [e-commerce](/industries/ai-automation-for-ecommerce) and [finance and accounting](/industries/ai-automation-for-finance-accounting). This example is an illustration, not a client case.',
       ],
-    },
-
-    // ========== GUARDRAILS ==========
-    {
-      type: 'text',
-      eyebrow: 'Guardrails',
-      tone: 'paper',
-      heading: 'What an Agent May Do: Permissions, Approvals and Limits',
-      content: [
-        'An agent\'s risk comes from what it can do, not from what it says. The OWASP Top 10 for LLM Applications 2026, published in August 2026, ranks this risk third as "Excessive Agency" (LLM03). OWASP\'s recommended controls are the ones we build with: limit the tools an agent may call "to only the minimum necessary", "require a human to approve high-impact actions", and "implement authorization in logic rather than relying on an LLM to decide if an action is allowed or not."',
-        'The most dangerous combination has a name. In June 2025 Simon Willison described the "lethal trifecta": an agent with "access to your private data", "exposure to untrusted content" and "the ability to externally communicate" can be tricked by a hidden instruction into sending your data out. So for every agent we decide:',
-        '• **Its own credentials,** with the least access its task needs, never a person\'s login or an admin key.\n• **Read, draft or act** for each tool. Most agents start with read and draft.\n• **Approval points** for payments, refunds, deletions, anything sent outside your company and anything above a value you set.\n• **Limits** on spend, volume, recipients and retries.\n• **No full trifecta without a person:** if an agent reads outside content and can reach private data, sending anything out needs approval.\n• **A stop switch and a full log** of every tool call with its inputs and result.',
+      visuals: [
+        {
+          kind: 'run-log',
+          title: 'Agent run log: one order with a price mismatch',
+          meta: ['Order PO-2217 (synthetic)', 'Trigger: email with PDF, 08:14', 'Status: waiting for the order desk'],
+          steps: [
+            { label: 'Read the purchase order', actor: 'AI', detail: 'Customer, delivery date and four order lines found in the PDF.', status: 'done' },
+            { label: 'Look up the customer and price list', actor: 'Tool: ERP, read only', detail: 'Customer matched. Lines 1, 2 and 4 agree with the price list.', status: 'done' },
+            { label: 'Check line 3', actor: 'Rules', detail: 'The order says 14.20 per unit and the price list says 15.60. The agent may not change prices, so the line is flagged.', status: 'review' },
+            { label: 'Create the draft sales order', actor: 'Tool: ERP, drafts only', detail: 'Draft saved with line 3 marked and the original email attached.', status: 'done' },
+            { label: 'Approve or correct', actor: 'Person', detail: 'The order desk sees the draft, the reason and the source line, then decides.', status: 'waiting' },
+          ],
+          note: 'What the order desk would see when the agent stops at a limit. All names, numbers and prices are invented.',
+        },
       ],
     },
 
-    // ========== TESTING ==========
+    // ========== COST ==========
     {
-      type: 'text',
-      eyebrow: 'Testing',
-      tone: 'secondary',
-      heading: 'How We Test AI Agents Before They Act',
-      content: [
-        'Agents do not always make the same choice twice, so one good run proves little. We collect real examples of the task, including the messy ones, and run each case several times. We check which tools the agent called and with what inputs, not just the result. The test set includes emails and documents that try to give the agent new instructions, and it runs again after every change to the model, the instructions or the tools.',
-        'For a checklist you can use with any builder, with pass marks set in advance, shadow mode and a go-live sign-off, see our [AI agent evaluation checklist](/blog/ai-agent-evaluation-checklist).',
+      type: 'grid',
+      eyebrow: 'Cost levels',
+      tone: 'paper',
+      heading: 'AI Agent Development Cost: Four Levels of Complexity',
+      subheading: 'Use these levels to judge the size of your project. They compare effort, lowest first. They are not packages or price bands.',
+      columns: ['Level', 'Typical scope', 'What adds to the cost'],
+      items: [
+        { title: 'Level 1: agent on a platform you own', columns: ['One task inside software you already license, or a workflow tool with an AI step', 'Set-up, permissions and testing. The platform\'s own usage charges continue after launch'] },
+        { title: 'Level 2: custom agent for one task', columns: ['One or two systems with clean APIs. The agent reads and drafts, and a person approves', 'Building the tools, a test set from your real cases, logging and the approval step'] },
+        { title: 'Level 3: agent across several systems', columns: ['Three or more systems, documents to search and records to change', 'More credentials and error handling, retrieval over your documents, and more testing because it can act'] },
+        { title: 'Level 4: enterprise or multi-agent system', columns: ['Several departments or cooperating agents, strict access rules and audit needs', 'Security review, single sign-on, hosting in your own cloud, more test cases per role and staged roll-out'] },
       ],
     },
-
-    // ========== ARCHITECTURE AND INTEGRATION ==========
     {
       type: 'text',
-      eyebrow: 'Architecture',
-      tone: 'paper',
-      heading: 'How We Connect AI Agents for Business Automation to Your Systems',
+      eyebrow: 'Your estimate',
+      tone: 'ink',
+      heading: 'What Your Budget Should Cover and How to Get an Estimate',
       content: [
-        'Every agent we build has a pinned model, narrow tools, a short memory, a workflow that runs the fixed steps, guardrails and logs. Many teams start with an assistant that only reads, then drafts, before any agent acts; our guide to an [AI assistant connected to company data](/blog/ai-assistant-connected-to-company-data) walks through those stages. Connecting the agent to your systems is where most of the engineering goes:',
-        '• **Scoped access.** Each connection gets its own OAuth client or API key with only the scopes it needs. Where a system offers an MCP server, we check it first: the MCP specification says authorization is "OPTIONAL" for MCP implementations.\n• **Checked inputs.** Every tool call is checked against a schema and your business rules before it reaches your system.\n• **Rate limits and safe retries.** Calls are queued near a system\'s API limit, and where the API supports it each write carries a unique request key, so a retry does not create a second order or payment.\n• **Errors become hand-overs.** A failed tool call goes to a person with the context, instead of looping.',
+        'We do not publish fixed prices, because projects differ too much in scope and risk. Every proposal ties the fee to concrete deliverables. Platform and AI usage are paid by you directly to each provider, so plan for the build and for running it:',
+        '• **Integrations:** a clean API is quick. Older systems, or slow access to them, can cost more than the agent itself.\n• **Model choice:** larger models cost more per task. We test whether a smaller one meets the same pass mark before you commit.\n• **Hosting and platform fees:** a low-code plan, or servers and storage in your own cloud account.\n• **Model usage after launch:** an agent calls the model several times per task, so we estimate usage per task in the proposal and measure it in testing. As an illustration, a task that makes five calls of 4,000 input and 400 output tokens each costs about $0.06 on Claude Sonnet 5.6 or $0.003 on Claude Haiku 5.5 at [Anthropic\'s list prices](https://platform.claude.com/docs/en/about-claude/pricing) on 29 December 2026. That is the model\'s charge only, not our fee.\n• **Maintenance:** re-testing when a model or connected system changes, reviewing logs and adjusting rules.\n• **Timeline:** system access, agreed pass marks, real examples and approvals usually set the pace, more than the AI work does.',
+        'To estimate your project, it helps to have:',
+        '• The task, and roughly how often it happens each week\n• The systems it touches, and whether each has an API\n• Five to ten real examples, including awkward ones (remove personal data first)\n• Which actions need a person\'s approval, and who that person is\n• Any security, hosting or legal requirements',
+        'Missing some of that is fine; the first call is where we work it out. [Request a project-specific estimate](/free-automation-audit). You get a plain answer on agent, workflow or neither, and a scoped proposal if there is a fit.',
       ],
     },
 
@@ -219,7 +212,7 @@ export const aiAgentDevelopment: ServiceContent = {
     {
       type: 'grid',
       eyebrow: 'Which route',
-      tone: 'ink',
+      tone: 'paper',
       heading: 'Choosing the Best AI Agents for Business Automation: Platform or Custom?',
       subheading: 'There is no single best agent. The best route is the simplest one that handles your real cases reliably, and you may already pay for a platform that can run agents.',
       columns: ['Route', 'Good fit when', 'Watch out for'],
@@ -271,14 +264,95 @@ export const aiAgentDevelopment: ServiceContent = {
       ),
     },
 
+    // ========== ENGINEERING ==========
+    {
+      type: 'grid',
+      eyebrow: 'Engineering',
+      tone: 'ink',
+      heading: 'AI Agent Architecture: How We Engineer Each Part',
+      subheading: 'The technical decisions behind an agent, and what each one means for the business that relies on it.',
+      columns: ['Part of the agent', 'How we build it', 'What it means for you'],
+      items: [
+        { title: 'Orchestration', columns: ['A workflow runs the fixed steps, and the model decides only where judgment is needed. One agent is the default.', 'Fewer places to go wrong and less model usage per task'] },
+        { title: 'Tool calling', columns: ['The model never touches your systems directly. It asks for a named tool with set inputs, and our code checks the request before running it.', 'A request outside the rules is refused before it reaches your CRM or ERP'] },
+        { title: 'Retrieval (RAG)', columns: ['The agent looks up the policy, price list or record that applies to each case and keeps a reference to the source.', 'Decisions rest on your current information, and a reviewer can check where they came from'] },
+        { title: 'Context and memory', columns: ['Each run receives only what the case needs. Anything kept between runs is stored on purpose, with a rule for deleting it. See [AI agent memory design](/blog/ai-agent-memory-persistent-context).', 'Less of your data exposed, and no surprises from old conversations'] },
+        { title: 'Models', columns: ['Models from OpenAI, Anthropic and Google, or open-source models, compared on your own test cases and pinned to a version.', 'You see quality against cost before choosing, and can switch later'] },
+        { title: 'Frameworks', columns: ['A low-code platform such as [n8n](/platforms/n8n-automation-services) where it is enough. Code with LangChain, LlamaIndex or a vendor agent SDK where it is not.', 'Your team can maintain what we hand over'] },
+        { title: 'Failure handling', columns: ['Time limits, retry limits and a fallback route. A failed step goes to a named person with the case so far, instead of looping.', 'Work is not lost or repeated when a system is down'] },
+        { title: 'Observability', columns: ['Every run is traced: the request, each decision, the tools called, what they returned and the cost.', 'You can answer "why did it do that?" for any case'] },
+      ],
+    },
+
+    // ========== ARCHITECTURE AND INTEGRATION ==========
+    {
+      type: 'text',
+      eyebrow: 'Integrations',
+      tone: 'paper',
+      heading: 'How We Connect AI Agents for Business Automation to Your Systems',
+      content: [
+        'We connect agents to CRMs such as Salesforce, HubSpot and Zoho, ERPs such as SAP, NetSuite and Oracle, internal APIs and databases, email, Slack, Microsoft Teams and help desks, wherever the system allows access. Many teams start with an assistant that only reads, then drafts, before any agent acts; our guide to an [AI assistant connected to company data](/blog/ai-assistant-connected-to-company-data) walks through those stages. Connecting the agent to your systems is where most of the engineering goes:',
+        '• **Scoped access.** Each connection gets its own OAuth client or API key with only the scopes it needs. Where a system offers an MCP server, we check it first: the MCP specification says authorization is "OPTIONAL" for MCP implementations.\n• **Checked inputs.** Every tool call is checked against a schema and your business rules before it reaches your system.\n• **Rate limits and safe retries.** Calls are queued near a system\'s API limit, and where the API supports it each write carries a unique request key, so a retry does not create a second order or payment.\n• **Systems without an API.** Older software may need [data and integration](/services/data-and-integration) work or [robotic process automation](/services/robotic-process-automation) first, and we check that before quoting.',
+      ],
+    },
+
+    // ========== GUARDRAILS ==========
+    {
+      type: 'text',
+      eyebrow: 'Guardrails',
+      tone: 'ink',
+      heading: 'What an Agent May Do: Permissions, Approvals and Limits',
+      content: [
+        'An agent\'s risk comes from what it can do, not from what it says. The OWASP Top 10 for LLM Applications 2026, published in August 2026, ranks this risk third as "Excessive Agency" (LLM03). OWASP\'s recommended controls are the ones we build with: limit the tools an agent may call "to only the minimum necessary", "require a human to approve high-impact actions", and "implement authorization in logic rather than relying on an LLM to decide if an action is allowed or not."',
+        'The most dangerous combination has a name. In June 2025 Simon Willison described the "lethal trifecta": an agent with "access to your private data", "exposure to untrusted content" and "the ability to externally communicate" can be tricked by a hidden instruction into sending your data out. So for every agent we decide:',
+        '• **Separate, least-privilege credentials:** the agent gets its own login with the least access its task needs, never a person\'s account or an admin key.\n• **Read, draft or act permission for each tool:** most agents start with read and draft.\n• **Human approval points:** payments, refunds, deletions, anything sent outside your company and anything above a value you set.\n• **Spending and volume limits:** caps on spend, number of actions, recipients and retries.\n• **Outside content and private data kept apart:** if an agent reads outside content and can reach private data, sending anything out needs approval.\n• **A stop switch and a full log:** you can pause the agent at any time, and every tool call is recorded with its inputs and result.',
+      ],
+    },
+
+    // ========== TESTING ==========
+    {
+      type: 'text',
+      eyebrow: 'Testing',
+      tone: 'paper',
+      heading: 'How We Test AI Agents Before They Act',
+      content: [
+        'Agents do not always make the same choice twice, so one good run proves little. We collect real examples of the task, including the messy ones, and run each case several times. We check which tools the agent called and with what inputs, not just the result. The test set includes emails and documents that try to give the agent new instructions, and it runs again after every change to the model, the instructions or the tools.',
+        'Failures become new test cases, and your team signs off the results before launch. For a checklist you can use with any builder, with pass marks set in advance, shadow mode and a go-live sign-off, see our [AI agent evaluation checklist](/blog/ai-agent-evaluation-checklist).',
+        'We also test the controls themselves, and the next section shows our own results. That test uses invented data and no AI model, so it shows that the limits hold whatever a model asks for. It does not show how well a model reads your orders; only your own examples can. You can [read and run the code](/downloads/order-agent-control-test.mjs.txt).',
+      ],
+    },
+
+    // ========== TEST RESULTS ==========
+    // Real output of public/downloads/order-agent-control-test.mjs.txt (run 29 Dec 2026, Node 24). If that file changes,
+    // run it again and copy the new figures here. It tests the control code with invented data, not a model or a client system.
+    {
+      type: 'grid',
+      eyebrow: 'Test results',
+      tone: 'paper',
+      heading: 'We Tested These Controls. Here Are the Results',
+      subheading:
+        'We built the control layer from the order example and sent it 20,000 generated requests in 500 runs, many of them hostile. No run broke a rule. Then we switched off one control at a time to confirm the test notices.',
+      columns: ['Control', 'What it stops', 'Runs that broke a rule without it'],
+      items: [
+        { title: 'Allowed tools only', columns: ['A hidden instruction to change a price', '367 of 500'] },
+        { title: 'Input checks', columns: ['Negative or part quantities saved to an order', '358 of 500'] },
+        { title: 'Human approval', columns: ['Orders confirmed or messages sent with nobody\'s approval', '344 of 500'] },
+        { title: 'Price check', columns: ['A wrong price reaching the order desk with no flag', '274 of 500'] },
+        { title: 'Call limit', columns: ['An agent stuck in a loop', '157 of 500'] },
+        { title: 'Customer match', columns: ['An order drafted for a different customer', '154 of 500'] },
+        { title: 'Duplicate check', columns: ['The same order drafted twice', '47 of 500'] },
+        { title: 'All seven controls on', columns: ['All of the above. The 12 hand-written cases also passed, including a system outage and a reused approval', '**0 of 500**'] },
+      ],
+    },
+
     // ========== PROCESS ==========
     {
       type: 'text',
       eyebrow: 'Our process',
-      tone: 'secondary',
+      tone: 'paper',
       heading: 'How We Build an AI Agent: Six Phases, Each With a Gate',
       content: [
-        'Discovery, design, development, testing, deployment and monitoring, and nothing moves on until its gate is met. Two gates matter most. Before building, you approve in writing the exact list of tools, what each may touch and which actions wait for a person. And before the agent acts on its own, it runs in draft-only or approval mode, so a person checks every decision while the log builds the evidence for widening it. The [AI agent development process](/products/ai-agents-platforms/ai-agent-development) page describes each stage and its deliverables. Timelines depend on the task and the systems, so they are set in your proposal.',
+        'Nothing moves on until its gate is met, and two gates matter most. Before building, you approve in writing the exact list of tools, what each may touch and which actions wait for a person. And before the agent acts on its own, it runs in draft-only or approval mode, so a person checks every decision while the log builds the evidence for widening it. The [AI agent development process](/products/ai-agents-platforms/ai-agent-development) page describes each stage and its deliverables. Your proposal sets the timeline.',
       ],
       figure: fig(
         'process-phases',
@@ -291,11 +365,11 @@ export const aiAgentDevelopment: ServiceContent = {
     {
       type: 'text',
       eyebrow: 'Risk & compliance',
-      tone: 'paper',
+      tone: 'ink',
       heading: 'AI Agent Security, Risk and Compliance',
       content: [
-        'An agent acts in your systems with your credentials, so its mistakes are your company\'s actions. Facts were checked on 12 December 2026, and we re-check them for every project.',
-        '• **Agent-specific attacks.** OWASP\'s Top 10 for Agentic Applications 2026 sets out a "Least-Agency" principle: "avoid unnecessary autonomy; deploying agentic behavior where it is not needed expands the attack surface without adding value."\n• **Decisions about people.** GDPR Article 22 gives people the right not to be subject to a decision "based solely on automated processing" with legal or similarly significant effects. Our agents prepare such decisions for a person; they do not make them.\n• **Your data and model training.** OpenAI says API data "isn\'t used for training our models, unless you have explicitly opted in", and Anthropic says it will not use inputs or outputs from its commercial products for training by default. We send the model only the data the task needs.\n• **Laws in your market.** If an agent could fall under the EU AI Act or a US state rule on automated decisions, we check the rules for that project with your legal adviser.',
+        'An agent acts in your systems with your credentials, so its mistakes are your company\'s actions. The sources below were last checked on 29 December 2026, and we check them again for every project.',
+        '• **Agent-specific attacks.** OWASP\'s Top 10 for Agentic Applications 2026 sets out a "Least-Agency" principle: "avoid unnecessary autonomy; deploying agentic behavior where it is not needed expands the attack surface without adding value."\n• **Decisions about people.** GDPR Article 22 gives people the right not to be subject to a decision "based solely on automated processing" with legal or similarly significant effects. Our agents prepare such decisions for a person; they do not make them.\n• **Your data and model training.** OpenAI says data sent to its API "is not used to train or improve OpenAI models (unless you explicitly opt in to share data with us)", and Anthropic says it will not use inputs or outputs from its commercial products for training by default. We send the model only the data the task needs.\n• **Laws in your market.** If an agent could fall under the EU AI Act or a US state rule on automated decisions, we check the rules for that project with your legal adviser.',
         'These controls reduce risk; they do not remove it, and none of this is legal advice. **Sources:** [OWASP LLM03:2026 Excessive Agency](https://genai.owasp.org/llm2026/llm032026-excessive-agency/), [OWASP Top 10 for Agentic Applications 2026 (PDF)](https://genai.owasp.org/download/52117/), [the lethal trifecta](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/), [MCP authorization](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization), [GDPR Article 22](https://gdpr-info.eu/art-22-gdpr/), [OpenAI: your data](https://developers.openai.com/api/docs/guides/your-data) and [Anthropic model training](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training).',
       ],
     },
@@ -304,7 +378,7 @@ export const aiAgentDevelopment: ServiceContent = {
     {
       type: 'text',
       eyebrow: 'After launch',
-      tone: 'ink',
+      tone: 'paper',
       heading: 'After Launch: Monitoring, Model Changes and Ownership',
       content: [
         'Your systems and the AI models change, so we review the measures that point to a fix: the share of tasks finished without a person, drafts a person changed or rejected, tool failures, how long approvals wait, and cost per task. Model versions are pinned, instructions are versioned, and a new version runs the full test set and goes live in approval mode first.',
@@ -312,32 +386,19 @@ export const aiAgentDevelopment: ServiceContent = {
       ],
     },
 
-    // ========== COST ==========
-    {
-      type: 'text',
-      eyebrow: 'Cost',
-      tone: 'secondary',
-      heading: 'What AI Agent Development Costs',
-      content: [
-        'We do not publish fixed prices, because one project is a single triage agent on a tidy inbox and another touches several systems with strict approval rules. Every proposal ties the fee to concrete deliverables, and platform and AI usage are paid by you directly to each provider. What moves the cost:',
-        '• **Number of systems and tools,** each with its own credentials, error handling and tests.\n• **How systems can be reached:** a clean API is quick; older systems may need integration or RPA first.\n• **Risk of the actions:** agents that change records need approval flows and more testing than read-and-draft agents.\n• **Variety of cases,** which sets the size of the test set.\n• **Platform or custom:** configuring a platform you already pay for costs less than a custom build, but limits what it can do.\n• **Running cost:** agents call the model several times per task, so usage per task is estimated in the proposal.',
-        'The [free automation audit](/free-automation-audit) tells you whether an agent, a workflow or neither is the right answer, and ends with a scoped proposal if there is a fit.',
-      ],
-    },
-
     // ========== WAYS TO WORK ==========
     {
       type: 'grid',
       eyebrow: 'Ways to work',
-      tone: 'ink',
+      tone: 'paper',
       heading: 'Ways to Work With Us on AI Agents',
       subheading: 'Every engagement starts with the free audit. Scope and terms are agreed per project.',
       columns: ['Engagement', 'What you get'],
       items: [
         { title: 'Free automation audit', columns: ['A review of the task, systems and real cases, with a plain answer on agent, workflow or neither'] },
         { title: 'One-task pilot', columns: ['An agent for one task in draft-only or approval mode, tested on your real cases'] },
-        { title: 'Platform agent set-up', columns: ['Tools, permissions, test set and roll-out for an agent on a platform you already license'] },
-        { title: 'Custom agent', columns: ['A custom agent across several systems, with its own tools, approvals, logging and documentation'] },
+        { title: 'Full build', columns: ['Tools, permissions, tests, launch and documentation, on a platform you license or as a custom agent'] },
+        { title: 'Monitoring and improvement', columns: ['Log reviews, re-testing on model or system changes and rule updates after launch, with scope and terms agreed per project'] },
         { title: 'Advisory only', columns: ['Task selection, permission design and a test set your team can build from. See [AI strategy and advisory](/services/ai-strategy-advisory)'] },
       ],
     },
@@ -349,30 +410,37 @@ export const aiAgentDevelopment: ServiceContent = {
       tone: 'paper',
       heading: 'When We Are Not the Right Fit',
       content: [
-        '• **You want a "fully autonomous" agent from day one.** We start in draft-only or approval mode and widen with evidence.\n• **The agent would need broad admin access.** We build with narrow, separate credentials.\n• **The task makes decisions about people.** Hiring, credit, insurance or benefit decisions without a person reviewing each one are not something we build.\n• **The process is not settled.** If the steps change every week, run them by hand first.\n• **You need a large multi-agent programme.** See [enterprise AI agents](/products/ai-agents-platforms/enterprise-ai-agents) for what that involves.',
+        '• **You want a "fully autonomous" agent from day one.** We start in draft-only or approval mode and widen with evidence.\n• **The agent would need broad admin access.** We build with narrow, separate credentials.\n• **The task makes decisions about people.** Hiring, credit, insurance or benefit decisions without a person reviewing each one are not something we build.\n• **The process is not settled.** If the steps change every week, run them by hand first.\n• **You need a large multi-agent program.** See [enterprise AI agents](/products/ai-agents-platforms/enterprise-ai-agents) for what that involves.',
       ],
     },
 
     // ========== CHOOSING A PARTNER ==========
     {
-      type: 'text',
+      type: 'grid',
       eyebrow: 'Choosing a partner',
-      tone: 'secondary',
+      tone: 'ink',
       heading: 'How to Choose an AI Agent Development Company',
-      content: [
-        'Whoever builds your agent, a good AI agent development company will answer these in writing before you sign:',
-        '1. **Which task, and what counts as done?**\n2. **What may the agent do,** and which actions wait for a person?\n3. **Whose credentials does it use?**\n4. **How is it tested,** on which real cases and against which pass marks?\n5. **What does each task cost to run?**\n6. **What happens when the model changes?**\n7. **What do you keep if you part ways?**',
+      subheading: 'Ask every company on your list these questions and get the answers in writing. Here are ours.',
+      columns: ['Question to ask', 'Our answer'],
+      items: [
+        { title: 'Which task, and what counts as done?', columns: ['One task, with pass marks written down before we build'] },
+        { title: 'What may the agent do without a person?', columns: ['Only the actions you approve in writing. It starts in draft-only or approval mode'] },
+        { title: 'Whose credentials does it use?', columns: ['Its own, with the least access the task needs'] },
+        { title: 'How is it tested?', columns: ['On your real cases, several runs each, including attempts to misuse it. Compare any supplier against our [AI agent evaluation checklist](/blog/ai-agent-evaluation-checklist)'] },
+        { title: 'What do we keep if we part ways?', columns: ['The code or configuration, instructions, test set and documentation we write for you, in accounts you own or control'] },
+        { title: 'Can we see how you work?', columns: ['Yes. Our published [AI receptionist and lead response design](/case-studies/ai-receptionist-lead-response-automation) shows the architecture, test method and pass thresholds. It is a reference design, not a client result. You can also run our [agent control test](/downloads/order-agent-control-test.mjs.txt) yourself'] },
+        { title: 'Who is behind the work?', columns: [`Clickmasters, founded in ${COMPANY_FACTS.foundingYear} and led by [${COMPANY_FACTS.founder.name}, ${COMPANY_FACTS.founder.jobTitle}](${COMPANY_FACTS.founder.profilePath}). The company has ${COMPANY_FACTS.projectsDeliveredText} across all its services, not only AI agents`] },
       ],
     },
 
     // ========== RELATED ==========
     {
       type: 'text',
-      eyebrow: 'Related',
-      tone: 'ink',
-      heading: 'Related Services and Guides',
+      eyebrow: 'Guides',
+      tone: 'paper',
+      heading: 'Guides to Read Before You Hire Anyone',
       content: [
-        '• **The wider service:** [AI agents and assistants](/services/ai-agents-and-assistants), [AI chatbot development](/services/ai-chatbots), [AI knowledge assistants](/services/ai-knowledge-assistants), [AI voice agent development](/services/ai-voice-agents) and [AI lead generation](/services/ai-lead-generation).\n• **When an agent is not the answer:** [AI workflow automation services](/services/ai-workflow-automation), [business process automation services](/services/business-process-automation), [robotic process automation](/services/robotic-process-automation) and [custom AI development](/services/custom-ai-development).\n• **Agent topics in depth:** [AI agents for business](/products/ai-agents-platforms), [AI agents](/solutions/ai-agents) and [autonomous AI agents](/products/ai-agents-platforms/autonomous-ai-agents).\n• **Platforms:** [n8n](/platforms/n8n-automation-services), [Make](/platforms/make-automation-services), [Zapier](/platforms/zapier-automation-services) and [HubSpot](/platforms/hubspot-automation-services) automation services.\n• **Guides:** [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation), [AI agents vs AI assistants](/blog/ai-agents-vs-ai-assistants), the [AI agent evaluation checklist](/blog/ai-agent-evaluation-checklist) and [AI agent memory design](/blog/ai-agent-memory-persistent-context).',
+        '• **Is it an agent at all?** [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) and [AI agents vs AI assistants](/blog/ai-agents-vs-ai-assistants).\n• **How will you test it?** The [AI agent evaluation checklist](/blog/ai-agent-evaluation-checklist).\n• **What types are there?** [AI agents for business](/products/ai-agents-platforms), [AI agent use cases](/solutions/ai-agents) and [autonomous AI agents](/products/ai-agents-platforms/autonomous-ai-agents).\n• **Need something else?** [Business process automation](/services/business-process-automation), [custom AI development](/services/custom-ai-development) or [HubSpot automation](/platforms/hubspot-automation-services).',
       ],
     },
 
@@ -387,19 +455,9 @@ export const aiAgentDevelopment: ServiceContent = {
             'Choosing one task and its boundaries, building tools that connect to your systems with narrow access, deciding which actions need approval, writing the instructions, building a test set of real cases, launching in draft-only or approval mode, and monitoring actions, overrides and cost after launch. You own what we write for you: the code or configuration, instructions, test set and documentation.',
         },
         {
-          title: 'What are the best AI agents for business automation?',
-          description:
-            'There is no single best one. For a task that lives inside one system, that software\'s built-in agent is usually the quickest option. For mostly fixed steps, a workflow with one AI step is cheaper and more predictable. A custom agent is worth building when the task crosses several systems or needs rules a platform cannot follow. Judge any option on your own real cases.',
-        },
-        {
           title: 'Can a person approve what the agent does?',
           description:
             'Yes, and we build that in from the start. You choose which actions wait for a person, for example payments, deletions, anything sent to a customer, or anything above a value. The person sees the proposed action, the reason and the source data, and can approve, change or reject it. Every decision is logged.',
-        },
-        {
-          title: 'How do you stop an agent doing something harmful?',
-          description:
-            'By limiting what it can do rather than trusting what it decides. Each tool does one job with its own narrow credentials, risky actions need approval, spending and volume have limits, and text from emails or documents is treated as data, not as instructions. We test with attempts to misuse it before launch.',
         },
         {
           title: 'How reliable are AI agents?',
@@ -409,12 +467,12 @@ export const aiAgentDevelopment: ServiceContent = {
         {
           title: 'Which AI models and frameworks do you use?',
           description:
-            'We choose per project from models by OpenAI, Anthropic and Google, and from frameworks and platforms that fit your systems and team, rather than a fixed stack. We avoid locking the agent to one model where we can, so it can be moved if prices, quality or terms change. The choice is written into the design for you to approve.',
+            'We choose per project from models by OpenAI, Anthropic and Google or open-source models, and from frameworks such as LangChain and LlamaIndex, vendor agent SDKs or a low-code platform such as n8n. We avoid locking the agent to one model where we can, so it can be moved if prices, quality or terms change. The choice is written into the design for you to approve.',
         },
         {
           title: 'How much does AI agent development cost?',
           description:
-            'Cost depends on the number of systems and tools, how they can be reached, how risky the actions are, how varied the cases are, and whether we configure a platform agent or build a custom one. We do not publish fixed prices. The free automation audit ends with a scoped proposal if there is a fit. Platform and model usage are paid by you.',
+            'It depends on the level of complexity. An agent set up on a platform you already own costs least, then a custom agent for one task, then one that works across several systems, and an enterprise or multi-agent system costs most. Integrations, risky actions and varied cases push it up. We do not publish fixed prices, so ask for an estimate for your task. You also pay providers directly for platform and model usage.',
         },
         {
           title: 'How long does it take to build an AI agent?',
@@ -436,7 +494,7 @@ export const aiAgentDevelopment: ServiceContent = {
       subheading:
         'Book a free automation audit. We look at the task, the systems it touches and real examples of the work, then tell you whether an agent, a plain workflow or neither is the right answer, and send a scoped proposal. There is no obligation to go further.',
       cta: {
-        text: 'Book a Free Automation Audit',
+        text: 'Request a Project Estimate',
         link: '/free-automation-audit',
         primary: true,
       },

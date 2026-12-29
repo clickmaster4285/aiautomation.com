@@ -4,6 +4,8 @@
 // pages. The 182 noindex for-<industry> pages are not rendered or serialized here (SEO ticket AIA-02/03:
 // the hub was 954 KB of HTML with ~200 long cards, measured 3 Dec 2026).
 import { Metadata } from 'next';
+import ConceptProjects from '@/components/projects/ConceptProjects';
+import { PROJECT_SLUGS } from '@/content/projects/data';
 import Link from 'next/link';
 import { canonicalPath, canonicalUrl } from '@/lib/canonical';
 import { withSocialDefaults } from '@/lib/seo';
@@ -190,6 +192,7 @@ export default function SolutionsPage() {
           )}
         </div>
       </Section>
+      <ConceptProjects slugs={PROJECT_SLUGS} />
     </>
   );
 }
