@@ -40,7 +40,6 @@ https://clickmastersaiautomation.com/blog/ai-voice-agent-cost
 https://clickmastersaiautomation.com/blog/how-to-scope-an-ai-project
 https://clickmastersaiautomation.com/blog/lead-qualification-questions
 https://clickmastersaiautomation.com/blog/n8n-vs-zapier-vs-make
-
 https://clickmastersaiautomation.com/blog/prepare-documents-for-ai-knowledge-base
 https://clickmastersaiautomation.com/blog/what-is-an-ai-automation-agency
 https://clickmastersaiautomation.com/blog/shared-inbox-automation
@@ -97,3 +96,6 @@ https://clickmastersaiautomation.com/blog/supplier-performance-scorecard-automat
 https://clickmastersaiautomation.com/blog/customer-remittance-advice-automation
 https://clickmastersaiautomation.com/blog/inventory-discrepancy-resolution-automation
 https://clickmastersaiautomation.com/blog/non-po-invoice-processing-automation
+https://clickmastersaiautomation.com/blog/1099-automation
+https://clickmastersaiautomation.com/blog/contract-renewal-management
+https://clickmastersaiautomation.com/blog/vendor-risk-monitoring-automation

@@ -108,7 +108,7 @@ function Block({ block }: { block: ArticleBlock }) {
                   {row.map((cell, c) =>
                     c === 0 ? (
                       <th key={c} scope="row" className="p-3 align-top font-semibold text-ink">
-                        {cell}
+                        <RichText text={cell} />
                       </th>
                     ) : (
                       <td key={c} className="p-3 align-top text-ink/80">

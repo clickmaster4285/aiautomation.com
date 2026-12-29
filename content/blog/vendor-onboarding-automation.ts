@@ -520,7 +520,7 @@ export const vendorOnboardingAutomation: BlogArticle = {
           type: 'list',
           items: [
             '**Expiry tracking:** certificates, insurance and licenses are re-requested before they expire and checked the same way as at onboarding.',
-            '**Reviews by risk tier:** higher-risk suppliers are reviewed again on a set schedule; lower-risk suppliers when something about them changes.',
+            '**Reviews by risk tier:** higher-risk suppliers are reviewed again on a set schedule; lower-risk suppliers when something about them changes. Our guide to [monitoring vendor risk after approval](/blog/vendor-risk-monitoring-automation) covers what to do when a warning arrives between reviews.',
             '**Changes go through the same gates:** a new legal name, address, owner or bank account is a controlled change, verified as it was at onboarding. Bank changes follow the call-back rules described above.',
             '**Dormant supplier report:** a monthly list of active suppliers with no purchase orders or payments in a period you choose, sent to each supplier’s owner to keep or close.',
           ],

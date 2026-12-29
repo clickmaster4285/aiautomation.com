@@ -1,0 +1,219 @@
+// What happens to a bot when the screen changes?  Clickmasters, 29 December 2026.
+//
+// Three bots type the same 20 orders into a small order-entry screen in a real Chrome browser, using real key presses and
+// mouse clicks. The screen is then changed in 12 ways and the bots, which are never told, do it again. Every order is judged by
+// what the application really stored, not by what the bot reports.
+//
+// Run it:  rename to rpa-screen-change-test.mjs, then  node rpa-screen-change-test.mjs  (Node 22 or later, Chrome installed).
+//          If Chrome is somewhere else, set CHROME_PATH. No packages, no internet and no real data. Takes well under a minute.
+//
+// The bots
+//   Recorded : clicks where the fields were when it was recorded, presses Tab between them, types, clicks where Save was.
+//   Named    : finds each field and the Save button by its internal name. Stops if one is missing. Does not look at the result.
+//   Checked  : finds fields by internal name, or by the label if the name is gone. Stops if the label is not the expected one.
+//              Reads every field back and compares the total on screen before saving. Tries again once if a field is wrong.
+//              After saving, looks for the application's own confirmation.
+//
+// Limits: we wrote the screen, the bots and the list of changes, so the totals describe this test and not real-world failure
+// rates. A web page stands in for a desktop application. Commercial RPA tools differ and can be set up to do these checks.
+import http from 'node:http';
+import os from 'node:os';
+import fs from 'node:fs';
+import path from 'node:path';
+import { spawn } from 'node:child_process';
+
+const CHANGES = [
+  ['none', 'No change'],
+  ['ids', 'Internal field names renamed by an upgrade'],
+  ['label', 'A label reworded: "Quantity" becomes "Qty ordered"'],
+  ['swap', 'Quantity and unit price swap places'],
+  ['extra', 'A new "Discount %" field appears before the price'],
+  ['draft', '"Save as draft" added where Save used to be'],
+  ['popup', 'A news pop-up covers the screen'],
+  ['slow', 'The form reloads once while the bot is typing'],
+  ['expire', 'The login expires after 10 orders'],
+  ['comma', 'Number format changes: 12.50 is now read as 1250'],
+  ['short', 'The product code field is cut to 6 characters'],
+  ['unit', 'The default unit changes from each to box of 10'],
+  ['currency', 'The default currency changes from USD to EUR'],
+];
+
+// ---------- the application ----------
+function application(change) {
+  const FIELDS = [['ref', 'Order reference'], ['customer', 'Customer code'], ['product', 'Product code'], ['qty', 'Quantity'], ['price', 'Unit price']];
+  const PRODUCTS = [];
+  for (let i = 0; i < 20; i++) PRODUCTS.push('P-' + (1000 + i), 'P-' + (1000 + i) + '-XL');
+  const db = (window.db = []);
+  let opened = 0, reloaded = false;
+  let f = FIELDS.map((x) => [...x]);
+  if (change === 'swap') f = [f[0], f[1], f[2], f[4], f[3]];
+  if (change === 'extra') f.splice(4, 0, ['discount', 'Discount %']);
+  if (change === 'label') f[3][1] = 'Qty ordered';
+  const id = (n) => (change === 'ids' ? 'fld_' + n + '_v2' : n);
+  const el = (n) => document.getElementById(id(n));
+  const num = (s) => {
+    s = s.trim();
+    if (change === 'comma') s = s.replace(/\./g, '').replace(',', '.');
+    return /^\d+(\.\d+)?$/.test(s) ? Number(s) : NaN;
+  };
+  const unit = change === 'unit' ? 10 : 1;
+  const total = () => num(el('qty').value) * unit * num(el('price').value) * (1 - (Number(el('discount')?.value) || 0) / 100);
+  const draw = (message) => {
+    if (change === 'expire' && opened > 10) {
+      document.body.innerHTML = '<h1>Your session has expired</h1><label>Password <input id="password" type="password"></label>';
+      return;
+    }
+    document.body.innerHTML = '<h1>New order</h1>' + f.map(([n, l]) => `<p><label for="${id(n)}">${l}</label><input id="${id(n)}" autocomplete="off" ${n === 'product' && change === 'short' ? 'maxlength="6"' : ''}></p>`).join('') +
+      `<p>Unit: ${unit === 10 ? 'Box of 10' : 'Each'} &nbsp; Currency: ${change === 'currency' ? 'EUR' : 'USD'}</p><p>Total: <b id="total">-</b></p><p>` +
+      (change === 'draft' ? '<button id="draft">Save as draft</button> ' : '') + `<button id="${id('save')}">Save</button></p><p id="message">${message || ''}</p>` +
+      (change === 'popup' ? '<div id="news" style="position:fixed;inset:0;background:#fffd">What is new in this version</div>' : '');
+    document.body.oninput = () => {
+      if (change === 'slow' && !reloaded && el('product').value) { reloaded = true; draw(message); return; }
+      const t = total(); el_total().textContent = Number.isFinite(t) ? t.toFixed(2) : '-';
+    };
+    const el_total = () => document.getElementById('total');
+    el('save').onclick = () => {
+      const v = Object.fromEntries(FIELDS.map(([n]) => [n, el(n).value.trim()]));
+      const qty = num(v.qty), price = num(v.price);
+      const bad = !v.ref ? 'Order reference is required' : !/^C-1\d\d$/.test(v.customer) ? 'Unknown customer' : !PRODUCTS.includes(v.product) ? 'Unknown product'
+        : !Number.isInteger(qty) || qty < 1 ? 'Quantity must be a whole number' : !(price > 0) ? 'Price is not valid' : '';
+      if (bad) { document.getElementById('message').textContent = bad; return; }
+      db.push({ ref: v.ref, customer: v.customer, product: v.product, qty, price, unit, currency: change === 'currency' ? 'EUR' : 'USD', discount: Number(el('discount')?.value) || 0 });
+      open('Saved ' + v.ref);
+    };
+    const d = document.getElementById('draft');
+    if (d) d.onclick = () => open('Draft kept');
+  };
+  const open = (window.openForm = (message) => {
+    opened++;
+    draw(message);
+    reloaded = false;
+  });
+  open('');
+}
+const page = (c) => `<!doctype html><meta charset="utf-8"><style>body{font:16px sans-serif;margin:20px}p{margin:8px 0}label{display:inline-block;width:160px}</style><body><script>(${application})(${JSON.stringify(c)})</script>`;
+
+// ---------- the orders: fixed list, the same on every run ----------
+let seed = 20261229;
+const rnd = (n) => ((seed = (seed * 1103515245 + 12345) % 2147483648), Math.floor((seed / 2147483648) * n));
+const ORDERS = Array.from({ length: 20 }, (_, i) => ({
+  ref: 'ORD-' + (5531 + i),
+  customer: 'C-' + (100 + rnd(100)),
+  product: 'P-' + (1000 + rnd(20)) + (i % 4 === 3 ? '-XL' : ''), // one order in four is for the XL version
+  qty: String(1 + rnd(40)),
+  price: i % 2 ? String(5 + rnd(90)) : (5 + rnd(90) + (1 + rnd(99)) / 100).toFixed(2), // half the prices have cents
+}));
+const NAMES = ['ref', 'customer', 'product', 'qty', 'price'];
+const LABELS = { ref: 'Order reference', customer: 'Customer code', product: 'Product code', qty: 'Quantity', price: 'Unit price' };
+
+// ---------- driving Chrome ----------
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const CHROME = [process.env.CHROME_PATH, 'C:/Program Files/Google/Chrome/Application/chrome.exe', '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/usr/bin/google-chrome', '/usr/bin/chromium'].find((p) => p && fs.existsSync(p));
+if (!CHROME) throw Error('Chrome not found. Set CHROME_PATH.');
+const server = http.createServer((q, r) => r.setHeader('content-type', 'text/html').end(page(q.url.slice(1)))).listen(0, '127.0.0.1');
+await new Promise((r) => server.once('listening', r));
+const base = `http://127.0.0.1:${server.address().port}/`;
+const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'rpa-test-'));
+const chrome = spawn(CHROME, ['--headless=new', '--remote-debugging-port=0', '--no-first-run', '--user-data-dir=' + profile, 'about:blank'], { stdio: 'ignore' });
+let port;
+for (let i = 0; i < 100 && !port; i++) { await sleep(100); try { port = fs.readFileSync(path.join(profile, 'DevToolsActivePort'), 'utf8').split('\n')[0]; } catch {} }
+
+async function tab() {
+  const t = await (await fetch(`http://127.0.0.1:${port}/json/new?about:blank`, { method: 'PUT' })).json();
+  const ws = new WebSocket(t.webSocketDebuggerUrl);
+  await new Promise((r) => (ws.onopen = r));
+  let n = 0;
+  const waiting = {};
+  ws.onmessage = (e) => { const m = JSON.parse(e.data); if (m.id) waiting[m.id](m.result); };
+  const send = (method, params = {}) => new Promise((r) => { waiting[++n] = r; ws.send(JSON.stringify({ id: n, method, params })); });
+  const run = async (code) => (await send('Runtime.evaluate', { expression: code, returnByValue: true })).result?.value;
+  await send('Emulation.setFocusEmulationEnabled', { enabled: true });
+  return {
+    run,
+    open: async (c) => { await send('Page.navigate', { url: base + c }); while (!(await run('!!window.openForm && document.body.innerHTML.length > 50'))) await sleep(20); },
+    click: async ([x, y]) => { for (const type of ['mousePressed', 'mouseReleased']) await send('Input.dispatchMouseEvent', { type, x, y, button: 'left', clickCount: 1 }); },
+    type: (text) => send('Input.insertText', { text }),
+    key: async (key, code, modifiers = 0, commands = []) => { for (const type of ['rawKeyDown', 'keyUp']) await send('Input.dispatchKeyEvent', { type, key, windowsVirtualKeyCode: code, modifiers, commands: type === 'rawKeyDown' ? commands : [] }); },
+    at: (id) => run(`(()=>{const e=document.getElementById(${JSON.stringify(id)});if(!e)return null;const b=e.getBoundingClientRect();return[b.x+b.width/2,b.y+b.height/2]})()`),
+  };
+}
+
+// ---------- the bots: each returns 'done' or 'stopped' ----------
+async function recorded(t, order, tape) {
+  await t.click(tape.ref);
+  for (const n of NAMES) { await t.type(order[n]); if (n !== 'price') await t.key('Tab', 9); }
+  await t.click(tape.save);
+  return 'done';
+}
+async function named(t, order) {
+  for (const n of NAMES) { const p = await t.at(n); if (!p) return 'stopped'; await t.click(p); await t.type(order[n]); }
+  const p = await t.at('save');
+  if (!p) return 'stopped';
+  await t.click(p);
+  return 'done';
+}
+async function checked(t, order) {
+  const find = (n) => t.run(`(()=>{const L=[...document.querySelectorAll('label')],w=${JSON.stringify(LABELS[n])};if(document.getElementById(${JSON.stringify(n)}))return L.find(l=>l.htmlFor===${JSON.stringify(n)})?.textContent===w?${JSON.stringify(n)}:null;return L.find(l=>l.textContent===w)?.htmlFor||null})()`);
+  const attempt = async () => {
+    const ids = {};
+    for (const n of NAMES) {
+      if (!(ids[n] = await find(n))) return null;
+      await t.click(await t.at(ids[n]));
+      await t.key('a', 65, 2, ['selectAll']);
+      await t.type(order[n]);
+    }
+    const seen = await t.run(`(${JSON.stringify(NAMES.map((n) => ids[n]))}).map(i=>document.getElementById(i)?.value).concat(document.getElementById('total')?.textContent)`);
+    return NAMES.every((n, i) => seen[i] === order[n]) && seen[5] === (order.qty * order.price).toFixed(2);
+  };
+  let ok = await attempt();
+  if (ok === false) { await sleep(100); ok = await attempt(); }
+  if (!ok) return 'stopped';
+  const save = (await t.at('save')) || (await t.run(`(()=>{const e=[...document.querySelectorAll('button')].find(b=>b.textContent==='Save');if(!e)return null;const b=e.getBoundingClientRect();return[b.x+b.width/2,b.y+b.height/2]})()`));
+  if (!save) return 'stopped';
+  await t.click(save);
+  return (await t.run(`document.getElementById('message')?.textContent`)) === 'Saved ' + order.ref ? 'done' : 'stopped';
+}
+
+// ---------- the test ----------
+async function trial(bot) {
+  const t = await tab();
+  await t.open('none');
+  const tape = { ref: await t.at('ref'), save: await t.at('save') }; // what the recorder saw on the day it was recorded
+  const rows = {};
+  for (const [c] of CHANGES) {
+    const r = (rows[c] = { right: 0, wrong: 0, missed: 0, stopped: 0 });
+    await t.open(c);
+    for (const o of ORDERS) {
+      const before = await t.run('db.length');
+      const says = await bot(t, o, tape);
+      const got = await t.run(`db.slice(${before})`);
+      const right = got.length === 1 && NAMES.every((n) => String(got[0][n]) === String(n === 'qty' || n === 'price' ? Number(o[n]) : o[n])) && got[0].unit === 1 && got[0].currency === 'USD' && got[0].discount === 0;
+      r[right ? 'right' : got.length ? 'wrong' : says === 'done' ? 'missed' : 'stopped']++;
+      if (!got.length) await t.run('openForm("")'); // the next order starts on a fresh form
+    }
+  }
+  return rows;
+}
+const started = Date.now();
+const bots = { Recorded: recorded, Named: named, Checked: checked };
+let results;
+try {
+  results = Object.fromEntries(await Promise.all(Object.entries(bots).map(async ([k, b]) => [k, await trial(b)])));
+} finally {
+  chrome.kill(); server.close();
+  await sleep(500);
+  try { fs.rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 }); } catch {}
+}
+const show = (r) => `${r.right} right, ${r.wrong} wrong, ${r.missed} missed, ${r.stopped} stopped`;
+for (const [c, text] of CHANGES) { console.log('\n' + text); for (const b in bots) console.log('  ' + b.padEnd(9), show(results[b][c])); }
+console.log(`\nAll ${CHANGES.length - 1} changes, ${ORDERS.length} orders each`);
+for (const b in bots) {
+  const s = { right: 0, wrong: 0, missed: 0, stopped: 0 };
+  for (const [c] of CHANGES.slice(1)) for (const k in s) s[k] += results[b][c][k];
+  console.log('  ' + b.padEnd(9), show(s));
+}
+console.log(`
+right   = stored correctly          wrong   = stored with a wrong value
+missed  = not stored, bot said done  stopped = not stored, bot said so
+Finished in ${((Date.now() - started) / 1000).toFixed(0)} seconds.`);
+process.exit(0);

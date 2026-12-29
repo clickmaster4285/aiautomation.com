@@ -146,6 +146,10 @@ seo: {
         href: "/services/ai-voice-agents"
       },
       {
+        anchor: "AI agent development services",
+        href: "/services/ai-agent-development"
+      },
+      {
         anchor: "AI lead generation",
         href: "/services/ai-lead-generation"
       },

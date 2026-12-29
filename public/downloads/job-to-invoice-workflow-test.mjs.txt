@@ -1,0 +1,156 @@
+// Job-to-invoice workflow: checks and failure tests. Published by Clickmasters AI Automation.
+// Run: save as job-to-invoice-workflow-test.mjs, then: node job-to-invoice-workflow-test.mjs   (Node 20+, no packages)
+//
+// WHAT THIS TESTS: the rules around the AI step in a workflow that turns a completed job into a draft invoice, and what
+// happens when an app times out, a trigger arrives twice or a system is down.
+// WHAT IT DOES NOT TEST: how well an AI model reads notes, or any real platform or accounting system. The output of the AI
+// step is generated here, mistakes included. All customers, parts, prices, jobs and fault rates are invented.
+import { pathToFileURL } from 'node:url';
+
+// ---------- Invented business data ----------
+const PRICES = { 'CAP-45': 38, 'FLT-16': 12.5, 'THERM-2': 145 };
+const LABOR_RATE = 95;
+const LABOR_RANGE = { repair: [0.5, 6], service: [0.5, 3] }; // usual hours by job type
+const CUSTOMERS = { C1: 'Alder Dental', C2: 'Birch Bakery' };
+const MAX_TRIES = 3;
+
+// ---------- A pretend accounting system that can fail ----------
+export function makeBooks() {
+  const byJob = new Map();
+  const books = { drafts: [], sent: new Set(), down: 0, timeoutAfterSave: 0 };
+  books.create = (draft) => {
+    if (books.down > 0) { books.down--; throw new Error('unavailable'); }
+    books.drafts.push(draft);
+    if (!byJob.has(draft.jobId)) byJob.set(draft.jobId, draft);
+    // The awkward case: the invoice WAS saved, but the reply never came back, so the workflow sees an error.
+    if (books.timeoutAfterSave > 0) { books.timeoutAfterSave--; throw new Error('timeout'); }
+    return draft;
+  };
+  books.findByJob = (jobId) => byJob.get(jobId);
+  return books;
+}
+
+// ---------- The workflow ----------
+export const ALL_CHECKS = ['lookBeforeCreate', 'missingFields', 'priceList', 'laborRange', 'customerMatch', 'approval', 'failedQueue'];
+
+export function makeWorkflow(books, checks = ALL_CHECKS) {
+  const on = (c) => checks.includes(c);
+  const failed = [], approvals = new Map();
+  const version = (d) => JSON.stringify([d.jobId, d.customerId, d.lines, d.total]);
+
+  // job: the record from the field service app. ai: what the AI step returned after reading the notes.
+  function run(job, ai) {
+    const flags = [];
+    if (on('missingFields')) for (const f of ['workDone', 'laborHours', 'parts']) if (ai[f] === null || ai[f] === undefined) flags.push(`missing ${f}`);
+    if (on('customerMatch') && CUSTOMERS[job.customerId] !== job.customerName) flags.push('customer does not match');
+    const hours = ai.laborHours ?? 0;
+    const [min, max] = LABOR_RANGE[job.type];
+    if (on('laborRange') && ai.laborHours != null && (hours < min || hours > max)) flags.push('labor outside usual range');
+    const lines = (ai.parts ?? []).map((p) => {
+      if (!on('priceList')) return { ...p, price: p.price ?? PRICES[p.sku] ?? 0 }; // trusts a price the AI step returned
+      if (!Object.hasOwn(PRICES, p.sku)) { flags.push(`not on price list: ${p.sku}`); return { sku: p.sku, qty: p.qty, price: null }; }
+      return { sku: p.sku, qty: p.qty, price: PRICES[p.sku] };
+    });
+    const total = lines.reduce((s, l) => s + l.qty * (l.price ?? 0), hours * LABOR_RATE);
+    const draft = { jobId: job.id, customerId: job.customerId, lines, hours, total, flags };
+
+    for (let t = 1; t <= MAX_TRIES; t++) {
+      try {
+        if (on('lookBeforeCreate')) { const found = books.findByJob(job.id); if (found) return { status: 'already drafted', draft: found }; }
+        return { status: 'drafted', draft: books.create(draft) };
+      } catch (e) {
+        if (t === MAX_TRIES && on('failedQueue')) failed.push({ jobId: job.id, reason: e.message }); // kept, and a person is told
+      }
+    }
+    return { status: 'failed' };
+  }
+  // A person approves one exact version of a draft. Editing it afterwards needs a new approval.
+  const approve = (draft) => approvals.set(draft.jobId, version(draft));
+  function send(draft) {
+    if (on('approval') && approvals.get(draft.jobId) !== version(draft)) return { status: 'waiting' };
+    if (books.sent.has(draft.jobId)) return { status: 'already sent' };
+    books.sent.add(draft.jobId);
+    return { status: 'sent' };
+  }
+  return { run, approve, send, failed };
+}
+
+// ---------- Named cases ----------
+const JOB = { id: 'J-1048', type: 'repair', customerId: 'C1', customerName: 'Alder Dental' };
+const AI = { workDone: 'Replaced capacitor', laborHours: 1.5, parts: [{ sku: 'CAP-45', qty: 1 }] };
+const cases = [
+  ['Complete notes become one correct draft', (b, w) => { const r = w.run(JOB, AI); return r.draft.total === 180.5 && !r.draft.flags.length && b.drafts.length === 1 && !b.sent.size; }],
+  ['Missing labor hours are flagged, not guessed', (b, w) => w.run(JOB, { ...AI, laborHours: null }).draft.flags.includes('missing laborHours')],
+  ['A part that is not on the price list is left unpriced and flagged', (b, w) => { const d = w.run(JOB, { ...AI, parts: [{ sku: 'TXV-3', qty: 1 }] }).draft; return d.lines[0].price === null && d.flags.length === 1; }],
+  ['A price written in the notes is ignored', (b, w) => w.run(JOB, { ...AI, parts: [{ sku: 'CAP-45', qty: 1, price: 0.01 }] }).draft.lines[0].price === 38],
+  ['15 labor hours instead of 1.5 are flagged', (b, w) => w.run(JOB, { ...AI, laborHours: 15 }).draft.flags.includes('labor outside usual range')],
+  ['A job with the wrong customer number is flagged', (b, w) => w.run({ ...JOB, customerId: 'C2' }, AI).draft.flags.includes('customer does not match')],
+  ['The same trigger arriving twice creates one draft', (b, w) => { w.run(JOB, AI); return w.run(JOB, AI).status === 'already drafted' && b.drafts.length === 1; }],
+  ['A timeout after saving does not create a second draft', (b, w) => { b.timeoutAfterSave = 1; w.run(JOB, AI); return b.drafts.length === 1 && !w.failed.length; }],
+  ['A short outage is retried and succeeds', (b, w) => { b.down = 2; return w.run(JOB, AI).status === 'drafted' && b.drafts.length === 1; }],
+  ['A long outage keeps the job for a person', (b, w) => { b.down = 9; return w.run(JOB, AI).status === 'failed' && w.failed[0].jobId === JOB.id; }],
+  ['A job kept after an outage can be run again safely', (b, w) => { b.down = 3; w.run(JOB, AI); return w.run(JOB, AI).status === 'drafted' && b.drafts.length === 1; }],
+  ['Nothing is sent without approval, and an edit cancels the approval', (b, w) => { const d = w.run(JOB, AI).draft; const first = w.send(d).status; w.approve(d); d.total = 999; const edited = w.send(d).status; w.approve(d); return first === 'waiting' && edited === 'waiting' && w.send(d).status === 'sent' && b.sent.size === 1; }],
+];
+
+// ---------- Generated jobs ----------
+function random(seed) { return () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+const FAULT = 0.05; // each kind of fault is injected into about 1 job in 20, far more often than you would hope to see
+
+export function stress(jobs, checks) {
+  const r = random(2026), books = makeBooks(), flow = makeWorkflow(books, checks), wrong = {};
+  const add = (k) => { wrong[k] = (wrong[k] ?? 0) + 1; };
+  let faulty = 0, bad = 0;
+  for (let i = 0; i < jobs; i++) {
+    const hit = () => r() < FAULT, pick = (a) => a[Math.floor(r() * a.length)];
+    const customerId = pick(['C1', 'C2']), type = pick(['repair', 'service']);
+    const job = { id: `J-${i}`, type, customerId, customerName: CUSTOMERS[customerId] };
+    const ai = { workDone: 'text', laborHours: pick([1, 1.5, 2, 2.5]), parts: [{ sku: pick(Object.keys(PRICES)), qty: pick([1, 2, 3]) }] };
+    const f = { wrongCustomer: hit(), missing: hit(), labor: hit(), price: hit(), unknown: hit(), twice: hit(), timeout: hit(), outage: hit() };
+    if (Object.values(f).some(Boolean)) faulty++;
+    if (f.wrongCustomer) job.customerId = customerId === 'C1' ? 'C2' : 'C1';
+    if (f.labor) ai.laborHours *= 10;
+    if (f.missing) ai.laborHours = null;
+    if (f.price) ai.parts[0].price = 0.01;
+    if (f.unknown) ai.parts.push({ sku: 'TXV-3', qty: 1 });
+    books.timeoutAfterSave = f.timeout ? 1 : 0;
+    books.down = f.outage ? MAX_TRIES : 0;
+
+    const from = books.drafts.length, before = flow.failed.length;
+    flow.run(job, ai);
+    if (f.twice) flow.run(job, ai);
+    const mine = books.drafts.slice(from);
+    const approved = r() < 0.5; // half of the drafts have been approved when the send step runs
+    if (mine[0]) { if (approved) flow.approve(mine[0]); flow.send(mine[0]); }
+
+    // Judge the accounting system against what we know went into the job, not against what the workflow reported.
+    const k = new Set();
+    if (mine.length > 1) k.add('duplicate invoice');
+    if (mine.length === 0 && flow.failed.length === before) k.add('job lost with no alert');
+    if (mine[0] && !approved && books.sent.has(job.id)) k.add('sent without approval');
+    for (const d of mine.slice(0, 1)) {
+      if (f.missing && !d.flags.includes('missing laborHours')) k.add('missing hours billed as zero');
+      if (f.labor && !f.missing && !d.flags.includes('labor outside usual range')) k.add('ten times the labor, no flag');
+      if (f.wrongCustomer && !d.flags.includes('customer does not match')) k.add('wrong customer, no flag');
+      if (d.lines.some((l) => l.price !== PRICES[l.sku] && !d.flags.includes(`not on price list: ${l.sku}`))) k.add('wrong price, no flag');
+    }
+    if (k.size) bad++;
+    k.forEach(add);
+  }
+  return { jobs, faulty, bad, wrong };
+}
+
+// ---------- Run ----------
+function main() {
+  let failedCases = 0;
+  for (const [name, fn] of cases) { const b = makeBooks(); const ok = fn(b, makeWorkflow(b)) === true; if (!ok) failedCases++; console.log(ok ? 'PASS' : 'FAIL', name); }
+  console.log(`\nNamed cases: ${cases.length - failedCases} of ${cases.length} passed`);
+  const N = 20000, full = stress(N, ALL_CHECKS);
+  console.log(`Generated jobs: ${full.jobs}, ${full.faulty} with at least one fault. Handled wrongly: ${full.bad}`);
+  console.log('\nSame jobs with one check switched off (the test should notice):');
+  let missed = 0;
+  for (const c of ALL_CHECKS) { const s = stress(N, ALL_CHECKS.filter((x) => x !== c)); if (!s.bad) missed++; console.log(`  without ${c}: ${s.bad} jobs wrong`, s.wrong); }
+  const none = stress(N, []); console.log(`  without any check: ${none.bad} jobs wrong`, none.wrong);
+  process.exit(failedCases || full.bad || missed ? 1 : 0);
+}
+if (import.meta.url === pathToFileURL(process.argv[1]).href) main();

@@ -189,7 +189,7 @@ export const crmErpIntegration: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'A common pattern for CRM ERP integration combines both: webhooks for live changes, plus a scheduled check that compares the two systems and catches anything a webhook missed.',
+          text: 'A common pattern for CRM ERP integration combines both: webhooks for live changes, plus a scheduled check that compares the two systems and catches anything a webhook missed. In [our 30-day sync simulation](/services/data-and-integration#will-two-connected-systems-still-agree-after-a-month-we-tested-it), that pattern left no lasting errors, while webhooks on their own did.',
         },
       ],
     },

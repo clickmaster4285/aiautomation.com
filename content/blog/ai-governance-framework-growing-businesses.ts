@@ -301,7 +301,7 @@ export const aiGovernanceFramework: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'A SOC 2 report, for example, is an independent examination of controls relevant to security, availability, processing integrity, confidentiality or privacy. Ask for the report rather than the badge, and read which services it covers, which period it covers and any exceptions the auditor found. A report on a different product or an old period tells you little.',
+          text: 'A SOC 2 report, for example, is an independent examination of controls relevant to security, availability, processing integrity, confidentiality or privacy. Ask for the report rather than the badge, and read which services it covers, which period it covers and any exceptions the auditor found. A report on a different product or an old period tells you little. After approval, [ongoing vendor monitoring](/blog/vendor-risk-monitoring-automation) tells you when that evidence is out of date.',
         },
       ],
     },

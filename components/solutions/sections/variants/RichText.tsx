@@ -21,7 +21,9 @@ export function RichText({ text, linkClassName }: { text?: string | null; linkCl
       // The page's primary keyword: bold, same colour as the surrounding text.
       nodes.push(<strong key={key++} className="font-bold text-inherit">{tok.slice(2, -2)}</strong>);
     } else if (tok.startsWith('**')) {
-      nodes.push(<strong key={key++} className="font-semibold text-inherit">{tok.slice(2, -2).trim()}</strong>);
+      // Bold text may itself hold a link: **[text](/path):**
+      const inner = tok.slice(2, -2).trim();
+      nodes.push(<strong key={key++} className="font-semibold text-inherit">{inner.includes('](') ? <RichText text={inner} linkClassName={linkClassName} /> : inner}</strong>);
       // Copy often has "**Title**description" with no space; add one.
       const next = text[start + tok.length];
       if (next && /[A-Za-z0-9]/.test(next)) nodes.push(' ');

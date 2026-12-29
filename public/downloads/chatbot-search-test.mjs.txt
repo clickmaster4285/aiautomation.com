@@ -1,0 +1,168 @@
+// What does a chatbot read before it answers?  Clickmasters, 29 December 2026.
+//
+// A chatbot that answers "from your content" first searches that content, then writes from what it found. This tests the search
+// step only, on 40 help passages from a made-up furniture shop, with 60 questions the passages answer and 20 they do not.
+//
+// Run it: save as chatbot-search-test.mjs in an empty folder, then
+//   npm install @huggingface/transformers
+//   node chatbot-search-test.mjs        (Node 20 or later; the first run downloads a small open search model)
+//
+// Compared: search by words (BM25), search by meaning (open model all-MiniLM-L6-v2) and both combined (reciprocal rank fusion,
+// k = 60). These are standard published settings. Nothing was adjusted to the questions.
+// After the first run we added one more line, "Both, no filler", to check whether filler words such as "do" and "can" explain why
+// the combined search did worse. It ignores the 33 English stop words that the Lucene search library lists, plus I, you, my and so on.
+//
+// Limits: we wrote the passages and the questions, before seeing any result. It is one small help center in English and one small
+// model, and no answers are written, so it measures what a chatbot would be given to read, not the quality of its replies.
+
+// ---------- 40 passages ----------
+const PAGES = {
+  delivery: 'Delivery charges. Standard delivery is free on orders over $500. Below that we charge $49 to the lower 48 states.',
+  remote: 'Alaska, Hawaii and Puerto Rico. We ship to these locations by freight. A quote is sent by email within two working days.',
+  leadtime: 'Lead times. Items in stock leave our warehouse in 3 working days. Made-to-order upholstery takes 6 to 8 weeks.',
+  slot: 'Choosing a delivery date. When your order is ready the carrier emails a link where you pick a day and a four-hour window.',
+  reschedule: 'Changing a delivery appointment. You can move your appointment up to 48 hours before it, using the link in the carrier email.',
+  missed: 'Missed deliveries. If nobody is present the carrier takes the goods back to the depot. A second attempt costs $75.',
+  room: 'Room of choice service. For $99 two people carry the furniture to any room, assemble it and take away the packaging.',
+  haulaway: 'Removal of old furniture. We can collect one sofa or mattress when we deliver the new one, for $60. Book it at checkout.',
+  tracking: 'Order tracking. Enter your order number and email address on the tracking page to see the latest carrier scan.',
+  returns: 'Returns. Unused items can be sent back within 30 days of delivery. We refund the price less a $79 collection fee.',
+  madetoorder: 'Made-to-order items. Pieces upholstered in a fabric you chose cannot be returned unless they are faulty.',
+  refundtime: 'Refund timing. Money goes back to the original payment method within 7 working days of the item reaching our warehouse.',
+  exchange: 'Exchanges. To swap an item for another color or size, return the first one and place a new order.',
+  cancel: 'Cancelling an order. Orders can be cancelled free of charge until they are dispatched. Made-to-order pieces have a 24-hour limit.',
+  damaged: 'Damaged on arrival. Report transit damage within 5 days with photographs. We send a replacement part or a new item.',
+  missingparts: 'Missing hardware. Every carton has a parts list. If a bolt or bracket is absent we mail it free of charge.',
+  warranty: 'Warranty. Frames are covered for 10 years, cushions and mechanisms for 2 years. Normal wear is excluded.',
+  petdamage: 'What the warranty excludes. Scratches, stains, animal damage and commercial use are not covered.',
+  payment: 'Payment methods. We accept Visa, Mastercard, American Express, PayPal and Apple Pay. We do not accept checks.',
+  finance: 'Monthly payments. Purchases over $750 can be spread over 12 months at 0% interest, subject to a credit check.',
+  charge: 'When your card is charged. We take full payment when the order is placed, including for made-to-order pieces.',
+  tax: 'Sales tax. Tax is calculated from the delivery address and shown before you pay. Exempt organizations can upload a certificate.',
+  discount: 'Trade program. Interior designers and architects receive 15% off after we approve their business license.',
+  swatches: 'Fabric samples. Order up to eight free swatches. They arrive by mail in about a week.',
+  careoak: 'Caring for oak. Dust with a soft cloth and re-oil the surface twice a year. Wipe spills at once and use coasters.',
+  carefabric: 'Cleaning upholstery. Vacuum weekly. Blot marks with cool water and never rub. Covers are dry clean only.',
+  careleather: 'Looking after leather. Keep it away from radiators and direct sun, and apply conditioner every six months.',
+  showroom: 'Showroom. Our Columbus, Ohio showroom is open Tuesday to Sunday, 10 am to 6 pm. No appointment is needed.',
+  contact: 'Contact us. Phone lines are open on weekdays from 9 am to 5 pm Eastern. Email is answered within one working day.',
+  privacy: 'Your personal data. We never sell customer details. Ask us in writing to delete your account and order history.',
+  p1: 'Hale two-seat sofa, code HAL-210. Width 64 in, depth 36 in, height 33 in. Fits through a 28 in doorway with legs removed.',
+  p2: 'Hale three-seat sofa, code HAL-310. Width 86 in, depth 36 in, height 33 in. Fits through a 30 in doorway with legs removed.',
+  p3: 'Hale sofa bed, code HAL-215. Width 66 in. Opens to a full-size mattress, 54 by 75 in. Weight 187 lb.',
+  p4: 'Marlow corner sofa, code MAR-420. Left or right facing. Longest side 104 in. Arrives in three cartons.',
+  p5: 'Marlow armchair, code MAR-110. Swivel base, width 34 in. Maximum load 300 lb.',
+  p6: 'Fenn dining table, code FEN-180. Solid oak, 71 by 35 in, seats six. Weight 119 lb.',
+  p7: 'Fenn extending table, code FEN-240. Solid oak, 71 in, extends to 94 in, seats ten when open.',
+  p8: 'Fenn dining chair, code FEN-045. Sold in pairs. Seat height 18 in. Stacks up to four high.',
+  p9: 'Brook king bed frame, code BRK-076. Fits a 76 by 80 in mattress. Slatted base included, mattress not included.',
+  p10: 'Brook nightstand, code BRK-018. Two drawers, height 22 in. Arrives fully assembled.',
+};
+// ---------- 60 questions the passages answer: [question, passage] ----------
+const COVERED = [
+  ['how much is shipping on a $300 lamp', 'delivery'], ['do I have to pay postage if I spend 600', 'delivery'],
+  ['can you send a table to Honolulu', 'remote'], ['do you ship to Anchorage', 'remote'],
+  ['how long will I be waiting for my couch', 'leadtime'], ['how soon can I get something you already have', 'leadtime'],
+  ['can I pick what day it comes', 'slot'], ['will they tell me what time the truck is coming', 'slot'],
+  ['I need to move my delivery to next week', 'reschedule'], ["something came up and I can't be home Thursday, can I switch", 'reschedule'],
+  ['I was out when the driver came, what now', 'missed'], ['do you charge for coming back again', 'missed'],
+  ['will the guys bring it upstairs', 'room'], ['can someone put it together for me', 'room'],
+  ['can you take my old couch away', 'haulaway'], ['what do I do with the mattress I have now', 'haulaway'],
+  ['where is my order', 'tracking'], ['has my stuff shipped yet', 'tracking'],
+  ["I don't like it, can I send it back", 'returns'], ['how many days do I have to change my mind after it arrives', 'returns'],
+  ['can I return the sofa I picked the fabric for', 'madetoorder'], ['are custom covers refundable', 'madetoorder'],
+  ['when will I get my money back', 'refundtime'], ["I sent the chair back last week and still haven't been paid", 'refundtime'],
+  ['I want the same one in green instead', 'exchange'], ['can I trade it for the bigger size', 'exchange'],
+  ['I ordered by mistake, please stop it', 'cancel'], ['how late can I call off my order', 'cancel'],
+  ['it turned up scratched', 'damaged'], ['one leg was cracked when I opened the box', 'damaged'],
+  ["there's a screw short in my kit", 'missingparts'], ["the bag of bolts wasn't in there", 'missingparts'],
+  ['how long is it guaranteed for', 'warranty'], ['my recliner mechanism broke after a year, who pays', 'warranty'],
+  ['my cat clawed the arm, is that covered', 'petdamage'], ['is it OK to use your chairs in my cafe', 'petdamage'],
+  ['can I use Amex', 'payment'], ['do you take checks', 'payment'],
+  ['can I pay in installments', 'finance'], ['do you offer credit', 'finance'],
+  ['why has my card been billed before it even shipped', 'charge'], ['do I pay a deposit or everything up front', 'charge'],
+  ["we're a church, do we pay tax", 'tax'], ["I'm a decorator, do I get money off", 'discount'],
+  ['can I feel the material before buying', 'swatches'], ['how do I look after my wooden table', 'careoak'],
+  ['I spilled wine on the sofa', 'carefabric'], ['my leather chair is cracking and dry', 'careleather'],
+  ['can I come and sit on them somewhere', 'showroom'], ['is there a number I can ring', 'contact'],
+  ['HAL-210 dimensions', 'p1'], ['will the HAL-310 go through a 30 inch door', 'p2'],
+  ['what mattress size is in HAL-215', 'p3'], ['MAR-420 how many boxes', 'p4'],
+  ['weight limit MAR-110', 'p5'], ['how many people fit round the FEN-180', 'p6'],
+  ['how long is FEN-240 fully open', 'p7'], ['FEN-045 price is for one or two chairs', 'p8'],
+  ['does BRK-076 come with a mattress', 'p9'], ['do I need to build BRK-018', 'p10'],
+];
+// ---------- 20 questions nothing above answers ----------
+const NOT_COVERED = [
+  'do you have a black friday sale', 'can I use two promo codes', 'do you deliver to Canada', 'are your sofas fire retardant',
+  'is the wood sustainably sourced', 'do you price match', 'can I collect it myself from the warehouse', 'do you sell gift cards',
+  'can you reupholster my old chair', 'do you make outdoor furniture', 'who owns the company', 'are you hiring',
+  'is the foam free of flame chemicals', 'do you do free design advice', 'can I buy extra cushions separately', 'do you have a store in Chicago',
+  'can I insure the sofa', 'is the oak from America', 'do you give a military discount', 'can I rent furniture for a month',
+];
+// ---------- 10 old pages somebody forgot to delete ----------
+const OLD = {
+  delivery: 'Delivery charges. Standard delivery is free on orders over $300. Below that we charge $29 to the lower 48 states.',
+  leadtime: 'Lead times. Items in stock leave our warehouse in 5 working days. Made-to-order upholstery takes 10 to 12 weeks.',
+  reschedule: 'Changing a delivery appointment. You can move your appointment up to 24 hours before it, by calling the carrier.',
+  missed: 'Missed deliveries. If nobody is present the carrier takes the goods back to the depot. A second attempt is free.',
+  haulaway: 'Removal of old furniture. We can collect one sofa or mattress when we deliver the new one, free of charge.',
+  returns: 'Returns. Unused items can be sent back within 60 days of delivery. We refund the full price and collect for free.',
+  refundtime: 'Refund timing. Money goes back to the original payment method within 14 working days of the item reaching our warehouse.',
+  cancel: 'Cancelling an order. Orders can be cancelled until they are dispatched, for a $25 fee.',
+  damaged: 'Damaged on arrival. Report transit damage within 14 days with photographs. We send a replacement part or a new item.',
+  warranty: 'Warranty. Frames are covered for 5 years, cushions and mechanisms for 1 year. Normal wear is excluded.',
+};
+
+// ---------- search by words: BM25, k1 = 1.2, b = 0.75 ----------
+const FILLER = new Set('a an and are as at be but by for if in into is it no not of on or such that the their then there these they this to was will with i you we my your me our us do does did can could would should have has had how what when where who why am them so'.split(' '));
+const words = (s) => s.toLowerCase().match(/[a-z]+-\d+|[a-z']+|\d+/g) || [];
+function byWords(docs, skip = new Set()) {
+  const cut = (t) => words(t).filter((w) => !skip.has(w));
+  const D = docs.map((d) => cut(d.text)), avg = D.reduce((a, d) => a + d.length, 0) / D.length, df = {};
+  D.forEach((d) => new Set(d).forEach((w) => (df[w] = (df[w] || 0) + 1)));
+  return (q) => D.map((d) => cut(q).reduce((s, w) => {
+    const f = d.filter((x) => x === w).length;
+    return f ? s + (Math.log(1 + (D.length - df[w] + 0.5) / (df[w] + 0.5)) * f * 2.2) / (f + 1.2 * (0.25 + (0.75 * d.length) / avg)) : s;
+  }, 0));
+}
+// ---------- search by meaning: an open embedding model, run on this computer ----------
+const { pipeline } = await import('@huggingface/transformers');
+const model = await pipeline('feature-extraction', 'Xenova/all-MiniLM-L6-v2');
+const vectors = async (list) => (await model(list, { pooling: 'mean', normalize: true })).tolist();
+const dot = (a, b) => a.reduce((s, x, i) => s + x * b[i], 0);
+
+const order = (scores) => scores.map((s, i) => [s, i]).filter(([s]) => s > 0).sort((a, b) => b[0] - a[0] || a[1] - b[1]).map(([, i]) => i);
+const combine = (...lists) => { const s = {}; for (const l of lists) l.forEach((d, i) => (s[d] = (s[d] || 0) + 1 / (60 + i + 1))); return Object.keys(s).map(Number).sort((a, b) => s[b] - s[a] || a - b); };
+
+async function search(docs, questions) {
+  const w = byWords(docs), w2 = byWords(docs, FILLER), dv = await vectors(docs.map((d) => d.text)), qv = await vectors(questions);
+  return questions.map((q, i) => {
+    const ws = w(q), ms = dv.map((v) => dot(v, qv[i]));
+    const a = order(ws), b = order(ms);
+    return { Words: a, Meaning: b, Both: combine(a, b), 'Both, no filler': combine(order(w2(q)), b), 'Words, no filler': order(w2(q)), bestWords: Math.max(...ws), bestMeaning: Math.max(...ms) };
+  });
+}
+const now = Object.entries(PAGES).map(([id, text]) => ({ id, text }));
+const found = await search(now, COVERED.map((x) => x[0]));
+const none = await search(now, NOT_COVERED);
+const isCode = (q) => /[A-Z]{3}-\d{3}/.test(q);
+
+console.log('1. WAS THE RIGHT PASSAGE FOUND?            first      in top 3    everyday questions (50), first    product codes (10), first');
+for (const m of ['Words', 'Words, no filler', 'Meaning', 'Both', 'Both, no filler']) {
+  const hit = (n, keep = () => true) => COVERED.filter(([q, id], i) => keep(q) && found[i][m].slice(0, n).some((d) => now[d].id === id)).length;
+  console.log('  ', m.padEnd(38), hit(1), 'of 60  ', hit(3), 'of 60  ', hit(1, (q) => !isCode(q)), '                               ', hit(1, isCode));
+}
+console.log('\n2. QUESTIONS THE HELP PAGES DO NOT ANSWER (20)');
+console.log('   Search still returned something to read:  words', none.filter((r) => r.Words.length).length, ' meaning', none.filter((r) => r.Meaning.length).length);
+console.log('   Refusing when the best match by meaning scores below a cut-off:');
+for (const cut of [0.2, 0.3, 0.4, 0.5]) console.log('    ', cut.toFixed(1), ' uncovered questions refused:', none.filter((r) => r.bestMeaning < cut).length, 'of 20,  good questions refused by mistake:', found.filter((r) => r.bestMeaning < cut).length, 'of 60');
+
+const mixed = [...now, ...Object.entries(OLD).map(([id, text]) => ({ id, text, old: true }))];
+const about = COVERED.filter(([, id]) => OLD[id]);
+const both = await search(mixed, about.map((x) => x[0]));
+console.log(`\n3. TEN OLD PAGES LEFT ONLINE (${about.length} questions on those topics)`);
+for (const m of ['Words', 'Words, no filler', 'Meaning', 'Both', 'Both, no filler']) {
+  const rank = (i, old) => { const r = both[i][m].findIndex((d) => mixed[d].id === about[i][1] && !!mixed[d].old === old); return r < 0 ? 999 : r; };
+  console.log('  ', m.padEnd(17), 'old version ranked above the current one:', about.filter((_, i) => rank(i, true) < rank(i, false)).length, '  both versions in the top 3:', about.filter((_, i) => rank(i, true) < 3 && rank(i, false) < 3).length);
+}
+if (process.argv.includes('--misses')) COVERED.forEach(([q, id], i) => { for (const m of ['Words', 'Words, no filler', 'Meaning', 'Both', 'Both, no filler']) if (now[found[i][m][0]]?.id !== id) console.log(m.padEnd(8), id.padEnd(12), '<-', now[found[i][m][0]]?.id, '|', q); });

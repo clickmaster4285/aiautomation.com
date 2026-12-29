@@ -215,7 +215,7 @@ export const processesSuitableForRpa: BlogArticle = {
             '**It happens rarely.** A task done a few times a month seldom pays back the build, the license and the upkeep.',
             '**The process or system is about to change.** Wait.',
             '**A mistake is expensive and nobody reviews it.** Add a review step, or leave it with people.',
-            '**The screens change often, or the application runs on a virtual desktop the bot cannot read.** Expect frequent fixes; test the environment before committing.',
+            '**The screens change often, or the application runs on a virtual desktop the bot cannot read.** Expect frequent fixes; test the environment before committing. In [our test of 12 screen changes](/services/robotic-process-automation#what-happens-to-an-rpa-bot-when-the-screen-changes-we-tested-it), a bot that did not check its work saved 55 of 240 orders wrongly.',
           ],
         },
         {

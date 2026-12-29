@@ -779,6 +779,8 @@ code, pre {
   .pl-th { @apply mb-4 block font-normal; }
   .pl-num { @apply eyebrow pt-1 text-xs tabular-nums; }
   .pl-title { @apply display text-xl leading-snug transition-colors group-hover:text-brand; }
+  /* Inline padding: 24px+ tap target for links in row titles (WCAG 2.5.8) without moving the text. */
+  .pl-title a { @apply py-1; }
   .pl-td { @apply mt-3 block text-sm leading-relaxed; }
   .pl-label { @apply eyebrow mb-1 block text-[11px]; }
   .pl-colh { @apply eyebrow px-6 py-4 text-xs font-normal; }

@@ -1,0 +1,57 @@
+// How much does an AI test set prove? Published by Clickmasters AI Automation.
+// Run: save as ai-test-set-size.mjs, then: node ai-test-set-size.mjs             (Node 20+, no packages)
+// Your own result: node ai-test-set-size.mjs 50 2      means 50 test cases with 2 wrong
+//
+// WHAT THIS DOES: standard statistics (the exact, or Clopper-Pearson, limit for a proportion), checked by simulation.
+// WHAT IT ASSUMES: each case is simply right or wrong, and the test cases are like the work the tool will really see.
+// If the test set leaves out the awkward cases, the true error rate can be higher than any figure here.
+import { pathToFileURL } from 'node:url';
+
+// Chance of seeing at most `wrong` errors in `cases` when the true error rate is `rate`.
+export function chanceAtMost(wrong, cases, rate) {
+  if (rate <= 0) return 1;
+  if (rate >= 1) return wrong >= cases ? 1 : 0;
+  let term = cases * Math.log(1 - rate), sum = Math.exp(term);
+  for (let k = 1; k <= wrong; k++) { term += Math.log((cases - k + 1) / k) + Math.log(rate / (1 - rate)); sum += Math.exp(term); }
+  return Math.min(1, sum);
+}
+// Highest true error rate that still fits the result, at the given confidence. One-sided.
+export function worstCase(wrong, cases, confidence = 0.95) {
+  if (wrong >= cases) return 1;
+  let low = wrong / cases, high = 1;
+  for (let i = 0; i < 60; i++) { const mid = (low + high) / 2; if (chanceAtMost(wrong, cases, mid) > 1 - confidence) low = mid; else high = mid; }
+  return high;
+}
+// Smallest number of cases with no errors that supports "wrong less often than `rate`".
+export const casesNeeded = (rate, confidence = 0.95) => Math.ceil(Math.log(1 - confidence) / Math.log(1 - rate));
+// Chance that a worse version shows no more errors than a better one, when each is run on `cases` separate cases.
+export function worseLooksFine(cases, better, worse) {
+  let p = 0;
+  for (let k = 0; k <= cases; k++) p += (chanceAtMost(k, cases, better) - (k ? chanceAtMost(k - 1, cases, better) : 0)) * chanceAtMost(k, cases, worse);
+  return p;
+}
+
+function random(seed) { return () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+const errors = (r, cases, rate) => { let n = 0; for (let i = 0; i < cases; i++) if (r() < rate) n++; return n; };
+const pct = (x) => `${(100 * x).toFixed(1)}%`;
+
+function main() {
+  const [cases, wrong] = process.argv.slice(2).map(Number);
+  if (cases > 0 && wrong >= 0 && wrong <= cases) {
+    console.log(`${wrong} wrong in ${cases}: measured ${pct(wrong / cases)}. The true error rate could be as high as ${pct(worstCase(wrong, cases))} (95% confidence).`);
+    return;
+  }
+  console.log('Worst error rate that still fits the result (95% confidence)');
+  for (const [n, k] of [[20, 0], [20, 1], [50, 0], [50, 2], [100, 0], [100, 2], [200, 4], [300, 0]]) console.log(`  ${String(k).padStart(2)} wrong in ${String(n).padStart(3)}: up to ${pct(worstCase(k, n))}`);
+  console.log('\nCases needed, all correct, to support an error rate below');
+  for (const r of [0.1, 0.05, 0.02, 0.01]) console.log(`  ${pct(r)}: ${casesNeeded(r)}`);
+
+  const r = random(2026), rounds = 200000; let failed = 0;
+  const check = (label, exact, seen) => { const ok = Math.abs(exact - seen) < 0.005; if (!ok) failed++; console.log(`  ${label}: calculated ${pct(exact)}, simulated ${pct(seen)} ${ok ? 'PASS' : 'FAIL'}`); };
+  console.log(`\nChance that a tool that is wrong 1 time in 10 gets every case right (${rounds.toLocaleString('en-US')} simulated tests each)`);
+  for (const n of [20, 50]) { let c = 0; for (let i = 0; i < rounds; i++) if (errors(r, n, 0.1) === 0) c++; check(`${n} cases`, chanceAtMost(0, n, 0.1), c / rounds); }
+  console.log('\nChance that a version wrong 15% of the time looks no worse than one wrong 5% of the time');
+  for (const n of [20, 50, 100]) { let c = 0; for (let i = 0; i < rounds; i++) if (errors(r, n, 0.15) <= errors(r, n, 0.05)) c++; check(`${n} cases`, worseLooksFine(n, 0.05, 0.15), c / rounds); }
+  process.exit(failed ? 1 : 0);
+}
+if (import.meta.url === pathToFileURL(process.argv[1]).href) main();
