@@ -44,3 +44,18 @@ Client-approved agent case study; independent reviews; named technical reviewer;
 If the test file changes, run it again and update the figures in content/services/ai-agent-development.ts.
 
 Needed for 90: approved client result, independent reviews, named technical reviewer who has read the page, links from other sites.
+
+# Third pass, 29 Dec 2026: 80 to 84 of 100 (own estimate)
+| Limit found | Fix |
+|---|---|
+| Our own test results were the 13th section | Now the 2nd section and mentioned in the hero, with the limit stated (invented data, no AI model) |
+| Testing, the worked example and some FAQs repeated each other | Testing merged into the process; example steps replaced by a short paragraph; two FAQs replaced |
+| Separate list of guide links | Removed; the same links now sit in the text |
+| Ways to work and "not a fit" were two sections | Merged |
+| Case study did not link to this page | Link added |
+
+Checks: control test rerun 12/12 and 20,000 requests, 0 broke a rule; tsc, eslint and build clean; 38 internal and 8 external links return 200; no overflow at 390 or 1440 px; no console errors; Lighthouse mobile, one local run: 98 / 100 / 100 / 100.
+Length: 5,630 to 5,410 words; mobile height 46,483 to 43,349 px (7% shorter, still long).
+
+Needed for 90: deploy, www certificate and HTTP/2; an approved client result; independent reviews; a named technical reviewer who has read the page.
+Backlinks matter for ranking but are not part of this score.

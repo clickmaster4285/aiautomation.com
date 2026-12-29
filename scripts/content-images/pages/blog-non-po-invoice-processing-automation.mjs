@@ -158,7 +158,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'blog/non-po-invoice-processing-automation',
   contentDir: 'content/seo-content/blog-non-po-invoice-processing-automation-seo',
   images: [
@@ -168,3 +168,5 @@ export default {
       alt: 'Non-PO Invoice Processing Automation, a Clickmasters guide: code, allocate, approve, verify.' },
   ],
 };
+
+export default page;

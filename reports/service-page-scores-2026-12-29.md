@@ -4,8 +4,8 @@ Reviewed: 29 December 2026. Version: local production build, not yet deployed.
 
 | Service page | URL | Score /100 |
 |---|---|---|
-| AI Agent Development | `/services/ai-agent-development` | 80 (was 73) |
-| AI Workflow Automation | `/services/ai-workflow-automation` | 72 |
+| AI Agent Development | `/services/ai-agent-development` | 84 (was 80, first 73) |
+| AI Workflow Automation | `/services/ai-workflow-automation` | 83 (was 72) |
 | AI Strategy & Advisory | `/services/ai-strategy-advisory` | 72 |
 | Custom AI Development | `/services/custom-ai-development` | 72 |
 | Robotic Process Automation | `/services/robotic-process-automation` | 72 |
@@ -20,7 +20,7 @@ Reviewed: 29 December 2026. Version: local production build, not yet deployed.
 | AI Agents & Assistants (overview) | `/services/ai-agents-and-assistants` | 62 |
 | Business Growth Automation (overview) | `/services/business-growth-automation` | 62 |
 | Services main page | `/services` | 60 |
-| **Average** | | **69** |
+| **Average** | | **70** |
 
 ## How to read these scores
 
@@ -37,3 +37,29 @@ Reviewed: 29 December 2026. Version: local production build, not yet deployed.
 
 - Lighthouse SEO is 100 on all 16 pages (mobile test, local build).
 - Every page has one H1, and no layout shift was measured.
+
+## AI Agent Development: where the points are
+
+The split into parts was added on the third pass. The 80 was first given as one overall estimate.
+
+| Part | Max | Before | Now | What limits it |
+|---|---|---|---|---|
+| Technical health | 20 | 18 | 18 | Live server uses HTTP/1.1, first byte takes about 1 second, and https://www. has a wrong-name certificate |
+| Titles and headings | 15 | 14 | 14 | Nothing major |
+| Content | 25 | 20 | 22 | Still long on a phone; the test covers the controls, not how well an AI model reads orders |
+| Internal links | 15 | 13 | 14 | Nothing major |
+| Trust | 25 | 15 | 16 | No approved client result, independent reviews or named technical reviewer |
+| **Total** | **100** | **80** | **84** | |
+
+## AI Workflow Automation: where the points are
+
+The 72 was first given as one overall estimate; the split was added on this pass.
+
+| Part | Max | Before | Now | What limits it |
+|---|---|---|---|---|
+| Technical health | 20 | 18 | 18 | Live server: HTTP/1.1, first byte about 1.2 seconds, wrong-name certificate on https://www. |
+| Titles and headings | 15 | 14 | 14 | Nothing major |
+| Content | 25 | 17 | 22 | Still long on a phone; the test covers the rules, not a real platform or AI model |
+| Internal links | 15 | 13 | 14 | Nothing major |
+| Trust | 25 | 10 | 15 | No approved client result, independent reviews or named technical reviewer |
+| **Total** | **100** | **72** | **83** | |

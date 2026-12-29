@@ -291,7 +291,7 @@ export const contractObligationTracking: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'The lead times above are examples. Set yours by how long the work takes. A simple software subscription may need a few weeks of review. A complex outsourcing contract may need much longer. UK government guidance for public contracts suggests starting the exit process about 12 to 18 months before expiry, depending on size and complexity. HCR Law suggests reminders at least a month before the window closes, with more than one person responsible.',
+          text: 'The lead times above are examples. Set yours by how long the work takes. A simple software subscription may need a few weeks of review. A complex outsourcing contract may need much longer. UK government guidance for public contracts suggests starting the exit process about 12 to 18 months before expiry, depending on size and complexity. HCR Law suggests reminders at least a month before the window closes, with more than one person responsible. For the decision itself, see our guide to [contract renewal management](/blog/contract-renewal-management).',
         },
         {
           type: 'p',
@@ -316,7 +316,7 @@ export const contractObligationTracking: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Two cautions from the Australian guide are worth building into the workflow. First, a shortfall may be caused by your own side, such as late approvals or missing access. Check your own obligations before blaming the supplier. Second, it warns that failing to act on known underperformance can weaken your rights over time, depending on the contract and the applicable law. Log each issue and each decision not to act, with a reason and a review date. For recurring KPI scorecards across many suppliers, see our guide to [supplier performance scorecard automation](/blog/supplier-performance-scorecard-automation).',
+          text: 'Two cautions from the Australian guide are worth building into the workflow. First, a shortfall may be caused by your own side, such as late approvals or missing access. Check your own obligations before blaming the supplier. Second, it warns that failing to act on known underperformance can weaken your rights over time, depending on the contract and the applicable law. Log each issue and each decision not to act, with a reason and a review date. Warnings from outside the contract, such as a breach or a lapsed certificate, are [vendor risk signals](/blog/vendor-risk-monitoring-automation) and need their own process. For recurring KPI scorecards across many suppliers, see our guide to [supplier performance scorecard automation](/blog/supplier-performance-scorecard-automation).',
         },
       ],
     },

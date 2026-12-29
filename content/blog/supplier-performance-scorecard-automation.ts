@@ -438,7 +438,7 @@ export const supplierPerformanceScorecardAutomation: BlogArticle = {
             },
             {
               type: 'p',
-              text: 'Use **rolling averages and trend windows** rather than single data points. A rolling 90-day on-time rate smooths out one bad week; comparing the last three months with the previous three shows direction. Alert on sustained movement (for example, two consecutive periods below target, or a decline larger than normal variation) and require a minimum sample before an alert fires. One late delivery from a low-volume supplier is an anomaly to note, not a trend to escalate.',
+              text: 'Use **rolling averages and trend windows** rather than single data points. A rolling 90-day on-time rate smooths out one bad week; comparing the last three months with the previous three shows direction. Alert on sustained movement (for example, two consecutive periods below target, or a decline larger than normal variation) and require a minimum sample before an alert fires. One late delivery from a low-volume supplier is an anomaly to note, not a trend to escalate. Security, financial and insurance warnings follow a different route: see [vendor risk monitoring](/blog/vendor-risk-monitoring-automation).',
             },
             {
               type: 'p',

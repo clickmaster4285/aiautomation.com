@@ -23,6 +23,7 @@ const NS_BILL = 'https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/a
 const NS_APPROVALS = 'https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_N2373552.html';
 const XERO_API = 'https://github.com/XeroAPI/Xero-OpenAPI/blob/master/xero_accounting.yaml';
 const IRS_1099 = 'https://www.irs.gov/instructions/i1099mec';
+const IRS_REVPROC = 'https://www.irs.gov/pub/irs-drop/rp-26-35.pdf';
 const CDTFA_USE_TAX = 'https://cdtfa.ca.gov/taxes-and-fees/use-tax.htm';
 const WA_SAO_GUIDE = 'https://sao.wa.gov/sites/default/files/2023-05/Accounts-Payable-Guide.pdf';
 
@@ -505,7 +506,7 @@ export const nonPoInvoiceProcessingAutomation: BlogArticle = {
             {
               type: 'list',
               items: [
-                '**Form 1099.** For tax years beginning after 2025, the IRS raised the minimum reporting threshold for certain payments to $2,000, with possible inflation adjustments from 2027. Some payments differ: gross proceeds paid to an attorney are still reported from $600 ([IRS instructions](' + IRS_1099 + ')). Collect the supplier’s Form W-9 before the first invoice is approved.',
+                '**Form 1099.** For tax years beginning after 2025, the IRS raised the minimum reporting threshold for certain payments to $2,000, and it is $2,100 for payments made in 2027 ([Rev. Proc. 2026-35](' + IRS_REVPROC + ')). Some payments differ: gross proceeds paid to an attorney are still reported from $600 ([IRS instructions](' + IRS_1099 + ')). Collect the supplier’s Form W-9 before the first invoice is approved.',
                 '**Use tax.** If a supplier did not charge sales tax, the buyer may owe use tax. California, for example, generally applies it when a similar in-state purchase would have been taxed ([CDTFA](' + CDTFA_USE_TAX + ')). Flag these invoices for review.',
               ],
             },
@@ -688,10 +689,10 @@ export const nonPoInvoiceProcessingAutomation: BlogArticle = {
         {
           type: 'list',
           items: [
-            '**[Automated supplier invoice processing](/solutions/invoice-automation):** the main solution, covering capture, checks, approval and posting for PO and non-PO bills.',
-            '**[AI workflow automation](/services/ai-workflow-automation):** links each invoice to extraction, coding suggestions, routing and exception handling.',
-            '**[Business process automation](/services/business-process-automation):** sets out ownership, approval policy, escalation and the audit trail across teams.',
-            '**[Accounting data integration](/services/data-and-integration):** connects suppliers, accounts, cost centers and approved invoices with your ERP.',
+            '[Automated supplier invoice processing](/solutions/invoice-automation): the main solution, covering capture, checks, approval and posting for PO and non-PO bills.',
+            '[AI workflow automation](/services/ai-workflow-automation): links each invoice to extraction, coding suggestions, routing and exception handling.',
+            '[Business process automation](/services/business-process-automation): sets out ownership, approval policy, escalation and the audit trail across teams.',
+            '[Accounting data integration](/services/data-and-integration): connects suppliers, accounts, cost centers and approved invoices with your ERP.',
           ],
         },
         {
@@ -773,6 +774,7 @@ export const nonPoInvoiceProcessingAutomation: BlogArticle = {
     { label: 'Vendor bill approvals, NetSuite (Oracle)', url: NS_APPROVALS, checked: '2026-12-29' },
     { label: 'Accounting API specification (Xero)', url: XERO_API, checked: '2026-12-29' },
     { label: 'Instructions for Forms 1099-MISC and 1099-NEC (IRS)', url: IRS_1099, checked: '2026-12-29' },
+    { label: 'Rev. Proc. 2026-35, section 3.52 (IRS)', url: IRS_REVPROC, checked: '2026-12-29' },
     { label: 'California use tax (CDTFA)', url: CDTFA_USE_TAX, checked: '2026-12-29' },
     { label: 'Accounts Payable Guide (Office of the Washington State Auditor)', url: WA_SAO_GUIDE, checked: '2026-12-29' },
   ],
