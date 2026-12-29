@@ -178,7 +178,7 @@ export const nonPoInvoiceProcessingAutomation: BlogArticle = {
           srcSet: srcSet('workflow'),
           alt: 'Non-PO invoice workflow in fifteen steps, from intake to audit. 1. Invoice intake: capture the original from approved channels. 2. Classify: separate non-PO, missing PO, credit note and statement. 3. Verify the supplier against the vendor master. 4. Detect duplicates. 5. Extract header and line data. 6. Suggest GL codes. 7. Assign cost center and legal entity. 8. Validate the budget. 9. Check supporting evidence. 10. Identify the business owner. 11. Route approval using the approval matrix. 12. Handle exceptions with an owner and due date. 13. Post to the ERP under authorized rules. 14. Verify the posting by reading it back. 15. Report and keep the audit trail. Rules perform the checks, AI suggests codes and reads documents, and people confirm ownership, uncertain coding and approval. Payment is a separate process.',
           width: 1920,
-          height: 2970,
+          height: 3507,
           caption: 'The non-PO invoice workflow. Rules check, AI suggests, and people confirm ownership, uncertain coding and spending approval.',
         },
       ],
@@ -388,7 +388,7 @@ export const nonPoInvoiceProcessingAutomation: BlogArticle = {
           srcSet: srcSet('example'),
           alt: 'Illustrative $12,000 invoice split across three departments. Fictional company Harbor Lane receives a 12,000 dollar consulting invoice with no purchase order. Supplier, duplicate and contract checks pass. The cost is split 50 percent to Department A, 6,000 dollars; 30 percent to Department B, 3,600 dollars; and 20 percent to Department C, 2,400 dollars. A and B are within budget and their owners approve. Department C has 2,000 dollars left, so the 400 dollar overrun goes to the finance manager, who approves it with a reason. Finance approves the invoice, one bill with three lines is posted, and the posting is read back from the accounting system. The invoice is posted, not paid.',
           width: 1920,
-          height: 1900,
+          height: 2225,
           caption: 'One invoice, three budgets. The $400 overrun became a recorded decision instead of a hidden adjustment.',
         },
         {
