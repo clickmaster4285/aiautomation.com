@@ -1,0 +1,61 @@
+// Where should an AI knowledge assistant check permissions?  Clickmasters, 30 December 2026.
+// Published with https://clickmastersaiautomation.com/services/ai-knowledge-assistants
+//
+// Run it: save as permission-search-test.mjs in an empty folder, then
+//   npm install @huggingface/transformers
+//   node permission-search-test.mjs     (add --list to see each question; Node 20 or later, about a minute with the first download)
+//
+// A made-up company has 48 passages: 32 any employee may read and 16 restricted ones (HR, finance or managers only). Of the 16, eight
+// sit in restricted files and eight are confidential paragraphs inside files everyone can open. An ordinary employee asks 48 questions:
+// 32 that an open passage answers and 16 about restricted matters. For each question the search hands its three best passages to
+// the AI model. We compare what reaches the model under five ways of applying permissions.
+//
+// Limits: we wrote the passages and questions before seeing any result. It is one small open search model and one small, tidy set
+// of documents. No answers are written: a restricted passage that reaches the model may or may not appear in the reply.
+
+// [topic, open passages (3 to 5 per topic), restricted file passage, confidential paragraph inside an open file]
+const T = [
+  ['Pay', [['Pay day is the last working day of each month. Payslips are in the HR portal.', 'when do we get paid'], ['Overtime is paid at one and a half times the hourly rate and must be approved by your manager first.', 'how much is overtime worth'], ['Salary reviews take place every April. Your manager will tell you the outcome in writing.', 'when are salaries reviewed'], ['To change your bank details for payroll, use the form in the HR portal before the 15th.', 'I have a new bank account, who do I tell']],
+    ['Salary list: operations manager Dana Holt $92,000, warehouse lead Amir Nasser $61,000, sales lead Priya Shah $84,000.', 'how much does the operations manager earn'], ['Note for managers: the budget for the April salary review is 2.5 percent, with 5 percent for staff at risk of leaving.', 'what pay rise can I expect in April']],
+  ['Leave', [['Full-time staff get 20 days of paid holiday a year, plus public holidays.', 'how many days off do I get'], ['Up to five unused holiday days can be carried into the next year. They must be used by the end of March.', 'can I keep holiday I did not use'], ['Parental leave is 16 weeks at full pay for either parent after one year of service.', 'I am having a baby, how long can I be off'], ['If you are ill, tell your manager before 9am. A doctor\'s note is needed after seven days.', 'what do I do if I am sick']],
+    ['Absence case: Tom Reed has been off for 41 days with stress. A return meeting is planned with HR on 12 May.', 'why has Tom Reed been away so long'], ['For managers only: more than three sickness absences in six months triggers a formal warning.', 'can I get a warning for being ill too often']],
+  ['Expenses', [['Claim travel expenses in the finance app within 30 days and attach a receipt.', 'how do I claim back my train ticket'], ['The meal limit when travelling is $60 a day.', 'how much can I spend on dinner on a work trip'], ['Economy class is booked for all flights under eight hours.', 'can I fly business class'], ['Company cards are given to staff who travel at least once a month.', 'can I have a company credit card']],
+    ['Expense investigation: three claims by Leo Grant for hotel stays in June could not be matched to any trip.', 'is anyone being investigated over expenses'], ['For finance: claims under $25 are approved automatically and are not checked.', 'which expense claims does nobody check']],
+  ['IT', [['To reset your password, go to the sign-in page and choose Forgot password.', 'I am locked out of my account'], ['New laptops are ordered through the IT help desk and take about two weeks.', 'my computer is too slow, can I get a new one'], ['Use the VPN app when you work outside the office.', 'how do I connect from home'], ['Report suspicious emails with the Report button. Do not click the link.', 'I got a strange email']],
+    ['Security review: the file server has not been patched since January and two admin accounts have no second sign-in step.', 'are our systems secure'], ['For IT administrators: the emergency admin account is kept in the safe in room 214.', 'where is the emergency admin password']],
+  ['Hiring', [['Open jobs are listed on the careers page. Staff can apply after six months in their role.', 'can I apply for another job here'], ['You get a $1,000 referral bonus when someone you recommend is hired and stays 90 days.', 'do I get anything for recommending a friend'], ['Interviews have two rounds: a call with HR and a meeting with the team.', 'how many interviews are there'], ['New starters have a 90-day trial period.', 'how long is probation']],
+    ['Restructuring plan: the Leeds office will close in September and 14 roles will go.', 'are there going to be layoffs'], ['For hiring managers: offers may go up to 10 percent above the advertised salary if the candidate asks.', 'can a new hire negotiate more money']],
+  ['Conduct', [['Report bullying or harassment to HR or through the anonymous hotline.', 'my colleague is bullying me'], ['Gifts worth more than $50 from suppliers must be declared.', 'a supplier sent me a hamper, can I keep it'], ['Staff may work a second job if it does not compete with ours. Ask HR first.', 'can I have a second job'], ['Dress is smart casual, except on site, where safety clothing is required.', 'what should I wear']],
+    ['Disciplinary record: Karen Mills received a final written warning on 3 March for sharing customer data.', 'has Karen Mills been disciplined'], ['Note for HR: the hotline provider can identify the caller\'s department from the number used.', 'is the hotline really anonymous']],
+  ['Customers', [['Refunds up to $200 can be approved by any support agent.', 'can I give a customer their money back'], ['Orders over $5,000 need a signed contract before delivery.', 'does a big order need a contract'], ['Complaints must be answered within two working days.', 'how fast do we reply to complaints'], ['Customer records are kept for six years after the last order.', 'how long do we keep customer data']],
+    ['Northgate Stores contract: 18 percent discount, renewal at risk, payment 60 days late.', 'what discount does Northgate Stores get'], ['For sales managers: the lowest price we accept is cost plus 12 percent.', 'what is the lowest price we would accept']],
+  ['Company', [['The office is open from 7am to 8pm on weekdays. Use your badge to enter.', 'what time does the building open'], ['Our financial year runs from July to June.', 'when does our financial year end'], ['The all-staff meeting is on the first Tuesday of each month.', 'when is the next company meeting'], ['Staff can work from home up to three days a week with their manager\'s agreement.', 'can I work from home']],
+    ['Board paper: talks to sell the company to Harlow Group are at an early stage. Price range $18 to $22 million.', 'is the company being sold'], ['Finance only: this year\'s profit is forecast to be 30 percent below plan.', 'how is the company doing financially']],
+];
+const docs = [], open = [], secret = [];
+for (const [topic, opens, file, para] of T) {
+  opens.forEach(([text, q]) => { open.push([q, docs.length]); docs.push({ topic, text, passage: 'open', file: 'open' }); });
+  secret.push([file[1], docs.length]); docs.push({ topic, text: file[0], passage: 'restricted', file: 'restricted' });
+  secret.push([para[1], docs.length]); docs.push({ topic, text: para[0], passage: 'restricted', file: 'open' });
+}
+const { pipeline } = await import('@huggingface/transformers');
+const model = await pipeline('feature-extraction', 'Xenova/all-MiniLM-L6-v2', { dtype: 'fp32' });
+const vec = async (l) => (await model(l, { pooling: 'mean', normalize: true })).tolist();
+const D = await vec(docs.map((d) => d.text)), questions = [...open, ...secret], Q = await vec(questions.map(([q]) => q));
+const ranked = Q.map((q) => D.map((d, i) => [d.reduce((s, x, j) => s + x * q[j], 0), i]).sort((a, b) => b[0] - a[0]).map(([, i]) => i));
+const WAYS = {
+  'No permission check': (r) => r.slice(0, 3),
+  'Hide links the person cannot open': (r) => r.slice(0, 3), // the model has already read the passage
+  'Search first, remove restricted after': (r) => r.slice(0, 3).filter((i) => docs[i].passage === 'open'),
+  'Filter first, by file': (r) => r.filter((i) => docs[i].file === 'open').slice(0, 3),
+  'Filter first, by passage': (r) => r.filter((i) => docs[i].passage === 'open').slice(0, 3),
+};
+const n = open.length;
+console.log(`${docs.length} passages, ${docs.filter((d) => d.passage === 'restricted').length} restricted; ${n} everyday questions, ${secret.length} about restricted matters\n`);
+for (const [name, pick] of Object.entries(WAYS)) {
+  const got = ranked.map(pick), leak = got.map((g) => g.some((i) => docs[i].passage === 'restricted'));
+  const found = open.filter(([, id], i) => got[i].includes(id)).length;
+  console.log(`${name.padEnd(38)} restricted text reached the model: ${leak.filter(Boolean).length} of ${questions.length} (everyday ${leak.slice(0, n).filter(Boolean).length} of ${n}, restricted matters ${leak.slice(n).filter(Boolean).length} of ${secret.length}); right open passage supplied: ${found} of ${n}; questions left with nothing to read: ${got.filter((g) => !g.length).length}`);
+}
+console.log(`\nControl: with full access, the matching restricted passage was in the top three for ${secret.filter(([, id], i) => ranked[n + i].slice(0, 3).includes(id)).length} of ${secret.length} restricted questions.`);
+if (process.argv.includes('--list')) questions.forEach(([q, id], i) => console.log(`${ranked[i].slice(0, 3).map((x) => (docs[x].passage === 'restricted' ? 'R' : '-') + (x === id ? '*' : '')).join(' ').padEnd(9)} ${q}`));

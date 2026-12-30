@@ -14,7 +14,14 @@
 // AB 1609 worded from the Governor's release only. "AI voice agent testing" belongs to /blog/ai-voice-agent-testing.
 // The AI receptionist case study shows the build and test method; its results table is unpublished thresholds, so it
 // is not presented as proof of outcomes. Ownership wording: owner to confirm it matches contracts.
+// 29-30 Dec 2026: page shortened and proof added. The hearing-test figures are real output of
+// public/downloads/voice-detail-hearing-test.mjs.txt (if it changes, run it again and update them here and in the FAQ).
+// "At a glance", phase gates, ownership, "Not a fit", mistakes and the related links were merged into other sections. Each source is
+// linked where it is used and was re-read on 30 Dec 2026. Corrected: ElevenLabs now keeps conversation data with no time limit (was two
+// years). Removed: vendor latency claims, OpenAI realtime HIPAA eligibility, the Lingo Telecom penalty and the Retell cost sum
+// (the cost guide owns the arithmetic).
 import { ServiceContent } from '../type';
+import { COMPANY_FACTS } from '@/lib/company-facts';
 
 const IMG = '/images/services/ai-voice-agents';
 
@@ -32,7 +39,7 @@ export const aiVoiceAgents: ServiceContent = {
   template: 'pillar',
   faqSchema: true,
   ogImage: `${IMG}/og.webp`,
-  lastModified: '2026-12-21',
+  lastReviewed: '2026-12-30',
   title: 'AI Voice Agent Development Services | Clickmasters',
   metaDescription:
     'AI voice agent development: phone agents that answer calls, book appointments and transfer to your team with context, say they are AI and log every call.',
@@ -44,7 +51,7 @@ export const aiVoiceAgents: ServiceContent = {
       type: 'hero',
       heading: 'AI Voice Agent Development: Phone Agents That Answer and Book',
       subheading:
-        'An AI voice agent answers your phone line, understands what the caller needs, books or reschedules appointments, answers common questions and transfers to a person with a summary when it should. Clickmasters designs, builds, connects and tests the whole agent on your phone line, not just a platform account: voice agents that say they are AI, only do what you have approved, and log every call in your CRM or help desk.',
+        'An AI voice agent answers your phone line, understands what the caller needs, books or reschedules appointments, and passes the call to a person when it should. Clickmasters designs, builds and tests voice agents that say they are AI, do only what you have approved, and log every call.',
       stats: [
         { label: 'CALLS', value: 'After-hours, overflow and front-line calls' },
         { label: 'ACTIONS', value: 'Book, reschedule, take messages, answer FAQs' },
@@ -57,28 +64,16 @@ export const aiVoiceAgents: ServiceContent = {
       ],
     },
 
-    // ========== AT A GLANCE ==========
-    {
-      type: 'text',
-      eyebrow: 'At a glance',
-      tone: 'ink',
-      heading: 'AI Voice Agent Development at a Glance',
-      content: [
-        '• **What we build:** phone agents for the calls you already receive: after-hours and overflow calls, appointment booking, order and booking status, and first-line questions.\n• **What callers get:** a quick answer or a booked slot, and a person whenever they ask for one or the call needs it.\n• **How it stays safe:** it says it is an AI assistant, gives the recording notice where needed, uses only the tools you approve and never makes up prices or policies.\n• **Outbound calls:** only to people who have given the right consent, such as appointment reminders or callbacks they requested. We do not build cold-calling agents.\n• **Where it fits:** one part of our [AI agents and assistants](/services/ai-agents-and-assistants) services. Start with a [free automation audit](/free-automation-audit).',
-      ],
-    },
-
     // ========== WHAT IT IS ==========
     {
       type: 'text',
       eyebrow: 'What it is',
-      tone: 'paper',
+      tone: 'ink',
       heading: 'What AI Voice Agent Development Services Include',
       content: [
-        'A voice agent is a [chatbot](/services/ai-chatbots) that talks, with three extra problems: it must answer fast enough to feel like a conversation, cope with people interrupting, noisy lines and accents, and follow the rules on calls, recordings and consent. A typical build combines speech recognition, a language model that decides what to say and do, a synthetic voice, and a telephony provider that connects it to your number. Unlike a phone menu (IVR), it understands what callers say instead of making them press keys through fixed options, and unlike an answering service, it can check your calendar and book while the caller is on the line.',
-        'Most of the work is not the voice. It is deciding which calls the agent takes, connecting it safely to your calendar and CRM, and designing how calls reach a person. Our AI voice agent development covers six parts:',
-        '• **Call scope:** which call types the agent handles, which go straight to a person, and the opening line, including the AI and recording notices.\n• **Phone set-up:** forwarding from your existing number for after-hours or overflow, importing a number from your own carrier account into the voice platform, connecting your phone system by SIP trunk, or a new number.\n• **Tools:** narrow connections to your calendar, CRM, booking or order system, each allowed to do only what the call needs.\n• **Answers:** short spoken answers from approved content, with "I will get someone to call you" instead of guesses.\n• **Transfers:** warm transfer to the right person or queue with a summary, a callback when nobody is free, and a clear route for urgent calls.\n• **Logs and review:** a summary, outcome and transcript for each call in your CRM or help desk. Voice platforms keep recordings and transcripts by default, so we set how long they are kept before launch.',
-        'If you want the same assistant on your website or WhatsApp, see [AI chatbot development](/services/ai-chatbots); for staff questions from internal documents, [AI knowledge assistants](/services/ai-knowledge-assistants); and for agents that work across systems without a call, [AI agent development services](/services/ai-agent-development). Our guide to [AI agents for business](/products/ai-agents-platforms) shows where a voice agent sits among the other agents a business uses. For the software side of voice agents, see our [AI voice agent](/products/ai-customer-support/ai-voice-agent) product page and [AI voice agents](/solutions/ai-voice-agents) solutions page.',
+        'A voice agent is a [chatbot](/services/ai-chatbots) that talks. It has to answer fast enough to feel like a conversation, cope with noise and interruptions, and follow the rules on calls and recordings. Unlike a phone menu, it understands what callers say. Unlike an answering service, it can check your calendar and book during the call. Our work covers:',
+        '• **Call scope:** which calls the agent takes, which go straight to a person, and the opening line.\n• **Phone set-up:** forwarding from your number, importing it into the voice platform, a SIP trunk to your phone system, or a new number.\n• **Connections:** your calendar, CRM, booking or order system, with the narrowest access that works.\n• **Answers:** short spoken replies from content you approve.\n• **Transfers:** to the right person with a summary, or a callback when nobody is free.\n• **Logs:** a summary and outcome for each call in your CRM or help desk.',
+        'It is one part of our [AI agents and assistants](/services/ai-agents-and-assistants) services. For ready-made software, see our [AI voice agent](/products/ai-customer-support/ai-voice-agent) page. For examples by industry, see [AI voice agents](/solutions/ai-voice-agents). For staff questions answered from internal documents, see [AI knowledge assistants](/services/ai-knowledge-assistants).',
       ],
       figure: fig(
         'call-anatomy',
@@ -86,6 +81,77 @@ export const aiVoiceAgents: ServiceContent = {
         1153,
         'Callers can ask for a person at any point, and the agent passes on what it heard.'
       ),
+    },
+
+    // ========== HEARING TEST ==========
+    // Real output of public/downloads/voice-detail-hearing-test.mjs.txt (30 Dec 2026, Node 24). Figures are the larger model (whisper-small.en):
+    // clear 50, phone 52, noisy 39 of 70. Smaller model (whisper-base.en): 50, 51, 32, with emails 1 and surnames said 3 on the phone line.
+    {
+      type: 'grid',
+      eyebrow: 'Our own test',
+      tone: 'paper',
+      heading: 'Does a Voice Agent Hear Names, Numbers and Emails Correctly? We Tested It',
+      subheading:
+        'An agent that mishears a detail saves the wrong one. We had 10 computer voices, US and British, speak 70 made-up details. We reduced the sound to phone quality, then checked what an open speech recognition model wrote down.',
+      columns: ['What the caller said', 'Fully right on a phone line', 'What it means for you'],
+      items: [
+        {
+          title: 'Phone numbers, dates and times',
+          columns: [
+            '**30 of 30**',
+            'Safe to collect by voice, with a quick read-back',
+          ],
+        },
+        {
+          title: 'Booking references',
+          columns: [
+            '**9 of 10.** The miss turned Z into C',
+            'Look the reference up before acting on it',
+          ],
+        },
+        {
+          title: 'Surnames, just said',
+          columns: [
+            '**4 of 10.** Clarke became Clark, and Kerr became Care',
+            'Never save a name from sound alone',
+          ],
+        },
+        {
+          title: 'Surnames, spelled out',
+          columns: [
+            '**8 of 10**',
+            'Ask for the spelling, then read it back letter by letter',
+          ],
+        },
+        {
+          title: 'Email addresses',
+          columns: [
+            '**1 of 10**',
+            'Use the address on file, or text a link so the caller can type it',
+          ],
+        },
+        {
+          title: 'The same calls with people talking nearby',
+          columns: [
+            'Fell from 52 to **39 of 70**',
+            'Test with real background noise, not in a quiet office',
+          ],
+        },
+        {
+          title: 'Would staff notice the mistakes?',
+          columns: [
+            '**No. All 18 wrong values looked normal**',
+            'A tidy call log does not prove the details are right. Check a sample against the recording',
+          ],
+        },
+        {
+          title: 'Run it yourself',
+          columns: [
+            'Small and simulated: computer voices, one small open model for these figures, no live calls. We chose some hard names on purpose. Commercial products may do better or worse',
+            '[Download the test](/downloads/voice-detail-hearing-test.mjs.txt) (needs Node)',
+          ],
+        },
+      ],
     },
 
     // ========== WHAT WE BUILD ==========
@@ -114,7 +180,7 @@ export const aiVoiceAgents: ServiceContent = {
         {
           title: 'Enquiry Capture and Routing',
           description:
-            'Asks the questions your team would ask a new enquiry, records the answers in your CRM and routes urgent or high-value calls to a person.',
+            'Asks the questions your team would ask a new enquiry, records the answers in your CRM and routes urgent calls to a person.',
           icon: 'Target',
           link: '/services/ai-lead-generation',
         },
@@ -128,7 +194,7 @@ export const aiVoiceAgents: ServiceContent = {
         {
           title: 'Support Triage',
           description:
-            'Works out what the caller needs, answers simple questions from approved content and creates a ticket with the details before transferring.',
+            'Works out what the caller needs, answers simple questions from approved content and creates a ticket before transferring.',
           icon: 'Headphones',
           link: '/solutions/customer-support-automation',
         },
@@ -148,9 +214,9 @@ export const aiVoiceAgents: ServiceContent = {
       tone: 'ink',
       heading: 'Example: An After-Hours Voice Agent for a Physiotherapy Clinic',
       content: [
-        'Take a physiotherapy clinic with three practitioners and one receptionist. Most evening and weekend calls are to book, move or cancel appointments, and they currently go to voicemail, which is checked the next morning.',
-        '1. **Scope:** the agent handles bookings, changes, cancellations, opening hours and directions. Clinical questions, complaints and anything about payments go to a person.\n2. **Opening:** "Hello, you\'ve reached the clinic. I\'m an AI assistant, and this call is recorded. How can I help?"\n3. **Booking:** it checks the practice calendar, offers two or three slots, books the one the caller chooses and sends a text confirmation. It cannot overbook or change practitioners\' hours.\n4. **Not for the agent:** a caller describing new or severe pain is told to contact emergency services or the out-of-hours line if it is urgent, and is offered a callback from a practitioner.\n5. **Hand-over:** any caller who asks for a person gets a callback booked for the next morning, with a summary for the receptionist.\n6. **Review:** each week the clinic reads a sample of calls, the transfers and the hang-ups, and adjusts the script.',
-        'The receptionist now starts the day with a list of booked appointments and callbacks instead of a full voicemail box. Health data needs extra care, covered below. Similar patterns apply in [healthcare](/industries/ai-automation-for-healthcare), [real estate](/industries/ai-automation-for-real-estate) and [professional services](/industries/ai-automation-for-professional-services). This example is an illustration, not a client case.',
+        'This is an illustration, not a client case. A clinic has three practitioners and one receptionist. Evening and weekend calls are mostly about appointments, and they go to voicemail until the next morning.',
+        '• **Opening.** "Hello, you\'ve reached the clinic. I\'m an AI assistant, and this call is recorded. How can I help?"\n• **Booking.** It checks the calendar, offers two or three slots, reads the choice back, books it and sends a text.\n• **Not for the agent.** A caller with new or severe pain is told how to get urgent help and offered a callback from a practitioner. Complaints and payments go to a person.\n• **Handover.** Anyone who asks for a person gets a callback the next morning, with a summary for the receptionist.',
+        'Each week the clinic listens to a sample of calls and adjusts the script. Similar patterns apply in [healthcare](/industries/ai-automation-for-healthcare), [real estate](/industries/ai-automation-for-real-estate) and [professional services](/industries/ai-automation-for-professional-services).',
       ],
     },
 
@@ -161,9 +227,9 @@ export const aiVoiceAgents: ServiceContent = {
       tone: 'paper',
       heading: 'How We Make Voice Agents Sound Right and Stay Accurate',
       content: [
-        'On the phone, speed and turn-taking matter more than the voice. Vendors measure speed in different ways: Retell advertises a response time of about 600 milliseconds, and ElevenLabs quotes a median of about 100 milliseconds for its lowest-latency voice models, "excluding application & network latency" (both read December 2026). Real calls add the phone network, the model\'s thinking time and any calendar or CRM lookup, so we measure on real lines and design the conversation around it:',
-        '• **Short answers.** Spoken replies are kept to a sentence or two, with one question at a time, because callers cannot scroll back.\n• **Interruptions.** The caller can talk over the agent and it stops and listens, instead of finishing its script, while "uh-huh" or background noise does not stop it.\n• **Turn-taking tuned on your calls.** Every platform has settings for how long the agent waits before replying and how easily it can be interrupted. We adjust them on your real calls rather than leaving the defaults, for example giving callers more time while they read out a phone number.\n• **Lookups without dead air.** When the agent checks a calendar or CRM, it says so ("let me check that for you") instead of going silent.\n• **Confirm what matters.** Names, dates, times and phone numbers are read back before anything is booked.\n• **Approved answers only.** Prices, policies and opening hours come from content you approve. When the answer is not there, it offers a person or a callback rather than guessing.\n• **Tested on real phones.** We test on real mobile and landline calls, with accents, background noise, poor signal and callers who change their mind, not only in a browser.\n• **A test set re-run after every change.** A new model, voice or script can break calls that worked before, so the agreed test calls run again.',
-        'Our [seven-test checklist for voice agents](/blog/ai-voice-agent-testing) sets out the tests we run, from response delay to cost per completed call.',
+        'On the phone, timing and accuracy matter more than the voice. These are the controls we build in:',
+        '• **Read-back.** Names, dates, times, numbers and email addresses are repeated to the caller before anything is saved.\n• **A second source for key details.** The agent can use the caller\'s own number, match a name to your records, or send a text to confirm an email address.\n• **Short answers.** One or two sentences and one question at a time, because callers cannot scroll back.\n• **Interruptions.** The caller can talk over the agent, while "uh-huh" does not stop it.\n• **Patience.** It waits longer while someone reads out a number. We tune this on your real calls.\n• **No silence.** It says "let me check that for you" during a lookup.\n• **Approved answers only.** If the answer is not in your content, it offers a person.',
+        'We test on real mobiles and landlines, with accents, noise and callers who change their mind, and repeat the test calls after every change. Our [seven-test checklist for voice agents](/blog/ai-voice-agent-testing) explains how.',
       ],
     },
 
@@ -171,24 +237,12 @@ export const aiVoiceAgents: ServiceContent = {
     {
       type: 'text',
       eyebrow: 'When things fail',
-      tone: 'ink',
+      tone: 'secondary',
       heading: 'When Something Fails: Transfers, Lookups and Outages',
       content: [
-        'Every voice agent will meet a transfer nobody answers, a slow calendar or a dropped connection. Platform defaults do not always handle these well: in one platform\'s documentation, a transfer through some phone carriers that is busy or unanswered simply ends the call, and another, on a warm transfer to a queue, waits 30 seconds by default for a person to pick up and gives a tool call up to 120 seconds before timing out. So we design each failure before launch and test it:',
-        '• **Nobody answers the transfer.** The caller is not left ringing. The agent comes back, says nobody is free, and books a callback or takes a message, which goes straight to your team.\n• **Calendar or CRM slow or down.** Lookups have short time limits. If a system does not respond, the agent says so, takes the caller\'s details and tells them how the booking will be confirmed, and the request is logged for your team to finish.\n• **The voice platform is down.** Calls fall back to a route you choose, such as voicemail, a backup number or your team, set up at the phone carrier so it works without the agent.\n• **The agent cannot understand the caller.** After two attempts, it offers a person or a callback instead of asking a third time.\n• **The caller goes silent.** It checks once whether they are still there, then ends the call politely and logs it.\n• **Every failure logged,** so the weekly review shows what broke and how often.',
-      ],
-    },
-
-    // ========== CALLING RULES ==========
-    {
-      type: 'text',
-      eyebrow: 'Calling rules',
-      tone: 'secondary',
-      heading: 'Calling Rules: Consent, AI Disclosure and Call Recording',
-      content: [
-        'Voice agents are covered by calling and recording rules that chatbots never meet. These are the ones we design for, checked in December 2026. This is a summary, not legal advice; rules differ by country and state, so we check them for every project and recommend your own counsel reviews any outbound use.',
-        '• **AI voices count as "artificial" voices in the US.** In a declaratory ruling released on 8 February 2024 (FCC 24-17), the FCC confirmed that the Telephone Consumer Protection Act\'s restrictions on "artificial or prerecorded voice" calls "encompass current AI technologies that generate human voices." Such calls need the called party\'s prior express consent and must identify who is calling; calls that contain telemarketing also need prior express written consent and an opt-out.\n• **What happens when it goes wrong.** Two days before the January 2024 New Hampshire primary, AI-generated calls imitating President Biden\'s voice told voters to skip the primary. The FCC fined the consultant behind them $6,000,000 (September 2024), and the carrier that transmitted them agreed to a $1,000,000 civil penalty (August 2024).\n• **UK automated calls.** Under regulation 19 of the Privacy and Electronic Communications Regulations (PECR), automated marketing calls need the person\'s prior consent, and under regulation 24 the message must give the caller\'s name and an address or a free-to-call number.\n• **Saying it is AI.** In the EU, Article 50(1) and (5) of the AI Act require that people are informed they are interacting with an AI system unless this is obvious, at the latest at the first interaction, from 2 August 2026. California\'s AB 1609 on customer service chatbots, signed on 28 September 2026, adds chatbot disclosure and a good-faith effort to connect customers to a person; we check whether it applies to your calls. Our agents say they are AI in the opening line wherever they are used.\n• **Recording calls.** US federal law allows recording with the consent of one party to the call (18 U.S.C. §2511(2)(d)), but state rules vary and some are stricter, so the rules for your callers\' locations are checked. Under GDPR, people must be told the purpose and legal basis at the time their data is collected. So when calls are recorded or transcribed, the agent says so at the start.\n• **Inbound first.** Callers who ring you have chosen to call. That is why our projects start with inbound calls, and why outbound calls are limited to reminders and callbacks with consent records we can show.',
-        '**Sources for this page, checked 12 December 2026:** [FCC 24-17](https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf), [FCC 24-104](https://docs.fcc.gov/public/attachments/FCC-24-104A1.txt), [FCC on Lingo Telecom](https://docs.fcc.gov/public/attachments/DOC-404951A1.pdf), [PECR regulation 19](https://www.legislation.gov.uk/uksi/2003/2426/regulation/19) and [regulation 24](https://www.legislation.gov.uk/uksi/2003/2426/regulation/24), [EU AI Act Article 50](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50), [California Governor, 28 September 2026](https://www.gov.ca.gov/2026/09/28/governor-newsom-signs-commonsense-legislation-to-make-your-life-easier/), [18 U.S.C. 2511](https://www.law.cornell.edu/uscode/text/18/2511), [GDPR Article 13](https://gdpr-info.eu/art-13-gdpr/), and the pricing pages of [Retell](https://www.retellai.com/pricing), [Vapi](https://vapi.ai/pricing), [Bland](https://www.bland.ai/pricing), [ElevenLabs](https://elevenlabs.io/pricing/agents) and [Twilio](https://www.twilio.com/en-us/voice/pricing/us).',
+        'Platform defaults do not always protect the caller. On Vapi, for example, a direct transfer over Twilio, Telnyx or Vonage simply [ends the call](https://docs.vapi.ai/call-forwarding) if the line is busy or nobody answers. So we design each failure before launch and test it:',
+        '• **Nobody answers the transfer.** The agent comes back, says so, and books a callback or takes a message.\n• **The calendar or CRM is slow or down.** It stops waiting after a short limit, takes the details and says how the booking will be confirmed.\n• **The voice platform is down.** Your phone carrier sends calls to voicemail, a backup number or your team.\n• **It cannot understand the caller.** After two attempts, it offers a person or a callback.',
+        'Every failure is logged, so the weekly review shows what broke and how often.',
       ],
     },
 
@@ -198,34 +252,35 @@ export const aiVoiceAgents: ServiceContent = {
       eyebrow: 'Which route',
       tone: 'ink',
       heading: 'Voice Platform, Phone System Add-On or a Custom Voice Agent?',
-      subheading: 'Several platforms let you build a voice agent yourself. We recommend the simplest route that handles your real calls reliably.',
+      subheading:
+        'We recommend the simplest route that handles your real calls. Vendor prices were checked on 30 December 2026.',
       columns: ['Route', 'Good fit when', 'Watch out for'],
       items: [
         {
-          title: 'Voice agent platform (Retell, Vapi, Bland, ElevenLabs)',
+          title: 'Voice agent platform',
           columns: [
-            'Most voice agents. Retell lists $0.07–$0.44 a minute on pay as you go, depending on the models and voice chosen, Vapi $0.05 a minute for hosting with models passed through at cost, Bland $0.14 a minute on its Start plan, and ElevenLabs Agents $0.08 a minute beyond a plan’s included minutes (official pricing pages, checked 15 December 2026)',
-            'Per-minute prices are rarely all-in: telephony is usually billed on top, and on some platforms, such as Vapi and ElevenLabs, the language model too (Bland\'s rate includes its models). Health data needs a business associate agreement, sometimes only on enterprise plans or as a paid add-on (Vapi lists a $2,000-a-month HIPAA add-on)',
+            'Most voice agents. [Retell](https://www.retellai.com/pricing) lists $0.07 to $0.44 a minute, [Vapi](https://vapi.ai/pricing) $0.05 for hosting, [Bland](https://www.bland.ai/pricing) $0.14 on its Start plan, and [ElevenLabs](https://elevenlabs.io/pricing/agents) $0.08 beyond the included minutes',
+            'The minute price is rarely the full price. Vapi and ElevenLabs bill the language model on top, and phone charges are often extra too',
           ],
         },
         {
           title: 'AI receptionist from your phone or help desk provider',
           columns: [
-            'Your phone system or help desk already offers an AI answering feature and your calls are simple',
-            'Check what it can book, how it transfers, whether it says it is AI, and whether calls and summaries reach your CRM. Test it on your real calls first',
+            'Your provider already offers one and your calls are simple',
+            'Check what it can book, how it transfers and whether summaries reach your CRM',
           ],
         },
         {
           title: 'Custom voice pipeline',
           columns: [
-            'Unusual call flows, strict data rules or high volume. Telephony from providers such as Twilio (US local calls from $0.0085 a minute inbound and $0.014 outbound) and speech models such as OpenAI\'s realtime models, billed per audio token (December 2026)',
-            'More to build, test and maintain. You manage each provider\'s data terms and keep up with model changes',
+            'Unusual call flows, strict data rules or high volume. Phone service from a provider such as [Twilio](https://www.twilio.com/en-us/voice/pricing/us) starts at $0.0085 a minute for US local calls received',
+            'More to build, test and maintain. See [custom AI development](/services/custom-ai-development)',
           ],
         },
         {
           title: 'No voice agent',
           columns: [
-            'Most callers want to book, and a text with a booking link, a clearer phone menu or a callback form would do',
+            'A text with a booking link, a clearer phone menu or a callback form would do',
             'Cheapest and quickest. See [appointment booking automation](/solutions/appointment-booking-automation)',
           ],
         },
@@ -239,7 +294,9 @@ export const aiVoiceAgents: ServiceContent = {
       tone: 'paper',
       heading: 'Do You Need an AI Voice Agent? Five Questions First',
       content: [
-        'A voice agent is not always the answer. Sometimes a clearer phone menu, an online booking link sent by text or a callback form fixes the problem for less. We ask these questions in the audit, in this order, before recommending a build. If calls are mainly about bookings, also see [appointment booking automation](/solutions/appointment-booking-automation).',
+        'We ask these questions in the audit, in this order, before recommending a build.',
+        'We are not the right fit if you want cold calling, an agent that pretends to be human, or a copy of a real person\'s voice without their written permission. Calls that need judgment or empathy, such as complaints, bereavement or clinical questions, should stay with people.',
+        'If the work spans several systems and needs no call, an [AI agent](/services/ai-agent-development) may fit better. See [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation), [AI agents vs AI assistants](/blog/ai-agents-vs-ai-assistants) and the [AI agents for business](/products/ai-agents-platforms) you may already license. For typed requests, see [AI virtual assistant](/products/ai-customer-support/ai-virtual-assistant), and for new enquiries, [lead qualification for calls and chat](/blog/automated-lead-qualification-chat-phone).',
       ],
       figure: fig(
         'readiness-questions',
@@ -255,8 +312,8 @@ export const aiVoiceAgents: ServiceContent = {
       tone: 'secondary',
       heading: 'How We Build an AI Voice Agent: Six Phases, Each With a Gate',
       content: [
-        'Voice agents follow the same published process as all our work, from audit to production. Two things matter most here. Before building, we listen to real calls or call notes and agree which call types the agent takes, the exact opening line and every transfer route. And before it answers your main line, it runs on after-hours or overflow calls, so your team keeps the busiest hours while the review builds confidence.',
-        'How long each phase takes depends on the call types, your phone set-up, how easy your calendar and CRM are to connect and how quickly access is granted, so the timeline is set in your proposal rather than quoted here.',
+        'Two things matter most. Before building, we listen to real calls or read call notes, and agree which calls the agent takes. And it starts on after-hours or overflow calls, so your team keeps the busiest hours while you review how it does.',
+        'You receive the working agent, its scripts and approved answers, the connections, the transfer and backup routes, the test calls with results, and an admin guide. The phone number and every platform account stay in your name, and you own what we write for you. Voice platforms, models and voices stay under their providers\' terms.',
       ],
       figure: fig(
         'process-phases',
@@ -264,56 +321,17 @@ export const aiVoiceAgents: ServiceContent = {
         1163
       ),
     },
+
+    // ========== CALLING RULES ==========
     {
-      type: 'grid',
-      eyebrow: 'Phase gates',
+      type: 'text',
+      eyebrow: 'Calling rules',
       tone: 'ink',
-      heading: 'What Each Phase Delivers for Your Voice Agent',
-      subheading: 'Nothing moves to the next phase until its gate is met.',
-      columns: ['Phase', 'What happens', 'Gate before the next phase'],
-      items: [
-        {
-          title: '1. Discovery',
-          columns: [
-            'We review call reasons, volumes by hour, sample recordings or notes, your phone set-up and the systems a call needs',
-            'Agreement on the first call types and the owner',
-          ],
-        },
-        {
-          title: '2. Strategy and design',
-          columns: [
-            'We define call flows, tools, transfer routes, the AI and recording notices, consent records for any outbound calls, the voice and the platform',
-            'You approve the design in writing',
-          ],
-        },
-        {
-          title: '3. Development',
-          columns: [
-            'We connect the number, calendar, CRM and transfers, write the instructions and approved answers, and write the test calls',
-            'A working agent on a test line',
-          ],
-        },
-        {
-          title: '4. Testing',
-          columns: [
-            'Test calls on real phones with different accents, noise, interruptions, wrong details and attempts to get it off-script',
-            'The owner signs off on calls, transfers and logs',
-          ],
-        },
-        {
-          title: '5. Deployment',
-          columns: [
-            'Live on after-hours or overflow calls first, then wider. Documentation handed over',
-            'A named owner on your side and a review routine',
-          ],
-        },
-        {
-          title: '6. Monitoring and improvement',
-          columns: [
-            'We review transfers, hang-ups, outcomes, a sample of calls and cost per call, fix scripts and re-run the test calls. Scope and terms are agreed per project',
-            'Regular review and the next call type',
-          ],
-        },
+      heading: 'Calling Rules: Consent, AI Disclosure and Call Recording',
+      content: [
+        'Voice agents fall under calling and recording rules that chatbots never meet. This is a summary, not legal advice. Rules differ by country and state, so have your own counsel review any outbound use.',
+        '• **US outbound calls.** The FCC [confirmed in February 2024](https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf) that AI voices count as "artificial" under the Telephone Consumer Protection Act. Calls need the person\'s prior express consent and must say who is calling. Telemarketing needs written consent.\n• **The cost of ignoring it.** The FCC [fined a consultant $6,000,000](https://docs.fcc.gov/public/attachments/FCC-24-104A1.txt) for illegal robocalls to New Hampshire voters in 2024.\n• **UK marketing calls.** Automated marketing calls need [prior consent](https://www.legislation.gov.uk/uksi/2003/2426/regulation/19), and must give the caller\'s name and [an address or freephone number](https://www.legislation.gov.uk/uksi/2003/2426/regulation/24).\n• **Saying it is AI.** The [EU AI Act](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50) requires it at the first interaction, unless it is obvious. Our agents say so in the opening line everywhere.\n• **Recording.** US federal law allows recording when [one party consents](https://www.law.cornell.edu/uscode/text/18/2511), but some states are stricter. Under [GDPR](https://gdpr-info.eu/art-13-gdpr/), people must be told why their data is collected. So the agent gives a recording notice at the start.',
+        'This is why we start with inbound calls. Outbound calls are limited to reminders and callbacks people agreed to, with consent records you can show.',
       ],
     },
 
@@ -324,8 +342,8 @@ export const aiVoiceAgents: ServiceContent = {
       tone: 'paper',
       heading: 'Privacy, Security and Data for Voice Agents',
       content: [
-        'A phone call carries names, numbers, voices and sometimes health or account details, and it passes through several providers. These are the points we design for, checked in December 2026:',
-        '• **Who keeps what.** Recordings and transcripts are usually stored by the voice platform or telephony provider, not by the AI model provider, and the defaults keep a lot: as of December 2026, Vapi records calls by default, Retell keeps call data with no automatic deletion unless a retention period is set, and ElevenLabs keeps conversation data for two years. So retention is set in each account and agreed with you before launch.\n• **Model training.** OpenAI states that data sent to its API is not used to train its models unless you opt in, and has applied this since 1 March 2023. Its abuse-monitoring logs are kept for up to 30 days, and its realtime voice endpoint is eligible for zero data retention. We check the current terms of every provider in the chain.\n• **Health data.** In the US, calls with patient information need providers that sign a business associate agreement. Retell, Vapi, Bland, Synthflow and ElevenLabs each offer one, some only on enterprise plans or as a paid add-on, and OpenAI lists its realtime endpoints as HIPAA-eligible. A signed agreement does not make a set-up compliant by itself, so configuration and access are reviewed too.\n• **Card payments.** Our voice agents do not take card numbers by voice. Payments go to a secure link or a person.\n• **Checking who is calling.** Before sharing order, booking or account details, the agent checks the caller against details you choose, such as a booking reference and postcode.\n• **Callers trying to misuse it.** Callers can try to talk the agent into discounts or other people\'s details. Prompt injection is ranked first in the OWASP Top 10 for LLM Applications 2026, so the agent can only use the tools and answers you approved, whatever it is told.\n• **Voices.** We use the platform\'s stock voices, or a custom voice only with the written permission of the person whose voice it is.',
+        'A call can carry names, voices and health or account details, and it passes through several providers. These are the points we settle before launch:',
+        '• **How long calls are kept.** The defaults keep a lot. Vapi [records calls by default](https://docs.vapi.ai/security-and-privacy/hipaa), and both [Retell](https://docs.retellai.com/accounts/data-retention) and [ElevenLabs](https://elevenlabs.io/docs/eleven-agents/customization/privacy/retention) keep call data with no time limit unless you set one. We agree the limit with you and set it.\n• **Model training.** OpenAI [does not train on API data](https://developers.openai.com/api/docs/guides/your-data) unless you opt in. We check the terms of every provider in the chain.\n• **US health data.** Providers must sign a business associate agreement. ElevenLabs offers one to [eligible customers](https://elevenlabs.io/docs/eleven-agents/legal/hipaa), and Vapi lists a [$2,000-a-month add-on](https://vapi.ai/pricing). Signing it does not make a set-up compliant by itself.\n• **Card payments.** The agent does not take card numbers. It sends a secure link or passes the call to a person.\n• **Identity checks.** It checks the caller against details you choose before sharing anything about an order or account.\n• **Misuse.** Callers may try to talk it into discounts or other people\'s details. It can only use the tools and answers you approved.',
       ],
     },
 
@@ -333,45 +351,11 @@ export const aiVoiceAgents: ServiceContent = {
     {
       type: 'text',
       eyebrow: 'After launch',
-      tone: 'ink',
-      heading: 'After Launch: How to Tell If Your Voice Agent Is Working',
+      tone: 'secondary',
+      heading: 'After Launch: Common AI Voice Agent Mistakes and What to Watch',
       content: [
-        'Callers, services and prices change, and so do the models and voices underneath. These are the measures we review with clients, because each one points to a specific fix:',
-        '• **Outcomes by call type:** booked, answered, message taken or transferred, so you can see what the agent actually resolves.\n• **Transfers and reasons:** which calls went to a person and why. Many transfers on one call type mean the script or the data is missing something.\n• **Hang-ups:** where in the call people gave up, which usually points to a slow, confusing or repeated question.\n• **Call reviews:** a sample of calls listened to each week, including ones the agent thought went well.\n• **Booking accuracy:** appointments checked against what the caller asked for.\n• **Cost per completed call:** platform, telephony and model usage, divided by the calls that reached the right outcome, so higher volume or a new voice does not surprise you.',
-        'Monitoring and improvement after launch are part of our process, and scope and terms are agreed per project. What you own is set out below.',
-      ],
-    },
-
-    // ========== FAILURE MODES ==========
-    {
-      type: 'grid',
-      eyebrow: 'Common mistakes',
-      tone: 'paper',
-      heading: 'Three Common AI Voice Agent Mistakes and How to Avoid Them',
-      subheading: 'These are the reasons callers hang up, and voice agents get switched off.',
-      columns: ['Mistake', 'What happens', 'How to avoid it'],
-      items: [
-        {
-          title: 'No easy way to a person',
-          columns: [
-            'Callers repeat "agent!" into a loop and hang up angry, or call back and wait again',
-            'A person on request at any point, transfer with a summary, and a callback out of hours',
-          ],
-        },
-        {
-          title: 'Slow or talks over people',
-          columns: [
-            'Long pauses and missed interruptions make the call feel broken',
-            'Short replies, interruption handling, and tests on real phone lines, not a laptop',
-          ],
-        },
-        {
-          title: 'Calling without consent',
-          columns: [
-            'Outbound AI calls without the right consent or disclosure create legal risk',
-            'Inbound first; outbound only with recorded consent; say it is AI; give the recording notice',
-          ],
-        },
+        'Services, prices and callers change, and so do the models underneath. Watch these measures, because each one points to a fix:',
+        '• **Outcomes by call type:** booked, answered, message taken or transferred.\n• **Reasons for transfers:** many on one call type mean the script or data is missing something.\n• **Hang-ups:** where people give up usually marks a slow or confusing question.\n• **Saved details:** bookings, names and numbers checked against the recording.\n• **Cost per completed call:** everything you pay providers, divided by the calls that reached the right outcome.',
       ],
       figure: fig(
         'failure-modes',
@@ -385,84 +369,13 @@ export const aiVoiceAgents: ServiceContent = {
       type: 'text',
       eyebrow: 'Cost',
       tone: 'ink',
-      heading: 'What AI Voice Agent Development Costs',
+      heading: 'What AI Voice Agent Development Costs, and Ways to Start',
       content: [
-        'We do not publish fixed prices, because one project is an after-hours receptionist with one calendar and another handles several call types across a phone system, CRM and booking tool. Every proposal ties the fee to concrete deliverables: the audit, the design, the build and any ongoing support. Platform, telephony and AI usage are paid by you directly to each provider.',
-        'What moves the cost:',
-        '• **Call types.** Each type of call needs its own flow, answers, transfers and test calls.\n• **Phone set-up.** Forwarding from an existing number is simplest; connecting to a hosted phone system or contact centre takes more work.\n• **Integrations.** Calendar, CRM, booking and order systems each need a connection and tests.\n• **Languages and voices.** Each language needs its own script, testing and review.\n• **Rules and data.** Health data, recordings, outbound consent records and data location add design and checks.\n• **Platform or custom.** Configuring a voice platform is quicker; a custom pipeline gives more control over voice, latency and data.\n• **Running cost.** Voice platforms and telephony are usually billed per minute, so cost per call is estimated in the proposal and tracked after launch.',
-        'Running cost is best judged per completed call: everything you pay the providers, divided by the calls that reached the right outcome. As an illustration from list prices only, a three-minute call on Retell built from its listed parts ($0.055 voice infrastructure, $0.035 for its Tell-1 model, $0.015 voice and $0.015 US telephony, so $0.12 a minute) comes to about $0.36 in platform charges (15 December 2026), before transfer minutes, add-ons or the calls that did not complete. Our testing guide walks through the [cost per completed call](/blog/ai-voice-agent-testing) calculation, and our guide to [AI voice agent cost](/blog/ai-voice-agent-cost) prices a full month of calls, line by line, on five platforms.',
-        'The cheapest way to find out is the [free automation audit](/free-automation-audit). We look at your call reasons, volumes and phone set-up, tell you whether a voice agent, a simpler fix or neither is the right answer, and give you a scoped proposal if there is a fit.',
-      ],
-    },
-
-    // ========== WAYS TO WORK ==========
-    {
-      type: 'grid',
-      eyebrow: 'Ways to work',
-      tone: 'secondary',
-      heading: 'Ways to Work With Us on AI Voice Agents',
-      subheading: 'Every engagement starts with the free audit. Scope and terms are agreed per project.',
-      columns: ['Engagement', 'What you get', 'Best for'],
-      items: [
-        {
-          title: 'Free automation audit',
-          columns: [
-            'A review of your call reasons, volumes and phone set-up, with a plain answer on voice agent, simpler fix or neither',
-            'Teams that want an outside view before spending anything',
-          ],
-        },
-        {
-          title: 'After-hours pilot',
-          columns: [
-            'A voice agent for one or two call types on after-hours or overflow calls, tested on real phones, with call logs and reviews',
-            'Businesses that want proof before it answers the main line',
-          ],
-        },
-        {
-          title: 'Voice agent build',
-          columns: [
-            'A voice agent across several call types, connected to your calendar, CRM and phone system, with transfers, logging and documentation',
-            'Teams with steady call volume and clear call types',
-          ],
-        },
-        {
-          title: 'Fix an existing voice agent',
-          columns: [
-            'A review of transfers, hang-ups and call recordings, then fixes to scripts, tools and testing',
-            'Businesses whose current voice bot frustrates callers',
-          ],
-        },
-        {
-          title: 'Advisory only',
-          columns: [
-            'Call scope, platform choice, compliance checklist and test calls your team can build from. See [AI strategy and advisory](/services/ai-strategy-advisory)',
-            'Companies with in-house developers',
-          ],
-        },
-      ],
-    },
-
-    // ========== OWNERSHIP ==========
-    {
-      type: 'text',
-      eyebrow: 'What you own',
-      tone: 'paper',
-      heading: 'What You Receive and What You Own',
-      content: [
-        'What a project delivers is fixed in your proposal. A full voice agent build typically includes the call flows and opening lines, the configured agent with its instructions and approved answers, the connections to your calendar, CRM or help desk, the transfer and fallback routes, the test calls with their results, and an admin guide covering how to change answers, re-run the tests and switch the agent off.',
-        '• **The phone number** stays in your own carrier account, so it can be forwarded, moved to another platform or taken back at any time.\n• **The voice platform and provider accounts** are in your name, and you pay them directly.\n• **What we write for you:** instructions, scripts, integration code, test calls and documentation.\n• **Call records:** logs, summaries, transcripts and recordings sit in your accounts, under the retention you set, and can be exported.\n• **Third-party parts,** such as the voice platform, models and voices, stay under their providers\' terms.',
-      ],
-    },
-
-    // ========== NOT A FIT ==========
-    {
-      type: 'text',
-      eyebrow: 'Not a fit',
-      tone: 'ink',
-      heading: 'When We Are Not the Right Fit',
-      content: [
-        'We would rather say no early than build a voice agent your callers hate. We are probably not the right partner if:',
-        '• **You want cold calling or robocall campaigns.** We do not build outbound agents that call people who have not agreed to it.\n• **You want the agent to pretend to be human.** Our voice agents say they are AI.\n• **You want to clone a real person\'s voice** without that person\'s written permission.\n• **Most calls need judgment or empathy,** such as complaints, bereavement, debt or clinical triage. Those stay with people.\n• **You need a full contact-centre replacement** across hundreds of agents and queues. That needs a contact-centre platform programme, though we can advise on it.',
+        'We do not publish fixed prices, because an after-hours receptionist with one calendar and an agent for several call types are very different projects. You pay platform, phone and AI usage directly to each provider. What moves the cost:',
+        '• **Call types.** Each needs its own script, answers, transfers and test calls.\n• **Phone set-up.** Forwarding is simplest. A contact center takes more work.\n• **Connections.** Each calendar, CRM or order system needs a link and tests.\n• **Languages.** Each needs its own script, testing and review.\n• **Regulated data.** Health data and outbound consent records add design and checks.',
+        'For running costs, our guide to [AI voice agent cost](/blog/ai-voice-agent-cost) prices a full month of calls on five platforms. Every engagement starts with the [free automation audit](/free-automation-audit).',
+        'After that, you can choose:',
+        '• **After-hours pilot:** one or two call types, reviewed before it goes near your main line.\n• **Full build:** several call types, connected to your calendar, [CRM](/solutions/crm-automation) and phone system.\n• **Fix an existing voice agent** that frustrates callers.\n• **Advice only:** call scope, platform choice and test calls for your own team. See [AI strategy and advisory](/services/ai-strategy-advisory).',
       ],
     },
 
@@ -472,41 +385,31 @@ export const aiVoiceAgents: ServiceContent = {
       eyebrow: 'Your options',
       tone: 'paper',
       heading: 'Choosing an AI Voice Agent Development Company, a Freelancer or Doing It Yourself',
-      subheading: 'Whichever route you take, ask who owns the phone number and recordings, how the agent is tested on real phone lines, and what happens when a transfer is not answered.',
+      subheading:
+        'Whichever you choose, ask who owns the phone number and recordings, how the agent is tested on real phone lines, and what happens when a transfer is not answered.',
       columns: ['Route', 'Strengths', 'Trade-offs'],
       items: [
         {
-          title: 'Build it yourself on a voice platform',
+          title: 'Build it yourself',
           columns: [
             'Quick to demo, and you control every setting',
-            'Transfers, integrations, consent records, testing on real lines and call reviews take far longer than the demo suggests',
+            'Transfers, connections, consent records and testing take far longer than the demo suggests',
           ],
         },
         {
-          title: 'Hire a freelancer',
+          title: 'Freelance developer',
           columns: [
-            'Lower day rate, quick start for a prototype',
-            'Often stops at the demo. Ask who owns the phone number, platform account, scripts and call logs, and who fixes it after launch',
+            'Quick to start for a single, well-defined agent',
+            'Often stops at the demo. Ask who fixes it after launch',
           ],
         },
         {
-          title: 'Work with Clickmasters',
+          title: 'Clickmasters',
           columns: [
-            'Call scope, tools, transfers, disclosures, testing and reviews designed together, in accounts you own',
-            'Costs more up front than a prototype. Needs time from the person who owns your phones',
+            `Call scope, transfers, disclosures and testing designed together, in accounts you own. Founded in ${COMPANY_FACTS.foundingYear} and led by [${COMPANY_FACTS.founder.name}, ${COMPANY_FACTS.founder.jobTitle}](${COMPANY_FACTS.founder.profilePath}), with ${COMPANY_FACTS.projectsDeliveredText} across all company services, not only voice agents. See our [AI receptionist reference design](/case-studies/ai-receptionist-lead-response-automation)`,
+            'Costs more up front than a prototype. Needs time from the person who runs your phones',
           ],
         },
-      ],
-    },
-
-    // ========== RELATED ==========
-    {
-      type: 'text',
-      eyebrow: 'Related',
-      tone: 'secondary',
-      heading: 'Related Services and Guides',
-      content: [
-        '• **The wider service:** [AI agents and assistants](/services/ai-agents-and-assistants), and its other parts: [AI chatbot development](/services/ai-chatbots), [AI knowledge assistants](/services/ai-knowledge-assistants), [AI agent development services](/services/ai-agent-development) and [AI lead generation](/services/ai-lead-generation).\n• **Voice in depth:** [AI voice agents](/solutions/ai-voice-agents), our [AI voice agent](/products/ai-customer-support/ai-voice-agent) software page and [AI virtual assistant](/products/ai-customer-support/ai-virtual-assistant).\n• **Calls that become work:** [appointment booking automation](/solutions/appointment-booking-automation), [customer support automation](/solutions/customer-support-automation) and [CRM automation](/solutions/crm-automation).\n• **How we build:** the [AI receptionist case study](/case-studies/ai-receptionist-lead-response-automation), with its tech stack and test method.\n• **Guides:** [AI voice agent testing](/blog/ai-voice-agent-testing), [automated lead qualification for calls, chat and forms](/blog/automated-lead-qualification-chat-phone), [AI agents vs workflow automation](/blog/ai-agents-vs-workflow-automation) and [AI agents vs AI assistants](/blog/ai-agents-vs-ai-assistants).',
       ],
     },
 
@@ -536,19 +439,9 @@ export const aiVoiceAgents: ServiceContent = {
             'They suit different calls. An AI receptionist can answer at night and take several calls at once. A person is better with upset callers, unusual requests and anything that needs judgment. Many businesses use both: AI for after-hours and overflow calls, people for the rest.',
         },
         {
-          title: 'What does AI voice agent development include?',
-          description:
-            'Choosing which calls the agent handles, setting up the phone number or forwarding, connecting the calendar, CRM or order system, writing the opening line and approved answers, designing transfers and callbacks, testing on real phones, launching on after-hours or overflow calls first, and reviewing calls after launch. You own the configuration and call logs.',
-        },
-        {
           title: 'Can it use our existing phone number?',
           description:
             'Usually, yes. There are four ways: forward calls from your number after hours or when lines are busy, which is quickest; import a number you hold with a carrier such as Twilio into the voice platform; connect your phone system to the platform by SIP trunk; or, rarely, move the number to a new carrier. We check your provider and phone system in the audit before recommending one.',
-        },
-        {
-          title: 'Who owns the phone number, configuration and call records?',
-          description:
-            'You do. The number stays in your carrier account, the voice platform and provider accounts are in your name, and the instructions, scripts, integration code, test calls and documentation we write are yours. Call logs, transcripts and recordings sit in your accounts under the retention you set and can be exported.',
         },
         {
           title: 'Will callers know they are talking to AI?',
@@ -556,44 +449,24 @@ export const aiVoiceAgents: ServiceContent = {
             'Yes. Our voice agents say they are an AI assistant at the start of the call, and the rules in several places require this or are moving that way. Callers can ask for a person at any point. It also sets the right expectations if the agent misunderstands.',
         },
         {
-          title: 'How does it hand a call over to a person?',
-          description:
-            'When the caller asks, or the call matches a rule you set, such as a complaint or an urgent issue, the agent transfers to the right person or queue and passes on a short summary. If nobody is free, it books a callback and logs the details, so the caller does not have to repeat themselves.',
-        },
-        {
-          title: 'What happens if our calendar or CRM is unavailable?',
-          description:
-            'The agent does not guess. Lookups have short time limits, and if a system does not respond, the agent tells the caller, takes their details and explains how the booking will be confirmed. The request is logged for your team to finish, and the failure shows up in the weekly review.',
-        },
-        {
           title: 'Can an AI voice agent make outbound calls?',
           description:
             'Yes, but only to people who have given the right consent, such as appointment reminders or a callback they asked for, and with an easy way to opt out. Rules on automated and AI-voiced calls are strict in the US, UK and EU, so we check consent records before any outbound call is built. We do not build cold-calling agents.',
         },
         {
-          title: 'Are calls recorded?',
-          description:
-            'Only if you choose to. If calls are recorded or transcribed, the agent gives a recording notice at the start, because rules on recording consent vary by place. You decide how long recordings and transcripts are kept, and who can listen to them.',
-        },
-        {
-          title: 'How natural does it sound?',
-          description:
-            'Modern voices sound natural, and the bigger differences are speed and turn-taking. We keep replies short, let callers interrupt, confirm key details and test on real phone lines. It will still misunderstand sometimes, so it confirms bookings before making them and offers a person when it is unsure.',
-        },
-        {
           title: 'Can it handle different accents and noisy calls?',
           description:
-            'Mostly, but it will sometimes mishear. We test with the accents, line quality and background noise your callers really have, on real mobiles and landlines, and the agent reads back names, numbers and dates before acting on them. When it cannot understand after two attempts, it offers a person or a callback.',
+            'Mostly, but it will sometimes mishear. In our own small test, people talking nearby cut the details heard fully right from 52 to 39 of 70. So we test with the accents, line quality and noise your callers really have, and the agent reads details back before saving them. After two failed attempts, it offers a person or a callback.',
+        },
+        {
+          title: 'Can an AI voice agent take down names and email addresses correctly?',
+          description:
+            'Not reliably from sound alone. In our own test at phone-line quality, an open speech recognition model got 10 of 10 phone numbers right, but only 4 of 10 surnames and 1 of 10 email addresses. Spelling the surname raised it to 8 of 10. The test was small and used computer voices, so treat it as a demonstration. We design agents to ask for spellings, read details back and collect email addresses by text.',
         },
         {
           title: 'Can it speak more than one language?',
           description:
             'Yes, where the speech and voice models support the language. Each language gets its own script, approved answers, test calls and review, because an agent that works well in one language is not automatically good in another. Languages are agreed in the design and add to the build and testing.',
-        },
-        {
-          title: 'How do you test a voice agent before it goes live?',
-          description:
-            'With simulated callers for many scenarios repeated, recordings to check names, numbers and dates, and real calls from different phones and rooms for transfers, keypad input and text messages. We measure response delay, interruptions, transfers, misheard details, the spoken notices and cost per completed call, against pass marks agreed with you first.',
         },
         {
           title: 'Which platforms do you build on?',

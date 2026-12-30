@@ -1,0 +1,159 @@
+// Voice agent hearing test: does speech recognition save the right phone number, name, date or email from a phone call?
+// Published by Clickmasters with https://clickmastersaiautomation.com/services/ai-voice-agents
+//
+// Run:  npm install kokoro-js@1.2.1 @huggingface/transformers@3.8.1
+//       node voice-detail-hearing-test.mjs            (add --list to print every wrong value)
+// The first run downloads about 1.5 GB of open models. Work is split over a few processes; set WORKERS=2 on a small computer.
+// Both models together take 10 minutes or more. MODEL=base runs only the smaller one, which is much quicker.
+//
+// What it does: 70 details we made up are spoken by 10 synthetic voices (5 US, 5 UK), then heard three ways:
+//   clear = the original audio; phone = 300-3400 Hz, 8 kHz, mu-law, as on an ordinary phone line;
+//   noisy = the phone version with three other people talking behind it, 10 dB quieter than the caller.
+// Two open speech recognition models write down each one. A value counts as right only if all of it is right.
+// Differences in format ("3:15" or "quarter past three") are not errors.
+// After the first run we corrected our own test, not the models: "four forty free?" invited "4:43", so the wording became "Can you do
+// four forty, please?", and the scoring stopped counting "references F9S30", "quarter pass three" and "to" for "two" as errors.
+// Limits: synthetic voices speak more clearly than most callers, the models are small, and no live phone network,
+// voice platform or read-back is involved. It shows which details need checking, not how a given product performs.
+import { fork } from 'node:child_process';
+import fs from 'node:fs';
+import os from 'node:os';
+
+const DIR = './voice-test-audio';
+const VOICES = ['af_heart', 'bm_george', 'am_michael', 'bf_emma', 'af_bella', 'bm_fable', 'am_fenrir', 'bf_isabella', 'af_nicole', 'bm_lewis'];
+const MODELS = ['onnx-community/whisper-base.en', 'onnx-community/whisper-small.en'].filter((m) => !process.env.MODEL || m.includes(process.env.MODEL));
+const LINES = ['clear', 'phone', 'noisy'];
+const D = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'];
+const say = (s) => [...s].map((c) => (/\d/.test(c) ? D[c] : c)).join(', ');
+
+// ---- The answer key (fixed before the first run) ----
+const phones = ['2125550147', '4155550163', '3035550118', '6175550192', '7135550155', '2065550109', '3125550176', '4045550134', '6025550181', '5035550120'];
+const refs = ['B7T49', 'M3P82', 'D5V16', 'F9S30', 'K2E75', 'P8B61', 'N4C93', 'T6D27', 'G1Z58', 'V5M04'];
+const names = ['Clarke', 'Nguyen', 'Kerr', 'Whitaker', 'Okafor', 'Schmidt', 'Reyes', 'Patel', 'Macleod', 'Thompson'];
+const dates = [['March', 'fifteenth', 15], ['June', 'thirtieth', 30], ['May', 'thirteenth', 13], ['October', 'second', 2], ['August', 'nineteenth', 19],
+  ['January', 'sixth', 6], ['July', 'twenty-first', 21], ['February', 'fourth', 4], ['November', 'sixteenth', 16], ['April', 'ninth', 9]];
+const times = [['quarter past three', '3:15'], ['half past nine', '9:30'], ['ten fifteen', '10:15'], ['four forty', '4:40'], ['quarter to five', '4:45'],
+  ['two fifty', '2:50'], ['eleven thirty', '11:30'], ['one fifteen', '1:15'], ['eight forty-five', '8:45'], ['twelve twenty', '12:20']];
+const emails = [['sam dot okafor', 'sam.okafor'], ['j clarke', 'jclarke'], ['priya dot patel', 'priya.patel'], ['tom kerr seven', 'tomkerr7'], ['anna underscore reyes', 'anna_reyes'],
+  ['info', 'info'], ['ben dot whitaker', 'ben.whitaker'], ['m schmidt', 'mschmidt'], ['lucy nguyen', 'lucynguyen'], ['accounts', 'accounts']];
+const domains = [['northgate clinic dot com', 'northgateclinic.com'], ['example dot com', 'example.com'], ['harbor dental dot com', 'harbordental.com'], ['example dot org', 'example.org'], ['mapletree dot net', 'mapletree.net']];
+const cases = [];
+const add = (type, i, text, want) => cases.push({ id: `${type}-${i}`, type, voice: VOICES[i], text, want });
+phones.forEach((p, i) => add('phone number', i, `My number is ${say(p.slice(0, 3))}. ${say(p.slice(3, 6))}. ${say(p.slice(6))}.`, p));
+refs.forEach((r, i) => add('booking reference', i, `The booking reference is ${say(r)}.`, r));
+names.forEach((n, i) => add('surname, said', i, `The surname is ${n}.`, n.toLowerCase()));
+names.forEach((n, i) => add('surname, spelled', i, `The surname is spelled ${say(n.toUpperCase())}.`, n.toLowerCase()));
+dates.forEach(([m, d, n], i) => add('date', i, `Can I come in on ${m} ${d}?`, `${m.toLowerCase()} ${n}`));
+times.forEach(([t, v], i) => add('time', i, `Can you do ${t}, please?`, v));
+emails.forEach(([s, v], i) => add('email address', i, `My email is ${s} at ${domains[i % 5][0]}.`, `${v}@${domains[i % 5][1]}`));
+
+// ---- Reading the value out of the transcript, whatever its format ----
+const ONES = Object.fromEntries(['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'].map((w, i) => [w, i]));
+const TENS = { twenty: 20, thirty: 30, forty: 40, fifty: 50 };
+const ORD = { first: 1, second: 2, third: 3, fourth: 4, fifth: 5, sixth: 6, seventh: 7, eighth: 8, ninth: 9, tenth: 10, eleventh: 11, twelfth: 12, thirteenth: 13, fourteenth: 14, fifteenth: 15, sixteenth: 16, seventeenth: 17, eighteenth: 18, nineteenth: 19, twentieth: 20, thirtieth: 30 };
+const LETTER = { bee: 'b', be: 'b', see: 'c', sea: 'c', dee: 'd', gee: 'g', jay: 'j', kay: 'k', em: 'm', en: 'n', oh: 'o', pea: 'p', pee: 'p', queue: 'q', are: 'r', tea: 't', tee: 't', you: 'u', ex: 'x', why: 'y', zee: 'z', zed: 'z' };
+const after = (s, re) => { const m = s.match(re); return m ? s.slice(m.index + m[0].length) : s; };
+const numWords = (s) => s.replace(/\b(twenty|thirty|forty|fifty)[- ](one|two|three|four|five|six|seven|eight|nine|first|second|third|fourth|fifth|sixth|seventh|eighth|ninth)\b/g, (_, a, b) => TENS[a] + (ONES[b] ?? ORD[b]))
+  .replace(/[a-z]+/g, (w) => ONES[w] ?? TENS[w] ?? w);
+const chars = (s) => s.split(/[^a-z0-9]+/).map((w) => (w in ONES && ONES[w] < 10 ? ONES[w] : LETTER[w] ?? w)).join('');
+function read(type, raw) {
+  const s = raw.toLowerCase().replace(/[’']/g, '').trim();
+  if (type === 'phone number') return after(s, /number(?: is|s)?/).replace(/\btoo?\b/g, '2').replace(/\bfor\b/g, '4').replace(/\bate\b/g, '8').split(/[^a-z0-9]+/).map((w) => (w === 'oh' || w === 'o' ? 0 : ONES[w] ?? w)).join('').replace(/\D/g, '');
+  if (type === 'booking reference') return chars(after(s, /references?(?: is)?/).replace(/\btoo?\b/g, '2').replace(/\bfor\b/g, '4').replace(/\bate\b/g, '8')).toUpperCase();
+  if (type === 'surname, said') return after(s, /(?:surnames?|names?)(?: is)?/).replace(/[^a-z]/g, '');
+  if (type === 'surname, spelled') return chars(after(s, /spell(?:ed|ing|t)?(?: as)?/)).replace(/[^a-z]/g, '');
+  if (type === 'date') {
+    const t = numWords(s).replace(/[a-z]+/g, (w) => ORD[w] ?? w);
+    const m = t.match(/(january|february|march|april|may|june|july|august|september|october|november|december)\D{0,8}(\d+)/) ;
+    const r = t.match(/(\d+)(?:st|nd|rd|th)?(?: of)? (january|february|march|april|may|june|july|august|september|october|november|december)/);
+    return m ? `${m[1]} ${+m[2]}` : r ? `${r[2]} ${+r[1]}` : '';
+  }
+  if (type === 'time') {
+    let m = s.replace(/(quarter|half)[- ]?(?:past|pass|after)\b/, '$1 past').match(/(quarter past|half past|quarter to|quarter till)\s+(\w+)/);
+    if (m) { const h = ONES[m[2]] ?? +m[2]; const back = /to|till/.test(m[1].slice(7)); return `${back ? (h === 1 ? 12 : h - 1) : h}:${back ? 45 : m[1][0] === 'h' ? 30 : 15}`; }
+    m = numWords(s).match(/\b(\d{1,2})[:. -]+(\d{2})\b/) || numWords(s).match(/\b(\d{1,2})(\d{2})\b/);
+    return m ? `${+m[1]}:${m[2]}` : '';
+  }
+  return after(s, /e-?mail(?: address)?(?: is)?/).replace(/\bunderscore\b/g, '_').replace(/\bdot\b/g, '.').replace(/\bat\b/, '@').replace(/[a-z]+/g, (w) => ONES[w] ?? w).replace(/[^a-z0-9@._]/g, '').replace(/^\.+|\.+$/g, '');
+}
+// Would the saved value look normal to staff? Ten digits, five letters and digits, a real date or time, any name, an address with one @ and a dot.
+const LOOKS = { 'phone number': /^\d{10}$/, 'booking reference': /^[A-Z]\d[A-Z]\d\d$/, 'surname, said': /^[a-z]{2,}$/, 'surname, spelled': /^[a-z]{2,}$/, date: /^\w+ ([1-9]|[12]\d|3[01])$/, time: /^([1-9]|1[0-2]):[0-5]\d$/, 'email address': /^[a-z0-9._]+@[a-z0-9]+\.[a-z]{2,}$/ };
+
+// ---- Audio ----
+const sinc = (x) => (x === 0 ? 1 : Math.sin(Math.PI * x) / (Math.PI * x));
+function resample(x, from, to, cutoff) { // windowed-sinc low-pass and resample in one step
+  const out = new Float32Array(Math.floor((x.length * to) / from)), c = (2 * cutoff) / from, half = Math.ceil(24 / c);
+  for (let i = 0; i < out.length; i++) {
+    const p = (i * from) / to; let v = 0;
+    for (let j = Math.max(0, Math.ceil(p - half)); j <= Math.min(x.length - 1, p + half); j++) v += x[j] * c * sinc(c * (j - p)) * (0.5 + 0.5 * Math.cos((Math.PI * (j - p)) / half));
+    out[i] = v;
+  }
+  return out;
+}
+const rms = (x) => Math.sqrt(x.reduce((a, v) => a + v * v, 0) / x.length);
+const muLaw = (v) => { const s = Math.sign(v), y = Math.round((Math.log1p(255 * Math.min(1, Math.abs(v))) / Math.log(256)) * 127) / 127; return (s * (Math.pow(256, y) - 1)) / 255; };
+function phoneLine(x24) {
+  const x = resample(x24, 24000, 8000, 3400), low = resample(x, 8000, 8000, 300);
+  return resample(x.map((v, i) => muLaw(v - low[i])), 8000, 16000, 3400);
+}
+const load = (i) => { const b = fs.readFileSync(`${DIR}/${i}.f32`); return new Float32Array(b.buffer, b.byteOffset, b.length / 4); };
+function heard(i, line) {
+  const x = load(i);
+  if (line === 'clear') return resample(x, 24000, 16000, 7600);
+  if (line === 'phone') return phoneLine(x);
+  const babble = new Float32Array(x.length);
+  for (const k of [11, 26, 43]) { const o = load((i + k) % cases.length), g = 1 / rms(o); for (let n = 0; n < x.length; n++) babble[n] += o[(n + k * 500) % o.length] * g; }
+  const g = (rms(x) / rms(babble)) * Math.pow(10, -10 / 20);
+  return phoneLine(x.map((v, n) => v + babble[n] * g));
+}
+
+// ---- Workers: first the speaking, then the listening ----
+if (process.argv[2] === '--worker') {
+  const [stage, w, n] = [process.argv[3], +process.argv[4], +process.argv[5]];
+  const session_options = { intraOpNumThreads: 2, interOpNumThreads: 1 };
+  const T = await import('@huggingface/transformers');
+  const speaker = 'onnx-community/Kokoro-82M-v1.0-ONNX';
+  const opts = { dtype: 'fp32', device: 'cpu', session_options };
+  if (stage === 'download') { // one process fetches everything first, so the workers never write the same file at once
+    await Promise.all([T.StyleTextToSpeech2Model.from_pretrained(speaker, opts), T.AutoTokenizer.from_pretrained(speaker), ...MODELS.map((m) => T.pipeline('automatic-speech-recognition', m, opts))]);
+    process.exit(0);
+  }
+  const mine = cases.map((c, i) => i).filter((i) => i % n === w);
+  if (stage === 'speak') {
+    const { KokoroTTS } = await import('kokoro-js');
+    const tts = new KokoroTTS(await T.StyleTextToSpeech2Model.from_pretrained(speaker, opts), await T.AutoTokenizer.from_pretrained(speaker));
+    for (const i of mine) { const a = (await tts.generate(cases[i].text, { voice: cases[i].voice })).audio; fs.writeFileSync(`${DIR}/${i}.f32`, Buffer.from(a.buffer, a.byteOffset, a.byteLength)); }
+  } else {
+    const rows = [], clips = mine.flatMap((i) => LINES.map((line) => ({ i, line, audio: heard(i, line) })));
+    for (const model of MODELS) {
+      const asr = await T.pipeline('automatic-speech-recognition', model, opts);
+      for (const { i, line, audio } of clips) rows.push({ i, model, line, heard: (await asr(audio, { max_new_tokens: 60 })).text.trim() });
+    }
+    process.send(rows);
+  }
+  process.exit(0);
+}
+const n = +process.env.WORKERS || Math.max(1, Math.min(8, Math.floor(os.cpus().length / 4)));
+const self = process.argv[1];
+const run = (stage, count) => Promise.all(Array.from({ length: count }, (_, w) => new Promise((ok, no) => {
+  const p = fork(self, ['--worker', stage, w, count], { silent: false, stdio: ['ignore', 'ignore', 'ignore', 'ipc'] }); let rows = [];
+  p.on('message', (m) => (rows = m)); p.on('exit', (c) => (c ? no(new Error(`${stage} worker ${w} stopped with code ${c}`)) : ok(rows)));
+})));
+const t0 = Date.now();
+fs.mkdirSync(DIR, { recursive: true });
+await run('download', 1);
+const t1 = Date.now();
+await run('speak', n);
+const rows = (await run('listen', n)).flat().map((r) => { const c = cases[r.i], got = read(c.type, r.heard); return { ...r, ...c, got, ok: got === c.want, looks: LOOKS[c.type].test(got) }; });
+fs.writeFileSync('voice-test-results.json', JSON.stringify(rows, null, 1));
+const types = [...new Set(cases.map((c) => c.type))];
+for (const model of MODELS) {
+  console.log(`\n${model.split('/')[1]}: values fully right (of 10; total of ${cases.length})`);
+  console.log(['line'.padEnd(8), ...types, 'total', 'wrong but looks normal'].join(' | '));
+  for (const line of LINES) {
+    const r = rows.filter((x) => x.model === model && x.line === line), bad = r.filter((x) => !x.ok);
+    console.log([line.padEnd(8), ...types.map((t) => r.filter((x) => x.type === t && x.ok).length), r.length - bad.length, `${bad.filter((x) => x.looks).length} of ${bad.length}`].join(' | '));
+  }
+}
+if (process.argv.includes('--list')) for (const r of rows.filter((x) => !x.ok)) console.log(`${r.model.slice(23)} ${r.line} ${r.voice} want ${r.want} got ${r.got || '-'} <- "${r.heard}"`);
+console.log(`\n${((Date.now() - t1) / 1000).toFixed(0)} seconds after loading the models (${((t1 - t0) / 1000).toFixed(0)} s), ${n} processes`);

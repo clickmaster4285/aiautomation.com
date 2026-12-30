@@ -1,0 +1,56 @@
+// AI review test. AI reads your invoices and a person has time to check only 1 in 10. Which ones should they check?
+// Clickmasters AI Automation, 30 December 2026. Rename to ai-review-test.mjs and run: node ai-review-test.mjs
+//
+// This is a simulation, not client data. We invent 1,000 companies with 2,000 invoices each. Every company gets its own
+// random mix of the settings below, chosen before we saw any result. Every method checks exactly the same number (200).
+
+const COMPANIES = 1000, ITEMS = 2000, CHECKS = ITEMS / 10, CATCH = 0.9; // the person spots 9 in 10 mistakes they look at
+let seed = 20261230;
+const rnd = () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+const between = (a, b) => a + (b - a) * rnd();
+const bell = () => Math.sqrt(-2 * Math.log(1 - rnd())) * Math.cos(2 * Math.PI * rnd());
+
+const company = () => ({
+  wrong: between(0.01, 0.08),      // share of invoices the AI misreads
+  honesty: between(0.5, 2),        // how much lower the AI's confidence is when it is wrong (0 = no clue)
+  ruleHits: between(0.4, 0.8),     // share of mistakes that break a simple rule, such as lines not adding up to the total
+  ruleFalse: between(0.01, 0.05),  // share of correct invoices that break the rule anyway
+  spread: between(1, 1.6),         // how uneven invoice amounts are
+});
+function invoices(c) {
+  return Array.from({ length: ITEMS }, () => {
+    const bad = rnd() < c.wrong, amount = Math.exp(5.5 + c.spread * bell());
+    return { bad, amount, loss: bad ? amount * between(0.05, 1) : 0, sure: bell() - (bad ? c.honesty : 0), rule: rnd() < (bad ? c.ruleHits : c.ruleFalse), luck: rnd(), seen: rnd() < CATCH };
+  });
+}
+const by = (list, f) => [...list].sort((a, b) => f(a) - f(b));
+const methods = {
+  'Picked at random': (l) => by(l, (x) => x.luck).slice(0, CHECKS),
+  'Largest amounts': (l) => by(l, (x) => -x.amount).slice(0, CHECKS),
+  'AI is least sure': (l) => by(l, (x) => x.sure).slice(0, CHECKS),
+  'Breaks a rule, then random': (l) => by(l, (x) => (x.rule ? 0 : 1) + x.luck / 2).slice(0, CHECKS),
+  'Breaks a rule, then least sure': (l) => [...by(l.filter((x) => x.rule), (x) => x.sure), ...by(l.filter((x) => !x.rule), (x) => x.sure)].slice(0, CHECKS),
+  'Rule, then half unsure, half large': (l) => {
+    const pick = new Set(by(l.filter((x) => x.rule), (x) => -x.amount).slice(0, CHECKS));
+    const half = pick.size + Math.floor((CHECKS - pick.size) / 2);
+    for (const x of by(l, (x) => x.sure)) { if (pick.size >= half) break; pick.add(x); }
+    for (const x of by(l, (x) => -x.amount)) { if (pick.size >= CHECKS) break; pick.add(x); }
+    return [...pick];
+  },
+};
+const names = Object.keys(methods), sum = (a, f) => a.reduce((t, x) => t + f(x), 0);
+const err = {}, money = {}, bestE = {}, bestM = {}; for (const n of names) { err[n] = []; money[n] = []; bestE[n] = bestM[n] = 0; }
+for (let i = 0; i < COMPANIES; i++) {
+  const l = invoices(company()), bad = sum(l, (x) => x.bad), lost = sum(l, (x) => x.loss);
+  for (const n of names) {
+    const p = methods[n](l); if (p.length !== CHECKS) throw Error(n);
+    const got = p.filter((x) => x.bad && x.seen);
+    err[n].push(got.length / bad); money[n].push(sum(got, (x) => x.loss) / lost);
+  }
+  const top = (m) => names.reduce((a, b) => (m[b][i] > m[a][i] ? b : a));
+  bestE[top(err)]++; bestM[top(money)]++;
+}
+const avg = (a) => Math.round((100 * sum(a, (x) => x)) / a.length) + '%';
+console.log('Checking 1 invoice in 10 (average of', COMPANIES, 'companies)\n');
+console.log('What the person checks'.padEnd(37), 'Mistakes caught'.padEnd(17), 'Wrong money caught'.padEnd(20), 'Most mistakes in'.padEnd(18), 'Most money in');
+for (const n of names) console.log(n.padEnd(37), avg(err[n]).padEnd(17), avg(money[n]).padEnd(20), String(bestE[n]).padEnd(18), bestM[n]);

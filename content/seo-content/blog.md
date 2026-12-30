@@ -104,3 +104,5 @@ https://clickmastersaiautomation.com/blog/customer-complaint-management-automati
 https://clickmastersaiautomation.com/blog/saas-subscription-cancellation-automation
 https://clickmastersaiautomation.com/blog/customer-purchase-order-processing-automation
 https://clickmastersaiautomation.com/blog/certificate-of-insurance-management-automation
+https://clickmastersaiautomation.com/blog/engineering-change-order-management-automation
+https://clickmastersaiautomation.com/blog/employee-training-compliance-automation

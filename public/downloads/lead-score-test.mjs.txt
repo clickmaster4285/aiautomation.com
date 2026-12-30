@@ -1,0 +1,74 @@
+// Lead score test. Should a lead score come from agreed rules, from your past leads, or from both?
+// Clickmasters AI Automation, 30 December 2026. Rename to lead-score-test.mjs and run: node lead-score-test.mjs
+//
+// This is a simulation, not client data. We invent 500 companies. Each has its own hidden truth about who buys.
+// All settings below were chosen before we saw any result.
+//  - A lead has 10 yes/no facts (in our area, right industry, asked for a date, and so on). Four of them really matter,
+//    by different amounts. The other six do not. About 1 lead in 5 buys.
+//  - RULES: the sales lead names the facts that matter. They spot each real one 3 times in 4, and wrongly add each of
+//    the others 1 time in 6. Every named fact gets one point.
+//  - PAST LEADS: a standard statistical score (logistic regression) learns the points from past leads with a known result.
+//  - BOTH: the same method, but it starts from the rules and moves away only as far as the past leads justify.
+// Measure: a rep can call 1 new lead in 5 first. How many of the real buyers are in that group?
+
+const COMPANIES = 500, NEW = 2000, FACTS = 10, SIZES = [25, 50, 100, 200, 500, 1000, 2000];
+let seed = 20261230;
+const rnd = () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+const sig = (z) => 1 / (1 + Math.exp(-z));
+const D = FACTS + 1; // facts plus a base level
+
+function company() {
+  const often = Array.from({ length: FACTS }, () => 0.2 + 0.6 * rnd()); // how common each fact is
+  const truth = Array.from({ length: FACTS }, (_, i) => (i < 4 ? 0.5 + 1.5 * rnd() : 0)); // the first four matter
+  const draw = () => often.map((p) => (rnd() < p ? 1 : 0));
+  const sum = (x, w) => x.reduce((a, v, i) => a + v * w[i], 0);
+  const sample = Array.from({ length: 1000 }, draw);
+  let lo = -12, hi = 4; // base level so that 1 lead in 5 buys
+  for (let k = 0; k < 40; k++) { const m = (lo + hi) / 2; const r = sample.reduce((a, x) => a + sig(m + sum(x, truth)), 0) / 1000; if (r > 0.2) hi = m; else lo = m; }
+  const lead = () => { const x = draw(); return { x, buys: rnd() < sig(lo + sum(x, truth)) ? 1 : 0 }; };
+  const rules = truth.map((w) => (w > 0 ? (rnd() < 0.75 ? 1 : 0) : rnd() < 1 / 6 ? 1 : 0));
+  return { truth, rules, lead, sum };
+}
+
+// Logistic regression with a pull of strength 2 towards `start` (Newton's method). The base level is not pulled.
+function learn(leads, start) {
+  const b = [-1.4, ...start];
+  for (let it = 0; it < 12; it++) {
+    const H = Array.from({ length: D }, () => new Float64Array(D + 1));
+    for (const { x, buys } of leads) {
+      let z = b[0]; for (let i = 0; i < FACTS; i++) if (x[i]) z += b[i + 1];
+      const p = sig(z), w = p * (1 - p), v = [1, ...x];
+      for (let i = 0; i < D; i++) if (v[i]) { H[i][D] += buys - p; for (let j = 0; j < D; j++) if (v[j]) H[i][j] += w; }
+    }
+    for (let i = 0; i < D; i++) { const pull = i ? 2 : 0.01; H[i][i] += pull; H[i][D] -= pull * (b[i] - (i ? start[i - 1] : -1.4)); }
+    for (let i = 0; i < D; i++) for (let r = 0; r < D; r++) if (r !== i) { const f = H[r][i] / H[i][i]; for (let c = i; c <= D; c++) H[r][c] -= f * H[i][c]; }
+    let move = 0; for (let i = 0; i < D; i++) { const s = H[i][D] / H[i][i]; b[i] += s; move += Math.abs(s); }
+    if (move < 1e-6) break;
+  }
+  return b.slice(1);
+}
+
+function caught(c, news, w) { // share of buyers in the best-scored fifth; equal scores are in random order
+  const s = news.map((l) => [c.sum(l.x, w), l.tie, l.buys]).sort((a, b) => b[0] - a[0] || a[1] - b[1]);
+  let got = 0, all = 0; s.forEach((r, i) => { all += r[2]; if (i < NEW / 5) got += r[2]; });
+  return got / all;
+}
+
+const res = { rules: [], best: [], past: {}, both: {} }; for (const n of SIZES) { res.past[n] = []; res.both[n] = []; }
+for (let k = 0; k < COMPANIES; k++) {
+  const c = company(), news = Array.from({ length: NEW }, () => ({ ...c.lead(), tie: rnd() })), past = Array.from({ length: 2000 }, c.lead);
+  res.rules.push(caught(c, news, c.rules)); res.best.push(caught(c, news, c.truth));
+  for (const n of SIZES) {
+    const p = past.slice(0, n);
+    res.past[n].push(caught(c, news, learn(p, Array(FACTS).fill(0))));
+    res.both[n].push(caught(c, news, learn(p, c.rules)));
+  }
+}
+const avg = (a) => (100 * a.reduce((x, y) => x + y, 0) / a.length).toFixed(1);
+const beats = (a, b) => Math.round(100 * a.filter((v, i) => v > b[i]).length / a.length) + '%';
+console.log('Real buyers among the 1 in 5 leads called first (average of', COMPANIES, 'companies)\n');
+console.log('No score, any order: 20.0%');
+console.log('Rules only:         ', avg(res.rules) + '%');
+console.log('Perfect knowledge:  ', avg(res.best) + '%  (the most any score could reach)\n');
+console.log('Past leads'.padEnd(12), 'Past leads only'.padEnd(17), 'Beats rules in'.padEnd(16), 'Rules + past leads'.padEnd(20), 'Beats rules in'.padEnd(16), 'Both beats past only in');
+for (const n of SIZES) console.log(String(n).padEnd(12), (avg(res.past[n]) + '%').padEnd(17), beats(res.past[n], res.rules).padEnd(16), (avg(res.both[n]) + '%').padEnd(20), beats(res.both[n], res.rules).padEnd(16), beats(res.both[n], res.past[n]));

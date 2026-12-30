@@ -127,7 +127,7 @@ export const employeeLifecycleAutomation: BlogArticle = {
             'prepare the account with the standard groups and apps for the role, and send requested extras to the app owner for approval;',
             'raise the equipment request in the IT service desk early enough for supplier lead times;',
             'assign department tasks, such as a buddy, a desk and team channels, and tell the manager what is ready;',
-            'assign required training and schedule first-week and first-month check-ins.',
+            '[assign required training](/blog/employee-training-compliance-automation) and schedule first-week and first-month check-ins.',
           ],
         },
         {

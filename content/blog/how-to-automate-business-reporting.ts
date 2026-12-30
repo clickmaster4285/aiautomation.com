@@ -28,7 +28,7 @@ export const howToAutomateBusinessReporting: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Data and Integration',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-28',
+  dateModified: '2026-12-30',
   readMinutes: 15,
   intro: [
     'Most guides on how to automate business reporting stop at "connect your sources and schedule the report". That part is the easy bit. The hard part is what happens on the Monday a source fails to sync, a field is renamed or a branch manager receives a copy showing another branch’s figures. A report that builds itself is only useful if it is still right when nobody is watching it.',
@@ -239,7 +239,7 @@ export const howToAutomateBusinessReporting: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'This is the layer most automated reports skip, and the one that decides whether people keep trusting them. Each check compares the report with something outside it, and each has an agreed result when it fails:',
+          text: 'This is the layer most automated reports skip, and the one that decides whether people keep trusting them. Which checks matter most? In [our test of six report checks](/services/ai-reporting-automation#which-checks-catch-a-wrong-report-we-tested-six), “the total looks unusual” stopped only 1,221 of 4,500 deliberately broken reports, while matching rows and totals by region stopped 4,000. Each check compares the report with something outside it, and each has an agreed result when it fails:',
         },
         {
           type: 'table',
