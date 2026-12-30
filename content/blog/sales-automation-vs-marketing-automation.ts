@@ -26,7 +26,7 @@ export const salesAutomationVsMarketingAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Growth Automation',
   datePublished: '2026-12-11',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-30',
   readMinutes: 11,
   intro: [
     'Ask five software vendors about sales automation vs marketing automation and you will get five answers, each shaped around the product they sell. Underneath the sales pitch, the split is simple: the two tools work with different people at different moments, and they are run by different teams.',
@@ -256,7 +256,7 @@ export const salesAutomationVsMarketingAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Treated separately, sales automation and marketing automation each make one team faster. Run as sales and marketing automation together, they turn the path from first enquiry to signed customer into one system that someone can see, measure and fix. That is what we mean by [business growth automation](/services/business-growth-automation): the capture, follow-up, nurture, booking and handoff steps built as one pipeline in your own CRM, with consent and stop rules built in.',
+          text: 'Treated separately, sales automation and marketing automation each make one team faster. Run as sales and marketing automation together, they turn the path from first enquiry to signed customer into one system that someone can see, measure and fix. That is what we mean by [business growth automation](/services/business-growth-automation): the capture, follow-up, nurture, booking and handoff steps built as one pipeline in your own CRM, with consent and stop rules built in. In [our simulation of 1,000 leads](/services/business-growth-automation#who-still-gets-messages-after-they-reply-book-or-opt-out-we-tested-it), separate stop rules in each tool still messaged 392 people who had already replied, booked, bought or opted out.',
         },
         {
           type: 'p',

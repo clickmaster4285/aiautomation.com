@@ -1,0 +1,63 @@
+// Who still gets messages after they reply, book, buy or opt out?  Clickmasters, 30 December 2026.
+// Published with https://clickmastersaiautomation.com/services/business-growth-automation
+//
+// Run it: save as stop-rule-test.mjs, then: node stop-rule-test.mjs   (Node 20 or later, no installs, about a second)
+//
+// A simulation. 1,000 made-up leads enter three tools on the same day. Over 30 days each tool can send its own messages:
+//   sales tool (email) days 0, 2, 5, 9, 14; booking tool (text) days 1, 4, 8; marketing tool (email) days 3, 10, 17, 24. All go out at 10:00.
+// Half the leads do one thing that should stop every message: 20% reply by email, 15% book, 10% opt out (half by email link,
+// half by texting STOP) and 5% buy by phone. The time is random within the 30 days.
+// Each tool only sees what happens inside it: sales sees replies, booking sees bookings and STOP, marketing sees email opt-outs.
+// Purchases are only in the CRM. 8% of leads are in the CRM twice, and the booking tool uses the second record.
+//
+// Limits: we made up the shares, the schedule and the 8%. Different numbers give different totals. What carries over is the pattern:
+// which set-up can miss a stop, and why. No real tools, leads or customers are involved.
+
+const LEADS = 1000, DAYS = 30, SEND_HOUR = 10, SYNC_HOUR = 2;
+const TOOLS = { sales: [0, 2, 5, 9, 14], booking: [1, 4, 8], marketing: [3, 10, 17, 24] };
+const SEEN_BY = { reply: 'sales', book: 'booking', textStop: 'booking', emailOptOut: 'marketing', buy: 'crm' };
+
+function random(seed) { // mulberry32, so every run gives the same leads
+  return () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+}
+function makeLeads(seed, events = true) {
+  const r = random(seed);
+  return Array.from({ length: LEADS }, () => {
+    const p = r(), at = r() * DAYS * 24, twice = r() < 0.08;
+    const event = !events ? null : p < 0.2 ? 'reply' : p < 0.35 ? 'book' : p < 0.4 ? 'emailOptOut' : p < 0.45 ? 'textStop' : p < 0.5 ? 'buy' : null;
+    return { event, at, twice };
+  });
+}
+// When does this tool know it must stop? Infinity = never.
+const nextSync = (h) => Math.ceil((h - SYNC_HOUR) / 24) * 24 + SYNC_HOUR;
+const otherRecord = (lead, tool) => lead.twice && (tool === 'booking') !== (SEEN_BY[lead.event] === 'booking');
+const SETUPS = {
+  'No stop rules': () => Infinity,
+  'Each tool has its own stop rule': (l, tool) => (SEEN_BY[l.event] === tool ? l.at : Infinity),
+  'Tools share stops once a night': (l, tool) => (SEEN_BY[l.event] === tool ? l.at : otherRecord(l, tool) ? Infinity : nextSync(l.at)),
+  'Every send checks the CRM first': (l, tool) => (SEEN_BY[l.event] === tool ? l.at : otherRecord(l, tool) ? Infinity : l.at),
+  'Same, with duplicates merged': (l) => l.at,
+};
+function run(leads, knows) {
+  let sent = 0, wrong = 0, afterOptOut = 0; const people = new Set(), optOuts = new Set();
+  leads.forEach((l, i) => {
+    for (const [tool, days] of Object.entries(TOOLS)) for (const d of days) {
+      const t = d * 24 + SEND_HOUR;
+      if (l.event && t >= knows(l, tool)) continue;
+      sent++;
+      if (l.event && t >= l.at) { wrong++; people.add(i); if (/OptOut|Stop/.test(l.event)) { afterOptOut++; optOuts.add(i); } }
+    }
+  });
+  return { sent, wrong, people: people.size, afterOptOut, optOutPeople: optOuts.size };
+}
+const leads = makeLeads(1);
+console.log(`Leads who should stop getting messages: ${leads.filter((l) => l.event).length}, of whom opted out: ${leads.filter((l) => /OptOut|Stop/.test(l.event)).length}, in the CRM twice: ${leads.filter((l) => l.twice).length}\n`);
+for (const [name, knows] of Object.entries(SETUPS)) {
+  const r = run(leads, knows);
+  const many = Array.from({ length: 200 }, (_, s) => run(makeLeads(s + 1), knows).people);
+  console.log(`${name}: ${r.wrong} messages to ${r.people} people after they should have stopped; ${r.afterOptOut} to ${r.optOutPeople} people who had opted out. People, over 200 random sets: ${Math.min(...many)} to ${Math.max(...many)}`);
+}
+// Checks on the test itself.
+const quiet = makeLeads(1, false);
+for (const [name, knows] of Object.entries(SETUPS)) { const r = run(quiet, knows); if (r.wrong !== 0 || r.sent !== LEADS * 12) throw new Error(`control failed: ${name}`); }
+console.log('\nControl: with no replies, bookings, purchases or opt-outs, every set-up sent all 12,000 messages and none counted as wrong.');

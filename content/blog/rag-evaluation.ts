@@ -31,7 +31,7 @@ export const ragEvaluation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'AI Knowledge Assistants',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-30',
   readMinutes: 15,
   intro: [
     'RAG evaluation is how you find out, with evidence, whether a knowledge assistant built on retrieval-augmented generation finds the right passages, writes answers those passages support, and shows each person only what they are allowed to open. A demo answers ten friendly questions. An evaluation answers a few hundred, including the awkward ones, and is run again every time something changes.',
@@ -269,7 +269,7 @@ export const ragEvaluation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'This is the part a staff assistant cannot skip, and the part most evaluation guides leave out. The design behind it, checking identity before the search and filtering passages by each person’s existing access, is described on our [knowledge assistant service page](/services/ai-knowledge-assistants). The tests below prove the design works. Run them with real test accounts in your identity system, not with an administrator account and a setting that pretends to be someone else.',
+          text: 'This is the part a staff assistant cannot skip, and the part most evaluation guides leave out. The design behind it, checking identity before the search and filtering passages by each person’s existing access, is described on our [knowledge assistant service page](/services/ai-knowledge-assistants). In [our own permission test](/services/ai-knowledge-assistants#can-an-ai-assistant-leak-restricted-documents-we-tested-five-set-ups), hiding forbidden links in the answer still let restricted text reach the model on 30 of 48 questions. The tests below prove the design works. Run them with real test accounts in your identity system, not with an administrator account and a setting that pretends to be someone else.',
         },
         {
           type: 'table',

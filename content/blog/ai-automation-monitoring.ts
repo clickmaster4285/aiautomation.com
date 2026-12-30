@@ -35,7 +35,7 @@ export const aiAutomationMonitoring: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'AI Workflow Automation',
   datePublished: '2026-12-15',
-  dateModified: '2026-12-15',
+  dateModified: '2026-12-30',
   readMinutes: 13,
   intro: [
     'Most automations do not fail loudly. A form arrives, the workflow runs, every step returns a success code and the run history shows a green tick. Three days later a sales manager asks why a promising lead was never called. The contact was created, but its owner field was empty, so nobody was assigned. The run worked. The business result did not.',
@@ -139,7 +139,7 @@ export const aiAutomationMonitoring: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'Wrong classifications, answers not supported by the source, outputs that break the expected format, confidence thresholds breached where the tool provides a meaningful score, the human correction rate, and how all of these change over time. A model’s confidence is not a guarantee of correctness: models can be confidently wrong, and scores mean different things in different tools ([document extraction accuracy](/blog/document-extraction-accuracy) shows how to test one on your own data). The most reliable signal is usually the share of outputs people correct or reject.',
+              text: 'Wrong classifications, answers not supported by the source, outputs that break the expected format, confidence thresholds breached where the tool provides a meaningful score, the human correction rate, and how all of these change over time. A model’s confidence is not a guarantee of correctness: models can be confidently wrong, and scores mean different things in different tools ([document extraction accuracy](/blog/document-extraction-accuracy) shows how to test one on your own data). The most reliable signal is usually the share of outputs people correct or reject. When a person can check only some results, pick them with care: in [our simulation of six ways to choose](/services/ai-automation#which-ai-results-should-a-person-check-we-tested-six-ways), a random one in ten caught 9% of mistakes, and rule-breakers plus the least certain results caught 66%.',
             },
           ],
         },

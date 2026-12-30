@@ -1,0 +1,107 @@
+[
+ {
+  "group": 1,
+  "k": "engineering change order",
+  "avg5y": 8.2,
+  "avg1y": 22.7,
+  "weeks": "120/262"
+ },
+ {
+  "group": 1,
+  "k": "engineering change management",
+  "avg5y": 16.2,
+  "avg1y": 46.3,
+  "weeks": "145/262"
+ },
+ {
+  "group": 1,
+  "k": "engineering change request",
+  "avg5y": 2.3,
+  "avg1y": 9.1,
+  "weeks": "44/262"
+ },
+ {
+  "group": 1,
+  "k": "engineering change notice",
+  "avg5y": 1.5,
+  "avg1y": 5.4,
+  "weeks": "33/262"
+ },
+ {
+  "group": 1,
+  "k": "engineering change order software",
+  "avg5y": 0.1,
+  "avg1y": 0.5,
+  "weeks": "5/262"
+ },
+ {
+  "group": 2,
+  "k": "engineering change order",
+  "avg5y": 8.4,
+  "avg1y": 23,
+  "weeks": "120/262"
+ },
+ {
+  "group": 2,
+  "k": "engineering change order automation",
+  "avg5y": 0,
+  "avg1y": 0,
+  "weeks": "0/262"
+ },
+ {
+  "group": 2,
+  "k": "ECR vs ECO",
+  "avg5y": 0,
+  "avg1y": 0,
+  "weeks": "0/262"
+ },
+ {
+  "group": 2,
+  "k": "engineering change process",
+  "avg5y": 15.2,
+  "avg1y": 30.2,
+  "weeks": "198/262"
+ },
+ {
+  "group": 2,
+  "k": "BOM management",
+  "avg5y": 9.5,
+  "avg1y": 34.2,
+  "weeks": "83/262"
+ },
+ {
+  "group": 3,
+  "k": "engineering change order",
+  "avg5y": 13.1,
+  "avg1y": 36,
+  "weeks": "120/262"
+ },
+ {
+  "group": 3,
+  "k": "ECO process",
+  "avg5y": 13.7,
+  "avg1y": 40.4,
+  "weeks": "88/262"
+ },
+ {
+  "group": 3,
+  "k": "engineering change control",
+  "avg5y": 12.3,
+  "avg1y": 44.7,
+  "weeks": "87/262"
+ },
+ {
+  "group": 3,
+  "k": "drawing revision control",
+  "avg5y": 0,
+  "avg1y": 0,
+  "weeks": "0/262"
+ },
+ {
+  "group": 3,
+  "k": "engineering change notification",
+  "avg5y": 0.2,
+  "avg1y": 0.9,
+  "weeks": "3/262"
+ }
+]

@@ -31,7 +31,7 @@ export const aiVoiceAgentTesting: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'AI Voice Agents',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-30',
   readMinutes: 13,
   intro: [
     'A voice agent can sound perfect in a browser demo and still fail its first real caller: a pause long enough that the caller says "hello?", a cut-off while someone reads out their phone number, a transfer that rings a voicemail box, or a date of birth heard wrong. None of these shows up in a transcript review. They happen in the audio, in the timing and on the phone network.',
@@ -200,7 +200,7 @@ export const aiVoiceAgentTesting: BlogArticle = {
             '**Score each value, not the whole transcript.** One wrong digit in a phone number is a failure, even if every other word is right.',
             '**Use recording replay where your platform offers it.** Vapi’s recording replay plays one of your recordings to the agent and scores what it heard "against an answer key you provide", using fixed rules with no AI judge.',
             '**Require read-back before action.** The agent repeats the name, number or date and waits for a "yes" before booking. Test that it really does, and that it handles "no, it’s 15, not 50".',
-            '**Test spelling.** Callers spell names letter by letter, and some use "B for Bravo". Check that the agent copes.',
+            '**Test spelling.** Callers spell names letter by letter, and some use "B for Bravo". Check that the agent copes. In [our own hearing test](/services/ai-voice-agents#does-a-voice-agent-hear-names-numbers-and-emails-correctly-we-tested-it), spelling a surname raised the score from 4 to 8 out of 10.',
           ],
         },
       ],

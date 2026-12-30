@@ -1,0 +1,75 @@
+// Which checks stop a wrong monthly report?  Clickmasters, 30 December 2026.
+// Published with https://clickmastersaiautomation.com/services/ai-reporting-automation
+//
+// Run it: save as report-check-test.mjs, then: node report-check-test.mjs   (Node 20 or later, no installs, a few seconds)
+//
+// A simulation. A made-up company with four regions reports monthly sales from about 1,200 orders. For each of nine faults we build
+// 500 months, break the data on its way into the report in that one way, and ask which checks notice. We also run 500 months with
+// no fault, to count false alarms. The checks only see what a real workflow can see: the report's copy of the data, last month's
+// total, and what the source system says about the same month (its own row count and totals).
+//
+// Limits: we made up the company, the size of the monthly swings and the nine faults. Real faults come in other mixtures and sizes,
+// so do not read the numbers as how often reports go wrong. What carries over is which kind of check can see which kind of fault.
+
+const MONTHS = 500, REGIONS = ['North', 'South', 'East', 'West'], DAYS = 30;
+
+function random(seed) { // mulberry32, so every run gives the same months
+  return () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+}
+const normal = (r) => Math.sqrt(-2 * Math.log(1 - r())) * Math.cos(2 * Math.PI * r());
+let nextId = 1;
+// Days run from 0 to 30; hour 0 to 24. Order value: median $80, long tail. Volume moves about 10% from month to month.
+function makeMonth(r) {
+  const n = Math.round(1200 * Math.exp(0.1 * normal(r)));
+  return Array.from({ length: n }, () => ({ id: nextId++, at: r() * DAYS * 24, region: REGIONS[Math.floor(r() * 4)], amount: Math.round(8000 * Math.exp(0.8 * normal(r))) / 100, refund: r() < 0.04 }))
+    .map((o) => (o.refund ? { ...o, amount: -o.amount } : o));
+}
+const dayOf = (o) => Math.floor(o.at / 24);
+
+// Each fault returns { report, source }. Usually the source is right and the report's copy is wrong.
+const FAULTS = {
+  'No fault (false alarms)': (m) => ({ report: m, source: m }),
+  'Last month sent again': (m, r, prev) => ({ report: prev, source: m }),
+  'Last day missing': (m) => ({ report: m.filter((o) => dayOf(o) < DAYS - 1), source: m }),
+  'Half the file loaded': (m) => ({ report: m.slice(0, Math.floor(m.length / 2)), source: m }),
+  'Some orders counted twice': (m, r) => ({ report: m.concat(m.filter(() => r() < 0.05)), source: m }),
+  'Refunds left out': (m) => ({ report: m.filter((o) => !o.refund), source: m }),
+  'One region in the wrong currency': (m) => ({ report: m.map((o) => (o.region === 'West' ? { ...o, amount: o.amount * 0.79 } : o)), source: m }),
+  'Month cut at the wrong hour': (m, r, prev) => ({ report: prev.filter((o) => o.at >= DAYS * 24 - 5).map((o) => ({ ...o, at: 0 })).concat(m.filter((o) => o.at < DAYS * 24 - 5)), source: m }),
+  'Orders put in the wrong region': (m, r) => ({ report: m.map((o) => (o.region === 'East' && r() < 0.2 ? { ...o, region: 'North' } : o)), source: m }),
+  'Source itself recorded nothing for 4 days': (m) => { const s = m.filter((o) => dayOf(o) < 11 || dayOf(o) > 14); return { report: s, source: s }; },
+};
+
+const sum = (rows) => rows.reduce((s, o) => s + o.amount, 0);
+const near = (a, b) => Math.abs(a - b) < 0.5; // within 50 cents, to ignore rounding
+const groups = (rows, key) => { const g = {}; for (const o of rows) { const k = key(o); (g[k] ??= { n: 0, t: 0 }); g[k].n++; g[k].t += o.amount; } return g; };
+const sameGroups = (a, b, key) => { const x = groups(a, key), y = groups(b, key); return [...new Set([...Object.keys(x), ...Object.keys(y)])].every((k) => x[k] && y[k] && x[k].n === y[k].n && near(x[k].t, y[k].t)); };
+const noEmptyDay = (rows) => new Set(rows.map(dayOf)).size === DAYS;
+
+// Each check returns true when it stops the report.
+const CHECKS = {
+  'Looks unusual (over 20% from last month)': ({ report, prev }) => Math.abs(sum(report) / sum(prev) - 1) > 0.2,
+  'Row count equals source': ({ report, source }) => report.length !== source.length,
+  'Total within 5% of source': ({ report, source }) => Math.abs(sum(report) / sum(source) - 1) > 0.05,
+  'Total equals source': ({ report, source }) => !near(sum(report), sum(source)),
+  'Count and total equal source, by region': ({ report, source }) => !sameGroups(report, source, (o) => o.region),
+  'Same, plus no empty days': ({ report, source }) => !sameGroups(report, source, (o) => o.region) || !noEmptyDay(report),
+};
+
+const result = {}, off = {};
+Object.entries(FAULTS).forEach(([name, breakIt], f) => {
+  const r = random(1000 + f), hits = Object.fromEntries(Object.keys(CHECKS).map((c) => [c, 0])), sizes = [];
+  for (let i = 0; i < MONTHS; i++) {
+    const prev = makeMonth(r), month = makeMonth(r), { report, source } = breakIt(month, r, prev);
+    for (const [c, check] of Object.entries(CHECKS)) if (check({ report, source, prev })) hits[c]++;
+    sizes.push(Math.abs(sum(report) / sum(month) - 1) * 100);
+  }
+  result[name] = hits;
+  off[name] = sizes.sort((a, b) => a - b)[MONTHS / 2].toFixed(1) + '%';
+});
+
+console.log(`Reports stopped, out of ${MONTHS} months for each fault\n`);
+for (const [f, hits] of Object.entries(result)) console.log(f.padEnd(44) + `total off by ${off[f]} (median)`.padEnd(32) + Object.values(hits).map((n) => String(n).padStart(5)).join(''));
+console.log('\nColumns: ' + Object.keys(CHECKS).join(' | '));
+console.log('\nAll faulty reports stopped (' + MONTHS * (Object.keys(FAULTS).length - 1) + ')');
+for (const c of Object.keys(CHECKS)) { const n = Object.entries(result).filter(([f]) => !f.startsWith('No fault')).reduce((s, [, h]) => s + h[c], 0); const all = Object.entries(result).filter(([f, h]) => !f.startsWith('No fault') && h[c] === MONTHS).length; console.log(c.padEnd(44), n, `faults always caught: ${all} of 9`); }

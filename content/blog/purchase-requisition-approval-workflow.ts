@@ -33,7 +33,7 @@ export const purchaseRequisitionApprovalWorkflow: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-16',
-  dateModified: '2026-12-22',
+  dateModified: '2026-12-30',
   readMinutes: 12,
   intro: [
     'A team lead emails finance asking for a new laptop. Finance replies asking which budget it comes from. The lead forwards the thread to their manager, who approves it from a phone two days later, but the approval sits in a reply nobody copied to purchasing. Meanwhile someone else orders the same laptop with a company card. Nobody did anything wrong. The request simply had no single place to live, no clear approver and no visible status.',
@@ -220,6 +220,10 @@ export const purchaseRequisitionApprovalWorkflow: BlogArticle = {
             ['Emergency purchases', 'No defined fast route', 'Emergency route with review afterwards', 'Emergency requests as a share of all'],
             ['Poor visibility after approval', 'Approval and order in different tools', 'Status shown to the requester until the order is sent', 'Time from approval to order'],
           ],
+        },
+        {
+          type: 'p',
+          text: 'Backups matter more than they seem. In [our simulation of five changes to an approval process](/services/business-process-automation#what-shortens-an-approval-process-we-tested-five-changes), asking a deputy after one day was the best single change for the slowest requests in 983 of 1,000 invented companies.',
         },
         {
           type: 'p',

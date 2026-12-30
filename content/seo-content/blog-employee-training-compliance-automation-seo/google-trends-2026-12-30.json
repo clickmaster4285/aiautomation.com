@@ -1,0 +1,107 @@
+[
+ {
+  "group": 1,
+  "k": "training matrix",
+  "avg5y": 7.3,
+  "avg1y": 18.5,
+  "weeks": "262/262"
+ },
+ {
+  "group": 1,
+  "k": "employee training tracking",
+  "avg5y": 0.4,
+  "avg1y": 1.1,
+  "weeks": "62/262"
+ },
+ {
+  "group": 1,
+  "k": "employee training records",
+  "avg5y": 1.2,
+  "avg1y": 3.3,
+  "weeks": "140/262"
+ },
+ {
+  "group": 1,
+  "k": "employee training software",
+  "avg5y": 2.7,
+  "avg1y": 5.8,
+  "weeks": "196/262"
+ },
+ {
+  "group": 1,
+  "k": "compliance training",
+  "avg5y": 25.6,
+  "avg1y": 51.6,
+  "weeks": "262/262"
+ },
+ {
+  "group": 2,
+  "k": "training matrix",
+  "avg5y": 7.3,
+  "avg1y": 18.5,
+  "weeks": "262/262"
+ },
+ {
+  "group": 2,
+  "k": "employee training compliance automation",
+  "avg5y": 0,
+  "avg1y": 0,
+  "weeks": "0/262"
+ },
+ {
+  "group": 2,
+  "k": "training compliance",
+  "avg5y": 25.6,
+  "avg1y": 51.6,
+  "weeks": "262/262"
+ },
+ {
+  "group": 2,
+  "k": "certification tracking",
+  "avg5y": 4,
+  "avg1y": 7.6,
+  "weeks": "261/262"
+ },
+ {
+  "group": 2,
+  "k": "training management system",
+  "avg5y": 8.9,
+  "avg1y": 19,
+  "weeks": "260/262"
+ },
+ {
+  "group": 3,
+  "k": "training matrix",
+  "avg5y": 9.6,
+  "avg1y": 24.2,
+  "weeks": "262/262"
+ },
+ {
+  "group": 3,
+  "k": "employee training compliance",
+  "avg5y": 2.2,
+  "avg1y": 5.2,
+  "weeks": "153/262"
+ },
+ {
+  "group": 3,
+  "k": "employee certification tracking",
+  "avg5y": 0,
+  "avg1y": 0.1,
+  "weeks": "4/262"
+ },
+ {
+  "group": 3,
+  "k": "training tracking software",
+  "avg5y": 1.6,
+  "avg1y": 3.9,
+  "weeks": "85/262"
+ },
+ {
+  "group": 3,
+  "k": "training records",
+  "avg5y": 23.8,
+  "avg1y": 52.6,
+  "weeks": "262/262"
+ }
+]
