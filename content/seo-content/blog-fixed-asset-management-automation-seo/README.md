@@ -1,6 +1,6 @@
 # /blog/fixed-asset-management-automation
 
-Created 30 Dec 2026. Committed locally 30 Dec 2026; not pushed or deployed, so no live page or Google Rich Results check yet. Top image: `banner` field (optional, added to `BlogArticle`). Code: `content/blog/fixed-asset-management-automation.ts`. Images: `scripts/content-images/pages/blog-fixed-asset-management-automation.mjs`. 2 CFR 200.313: latest amendment 1 Oct 2024 per eCFR, checked 30 Dec 2026. Professional accounting review still open.
+Created 30 Dec 2026. Committed 30 Dec 2026 on seo/final-remediation-2026-12-18; not deployed, so no live page or Google Rich Results check yet. Top image: `banner` field (optional, added to `BlogArticle`). Code: `content/blog/fixed-asset-management-automation.ts`. Images: `scripts/content-images/pages/blog-fixed-asset-management-automation.mjs`. 2 CFR 200.313: wording checked against the official eCFR text (current to 28 Dec 2026), matches; latest amendment 1 Oct 2024. Professional accounting review still open.
 
 ## Cannibalization check
 Live sitemap and all post files checked 30 Dec 2026. No page covers fixed assets. "Fixed asset" appeared once (a table cell in the non-PO invoice post). The H1 is shorter than the brief's 97-character title to fit the 70-character rule.

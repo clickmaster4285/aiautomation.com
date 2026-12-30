@@ -1,6 +1,6 @@
 # /blog/customer-complaint-management-automation
 
-Created 30 Dec 2026. Committed locally 30 Dec 2026; not pushed or deployed, so no live page or Google Rich Results check yet. Top image: `banner` field (optional, added to `BlogArticle`). Code: `content/blog/customer-complaint-management-automation.ts`. Images: `scripts/content-images/pages/blog-customer-complaint-management-automation.mjs`. The H1 is shorter than the brief's 84-character title to fit the 70-character rule. Cited US rules (12 CFR 1026.13, 12 CFR 1005.11, 16 CFR 1115.14, 21 CFR 820.35): eCFR version history checked 30 Dec 2026, no later amendments. Professional legal review still open.
+Created 30 Dec 2026. Committed 30 Dec 2026 on seo/final-remediation-2026-12-18; not deployed, so no live page or Google Rich Results check yet. Top image: `banner` field (optional, added to `BlogArticle`). Code: `content/blog/customer-complaint-management-automation.ts`. Images: `scripts/content-images/pages/blog-customer-complaint-management-automation.mjs`. The H1 is shorter than the brief's 84-character title to fit the 70-character rule. Cited US rules (12 CFR 1026.13, 12 CFR 1005.11, 16 CFR 1115.14, 21 CFR 820.35): wording checked against the official eCFR text (current to 28 Dec 2026), matches; no later amendments. Professional legal review still open.
 
 ## Cannibalization check (30 Dec 2026)
 No post, service, solution or product page covers the complaint lifecycle. No "customer feedback analysis" post exists.
