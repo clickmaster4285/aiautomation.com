@@ -23,6 +23,7 @@
 // AI never approves changes, decides entitlement, prices work, commits schedule changes or authorizes spending here.
 // The renovation example is hypothetical and labeled; no clients, results or benchmarks. Company facts (founded 2022,
 // 1,000+ projects) are owner-confirmed. No links in FAQ answers. US spelling.
+// 30 Dec 2026: Search Console query "change order software construction" answered in one paragraph (criteria only, no products ranked).
 import type { BlogArticle } from './types';
 
 const FAR_2_101 = 'https://www.acquisition.gov/far/2.101';
@@ -54,7 +55,7 @@ export const constructionChangeOrderAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-22',
-  dateModified: '2026-12-28',
+  dateModified: '2026-12-30',
   readMinutes: 19,
   intro: [
     'The drywall crew opens a wall and finds framing that does not match the drawings. The foreman texts three photos to the superintendent. The superintendent forwards them to the project manager with one line of explanation. The electrical subcontractor emails its own price two days later, referencing a different sheet. The estimator builds a number in a spreadsheet, the owner’s representative replies to an older thread, and by the time someone asks whether the work was approved, the answer depends on which inbox you check.',
@@ -386,6 +387,10 @@ export const constructionChangeOrderAutomation: BlogArticle = {
         {
           type: 'p',
           text: 'Change orders touch more systems than almost any other project record. The table lists the usual ones and what each typically contributes. Which ones you connect depends on what you already use and what each product allows.',
+        },
+        {
+          type: 'p',
+          text: 'If you are comparing change order software, construction teams should first check what their project management platform already does. Separate software earns its place only if it keeps one change ID across systems, follows your approval limits, sends approved values to accounting and lets you export the full record.',
         },
         {
           type: 'table',

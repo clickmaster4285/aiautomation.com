@@ -37,7 +37,7 @@ export const dataAndIntegration: ServiceContent = {
   ogImageAlt:
     'Data Integration Services from Clickmasters: CRM, ERP, databases, cloud apps and AI tools connected, with validation, logs and alerts.',
   schema: { serviceType: 'Data integration', areaServed: ['United States', 'United Kingdom', 'Pakistan'] },
-  lastReviewed: '2026-12-29',
+  lastReviewed: '2026-12-30',
   singleTables: true,
   leadOffer: 'data integration consultation',
   conversion: {
@@ -51,7 +51,7 @@ export const dataAndIntegration: ServiceContent = {
   metaDescription:
     'Data integration services that connect your CRM, ERP, databases and AI tools. Automate data flows, reduce manual work and keep business systems synchronized.',
   keywords:
-    'data integration services, data integration consulting services, API integration services, application integration services, CRM and ERP integration services, cloud data integration, real-time data integration, data synchronization services, business data integration, ETL and ELT services',
+    'data integration services, data integration consulting services, API integration services, application integration services, CRM and ERP integration services, cloud data integration, real-time data integration, data synchronization services, business data integration, ETL and ELT services, system integration services, data integration consulting',
   sections: [
     // ========== HERO ==========
     {
@@ -379,7 +379,7 @@ export const dataAndIntegration: ServiceContent = {
       heading: 'Data Integration for a Wholesale Distributor: An Illustrative Example',
       content: [
         'This is an illustration, not a client case. A wholesale distributor sells through its own web shop and to account customers who email purchase orders. Three people spend most of each morning retyping.',
-        '• **Web shop orders.** An integration passes each order, customer and payment to the ERP and accounting. It sends stock levels back, with the ERP as the owner of stock and prices.\n• **Emailed orders.** Document automation finds the customer, products and quantities, checks them against the price list and creates the sales order. Anything unclear goes to a person. Our guide to [document extraction accuracy](/blog/document-extraction-accuracy) shows how to set that limit.\n• **Changes and shortages.** Our guides cover [amending accepted sales orders](/blog/sales-order-change-management-automation), [managing B2B backorders](/blog/b2b-backorder-management-automation) and [returned inventory](/blog/returned-inventory-management).\n• **Supplier invoices.** Bills are matched to the purchase order and approved before they post, through [invoice automation](/solutions/invoice-automation) or [AI invoice processing software](/products/ai-finance-accounting/ai-invoice-processing-software).',
+        '• **Web shop orders.** An integration passes each order, customer and payment to the ERP and accounting. It sends stock levels back, with the ERP as the owner of stock and prices.\n• **Emailed orders.** Document automation finds the customer, products and quantities, checks them against the price list and creates the sales order. Anything unclear goes to a person. Our guide to [document extraction accuracy](/blog/document-extraction-accuracy) shows how to set that limit, and our guide to [turning customer POs into sales orders](/blog/customer-purchase-order-processing-automation) covers every check.\n• **Changes and shortages.** Our guides cover [amending accepted sales orders](/blog/sales-order-change-management-automation), [managing B2B backorders](/blog/b2b-backorder-management-automation) and [returned inventory](/blog/returned-inventory-management).\n• **Supplier invoices.** Bills are matched to the purchase order and approved before they post, through [invoice automation](/solutions/invoice-automation) or [AI invoice processing software](/products/ai-finance-accounting/ai-invoice-processing-software).',
         'Once orders, stock and customers agree, AI becomes useful. A support email can trigger a draft reply with the real order status, for an agent to check. The same data can feed [reporting automation](/solutions/reporting-automation) or an [internal AI assistant](/blog/ai-assistant-connected-to-company-data). The pattern also applies in [accounting firms](/industries/ai-automation-for-finance-accounting).',
       ],
     },
@@ -525,7 +525,12 @@ export const dataAndIntegration: ServiceContent = {
         {
           title: 'What do data integration services include?',
           description:
-            'Data integration services connect the systems your business data lives in, so information is entered once and reaches every system that needs it. That covers discovery and planning, API and application integration, CRM and ERP syncs, database and cloud connections, data mapping and transformation, testing, deployment and monitoring. Where data arrives in documents, or AI needs access to it, those connections are part of the scope too.',
+            'Data integration services connect the systems your business data lives in, so information is entered once and reaches every system that needs it. That covers data integration consulting (discovery and planning), API and application integration, CRM and ERP syncs, database and cloud connections, data mapping and transformation, testing, deployment and monitoring. Where data arrives in documents, or AI needs access to it, those connections are part of the scope too.',
+        },
+        {
+          title: 'What is the difference between system integration and data integration?',
+          description:
+            'System integration connects applications so that an action in one starts an action in another, such as a won deal creating an order. Data integration keeps the records themselves consistent across those applications. Most projects need both, so our data work usually includes system integration services for the apps involved.',
         },
         {
           title: 'What is the difference between API integration and data integration?',

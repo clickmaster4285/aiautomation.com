@@ -35,7 +35,7 @@ export const aiLeadGeneration: ServiceContent = {
   metaDescription:
     'AI lead generation services that reply to new inquiries in seconds, qualify and score them, and route them to the right rep, all of it logged in your CRM.',
   keywords:
-    'ai lead generation services, ai lead generation agency, ai lead qualification, ai lead qualification automation, ai lead qualification services, ai lead scoring, speed to lead automation, automated lead follow up, inbound lead response, ai sdr, conversational lead qualification',
+    'ai lead generation services, ai lead generation agency, ai lead qualification, ai lead qualification automation, ai lead qualification services, ai lead scoring, speed to lead automation, automated lead follow up, inbound lead response, ai sdr, conversational lead qualification, ai sdr vs ai lead qualification',
   sections: [
     // ========== HERO ==========
     {
@@ -62,7 +62,7 @@ export const aiLeadGeneration: ServiceContent = {
       tone: 'ink',
       heading: 'AI Lead Generation Services at a Glance',
       content: [
-        '• **What we do:** build the system that responds to, qualifies, scores, routes and follows up every lead your business already attracts.\n• **Channels:** website and landing-page forms, ad lead forms, referral forms, website chat, inbound email, phone calls and missed calls. Inbound and opted-in contacts only: no bought lists or scraping. Outbound prospecting is a different job with different consent rules, and it is not part of this service.\n• **Where it runs:** inside the CRM you already use, such as HubSpot, Salesforce or GoHighLevel, connected with n8n, Make or Zapier.\n• **Who closes:** your salespeople. The system gets them to the right leads sooner, with the conversation and research attached.\n• **Where it fits:** the work of an AI automation agency for lead generation, and one part of our [business growth automation](/services/business-growth-automation) services. Start with a [free automation audit](/free-automation-audit).',
+        '• **What we do:** build the system that responds to, qualifies, scores, routes and follows up every lead your business already attracts.\n• **Channels:** website and landing-page forms, ad lead forms, referral forms, website chat, inbound email, phone calls and missed calls. Inbound and opted-in contacts only: no bought lists or scraping. Outbound prospecting is a different job with different consent rules, and it is not part of this service.\n• **Where it runs:** inside the CRM you already use, such as HubSpot, Salesforce or GoHighLevel, connected with n8n, Make or Zapier.\n• **Who closes:** your salespeople. The system gets them to the right leads sooner, with the conversation and research attached.\n• **Where it fits:** the work of an AI lead generation agency for the inquiries you already receive, and one part of our [business growth automation](/services/business-growth-automation) services. Start with a [free automation audit](/free-automation-audit).',
       ],
     },
 
@@ -541,6 +541,11 @@ export const aiLeadGeneration: ServiceContent = {
           title: 'What do AI lead generation services include?',
           description:
             'They cover capturing every inquiry as one CRM record, replying within seconds, qualifying through a short conversation, enriching and scoring the lead, routing it to the right rep or calendar, and nurturing leads who are not ready yet. The qualifying and scoring steps together are AI lead qualification automation. We also handle testing, a supervised go-live and monitoring afterwards, all inside the CRM you already use.',
+        },
+        {
+          title: 'What is an AI SDR, and is this one?',
+          description:
+            'An AI SDR (sales development representative) is software that does the early work of a sales rep. Many AI SDR tools find contacts and send cold messages. Ours does not. It handles the other half of the job: replying to people who contacted you, asking qualifying questions and booking them with a salesperson.',
         },
         {
           title: 'What is AI lead qualification automation?',

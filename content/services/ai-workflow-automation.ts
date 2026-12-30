@@ -33,7 +33,7 @@ export const aiWorkflowAutomation: ServiceContent = {
   ogImage: `${IMG}/og.jpg`,
   ogImageAlt: 'AI Workflow Automation Services from Clickmasters AI Automation: workflows across your apps on Zapier, Make, n8n or code, with AI steps and human approval.',
   schema: { serviceType: 'AI workflow automation', areaServed: ['United States', 'United Kingdom', 'Pakistan'] },
-  lastReviewed: '2026-12-29',
+  lastReviewed: '2026-12-30',
   singleTables: true,
   leadOffer: 'workflow automation audit',
   conversion: {
@@ -46,7 +46,7 @@ export const aiWorkflowAutomation: ServiceContent = {
   metaDescription:
     'AI workflow automation services from Clickmasters: custom workflows across your apps on Zapier, Make, n8n or code, with AI steps and human approval.',
   keywords:
-    'AI workflow automation services, AI workflow automation agency, AI workflow automation company, business workflow automation services, human-in-the-loop workflow automation, workflow automation consulting',
+    'AI workflow automation services, AI workflow automation agency, AI workflow automation company, business workflow automation services, human-in-the-loop workflow automation, workflow automation consulting, AI workflow automation services for SMBs',
   sections: [
     // ========== HERO ==========
     {
@@ -73,7 +73,7 @@ export const aiWorkflowAutomation: ServiceContent = {
       tone: 'ink',
       heading: 'What Our AI Workflow Automation Services Include',
       content: [
-        'A workflow is a chain of steps that runs when something happens: a form is submitted, an email arrives or a deal changes stage. Most businesses already have many, run by people copying details from one screen to another. We map one of them with the people who run it, then build the workflow that runs it across your tools. Rules handle the fixed steps, and an AI step is added only where someone used to have to read. A small business can start with one workflow; larger teams usually plan several.',
+        'A workflow is a chain of steps that runs when something happens: a form is submitted, an email arrives or a deal changes stage. Most businesses already have many, run by people copying details from one screen to another. Workflow automation consulting comes first: we map one of them with the people who run it. Then we build the workflow that runs it across your tools. Rules handle the fixed steps, and an AI step is added only where someone used to have to read. Our AI workflow automation services for SMBs (small and mid-sized businesses) can start with one workflow; larger teams usually plan several.',
         '• **A written map** of the trigger, steps, decisions, exceptions and owners, agreed before anything is built.\n• **Integrations** with the apps you already use, through ready-made connectors, APIs or webhooks.\n• **AI steps that are checked.** Each has instructions and a required output format, and its output is compared with allowed values and your records.\n• **Approval points.** A person approves anything that commits money, changes an important record or goes out under your name.\n• **Failure handling.** Retries, alerts to a named person, a safe way to re-run failed items and a log of every run.\n• **Testing and handover.** Real examples through every branch, a staged switch-on and documentation your team or another provider can use.\n• **Ownership.** Workflows, code and AI instructions sit in accounts you own. The platforms and AI models stay the providers\' products, used under their terms.',
         'This is one part of our [AI process automation services](/services/ai-automation). For the concept and examples by team, see [AI workflow automation](/solutions/ai-workflow-automation); for the parts of a workflow tool, see [AI workflow automation software](/products/ai-workflow-business-process-automation/ai-workflow-automation-software). A process that spans several teams is usually a job for [business process automation services](/services/business-process-automation) or [enterprise workflow automation](/products/ai-workflow-business-process-automation/enterprise-workflow-automation), and one person\'s repeated task may only need [AI task automation](/products/ai-workflow-business-process-automation/ai-task-automation). Our guide to [BPA vs RPA vs workflow automation](/blog/bpa-vs-rpa-vs-workflow-automation) compares the types.',
       ],

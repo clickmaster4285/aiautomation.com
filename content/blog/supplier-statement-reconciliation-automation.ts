@@ -18,6 +18,8 @@
 // percentages from competitor pages, Scamwatch/ACSC/fbi.gov pages (403), Oracle trial balance page (redirected).
 // The worked example is illustrative, not a client case or a benchmark. Tolerances and windows are examples, not advice.
 // No statistics, prices, durations, clients or results for Clickmasters. No links in FAQ answers.
+// 30 Dec 2026: Search Console queries worked in: "supplier statement reconciliation tools", an "AI automation tool" sentence and
+// MYOB Acumatica named only as an example of an ERP (no claim about its features).
 import type { BlogArticle } from './types';
 
 const IMG = '/images/blog/supplier-statement-reconciliation-automation';
@@ -29,14 +31,14 @@ export const supplierStatementReconciliationAutomation: BlogArticle = {
   metaDescription:
     'Supplier statement reconciliation automation: match vendor statements to your AP ledger, explain timing, missing and credit gaps, keep sign-off human.',
   keywords:
-    'supplier statement reconciliation automation, supplier statement reconciliation, vendor statement reconciliation, reconcile supplier statements, supplier statement matching, unapplied credits, timing differences, payments in transit',
+    'supplier statement reconciliation automation, supplier statement reconciliation, vendor statement reconciliation, reconcile supplier statements, supplier statement matching, unapplied credits, timing differences, payments in transit, supplier statement reconciliation software, supplier statement reconciliation tools',
   h1: 'Supplier Statement Reconciliation Automation: Explain Every Difference',
   excerpt:
     'How to match supplier statements to your accounts payable ledger, sort every difference into timing, missing invoices, unapplied credits and real errors, and keep payment decisions and sign-off with people.',
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-19',
-  dateModified: '2026-12-23',
+  dateModified: '2026-12-30',
   readMinutes: 14,
   intro: [
     'A supplier’s month-end statement says you owe $18,740. Your accounts payable ledger says $12,315. Nobody on either side is necessarily wrong. A payment may still be on its way, an invoice may be sitting unopened in a mailbox, and a credit note may never have reached you. Or there may be a keying error, a duplicate or an invoice you rejected that the supplier still expects you to pay.',
@@ -441,7 +443,7 @@ export const supplierStatementReconciliationAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Statement matching may already be part of your ERP or accounts payable platform, or you may be looking at standalone supplier statement reconciliation software. Whichever you consider, or whether you build the workflow on the systems you already run, judge a supplier statement reconciliation tool on what it does with the hard cases, not on its match rate in a demo:',
+          text: 'Statement matching may already be part of your ERP or accounts payable platform, or you may be looking at standalone supplier statement reconciliation software. Whichever you consider, or whether you build the workflow on the systems you already run, judge supplier statement reconciliation tools on what they do with the hard cases, not on the match rate in a demo:',
         },
         {
           type: 'list',
@@ -456,7 +458,7 @@ export const supplierStatementReconciliationAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Automated supplier statement reconciliation that fails these tests only moves the work: analysts end up re-checking matches they cannot see the reasons for. Supplier reconciliation is useful because it explains every difference, so the tool has to make those explanations visible.',
+          text: 'Automated supplier statement reconciliation that fails these tests only moves the work: analysts end up re-checking matches they cannot see the reasons for. Supplier reconciliation is useful because it explains every difference, so the tool has to make those explanations visible. The same goes for any supplier statement reconciliation AI automation tool: the AI may read the statement and suggest pairs, but you should be able to see why each pair was suggested. Judge a supplier statement reconciliation tool by these tests whichever ERP holds your ledger, whether that is Business Central, NetSuite or MYOB Acumatica: supplier reconciliation always needs open and applied items as of the statement date.',
         },
       ],
     },

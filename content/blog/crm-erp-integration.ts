@@ -17,6 +17,7 @@
 // 28 Dec 2026: examples-by-business-type table, one-suite H3 (Odoo CRM app page quote, opened 28 Dec) and an examples FAQ added.
 // 30 Dec 2026: section on deleted and merged records added (HubSpot Salesforce settings page opened 30 Dec). It replaces a
 // standalone "deleted records come back after a sync" post, which had no measurable search demand.
+// 30 Dec 2026: Search Console query "erp and crm integration" worked in once; the other English variants were already covered.
 import type { BlogArticle } from './types';
 
 const IMG = '/images/blog/crm-erp-integration';
@@ -54,7 +55,7 @@ export const crmErpIntegration: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'CRM ERP integration, also written CRM and ERP integration, means connecting your customer relationship management system and your enterprise resource planning system so that the data both need, such as customers, products, orders and invoices, is created once and copied automatically to the other side. [IBM describes data integration](https://www.ibm.com/think/topics/data-integration) in general as "the process of combining and harmonizing data from multiple sources"; between a CRM and an ERP, that mostly means keeping a small set of shared records consistent.',
+          text: 'CRM ERP integration, also written CRM and ERP integration or ERP and CRM integration, means connecting your customer relationship management system and your enterprise resource planning system so that the data both need, such as customers, products, orders and invoices, is created once and copied automatically to the other side. [IBM describes data integration](https://www.ibm.com/think/topics/data-integration) in general as "the process of combining and harmonizing data from multiple sources"; between a CRM and an ERP, that mostly means keeping a small set of shared records consistent.',
         },
         {
           type: 'p',

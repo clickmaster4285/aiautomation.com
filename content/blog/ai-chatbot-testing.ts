@@ -14,6 +14,8 @@
 // 19 Dec 2026: Search Console query "how to test ai chat workflows before launching" answered in its own H2 (a summary
 // of this guide's steps, no new facts) and one FAQ; about 6 visible uses, as a 9-word question cannot repeat more.
 // 28 Dec 2026: types-of-chatbot-testing table, security testing H3 (OWASP 2026 list names re-checked 28 Dec) and performance and load testing H3, plus two FAQs.
+// 30 Dec 2026: Search Console queries worked in: "chatbot testing checklist" (H2 that summarizes this guide, no new facts),
+// "how to test a chatbot", "test chatbot before deployment" and "chatbot testing services" (body only, linked to /services/ai-chatbots).
 import type { BlogArticle } from './types';
 
 const IMG = '/images/blog/ai-chatbot-testing';
@@ -25,14 +27,14 @@ export const aiChatbotTesting: BlogArticle = {
   metaDescription:
     'AI chatbot testing before launch: build a test set of real questions, grade answers against your sources, then test hand-over, bookings and channels.',
   keywords:
-    'ai chatbot testing, how to test an ai chatbot, chatbot testing checklist, test customer service chatbot before launch, rag chatbot evaluation, chatbot hallucination testing, chatbot handoff testing, chatbot qa',
+    'ai chatbot testing, how to test an ai chatbot, chatbot testing checklist, test customer service chatbot before launch, rag chatbot evaluation, chatbot hallucination testing, chatbot handoff testing, chatbot qa, how to test a chatbot, enterprise chatbot testing',
   h1: 'AI Chatbot Testing: How to Check Every Answer Before Launch',
   excerpt:
     'AI chatbot testing for support teams: a test set from your own chats in seven bins, a five-point answer rubric, how to tell a content problem from a chatbot problem, and the checks for hand-over, bookings, disclosure and each channel.',
   ogImage: `${IMG}/og.webp`,
   category: 'AI Chatbots',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-23',
+  dateModified: '2026-12-30',
   readMinutes: 12,
   intro: [
     'A chatbot that handles the demo questions well can still tell a customer the wrong refund window at 11 at night. For a customer-facing chatbot, the product is the answer. AI chatbot testing means checking that each answer is right, comes from your own content, and that the chatbot says "I don’t know" or hands over to a person when it should.',
@@ -515,6 +517,33 @@ export const aiChatbotTesting: BlogArticle = {
         {
           type: 'p',
           text: 'Every blocking bin passes on the second full run. The chatbot goes live on the website first, with reception reading every chat for the first weeks, then on WhatsApp.',
+        },
+      ],
+    },
+    {
+      heading: 'Chatbot testing checklist',
+      blocks: [
+        {
+          type: 'p',
+          text: 'This is how to test a chatbot before deployment, on one page. Each line is explained in the sections above. If any line is unchecked, the chatbot is not ready for customers.',
+        },
+        {
+          type: 'list',
+          items: [
+            '**Test set:** real questions from your own chats, sorted into the seven bins, with the expected outcome written down.',
+            '**Pass marks:** set for each bin, by risk, before the first run.',
+            '**Answers:** every one graded by a person on the five-point rubric, with the cited source opened.',
+            '**Unknowns:** questions your content does not cover get "I don’t know" and a route to a person.',
+            '**Records:** every lookup and booking checked in the system itself, not in the reply.',
+            '**Hand-over:** tried in and out of working hours, with the conversation passed on.',
+            '**Security and load:** hostile messages refused, and connected systems tested at your peak volume.',
+            '**Channels:** the first message and the main paths repeated on every channel you will launch on.',
+            '**Re-test:** the whole set run again after the last fix, and saved in your own file.',
+          ],
+        },
+        {
+          type: 'p',
+          text: 'If you are comparing chatbot testing services instead of running this yourself, ask each provider which of these lines they cover, who writes the expected answers and whether you keep the test set. Our [AI chatbot development services](/services/ai-chatbots) include testing as part of a build.',
         },
       ],
     },

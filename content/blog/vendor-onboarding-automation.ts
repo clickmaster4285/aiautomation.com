@@ -17,6 +17,8 @@
 // IRS, OFAC and GAO pages say; TIN matching, sanctions searches, certificates of insurance and OCR never presented as
 // proof of legitimacy. No Clickmasters clients, results or prices. Examples illustrative. No links in FAQs.
 // 28 Dec 2026: "supplier onboarding automation" worked in (about 8); periodic reviews and vendor offboarding section plus two FAQs added. No new third-party facts.
+// 30 Dec 2026: Search Console queries worked in: "automated supplier onboarding", software and feature questions (new H2, criteria
+// only, no products named), and contractor onboarding (FAQ). "Customer/employee onboarding" stays owned elsewhere.
 import type { BlogArticle } from './types';
 
 const IMG = '/images/blog/vendor-onboarding-automation';
@@ -59,15 +61,15 @@ export const vendorOnboardingAutomation: BlogArticle = {
   metaDescription:
     'Vendor onboarding automation, step by step: classify suppliers by risk, verify evidence, route approvals, stop duplicates and release the ERP record last.',
   keywords:
-    'vendor onboarding automation, supplier onboarding automation, vendor onboarding process steps, vendor onboarding workflow, supplier onboarding checklist, vendor approval workflow, supplier document verification, supplier data validation, duplicate vendor records, vendor bank account change verification, vendor master data',
+    'vendor onboarding automation, supplier onboarding automation, vendor onboarding process steps, vendor onboarding workflow, supplier onboarding checklist, vendor approval workflow, supplier document verification, supplier data validation, duplicate vendor records, vendor bank account change verification, vendor master data, automated supplier onboarding, vendor onboarding software, contractor onboarding',
   h1: 'Vendor Onboarding Automation: From Supplier Request to Approved Vendor',
   excerpt:
     'How to move a new supplier from an internal request to an approved, usable supplier record: risk-based requirements, data validation versus evidence verification, approvals, exceptions, duplicate checks, bank-detail controls and controlled release in the ERP.',
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-16',
-  dateModified: '2026-12-22',
-  readMinutes: 16,
+  dateModified: '2026-12-30',
+  readMinutes: 17,
   intro: [
     'A department needs a new supplier by Friday. Someone emails the supplier for “your details”. A tax form and a bank letter come back as attachments. Accounts payable keys them into the ERP, and the first purchase order goes out. Nobody can say later who approved the supplier, which checks were done, or why there are now two records for the same company.',
     'Vendor onboarding automation replaces that chain of emails with a controlled workflow. It collects what the supplier type needs, checks it and routes it for approval. It creates the supplier record only when every gate has passed. Procurement teams often call it supplier onboarding automation; this guide uses both words.',
@@ -585,6 +587,31 @@ export const vendorOnboardingAutomation: BlogArticle = {
       ],
     },
     {
+      heading: 'Choosing vendor onboarding software: features to look for',
+      blocks: [
+        {
+          type: 'p',
+          text: 'Automated supplier onboarding can run in a procurement suite, in a module of your ERP, in a dedicated supplier tool or in a workflow built on the systems you already have. Check what your ERP or procurement tool already includes before buying anything. Then ask each vendor to show these features working on a difficult case, not a clean one:',
+        },
+        {
+          type: 'list',
+          items: [
+            '**Risk tiers:** the requirements change with the type of supplier, and you can edit the rules yourself.',
+            '**Tax detail checks:** the name and tax number are compared with the form, and with an authoritative source where you are eligible to use one.',
+            '**Bank detail checks:** details arrive through a secure form, changes are held, and an independent confirmation is recorded before any payment.',
+            '**Duplicate review:** possible matches go to a person and are never merged automatically.',
+            '**Approval evidence:** who approved what, when, and on which documents.',
+            '**Controlled ERP release:** the record is created blocked or only after approval, and failed writes raise an alert.',
+            '**Export:** you can take your supplier records and evidence with you if you leave.',
+          ],
+        },
+        {
+          type: 'p',
+          text: 'For growing companies, the supplier onboarding automation features that matter first are usually the plain ones: one intake form, a duplicate check, a named approver and a bank detail confirmation. Risk scoring and supplier portals can follow when volume justifies them.',
+        },
+      ],
+    },
+    {
       heading: 'Implementing vendor onboarding automation in phases',
       blocks: [
         {
@@ -679,9 +706,19 @@ export const vendorOnboardingAutomation: BlogArticle = {
         'Usually through the ERP’s API or a supported connector. It writes the approved supplier data to the vendor master after approval, or creates the record blocked until it is released. Methods differ by ERP and configuration. Where a legacy system has no usable API, robotic process automation can enter the approved data through the screens.',
     },
     {
+      question: 'Which vendor onboarding software helps verify new supplier bank and tax details?',
+      answer:
+        'Look for software that compares the tax name and number with the submitted form, can use an authoritative source where you are eligible, holds new bank details until someone confirms them independently, and records who did each check. Software can run and log these checks. It cannot prove on its own that a supplier is genuine, so a person still makes the decision.',
+    },
+    {
       question: 'How can businesses prevent duplicate vendor records?',
       answer:
         'Search existing records before contacting a new supplier and again before writing to the ERP. Use legal name, tax or registration numbers, address, contacts and bank details. Treat similar-name matches as possible duplicates for a person to review, because related companies can look alike but need separate records.',
+    },
+    {
+      question: 'How do you automate contractor onboarding through procurement tools?',
+      answer:
+        'Set contractors up as their own supplier category in the procurement tool, with their own requirements, such as insurance evidence, licenses, signed terms and site or system access. The tool collects and tracks the documents, routes the approval and warns you before they expire. Work and purchase orders stay blocked until every required item is approved.',
     },
     {
       question: 'Should supplier approvals be fully automated?',

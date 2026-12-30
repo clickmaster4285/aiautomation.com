@@ -34,7 +34,7 @@ export const aiKnowledgeAssistants: ServiceContent = {
   metaDescription:
     'AI knowledge assistant development: assistants that answer staff questions from your documents in Slack or Teams, cite sources and respect access.',
   keywords:
-    'ai knowledge assistant development, ai knowledge assistant, internal ai knowledge base, internal knowledge base ai assistant, rag development services, custom gpt for company documents, ai assistant for internal documents, enterprise ai knowledge assistant, copilot vs custom rag, slack ai assistant, teams ai assistant',
+    'ai knowledge assistant development, ai knowledge assistant, internal ai knowledge base, internal knowledge base ai assistant, rag development services, custom gpt for company documents, ai assistant for internal documents, enterprise ai knowledge assistant, copilot vs custom rag, slack ai assistant, teams ai assistant, ai knowledge management, ai knowledge base',
   sections: [
     // ========== HERO ==========
     {
@@ -72,7 +72,7 @@ export const aiKnowledgeAssistants: ServiceContent = {
       tone: 'paper',
       heading: 'What AI Knowledge Assistant Development Includes',
       content: [
-        'A knowledge assistant is search you can talk to. Instead of guessing which folder or keyword holds the travel policy, a person asks "can I book business class to Singapore?" and gets a short answer with a link to the paragraph it came from. The technique behind it is retrieval-augmented generation (RAG): find the relevant passages first, then write the answer only from them.',
+        'A knowledge assistant is search you can talk to. Instead of guessing which folder or keyword holds the travel policy, a person asks "can I book business class to Singapore?" and gets a short answer with a link to the paragraph it came from. The technique behind it is retrieval-augmented generation (RAG): find the relevant passages first, then write the answer only from them. If you are comparing RAG development services, this is the same work, built for your own staff.',
         'Most of the work is not the AI. It is deciding which documents count, keeping permissions intact and making sure someone owns each topic. Our knowledge assistant development covers six parts:',
         '• **Sources:** choosing which libraries, spaces and folders are in scope, and which are left out, such as drafts, archives and personal folders.\n• **Permissions:** carrying your existing access rules into search, so a question from sales never returns a passage from an HR file.\n• **Indexing:** splitting documents into passages, keeping titles, dates and owners with each one, and updating the index when documents change.\n• **Answers:** short answers written from the retrieved passages, with links, and a clear "not documented" when nothing fits.\n• **Channel:** Slack, Microsoft Teams or a simple web page with single sign-on, wherever people already ask colleagues.\n• **Ownership and review:** a named owner for each topic, a test set of real questions, and a regular review of unanswered and disputed answers.',
         'A knowledge assistant answers from documents, not from live records. "What is our parental leave policy?" is a document question. "How many days of leave do I have left?" needs a connection to your HR system, and "where is my laptop order?" a connection to IT\'s ticketing tool. We can add such lookups, but they are a different build with their own access checks. If the assistant also needs to take actions, such as raising an IT ticket or updating a record, see [AI agent development services](/services/ai-agent-development), or compare built-in and custom options in our guide to [AI agents for business](/products/ai-agents-platforms). If the documents themselves need reading and data extraction, such as invoices or contracts, see [intelligent document processing](/products/ai-document-data-intelligence/intelligent-document-processing).',
@@ -632,6 +632,16 @@ export const aiKnowledgeAssistants: ServiceContent = {
           title: 'What is an AI knowledge assistant?',
           description:
             'It is an internal assistant that answers staff questions from your own documents, such as policies, procedures and guides. It finds the relevant passages, writes a short answer from them and links to the source. It only searches what the person asking is allowed to see, and says when an answer is not documented.',
+        },
+        {
+          title: 'What is an AI knowledge base?',
+          description:
+            'An AI knowledge base is a set of company documents prepared so that AI can search it and answer from it. The knowledge assistant is the part people talk to; the knowledge base is what it reads. If the documents are old or contradict each other, the answers will be too, so preparing them comes first.',
+        },
+        {
+          title: 'How does AI help with knowledge management?',
+          description:
+            'It makes what you have already written easier to find, and it shows what is missing. Questions the assistant could not answer become a list of topics to write or correct. AI knowledge management still needs people: each topic needs an owner who keeps it current and removes old versions.',
         },
         {
           title: 'What does AI knowledge assistant development include?',

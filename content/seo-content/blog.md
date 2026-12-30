@@ -101,3 +101,6 @@ https://clickmastersaiautomation.com/blog/contract-renewal-management
 https://clickmastersaiautomation.com/blog/vendor-risk-monitoring-automation
 https://clickmastersaiautomation.com/blog/fixed-asset-management-automation
 https://clickmastersaiautomation.com/blog/customer-complaint-management-automation
+https://clickmastersaiautomation.com/blog/saas-subscription-cancellation-automation
+https://clickmastersaiautomation.com/blog/customer-purchase-order-processing-automation
+https://clickmastersaiautomation.com/blog/certificate-of-insurance-management-automation
