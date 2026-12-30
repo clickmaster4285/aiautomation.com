@@ -408,7 +408,7 @@ export const dataAndIntegration: ServiceContent = {
       tone: 'paper',
       heading: 'Where to Start: Finding Where Your Data Breaks',
       content: [
-        'Agree the source of truth before you connect anything to it. Syncing two systems that disagree only spreads the disagreement faster, and AI connected to wrong data gives confident wrong answers. If yours already disagree, start with our guide to [data reconciliation between systems](/blog/data-reconciliation-between-systems).',
+        'Agree the source of truth before you connect anything to it. Syncing two systems that disagree only spreads the disagreement faster, and AI connected to wrong data gives confident wrong answers. If yours already disagree, start with our guide to [data reconciliation between systems](/blog/data-reconciliation-between-systems). The owner can also differ by field: our guide to [fixed asset management automation](/blog/fixed-asset-management-automation) shows one record with a named system for each value.',
         'To see whether an integration is worth it, count how often each record is retyped or corrected today, and who does it. If a document type arrives a few times a month, a documented manual step may be cheaper and safer.',
         'We are not the right partner for an ERP or CRM migration, an enterprise data warehouse, or collecting data you have no right to use. To plan AI on top of connected data, see the [AI implementation roadmap](/blog/ai-implementation-roadmap).',
       ],

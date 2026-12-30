@@ -258,7 +258,7 @@ export const aiChatbotAutomation: ServiceContent = {
       content: [
         'This is an illustration, not a client case. An online furniture retailer gets the same questions all day by website chat and WhatsApp: where is my order, when will it come, how do returns work. Evening questions wait until morning.',
         '• **Answer.** A customer asks if a sofa will fit through a 30-inch door. The chatbot answers from the listed dimensions and links the product page.\n• **Look up.** For "where is my order", it asks for the order number and email, checks that they match, and reports that order only.\n• **Hand over.** A table arrived scratched. The chatbot asks for photos and creates a ticket with the order, photos and conversation attached.\n• **Admit it does not know.** Asked about a discount that does not exist, it says it has no information and offers a person.',
-        'Damage claims, refunds and complaints always go to people. Each week the team reviews unanswered questions and fixes the content behind them. Similar patterns apply in [e-commerce](/industries/ai-automation-for-ecommerce), [healthcare](/industries/ai-automation-for-healthcare) and [real estate](/industries/ai-automation-for-real-estate).',
+        'Damage claims, refunds and complaints always go to people; our guide to [managing a complaint from intake to closure](/blog/customer-complaint-management-automation) covers what happens after the handover. Each week the team reviews unanswered questions and fixes the content behind them. Similar patterns apply in [e-commerce](/industries/ai-automation-for-ecommerce), [healthcare](/industries/ai-automation-for-healthcare) and [real estate](/industries/ai-automation-for-real-estate).',
       ],
     },
 

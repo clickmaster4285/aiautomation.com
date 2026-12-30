@@ -222,7 +222,7 @@ export const businessProcessAutomation: ServiceContent = {
           columns: [
             'Requests sit in inboxes and chat threads, and nobody can see who is holding them up',
             'A request form, an email, or a message in Slack or Microsoft Teams, plus accounting and supplier records',
-            'Automated approval workflows for [purchase requisitions](/blog/purchase-requisition-approval-workflow), [customer record changes](/blog/customer-master-data-change-automation) and other change requests, [supplier onboarding](/blog/vendor-onboarding-automation) documents collected and checked, [vendor risk alerts](/blog/vendor-risk-monitoring-automation) routed to an owner, escalation when approvers do not respond. For on-site work, service requests become checked work orders: see [field service work order automation](/blog/field-service-work-order-automation)',
+            'Automated approval workflows for [purchase requisitions](/blog/purchase-requisition-approval-workflow), [customer record changes](/blog/customer-master-data-change-automation), [fixed asset transfers and disposals](/blog/fixed-asset-management-automation) and other change requests, [supplier onboarding](/blog/vendor-onboarding-automation) documents collected and checked, [vendor risk alerts](/blog/vendor-risk-monitoring-automation) routed to an owner, escalation when approvers do not respond. For on-site work, service requests become checked work orders: see [field service work order automation](/blog/field-service-work-order-automation)',
             'Approving new suppliers, spend and policy exceptions. Result: every request has a visible status and a named owner',
           ],
         },
@@ -232,7 +232,7 @@ export const businessProcessAutomation: ServiceContent = {
             'Tickets are sorted by hand, order details are looked up in another system, and overdue cases are missed',
             'A new ticket in a help desk such as Zendesk, Freshdesk or Intercom, plus the CRM and order system',
             'Requests classified and routed, order details attached, status updates sent, overdue cases escalated',
-            'Refunds, complaints and anything outside policy. Result: agents start each case with the order details already attached. Checking how cases were handled afterwards is covered in [customer service QA automation](/blog/customer-service-qa-automation)',
+            'Refunds, [complaints that need investigation](/blog/customer-complaint-management-automation) and anything outside policy. Result: agents start each case with the order details already attached. Checking how cases were handled afterwards is covered in [customer service QA automation](/blog/customer-service-qa-automation)',
           ],
         },
         {
