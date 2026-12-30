@@ -30,7 +30,7 @@ export const aiAutomation: ServiceContent = {
   metaDescription:
     'AI process automation: workflows, RPA bots, reporting, custom AI and strategy, built in your own tools, with a person approving judgment calls.',
   keywords:
-    'ai process automation, ai process automation services, ai automation, ai workflow automation vs rpa, automate business processes with ai, process automation with ai, ai automation consulting',
+    'ai process automation, ai process automation services, ai automation, ai workflow automation vs rpa, automate business processes with ai, process automation with ai, ai automation consulting, ai automation services for small businesses, ai process automation consultant',
   sections: [
     // ========== HERO ==========
     {
@@ -549,6 +549,16 @@ export const aiAutomation: ServiceContent = {
           title: 'What is AI process automation?',
           description:
             'AI process automation is software that runs a repeating business process from start to finish. Rule-based steps move data between systems. AI models handle the steps that used to need a person to read something, such as emails, invoices or tickets. Decisions that need judgment are routed to a person for approval. The aim is fewer manual hand-offs, not fewer people making decisions.',
+        },
+        {
+          title: 'Do you offer AI automation services for small businesses?',
+          description:
+            'Yes. A small business usually starts with one process, such as sorting inquiries or entering invoices, rather than a large program. The task should repeat often and follow rules someone can explain. If it is rare, or a setting in your current software solves it, we will say so.',
+        },
+        {
+          title: 'What does an AI process automation consultant do?',
+          description:
+            'A consultant maps how the work is done today, finds the steps worth automating and picks the simplest method for each: a rule, a bot, an AI step or no change. AI automation consulting should end with a written plan you can use with any provider, not only the one who wrote it.',
         },
         {
           title: 'What is the difference between AI workflow automation and RPA?',

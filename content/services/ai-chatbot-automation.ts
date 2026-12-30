@@ -36,12 +36,12 @@ export const aiChatbotAutomation: ServiceContent = {
   template: 'pillar',
   faqSchema: true,
   ogImage: `${IMG}/og.webp`,
-  lastReviewed: '2026-12-29',
+  lastReviewed: '2026-12-30',
   title: 'Custom AI Chatbot Development Services | Clickmasters',
   metaDescription:
     'AI chatbot development services: custom chatbots that answer from your own content, look up orders, book slots and hand over to your team with context.',
   keywords:
-    'ai chatbot development services, custom ai chatbot development, ai chatbot development company, rag chatbot development, customer service chatbot development, website chatbot for business, whatsapp chatbot development, chatbot with human handoff, gpt chatbot for business',
+    'ai chatbot development services, custom ai chatbot development, ai chatbot development company, rag chatbot development, customer service chatbot development, website chatbot for business, whatsapp chatbot development, chatbot with human handoff, gpt chatbot for business, custom ai chatbot for business, ai chatbot with custom knowledge base',
   sections: [
     // ========== HERO ==========
     {
@@ -68,8 +68,8 @@ export const aiChatbotAutomation: ServiceContent = {
       tone: 'ink',
       heading: 'What AI Chatbot Development Services Include',
       content: [
-        'A good business chatbot is a language model connected to three things you control: your approved content, the systems it may use, and rules for when it must stop and hand over. Building one well is mostly about those three things, not about the model. Our work covers:',
-        '• **Scope:** which questions it handles, which it hands over, and who on your team receives them.\n• **Content:** help articles, policies and product information, cleaned up and kept current.\n• **Answers:** a search of your content for each question, and a reply written only from what is found.\n• **Actions:** looking up an order, booking a slot or creating a ticket, with the narrowest access that works.\n• **Handover:** a route to a person, with the conversation passed on.\n• **Testing and review:** real questions with agreed answers, run before launch and after every change.',
+        'A good custom AI chatbot for business is a language model connected to three things you control: your approved content, the systems it may use, and rules for when it must stop and hand over. Building one well is mostly about those three things, not about the model. Our work covers:',
+        '• **Scope:** which questions it handles, which it hands over, and who on your team receives them.\n• **Content:** a custom knowledge base of help articles, policies and product information, cleaned up and kept current.\n• **Answers:** a search of your content for each question, and a reply written only from what is found.\n• **Actions:** looking up an order, booking a slot or creating a ticket, with the narrowest access that works.\n• **Handover:** a route to a person, with the conversation passed on.\n• **Testing and review:** real questions with agreed answers, run before launch and after every change.',
         'It is one part of our [AI agents and assistants](/services/ai-agents-and-assistants) services. For the software side, see [AI chatbot software](/products/ai-customer-support/ai-chatbot-software).',
       ],
       figure: fig(
@@ -258,7 +258,7 @@ export const aiChatbotAutomation: ServiceContent = {
       content: [
         'This is an illustration, not a client case. An online furniture retailer gets the same questions all day by website chat and WhatsApp: where is my order, when will it come, how do returns work. Evening questions wait until morning.',
         '• **Answer.** A customer asks if a sofa will fit through a 30-inch door. The chatbot answers from the listed dimensions and links the product page.\n• **Look up.** For "where is my order", it asks for the order number and email, checks that they match, and reports that order only.\n• **Hand over.** A table arrived scratched. The chatbot asks for photos and creates a ticket with the order, photos and conversation attached.\n• **Admit it does not know.** Asked about a discount that does not exist, it says it has no information and offers a person.',
-        'Damage claims, refunds and complaints always go to people. Each week the team reviews unanswered questions and fixes the content behind them. Similar patterns apply in [e-commerce](/industries/ai-automation-for-ecommerce), [healthcare](/industries/ai-automation-for-healthcare) and [real estate](/industries/ai-automation-for-real-estate).',
+        'Damage claims, refunds and complaints always go to people; our guide to [managing a complaint from intake to closure](/blog/customer-complaint-management-automation) covers what happens after the handover. Each week the team reviews unanswered questions and fixes the content behind them. Similar patterns apply in [e-commerce](/industries/ai-automation-for-ecommerce), [healthcare](/industries/ai-automation-for-healthcare) and [real estate](/industries/ai-automation-for-real-estate).',
       ],
     },
 
@@ -457,7 +457,7 @@ export const aiChatbotAutomation: ServiceContent = {
       type: 'grid',
       eyebrow: 'Your options',
       tone: 'ink',
-      heading: 'Build It Yourself, Hire a Freelancer, or Work With Clickmasters',
+      heading: 'AI Chatbot Development Company, Freelancer or Build It Yourself?',
       subheading:
         'Three common routes to a working chatbot, compared on the points buyers ask about most.',
       columns: ['Route', 'Strengths', 'Trade-offs'],

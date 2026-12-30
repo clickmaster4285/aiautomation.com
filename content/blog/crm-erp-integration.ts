@@ -15,6 +15,9 @@
 // opened 11 Dec 2026. Not used (could not be read): Salesforce upsert docs (403), NetSuite article (403), Pipedrive (404),
 // and vendor cost or timeline figures. No links inside FAQ answers.
 // 28 Dec 2026: examples-by-business-type table, one-suite H3 (Odoo CRM app page quote, opened 28 Dec) and an examples FAQ added.
+// 30 Dec 2026: section on deleted and merged records added (HubSpot Salesforce settings page opened 30 Dec). It replaces a
+// standalone "deleted records come back after a sync" post, which had no measurable search demand.
+// 30 Dec 2026: Search Console query "erp and crm integration" worked in once; the other English variants were already covered.
 import type { BlogArticle } from './types';
 
 const IMG = '/images/blog/crm-erp-integration';
@@ -33,8 +36,8 @@ export const crmErpIntegration: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Data and Integration',
   datePublished: '2026-12-11',
-  dateModified: '2026-12-23',
-  readMinutes: 13,
+  dateModified: '2026-12-30',
+  readMinutes: 14,
   intro: [
     'Sales lives in the CRM, whether that is a classic system or an [AI CRM](/products/ai-sales-crm/ai-crm-software). Orders, stock, invoices and payments live in the ERP or the accounting system. When the two do not talk, people fill the gap by hand: a won deal is retyped as a sales order, a salesperson emails finance to ask whether a customer has paid, and a customer’s new address reaches one system but not the other.',
     'CRM ERP integration closes that gap by keeping the records both systems need in step automatically. Most guides stop at the benefits. This one shows how to integrate CRM with ERP in practice and covers the decisions that make or break the project: which system owns each piece of data, how records are matched, whether changes flow one way or both, how quickly they need to arrive, the ways to connect the two, and how to plan for the day a sync fails.',
@@ -52,7 +55,7 @@ export const crmErpIntegration: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'CRM ERP integration, also written CRM and ERP integration, means connecting your customer relationship management system and your enterprise resource planning system so that the data both need, such as customers, products, orders and invoices, is created once and copied automatically to the other side. [IBM describes data integration](https://www.ibm.com/think/topics/data-integration) in general as "the process of combining and harmonizing data from multiple sources"; between a CRM and an ERP, that mostly means keeping a small set of shared records consistent.',
+          text: 'CRM ERP integration, also written CRM and ERP integration or ERP and CRM integration, means connecting your customer relationship management system and your enterprise resource planning system so that the data both need, such as customers, products, orders and invoices, is created once and copied automatically to the other side. [IBM describes data integration](https://www.ibm.com/think/topics/data-integration) in general as "the process of combining and harmonizing data from multiple sources"; between a CRM and an ERP, that mostly means keeping a small set of shared records consistent.',
         },
         {
           type: 'p',
@@ -169,6 +172,33 @@ export const crmErpIntegration: BlogArticle = {
         {
           type: 'p',
           text: 'Where a two-way sync between CRM and ERP is genuinely needed, such as a delivery address that both sales and the warehouse correct, decide the conflict rule in advance. Off-the-shelf tools often make you choose: HubSpot’s data sync, for instance, offers one-way or two-way sync per app and asks you to "select the default app that’ll overwrite the other when there are data discrepancies". Custom integrations need the same rule written into the code, plus a marker so the integration ignores changes it made itself.',
+        },
+      ],
+    },
+    {
+      heading: 'What happens when a record is deleted or merged?',
+      blocks: [
+        {
+          type: 'p',
+          text: 'Most sync plans cover new and changed records and forget deleted ones. Suppose a salesperson deletes an old customer in the CRM, but the ERP still holds the account. The next time that account changes, an integration that creates whatever it cannot find puts the customer back in the CRM. Merges can fail the same way: the ERP still points to the ID of the record that was merged away.',
+        },
+        {
+          type: 'p',
+          text: 'Do not assume a deletion travels. In HubSpot’s Salesforce integration, [HubSpot says](https://knowledge.hubspot.com/salesforce/manage-your-salesforce-integration-settings), "When a HubSpot contact is deleted, contacts and leads in Salesforce will not be deleted." In the other direction, a setting decides whether the HubSpot contact is deleted or nothing happens. Check what your own connector does, then agree these rules:',
+        },
+        {
+          type: 'list',
+          items: [
+            '**Archive before you delete.** Mark a customer with orders or invoices as inactive in both systems, so the history stays intact. Keep deletion for test records, mistakes and data you have to erase.',
+            '**Name who may delete.** Let one system, or one named role, start a deletion for each record type. A deletion anywhere else goes to a person to review.',
+            '**Remember what was removed.** Keep a short list of deleted record IDs, and have the integration check it before it creates anything. After a merge, point the old ID to the record that was kept.',
+            '**Look for missed deletions.** A sync that only asks "what changed?" may never hear about a record that no longer exists. Compare the full list of IDs on a schedule, as described in our guide to [data reconciliation between systems](/blog/data-reconciliation-between-systems).',
+            '**Treat a missing record as a question.** A failed or partial export can make live customers look deleted. Have a person confirm before anything is removed on the other side.',
+          ],
+        },
+        {
+          type: 'p',
+          text: 'Test it before launch. In test accounts, create one customer, let it sync, then delete it in the CRM. Edit the same customer in the ERP, run the sync again and see whether it returns. Repeat the test with a merged record.',
         },
       ],
     },
@@ -389,6 +419,7 @@ export const crmErpIntegration: BlogArticle = {
     { label: 'Odoo: CRM app', url: 'https://www.odoo.com/app/crm', checked: '2026-12-28' },
     { label: 'IBM: What is data integration?', url: 'https://www.ibm.com/think/topics/data-integration', checked: '2026-12-21' },
     { label: 'HubSpot Knowledge Base: Connect and use HubSpot data sync', url: 'https://knowledge.hubspot.com/integrations/connect-and-use-hubspot-data-sync', checked: '2026-12-21' },
+    { label: 'HubSpot Knowledge Base: Manage your Salesforce integration settings', url: 'https://knowledge.hubspot.com/salesforce/manage-your-salesforce-integration-settings', checked: '2026-12-30' },
     { label: 'HubSpot Developers: API usage guidelines and limits', url: 'https://developers.hubspot.com/docs/developer-tooling/platform/usage-guidelines', checked: '2026-12-11' },
     { label: 'Shopify Dev: About webhooks', url: 'https://shopify.dev/docs/apps/build/webhooks', checked: '2026-12-11' },
     { label: 'Shopify Dev: Verify webhook deliveries', url: 'https://shopify.dev/docs/apps/build/webhooks/verify-deliveries', checked: '2026-12-11' },

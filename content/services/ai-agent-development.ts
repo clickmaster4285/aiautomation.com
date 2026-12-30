@@ -49,7 +49,7 @@ export const aiAgentDevelopment: ServiceContent = {
   ogImage: `${IMG}/og.webp`,
   ogImageAlt: 'AI agent development services from Clickmasters: custom agents that work in your systems with human approval on risky steps',
   schema: { serviceType: 'AI agent development', areaServed: ['United States', 'United Kingdom', 'Pakistan'] },
-  lastReviewed: '2026-12-29',
+  lastReviewed: '2026-12-30',
   conversion: {
     formIntro: 'No pitch. A free 30-minute call about one task: the steps, the systems it touches and whether an agent is the right tool at all.',
     messagePlaceholder: 'Which task should the agent take on? e.g. enter emailed orders into our ERP (optional)',
@@ -60,7 +60,7 @@ export const aiAgentDevelopment: ServiceContent = {
   metaDescription:
     'AI agent development services: we design, build, integrate and run custom agents in your CRM, inbox and ERP, with human approval and a scoped quote.',
   keywords:
-    'ai agent development services, ai agent development company, custom ai agent development, agentic ai development services, ai agents for business automation, ai agents for business operations, ai agents for business applications, best ai agents for business automation, ai agent guardrails, human in the loop ai agent',
+    'ai agent development services, ai agent development company, custom ai agent development, agentic ai development services, ai agents for business automation, ai agents for business operations, ai agents for business applications, best ai agents for business automation, ai agent guardrails, human in the loop ai agent, what is ai agent development',
   sections: [
     // ========== HERO ==========
     {
@@ -417,6 +417,11 @@ export const aiAgentDevelopment: ServiceContent = {
           title: 'Can we start with one small AI agent?',
           description:
             'Yes, and we recommend it. A one-task pilot covers a single job, such as drafting orders from emails, in draft-only or approval mode. You see how it handles your real cases before you give it more to do. If the pilot shows that a plain workflow would do the job, we will tell you.',
+        },
+        {
+          title: 'What is AI agent development?',
+          description:
+            'AI agent development is designing and building software that completes a task by choosing its own next step and using tools you allow, such as a CRM or an inbox. The work covers the task and its limits, the connections to your systems, the approval points, testing on real cases and monitoring after launch.',
         },
         {
           title: 'Can you fix or take over an agent another team built?',

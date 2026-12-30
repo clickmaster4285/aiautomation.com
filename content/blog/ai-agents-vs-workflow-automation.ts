@@ -3,6 +3,9 @@
 // "AI tools vs workflow automation", "AI agent vs workflow" appeared 9/8/8/7 times), softened experience claims the
 // site cannot evidence, labelled the example as an illustration, US spelling, and added primary sources
 // (Anthropic, n8n, Make, Zapier docs, checked 15 Dec 2026).
+// 30 Dec 2026: Search Console queries worked in once each, not rotated: "should i use ai agents for workflow" (H2 with a
+// direct answer), "ai tools vs workflow automation" (H2), "ai agent vs workflow automation", "ai workflow vs ai agent", and FAQs on
+// what AI agent workflow automation is and its benefits. The AI sales agent comparison query is left out: different intent.
 import type { BlogArticle } from './types';
 
 export const aiAgentsVsWorkflowAutomation: BlogArticle = {
@@ -11,13 +14,13 @@ export const aiAgentsVsWorkflowAutomation: BlogArticle = {
   metaDescription:
     'AI agents vs workflow automation: how they differ, when a fixed workflow is the better build, when an agent earns its cost, and how to combine the two.',
   keywords:
-    'ai agents vs workflow automation, ai agent vs ai workflow, agentic workflows, when to use ai agents',
+    'ai agents vs workflow automation, ai agent vs ai workflow, agentic workflows, when to use ai agents, should i use ai agents for workflow, ai agent workflow automation',
   h1: 'AI Agents vs Workflow Automation: When to Use Each',
   excerpt:
     'A workflow follows steps you defined. An agent chooses its own steps toward a goal. How to tell which one a process needs, and why most production systems combine the two.',
   category: 'AI Agents',
   datePublished: '2026-11-26',
-  dateModified: '2026-12-15',
+  dateModified: '2026-12-30',
   readMinutes: 9,
   intro: [
     '"Should we build an AI agent?" is a common first question when a business starts automating. The useful answer is often "part of it". Most business processes are mostly predictable, with one or two steps that need judgment. Building the whole thing as an autonomous agent makes it slower, more expensive and harder to trust than it needs to be.',
@@ -72,7 +75,7 @@ export const aiAgentsVsWorkflowAutomation: BlogArticle = {
       ],
     },
     {
-      heading: 'AI tools or workflow automation: a different question',
+      heading: 'AI tools vs workflow automation: a different question',
       blocks: [
         {
           type: 'p',
@@ -93,11 +96,11 @@ export const aiAgentsVsWorkflowAutomation: BlogArticle = {
       ],
     },
     {
-      heading: 'A test for deciding whether a process needs an agent',
+      heading: 'Should I use AI agents for workflow steps? A three-question test',
       blocks: [
         {
           type: 'p',
-          text: 'Walk through the process step by step and ask three questions about each step:',
+          text: 'Use an AI agent for a workflow step only when the next action depends on what the previous one found and you cannot list the options in advance. For everything else, a fixed workflow, with an AI step where text has to be read or written, is cheaper and easier to check. So the AI agent vs workflow automation decision is made step by step, not once for the whole process. Walk through the process and ask three questions about each step:',
         },
         {
           type: 'list',
@@ -218,14 +221,24 @@ export const aiAgentsVsWorkflowAutomation: BlogArticle = {
   ],
   faqs: [
     {
-      question: 'What is the difference between an AI workflow and an AI agent?',
+      question: 'What is the difference between an AI agent and an AI workflow?',
       answer:
-        'In an AI workflow, you define the steps and AI makes narrow decisions within them, such as classifying or extracting. In an AI agent, the model chooses which steps and tools to use. Start with the workflow and add agent behavior only where rules run out.',
+        'The AI workflow vs AI agent distinction is about who decides the steps. In an AI workflow, you define the steps and AI makes narrow decisions within them, such as classifying or extracting. In an AI agent, the model chooses which steps and tools to use. Start with the workflow and add agent behavior only where rules run out.',
+    },
+    {
+      question: 'What is AI agent workflow automation?',
+      answer:
+        'It is a workflow that hands one or more open-ended steps to an AI agent. The workflow starts the run, handles the predictable steps and records the result. The agent works out how to complete its own step, using only the tools you allow, and a person approves anything costly or irreversible.',
     },
     {
       question: 'Should we use AI tools or workflow automation?',
       answer:
         'It is rarely either/or. AI tools help individuals with occasional tasks that need judgment. Workflow automation handles repeated tasks without anyone starting them. Many teams start with AI tools, then move the most repeated tasks into workflow automation with AI steps inside.',
+    },
+    {
+      question: 'What are the benefits of using AI agents to automate workflows?',
+      answer:
+        'An agent can handle requests you could not map in advance, gather information from several systems before deciding what to do, and pass a person a prepared case instead of a raw request. The price is higher and less predictable run costs, slower runs and more testing, so the benefits are real only on steps that fixed rules cannot cover.',
     },
     {
       question: 'Is an AI agent better than workflow automation?',

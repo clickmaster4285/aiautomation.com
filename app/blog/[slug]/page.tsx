@@ -272,6 +272,23 @@ export default async function Page({ params }: Props) {
 
         <div className="mx-auto grid w-full max-w-[84vw] gap-10 px-6 py-12 md:py-16 lg:grid-cols-[minmax(0,1fr)_280px] lg:gap-14 xl:grid-cols-[minmax(0,1fr)_340px] 2xl:grid-cols-[minmax(0,1fr)_400px] 2xl:gap-16">
           <div className="min-w-0">
+            {article.banner && (
+              <div className="mb-8 border border-border bg-white p-2 md:p-3">
+                {/* First image on the page, so it is not lazy-loaded. Served as-is, like the diagrams. */}
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={article.banner.src}
+                  srcSet={article.banner.srcSet}
+                  sizes="(min-width: 1024px) 60vw, calc(84vw - 3rem)"
+                  alt={article.banner.alt}
+                  width={article.banner.width}
+                  height={article.banner.height}
+                  loading="eager"
+                  decoding="async"
+                  className="h-auto w-full"
+                />
+              </div>
+            )}
             {article.intro.map((p, i) => (
               <p key={i} className="mb-5 text-lg leading-relaxed text-ink/85 md:text-xl md:text-justify md:hyphens-auto">
                 <RichText text={p} />

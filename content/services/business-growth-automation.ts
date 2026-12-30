@@ -27,7 +27,7 @@ export const businessGrowthAutomation: ServiceContent = {
   metaDescription:
     'Business growth automation for leads, sales, marketing, CRM and booking, built as one pipeline in your own CRM, with consent and stop rules built in.',
   keywords:
-    'business growth automation, growth automation, revenue automation, sales and marketing automation services, lead to revenue automation, automate sales and marketing, pipeline automation, revenue operations automation',
+    'business growth automation, growth automation, revenue automation, sales and marketing automation services, lead to revenue automation, automate sales and marketing, pipeline automation, revenue operations automation, sales and marketing automation, what is revenue automation',
   sections: [
     // ========== HERO ==========
     {
@@ -527,7 +527,7 @@ export const businessGrowthAutomation: ServiceContent = {
       tone: 'secondary',
       heading: 'Related AI Services and Guides',
       content: [
-        '• **Our other AI services:** [AI process automation](/services/ai-automation) for workflows, RPA and reporting, [AI agents and assistants](/services/ai-agents-and-assistants) for chatbots and voice agents, and [data and integration services](/services/data-and-integration) for documents and connected systems.\n• **Related solutions:** [lead generation automation](/solutions/lead-generation-automation) and [customer support automation](/solutions/customer-support-automation).\n• **Software we build on:** [AI sales and CRM software](/products/ai-sales-crm), [AI marketing automation software](/products/ai-marketing-automation) and [AI email automation](/products/ai-marketing-automation/ai-email-automation).\n• **Platforms:** [HubSpot automation](/platforms/hubspot-automation-services), [GoHighLevel automation](/platforms/gohighlevel-automation-services) and [Airtable automation](/platforms/airtable-automation-services).\n• **By industry:** [AI automation for professional services](/industries/ai-automation-for-professional-services) and [all industries we work with](/industries).\n• **Guides:** [sales automation vs marketing automation](/blog/sales-automation-vs-marketing-automation) and [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).\n• **Everything we offer:** [all AI automation services](/services) and [how we work](/about/our-approach).',
+        '• **Our other AI services:** [AI process automation](/services/ai-automation) for workflows, RPA and reporting, [AI agents and assistants](/services/ai-agents-and-assistants) for chatbots and voice agents, and [data and integration services](/services/data-and-integration) for documents and connected systems.\n• **Related solutions:** [lead generation automation](/solutions/lead-generation-automation) and [customer support automation](/solutions/customer-support-automation).\n• **Software we build on:** [AI sales and CRM software](/products/ai-sales-crm), [AI marketing automation software](/products/ai-marketing-automation) and [AI email automation](/products/ai-marketing-automation/ai-email-automation).\n• **Platforms:** [HubSpot automation](/platforms/hubspot-automation-services), [GoHighLevel automation](/platforms/gohighlevel-automation-services) and [Airtable automation](/platforms/airtable-automation-services).\n• **By industry:** [AI automation for professional services](/industries/ai-automation-for-professional-services) and [all industries we work with](/industries).\n• **Guides:** [sales automation vs marketing automation](/blog/sales-automation-vs-marketing-automation), [handling SaaS cancellations and win-back](/blog/saas-subscription-cancellation-automation) and [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make).\n• **Everything we offer:** [all AI automation services](/services) and [how we work](/about/our-approach).',
       ],
     },
 
@@ -540,6 +540,11 @@ export const businessGrowthAutomation: ServiceContent = {
           title: 'What is business growth automation?',
           description:
             'Business growth automation is software that moves leads and customers through your revenue pipeline without manual hand-offs. It replies to and qualifies new enquiries, books meetings, creates follow-up tasks, nurtures people who are not ready yet and keeps the CRM accurate. Rules handle the fixed steps, AI reads and drafts where text is involved, and your team makes the decisions that need judgment.',
+        },
+        {
+          title: 'Is business growth automation the same as revenue automation?',
+          description:
+            'They overlap. Some companies use revenue automation for the path from lead to signed deal, which is what we do here. Others use it for billing and revenue recognition, or for the healthcare revenue cycle. Those are finance systems and are not part of this service.',
         },
         {
           title: 'What is the difference between sales automation and marketing automation?',

@@ -13,6 +13,8 @@
 // No links inside FAQ answers.
 // 19 Dec 2026: Search Console queries "how to automate business processes" and "automate business processes" worked in
 // (about 7 and 10 visible uses; the second phrase is inside the first).
+// 30 Dec 2026: Search Console queries worked in: "business process automation steps", "automate your business processes",
+// "automation steps", "setting up business processes" and a generic "process builder" (no claim about Salesforce Process Builder).
 import type { BlogArticle } from './types';
 
 const IMG = '/images/blog/how-to-automate-a-business-process';
@@ -24,14 +26,14 @@ export const howToAutomateABusinessProcess: BlogArticle = {
   metaDescription:
     'How to automate a business process without an IT team: one client onboarding process taken from notes to a tested, monitored and owned automation.',
   keywords:
-    'how to automate a business process, how to automate business processes, steps to automate a business process, business process automation implementation steps, how to automate a process, how to automate a manual process, parallel run automation testing',
+    'how to automate a business process, how to automate business processes, steps to automate a business process, business process automation implementation steps, how to automate a process, how to automate a manual process, parallel run automation testing, business process automation steps, automate your business process',
   h1: 'How to Automate a Business Process: A Step-by-Step Walkthrough',
   excerpt:
     'How to automate a business process from start to finish, using one example the whole way through: write it down, name an owner, remove steps, set the rules and exceptions, build in pieces, test on real cases, then monitor and hand it over.',
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-23',
+  dateModified: '2026-12-30',
   readMinutes: 14,
   intro: [
     'Most guides on how to automate a business process list the steps in the abstract: identify, map, choose a tool, build, test, monitor. The steps are right, but most advice on how to automate processes skips the parts that decide whether the automation still works three months later: who owns it, what happens to the odd cases, how it was tested, and who hears about it when it breaks.',
@@ -51,7 +53,7 @@ export const howToAutomateABusinessProcess: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'To automate a business process, write down how it really runs today, agree what "done" looks like and who owns it, cut the steps that add nothing, turn the rest into rules with named owners for the exceptions, build it in small tested pieces, run it alongside the old way, then monitor it and hand it over. These are the steps to automate a business process in the order they pay off, and they hold whether you automate your business processes one at a time or several in a year:',
+          text: 'To automate a business process, write down how it really runs today, agree what "done" looks like and who owns it, cut the steps that add nothing, turn the rest into rules with named owners for the exceptions, build it in small tested pieces, run it alongside the old way, then monitor it and hand it over. These nine business process automation steps are in the order they pay off, and they hold whether you automate one process or several in a year:',
         },
         {
           type: 'list',
@@ -234,7 +236,7 @@ export const howToAutomateABusinessProcess: BlogArticle = {
         {
           type: 'list',
           items: [
-            '**The tools you already have.** Many CRMs, e-signature tools and practice management tools have built-in automation. If one tool can run the whole rule, use it; for the CRM side, see [CRM automation](/solutions/crm-automation).',
+            '**The tools you already have.** Many CRMs, e-signature tools and practice management tools have built-in automation, often a visual process builder where you pick a trigger and the actions that follow. That is enough to automate simple business processes. If one tool can run the whole rule, use it; for the CRM side, see [CRM automation](/solutions/crm-automation).',
             '**A workflow platform** when the steps cross several apps, as they do in the example. [Zapier automation](/platforms/zapier-automation-services), [Make automation](/platforms/make-automation-services) and [n8n automation](/platforms/n8n-automation-services) all fit, and [n8n vs Zapier vs Make](/blog/n8n-vs-zapier-vs-make) compares how they charge, host and handle errors. For a wider view of the options, see [business process automation software](/products/ai-workflow-business-process-automation/business-process-automation-software).',
             '**RPA**, a bot that works the screen the way a person does, only for an old system with no way to connect to it: [robotic process automation for systems with no API](/services/robotic-process-automation).',
             '**Custom code** when the volume, the logic or the data rules outgrow a platform. [Data and integration](/services/data-and-integration) work covers that, and which system holds the master record.',
@@ -420,7 +422,7 @@ export const howToAutomateABusinessProcess: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Copy this into your own notes and tick it off for each process.',
+          text: 'Copy these automation steps into your own notes and tick them off each time you automate a business process. If you are setting up business processes for the first time, in a new team or a new company, run each one by hand for a few cases first, so there is a real process to automate.',
         },
       ],
       subsections: [
@@ -509,6 +511,11 @@ export const howToAutomateABusinessProcess: BlogArticle = {
       question: 'What is the first step to automate a business process?',
       answer:
         'Write down how the process runs today from a few recent real cases: who does each step, in which tool, and how long each case waits. Record two numbers, such as elapsed time and admin time per case, before you change anything. Choosing a tool comes later.',
+    },
+    {
+      question: 'How to automate your business processes when there are several?',
+      answer:
+        'One at a time. List them, pick the one that runs often, follows stable rules and has a clear owner, and take it through every step before starting the next. When you automate your business process by process, each failure is easy to trace. Building several at once means testing several sets of rules and exceptions together.',
     },
     {
       question: 'How long does it take to automate a business process?',

@@ -224,3 +224,27 @@ export function table({ x, y, colW, columns, rows, size = 23, headSize = 21, pad
   });
   return { svg: out, height: ry - y };
 }
+
+/** Four numbered stages in a 2x2 grid (1280x420), used as the image at the top of a blog post. */
+export function stageBanner(stages) {
+  const w = 1280;
+  const h = 420;
+  const pad = 30;
+  const gap = 24;
+  const bw = (w - pad * 2 - gap) / 2;
+  const bh = (h - pad * 2 - gap) / 2;
+  const fills = [C.secondary, C.brandSoft, C.okSoft, C.secondary];
+  const cells = stages.map((t, i) => {
+    const x = pad + (i % 2) * (bw + gap);
+    const y = pad + Math.floor(i / 2) * (bh + gap);
+    return (
+      rect(x, y, bw, bh, { fill: fills[i], stroke: fills[i], r: 20 }) +
+      numCircle(x + 84, y + bh / 2, i + 1, { r: 44 }) +
+      text(x + 156, y + bh / 2 + 21, t, { size: 62, weight: 700 })
+    );
+  });
+  const svg = () =>
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">` +
+    rect(0, 0, w, h, { fill: C.paper, stroke: 'none', r: 0 }) + cells.join('') + '</svg>';
+  return { w, h, svg };
+}

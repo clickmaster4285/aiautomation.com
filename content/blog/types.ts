@@ -31,6 +31,11 @@ export interface BlogArticle {
   keywords?: string;
   /** Share image (1200x630) for Open Graph, Twitter and the BlogPosting schema. Defaults to the site image. */
   ogImage?: string;
+  /**
+   * Optional image at the top of the article, above the intro. Posts without it are unchanged. Do not use the
+   * share image here: it repeats the title.
+   */
+  banner?: { src: string; srcSet?: string; alt: string; width: number; height: number };
   /** H1, max 70 characters. */
   h1: string;
   /** Card and hub summary. */

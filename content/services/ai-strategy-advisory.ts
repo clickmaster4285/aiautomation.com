@@ -37,7 +37,7 @@ export const aiStrategyAdvisory: ServiceContent = {
   ogImageAlt:
     'AI Strategy Consulting from Clickmasters AI Automation: ranked AI opportunities, a roadmap, an AI use policy and one first project measured against a baseline.',
   schema: { serviceType: 'AI strategy consulting', areaServed: ['United States', 'United Kingdom', 'Pakistan'] },
-  lastReviewed: '2026-12-29',
+  lastReviewed: '2026-12-30',
   singleTables: true,
   leadOffer: 'AI strategy audit',
   conversion: {
@@ -50,7 +50,7 @@ export const aiStrategyAdvisory: ServiceContent = {
   metaDescription:
     'AI strategy consulting for small and mid-sized businesses: ranked AI opportunities, tool choices, an AI use policy, a roadmap and a measured first project.',
   keywords:
-    'ai strategy consulting, ai strategy advisory, ai consulting services, ai consultant, ai consulting companies, ai consulting for small business, ai roadmap consulting, ai use policy, ai governance for small business',
+    'ai strategy consulting, ai strategy advisory, ai consulting services, ai consultant, ai consulting companies, ai consulting for small business, ai roadmap consulting, ai use policy, ai governance for small business, ai consulting for small businesses, generative ai consulting, what does an ai consultant do',
   sections: [
     // ========== HERO ==========
     {
@@ -77,7 +77,7 @@ export const aiStrategyAdvisory: ServiceContent = {
       tone: 'ink',
       heading: 'What AI Strategy Consulting Includes',
       content: [
-        'An AI strategy for a small or mid-sized business is not a vision statement. It is a decision about which few processes to change first, how, and how you will know it worked. Most of the value comes from the ideas it rules out. We work with owners and operations leads of businesses with roughly 10 to 500 staff and no in-house AI team.',
+        'An AI strategy for a small or mid-sized business is not a vision statement. It is a decision about which few processes to change first, how, and how you will know it worked. Most of the value comes from the ideas it rules out. Our AI consulting for small businesses and mid-sized companies is built for owners and operations leads with roughly 10 to 500 staff and no in-house AI team.',
         'Our AI consulting services cover two separate decisions, and the line between them is clear:',
         '• **AI strategy and advisory:** what should be done and why. It ends with a roadmap you approve and a written brief for the first project.\n• **AI implementation:** building it. This starts with the first project, which we build or switch on and measure, so the roadmap is tested before you commit to the rest. Later items can be built by us, your own team or another partner.',
         'The team that advises is the team that builds, so every recommendation has to be something we would be willing to build. Depending on the idea, the route may be [AI automation](/services/ai-automation), [AI workflow automation](/services/ai-workflow-automation), [business process automation services](/services/business-process-automation), [robotic process automation](/services/robotic-process-automation), [AI agents and assistants](/services/ai-agents-and-assistants) or [custom AI development](/services/custom-ai-development). It may also be a rule, a setting or nothing.',
@@ -644,6 +644,16 @@ export const aiStrategyAdvisory: ServiceContent = {
           title: 'What is AI strategy consulting?',
           description:
             'AI strategy consulting helps a business decide where AI is worth using, which tools or builds fit, what rules staff need and what to do first. For a small or mid-sized business, the result should be a short ranked list of processes, a route and measure for each, an AI use policy and a first project, not a general report.',
+        },
+        {
+          title: 'What does an AI consultant do for a small business?',
+          description:
+            'An AI consultant looks at how your team works, lists where AI could help and rules out the ideas that are not worth it. You should end up with a short ranked list, a suggested tool or build for each idea, rules for staff and one first project with a way to measure it.',
+        },
+        {
+          title: 'Does this include generative AI consulting?',
+          description:
+            'Yes. Generative AI means tools that write, summarize or answer, such as chat assistants. The strategy covers which of these your staff may use, for what work and with which data, and where a plain rule or ordinary software would do the job better.',
         },
         {
           title: 'Do small businesses need an AI strategy?',

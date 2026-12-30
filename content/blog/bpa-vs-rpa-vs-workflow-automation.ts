@@ -16,6 +16,7 @@
 // 21 Dec 2026: Search Console queries "bpa rpa", "rpa bpa" and "rpa and bpa" worked in (about 8 each) with a new section
 // "Reading a proposal that mentions RPA and BPA", one mistake, one FAQ and list-style mentions. Owner asked for 8 to 9 uses.
 // 28 Dec 2026: "BPA suite vs workflow tool" H3 with table, decision row and FAQ; BPA vs BPI vs BPR H3; "Is RPA still relevant?" FAQ. No new third-party facts.
+// 30 Dec 2026: Search Console query "business process automation vs robotic process automation" worked in once; the rest were covered.
 import type { BlogArticle } from './types';
 
 const IMG = '/images/blog/bpa-vs-rpa-vs-workflow-automation';
@@ -34,7 +35,7 @@ export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-12',
-  dateModified: '2026-12-23',
+  dateModified: '2026-12-30',
   readMinutes: 13,
   intro: [
     'Business process automation vs RPA vs workflow automation sounds like a choice between three products. It is not. The three terms answer different questions: BPA is about how much of the work you automate, while workflow automation and RPA are two different ways of getting a computer to do a step. Much of the confusion around these terms comes from treating them as rivals.',
@@ -83,7 +84,7 @@ export const bpaVsRpaVsWorkflowAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'The difference between RPA and BPA is not size alone. BPA answers "which process are we automating, and how should it run?". RPA answers "how does a computer do this one step on a system we cannot connect to?". That is why the two are not really alternatives: one can contain the other, and the difference between BPA and RPA is one of scope, not quality. So the useful BPA vs RPA question is not which one to buy, but which steps of your process need a robot at all.',
+          text: 'Business process automation vs robotic process automation sounds like a contest between two versions of the same thing, but the difference between RPA and BPA is not size alone. BPA answers "which process are we automating, and how should it run?". RPA answers "how does a computer do this one step on a system we cannot connect to?". That is why the two are not really alternatives: one can contain the other, and the difference between BPA and RPA is one of scope, not quality. So the useful BPA vs RPA question is not which one to buy, but which steps of your process need a robot at all.',
         },
       ],
       subsections: [
