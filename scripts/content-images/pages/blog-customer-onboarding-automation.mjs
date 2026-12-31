@@ -96,7 +96,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'blog/customer-onboarding-automation',
   contentDir: 'content/seo-content/blog-customer-onboarding-automation-seo',
   images: [
@@ -106,3 +106,5 @@ export default {
       alt: 'Customer Onboarding Automation, a Clickmasters guide: handoff, intake and setup, first value.' },
   ],
 };
+
+export default page;

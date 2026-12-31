@@ -100,7 +100,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'blog/ai-governance-framework-growing-businesses',
   contentDir: 'content/seo-content/blog-ai-governance-framework-growing-businesses-seo',
   images: [
@@ -110,3 +110,5 @@ export default {
       alt: 'AI Governance Framework, a Clickmasters guide: register, risk tiers and human oversight.' },
   ],
 };
+
+export default page;

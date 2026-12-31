@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-accounting-automation',
   contentDir: 'content/seo-content/products-ai-accounting-automation-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI accounting automation explained by Clickmasters: reconciliation matching, journal entries and a month-end close checklist with human approval before posting' },
   ],
 };
+
+export default page;

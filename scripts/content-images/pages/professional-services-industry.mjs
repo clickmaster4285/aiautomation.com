@@ -194,7 +194,7 @@ const H2 = {
   failures: 'Three Automation Mistakes Professional Services Firms Make',
 };
 
-export default {
+const page = {
   slug: 'industries/ai-automation-for-professional-services',
   contentDir: 'content/seo-content/professional-services-industry-seo',
   images: [
@@ -206,3 +206,5 @@ export default {
       alt: 'AI Automation for Professional Services Firms by Clickmasters: proposals, onboarding, time capture, change requests and invoicing automated in the tools you already run, with advice and decisions kept with your people.' },
   ],
 };
+
+export default page;

@@ -3,7 +3,7 @@
 import Image from 'next/image';
 import { m as motion } from 'framer-motion';
 import { Section, SectionItem } from '@/content/type';
-import { Marker, splitHeading } from '../landingPage/Shared';
+import { splitHeading } from '../landingPage/Shared';
 
 export default function StepSec({ section }: { section: Section }) {
   const items = section.items || [];

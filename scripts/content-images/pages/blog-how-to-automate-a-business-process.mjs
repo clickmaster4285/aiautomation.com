@@ -203,7 +203,7 @@ const H2 = {
   routing: 'Step 8: Monitor it after go-live',
 };
 
-export default {
+const page = {
   slug: 'blog/how-to-automate-a-business-process',
   contentDir: 'content/seo-content/blog-how-to-automate-business-processes-seo',
   images: [
@@ -217,3 +217,5 @@ export default {
       alt: 'How to Automate a Business Process, a Clickmasters guide: one process carried through nine steps, from writing it down and setting rules and exceptions to testing in parallel, monitoring and handing over.' },
   ],
 };
+
+export default page;

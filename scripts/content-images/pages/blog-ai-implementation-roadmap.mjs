@@ -134,7 +134,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'blog/ai-implementation-roadmap',
   contentDir: 'content/seo-content/blog-ai-implementation-roadmap-seo',
   images: [
@@ -146,3 +146,5 @@ export default {
       alt: 'AI Implementation Roadmap, a Clickmasters guide: decide, connect, build and prove, run.' },
   ],
 };
+
+export default page;

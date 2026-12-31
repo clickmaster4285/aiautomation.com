@@ -29,7 +29,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-agents-platforms',
   contentDir: 'content/seo-content/products-ai-agents-platforms-seo',
   images: [
@@ -37,3 +37,5 @@ export default {
       alt: 'AI Agents for Business by Clickmasters: personal, built-in and custom agents, each on a register with an owner, limits and a person approving anything that matters.' },
   ],
 };
+
+export default page;

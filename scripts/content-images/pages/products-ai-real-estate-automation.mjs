@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-real-estate-automation',
   contentDir: 'content/seo-content/products-ai-real-estate-automation-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'Real estate automation software by Clickmasters: one buyer deal moving from enquiry to showing, offer, transaction checklist, closing and past-client nurture on the brokerage’s existing CRM, with agents approving.' },
   ],
 };
+
+export default page;

@@ -125,7 +125,7 @@ export const employeeLifecycleAutomation: BlogArticle = {
             'send contracts, policies and tax forms for signature, with reminders;',
             'open a payroll set-up task with only the fields payroll needs;',
             'prepare the account with the standard groups and apps for the role, and send requested extras to the app owner for approval;',
-            'raise the equipment request in the IT service desk early enough for supplier lead times;',
+            'raise the equipment request in the IT service desk early enough for supplier lead times (how that request is then fulfilled and verified is covered in [automating IT service requests](/blog/it-service-request-fulfillment-automation));',
             'assign department tasks, such as a buddy, a desk and team channels, and tell the manager what is ready;',
             '[assign required training](/blog/employee-training-compliance-automation) and schedule first-week and first-month check-ins.',
           ],

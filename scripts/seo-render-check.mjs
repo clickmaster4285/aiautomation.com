@@ -65,7 +65,8 @@ async function openTarget() {
     if (msg.id && pending.has(msg.id)) {
       const { resolve, reject } = pending.get(msg.id);
       pending.delete(msg.id);
-      msg.error ? reject(new Error(msg.error.message)) : resolve(msg.result);
+      if (msg.error) reject(new Error(msg.error.message));
+      else resolve(msg.result);
     } else if (msg.method) listeners.forEach((l) => l(msg));
   };
   // Every DevTools command times out, so one stuck page cannot hang the whole run.

@@ -182,7 +182,7 @@ const H2 = {
   failures: 'Three Common Invoice Automation Mistakes and How to Avoid Them',
 };
 
-export default {
+const page = {
   slug: 'solutions/invoice-automation',
   contentDir: 'content/seo-content/invoice-automation-seo',
   images: [
@@ -198,3 +198,5 @@ export default {
       alt: 'Invoice Automation Services by Clickmasters: supplier bills read, checked and approved, and customer invoices created, sent and chased, in the ledger you already use.' },
   ],
 };
+
+export default page;

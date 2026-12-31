@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-marketing-automation-software',
   contentDir: 'content/seo-content/products-ai-marketing-automation-software-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI marketing automation software explained by Clickmasters: AI features and their data needs, CRM sync, billing by contacts, user permissions, migration and data export' },
   ],
 };
+
+export default page;

@@ -194,7 +194,7 @@ const H2 = {
   failures: 'Three Law Firm Automation Mistakes That Create Ethics Problems',
 };
 
-export default {
+const page = {
   slug: 'industries/ai-automation-for-law-firms',
   contentDir: 'content/seo-content/law-firms-industry-seo',
   images: [
@@ -206,3 +206,5 @@ export default {
       alt: 'AI Automation for Law Firms by Clickmasters: administrative work first, from intake, conflict preparation and engagement letters to deadline reminders and billing, with legal judgement kept with lawyers.' },
   ],
 };
+
+export default page;

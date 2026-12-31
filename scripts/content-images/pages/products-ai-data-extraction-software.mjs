@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-data-extraction-software',
   contentDir: 'content/seo-content/products-ai-data-extraction-software-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI data extraction software explained by Clickmasters: fields, tables and line items taken from PDFs, purchase orders, forms and spreadsheets, validated and delivered to business systems' },
   ],
 };
+
+export default page;

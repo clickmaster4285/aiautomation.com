@@ -167,7 +167,7 @@ const H2 = {
   failures: 'Three Common AI Strategy Mistakes and How to Avoid Them',
 };
 
-export default {
+const page = {
   slug: 'services/ai-strategy-advisory',
   contentDir: 'content/seo-content/ai-strategy-advisory-seo',
   images: [
@@ -183,3 +183,5 @@ export default {
       alt: 'AI Strategy Consulting by Clickmasters: a ranked list of where AI pays off in your business, the route for each, the guardrails, and one measured first result.' },
   ],
 };
+
+export default page;

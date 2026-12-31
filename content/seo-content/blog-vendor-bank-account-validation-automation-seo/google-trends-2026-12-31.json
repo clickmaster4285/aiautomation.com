@@ -1,0 +1,248 @@
+[
+ {
+  "g": [
+   "bank account validation",
+   "bank account verification",
+   "vendor bank account verification",
+   "vendor bank account change",
+   "vendor bank details"
+  ],
+  "avg": [
+   {
+    "k": "bank account validation",
+    "avg": 2.1,
+    "weeksNonZero": 62,
+    "weeks": 262
+   },
+   {
+    "k": "bank account verification",
+    "avg": 23.9,
+    "weeksNonZero": 262,
+    "weeks": 262
+   },
+   {
+    "k": "vendor bank account verification",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "k": "vendor bank account change",
+    "avg": 0,
+    "weeksNonZero": 4,
+    "weeks": 262
+   },
+   {
+    "k": "vendor bank details",
+    "avg": 0.7,
+    "weeksNonZero": 36,
+    "weeks": 262
+   }
+  ]
+ },
+ {
+  "g": [
+   "bank account validation",
+   "account validation",
+   "bank account ownership verification",
+   "micro deposit verification",
+   "prenote"
+  ],
+  "avg": [
+   {
+    "k": "bank account validation",
+    "avg": 1.7,
+    "weeksNonZero": 62,
+    "weeks": 262
+   },
+   {
+    "k": "account validation",
+    "avg": 15.1,
+    "weeksNonZero": 260,
+    "weeks": 262
+   },
+   {
+    "k": "bank account ownership verification",
+    "avg": 0,
+    "weeksNonZero": 1,
+    "weeks": 262
+   },
+   {
+    "k": "micro deposit verification",
+    "avg": 0,
+    "weeksNonZero": 4,
+    "weeks": 262
+   },
+   {
+    "k": "prenote",
+    "avg": 12.9,
+    "weeksNonZero": 262,
+    "weeks": 262
+   }
+  ]
+ },
+ {
+  "g": [
+   "vendor bank account change",
+   "vendor bank account verification",
+   "supplier bank account verification",
+   "vendor bank account validation",
+   "vendor master data change"
+  ],
+  "avg": [
+   {
+    "k": "vendor bank account change",
+    "avg": 0.9,
+    "weeksNonZero": 5,
+    "weeks": 262
+   },
+   {
+    "k": "vendor bank account verification",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "k": "supplier bank account verification",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "k": "vendor bank account validation",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "k": "vendor master data change",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   }
+  ]
+ },
+ {
+  "g": [
+   "bank account validation",
+   "iban validation",
+   "routing number validation",
+   "beneficiary name",
+   "verification of payee"
+  ],
+  "avg": [
+   {
+    "k": "bank account validation",
+    "avg": 2.6,
+    "weeksNonZero": 62,
+    "weeks": 262
+   },
+   {
+    "k": "iban validation",
+    "avg": 0,
+    "weeksNonZero": 2,
+    "weeks": 262
+   },
+   {
+    "k": "routing number validation",
+    "avg": 0.1,
+    "weeksNonZero": 4,
+    "weeks": 262
+   },
+   {
+    "k": "beneficiary name",
+    "avg": 39.8,
+    "weeksNonZero": 262,
+    "weeks": 262
+   },
+   {
+    "k": "verification of payee",
+    "avg": 0.1,
+    "weeksNonZero": 7,
+    "weeks": 262
+   }
+  ]
+ },
+ {
+  "g": [
+   "vendor payment fraud",
+   "accounts payable fraud",
+   "business email compromise",
+   "payment fraud",
+   "vendor fraud"
+  ],
+  "avg": [
+   {
+    "k": "vendor payment fraud",
+    "avg": 0,
+    "weeksNonZero": 3,
+    "weeks": 262
+   },
+   {
+    "k": "accounts payable fraud",
+    "avg": 0.4,
+    "weeksNonZero": 41,
+    "weeks": 262
+   },
+   {
+    "k": "business email compromise",
+    "avg": 3.6,
+    "weeksNonZero": 226,
+    "weeks": 262
+   },
+   {
+    "k": "payment fraud",
+    "avg": 22.3,
+    "weeksNonZero": 262,
+    "weeks": 262
+   },
+   {
+    "k": "vendor fraud",
+    "avg": 2.6,
+    "weeksNonZero": 133,
+    "weeks": 262
+   }
+  ]
+ },
+ {
+  "g": [
+   "bank account validation",
+   "bank account validation api",
+   "account validation service",
+   "penny drop",
+   "test payment"
+  ],
+  "avg": [
+   {
+    "k": "bank account validation",
+    "avg": 0.5,
+    "weeksNonZero": 59,
+    "weeks": 262
+   },
+   {
+    "k": "bank account validation api",
+    "avg": 0,
+    "weeksNonZero": 1,
+    "weeks": 262
+   },
+   {
+    "k": "account validation service",
+    "avg": 0.2,
+    "weeksNonZero": 28,
+    "weeks": 262
+   },
+   {
+    "k": "penny drop",
+    "avg": 3.4,
+    "weeksNonZero": 262,
+    "weeks": 262
+   },
+   {
+    "k": "test payment",
+    "avg": 21.4,
+    "weeksNonZero": 262,
+    "weeks": 262
+   }
+  ]
+ }
+]

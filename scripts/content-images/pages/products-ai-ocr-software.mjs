@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-ocr-software',
   contentDir: 'content/seo-content/products-ai-ocr-software-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI OCR software explained by Clickmasters: classic OCR, document OCR services and AI models, scan quality, tables, handwriting, searchable PDFs, accuracy checks and privacy' },
   ],
 };
+
+export default page;

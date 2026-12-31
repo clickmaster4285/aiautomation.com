@@ -75,7 +75,7 @@ export function getSolutionsByPlatforms(platforms: string[]): SolutionData[] {
 }
 
 // Default export
-export default {
+const solutionsDataModule = {
   solutionsData,
   solutionsByCategory,
   solutionsByPlatform,
@@ -98,3 +98,4 @@ export default {
   getSolutionsGroupedByCategory,
   getSolutionsGroupedByPlatform,
 };
+export default solutionsDataModule;

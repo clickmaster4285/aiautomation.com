@@ -29,7 +29,8 @@ export default function HeroBreadcrumb({
               </span>
             ) : (
               <>
-                <Link href={item.href} className="flex items-center gap-1 transition-colors hover:text-brand hover:no-underline">
+                {/* -my/py keep the visual layout but give the link a 24px+ tap target (WCAG 2.5.8). */}
+                <Link href={item.href} className="-my-1.5 flex items-center gap-1 py-1.5 transition-colors hover:text-brand hover:no-underline">
                   {i === 0 && <Home className="h-3.5 w-3.5 md:h-4 md:w-4" aria-hidden="true" />}
                   <span>{item.label}</span>
                 </Link>

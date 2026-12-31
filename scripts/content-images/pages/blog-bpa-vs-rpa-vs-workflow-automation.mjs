@@ -164,7 +164,7 @@ const H2 = {
   threeWays: 'One process, built three ways: supplier invoice to payment',
 };
 
-export default {
+const page = {
   slug: 'blog/bpa-vs-rpa-vs-workflow-automation',
   contentDir: 'content/seo-content/blog-bpa-vs-rpa-vs-workflow-automation-seo',
   images: [
@@ -176,3 +176,5 @@ export default {
       alt: 'BPA vs RPA vs Workflow Automation, a Clickmasters guide: BPA is the whole process with an owner, workflow automation joins steps through APIs, and RPA does steps through a screen.' },
   ],
 };
+
+export default page;

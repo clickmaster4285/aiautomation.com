@@ -168,7 +168,7 @@ const H2 = {
   failures: 'Three Common RPA Mistakes and How to Avoid Them',
 };
 
-export default {
+const page = {
   slug: 'services/robotic-process-automation',
   contentDir: 'content/seo-content/robotic-process-automation-seo',
   images: [
@@ -184,3 +184,5 @@ export default {
       alt: 'Robotic Process Automation Services by Clickmasters: software bots for systems with no API, built, run and monitored, with exceptions sent to people.' },
   ],
 };
+
+export default page;

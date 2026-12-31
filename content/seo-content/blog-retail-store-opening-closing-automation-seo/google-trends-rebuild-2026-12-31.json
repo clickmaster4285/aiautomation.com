@@ -1,0 +1,248 @@
+[
+ {
+  "g": [
+   "store opening checklist",
+   "store closing checklist",
+   "retail task management",
+   "store operations management",
+   "retail operations"
+  ],
+  "avg": [
+   {
+    "k": "store opening checklist",
+    "avg": 0.1,
+    "weeksNonZero": 5,
+    "weeks": 262
+   },
+   {
+    "k": "store closing checklist",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "k": "retail task management",
+    "avg": 0.7,
+    "weeksNonZero": 47,
+    "weeks": 262
+   },
+   {
+    "k": "store operations management",
+    "avg": 4,
+    "weeksNonZero": 164,
+    "weeks": 262
+   },
+   {
+    "k": "retail operations",
+    "avg": 23.5,
+    "weeksNonZero": 262,
+    "weeks": 262
+   }
+  ]
+ },
+ {
+  "g": [
+   "retail task management",
+   "store checklist app",
+   "store audit app",
+   "retail execution software",
+   "multi store management"
+  ],
+  "avg": [
+   {
+    "k": "retail task management",
+    "avg": 2.4,
+    "weeksNonZero": 49,
+    "weeks": 262
+   },
+   {
+    "k": "store checklist app",
+    "avg": 4.7,
+    "weeksNonZero": 45,
+    "weeks": 262
+   },
+   {
+    "k": "store audit app",
+    "avg": 6.3,
+    "weeksNonZero": 54,
+    "weeks": 262
+   },
+   {
+    "k": "retail execution software",
+    "avg": 0.5,
+    "weeksNonZero": 15,
+    "weeks": 262
+   },
+   {
+    "k": "multi store management",
+    "avg": 1.7,
+    "weeksNonZero": 34,
+    "weeks": 262
+   }
+  ]
+ },
+ {
+  "g": [
+   "store opening checklist",
+   "store closing checklist",
+   "opening and closing checklist",
+   "closing checklist",
+   "opening checklist"
+  ],
+  "avg": [
+   {
+    "k": "store opening checklist",
+    "avg": 0.1,
+    "weeksNonZero": 5,
+    "weeks": 262
+   },
+   {
+    "k": "store closing checklist",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "k": "opening and closing checklist",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "k": "closing checklist",
+    "avg": 14.3,
+    "weeksNonZero": 262,
+    "weeks": 262
+   },
+   {
+    "k": "opening checklist",
+    "avg": 13.5,
+    "weeksNonZero": 246,
+    "weeks": 262
+   }
+  ]
+ },
+ {
+  "g": [
+   "shift handover",
+   "shift handoff",
+   "shift change checklist",
+   "closing shift checklist",
+   "opening shift checklist"
+  ],
+  "avg": [
+   {
+    "k": "shift handover",
+    "avg": 5.3,
+    "weeksNonZero": 24,
+    "weeks": 262
+   },
+   {
+    "k": "shift handoff",
+    "avg": 6.6,
+    "weeksNonZero": 29,
+    "weeks": 262
+   },
+   {
+    "k": "shift change checklist",
+    "avg": 0,
+    "weeksNonZero": 1,
+    "weeks": 262
+   },
+   {
+    "k": "closing shift checklist",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "k": "opening shift checklist",
+    "avg": 0,
+    "weeksNonZero": 1,
+    "weeks": 262
+   }
+  ]
+ },
+ {
+  "g": [
+   "retail operations",
+   "retail operations management",
+   "store operations",
+   "retail compliance",
+   "store compliance"
+  ],
+  "avg": [
+   {
+    "k": "retail operations",
+    "avg": 12.5,
+    "weeksNonZero": 262,
+    "weeks": 262
+   },
+   {
+    "k": "retail operations management",
+    "avg": 1.6,
+    "weeksNonZero": 137,
+    "weeks": 262
+   },
+   {
+    "k": "store operations",
+    "avg": 17.1,
+    "weeksNonZero": 262,
+    "weeks": 262
+   },
+   {
+    "k": "retail compliance",
+    "avg": 6,
+    "weeksNonZero": 175,
+    "weeks": 262
+   },
+   {
+    "k": "store compliance",
+    "avg": 10.9,
+    "weeksNonZero": 255,
+    "weeks": 262
+   }
+  ]
+ },
+ {
+  "g": [
+   "retail task management",
+   "task management software",
+   "store operations software",
+   "yoobic",
+   "zipline retail"
+  ],
+  "avg": [
+   {
+    "k": "retail task management",
+    "avg": 1.7,
+    "weeksNonZero": 49,
+    "weeks": 262
+   },
+   {
+    "k": "task management software",
+    "avg": 25.4,
+    "weeksNonZero": 260,
+    "weeks": 262
+   },
+   {
+    "k": "store operations software",
+    "avg": 3.5,
+    "weeksNonZero": 73,
+    "weeks": 262
+   },
+   {
+    "k": "yoobic",
+    "avg": 3.4,
+    "weeksNonZero": 97,
+    "weeks": 262
+   },
+   {
+    "k": "zipline retail",
+    "avg": 0.6,
+    "weeksNonZero": 20,
+    "weeks": 262
+   }
+  ]
+ }
+]

@@ -93,7 +93,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'blog/ai-voice-agent-cost',
   contentDir: 'content/seo-content/blog-voice-agents-topic-seo',
   images: [
@@ -103,3 +103,5 @@ export default {
       alt: 'AI Voice Agent Cost: What You Actually Pay, a Clickmasters guide: per-minute, per-month and add-on charges.' },
   ],
 };
+
+export default page;

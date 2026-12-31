@@ -139,7 +139,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'blog/employee-lifecycle-automation',
   contentDir: 'content/seo-content/blog-employee-lifecycle-automation-seo',
   images: [
@@ -149,3 +149,5 @@ export default {
       alt: 'Employee Lifecycle Automation, a Clickmasters guide: joiners, movers and leavers.' },
   ],
 };
+
+export default page;

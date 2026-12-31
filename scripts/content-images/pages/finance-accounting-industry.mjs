@@ -256,7 +256,7 @@ const H2 = {
   failures: 'Three Automation Mistakes Accounting Firms Make',
 };
 
-export default {
+const page = {
   slug: 'industries/ai-automation-for-finance-accounting',
   contentDir: 'content/seo-content/finance-accounting-industry-seo',
   images: [
@@ -269,3 +269,5 @@ export default {
       alt: 'AI automation for finance and accounting by Clickmasters, for accounting firms and in-house finance teams: payables, reconciliation and the close prepared, checked and routed in the tools you already run, with approvals and advice kept with people.' },
   ],
 };
+
+export default page;

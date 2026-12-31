@@ -153,7 +153,7 @@ const H2 = {
   coverage: 'Simulated callers, recordings and real calls: what each can prove',
 };
 
-export default {
+const page = {
   slug: 'blog/ai-voice-agent-testing',
   contentDir: 'content/seo-content/blog-voice-agent-testing-seo',
   images: [
@@ -165,3 +165,5 @@ export default {
       alt: 'AI Voice Agent Testing: 7 Tests, a Clickmasters guide: response delay as the caller hears it, transfers tested on a real phone line, and cost per completed call.' },
   ],
 };
+
+export default page;

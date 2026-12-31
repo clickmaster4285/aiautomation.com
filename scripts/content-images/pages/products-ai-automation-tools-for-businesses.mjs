@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-automation-tools-for-businesses',
   contentDir: 'content/seo-content/products-ai-automation-tools-for-businesses-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI automation tools for business sorted into six types: AI inside your apps, no-code platforms, agent builders, RPA, model APIs and custom code, joined into one stack' },
   ],
 };
+
+export default page;

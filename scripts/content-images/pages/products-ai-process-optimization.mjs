@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-process-optimization',
   contentDir: 'content/seo-content/products-ai-process-optimization-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI process optimization explained by Clickmasters: as-is and to-be process maps, office queue bottlenecks, removed steps and approval points before automation' },
   ],
 };
+
+export default page;

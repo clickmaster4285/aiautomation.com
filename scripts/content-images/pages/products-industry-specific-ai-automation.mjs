@@ -29,7 +29,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/industry-specific-ai-automation',
   contentDir: 'content/seo-content/products-industry-specific-ai-automation-seo',
   images: [
@@ -37,3 +37,5 @@ export default {
       alt: 'Industry-Specific AI Solutions by Clickmasters: the same automation building blocks configured for each sector’s data, approval points, core systems and rules, with people making the decisions.' },
   ],
 };
+
+export default page;

@@ -5,15 +5,11 @@ import Link from 'next/link';
 import { ChevronRight } from 'lucide-react';
 import { Section, SectionItem } from '@/content/type';
 import { getIcon } from '../services/Shared/icons';
-import { Marker, splitHeading } from '../landingPage/Shared';
+import { splitHeading } from '../landingPage/Shared';
 
 export default function FeaturesSec({ section }: { section: Section }) {
   const featuresItems = section.items || [];
   const { head, tail } = splitHeading(section.heading || '');
-
-  const eyebrowLabel = section.heading?.includes('Capabilities')
-    ? 'Capabilities'
-    : 'Features';
 
   return (
     <section className="bg-white text-black py-12 md:py-24">

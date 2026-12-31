@@ -199,7 +199,7 @@ const H2 = {
   failures: 'Where Lead Generation Automation Goes Wrong: Three Mistakes to Avoid',
 };
 
-export default {
+const page = {
   slug: 'solutions/lead-generation-automation',
   contentDir: 'content/seo-content/lead-generation-automation-solution-seo',
   images: [
@@ -211,3 +211,5 @@ export default {
       alt: 'Lead Generation Automation by Clickmasters: real examples of taking every lead from its source to the right owner and sending the result back to your ad platforms.' },
   ],
 };
+
+export default page;

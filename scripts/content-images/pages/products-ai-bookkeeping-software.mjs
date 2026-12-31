@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-bookkeeping-software',
   contentDir: 'content/seo-content/products-ai-bookkeeping-software-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI bookkeeping software explained by Clickmasters: transaction categorization, bank rules, receipt capture, common mistakes, a monthly check and records rules' },
   ],
 };
+
+export default page;

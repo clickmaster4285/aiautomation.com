@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-sales-assistant',
   contentDir: 'content/seo-content/products-ai-sales-assistant-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI sales assistant explained by Clickmasters: call summaries, CRM updates, follow-up drafts and meeting prep, each reviewed by a sales rep before anything is saved or sent' },
   ],
 };
+
+export default page;

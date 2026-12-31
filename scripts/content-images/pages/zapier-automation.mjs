@@ -196,7 +196,7 @@ const H2 = {
   failures: 'Three Zapier Mistakes That Cost Time and Tasks',
 };
 
-export default {
+const page = {
   slug: 'platforms/zapier-automation-services',
   contentDir: 'content/seo-content/zapier-automation-seo',
   images: [
@@ -208,3 +208,5 @@ export default {
       alt: 'Zapier Automation Services by Clickmasters: Zaps built, fixed and looked after, with error alerts and sensible task use.' },
   ],
 };
+
+export default page;

@@ -194,7 +194,7 @@ const H2 = {
   failures: 'Three Healthcare Automation Mistakes That Put Patients and Data at Risk',
 };
 
-export default {
+const page = {
   slug: 'industries/ai-automation-for-healthcare',
   contentDir: 'content/seo-content/healthcare-industry-seo',
   images: [
@@ -206,3 +206,5 @@ export default {
       alt: 'AI Automation for Healthcare by Clickmasters: administrative work first, from referrals and prior authorization to claims and records requests, with clinical decisions kept with people.' },
   ],
 };
+
+export default page;

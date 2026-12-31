@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-customer-service-automation',
   contentDir: 'content/seo-content/products-ai-customer-service-automation-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI customer service automation explained by Clickmasters: requests classified, identity checked, actions confirmed and limited, with escalation to people and follow-up surveys' },
   ],
 };
+
+export default page;

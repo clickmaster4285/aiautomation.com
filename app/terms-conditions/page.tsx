@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { m as motion, Variants } from 'framer-motion';
-import { ArrowRight, Scale, CheckCircle, AlertCircle, Lock, Eye } from 'lucide-react';
+import { ArrowRight, Scale, CheckCircle, AlertCircle } from 'lucide-react';
 
 const fadeUp: Variants = {
   hidden: { opacity: 0, y: 30 },

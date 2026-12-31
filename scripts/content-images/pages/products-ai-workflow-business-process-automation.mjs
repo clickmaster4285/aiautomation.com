@@ -29,7 +29,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-workflow-business-process-automation',
   contentDir: 'content/seo-content/products-ai-workflow-business-process-automation-seo',
   images: [
@@ -37,3 +37,5 @@ export default {
       alt: 'AI Workflow and Business Process Automation by Clickmasters: the right kind of tool for each process, built in the software you already pay for, with AI where inputs are messy and people deciding.' },
   ],
 };
+
+export default page;

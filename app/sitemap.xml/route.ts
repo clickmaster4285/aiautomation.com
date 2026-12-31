@@ -1,4 +1,4 @@
-import { getStaticPages, getServices, getSolutions, getProducts, getIndustries, getBlogPosts, getPlatforms } from '../sitemap_utils';
+import { getServices, getSolutions, getProducts, getIndustries, getBlogPosts, getPlatforms } from '../sitemap_utils';
 
 const siteUrl = "https://clickmastersaiautomation.com";
 

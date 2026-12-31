@@ -198,7 +198,7 @@ const H2 = {
   failures: 'Where Business Process Automation Goes Wrong: Three Mistakes to Avoid',
 };
 
-export default {
+const page = {
   slug: 'solutions/business-process-automation',
   contentDir: 'content/seo-content/business-process-automation-solution-seo',
   images: [
@@ -210,3 +210,5 @@ export default {
       alt: 'Business Process Automation by Clickmasters: examples by department of end-to-end processes across teams and systems, and how to choose the first one to automate.' },
   ],
 };
+
+export default page;

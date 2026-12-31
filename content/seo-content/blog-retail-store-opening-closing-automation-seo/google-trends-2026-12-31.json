@@ -1,0 +1,125 @@
+[
+ {
+  "g": [
+   "store opening checklist",
+   "store closing checklist",
+   "retail opening and closing checklist",
+   "store opening and closing procedures",
+   "retail task management"
+  ],
+  "avg": [
+   {
+    "k": "store opening checklist",
+    "avg": 0.7,
+    "weeksNonZero": 5,
+    "weeks": 262
+   },
+   {
+    "k": "store closing checklist",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "k": "retail opening and closing checklist",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "k": "store opening and closing procedures",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "k": "retail task management",
+    "avg": 8.4,
+    "weeksNonZero": 49,
+    "weeks": 262
+   }
+  ]
+ },
+ {
+  "g": [
+   "store opening checklist",
+   "store readiness",
+   "store manager checklist",
+   "retail store opening checklist",
+   "retail closing checklist"
+  ],
+  "avg": [
+   {
+    "k": "store opening checklist",
+    "avg": 0.3,
+    "weeksNonZero": 5,
+    "weeks": 262
+   },
+   {
+    "k": "store readiness",
+    "avg": 9.1,
+    "weeksNonZero": 67,
+    "weeks": 262
+   },
+   {
+    "k": "store manager checklist",
+    "avg": 0.8,
+    "weeksNonZero": 14,
+    "weeks": 262
+   },
+   {
+    "k": "retail store opening checklist",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "k": "retail closing checklist",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   }
+  ]
+ },
+ {
+  "g": [
+   "store opening checklist",
+   "retail store opening closing automation",
+   "store opening and closing checklist",
+   "opening and closing checklist",
+   "shift handover"
+  ],
+  "avg": [
+   {
+    "k": "store opening checklist",
+    "avg": 1.2,
+    "weeksNonZero": 5,
+    "weeks": 262
+   },
+   {
+    "k": "retail store opening closing automation",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "k": "store opening and closing checklist",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "k": "opening and closing checklist",
+    "avg": 0,
+    "weeksNonZero": 1,
+    "weeks": 262
+   },
+   {
+    "k": "shift handover",
+    "avg": 5.9,
+    "weeksNonZero": 24,
+    "weeks": 262
+   }
+  ]
+ }
+]

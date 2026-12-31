@@ -167,7 +167,7 @@ const H2 = {
   failures: 'Three Common CRM Automation Mistakes and How to Avoid Them',
 };
 
-export default {
+const page = {
   slug: 'solutions/crm-automation',
   contentDir: 'content/seo-content/crm-automation-seo',
   images: [
@@ -183,3 +183,5 @@ export default {
       alt: 'CRM Automation Services by Clickmasters: clean records, the right owner and the next step for every lead and deal, in the CRM you already use.' },
   ],
 };
+
+export default page;

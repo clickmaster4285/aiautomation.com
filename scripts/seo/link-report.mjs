@@ -5,7 +5,7 @@ const { sitemap, pages } = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
 const pre = process.argv[3] || 'rep';
 const norm = (p) => (p.length > 1 ? p.replace(/\/$/, '') : p);
 const ok = Object.entries(pages).filter(([, v]) => v.status === 200);
-const indexable = ok.filter(([p, v]) => !/noindex/.test(v.robots)).map(([p]) => p);
+const indexable = ok.filter(([, v]) => !/noindex/.test(v.robots)).map(([p]) => p);
 const smSet = new Set(sitemap);
 
 let intAll = 0, intMain = 0, intCtx = 0;

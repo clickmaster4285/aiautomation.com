@@ -1,6 +1,6 @@
 import * as React from "react";
 import * as RechartsPrimitive from "recharts";
-import type { TooltipContentProps, LegendProps } from "recharts";
+import type { TooltipContentProps } from "recharts";
 import type { NameType, ValueType } from "recharts/types/component/DefaultTooltipContent";
 
 import { cn } from "@/lib/utils";
@@ -134,7 +134,6 @@ const ChartTooltipContent = React.forwardRef<
       active,
       payload,
       className,
-      indicator = "dot",
       hideLabel = false,
       hideIndicator = false,
       label,
@@ -145,7 +144,7 @@ const ChartTooltipContent = React.forwardRef<
     },
     ref
   ) => {
-    const { config } = useChart();
+    useChart();
 
     if (!active || !payload?.length) return null;
 
@@ -216,7 +215,7 @@ const ChartLegendContent = React.forwardRef<
     nameKey?: string;
   }
 >(({ className, payload, verticalAlign = "bottom" }, ref) => {
-  const { config } = useChart();
+  useChart();
 
   if (!payload?.length) return null;
 

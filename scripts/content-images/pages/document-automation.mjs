@@ -189,7 +189,7 @@ const H2 = {
   failures: 'Three Common Document Automation Mistakes and How to Avoid Them',
 };
 
-export default {
+const page = {
   slug: 'solutions/document-automation',
   contentDir: 'content/seo-content/document-automation-seo',
   images: [
@@ -205,3 +205,5 @@ export default {
       alt: 'Document Automation Services by Clickmasters: contracts, proposals and letters drafted from approved templates, signed in the right order and filed where they belong.' },
   ],
 };
+
+export default page;

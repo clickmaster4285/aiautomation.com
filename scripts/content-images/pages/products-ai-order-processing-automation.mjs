@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-order-processing-automation',
   contentDir: 'content/seo-content/products-ai-order-processing-automation-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI order processing automation explained by Clickmasters: order intake, emailed purchase orders, checks, holds, duplicates, exceptions and customer messages' },
   ],
 };
+
+export default page;

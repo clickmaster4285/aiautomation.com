@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/intelligent-business-automation',
   contentDir: 'content/seo-content/products-intelligent-business-automation-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'Intelligent business automation explained by Clickmasters: rules, AI and people each taking a step, with checks, exceptions, approvals and audit logs' },
   ],
 };
+
+export default page;

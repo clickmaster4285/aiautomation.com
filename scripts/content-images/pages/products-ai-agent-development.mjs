@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-agent-development',
   contentDir: 'content/seo-content/products-ai-agent-development-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI agent development by Clickmasters: success criteria, proof of concept, tool design, evaluation, security testing, staged launch and monitoring as one lifecycle' },
   ],
 };
+
+export default page;

@@ -194,7 +194,7 @@ const H2 = {
   failures: 'Three Real Estate Automation Mistakes That Cost Trust',
 };
 
-export default {
+const page = {
   slug: 'industries/ai-automation-for-real-estate',
   contentDir: 'content/seo-content/real-estate-industry-seo',
   images: [
@@ -206,3 +206,5 @@ export default {
       alt: 'AI Automation for Real Estate by Clickmasters: enquiries, showings, buyer agreements, transactions and rentals automated in the systems you already use, with prices, offers and decisions kept with people.' },
   ],
 };
+
+export default page;

@@ -29,7 +29,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-marketing-automation',
   contentDir: 'content/seo-content/products-ai-marketing-automation-seo',
   images: [
@@ -37,3 +37,5 @@ export default {
       alt: 'AI Marketing Automation by Clickmasters: AI drafts, segments and campaign reports built into your existing marketing and CRM tools, with your team approving every message.' },
   ],
 };
+
+export default page;

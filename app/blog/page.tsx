@@ -152,7 +152,7 @@ export default function BlogPage() {
                 {t.blurb && <p className="max-w-2xl text-base text-muted-foreground">{t.blurb}</p>}
               </div>
               {t.href && (
-                <Link href={t.href} className="inline-flex flex-shrink-0 items-center gap-1 text-sm font-semibold text-brand hover:underline">
+                <Link href={t.href} className="-my-1 inline-flex flex-shrink-0 items-center gap-1 py-1 text-sm font-semibold text-brand hover:underline">
                   {t.hrefLabel} <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
               )}

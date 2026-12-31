@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-product-recommendation-software',
   contentDir: 'content/seo-content/products-ai-product-recommendation-software-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI product recommendation software explained by Clickmasters: related and complementary products, cold start, merchandising rules, placement, email feeds, measurement and consent' },
   ],
 };
+
+export default page;

@@ -188,7 +188,7 @@ const H2 = {
   failures: 'Three n8n Mistakes That Put Data and Workflows at Risk',
 };
 
-export default {
+const page = {
   slug: 'platforms/n8n-automation-services',
   contentDir: 'content/seo-content/n8n-automation-seo',
   images: [
@@ -200,3 +200,5 @@ export default {
       alt: 'n8n Automation Services by Clickmasters: n8n workflows built, secured and looked after, on n8n Cloud or servers you control.' },
   ],
 };
+
+export default page;

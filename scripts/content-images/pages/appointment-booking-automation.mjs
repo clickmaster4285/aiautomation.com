@@ -189,7 +189,7 @@ const H2 = {
   failures: 'Three Common Booking Automation Mistakes and How to Avoid Them',
 };
 
-export default {
+const page = {
   slug: 'solutions/appointment-booking-automation',
   contentDir: 'content/seo-content/appointment-booking-automation-seo',
   images: [
@@ -201,3 +201,5 @@ export default {
       alt: 'Appointment Booking Automation by Clickmasters: bookings from every channel into one calendar, with reminders, easy rescheduling and freed slots offered back out.' },
   ],
 };
+
+export default page;

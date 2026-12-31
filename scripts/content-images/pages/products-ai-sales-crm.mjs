@@ -29,7 +29,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-sales-crm',
   contentDir: 'content/seo-content/products-ai-sales-crm-seo',
   images: [
@@ -37,3 +37,5 @@ export default {
       alt: 'AI Sales CRM by Clickmasters: lead scoring, routing, consented follow-up and pipeline updates added to the CRM your team already uses.' },
   ],
 };
+
+export default page;

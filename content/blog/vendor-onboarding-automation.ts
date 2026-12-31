@@ -477,7 +477,7 @@ export const vendorOnboardingAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'No model can establish who owns a bank account from a document alone. Ownership is confirmed by a person, through a channel you trust, or by a verification service designed for it. When an existing supplier asks to change its account, follow the full process in our guide to [vendor bank account change verification](/blog/vendor-bank-account-change-verification-automation). For how finance controls fit around automation more broadly, see [AI finance and accounting automation](/products/ai-finance-accounting).',
+          text: 'No model can establish who owns a bank account from a document alone. Ownership is confirmed by a person, through a channel you trust, or by a verification service designed for it. What each of those checks can and cannot show is covered in our guide to [validating supplier bank accounts](/blog/vendor-bank-account-validation-automation). When an existing supplier asks to change its account, follow the full process in our guide to [vendor bank account change verification](/blog/vendor-bank-account-change-verification-automation). For how finance controls fit around automation more broadly, see [AI finance and accounting automation](/products/ai-finance-accounting).',
         },
       ],
     },

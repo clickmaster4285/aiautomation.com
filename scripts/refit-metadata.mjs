@@ -188,6 +188,8 @@ function replaceQuoted(file, current, next) {
   fs.writeFileSync(full, text.replace(current, next));
 }
 
+// Record of the static titles and descriptions applied earlier; the loops below are disabled on purpose.
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
 const staticTitles = [
   ["app/layout.tsx", "Clickmasters | AI Automation for Growing Businesses", fitTitle("Clickmasters AI Automation for Business")],
   ["app/solutions/page.tsx", null, fitTitle("AI Automation Solutions for Business Teams")],
@@ -201,6 +203,7 @@ const staticTitles = [
   ["app/terms-conditions/layout.tsx", null, fitTitle("Terms and Conditions for Clickmasters Services")],
 ];
 
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
 const staticDescriptions = [
   ["app/layout.tsx", "Clickmasters designs AI automation systems, agents, and workflows that take repetitive work off your team. Book a free audit. People keep the exceptions.", fitDescription("Growing companies", "AI automation", "take repetitive work off the team without replacing the people who decide")],
   ["app/contact/page.tsx", "Get in touch with Clickmasters. Book a free automation audit or ask a question we reply fast and tell you honestly if we're the right fit.", fitDescription("Operators", "a direct reply from Clickmasters", "book a free audit or ask whether the workflow is a fit")],

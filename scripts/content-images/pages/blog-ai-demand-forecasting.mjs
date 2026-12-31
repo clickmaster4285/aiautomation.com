@@ -100,7 +100,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'blog/ai-demand-forecasting',
   contentDir: 'content/seo-content/blog-ai-demand-forecasting-seo',
   images: [
@@ -110,3 +110,5 @@ export default {
       alt: 'AI Demand Forecasting for Inventory, a Clickmasters guide: forecast, stock position, approved order.' },
   ],
 };
+
+export default page;

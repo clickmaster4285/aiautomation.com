@@ -99,7 +99,7 @@ export const supportTicketTriageAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Automation changes the first four stages. Rules are better where the decision is defined by policy: SLA targets, business hours, customer entitlements and who is allowed to see what. AI adds value where the input is unstructured: a long, angry email that mentions three issues in two languages. If you are deciding between rules and an AI agent for a process more generally, our comparison of [AI agents and workflow automation](/blog/ai-agents-vs-workflow-automation) covers that choice. Triage ends at assignment; judging how well each conversation was then handled is the job of [customer service QA automation](/blog/customer-service-qa-automation).',
+          text: 'Automation changes the first four stages. Rules are better where the decision is defined by policy: SLA targets, business hours, customer entitlements and who is allowed to see what. AI adds value where the input is unstructured: a long, angry email that mentions three issues in two languages. If you are deciding between rules and an AI agent for a process more generally, our comparison of [AI agents and workflow automation](/blog/ai-agents-vs-workflow-automation) covers that choice. Triage ends at assignment; judging how well each conversation was then handled is the job of [customer service QA automation](/blog/customer-service-qa-automation). For internal IT teams, where the ticket is a standard request such as approved software or a replacement monitor, the work after assignment is fulfillment, covered in our guide to [IT service request fulfillment automation](/blog/it-service-request-fulfillment-automation).',
         },
       ],
     },

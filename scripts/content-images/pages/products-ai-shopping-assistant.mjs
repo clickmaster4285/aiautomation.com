@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-shopping-assistant',
   contentDir: 'content/seo-content/products-ai-shopping-assistant-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI shopping assistant explained by Clickmasters: answers from your catalog and policies, sizing, discounts, order status, AI disclosure, costs and measurement' },
   ],
 };
+
+export default page;

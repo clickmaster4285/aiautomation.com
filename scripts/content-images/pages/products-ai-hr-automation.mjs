@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-hr-automation',
   contentDir: 'content/seo-content/products-ai-hr-automation-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI HR automation explained by Clickmasters: policy answers with sources, HR requests and cases, employee data requests, letters, acknowledgements and approvals' },
   ],
 };
+
+export default page;

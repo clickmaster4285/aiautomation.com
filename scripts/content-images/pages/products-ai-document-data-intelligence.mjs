@@ -29,7 +29,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-document-data-intelligence',
   contentDir: 'content/seo-content/products-ai-document-data-intelligence-seo',
   images: [
@@ -37,3 +37,5 @@ export default {
       alt: 'AI Document and Data Intelligence by Clickmasters: the right reading tool for each document type, every value checked against your records and people reviewing anything uncertain.' },
   ],
 };
+
+export default page;

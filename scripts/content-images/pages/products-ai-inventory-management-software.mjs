@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-inventory-management-software',
   contentDir: 'content/seo-content/products-ai-inventory-management-software-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI inventory management software explained by Clickmasters: Shopify native inventory, dedicated apps, AI forecasting, reorder points, overselling and stock counts' },
   ],
 };
+
+export default page;

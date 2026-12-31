@@ -582,7 +582,7 @@ export const franchiseComplianceAuditAutomation: BlogArticle = {
               type: 'list',
               ordered: true,
               items: [
-                '**The audit.** A hypothetical quick-service brand has 40 locations. During a routine corporate audit at location 17, the auditor finds that the opening checklist was not signed by the shift lead on three of the last seven days. The brand’s standard OPS-14, version 3, requires a signed checklist before the doors open.',
+                '**The audit.** A hypothetical quick-service brand has 40 locations. During a routine corporate audit at location 17, the auditor finds that the opening checklist was not signed by the shift lead on three of the last seven days. The brand’s standard OPS-14, version 3, requires a signed checklist before the doors open. (Preventing that gap day to day is the job of [store opening and closing automation](/blog/retail-store-opening-closing-automation); the audit catches what slipped through.)',
                 '**The finding.** The workflow records finding F-2291, linked to location 17, the audit and OPS-14 v3. It holds the auditor’s note and photos of the unsigned pages. Under the brand’s rules, it is a major finding.',
                 '**The corrective action.** The action goes to the location manager, due in 14 days. It requires two pieces of evidence: a training sign-in sheet showing all shift leads were retrained, and 14 consecutive days of signed checklists. The area manager is named as verifier.',
                 '**First submission.** The manager uploads the training sheet and five days of checklists. The area manager rejects it with the reason “14 days required” and a new due date. The action reopens, keeping the first attempt in its history.',

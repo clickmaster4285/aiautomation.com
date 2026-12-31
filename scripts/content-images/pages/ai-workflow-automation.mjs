@@ -169,7 +169,7 @@ const H2 = {
   failures: 'Three Common Workflow Automation Mistakes and How to Avoid Them',
 };
 
-export default {
+const page = {
   slug: 'services/ai-workflow-automation',
   contentDir: 'content/seo-content/ai-workflow-automation-seo',
   images: [
@@ -185,3 +185,5 @@ export default {
       alt: 'AI Workflow Automation Services by Clickmasters: workflows across your apps with AI steps and human approval.' },
   ],
 };
+
+export default page;

@@ -95,7 +95,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'blog/prepare-documents-for-ai-knowledge-base',
   contentDir: 'content/seo-content/blog-knowledge-assistants-topic-seo',
   images: [
@@ -105,3 +105,5 @@ export default {
       alt: 'Prepare Documents for an AI Knowledge Base, a Clickmasters guide: decide what counts, make it readable, keep it owned and reachable.' },
   ],
 };
+
+export default page;

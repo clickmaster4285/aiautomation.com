@@ -1,0 +1,125 @@
+[
+ {
+  "g": [
+   "construction daily report",
+   "construction daily log",
+   "daily construction report",
+   "construction field report",
+   "construction progress report"
+  ],
+  "avg": [
+   {
+    "k": "construction daily report",
+    "avg": 11,
+    "weeksNonZero": 74,
+    "weeks": 262
+   },
+   {
+    "k": "construction daily log",
+    "avg": 1.5,
+    "weeksNonZero": 24,
+    "weeks": 262
+   },
+   {
+    "k": "daily construction report",
+    "avg": 11.5,
+    "weeksNonZero": 83,
+    "weeks": 262
+   },
+   {
+    "k": "construction field report",
+    "avg": 7.1,
+    "weeksNonZero": 42,
+    "weeks": 262
+   },
+   {
+    "k": "construction progress report",
+    "avg": 4.5,
+    "weeksNonZero": 43,
+    "weeks": 262
+   }
+  ]
+ },
+ {
+  "g": [
+   "construction daily report",
+   "construction daily report software",
+   "subcontractor daily report",
+   "superintendent daily report",
+   "construction site diary"
+  ],
+  "avg": [
+   {
+    "k": "construction daily report",
+    "avg": 11,
+    "weeksNonZero": 74,
+    "weeks": 262
+   },
+   {
+    "k": "construction daily report software",
+    "avg": 0.1,
+    "weeksNonZero": 2,
+    "weeks": 262
+   },
+   {
+    "k": "subcontractor daily report",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "k": "superintendent daily report",
+    "avg": 0.1,
+    "weeksNonZero": 2,
+    "weeks": 262
+   },
+   {
+    "k": "construction site diary",
+    "avg": 0.1,
+    "weeksNonZero": 1,
+    "weeks": 262
+   }
+  ]
+ },
+ {
+  "g": [
+   "construction daily report",
+   "construction daily report automation",
+   "automated daily reports construction",
+   "ai construction daily report",
+   "construction delay report"
+  ],
+  "avg": [
+   {
+    "k": "construction daily report",
+    "avg": 11,
+    "weeksNonZero": 74,
+    "weeks": 262
+   },
+   {
+    "k": "construction daily report automation",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "k": "automated daily reports construction",
+    "avg": 0,
+    "weeksNonZero": 0,
+    "weeks": 262
+   },
+   {
+    "k": "ai construction daily report",
+    "avg": 0.7,
+    "weeksNonZero": 9,
+    "weeks": 262
+   },
+   {
+    "k": "construction delay report",
+    "avg": 1.9,
+    "weeksNonZero": 24,
+    "weeks": 262
+   }
+  ]
+ }
+]

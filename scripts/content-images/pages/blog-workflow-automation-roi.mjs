@@ -148,7 +148,7 @@ const H2 = {
   notWorth: 'When workflow automation is not worth it',
 };
 
-export default {
+const page = {
   slug: 'blog/workflow-automation-roi',
   contentDir: 'content/seo-content/blog-workflow-automation-roi-seo',
   images: [
@@ -162,3 +162,5 @@ export default {
       alt: 'Workflow Automation ROI, a Clickmasters guide: how to calculate it with build, platform runs, AI tokens, review and maintenance costs set against time saved, fewer errors and faster replies.' },
   ],
 };
+
+export default page;

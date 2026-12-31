@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-customer-support-software',
   contentDir: 'content/seo-content/products-ai-customer-support-software-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI customer support software explained by Clickmasters: reply suggestions, ticket summaries, knowledge base gaps and AI quality assurance inside a help desk, with agents reviewing every reply' },
   ],
 };
+
+export default page;

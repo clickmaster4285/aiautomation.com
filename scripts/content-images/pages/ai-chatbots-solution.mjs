@@ -198,7 +198,7 @@ const H2 = {
   failures: 'Where AI Chatbots Go Wrong: Three Mistakes to Avoid',
 };
 
-export default {
+const page = {
   slug: 'solutions/ai-chatbots',
   contentDir: 'content/seo-content/ai-chatbots-solution-seo',
   images: [
@@ -210,3 +210,5 @@ export default {
       alt: 'AI Chatbots by Clickmasters: examples and use cases, how to pick the first use case, and the rules for every chat.' },
   ],
 };
+
+export default page;

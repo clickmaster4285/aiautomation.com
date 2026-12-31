@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-education-automation',
   contentDir: 'content/seo-content/products-ai-education-automation-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI education automation by Clickmasters: one applicant moving from enquiry to visit, application, document check, decision and enrollment, with staff deciding at each step.' },
   ],
 };
+
+export default page;

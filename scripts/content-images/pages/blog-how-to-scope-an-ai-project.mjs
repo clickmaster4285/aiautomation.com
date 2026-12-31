@@ -97,7 +97,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'blog/how-to-scope-an-ai-project',
   contentDir: 'content/seo-content/blog-custom-ai-development-topic-seo',
   images: [
@@ -107,3 +107,5 @@ export default {
       alt: 'How to Scope an AI Project, a Clickmasters guide: the job, the bar and the limits of a one-page brief.' },
   ],
 };
+
+export default page;

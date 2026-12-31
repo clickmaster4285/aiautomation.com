@@ -1,0 +1,253 @@
+{
+ "note": "Google Trends unofficial API, US, today 5-y. Averages of weekly relative interest within each group (0-100). Not search volumes.",
+ "run1": [
+  {
+   "g": [
+    "service request management",
+    "request fulfillment",
+    "service catalog",
+    "it service request",
+    "service request fulfillment"
+   ],
+   "avg": [
+    {
+     "k": "service request management",
+     "avg": 5.4,
+     "weeksNonZero": 228,
+     "weeks": 262
+    },
+    {
+     "k": "request fulfillment",
+     "avg": 0.6,
+     "weeksNonZero": 58,
+     "weeks": 262
+    },
+    {
+     "k": "service catalog",
+     "avg": 25,
+     "weeksNonZero": 262,
+     "weeks": 262
+    },
+    {
+     "k": "it service request",
+     "avg": 13.7,
+     "weeksNonZero": 262,
+     "weeks": 262
+    },
+    {
+     "k": "service request fulfillment",
+     "avg": 0,
+     "weeksNonZero": 1,
+     "weeks": 262
+    }
+   ]
+  },
+  {
+   "g": [
+    "request fulfillment",
+    "service request fulfillment",
+    "it service request automation",
+    "service request automation",
+    "service catalog automation"
+   ],
+   "avg": [
+    {
+     "k": "request fulfillment",
+     "avg": 10.6,
+     "weeksNonZero": 59,
+     "weeks": 262
+    },
+    {
+     "k": "service request fulfillment",
+     "avg": 0.1,
+     "weeksNonZero": 1,
+     "weeks": 262
+    },
+    {
+     "k": "it service request automation",
+     "avg": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "k": "service request automation",
+     "avg": 7.5,
+     "weeksNonZero": 38,
+     "weeks": 262
+    },
+    {
+     "k": "service catalog automation",
+     "avg": 1,
+     "weeksNonZero": 7,
+     "weeks": 262
+    }
+   ]
+  },
+  {
+   "g": [
+    "request fulfillment",
+    "itil request fulfillment",
+    "request fulfillment process",
+    "service request vs incident",
+    "it request management"
+   ],
+   "avg": [
+    {
+     "k": "request fulfillment",
+     "avg": 2.2,
+     "weeksNonZero": 59,
+     "weeks": 262
+    },
+    {
+     "k": "itil request fulfillment",
+     "avg": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "k": "request fulfillment process",
+     "avg": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "k": "service request vs incident",
+     "avg": 0,
+     "weeksNonZero": 1,
+     "weeks": 262
+    },
+    {
+     "k": "it request management",
+     "avg": 28,
+     "weeksNonZero": 235,
+     "weeks": 262
+    }
+   ]
+  },
+  {
+   "g": [
+    "service request fulfillment",
+    "it service request fulfillment",
+    "service request fulfillment automation",
+    "it request workflow",
+    "service request workflow"
+   ],
+   "avg": [
+    {
+     "k": "service request fulfillment",
+     "avg": 0.2,
+     "weeksNonZero": 1,
+     "weeks": 262
+    },
+    {
+     "k": "it service request fulfillment",
+     "avg": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "k": "service request fulfillment automation",
+     "avg": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "k": "it request workflow",
+     "avg": 8.1,
+     "weeksNonZero": 38,
+     "weeks": 262
+    },
+    {
+     "k": "service request workflow",
+     "avg": 4.6,
+     "weeksNonZero": 25,
+     "weeks": 262
+    }
+   ]
+  }
+ ],
+ "run2": [
+  {
+   "g": [
+    "it request management",
+    "it service request",
+    "service request management",
+    "service request automation",
+    "it request workflow"
+   ],
+   "avg": [
+    {
+     "k": "it request management",
+     "avg": 16.8,
+     "weeksNonZero": 235,
+     "weeks": 262
+    },
+    {
+     "k": "it service request",
+     "avg": 30.7,
+     "weeksNonZero": 262,
+     "weeks": 262
+    },
+    {
+     "k": "service request management",
+     "avg": 12.1,
+     "weeksNonZero": 228,
+     "weeks": 262
+    },
+    {
+     "k": "service request automation",
+     "avg": 0.9,
+     "weeksNonZero": 37,
+     "weeks": 262
+    },
+    {
+     "k": "it request workflow",
+     "avg": 0.9,
+     "weeksNonZero": 38,
+     "weeks": 262
+    }
+   ]
+  },
+  {
+   "g": [
+    "service request management",
+    "service request automation",
+    "it service catalog",
+    "service catalog automation",
+    "request fulfillment"
+   ],
+   "avg": [
+    {
+     "k": "service request management",
+     "avg": 19.9,
+     "weeksNonZero": 228,
+     "weeks": 262
+    },
+    {
+     "k": "service request automation",
+     "avg": 1.5,
+     "weeksNonZero": 38,
+     "weeks": 262
+    },
+    {
+     "k": "it service catalog",
+     "avg": 5.4,
+     "weeksNonZero": 98,
+     "weeks": 262
+    },
+    {
+     "k": "service catalog automation",
+     "avg": 0.2,
+     "weeksNonZero": 7,
+     "weeks": 262
+    },
+    {
+     "k": "request fulfillment",
+     "avg": 2.2,
+     "weeksNonZero": 59,
+     "weeks": 262
+    }
+   ]
+  }
+ ]
+}
