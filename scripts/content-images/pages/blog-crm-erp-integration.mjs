@@ -146,7 +146,7 @@ const H2 = {
   decide: 'One-way or two-way sync?',
 };
 
-export default {
+const page = {
   slug: 'blog/crm-erp-integration',
   contentDir: 'content/seo-content/blog-crm-erp-integration-seo',
   images: [
@@ -160,3 +160,5 @@ export default {
       alt: 'CRM and ERP Integration, a Clickmasters guide: the CRM holds leads, contacts, deals and quotes; the ERP holds orders, products, stock, invoices and payments.' },
   ],
 };
+
+export default page;

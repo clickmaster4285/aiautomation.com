@@ -167,7 +167,7 @@ const H2 = {
   failures: 'Three Common Knowledge Assistant Mistakes and How to Avoid Them',
 };
 
-export default {
+const page = {
   slug: 'services/ai-knowledge-assistants',
   contentDir: 'content/seo-content/ai-knowledge-assistants-seo',
   images: [
@@ -183,3 +183,5 @@ export default {
       alt: 'AI Knowledge Assistant Development by Clickmasters: internal assistants that answer from your own documents, with sources, and only show what each person may see.' },
   ],
 };
+
+export default page;

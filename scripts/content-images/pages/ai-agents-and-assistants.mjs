@@ -180,7 +180,7 @@ const H2 = {
   failures: 'Three Common AI Assistant Mistakes and How to Avoid Them',
 };
 
-export default {
+const page = {
   slug: 'services/ai-agents-and-assistants',
   contentDir: 'content/seo-content/ai-agents-and-assistants-seo',
   images: [
@@ -198,3 +198,5 @@ export default {
       alt: 'AI Agents and Assistants by Clickmasters: chatbots, voice agents, knowledge assistants, AI agents and support automation.' },
   ],
 };
+
+export default page;

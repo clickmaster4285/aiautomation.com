@@ -189,7 +189,7 @@ const H2 = {
   failures: 'Three Common Sales Automation Mistakes and How to Avoid Them',
 };
 
-export default {
+const page = {
   slug: 'solutions/sales-automation',
   contentDir: 'content/seo-content/sales-automation-seo',
   images: [
@@ -201,3 +201,5 @@ export default {
       alt: 'Sales Automation Services by Clickmasters: follow-up, quotes, approvals and handoffs built into your CRM, so reps spend their time with buyers.' },
   ],
 };
+
+export default page;

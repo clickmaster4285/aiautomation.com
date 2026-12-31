@@ -1,0 +1,212 @@
+{
+ "note": "Google Trends unofficial API, US, today 5-y, averages of weekly relative interest within each group (0-100). Not search volumes.",
+ "run1": [
+  {
+   "g": [
+    "product content syndication",
+    "product data syndication",
+    "product syndication",
+    "product feed management",
+    "product information management"
+   ],
+   "avg": [
+    {
+     "k": "product content syndication",
+     "avg": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "k": "product data syndication",
+     "avg": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "k": "product syndication",
+     "avg": 0.3,
+     "weeksNonZero": 19,
+     "weeks": 262
+    },
+    {
+     "k": "product feed management",
+     "avg": 1,
+     "weeksNonZero": 49,
+     "weeks": 262
+    },
+    {
+     "k": "product information management",
+     "avg": 31.1,
+     "weeksNonZero": 262,
+     "weeks": 262
+    }
+   ]
+  },
+  {
+   "g": [
+    "product data syndication",
+    "product content syndication automation",
+    "product data syndication automation",
+    "pim syndication",
+    "product feed automation"
+   ],
+   "avg": [
+    {
+     "k": "product data syndication",
+     "avg": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "k": "product content syndication automation",
+     "avg": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "k": "product data syndication automation",
+     "avg": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "k": "pim syndication",
+     "avg": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "k": "product feed automation",
+     "avg": 0.7,
+     "weeksNonZero": 3,
+     "weeks": 262
+    }
+   ]
+  },
+  {
+   "g": [
+    "product data syndication",
+    "product attribute mapping",
+    "marketplace listing automation",
+    "retailer product data",
+    "product listing automation"
+   ],
+   "avg": [
+    {
+     "k": "product data syndication",
+     "avg": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "k": "product attribute mapping",
+     "avg": 0,
+     "weeksNonZero": 1,
+     "weeks": 262
+    },
+    {
+     "k": "marketplace listing automation",
+     "avg": 0,
+     "weeksNonZero": 1,
+     "weeks": 262
+    },
+    {
+     "k": "retailer product data",
+     "avg": 4.1,
+     "weeksNonZero": 99,
+     "weeks": 262
+    },
+    {
+     "k": "product listing automation",
+     "avg": 0.5,
+     "weeksNonZero": 23,
+     "weeks": 262
+    }
+   ]
+  }
+ ],
+ "run2": [
+  {
+   "g": [
+    "product syndication",
+    "product content syndication",
+    "product data syndication",
+    "product feed management",
+    "retailer product data"
+   ],
+   "avg": [
+    {
+     "k": "product syndication",
+     "avg": 0.3,
+     "weeksNonZero": 19,
+     "weeks": 262
+    },
+    {
+     "k": "product content syndication",
+     "avg": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "k": "product data syndication",
+     "avg": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "k": "product feed management",
+     "avg": 1.1,
+     "weeksNonZero": 49,
+     "weeks": 262
+    },
+    {
+     "k": "retailer product data",
+     "avg": 4.1,
+     "weeksNonZero": 99,
+     "weeks": 262
+    }
+   ]
+  },
+  {
+   "g": [
+    "product syndication",
+    "content syndication",
+    "syndication software",
+    "product listing automation",
+    "product feed automation"
+   ],
+   "avg": [
+    {
+     "k": "product syndication",
+     "avg": 1.6,
+     "weeksNonZero": 20,
+     "weeks": 262
+    },
+    {
+     "k": "content syndication",
+     "avg": 24.1,
+     "weeksNonZero": 234,
+     "weeks": 262
+    },
+    {
+     "k": "syndication software",
+     "avg": 1,
+     "weeksNonZero": 18,
+     "weeks": 262
+    },
+    {
+     "k": "product listing automation",
+     "avg": 2.4,
+     "weeksNonZero": 24,
+     "weeks": 262
+    },
+    {
+     "k": "product feed automation",
+     "avg": 0.1,
+     "weeksNonZero": 3,
+     "weeks": 262
+    }
+   ]
+  }
+ ]
+}

@@ -181,7 +181,7 @@ const H2 = {
   failures: 'Three Common Data Integration Mistakes and How to Avoid Them',
 };
 
-export default {
+const page = {
   slug: 'services/data-and-integration',
   contentDir: 'content/seo-content/data-and-integration-seo',
   images: [
@@ -199,3 +199,5 @@ export default {
       alt: 'Data Integration Services from Clickmasters: CRM, ERP, databases, cloud apps and AI tools connected, with validation, logs and alerts.' },
   ],
 };
+
+export default page;

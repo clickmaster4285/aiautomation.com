@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/enterprise-workflow-automation',
   contentDir: 'content/seo-content/products-enterprise-workflow-automation-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'Enterprise workflow automation explained by Clickmasters: systems of record, approval chains and delegation, separation of duties, change control, API limits and duplicate events' },
   ],
 };
+
+export default page;

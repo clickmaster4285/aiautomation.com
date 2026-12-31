@@ -167,7 +167,7 @@ const H2 = {
   failures: 'Three Common AI Lead Generation Mistakes and How to Avoid Them',
 };
 
-export default {
+const page = {
   slug: 'services/ai-lead-generation',
   contentDir: 'content/seo-content/ai-lead-generation-seo',
   images: [
@@ -183,3 +183,5 @@ export default {
       alt: 'AI Lead Generation Services by Clickmasters: reply to every inbound lead in seconds, qualify and score it, and route it to the right rep in your own CRM.' },
   ],
 };
+
+export default page;

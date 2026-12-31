@@ -312,7 +312,7 @@ export const vendorBankAccountChangeVerificationAutomation: BlogArticle = {
               type: 'p',
               text: 'CISA gives the same advice for any suspicious message: “don’t click on any link or call any number in the message”, and instead “look up another way to contact the company or person directly” ([CISA](' +
                 CISA +
-                ')). Even a correct callback is not a guarantee. It lowers the risk; it does not remove it. That is why approval and first-payment controls follow.',
+                ')). Even a correct callback is not a guarantee. It lowers the risk; it does not remove it. That is why approval and first-payment controls follow. Checking the account itself is a separate control, because a format check, a prenote or a test payment says nothing about who owns the account; our guide to [vendor bank account validation](/blog/vendor-bank-account-validation-automation) sets out what each method proves.',
             },
             {
               type: 'table',

@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/enterprise-ai-automation-solutions',
   contentDir: 'content/seo-content/products-enterprise-ai-automation-solutions-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'Enterprise AI automation by Clickmasters: requests moving through intake, scoring, security review, build, pilot and scale, with controls for access, logs and approvals at every stage.' },
   ],
 };
+
+export default page;

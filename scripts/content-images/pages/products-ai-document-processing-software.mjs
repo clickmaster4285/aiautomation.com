@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-document-processing-software',
   contentDir: 'content/seo-content/products-ai-document-processing-software-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI document processing software explained by Clickmasters: intake, splitting mixed files, classification and routing, review thresholds, approvals, exceptions, filing and retention' },
   ],
 };
+
+export default page;

@@ -181,7 +181,7 @@ const H2 = {
   order: 'What to automate first',
 };
 
-export default {
+const page = {
   slug: 'blog/sales-automation-vs-marketing-automation',
   contentDir: 'content/seo-content/blog-sales-automation-vs-marketing-automation-seo',
   images: [
@@ -195,3 +195,5 @@ export default {
       alt: 'Sales Automation vs Marketing Automation, a Clickmasters guide: marketing automation works with people not ready to buy; sales automation works with active deals.' },
   ],
 };
+
+export default page;

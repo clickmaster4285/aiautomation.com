@@ -29,7 +29,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/general-ai-automation',
   contentDir: 'content/seo-content/products-general-ai-automation-seo',
   images: [
@@ -37,3 +37,5 @@ export default {
       alt: 'AI Automation for Business by Clickmasters: mapped department by department, starting with one process and the software you already pay for, with people approving the decisions that matter.' },
   ],
 };
+
+export default page;

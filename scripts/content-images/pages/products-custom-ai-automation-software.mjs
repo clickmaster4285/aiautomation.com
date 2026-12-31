@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/custom-ai-automation-software',
   contentDir: 'content/seo-content/products-custom-ai-automation-software-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'Custom AI automation software explained by Clickmasters: build vs buy, middle options, custom connectors, AI steps, owning the code, handover, self-hosting, maintenance and exit' },
   ],
 };
+
+export default page;

@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-automation-solutions',
   contentDir: 'content/seo-content/products-ai-automation-solutions-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI automation for small business by Clickmasters: one workflow from a missed enquiry to a CRM record, an AI-drafted reply the owner approves, a booked call and reminders' },
   ],
 };
+
+export default page;

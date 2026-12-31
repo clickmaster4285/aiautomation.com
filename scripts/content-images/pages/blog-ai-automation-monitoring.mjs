@@ -88,7 +88,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'blog/ai-automation-monitoring',
   contentDir: 'content/seo-content/blog-ai-automation-monitoring-seo',
   images: [
@@ -98,3 +98,5 @@ export default {
       alt: 'AI Automation Monitoring, a Clickmasters guide: detect, alert and recover, measure.' },
   ],
 };
+
+export default page;

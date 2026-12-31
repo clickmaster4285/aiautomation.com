@@ -169,7 +169,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'blog/ai-readiness-assessment-checklist',
   contentDir: 'content/seo-content/blog-ai-readiness-assessment-checklist-seo',
   images: [
@@ -181,3 +181,5 @@ export default {
       alt: 'AI Readiness Assessment Checklist, a Clickmasters guide: 25 questions, four gates, one next step.' },
   ],
 };
+
+export default page;

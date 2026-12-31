@@ -189,7 +189,7 @@ const H2 = {
   failures: 'Three Common Support Automation Mistakes and How to Avoid Them',
 };
 
-export default {
+const page = {
   slug: 'solutions/customer-support-automation',
   contentDir: 'content/seo-content/customer-support-automation-seo',
   images: [
@@ -201,3 +201,5 @@ export default {
       alt: 'Customer Support Automation by Clickmasters: tickets classified, routed and answered inside your help desk, with a person wherever judgment is needed.' },
   ],
 };
+
+export default page;

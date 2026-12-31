@@ -2,7 +2,7 @@
 // Diagrams for /platforms/airtable-automation-services (content/Platforms/airtable-automation-service.ts).
 // Every diagram shows content from the page itself; no company claims beyond the published process.
 // Heights are computed from content; keep the `fig(..., height)` values in the page file in sync.
-import { C, frame, box, sequence, table, text, rect, arrow, pill, textBlock, SERIF } from '../lib.mjs';
+import { C, frame, box, sequence, table, text, rect, pill, textBlock, SERIF } from '../lib.mjs';
 
 const W = 1920;
 const PAD = 80;
@@ -196,7 +196,7 @@ const H2 = {
   failures: 'Three Airtable Mistakes That Make Bases Slow and Fragile',
 };
 
-export default {
+const page = {
   slug: 'platforms/airtable-automation-services',
   contentDir: 'content/seo-content/airtable-automation-seo',
   images: [
@@ -208,3 +208,5 @@ export default {
       alt: 'Airtable Automation Services by Clickmasters: bases designed, automated, connected and fixed by Airtable consultants, in your workspace.' },
   ],
 };
+
+export default page;

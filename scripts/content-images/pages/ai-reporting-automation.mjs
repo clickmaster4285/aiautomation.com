@@ -169,7 +169,7 @@ const H2 = {
   failures: 'Three Common Reporting Automation Mistakes and How to Avoid Them',
 };
 
-export default {
+const page = {
   slug: 'services/ai-reporting-automation',
   contentDir: 'content/seo-content/ai-reporting-automation-seo',
   images: [
@@ -185,3 +185,5 @@ export default {
       alt: 'AI Reporting Automation Services by Clickmasters: recurring reports built from your systems, checked, with AI summaries a person reviews.' },
   ],
 };
+
+export default page;

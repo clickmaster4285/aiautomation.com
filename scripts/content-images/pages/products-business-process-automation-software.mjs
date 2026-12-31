@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/business-process-automation-software',
   contentDir: 'content/seo-content/products-business-process-automation-software-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'Business process automation software explained by Clickmasters: human tasks, deadlines and escalation, running versions, case records and audit trails for long-running processes' },
   ],
 };
+
+export default page;

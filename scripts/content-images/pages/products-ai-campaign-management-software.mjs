@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-campaign-management-software',
   contentDir: 'content/seo-content/products-ai-campaign-management-software-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI campaign management software explained by Clickmasters: one campaign record, UTM naming, approvals with claims checks, launch checks and cross-channel reporting' },
   ],
 };
+
+export default page;

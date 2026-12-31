@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/end-to-end-ai-automation',
   contentDir: 'content/seo-content/products-end-to-end-ai-automation-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'End-to-end AI automation delivery explained by Clickmasters: stages from audit to handover, built in client-owned accounts with testing, alerts and rollback' },
   ],
 };
+
+export default page;

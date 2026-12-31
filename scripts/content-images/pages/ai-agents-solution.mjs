@@ -207,7 +207,7 @@ const H2 = {
   failures: 'Where AI Agent Projects Go Wrong: Three Mistakes to Avoid',
 };
 
-export default {
+const page = {
   slug: 'solutions/ai-agents',
   contentDir: 'content/seo-content/ai-agents-solution-seo',
   images: [
@@ -219,3 +219,5 @@ export default {
       alt: 'AI Agents by Clickmasters: examples and use cases by department, how agents differ from workflows, and how to choose the first task.' },
   ],
 };
+
+export default page;

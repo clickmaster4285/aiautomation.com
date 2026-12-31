@@ -4,7 +4,6 @@ import fs from 'fs';
 const d = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
 const P = d.pages;
 const body = (p) => new Set((P[p]?.links || []).filter((l) => l.kind === 'int' && l.inMain).map((l) => l.path));
-const ctx = (p) => new Set((P[p]?.links || []).filter((l) => l.kind === 'int' && l.ctx).map((l) => l.path));
 const pr = '/products/', so = '/solutions/', se = '/services/';
 export const CLUSTERS = {
   'AI Automation': { pillar: se + 'ai-automation', members: [pr + 'general-ai-automation', ...['ai-automation-solutions', 'ai-automation-tools-for-businesses', 'custom-ai-automation-software', 'enterprise-ai-automation-solutions', 'ai-powered-business-software', 'intelligent-business-automation', 'ai-integration-services', 'end-to-end-ai-automation', 'ai-process-optimization'].map((s) => pr + 'general-ai-automation/' + s), se + 'ai-strategy-advisory', se + 'custom-ai-development'] },

@@ -29,7 +29,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-hr-recruitment',
   contentDir: 'content/seo-content/products-ai-hr-recruitment-seo',
   images: [
@@ -37,3 +37,5 @@ export default {
       alt: 'AI HR and Recruitment Automation by Clickmasters: hiring and HR admin automated in your existing tools, with people making every decision about candidates and employees.' },
   ],
 };
+
+export default page;

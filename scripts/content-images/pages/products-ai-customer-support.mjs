@@ -29,7 +29,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-customer-support',
   contentDir: 'content/seo-content/products-ai-customer-support-seo',
   images: [
@@ -37,3 +37,5 @@ export default {
       alt: 'AI Customer Support by Clickmasters: answers from your own documentation, ticket triage, drafted replies and a hand-off to a person, built into your existing help desk.' },
   ],
 };
+
+export default page;

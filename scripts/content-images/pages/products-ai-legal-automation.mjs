@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-legal-automation',
   contentDir: 'content/seo-content/products-ai-legal-automation-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'Legal workflow automation by Clickmasters: one matter moving from enquiry to intake, conflict check, engagement letter, matter opening and billing, with lawyers approving each gate.' },
   ],
 };
+
+export default page;

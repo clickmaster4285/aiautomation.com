@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-powered-business-software',
   contentDir: 'content/seo-content/products-ai-powered-business-software-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI-powered business software explained by Clickmasters: auditing built-in AI, built-in vs new product vs API, data use, admin controls, legacy tools and rollout' },
   ],
 };
+
+export default page;

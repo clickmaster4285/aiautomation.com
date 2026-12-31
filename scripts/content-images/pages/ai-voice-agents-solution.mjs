@@ -198,7 +198,7 @@ const H2 = {
   failures: 'Where AI Voice Agents Go Wrong: Three Mistakes to Avoid',
 };
 
-export default {
+const page = {
   slug: 'solutions/ai-voice-agents',
   contentDir: 'content/seo-content/ai-voice-agents-solution-seo',
   images: [
@@ -210,3 +210,5 @@ export default {
       alt: 'AI Voice Agents by Clickmasters: examples and use cases, which calls to hand over first, and the rules for every call.' },
   ],
 };
+
+export default page;

@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-logistics-automation',
   contentDir: 'content/seo-content/products-ai-logistics-automation-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI logistics automation by Clickmasters: one load moving from tender to rate confirmation, tracking, proof of delivery and invoice, with people approving rates, carriers, exceptions and billing.' },
   ],
 };
+
+export default page;

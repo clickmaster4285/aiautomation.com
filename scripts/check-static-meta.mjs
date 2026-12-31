@@ -34,7 +34,6 @@ for (const file of files) {
 const hub = fs.readFileSync("lib/hub-seo.ts", "utf8");
 for (const match of hub.matchAll(/"([^"]{40,})"/g)) {
   const value = match[1];
-  const bad = value.length < 140 ? value.length < 50 || value.length > 60 : value.length > 155;
   if (value.length < 50 || (value.length > 60 && value.length < 140) || value.length > 155) {
     console.log("HUB", value.length, value);
   }

@@ -368,7 +368,7 @@ export const retailPriceChangeApprovalAutomation: BlogArticle = {
             '**Effective-date scheduling.** Send dated prices ahead of time where systems support it. Oracle Retail Pricing makes approved changes available “in advance of their effective date to multiple downstream systems for ticketing, and to prepare selling locations.” NetSuite’s Effective Date Pricing works from a price update record ([NetSuite](' +
               NETSUITE_EDP +
               ')).',
-            '**Store time zones.** A 6:00 a.m. start means local time in each store, not head office time.',
+            '**Store time zones.** A 6:00 a.m. start means local time in each store, not head office time. The store’s own opening routine is the natural place to confirm the new labels are up; our guide to [store opening and closing automation](/blog/retail-store-opening-closing-automation) shows how that check is assigned and verified.',
             '**Retry logic** with limits, and **idempotency:** each update carries a unique key, such as the change ID plus version and target system, so a retry cannot apply it twice. AWS describes this as [making retries safe with idempotent APIs](' +
               AWS_IDEMPOTENCY +
               ').',

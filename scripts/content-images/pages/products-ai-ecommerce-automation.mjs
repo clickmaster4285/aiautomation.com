@@ -29,7 +29,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-ecommerce-automation',
   contentDir: 'content/seo-content/products-ai-ecommerce-automation-seo',
   images: [
@@ -37,3 +37,5 @@ export default {
       alt: 'AI E-commerce Automation by Clickmasters: clean product data feeding store workflows, customer answers and AI shopping channels, with people approving refunds and published copy.' },
   ],
 };
+
+export default page;

@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-chatbot-software',
   contentDir: 'content/seo-content/products-ai-chatbot-software-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI chatbot software explained by Clickmasters: kinds of software, how resolutions are counted and billed, handoff to people, data and security checks, the chat widget and a trial on real questions' },
   ],
 };
+
+export default page;

@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-integration-services',
   contentDir: 'content/seo-content/products-ai-integration-services-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI integration services explained by Clickmasters: connecting AI models to CRM, ERP and company data with least-privilege access, MCP, permission-aware retrieval, data terms and cost controls' },
   ],
 };
+
+export default page;

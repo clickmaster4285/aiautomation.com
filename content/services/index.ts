@@ -167,7 +167,7 @@ export const getAllServiceSlugs = (): string[] => {
   return allServices.map((s) => s.slug);
 };
 
-export const getTemplate = (slug: string) => {
+export const getTemplate = () => {
   return DefaultTemplate;
 };
 

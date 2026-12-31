@@ -165,7 +165,7 @@ const H2 = {
   matrix: 'How to score and prioritize RPA candidates',
 };
 
-export default {
+const page = {
   slug: 'blog/processes-suitable-for-rpa',
   contentDir: 'content/seo-content/blog-processes-suitable-for-rpa-seo',
   images: [
@@ -177,3 +177,5 @@ export default {
       alt: 'Processes Suitable for RPA, a Clickmasters guide: pass three gates first, score seven factors from 1 to 3, then rank by score against hours a month.' },
   ],
 };
+
+export default page;

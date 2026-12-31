@@ -120,7 +120,7 @@ const H2 = {
   gates: 'Ready for live work? Shadow mode, go/no-go and sign-off',
 };
 
-export default {
+const page = {
   slug: 'blog/ai-agent-evaluation-checklist',
   contentDir: 'content/seo-content/blog-ai-agent-evaluation-seo',
   images: [
@@ -132,3 +132,5 @@ export default {
       alt: 'AI Agent Evaluation Checklist, a Clickmasters guide: test on real cases run several times, prove forbidden actions are refused, then a shadow run and a named sign-off.' },
   ],
 };
+
+export default page;

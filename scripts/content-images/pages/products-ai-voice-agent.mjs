@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-voice-agent',
   contentDir: 'content/seo-content/products-ai-voice-agent-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI voice agent software explained by Clickmasters: built-in, phone system and developer platforms compared on phone numbers, handoff to people, testing, recordings and caller consent' },
   ],
 };
+
+export default page;

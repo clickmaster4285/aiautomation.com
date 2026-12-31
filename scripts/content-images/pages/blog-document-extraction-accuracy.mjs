@@ -99,7 +99,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'blog/document-extraction-accuracy',
   contentDir: 'content/seo-content/blog-document-extraction-accuracy-seo',
   images: [
@@ -109,3 +109,5 @@ export default {
       alt: 'Document Extraction Accuracy, a Clickmasters guide: field accuracy, straight-through rate and escape rate.' },
   ],
 };
+
+export default page;

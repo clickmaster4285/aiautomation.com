@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-employee-management-software',
   contentDir: 'content/seo-content/products-ai-employee-management-software-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI employee management software by Clickmasters: one employee record in the HR system driving joiner, mover and leaver steps across identity, apps and team tasks, with HR approving.' },
   ],
 };
+
+export default page;

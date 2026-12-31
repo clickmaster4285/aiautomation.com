@@ -140,7 +140,7 @@ const H2 = {
   metrics: 'Conversion stages: exact metric definitions',
 };
 
-export default {
+const page = {
   slug: 'blog/inbound-lead-funnel-audit',
   contentDir: 'content/seo-content/blog-inbound-lead-funnel-audit-seo',
   images: [
@@ -152,3 +152,5 @@ export default {
       alt: 'Inbound Lead Funnel Audit, a Clickmasters guide: compare source logs with the CRM, measure the first useful reply, and score each check with evidence and an owner.' },
   ],
 };
+
+export default page;

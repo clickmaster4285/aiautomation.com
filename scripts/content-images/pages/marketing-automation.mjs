@@ -189,7 +189,7 @@ const H2 = {
   failures: 'Three Common Marketing Automation Mistakes and How to Avoid Them',
 };
 
-export default {
+const page = {
   slug: 'solutions/marketing-automation',
   contentDir: 'content/seo-content/marketing-automation-seo',
   images: [
@@ -201,3 +201,5 @@ export default {
       alt: 'Marketing Automation Services by Clickmasters: customer journeys on your own platform, built on consented data and measured on revenue, not opens.' },
   ],
 };
+
+export default page;

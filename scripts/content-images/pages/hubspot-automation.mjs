@@ -195,7 +195,7 @@ const H2 = {
   failures: 'Three HubSpot Automation Mistakes That Break Routing and Reports',
 };
 
-export default {
+const page = {
   slug: 'platforms/hubspot-automation-services',
   contentDir: 'content/seo-content/hubspot-automation-seo',
   images: [
@@ -207,3 +207,5 @@ export default {
       alt: 'HubSpot Automation Services by Clickmasters: HubSpot workflows, lifecycle stages and integrations audited, fixed and built in your portal.' },
   ],
 };
+
+export default page;

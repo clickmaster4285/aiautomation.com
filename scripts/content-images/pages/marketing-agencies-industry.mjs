@@ -194,7 +194,7 @@ const H2 = {
   failures: 'Three Automation Mistakes Marketing Agencies Make',
 };
 
-export default {
+const page = {
   slug: 'industries/ai-automation-for-marketing-agencies',
   contentDir: 'content/seo-content/marketing-agencies-industry-seo',
   images: [
@@ -206,3 +206,5 @@ export default {
       alt: 'AI Automation for Marketing Agencies by Clickmasters: client onboarding, platform access, approvals, reporting and retainer tracking automated in the tools you already run, with strategy and creative kept with your people.' },
   ],
 };
+
+export default page;

@@ -174,7 +174,7 @@ export const ALT = {
   failures: 'Three common custom AI mistakes: building what you could buy, avoided by checking owned and bought tools first; judging it by a demo, avoided with a test set of real cases scored before launch and after changes; and no plan for after launch, avoided with a named owner, logs, cost alerts and re-tests on every change.',
 };
 
-export default {
+const page = {
   slug: 'services/custom-ai-development',
   contentDir: 'content/seo-content/custom-ai-development-seo',
   images: [
@@ -186,3 +186,5 @@ export default {
       alt: 'Custom AI Development by Clickmasters: AI applications built on your data and systems, tested on your real cases, and owned by you.' },
   ],
 };
+
+export default page;

@@ -29,7 +29,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-finance-accounting',
   contentDir: 'content/seo-content/products-ai-finance-accounting-seo',
   images: [
@@ -37,3 +37,5 @@ export default {
       alt: 'AI Finance and Accounting Automation by Clickmasters: built around your accounting system, with AI reading documents, rules checking the numbers and people approving anything that touches money.' },
   ],
 };
+
+export default page;

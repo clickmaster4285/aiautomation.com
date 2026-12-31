@@ -195,7 +195,7 @@ const H2 = {
   failures: 'Three Make Mistakes That Cost Credits and Data',
 };
 
-export default {
+const page = {
   slug: 'platforms/make-automation-services',
   contentDir: 'content/seo-content/make-automation-seo',
   images: [
@@ -207,3 +207,5 @@ export default {
       alt: 'Make Automation Services by Clickmasters: Make scenarios built, fixed and looked after, with error handlers and sensible credit use.' },
   ],
 };
+
+export default page;

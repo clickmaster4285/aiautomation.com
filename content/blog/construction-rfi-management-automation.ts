@@ -113,7 +113,7 @@ export const constructionRfiManagementAutomation: BlogArticle = {
                 NASBP +
                 ')). For change orders, the federal definition is a useful reference point: "a written order, signed by the contracting officer, directing the contractor to make a change that the Changes clause authorizes the contracting officer to order without the contractor’s consent" ([FAR 2.101](' +
                 FAR_2101 +
-                ')). Private contracts use their own definitions, but the principle is the same. An RFI answer is information. A change order is an authorized change. Submittals run on their own workflow, from the specification to the approved set in the field; our guide to [managing construction submittals from spec requirements to approved materials](/blog/construction-submittal-management-automation) covers it.',
+                ')). Private contracts use their own definitions, but the principle is the same. An RFI answer is information. A change order is an authorized change. Submittals run on their own workflow, from the specification to the approved set in the field; our guide to [managing construction submittals from spec requirements to approved materials](/blog/construction-submittal-management-automation) covers it. When work waits on an answer, the day’s field record notes it; our guide to [automating the construction daily report](/blog/construction-daily-report-automation) shows how that record is collected and reviewed.',
             },
           ],
         },

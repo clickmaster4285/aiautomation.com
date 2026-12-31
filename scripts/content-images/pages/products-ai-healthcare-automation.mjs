@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-healthcare-automation',
   contentDir: 'content/seo-content/products-ai-healthcare-automation-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI healthcare automation explained by Clickmasters: booking, reminders, intake, the patient inbox and referrals automated at a medical practice front desk, with staff and clinicians deciding' },
   ],
 };
+
+export default page;

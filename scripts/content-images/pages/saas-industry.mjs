@@ -194,7 +194,7 @@ const H2 = {
   failures: 'Three SaaS Automation Mistakes That Cost Customers',
 };
 
-export default {
+const page = {
   slug: 'industries/ai-automation-for-saas',
   contentDir: 'content/seo-content/saas-industry-seo',
   images: [
@@ -206,3 +206,5 @@ export default {
       alt: 'AI Automation for SaaS Companies by Clickmasters: sign-ups, onboarding, support, failed payments and renewals automated in the tools you already run, with prices, credits and decisions kept with people.' },
   ],
 };
+
+export default page;

@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-email-automation',
   contentDir: 'content/seo-content/products-ai-email-automation-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI email automation explained by Clickmasters: triggered workflows, AI subject lines, send time optimization, AI segments and predictions, deliverability requirements and review before send' },
   ],
 };
+
+export default page;

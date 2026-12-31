@@ -168,7 +168,7 @@ const H2 = {
   failures: 'Three Common Business Process Automation Mistakes and How to Avoid Them',
 };
 
-export default {
+const page = {
   slug: 'services/business-process-automation',
   contentDir: 'content/seo-content/business-process-automation-seo',
   images: [
@@ -184,3 +184,5 @@ export default {
       alt: 'Business Process Automation Services by Clickmasters: processes that cross teams and systems, automated with approvals and exception handling.' },
   ],
 };
+
+export default page;

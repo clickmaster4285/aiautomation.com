@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-task-automation',
   contentDir: 'content/seo-content/products-ai-task-automation-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI task automation explained by Clickmasters: choosing tasks, built-in rules first, connector tools, AI steps, failure alerts and automation ownership' },
   ],
 };
+
+export default page;

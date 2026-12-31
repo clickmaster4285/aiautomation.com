@@ -126,7 +126,7 @@ const H2 = {
   diagnose: 'Wrong answer? Find out whether retrieval or the answer failed',
 };
 
-export default {
+const page = {
   slug: 'blog/ai-chatbot-testing',
   contentDir: 'content/seo-content/blog-chatbot-evaluation-seo',
   images: [
@@ -138,3 +138,5 @@ export default {
       alt: 'AI Chatbot Testing Before Launch, a Clickmasters guide: a test set of real questions in seven bins, a rubric that checks answers are correct, supported and current, and a retrieval-or-answer diagnosis.' },
   ],
 };
+
+export default page;

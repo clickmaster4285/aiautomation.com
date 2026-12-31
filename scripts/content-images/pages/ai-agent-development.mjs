@@ -167,7 +167,7 @@ const H2 = {
   failures: 'Three Common AI Agent Mistakes and How to Avoid Them',
 };
 
-export default {
+const page = {
   slug: 'services/ai-agent-development',
   contentDir: 'content/seo-content/ai-agent-development-seo',
   images: [
@@ -183,3 +183,5 @@ export default {
       alt: 'AI Agent Development Services by Clickmasters: custom AI agents that work inside your systems, with narrow permissions, human approval on risky actions and a log of every step.' },
   ],
 };
+
+export default page;

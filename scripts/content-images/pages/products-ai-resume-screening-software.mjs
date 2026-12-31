@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-resume-screening-software',
   contentDir: 'content/seo-content/products-ai-resume-screening-software-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI resume screening software explained by Clickmasters: scoring, ranking and knockout questions compared with a workflow where people set criteria and read every application' },
   ],
 };
+
+export default page;

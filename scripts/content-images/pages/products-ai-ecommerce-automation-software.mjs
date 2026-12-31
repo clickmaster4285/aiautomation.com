@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-ecommerce-automation-software',
   contentDir: 'content/seo-content/products-ai-ecommerce-automation-software-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI ecommerce automation software explained by Clickmasters: Shopify Flow, app automations, Zapier, Make and n8n, duplicate events, permissions, testing and costs' },
   ],
 };
+
+export default page;

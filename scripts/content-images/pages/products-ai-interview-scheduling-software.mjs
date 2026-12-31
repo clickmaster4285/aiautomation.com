@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-interview-scheduling-software',
   contentDir: 'content/seo-content/products-ai-interview-scheduling-software-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI interview scheduling software explained by Clickmasters: self-scheduling, panel interviews, time zones and reminders built around an existing hiring system and calendar' },
   ],
 };
+
+export default page;

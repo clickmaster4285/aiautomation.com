@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-social-media-automation',
   contentDir: 'content/seo-content/products-ai-social-media-automation-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI social media automation explained by Clickmasters: AI drafting and repurposing, scheduling and publishing within platform limits, approval workflows, AI content labels and alt text' },
   ],
 };
+
+export default page;

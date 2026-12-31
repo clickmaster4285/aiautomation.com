@@ -95,7 +95,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'blog/lead-qualification-questions',
   contentDir: 'content/seo-content/blog-lead-generation-topic-seo',
   images: [
@@ -105,3 +105,5 @@ export default {
       alt: 'Lead Qualification Questions: What to Ask, a Clickmasters guide: ask, place each question on the right channel, hand over.' },
   ],
 };
+
+export default page;

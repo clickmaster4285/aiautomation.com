@@ -119,7 +119,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'blog/rag-evaluation',
   contentDir: 'content/seo-content/blog-rag-evaluation-seo',
   images: [
@@ -131,3 +131,5 @@ export default {
       alt: 'RAG Evaluation, a Clickmasters guide: recall at k on labelled passages, citations checked claim by claim, and permissions tested with real test accounts.' },
   ],
 };
+
+export default page;

@@ -30,7 +30,7 @@ const og = {
   },
 };
 
-export default {
+const page = {
   slug: 'products/ai-recruitment-software',
   contentDir: 'content/seo-content/products-ai-recruitment-software-seo',
   images: [
@@ -38,3 +38,5 @@ export default {
       alt: 'AI recruitment software explained by Clickmasters: built-in ATS AI, job posting and pay ranges, candidate communication, fraud checks, offers and candidate records' },
   ],
 };
+
+export default page;

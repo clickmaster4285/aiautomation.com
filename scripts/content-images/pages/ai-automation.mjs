@@ -3,7 +3,7 @@
 // Every diagram shows content from the page itself; no company claims beyond the published process.
 // Heights are computed from content; keep the `fig(..., height)` values in the page file in sync
 // (generate.mjs prints them).
-import { C, frame, box, stack, sequence, decisionChain, table, text, textBlock, rect, numCircle, pill, SERIF } from '../lib.mjs';
+import { C, frame, box, stack, sequence, decisionChain, table, text, textBlock, rect, pill, SERIF } from '../lib.mjs';
 
 const W = 1920;
 const PAD = 80;
@@ -177,7 +177,7 @@ const H2 = {
   failures: 'Three Common AI Automation Mistakes and How to Avoid Them',
 };
 
-export default {
+const page = {
   slug: 'services/ai-automation',
   contentDir: 'content/seo-content/ai-automation-seo',
   images: [
@@ -195,3 +195,5 @@ export default {
       alt: 'AI Process Automation Services by Clickmasters: workflows, RPA, reporting, custom AI and strategy.' },
   ],
 };
+
+export default page;

@@ -195,7 +195,7 @@ const H2 = {
   failures: 'Three GoHighLevel Mistakes That Cost Leads and Money',
 };
 
-export default {
+const page = {
   slug: 'platforms/gohighlevel-automation-services',
   contentDir: 'content/seo-content/go-highlevel-automation-seo',
   images: [
@@ -207,3 +207,5 @@ export default {
       alt: 'GoHighLevel Automation Services by Clickmasters: GHL workflows, snapshots, pipelines and compliant texting, audited, fixed and built in your account.' },
   ],
 };
+
+export default page;

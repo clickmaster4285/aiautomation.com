@@ -416,7 +416,7 @@ export const employeeTrainingComplianceAutomation: BlogArticle = {
           rows: [
             ['1. Role updated', 'HR records the new role, site and start date', 'HR'],
             ['2. Check triggered', 'The change starts a comparison of requirements', 'Workflow'],
-            ['3. Gaps found', 'Two gaps: reach truck training, and chemicals used at the Nevada site. Incident reporting still counts', 'Workflow. The safety lead confirms which Nevada rules apply'],
+            ['3. Gaps found', 'Two gaps: reach truck training, and chemicals used at the Nevada site. Security training still counts', 'Workflow. The safety lead confirms which Nevada rules apply'],
             ['4. Training assigned', 'Two assignments, each with its requirement ID and due before the first shift on the truck', 'Workflow'],
             ['5. Progress synced', 'Both courses show as completed in the LMS', 'LMS'],
             ['6. Missing check found', 'REQ-014 also needs a workplace evaluation. Status stays “practical check pending”', 'Workflow'],

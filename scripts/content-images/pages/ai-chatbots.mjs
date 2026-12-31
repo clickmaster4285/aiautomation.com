@@ -167,7 +167,7 @@ const H2 = {
   failures: 'Three Common AI Chatbot Mistakes and How to Avoid Them',
 };
 
-export default {
+const page = {
   slug: 'services/ai-chatbots',
   contentDir: 'content/seo-content/ai-chatbots-seo',
   images: [
@@ -183,3 +183,5 @@ export default {
       alt: 'Custom AI Chatbot Development Services by Clickmasters: chatbots that answer from your own content, take allowed actions and hand over to your team.' },
   ],
 };
+
+export default page;

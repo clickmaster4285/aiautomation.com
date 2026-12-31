@@ -3,7 +3,7 @@
 // The article column is ~768 CSS px wide, so these are drawn on a 1280px canvas (shown at ~0.6x) with
 // large text, not the 1920px canvas the full-width service diagrams use. Every box repeats the article's
 // own words; no company claims. Keep the `height` values in the article file in sync (generate.mjs prints them).
-import { C, frame, box, arrow, path, text, rect, pill, textBlock, numCircle, decisionChain, SERIF } from '../lib.mjs';
+import { C, frame, box, arrow, path, text, rect, pill, textBlock, decisionChain, SERIF } from '../lib.mjs';
 
 const W = 1280;
 const PAD = 80;
@@ -168,7 +168,7 @@ const H2 = {
   decision: 'Which one does your business need?',
 };
 
-export default {
+const page = {
   slug: 'blog/ai-agents-vs-ai-assistants',
   contentDir: 'content/seo-content/blog-ai-agents-vs-ai-assistants-seo',
   images: [
@@ -182,3 +182,5 @@ export default {
       alt: 'AI Agents vs AI Assistants, a Clickmasters guide: an assistant answers and drafts when a person asks; an agent works toward a goal and acts through tools.' },
   ],
 };
+
+export default page;

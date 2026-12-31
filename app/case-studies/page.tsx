@@ -4,11 +4,6 @@ import type { ElementType } from 'react';
 import Link from 'next/link';
 import {
   PhoneCall,
-  MessageSquare,
-  BarChart3,
-  Bot,
-  Brain,
-  Workflow,
   ArrowRight,
   FileText,
 } from 'lucide-react';

@@ -199,7 +199,7 @@ const H2 = {
   failures: 'Where Reporting Automation Goes Wrong: Three Mistakes to Avoid',
 };
 
-export default {
+const page = {
   slug: 'solutions/reporting-automation',
   contentDir: 'content/seo-content/reporting-automation-solution-seo',
   images: [
@@ -211,3 +211,5 @@ export default {
       alt: 'Reporting Automation by Clickmasters: examples by department of recurring reports built from your systems, checked and delivered on schedule, and how to automate one.' },
   ],
 };
+
+export default page;

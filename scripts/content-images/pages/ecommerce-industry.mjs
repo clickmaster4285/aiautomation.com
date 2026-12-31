@@ -194,7 +194,7 @@ const H2 = {
   failures: 'Three E-commerce Automation Mistakes That Cost Customers',
 };
 
-export default {
+const page = {
   slug: 'industries/ai-automation-for-ecommerce',
   contentDir: 'content/seo-content/ecommerce-industry-seo',
   images: [
@@ -206,3 +206,5 @@ export default {
       alt: 'AI Automation for E-commerce by Clickmasters: what online stores should automate first, from order questions and delays to returns and listings.' },
   ],
 };
+
+export default page;

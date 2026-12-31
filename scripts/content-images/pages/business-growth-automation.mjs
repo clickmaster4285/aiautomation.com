@@ -177,7 +177,7 @@ const H2 = {
   failures: 'Three Common Growth Automation Mistakes and How to Avoid Them',
 };
 
-export default {
+const page = {
   slug: 'services/business-growth-automation',
   contentDir: 'content/seo-content/business-growth-automation-seo',
   images: [
@@ -195,3 +195,5 @@ export default {
       alt: 'Business Growth Automation by Clickmasters: lead generation, sales, marketing, CRM and appointment automation.' },
   ],
 };
+
+export default page;

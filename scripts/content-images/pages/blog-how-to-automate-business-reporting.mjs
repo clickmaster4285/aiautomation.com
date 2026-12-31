@@ -134,7 +134,7 @@ const H2 = {
   checks: 'The checks that decide whether a report goes out',
 };
 
-export default {
+const page = {
   slug: 'blog/how-to-automate-business-reporting',
   contentDir: 'content/seo-content/blog-automate-business-reporting-seo',
   images: [
@@ -146,3 +146,5 @@ export default {
       alt: 'How to Automate Business Reporting, a Clickmasters guide: reach sources without a person, hold the report if the data is wrong, and send AI summaries a person approves.' },
   ],
 };
+
+export default page;
