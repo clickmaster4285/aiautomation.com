@@ -111,3 +111,5 @@ https://clickmastersaiautomation.com/blog/retail-store-opening-closing-automatio
 https://clickmastersaiautomation.com/blog/product-content-syndication-automation
 https://clickmastersaiautomation.com/blog/it-service-request-fulfillment-automation
 https://clickmastersaiautomation.com/blog/vendor-bank-account-validation-automation
+https://clickmastersaiautomation.com/blog/warehouse-slotting-optimization-automation
+https://clickmastersaiautomation.com/blog/warehouse-dock-appointment-exception-automation
