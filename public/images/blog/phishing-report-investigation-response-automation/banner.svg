@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+  <defs>
+    <g id="m"><rect width="74" height="50" rx="7" fill="#FFFFFF" stroke="#4D4A4A" stroke-width="3"/><path d="M 5 7 L 37 29 L 69 7" fill="none" stroke="#4D4A4A" stroke-width="3"/></g>
+    <g id="r"><rect width="74" height="50" rx="7" fill="#FCECEB" stroke="#E0423F" stroke-width="3"/><path d="M 5 7 L 37 29 L 69 7" fill="none" stroke="#E0423F" stroke-width="3"/></g>
+  </defs>
+  <rect width="1280" height="420" fill="#F4F4F4"/>
+
+  <!-- Reported email -->
+  <rect x="36" y="44" width="384" height="252" rx="12" fill="#FFFFFF" stroke="#1C1A1A" stroke-width="4"/>
+  <circle cx="82" cy="92" r="22" fill="#9A9696"/>
+  <rect x="118" y="74" width="170" height="13" rx="6" fill="#1C1A1A"/><rect x="118" y="98" width="230" height="11" rx="5" fill="#BDBDBD"/>
+  <path d="M 58 130 H 398" stroke="#E2E2E2" stroke-width="2"/>
+  <rect x="60" y="150" width="320" height="11" rx="5" fill="#BDBDBD"/><rect x="60" y="172" width="270" height="11" rx="5" fill="#BDBDBD"/>
+  <rect x="60" y="208" width="130" height="44" rx="8" fill="#FFFFFF" stroke="#9A9696" stroke-width="3" stroke-dasharray="8 5"/>
+  <text x="125" y="237" font-size="19" fill="#4D4A4A" text-anchor="middle">Strange link</text>
+  <rect x="212" y="208" width="182" height="44" rx="8" fill="#E0423F"/>
+  <text x="303" y="237" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">Report phishing</text>
+  <text x="228" y="334" font-size="21" font-weight="700" fill="#1C1A1A" text-anchor="middle">One person reports it</text>
+
+  <path d="M 436 170 H 478" stroke="#4D4A4A" stroke-width="5"/><path d="M 474 159 L 494 170 L 474 181 z" fill="#4D4A4A"/>
+
+  <!-- Other mailboxes -->
+  <rect x="508" y="44" width="384" height="252" rx="12" fill="#FFFFFF" stroke="#1C1A1A" stroke-width="4"/>
+  <use href="#m" x="534" y="72"/><use href="#r" x="620" y="72"/><use href="#m" x="706" y="72"/><use href="#r" x="792" y="72"/>
+  <use href="#r" x="534" y="144"/><use href="#m" x="620" y="144"/><use href="#r" x="706" y="144"/><use href="#m" x="792" y="144"/>
+  <use href="#m" x="534" y="216"/><use href="#r" x="620" y="216"/><use href="#m" x="706" y="216"/><use href="#r" x="792" y="216"/>
+  <text x="700" y="334" font-size="21" font-weight="700" fill="#E0423F" text-anchor="middle">Six more mailboxes have it</text>
+  <path d="M 36 356 H 892" stroke="#BDBDBD" stroke-width="2"/>
+  <text x="464" y="390" font-size="21" fill="#4D4A4A" text-anchor="middle">Who clicked, who decides, and who checks the fix?</text>
+
+  <!-- Case board -->
+  <rect x="926" y="34" width="318" height="352" rx="16" fill="#FFFFFF" stroke="#E2E2E2" stroke-width="2"/>
+  <text x="950" y="76" font-size="19" font-weight="700" fill="#4D4A4A">SECURITY CASE</text>
+  <g fill="#1F7A4D"><circle cx="964" cy="116" r="15"/><circle cx="964" cy="164" r="15"/><circle cx="964" cy="212" r="15"/></g>
+  <path d="M 957 116 l 5 6 l 10 -12 M 957 164 l 5 6 l 10 -12 M 957 212 l 5 6 l 10 -12" stroke="#FFFFFF" stroke-width="3.5" fill="none"/>
+  <circle cx="964" cy="260" r="14" fill="#FFFFFF" stroke="#4D4A4A" stroke-width="3"/>
+  <g font-size="21" fill="#1C1A1A">
+    <text x="992" y="123">Original saved</text><text x="992" y="171">Threat confirmed</text>
+    <text x="992" y="219">Removal approved</text><text x="992" y="267" font-weight="700">Mailboxes rechecked</text>
+  </g>
+  <rect x="946" y="306" width="278" height="58" rx="12" fill="#FCECEB" stroke="#E0423F" stroke-width="2"/>
+  <text x="1085" y="343" font-size="25" font-weight="700" fill="#E0423F" text-anchor="middle">Not verified yet</text>
+</svg>

@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="3946" viewBox="0 0 960 3946" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+  <style>
+    .t { font-size: 32px; font-weight: 700; fill: #1C1A1A }
+    .s { font-size: 28px; font-weight: 700; fill: #1C1A1A }
+    .d { font-size: 25px; fill: #4D4A4A }
+    .f { font-size: 25px; font-weight: 700; fill: #E0423F }
+    .n { font-size: 28px; font-weight: 700; fill: #FFFFFF; text-anchor: middle }
+    .m { font-size: 25px; font-weight: 700; fill: #FFFFFF; text-anchor: middle }
+    .k { font-size: 23px; font-weight: 700; text-anchor: end }
+    .h { font-size: 25px; font-weight: 700; fill: #1C1A1A }
+    .auto { fill: #F4F4F4; stroke: #E2E2E2; stroke-width: 2 }
+    .person { fill: #E7F4ED; stroke: #1F7A4D; stroke-width: 2 }
+    .ai { fill: #1C1A1A }
+    .fail { fill: #FFFFFF; stroke: #E0423F; stroke-width: 1.5 }
+    .ex { fill: #FCECEB; stroke: #E0423F; stroke-width: 2 }
+  </style>
+  <defs>
+    <g id="down"><path d="M 0 0 V 22" stroke="#4D4A4A" stroke-width="3"/><path d="M -8 18 L 0 31 L 8 18 z" fill="#4D4A4A"/></g>
+    <g id="auto"><rect class="auto" width="840" height="166" rx="18"/><circle cx="50" cy="56" r="28" fill="#1C1A1A"/><rect class="fail" x="16" y="108" width="808" height="44" rx="10"/></g>
+    <g id="person"><rect class="person" width="840" height="166" rx="18"/><circle cx="50" cy="56" r="28" fill="#1F7A4D"/><rect class="fail" x="16" y="108" width="808" height="44" rx="10"/></g>
+  </defs>
+  <rect width="960" height="3946" fill="#FFFFFF"/>
+  <text x="60" y="66" font-size="21" font-weight="700" fill="#E0423F">EMPLOYEE-REPORTED PHISHING</text>
+  <text x="60" y="120" font-size="40" font-weight="700" fill="#1C1A1A" font-family="'Playfair Display', Georgia, 'Times New Roman', serif">Investigation and Response Workflow</text>
+  <text x="60" y="168" font-size="26" fill="#4D4A4A">Each red line leads to the exception path below.</text>
+
+  <g transform="translate(60 210)">
+    <use href="#person"/><text class="n" x="50" y="66">1</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">EMPLOYEE</text>
+    <text class="t" x="100" y="48">Employee report</text>
+    <text class="d" x="100" y="86">Button, mailbox, portal, help desk or mobile</text>
+    <text class="f" x="100" y="139">Reports can fail to arrive: test every channel</text>
+  </g>
+  <use href="#down" x="110" y="379"/>
+
+  <g transform="translate(60 412)">
+    <use href="#auto"/><text class="n" x="50" y="66">2</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Evidence preservation</text>
+    <text class="d" x="100" y="86">Original message, headers, times and mailbox</text>
+    <text class="f" x="100" y="139">Incomplete evidence: fetch the original</text>
+  </g>
+  <use href="#down" x="110" y="581"/>
+
+  <g transform="translate(60 614)">
+    <use href="#auto"/><text class="n" x="50" y="66">3</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Report normalization</text>
+    <text class="d" x="100" y="86">The same fields, whatever the channel</text>
+    <text class="f" x="100" y="139">Security training email: record it and close</text>
+  </g>
+  <use href="#down" x="110" y="783"/>
+
+  <g transform="translate(60 816)">
+    <use href="#auto"/><text class="n" x="50" y="66">4</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">BY RULES</text>
+    <text class="t" x="100" y="48">Duplicate detection</text>
+    <text class="d" x="100" y="86">Same message ID, link, file or sender pattern</text>
+    <text class="f" x="100" y="139">Duplicate: join the open case, keep the reporter</text>
+  </g>
+  <use href="#down" x="110" y="985"/>
+
+  <g transform="translate(60 1018)">
+    <use href="#auto"/><text class="n" x="50" y="66">5</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Indicator extraction</text>
+    <text class="d" x="100" y="86">Addresses, links, domains, files and headers</text>
+    <text class="f" x="100" y="139">Locked or image-only file: ask an analyst</text>
+  </g>
+  <use href="#down" x="110" y="1187"/>
+
+  <g transform="translate(60 1220)">
+    <use href="#auto"/><text class="n" x="50" y="66">6</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Threat enrichment</text>
+    <text class="d" x="100" y="86">Reputation, sandbox tests and past cases</text>
+    <text class="f" x="100" y="139">Clean result: not proof that the email is safe</text>
+  </g>
+  <use href="#down" x="110" y="1389"/>
+
+  <g transform="translate(60 1422)">
+    <rect class="ai" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#FFFFFF"/><text class="n" x="50" y="66" style="fill:#1C1A1A">7</text>
+    <text class="k" x="816" y="44" fill="#FFFFFF">RULES + AI</text>
+    <text class="s" x="100" y="48" style="fill:#FFFFFF">Classification and prioritization</text>
+    <text class="d" x="100" y="86" style="fill:#FFFFFF">Is it bad, and how much could it hurt?</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Uncertain classification: an analyst decides</text>
+  </g>
+  <use href="#down" x="110" y="1591"/>
+
+  <g transform="translate(60 1624)">
+    <use href="#person"/><text class="n" x="50" y="66">8</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">ANALYST</text>
+    <text class="s" x="100" y="48">User interaction investigation</text>
+    <text class="d" x="100" y="86">Opened, clicked, signed in, replied or paid?</text>
+    <text class="f" x="100" y="139">Possible account compromise: identity team now</text>
+  </g>
+  <use href="#down" x="110" y="1793"/>
+
+  <g transform="translate(60 1826)">
+    <use href="#auto"/><text class="n" x="50" y="66">9</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Campaign scoping</text>
+    <text class="d" x="100" y="86">Who else received it, in any version?</text>
+    <text class="f" x="100" y="139">The scope grows: raise the priority</text>
+  </g>
+  <use href="#down" x="110" y="1995"/>
+
+  <g transform="translate(60 2028)">
+    <use href="#person"/><text class="m" x="50" y="65">10</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">ANALYST</text>
+    <text class="t" x="100" y="48">Analyst decision</text>
+    <text class="d" x="100" y="86">The verdict, the scope and the actions needed</text>
+    <text class="f" x="100" y="139">False positive: release it and correct the rule</text>
+  </g>
+  <use href="#down" x="110" y="2197"/>
+
+  <g transform="translate(60 2230)">
+    <use href="#person"/><text class="m" x="50" y="65">11</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">PERSON APPROVES</text>
+    <text class="t" x="100" y="48">Approved response</text>
+    <text class="d" x="100" y="86">Remove emails, block links, secure accounts</text>
+    <text class="f" x="100" y="139">High impact: wait for the named approver</text>
+  </g>
+  <use href="#down" x="110" y="2399"/>
+
+  <g transform="translate(60 2432)">
+    <use href="#auto"/><text class="m" x="50" y="65">12</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Containment verification</text>
+    <text class="d" x="100" y="86">Search again, test the block, check accounts</text>
+    <text class="f" x="100" y="139">Failed containment: reopen and escalate</text>
+  </g>
+  <use href="#down" x="110" y="2601"/>
+
+  <g transform="translate(60 2634)">
+    <use href="#auto"/><text class="m" x="50" y="65">13</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Employee feedback</text>
+    <text class="d" x="100" y="86">The outcome and next step, in plain words</text>
+    <text class="f" x="100" y="139">“I did click it”: go back to step 8</text>
+  </g>
+  <use href="#down" x="110" y="2803"/>
+
+  <g transform="translate(60 2836)">
+    <rect width="840" height="110" rx="18" fill="#1F7A4D"/>
+    <circle cx="50" cy="55" r="28" fill="#FFFFFF"/><text class="m" x="50" y="64" style="fill:#1F7A4D">14</text>
+    <text class="t" x="100" y="48" style="fill:#FFFFFF">Case closure</text>
+    <text class="d" x="100" y="86" style="fill:#FFFFFF">Verdict, evidence, approvals and proof together</text>
+  </g>
+
+  <text x="60" y="3008" font-size="23" font-weight="700" fill="#E0423F">EXCEPTION PATH</text>
+  <g transform="translate(60 3028)">
+    <rect class="ex" width="410" height="126" rx="18"/>
+    <text class="h" x="24" y="50">Incomplete evidence</text>
+    <text class="d" x="24" y="92">No verdict until it is found</text>
+  </g>
+  <g transform="translate(490 3028)">
+    <rect class="ex" width="410" height="126" rx="18"/>
+    <text class="h" x="24" y="50">Duplicate report</text>
+    <text class="d" x="24" y="92">One case, every reporter</text>
+  </g>
+  <g transform="translate(60 3172)">
+    <rect class="ex" width="410" height="126" rx="18"/>
+    <text class="h" x="24" y="50">Uncertain classification</text>
+    <text class="d" x="24" y="92">Analyst, with a deadline</text>
+  </g>
+  <g transform="translate(490 3172)">
+    <rect class="ex" width="410" height="126" rx="18"/>
+    <text class="h" x="24" y="50">Possible compromise</text>
+    <text class="d" x="24" y="92">Secure the account first</text>
+  </g>
+  <g transform="translate(60 3316)">
+    <rect class="ex" width="410" height="126" rx="18"/>
+    <text class="h" x="24" y="50">Human approval required</text>
+    <text class="d" x="24" y="92">Named person and a backup</text>
+  </g>
+  <g transform="translate(490 3316)">
+    <rect class="ex" width="410" height="126" rx="18"/>
+    <text class="h" x="24" y="50">Failed containment</text>
+    <text class="d" x="24" y="92">Reopen, retry, escalate</text>
+  </g>
+  <g transform="translate(60 3460)">
+    <rect class="ex" width="840" height="126" rx="18"/>
+    <text class="h" x="24" y="50">False positive</text>
+    <text class="d" x="24" y="92">Return the email, thank the reporter, correct the rule</text>
+  </g>
+
+  <rect x="60" y="3622" width="840" height="110" rx="18" fill="#1C1A1A"/>
+  <text x="480" y="3670" font-size="31" font-weight="700" fill="#FFFFFF" text-anchor="middle">A report is a signal, not a verdict</text>
+  <text x="480" y="3710" font-size="31" font-weight="700" fill="#FFFFFF" text-anchor="middle">“Completed” is not contained</text>
+
+  <g font-size="23" fill="#1C1A1A">
+    <rect class="auto" x="60" y="3772" width="30" height="30" rx="6"/><text x="102" y="3795">Rules and data</text>
+    <rect class="person" x="330" y="3772" width="30" height="30" rx="6"/><text x="372" y="3795">People</text>
+    <rect class="ai" x="520" y="3772" width="30" height="30" rx="6"/><text x="562" y="3795">AI may assist</text>
+  </g>
+  <path d="M 60 3846 H 900" stroke="#E2E2E2" stroke-width="2"/>
+  <text x="60" y="3892" font-size="21" font-weight="700" fill="#1C1A1A">Clickmasters AI Automation</text>
+  <text x="900" y="3892" font-size="21" fill="#4D4A4A" text-anchor="end">clickmastersaiautomation.com</text>
+</svg>
