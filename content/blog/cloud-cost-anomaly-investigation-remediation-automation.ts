@@ -107,7 +107,7 @@ export const cloudCostAnomalyInvestigationRemediationAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: `There is a sixth possibility: the billing data is wrong. In mid-July 2026, an error in AWS’s bill computation system inflated estimated costs and set off false budget and anomaly alerts. Some estimates were absurd, while others looked plausible. AWS said actual service bills were not affected ([The Stack](${STACK})). If an automation had been allowed to stop servers based on those estimates, a reporting error could have become an outage.`,
+          text: `There is a sixth possibility: the billing data is wrong. In mid-July 2026, an error in AWS’s bill computation system inflated estimated costs, and customers may have received false budget and anomaly alerts. Some estimates were absurd, while others looked plausible. AWS said actual service bills were not affected ([The Stack](${STACK})). If an automation had been allowed to stop servers based on those estimates, a reporting error could have become an outage.`,
         },
       ],
     },
@@ -158,10 +158,11 @@ export const cloudCostAnomalyInvestigationRemediationAutomation: BlogArticle = {
         {
           type: 'figure',
           src: `${IMG}/workflow.svg`,
+          mobile: { src: `${IMG}/workflow-mobile.svg`, width: 400, height: 2744 },
           alt: 'Cloud cost anomaly response workflow: ten steps from cost data to reporting, each marked as automated, AI-assisted or decided by a person, with an exception path. 1 Cloud cost data, automated; if data is late or missing, hold the verdict. 2 Anomaly detection, by rules and models; if the billing data itself looks wrong, check provider status. 3 Alert normalization, automated; a repeat alert joins the open case. 4 Root-cause investigation, rules plus AI; possible account compromise goes to security now. 5 Impact assessment, by rules; expected growth is recorded and the forecast updated. 6 Ownership assignment, automated; with no owner found, a named default takes it. 7 Remediation approval, by a person; no reply means escalate and never approve. 8 Controlled action, automated within limits; if it fails, stop and roll back. 9 Verification, by checks and the owner; if spending is still high, reopen the case. 10 Reporting, keeping cause, approval and proof together. The exception path covers wrong billing data, expected growth, missing owner, possible compromise, risky change and failed verification. An alert is not a cause, and changed is not verified.',
           width: 960,
           height: 2994,
-          caption: 'From cost data to a closed case. Each red line leads to the exception path.',
+          caption: 'From cost data to a closed case, with the exception for each step.',
         },
         {
           type: 'p',
@@ -184,7 +185,7 @@ export const cloudCostAnomalyInvestigationRemediationAutomation: BlogArticle = {
             },
             {
               type: 'p',
-              text: '**Use two thresholds together.** A percentage alone flags a $2 service that became $6. An amount alone misses a small service that grew tenfold. Require both for routine cases, and add a higher amount that always opens a case. Before launch, replay a few months of history to see how many cases your settings would have created.',
+              text: '**Use two thresholds together.** A percentage alone flags a $2 service that became $6. An amount alone flags the normal daily swings of a very large service. Require both for routine cases, and add a higher amount that always opens a case. Judge brand-new services on amount only, because a percentage cannot be calculated when the expected cost is zero. The price of this setup is that a small service can grow tenfold unnoticed, so review the fastest growers once a month. Before launch, replay a few months of history to see how many cases your settings would have created.',
             },
             {
               type: 'p',
@@ -209,6 +210,10 @@ export const cloudCostAnomalyInvestigationRemediationAutomation: BlogArticle = {
             {
               type: 'p',
               text: 'Together they explain the full $80. An engineer can look into the $50. The $30 probably belongs to whoever manages discounts and commitments, and no amount of server tuning will remove it.',
+            },
+            {
+              type: 'p',
+              text: `Check that your detector can see both. Azure’s anomaly detection compares each day’s total usage with a usage forecast ([Microsoft Learn](${AZ_ANOMALY})). A change that affects only the price, such as an expired discount, may therefore not trigger it. Track cost per unit as a separate measure.`,
             },
             {
               type: 'p',
@@ -363,12 +368,12 @@ export const cloudCostAnomalyInvestigationRemediationAutomation: BlogArticle = {
           rows: [
             ['Soon after the change', 'The setting, the usage metric and service health', 'Usage moved as predicted, and errors and response times stayed acceptable'],
             ['After two complete days of billing data', 'Daily cost for the same service, account and region', 'Cost is inside the expected range, and did not simply move elsewhere'],
-            ['After one full business cycle', 'The same view, plus cost per order, user or job', 'The result held through a normal peak, and no automatic process undid it'],
+            ['After one full business cycle: often a week, or a month for month-end work', 'The same view, plus cost per order, user or job', 'The result held through a normal peak, and no automatic process undid it'],
           ],
         },
         {
           type: 'p',
-          text: 'Two days is a starting point. Allow longer where your billing data takes longer. Compare like with like: the same days of the week, the same cost measure and no half-finished days.',
+          text: `Two days is a starting point. Allow longer where your billing data takes longer. Compare like with like: the same days of the week, the same cost measure and no half-finished days. Remember that these are still estimates. Azure, for example, can reprice charges until the invoice closes ([Microsoft Learn](${AZ_DATA})), so check large cases against the final invoice too.`,
         },
       ],
       subsections: [
@@ -427,7 +432,7 @@ export const cloudCostAnomalyInvestigationRemediationAutomation: BlogArticle = {
                 `**Collected:** the bucket’s size, lifecycle rules, versioning status and tags. The S3 size metric includes old versions and the parts of unfinished uploads ([AWS docs](${S3_METRICS})), so the workflow can compare it with the files people actually see.`,
                 '**Likely cause:** the visible files are stable, and the old versions are not. A nightly export overwrites the same files, and the lifecycle rule covers only current versions.',
                 '**Approval:** there is no owner tag, so the case goes to the account owner, who names the data team. Permanently deleted versions cannot be recovered. The data owner and a second approver therefore confirm the retention requirement first, and agree to keep 30 days of versions.',
-                `**Verification:** cost may fall before the bucket does. S3 stops charging once an object is eligible to expire, even if removal takes longer ([AWS docs](${S3_LIFECYCLE})). The team checks both, then confirms that a restore of a recent version works.`,
+                `**Verification:** cost may fall before the bucket does. S3 stops charging once an object is eligible to expire, even if removal takes longer ([AWS docs](${S3_LIFECYCLE})). The exception is a class with a minimum storage period, such as Standard-IA, where early deletion is still billed for 30 days ([AWS docs](${S3_EXPIRE})). The team checks both, then confirms that a restore of a recent version works.`,
               ],
             },
           ],
@@ -454,7 +459,7 @@ export const cloudCostAnomalyInvestigationRemediationAutomation: BlogArticle = {
               type: 'list',
               items: [
                 '**Trigger:** a usage alert on tokens per hour fires before the billing data shows anything.',
-                `**Collected:** requests and tokens by model and calling application. On Amazon Bedrock this detail comes from model invocation logging, which is off by default. The records include token counts and the identity that made the call, and they can also contain the full prompts and responses ([AWS docs](${BEDROCK_LOGS})). Restrict who can read them.`,
+                `**Collected:** requests and tokens by model and calling application. On Amazon Bedrock this detail comes from model invocation logging, which is off by default. The records include token counts and the identity that made the call, and they can also contain the full prompts and responses. Only calls through the bedrock-runtime endpoint are logged, so check which one your applications use ([AWS docs](${BEDROCK_LOGS})). Restrict who can read the logs.`,
                 '**Likely cause:** token use is up, and the number of documents processed is not. A background job times out on long files and sends the whole file again, without a limit.',
                 '**Approval:** pausing the job is reversible and was agreed in advance, so the on-call engineer does it at once. The product owner approves the real fix: a retry limit, a record of finished files and a daily cap.',
                 '**Verification:** tokens per document return to the earlier level, every waiting document is processed once, and the cost is confirmed when billing catches up.',
@@ -510,10 +515,10 @@ export const cloudCostAnomalyInvestigationRemediationAutomation: BlogArticle = {
           caption: 'Native building blocks (official docs, read January 1, 2027)',
           head: ['Part', 'AWS', 'Microsoft Azure', 'Google Cloud'],
           rows: [
-            ['Anomaly alerts out', `Email, Amazon SNS and EventBridge events ([docs](${AWS_EVENTS}))`, `Email. Microsoft suggests Logic Apps or a monitored mailbox to start a workflow ([docs](${AZ_ANOMALY}))`, `Email and Pub/Sub ([docs](${GC_ANOMALY}))`],
+            ['Anomaly alerts out', `Daily or weekly summaries by email. Individual alerts need an Amazon SNS topic ([docs](${AWS_START})). EventBridge events can start a workflow ([docs](${AWS_EVENTS}))`, `Email. Microsoft suggests Logic Apps or a monitored mailbox to start a workflow ([docs](${AZ_ANOMALY}))`, `Email and Pub/Sub ([docs](${GC_ANOMALY}))`],
             ['Cause detail in the alert', 'Service, account, region and usage type', 'Top resource group changes', 'Top services, regions and SKUs'],
-            ['Who changed what', 'CloudTrail', `Resource Graph change records, including who made the change ([docs](${AZ_CHANGES}))`, `Admin Activity audit logs, which are always written ([docs](${GC_AUDIT}))`],
-            ['Watch out for', 'Third-party Marketplace charges are mostly excluded, so use a budget for those', 'Rules exist per subscription, up to five each, and depend on the creator keeping access', 'Notifications cannot be limited to some projects'],
+            ['Who changed what', 'CloudTrail', `Resource Graph change records, which usually name who made the change ([docs](${AZ_CHANGES}))`, `Admin Activity audit logs, which are always written ([docs](${GC_AUDIT}))`],
+            ['Watch out for', 'Third-party Marketplace charges are mostly excluded, so use a budget for those', 'Rules exist per subscription, up to five each, and depend on the creator keeping access. Alerts are not available in Azure Government','Notifications cannot be limited to some projects'],
           ],
         },
         {
@@ -557,7 +562,7 @@ export const cloudCostAnomalyInvestigationRemediationAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: `Native controls can help. AWS Budgets can apply restrictive policies, or stop chosen EC2 and RDS instances, automatically or after approval. For AI cost budgets, it can also block new Amazon Bedrock requests at the limit ([AWS docs](${AWS_ACTIONS})). Keep the automatic mode for places where a sudden stop is acceptable.`,
+          text: `Native controls can help. AWS Budgets can apply restrictive policies, or stop chosen EC2 and RDS instances, automatically or after approval. A management account can apply a service control policy to another account, but it cannot stop that account’s instances this way. For AI cost budgets, AWS Budgets can also block new Amazon Bedrock requests at the limit ([AWS docs](${AWS_ACTIONS})). Keep the automatic mode for places where a sudden stop is acceptable.`,
         },
       ],
     },
@@ -575,12 +580,12 @@ export const cloudCostAnomalyInvestigationRemediationAutomation: BlogArticle = {
           rows: [
             ['Mean time to detect', 'Average of (alert time − time the cost began)', 'Partly fixed by billing delay. Usage alerts shorten it'],
             ['Mean time to investigate', 'Average of (cause recorded − alert time)', 'A long time points to scattered evidence'],
-            ['Mean time to resolve', 'Average of (verified − alert time)', 'Show the median and the oldest open case too'],
+            ['Mean time to resolve', 'Average of (verified − alert time)', 'Includes the fixed wait for verification, so also report alert to change made. Show the median and the oldest open case'],
             ['Owner assignment rate', 'Cases with an accepted owner ÷ all cases', 'Improve this first'],
             ['Actionable rate', 'Cases that needed a change ÷ all cases', 'If low, tune thresholds or add known events'],
             ['False-positive rate', 'Cases dismissed as not real ÷ all cases', 'Keep expected growth separate. That alert was correct'],
             ['Recurring anomaly rate', 'Cases with a cause seen before ÷ all cases', 'Shows fixes that treated the symptom'],
-            ['Verification rate', 'Changes with all three checks ÷ changes made', 'The gap is work you only believe is finished'],
+            ['Verification rate', 'Changes that passed all three checks ÷ changes old enough to have had them', 'The gap is work you only believe is finished'],
             ['Estimated financial impact', 'Actual − expected cost, for confirmed cases', 'An estimate. Report avoided cost separately, with its assumptions'],
             ['Human approval rate', 'Changes approved by a person ÷ all changes', 'Lower is not a goal. Read it with failures and rollbacks'],
           ],

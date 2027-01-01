@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="2744" viewBox="0 0 400 2744" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+  <style>
+    .t { font-size: 22px; font-weight: 700; fill: #1C1A1A }
+    .k { font-size: 17px; font-weight: 700; fill: #4D4A4A }
+    .d { font-size: 19px; fill: #1C1A1A }
+    .f { font-size: 18px; font-weight: 700; fill: #C93431 }
+    .n { font-size: 18px; font-weight: 700; fill: #FFFFFF; text-anchor: middle }
+    .auto { fill: #F4F4F4; stroke: #E2E2E2; stroke-width: 2 }
+    .person { fill: #E7F4ED; stroke: #1F7A4D; stroke-width: 2 }
+    .box { fill: #FFFFFF; stroke: #E0423F; stroke-width: 1.5 }
+    .ex { fill: #FCECEB; stroke: #E0423F; stroke-width: 2 }
+  </style>
+  <defs>
+    <g id="down"><path d="M 0 2 V 15" stroke="#4D4A4A" stroke-width="3"/><path d="M -7 13 L 0 25 L 7 13 z" fill="#4D4A4A"/></g>
+    <g id="auto"><rect class="auto" width="376" height="176" rx="12"/><circle cx="30" cy="36" r="17" fill="#1C1A1A"/><rect class="box" x="10" y="104" width="356" height="60" rx="8"/></g>
+    <g id="person"><rect class="person" width="376" height="176" rx="12"/><circle cx="30" cy="36" r="17" fill="#1F7A4D"/><rect class="box" x="10" y="104" width="356" height="60" rx="8"/></g>
+  </defs>
+  <rect width="400" height="2744" fill="#FFFFFF"/>
+  <text x="12" y="38" font-size="22" font-weight="700" fill="#1C1A1A" font-family="'Playfair Display', Georgia, 'Times New Roman', serif">From Cost Alert to Verified Fix</text>
+  <text x="12" y="74" font-size="18" fill="#4D4A4A">White boxes show the exceptions.</text>
+
+  <g transform="translate(12 100)">
+    <use href="#auto"/><text class="n" x="30" y="42">1</text>
+    <text class="t" x="58" y="36">Cloud cost data</text><text class="k" x="58" y="60">Automated</text>
+    <text class="d" x="16" y="90">By service, account, region, tag</text>
+    <text class="f" x="22" y="128">Late or missing data</text><text class="d" x="22" y="152">Hold the verdict</text>
+  </g>
+  <use href="#down" x="42" y="276"/>
+
+  <g transform="translate(12 304)">
+    <use href="#auto"/><text class="n" x="30" y="42">2</text>
+    <text class="t" x="58" y="36">Anomaly detection</text><text class="k" x="58" y="60">Rules and models</text>
+    <text class="d" x="16" y="90">Actual cost vs. expected range</text>
+    <text class="f" x="22" y="128">Data looks wrong</text><text class="d" x="22" y="152">Check provider status</text>
+  </g>
+  <use href="#down" x="42" y="480"/>
+
+  <g transform="translate(12 508)">
+    <use href="#auto"/><text class="n" x="30" y="42">3</text>
+    <text class="t" x="58" y="36">Alert normalization</text><text class="k" x="58" y="60">Automated</text>
+    <text class="d" x="16" y="90">One case for related alerts</text>
+    <text class="f" x="22" y="128">Repeat alert</text><text class="d" x="22" y="152">Join the open case</text>
+  </g>
+  <use href="#down" x="42" y="684"/>
+
+  <g transform="translate(12 712)">
+    <rect width="376" height="176" rx="12" fill="#1C1A1A"/><circle cx="30" cy="36" r="17" fill="#FFFFFF"/>
+    <rect class="box" x="10" y="104" width="356" height="60" rx="8"/>
+    <text class="n" x="30" y="42" style="fill:#1C1A1A">4</text>
+    <text class="t" x="58" y="36" style="fill:#FFFFFF">Root-cause investigation</text><text class="k" x="58" y="60" style="fill:#FFFFFF">Rules and AI</text>
+    <text class="d" x="16" y="90" style="fill:#FFFFFF">More usage, or a higher rate?</text>
+    <text class="f" x="22" y="128">Possible compromise</text><text class="d" x="22" y="152">Security team now</text>
+  </g>
+  <use href="#down" x="42" y="888"/>
+
+  <g transform="translate(12 916)">
+    <use href="#auto"/><text class="n" x="30" y="42">5</text>
+    <text class="t" x="58" y="36">Impact assessment</text><text class="k" x="58" y="60">By rules</text>
+    <text class="d" x="16" y="90">Daily excess, and what it affects</text>
+    <text class="f" x="22" y="128">Expected growth</text><text class="d" x="22" y="152">Record it, update the forecast</text>
+  </g>
+  <use href="#down" x="42" y="1092"/>
+
+  <g transform="translate(12 1120)">
+    <use href="#auto"/><text class="n" x="30" y="42">6</text>
+    <text class="t" x="58" y="36">Ownership assignment</text><text class="k" x="58" y="60">Automated</text>
+    <text class="d" x="16" y="90">Tag, catalog, account, audit log</text>
+    <text class="f" x="22" y="128">No owner found</text><text class="d" x="22" y="152">A named default takes it</text>
+  </g>
+  <use href="#down" x="42" y="1296"/>
+
+  <g transform="translate(12 1324)">
+    <use href="#person"/><text class="n" x="30" y="42">7</text>
+    <text class="t" x="58" y="36">Remediation approval</text><text class="k" x="58" y="60" style="fill:#1F7A4D">Person approves</text>
+    <text class="d" x="16" y="90">Exact change, risk and rollback</text>
+    <text class="f" x="22" y="128">No reply</text><text class="d" x="22" y="152">Escalate, never auto-approve</text>
+  </g>
+  <use href="#down" x="42" y="1500"/>
+
+  <g transform="translate(12 1528)">
+    <use href="#auto"/><text class="n" x="30" y="42">8</text>
+    <text class="t" x="58" y="36">Controlled action</text><text class="k" x="58" y="60">Automated within limits</text>
+    <text class="d" x="16" y="90">Recheck, save settings, change</text>
+    <text class="f" x="22" y="128">Failed or partial change</text><text class="d" x="22" y="152">Stop and roll back</text>
+  </g>
+  <use href="#down" x="42" y="1704"/>
+
+  <g transform="translate(12 1732)">
+    <use href="#person"/><text class="n" x="30" y="42">9</text>
+    <text class="t" x="58" y="36">Verification</text><text class="k" x="58" y="60" style="fill:#1F7A4D">Checks and owner</text>
+    <text class="d" x="16" y="90">Usage, service health, the bill</text>
+    <text class="f" x="22" y="128">Spending still high</text><text class="d" x="22" y="152">Reopen the case</text>
+  </g>
+  <use href="#down" x="42" y="1908"/>
+
+  <g transform="translate(12 1936)">
+    <rect width="376" height="106" rx="12" fill="#1F7A4D"/><circle cx="30" cy="36" r="17" fill="#FFFFFF"/>
+    <text class="n" x="30" y="42" style="fill:#1F7A4D">10</text>
+    <text class="t" x="58" y="42" style="fill:#FFFFFF">Reporting</text>
+    <text class="d" x="16" y="84" style="fill:#FFFFFF">Cause, approval, action, proof</text>
+  </g>
+
+  <text x="12" y="2080" font-size="18" font-weight="700" fill="#C93431">EXCEPTION PATH</text>
+  <g transform="translate(12 2094)"><rect class="ex" width="376" height="64" rx="10"/><text class="f" x="16" y="27" style="fill:#1C1A1A">Wrong billing data</text><text class="d" x="16" y="51">Change nothing until fixed</text></g>
+  <g transform="translate(12 2168)"><rect class="ex" width="376" height="64" rx="10"/><text class="f" x="16" y="27" style="fill:#1C1A1A">Expected growth</text><text class="d" x="16" y="51">Close with a reason</text></g>
+  <g transform="translate(12 2242)"><rect class="ex" width="376" height="64" rx="10"/><text class="f" x="16" y="27" style="fill:#1C1A1A">Missing owner</text><text class="d" x="16" y="51">Default owner, then fix tags</text></g>
+  <g transform="translate(12 2316)"><rect class="ex" width="376" height="64" rx="10"/><text class="f" x="16" y="27" style="fill:#1C1A1A">Possible compromise</text><text class="d" x="16" y="51">Keep evidence, call security</text></g>
+  <g transform="translate(12 2390)"><rect class="ex" width="376" height="64" rx="10"/><text class="f" x="16" y="27" style="fill:#1C1A1A">Risky change</text><text class="d" x="16" y="51">Owner plus change process</text></g>
+  <g transform="translate(12 2464)"><rect class="ex" width="376" height="64" rx="10"/><text class="f" x="16" y="27" style="fill:#1C1A1A">Failed verification</text><text class="d" x="16" y="51">Return to the cause, step 4</text></g>
+
+  <rect x="12" y="2546" width="376" height="74" rx="12" fill="#1C1A1A"/>
+  <g font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle"><text x="200" y="2577">An alert is not a cause</text><text x="200" y="2604">“Changed” is not verified</text></g>
+
+  <g font-size="17" fill="#1C1A1A">
+    <rect class="auto" x="12" y="2640" width="20" height="20" rx="4"/><text x="42" y="2656">Rules and data</text>
+    <rect class="person" x="212" y="2640" width="20" height="20" rx="4"/><text x="242" y="2656">People</text>
+    <rect x="12" y="2670" width="20" height="20" rx="4" fill="#1C1A1A"/><text x="42" y="2686">AI may assist</text>
+  </g>
+  <text x="12" y="2724" font-size="17" font-weight="700" fill="#1C1A1A">Clickmasters AI Automation</text>
+</svg>
