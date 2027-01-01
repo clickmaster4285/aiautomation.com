@@ -266,6 +266,13 @@ export const aiAutomation: ServiceContent = {
           ],
         },
         {
+          title: 'Lead nurturing',
+          columns: [
+            'People who are not ready to buy get a short series tied to what they asked about. A reply, a price-page visit or a new inquiry alerts sales and pauses the series',
+            'What each series says, how often it sends and when to stop',
+          ],
+        },
+        {
           title: 'Segmentation',
           columns: [
             'Rules group contacts by what they bought, asked or did, and update the groups daily',
@@ -293,6 +300,36 @@ export const aiAutomation: ServiceContent = {
         '• **It cannot fix a weak offer.** AI marketing automation sends the message you have, more often and faster.\n• **Scores need history.** With few past sales, simple rules beat a predictive lead score.\n• **Attribution is a guide.** Blocked cookies, phone calls and word of mouth leave gaps, so treat reports as evidence, not proof.\n• **Permission still applies.** Consent and opt-out rules differ by country, and every workflow checks them before sending.',
         'Agree the measures first: time to first reply, the share of leads that become meetings, unsubscribes and the sales that follow. Opens alone say little.',
         'To go deeper, see our product page on [AI marketing automation](/products/ai-marketing-automation), the [marketing automation workflows](/solutions/marketing-automation) we set up, or how [sales and marketing automation differ](/blog/sales-automation-vs-marketing-automation). Firms that sell advice work differently, with long decisions and partner approval; we cover that under [marketing for professional services firms](/industries/ai-automation-for-professional-services#ai-marketing-automation-for-firms-that-sell-expertise).',
+      ],
+    },
+
+    // Points and threshold are our own illustration, not a benchmark.
+    {
+      type: 'grid',
+      eyebrow: 'Lead scoring example',
+      tone: 'paper',
+      heading: 'Example: A Lead Score Your Sales Team Can Check',
+      subheading:
+        'Start with a score anyone can work out by hand. In this invented example for the same training company, seven points or more goes to a salesperson that day, and the rest join a nurture series.',
+      columns: ['Signal', 'Points', 'Where it comes from'],
+      items: [
+        { title: 'Group of ten or more', columns: ['+7, enough by itself', 'AI reads it from the message, or the form asks'] },
+        { title: 'Group of five to nine', columns: ['+3', 'The same'] },
+        { title: 'Wants dates within three months', columns: ['+3', 'AI reads it from the message'] },
+        { title: 'Uses a company email address', columns: ['+1', 'A rule checks the domain'] },
+        { title: 'Viewed the price page twice', columns: ['+2', 'Website tracking, where the visitor has agreed to it'] },
+        { title: 'Asks for a job or sells a service', columns: ['Not scored', 'AI flags it, and a person confirms before it leaves the list'] },
+      ],
+    },
+    {
+      type: 'text',
+      eyebrow: 'Build order',
+      tone: 'ink',
+      heading: 'The Order We Build Marketing Workflows In',
+      content: [
+        'AI marketing automation usually disappoints when the sending is built first and the data is fixed later. We work the other way round:',
+        '1. **Agree the words.** Marketing and sales write down what counts as a lead, a good lead and a customer.\n2. **Fix the contact record.** Duplicates are merged, and each contact has a source and a consent status.\n3. **Connect one path.** One form, one CRM and one reply, from inquiry to salesperson.\n4. **Add AI where people read or write.** It sorts inquiries and drafts replies, and a person approves each draft at first.\n5. **Test the awkward cases.** A duplicate, an unsubscribed contact, an empty form and a reply that arrives mid-series.\n6. **Compare, then extend.** We set the new figures beside the old ones before adding the next campaign.',
+        'Each quarter, compare the scores with real sales. If low scores buy as often as high ones, change the points. For reports, we usually keep two sources on each deal: the first shows what made people aware of you, and the last shows what made them act. When the two disagree, that is useful, not an error.',
       ],
     },
 
