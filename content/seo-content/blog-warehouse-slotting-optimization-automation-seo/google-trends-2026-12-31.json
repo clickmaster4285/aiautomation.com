@@ -1,0 +1,365 @@
+{
+ "fetched": "2026-12-31T11:13:32.406Z",
+ "geo": "US",
+ "time": "today 5-y",
+ "groups": [
+  {
+   "terms": [
+    "warehouse slotting",
+    "slotting optimization",
+    "warehouse slotting optimization",
+    "dynamic slotting",
+    "warehouse slotting software"
+   ],
+   "results": [
+    {
+     "term": "warehouse slotting",
+     "avg5y": 6.1,
+     "avg52w": 19.1,
+     "weeksNonZero": 25,
+     "weeks": 262
+    },
+    {
+     "term": "slotting optimization",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "term": "warehouse slotting optimization",
+     "avg5y": 0,
+     "avg52w": 0.1,
+     "weeksNonZero": 1,
+     "weeks": 262
+    },
+    {
+     "term": "dynamic slotting",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "term": "warehouse slotting software",
+     "avg5y": 0,
+     "avg52w": 0.1,
+     "weeksNonZero": 1,
+     "weeks": 262
+    }
+   ]
+  },
+  {
+   "terms": [
+    "warehouse slotting",
+    "warehouse slotting automation",
+    "automated warehouse slotting",
+    "warehouse re-slotting",
+    "reslotting"
+   ],
+   "results": [
+    {
+     "term": "warehouse slotting",
+     "avg5y": 6.1,
+     "avg52w": 19.3,
+     "weeksNonZero": 25,
+     "weeks": 262
+    },
+    {
+     "term": "warehouse slotting automation",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "term": "automated warehouse slotting",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "term": "warehouse re-slotting",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "term": "reslotting",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    }
+   ]
+  },
+  {
+   "terms": [
+    "warehouse slotting",
+    "inventory slotting",
+    "sku slotting",
+    "slotting analysis",
+    "wms slotting"
+   ],
+   "results": [
+    {
+     "term": "warehouse slotting",
+     "avg5y": 6.1,
+     "avg52w": 19.1,
+     "weeksNonZero": 25,
+     "weeks": 262
+    },
+    {
+     "term": "inventory slotting",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "term": "sku slotting",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "term": "slotting analysis",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "term": "wms slotting",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    }
+   ]
+  },
+  {
+   "terms": [
+    "warehouse slotting",
+    "warehouse location optimization",
+    "warehouse layout optimization",
+    "pick path optimization",
+    "warehouse optimization"
+   ],
+   "results": [
+    {
+     "term": "warehouse slotting",
+     "avg5y": 1,
+     "avg52w": 3.1,
+     "weeksNonZero": 25,
+     "weeks": 262
+    },
+    {
+     "term": "warehouse location optimization",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 1,
+     "weeks": 262
+    },
+    {
+     "term": "warehouse layout optimization",
+     "avg5y": 0,
+     "avg52w": 0.1,
+     "weeksNonZero": 2,
+     "weeks": 262
+    },
+    {
+     "term": "pick path optimization",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "term": "warehouse optimization",
+     "avg5y": 10.8,
+     "avg52w": 36.4,
+     "weeksNonZero": 100,
+     "weeks": 262
+    }
+   ]
+  },
+  {
+   "terms": [
+    "warehouse slotting",
+    "slotting strategy",
+    "pick face",
+    "forward pick area",
+    "golden zone warehouse"
+   ],
+   "results": [
+    {
+     "term": "warehouse slotting",
+     "avg5y": 0.3,
+     "avg52w": 1,
+     "weeksNonZero": 24,
+     "weeks": 262
+    },
+    {
+     "term": "slotting strategy",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "term": "pick face",
+     "avg5y": 37.2,
+     "avg52w": 64.5,
+     "weeksNonZero": 262,
+     "weeks": 262
+    },
+    {
+     "term": "forward pick area",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 1,
+     "weeks": 262
+    },
+    {
+     "term": "golden zone warehouse",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    }
+   ]
+  },
+  {
+   "terms": [
+    "warehouse slotting",
+    "warehouse replenishment",
+    "abc analysis warehouse",
+    "cube utilization",
+    "warehouse product placement"
+   ],
+   "results": [
+    {
+     "term": "warehouse slotting",
+     "avg5y": 6.1,
+     "avg52w": 19.3,
+     "weeksNonZero": 25,
+     "weeks": 262
+    },
+    {
+     "term": "warehouse replenishment",
+     "avg5y": 1.8,
+     "avg52w": 7.3,
+     "weeksNonZero": 10,
+     "weeks": 262
+    },
+    {
+     "term": "abc analysis warehouse",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "term": "cube utilization",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "term": "warehouse product placement",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    }
+   ]
+  }
+ ],
+ "related": {
+  "warehouse slotting": {
+   "top": [
+    "slotting in warehouse (100)",
+    "slotting meaning in warehouse (19)",
+    "what does slotting mean in a warehouse (17)"
+   ],
+   "rising": [
+    "slotting meaning in warehouse (+200%)",
+    "what does slotting mean in a warehouse (+140%)",
+    "slotting in warehouse (+80%)"
+   ]
+  },
+  "slotting optimization": {
+   "top": [],
+   "rising": []
+  },
+  "dynamic slotting": {
+   "top": [],
+   "rising": []
+  },
+  "slotting": {
+   "top": [
+    "what is slotting (100)",
+    "slotting warehouse (80)",
+    "slotting fees (75)",
+    "slotting machine (63)",
+    "slotting in warehouse (44)",
+    "slotting cutter (37)",
+    "slotting meaning (35)",
+    "slotting fee (34)",
+    "slotting allowance (29)",
+    "slotting allowances (27)",
+    "slotting definition (21)",
+    "what does slotting mean (19)",
+    "slotting strategy (17)",
+    "slotting analysis (12)",
+    "gacor slotting (2)",
+    "sinar slotting (1)"
+   ],
+   "rising": [
+    "gacor slotting (Breakout)",
+    "sinar slotting (Breakout)",
+    "slotting in warehouse (+180%)",
+    "slotting meaning (+120%)",
+    "slotting analysis (+70%)",
+    "slotting strategy (+60%)",
+    "what is slotting (+60%)",
+    "what does slotting mean (+60%)",
+    "slotting warehouse (+40%)"
+   ]
+  },
+  "warehouse optimization": {
+   "top": [
+    "warehouse optimization software (100)",
+    "warehouse location optimization (44)",
+    "warehouse layout optimization (38)",
+    "warehouse optimization techniques (31)",
+    "warehouse optimization consulting (28)"
+   ],
+   "rising": [
+    "warehouse location optimization (+150%)"
+   ]
+  },
+  "pick face": {
+   "top": [
+    "why do i pick my face (100)",
+    "how to pick glasses for your face (49)",
+    "about face cherry pick (23)",
+    "how to pick glasses for face shape (22)",
+    "north face pick up in store (18)",
+    "about face cherry pick wicked apple (3)",
+    "about face cherry pick lip color butter (3)"
+   ],
+   "rising": [
+    "about face cherry pick (Breakout)",
+    "about face cherry pick wicked apple (Breakout)",
+    "about face cherry pick lip color butter (Breakout)",
+    "why do i pick my face (+50%)"
+   ]
+  }
+ }
+}

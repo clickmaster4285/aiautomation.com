@@ -1,0 +1,336 @@
+{
+ "fetched": "2026-12-31T12:27:36.854Z",
+ "geo": "US",
+ "time": "today 5-y",
+ "groups": [
+  {
+   "terms": [
+    "dock scheduling",
+    "dock appointment",
+    "dock appointment scheduling",
+    "dock scheduling software",
+    "warehouse appointment scheduling"
+   ],
+   "results": [
+    {
+     "term": "dock scheduling",
+     "avg5y": 5,
+     "avg52w": 20.6,
+     "weeksNonZero": 33,
+     "weeks": 262
+    },
+    {
+     "term": "dock appointment",
+     "avg5y": 3.8,
+     "avg52w": 17.9,
+     "weeksNonZero": 30,
+     "weeks": 262
+    },
+    {
+     "term": "dock appointment scheduling",
+     "avg5y": 0.3,
+     "avg52w": 1.7,
+     "weeksNonZero": 4,
+     "weeks": 262
+    },
+    {
+     "term": "dock scheduling software",
+     "avg5y": 0.1,
+     "avg52w": 0.6,
+     "weeksNonZero": 1,
+     "weeks": 262
+    },
+    {
+     "term": "warehouse appointment scheduling",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    }
+   ]
+  },
+  {
+   "terms": [
+    "dock scheduling",
+    "dock appointment automation",
+    "dock scheduling automation",
+    "dock appointment management",
+    "dock management"
+   ],
+   "results": [
+    {
+     "term": "dock scheduling",
+     "avg5y": 1.2,
+     "avg52w": 5,
+     "weeksNonZero": 33,
+     "weeks": 262
+    },
+    {
+     "term": "dock appointment automation",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "term": "dock scheduling automation",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "term": "dock appointment management",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "term": "dock management",
+     "avg5y": 14.3,
+     "avg52w": 42,
+     "weeksNonZero": 178,
+     "weeks": 262
+    }
+   ]
+  },
+  {
+   "terms": [
+    "dock scheduling",
+    "delivery appointment",
+    "missed delivery appointment",
+    "carrier appointment scheduling",
+    "inbound scheduling"
+   ],
+   "results": [
+    {
+     "term": "dock scheduling",
+     "avg5y": 1.2,
+     "avg52w": 4.9,
+     "weeksNonZero": 33,
+     "weeks": 262
+    },
+    {
+     "term": "delivery appointment",
+     "avg5y": 27.1,
+     "avg52w": 55.5,
+     "weeksNonZero": 262,
+     "weeks": 262
+    },
+    {
+     "term": "missed delivery appointment",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "term": "carrier appointment scheduling",
+     "avg5y": 0.1,
+     "avg52w": 0.4,
+     "weeksNonZero": 3,
+     "weeks": 262
+    },
+    {
+     "term": "inbound scheduling",
+     "avg5y": 0.1,
+     "avg52w": 0.3,
+     "weeksNonZero": 6,
+     "weeks": 262
+    }
+   ]
+  },
+  {
+   "terms": [
+    "dock scheduling",
+    "yard management system",
+    "dock management system",
+    "truck detention",
+    "detention time trucking"
+   ],
+   "results": [
+    {
+     "term": "dock scheduling",
+     "avg5y": 4.8,
+     "avg52w": 19.9,
+     "weeksNonZero": 33,
+     "weeks": 262
+    },
+    {
+     "term": "yard management system",
+     "avg5y": 6.6,
+     "avg52w": 21.8,
+     "weeksNonZero": 50,
+     "weeks": 262
+    },
+    {
+     "term": "dock management system",
+     "avg5y": 2.4,
+     "avg52w": 11.3,
+     "weeksNonZero": 20,
+     "weeks": 262
+    },
+    {
+     "term": "truck detention",
+     "avg5y": 8,
+     "avg52w": 25.5,
+     "weeksNonZero": 58,
+     "weeks": 262
+    },
+    {
+     "term": "detention time trucking",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    }
+   ]
+  },
+  {
+   "terms": [
+    "dock scheduling",
+    "dock door scheduling",
+    "dock capacity",
+    "dock utilization",
+    "receiving appointment"
+   ],
+   "results": [
+    {
+     "term": "dock scheduling",
+     "avg5y": 1.1,
+     "avg52w": 4.5,
+     "weeksNonZero": 33,
+     "weeks": 262
+    },
+    {
+     "term": "dock door scheduling",
+     "avg5y": 0.1,
+     "avg52w": 0.3,
+     "weeksNonZero": 3,
+     "weeks": 262
+    },
+    {
+     "term": "dock capacity",
+     "avg5y": 9.4,
+     "avg52w": 24.9,
+     "weeksNonZero": 181,
+     "weeks": 262
+    },
+    {
+     "term": "dock utilization",
+     "avg5y": 0,
+     "avg52w": 0,
+     "weeksNonZero": 0,
+     "weeks": 262
+    },
+    {
+     "term": "receiving appointment",
+     "avg5y": 5.9,
+     "avg52w": 12.9,
+     "weeksNonZero": 161,
+     "weeks": 262
+    }
+   ]
+  },
+  {
+   "terms": [
+    "dock scheduling",
+    "opendock",
+    "datadocks",
+    "c3 reservations",
+    "freight appointment"
+   ],
+   "results": [
+    {
+     "term": "dock scheduling",
+     "avg5y": 5,
+     "avg52w": 20.6,
+     "weeksNonZero": 33,
+     "weeks": 262
+    },
+    {
+     "term": "opendock",
+     "avg5y": 44.2,
+     "avg52w": 59.9,
+     "weeksNonZero": 243,
+     "weeks": 262
+    },
+    {
+     "term": "datadocks",
+     "avg5y": 0,
+     "avg52w": 0.1,
+     "weeksNonZero": 2,
+     "weeks": 262
+    },
+    {
+     "term": "c3 reservations",
+     "avg5y": 0.1,
+     "avg52w": 0,
+     "weeksNonZero": 1,
+     "weeks": 262
+    },
+    {
+     "term": "freight appointment",
+     "avg5y": 7.9,
+     "avg52w": 26.6,
+     "weeksNonZero": 54,
+     "weeks": 262
+    }
+   ]
+  }
+ ],
+ "related": {
+  "dock scheduling": {
+   "top": [
+    "dock scheduling software (100)",
+    "open dock scheduling (99)",
+    "dock appointment scheduling (88)",
+    "dock scheduling system (47)",
+    "dock door scheduling (32)",
+    "dock appointment scheduling software (24)",
+    "sap ewm dock appointment scheduling (5)"
+   ],
+   "rising": [
+    "open dock scheduling (+80%)",
+    "dock scheduling system (+70%)"
+   ]
+  },
+  "dock appointment": {
+   "top": [
+    "dock appointment scheduling (100)",
+    "dock appointment scheduling software (27)",
+    "sap ewm dock appointment scheduling (6)"
+   ],
+   "rising": []
+  },
+  "dock scheduling software": {
+   "top": [
+    "dock appointment scheduling software (100)"
+   ],
+   "rising": []
+  },
+  "delivery appointment": {
+   "top": [
+    "delivery appointment scheduled (100)",
+    "delivery appointment scheduled amazon (68)",
+    "what does delivery appointment scheduled mean (22)"
+   ],
+   "rising": [
+    "what does delivery appointment scheduled mean (+900%)",
+    "delivery appointment scheduled amazon (+600%)",
+    "delivery appointment scheduled (+300%)"
+   ]
+  },
+  "detention time trucking": {
+   "top": [],
+   "rising": []
+  },
+  "yard management system": {
+   "top": [
+    "container yard management system (100)"
+   ],
+   "rising": []
+  }
+ }
+}
