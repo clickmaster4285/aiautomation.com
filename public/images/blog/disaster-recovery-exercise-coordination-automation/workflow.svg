@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="2890" viewBox="0 0 960 2890" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+  <style>
+    .t { font-size: 32px; font-weight: 700; fill: #1C1A1A }
+    .d { font-size: 25px; fill: #4D4A4A }
+    .f { font-size: 25px; font-weight: 700; fill: #C93431 }
+    .n { font-size: 28px; font-weight: 700; fill: #FFFFFF; text-anchor: middle }
+    .m { font-size: 25px; font-weight: 700; fill: #FFFFFF; text-anchor: middle }
+    .k { font-size: 23px; font-weight: 700; text-anchor: end }
+    .auto { fill: #F4F4F4; stroke: #E2E2E2; stroke-width: 2 }
+    .person { fill: #E7F4ED; stroke: #1F7A4D; stroke-width: 2 }
+    .ai { fill: #1C1A1A }
+    .fail { fill: #FFFFFF; stroke: #E0423F; stroke-width: 1.5 }
+  </style>
+  <defs>
+    <g id="down"><path d="M 0 0 V 22" stroke="#4D4A4A" stroke-width="3"/><path d="M -8 18 L 0 31 L 8 18 z" fill="#4D4A4A"/></g>
+    <g id="auto"><rect class="auto" width="840" height="166" rx="18"/><circle cx="50" cy="56" r="28" fill="#1C1A1A"/><rect class="fail" x="16" y="108" width="808" height="44" rx="10"/></g>
+    <g id="person"><rect class="person" width="840" height="166" rx="18"/><circle cx="50" cy="56" r="28" fill="#1F7A4D"/><rect class="fail" x="16" y="108" width="808" height="44" rx="10"/></g>
+  </defs>
+  <rect width="960" height="2890" fill="#FFFFFF"/>
+  <text x="60" y="66" font-size="21" font-weight="700" fill="#C93431">DISASTER RECOVERY EXERCISES</text>
+  <text x="60" y="120" font-size="40" font-weight="700" fill="#1C1A1A" font-family="'Playfair Display', Georgia, 'Times New Roman', serif">From Exercise Plan to Proof</text>
+  <text x="60" y="168" font-size="26" fill="#4D4A4A">Red text shows what happens when a step does not go to plan.</text>
+
+  <g transform="translate(60 210)">
+    <use href="#auto"/><text class="n" x="50" y="66">1</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Recovery plan inventory</text>
+    <text class="d" x="100" y="86">Services, owners, dependencies, last exercise</text>
+    <text class="f" x="100" y="139">Owner or system changed: review the plan</text>
+  </g>
+  <use href="#down" x="110" y="379"/>
+
+  <g transform="translate(60 412)">
+    <use href="#auto"/><text class="n" x="50" y="66">2</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Exercise scheduling</text>
+    <text class="d" x="100" y="86">Dates from your policy, risk and calendars</text>
+    <text class="f" x="100" y="139">Key person away: alternate, or a new date</text>
+  </g>
+  <use href="#down" x="110" y="581"/>
+
+  <g transform="translate(60 614)">
+    <use href="#person"/><text class="n" x="50" y="66">3</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">PERSON DECIDES</text>
+    <text class="t" x="100" y="48">Objective definition</text>
+    <text class="d" x="100" y="86">What is tested, the target and the proof</text>
+    <text class="f" x="100" y="139">Cannot be measured: rewrite it</text>
+  </g>
+  <use href="#down" x="110" y="783"/>
+
+  <g transform="translate(60 816)">
+    <rect class="ai" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#FFFFFF"/><text class="n" x="50" y="66" style="fill:#1C1A1A">4</text>
+    <text class="k" x="816" y="44" fill="#FFFFFF">AI MAY DRAFT</text>
+    <text class="t" x="100" y="48" style="fill:#FFFFFF">Scenario preparation</text>
+    <text class="d" x="100" y="86" style="fill:#FFFFFF">Scope, event, materials and safety limits</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Touches production: separate approval</text>
+  </g>
+  <use href="#down" x="110" y="985"/>
+
+  <g transform="translate(60 1018)">
+    <use href="#auto"/><text class="n" x="50" y="66">5</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Participant coordination</text>
+    <text class="d" x="100" y="86">Invitations, roles, alternates, confirmations</text>
+    <text class="f" x="100" y="139">No reply: remind, then escalate</text>
+  </g>
+  <use href="#down" x="110" y="1187"/>
+
+  <g transform="translate(60 1220)">
+    <use href="#person"/><text class="n" x="50" y="66">6</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">PERSON SAYS GO</text>
+    <text class="t" x="100" y="48">Prerequisite validation</text>
+    <text class="d" x="100" y="86">Access, environment, contacts and safety</text>
+    <text class="f" x="100" y="139">Anything critical missing: postpone</text>
+  </g>
+  <use href="#down" x="110" y="1389"/>
+
+  <g transform="translate(60 1422)">
+    <use href="#person"/><text class="n" x="50" y="66">7</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">PEOPLE RECOVER</text>
+    <text class="t" x="100" y="48">Exercise execution</text>
+    <text class="d" x="100" y="86">The team acts, the workflow keeps the time</text>
+    <text class="f" x="100" y="139">Safety limit reached: stop the exercise</text>
+  </g>
+  <use href="#down" x="110" y="1591"/>
+
+  <g transform="translate(60 1624)">
+    <use href="#auto"/><text class="n" x="50" y="66">8</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Evidence collection</text>
+    <text class="d" x="100" y="86">Logs, timings, decisions and observations</text>
+    <text class="f" x="100" y="139">Step without proof: mark it unproven</text>
+  </g>
+  <use href="#down" x="110" y="1793"/>
+
+  <g transform="translate(60 1826)">
+    <use href="#person"/><text class="n" x="50" y="66">9</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">EVALUATOR</text>
+    <text class="t" x="100" y="48">Results evaluation</text>
+    <text class="d" x="100" y="86">Observed results against each objective</text>
+    <text class="f" x="100" y="139">Unclear result: never count it as passed</text>
+  </g>
+  <use href="#down" x="110" y="1995"/>
+
+  <g transform="translate(60 2028)">
+    <use href="#auto"/><text class="m" x="50" y="65">10</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Corrective action assignment</text>
+    <text class="d" x="100" y="86">Finding, owner, due date and required proof</text>
+    <text class="f" x="100" y="139">Overdue: escalate to the risk owner</text>
+  </g>
+  <use href="#down" x="110" y="2197"/>
+
+  <g transform="translate(60 2230)">
+    <use href="#person"/><text class="m" x="50" y="65">11</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">REVIEWER</text>
+    <text class="t" x="100" y="48">Verification and retest</text>
+    <text class="d" x="100" y="86">Someone other than the owner checks the proof</text>
+    <text class="f" x="100" y="139">Still failing: reopen the finding</text>
+  </g>
+  <use href="#down" x="110" y="2399"/>
+
+  <g transform="translate(60 2432)">
+    <rect width="840" height="110" rx="18" fill="#1F7A4D"/>
+    <circle cx="50" cy="55" r="28" fill="#FFFFFF"/><text class="m" x="50" y="64" style="fill:#1F7A4D">12</text>
+    <text class="t" x="100" y="48" style="fill:#FFFFFF">Readiness reporting</text>
+    <text class="d" x="100" y="86" style="fill:#FFFFFF">What was proven, what was not, what is open</text>
+  </g>
+
+  <rect x="60" y="2580" width="840" height="110" rx="18" fill="#1C1A1A"/>
+  <text x="480" y="2628" font-size="31" font-weight="700" fill="#FFFFFF" text-anchor="middle">Update the plan, then return to step 1</text>
+  <text x="480" y="2668" font-size="31" font-weight="700" fill="#FFFFFF" text-anchor="middle">“Held” is not “ready”</text>
+
+  <g font-size="23" fill="#1C1A1A">
+    <rect class="auto" x="60" y="2728" width="30" height="30" rx="6"/><text x="102" y="2751">Rules and data</text>
+    <rect class="person" x="330" y="2728" width="30" height="30" rx="6"/><text x="372" y="2751">People</text>
+    <rect class="ai" x="520" y="2728" width="30" height="30" rx="6"/><text x="562" y="2751">AI may assist</text>
+  </g>
+  <path d="M 60 2796 H 900" stroke="#E2E2E2" stroke-width="2"/>
+  <text x="60" y="2842" font-size="21" font-weight="700" fill="#1C1A1A">Clickmasters AI Automation</text>
+  <text x="900" y="2842" font-size="21" fill="#4D4A4A" text-anchor="end">clickmastersaiautomation.com</text>
+</svg>
