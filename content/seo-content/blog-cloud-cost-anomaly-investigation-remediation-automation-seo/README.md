@@ -124,7 +124,23 @@ Inbound link opportunities (not made, because the brief says not to change other
 | Share image (og.webp) | Not generated; the site default is used until the image script is run and ogImage is set |
 | Length | About 5,700 words with tables and FAQs, above the 2,800 to 3,500 target. The brief asks for ten stages, four scenarios, ten KPIs, nine mistakes, six phases and eight FAQs |
 
-Open: diagram text is small on phones (960 px wide, like the site's other workflow SVGs). The page shows a text version under it.
+### Audit, 1 Jan 2027
+
+All 32 sources were opened again. Changes:
+
+| Problem | Fix |
+|---|---|
+| Two-threshold advice contradicted itself: requiring both tests also misses a small service growing tenfold | Reason corrected, the trade-off stated, new services judged on amount |
+| Azure detection models usage, so a price-only change may not trigger it (our inference from the doc) | Added to stage 4 |
+| AWS individual alerts need SNS; email is a daily or weekly summary | Integration table |
+| Azure alerts missing in Azure Government; AWS budget actions cannot stop instances in another account; Bedrock logging covers only bedrock-runtime | Added |
+| Time to resolve included the verification wait, and verification rate counted changes too recent to check | KPI table |
+| "Business cycle" undefined; open-month figures are estimates | Verification section |
+| July 2026 alerts stated as fact; the source says customers may have received them | Softened |
+| Azure change records can show "Unspecified" or "System" as the actor; S3 minimum storage periods ignored | Wording corrected, exception added |
+| Diagram text about 7 px on phones | `workflow-mobile.svg`, through the new optional `mobile` field on figures (types.ts, blog page template). Other posts are unchanged |
+
+Still open: build, type check and rendering not run (commands not permitted), share image not generated.
 
 ## 10. Next, when data is available
 
