@@ -8,17 +8,21 @@
 // Angle: the workflow around the report, from trigger to authorized disposition. Not an AS9102 form guide or a software comparison.
 // Boundaries: manufacturing-nonconformance-capa-automation owns failures, engineering-change-order-management-automation owns the
 // change itself, equipment-calibration-management-automation owns gauges, supplier-quality-incident-scar-automation owns SCARs.
-// AS9102C is paywalled and was not read. Statements about it come from SAE, IAQG and customer documents; see README section 6.
+// AS9102C is paywalled and was not read in full. Statements about it come from SAE, IAQG, and the Boeing and L3Harris supplier documents
+// that quote it; those PDFs were read on 1 Jan 2027. See README section 6.
 // Scenario companies, parts and values are fictional and labeled. No links in FAQ answers.
 import type { BlogArticle } from './types';
 
 const SAE = 'https://saemobilus.sae.org/standards/as9102c-aerospace-series-first-article-inspection-requirements';
 const IAQG_CHANGES = 'https://iaqg.org/wp-content/uploads/2019/10/9102_Changes_07112023.pdf';
-const IAQG_ARTICLE = 'https://iaqg.org/wp-content/uploads/2019/10/qp1122standardissues.pdf';
+// Quality Progress (ASQ), Nov 2022, by a member of the 9102 writing team. Hosted by IAQG, and written before Rev C was released.
+const QP_2022 = 'https://iaqg.org/wp-content/uploads/2019/10/qp1122standardissues.pdf';
+const IA9100_NEWS = 'https://iaqg.org/ia-9100/';
+const IA9100_CHANGES = 'https://iaqg.org/wp-content/uploads/2019/10/IA9100-Key-Changes-Clause-View.pdf';
 const IAQG_FAQ = 'https://iaqg.org/wp-content/uploads/2019/10/9102-FAQ.pdf';
 const BOEING = 'https://www.boeingsuppliers.com/content/dam/boeing/boeingsuppliers/boeing-suppliers/portal/doingbiz_redesign/pdf/14_FAI_Planning_Requirements_Rev_A.pdf';
 const LM_RMS = 'https://www.lockheedmartin.com/content/dam/lockheed-martin/eo/documents/suppliers/rms/rms-quality-fai-092026.pdf';
-const LM_MFC = 'https://www.lockheedmartin.com/content/dam/lockheed-martin/eo/documents/suppliers/mfc/mfc-quality-fai-guidebook.pdf';
+const L3HARRIS = 'https://www.l3harris.com/sites/default/files/2024-12/Supplier%20FAI%20Requirement_QA-01.1.1.pdf';
 const FAR_3 = 'https://www.acquisition.gov/far/52.209-3';
 const ITAR = 'https://www.law.cornell.edu/cfr/text/22/120.33';
 const AIAG = 'https://www.aiag.org/training-and-resources/manuals/details/PPAP-4';
@@ -49,7 +53,7 @@ export const firstArticleInspectionApprovalWorkflowAutomation: BlogArticle = {
   category: 'Business Process Automation',
   datePublished: '2027-01-01',
   dateModified: '2027-01-01',
-  readMinutes: 21,
+  readMinutes: 23,
   intro: [
     'The first article report for a new bracket is finished, and all three forms are filled in. Then quality opens the file. The ballooned drawing is revision C, but the order calls for revision D. Characteristic 14 has no result. One gauge was past its calibration date when it was used. The machine is set up and waiting, and nobody is sure who can release the job.',
     'The measuring may have been excellent. The trouble is everything around it: which drawing, whose evidence, which exceptions and whose signature. Software already exists to balloon drawings and fill in forms. This guide covers the rest of the **first article inspection** workflow, from the event that triggers it to a recorded decision that production can rely on.',
@@ -68,7 +72,7 @@ export const firstArticleInspectionApprovalWorkflowAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: `First article inspection (FAI) is a complete, documented check that a part made by the planned production process meets its design requirements. It tests the process through the part. That is why a hand-finished prototype normally does not qualify, and why the article is "not necessarily the first part produced" but comes from the first production run ([Quality Magazine](${QM_2021})).`,
+          text: `First article inspection (FAI) is a complete, documented check that a part made by the planned production process meets its design requirements. It tests the process through the part. The article is "not necessarily the first part produced", but it does come from the first production run ([Quality Magazine](${QM_2021})). Development and prototype parts that are not meant for production use are not part of that run ([IAQG FAQ, 2015](${IAQG_FAQ})).`,
         },
         {
           type: 'p',
@@ -88,7 +92,7 @@ export const firstArticleInspectionApprovalWorkflowAutomation: BlogArticle = {
               caption: 'Where an FAI requirement comes from',
               head: ['Source', 'Typical triggers', 'Who confirms'],
               rows: [
-                ['AS9102, when the contract calls it up', 'First production run. Then an evaluation after a change in design, source, process, tooling, materials or location, or a two-year gap in production', 'Quality'],
+                ['AS9102, when the contract calls it up', 'First production run. Then an evaluation after a change in design, source, process, inspection method, tooling, materials, location or machine program; an event that could harm the process; corrective action on an earlier FAI; or a two-year gap in production', 'A cross-functional team led by quality'],
                 ['Customer requirements', 'Extra triggers, stricter rules, or submission for approval', 'Quality, from the purchase order and quality clauses'],
                 ['Contract or regulation', 'First article approval clauses in US government contracts', 'Contracts and quality'],
                 ['Your own procedure', 'New machine, long gap, repeated defects', 'Quality manager'],
@@ -96,7 +100,7 @@ export const firstArticleInspectionApprovalWorkflowAutomation: BlogArticle = {
             },
             {
               type: 'p',
-              text: `The production gap shows why a single rule is not enough. Boeing’s supplier guidance describes a written evaluation that leads to a full FAI, a partial one or a recorded decision that none is needed ([Boeing](${BOEING})). Lockheed Martin’s Rotary and Mission Systems guidelines remove that choice and require a new full FAI after two years ([Lockheed Martin RMS](${LM_RMS})).`,
+              text: `The production gap shows why a single rule is not enough. Boeing’s supplier guidance, which quotes AS9102C, describes a documented evaluation of the characteristics that may be affected. It leads to a full FAI, a partial one or a recorded decision that none is needed ([Boeing](${BOEING})). Lockheed Martin’s Rotary and Mission Systems guidelines remove that choice and require a new full FAI after two years ([Lockheed Martin RMS](${LM_RMS})).`,
             },
           ],
         },
@@ -123,7 +127,7 @@ export const firstArticleInspectionApprovalWorkflowAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'FAI does not replace the other rows either. Later lots still need their normal inspection. A failed characteristic goes to your [nonconformance and CAPA workflow](/blog/manufacturing-nonconformance-capa-automation), which investigates causes. The FAI record only links to it.',
+          text: `FAI does not replace the other rows either. IAQG, the group behind the standard, says Rev C clarifies that an FAI is not a product acceptance document ([IAQG change summary](${IAQG_CHANGES})), so later lots still need their normal inspection. A failed characteristic goes to your [nonconformance and CAPA workflow](/blog/manufacturing-nonconformance-capa-automation), which investigates causes. The FAI record only links to it.`,
         },
       ],
     },
@@ -136,32 +140,41 @@ export const firstArticleInspectionApprovalWorkflowAutomation: BlogArticle = {
           head: ['Form', 'Accounts for', 'Typical evidence', 'Completeness check'],
           rows: [
             ['Form 1: Part Number Accountability', 'The part, its revision, and the detail parts or subassemblies in it', 'Bill of materials, lower-level FAI records', 'Is every listed component linked to its record?'],
-            ['Form 2: Product Accountability', 'Materials, special processes and functional tests, where the design calls for them', 'Material certificates, process certificates, test reports', 'Does each specification on the drawing have a certificate?'],
+            ['Form 2: Product Accountability', 'Materials, special processes and functional tests, where the design calls for them', 'Material certificates, process certificates, test reports', 'Does each specification have a certificate, from a customer-approved source where one is required?'],
             ['Form 3: Characteristic Accountability', 'Every design characteristic, with its requirement and result', 'Measurements, gauge or tool reference, nonconformance number', 'Does each characteristic have a result, unit and method?'],
           ],
         },
         {
           type: 'p',
-          text: `Each characteristic gets a number. On a ballooned drawing, the same number sits beside the dimension or note, and it "must correspond to the characteristic numbers on form 3" ([Quality Magazine](${QM_2019})). Ballooning is common practice. IAQG, the group behind the standard, said in its FAQ for Rev B that ballooned drawings were not mandatory ([IAQG FAQ, 2015](${IAQG_FAQ})), although your customer may require them.`,
+          text: `Each characteristic gets a number. On a ballooned drawing, the same number sits beside the dimension or note, and it "must correspond to the characteristic numbers on form 3" ([Quality Magazine](${QM_2019})). Under Rev B, IAQG said a ballooned drawing was common but not required ([IAQG FAQ, 2015](${IAQG_FAQ})). Rev C added definitions for ballooned documents, and some customers insist on one. L3Harris, for example, requires a ballooned document in the package ([L3Harris](${L3HARRIS})).`,
         },
       ],
       subsections: [
         {
-          heading: 'What changed in Rev C for approvals',
+          heading: 'What changed in AS9102 Rev C',
           blocks: [
+            {
+              type: 'p',
+              text: `These changes from Rev B affect a workflow most ([IAQG change summary](${IAQG_CHANGES})):`,
+            },
             {
               type: 'list',
               items: [
-                `**Signatures moved to Form 1.** Forms 2 and 3 no longer have signature fields ([IAQG change summary](${IAQG_CHANGES})).`,
-                `**Two roles sign.** One person verifies the report, and one reviews or approves it. Lockheed Martin’s guidebook says the second "should not be the same individual" ([Lockheed Martin MFC](${LM_MFC})).`,
-                '**"Complete" or "not complete" is gone.** Form 1 now asks whether the report contains a documented nonconformance.',
-                '**Customer approval is conditional.** The field applies when the customer requires it, and the customer fills it in.',
-                '**Planning is explicit.** You need a documented process for planning FAI activities and evaluating changes.',
+                '**Sign-off sits on Form 1 only.** Forms 2 and 3 no longer have signature and date fields.',
+                `**Two sign-offs are required.** One person verifies the report, and another reviews and approves it. The second "should not be the same individual" as the first ([L3Harris](${L3HARRIS})).`,
+                '**"Complete" or "not complete" is gone from the form.** Form 1 now asks whether the report contains a documented nonconformance.',
+                '**Every report needs an identifier.** The FAIR identifier is now required on all three forms.',
+                '**One-off orders are no longer exempt.** Rev B excluded unique single production runs, so old trigger rules may skip jobs that now need an FAI.',
+                '**Planning and change evaluation need a documented process.** Software revisions must be verified too, where the part contains software.',
               ],
             },
             {
               type: 'p',
               text: 'This is a summary from public sources, not the standard. Buy AS9102C before you build forms or rules from it, and check which revision your contract names.',
+            },
+            {
+              type: 'p',
+              text: `A related standard has just changed. IAQG announced IA9100:2026, the successor to AS9100, on December 18, 2026, and expects to issue its transition plan in 2027 ([IAQG](${IA9100_NEWS})). An early IAQG summary of the draft said its production process verification clause was restructured to show that it is "more than FAI" ([IAQG, 2023](${IA9100_CHANGES})). Check the published text before you change your procedure.`,
             },
           ],
         },
@@ -206,7 +219,7 @@ export const firstArticleInspectionApprovalWorkflowAutomation: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'Events in other systems suggest an FAI: a new part number in the ERP, a released [engineering change order](/blog/engineering-change-order-management-automation), a new routing, a move to another plant, or a customer request. The workflow looks up the rules for that customer and contract, then asks a quality engineer to confirm a full FAI, a partial one or none. "None" also needs a reason and a name, because an auditor may ask about it later.',
+              text: `Events in other systems suggest an FAI: a new part number in the ERP, a released [engineering change order](/blog/engineering-change-order-management-automation), a new routing or machine program, a move to another plant, or a customer request. The workflow looks up the rules for that customer and contract, then asks the right people to decide on a full FAI, a partial one or none. After a change, that is a job for more than one person: a member of the Rev C writing team describes a multidisciplinary review of whether the change invalidates the earlier FAI ([Quality Progress, 2022](${QP_2022})). So collect input from engineering, manufacturing and quality, and record one named decision. "None" also needs a reason and a name.`,
             },
             {
               type: 'p',
@@ -219,7 +232,7 @@ export const firstArticleInspectionApprovalWorkflowAutomation: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'The workflow builds a document list for the part and requests each item from its owner: drawing or model, specifications, bill of materials, routing, material certificates, special process records, customer requirements and earlier FAI records. Each request has a due date and a reminder.',
+              text: 'The workflow builds a document list for the part and requests each item from its owner: drawing or model, specifications, bill of materials, routing, material certificates, special process records, customer requirements and earlier FAI records. Each request has a due date and a reminder. Where the customer requires approved sources, it also checks the supplier on each certificate against the current approved list.',
             },
             {
               type: 'p',
@@ -236,7 +249,11 @@ export const firstArticleInspectionApprovalWorkflowAutomation: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'Inspection planning software identifies and numbers the characteristics. A quality engineer checks the list, including the drawing notes, and sets a method for each item. The workflow stores the plan with its revision, assigns an inspector and confirms that the part, equipment and gauges are ready.',
+              text: `Inspection planning software identifies and numbers the characteristics. A quality engineer checks the list, including the drawing notes and any model features that are not on the drawing, and sets a method for each item. Build the list from the design and not from the routing: Boeing warns that using manufacturing planning as the source of requirements does not meet AS9102 ([Boeing](${BOEING})).`,
+            },
+            {
+              type: 'p',
+              text: `The workflow stores the plan with its revision, assigns an inspector and confirms that the part, equipment and gauges are ready. It should also block self-inspection. IAQG’s FAQ for Rev B says the person who verifies a characteristic cannot be the one who produced it ([IAQG FAQ, 2015](${IAQG_FAQ})), so compare the inspector with the operator on the production order.`,
             },
             {
               type: 'p',
@@ -250,13 +267,14 @@ export const firstArticleInspectionApprovalWorkflowAutomation: BlogArticle = {
                 ['Characteristic 14: blank', 'Missing result', 'Inspector, to measure it'],
                 ['Characteristic 22: 12.78 mm, required 12.70 ± 0.05 mm', 'Outside tolerance by 0.03 mm', 'Quality, to open a nonconformance'],
                 ['Characteristic 27: 0.499, no unit, drawing in mm', 'Unit missing or wrong', 'Inspector. Do not convert automatically'],
+                ['Characteristic 29: "Pass", but the drawing gives a dimension and tolerance', 'Measured value missing', 'Inspector, unless a go/no-go gauge was planned or the value is in a linked report'],
                 ['Characteristic 31: gauge G-207, calibration expired a week earlier', 'Measurement in doubt', 'Quality, to decide on remeasurement'],
                 ['Characteristic 45: not in the plan', 'Wrong identifier or wrong plan', 'Quality engineer'],
               ],
             },
             {
               type: 'p',
-              text: 'The gauge check needs live status, which is one reason to keep [calibration records](/blog/equipment-calibration-management-automation) connected. A passing check means only that the record is complete. It does not show that the part was set up correctly or measured the right way.',
+              text: `AS9102C requires results in the units on the drawing or model unless the customer approves otherwise, and Boeing lists "Pass" in place of a measured value among common FAI errors ([Boeing](${BOEING})). The gauge check needs live status, which is one reason to keep [calibration records](/blog/equipment-calibration-management-automation) connected. A passing check means only that the record is complete. It does not show that the part was measured the right way.`,
             },
           ],
         },
@@ -281,7 +299,7 @@ export const firstArticleInspectionApprovalWorkflowAutomation: BlogArticle = {
             },
             {
               type: 'p',
-              text: `A disposition for the part does not finish the FAI. Suppose the customer accepts a bore that is 0.03 mm too large. That part has an answer, but the process still has not shown that it can meet the drawing. IAQG’s article on Rev C says full or partial FAIs are repeated until no nonconformances remain ([IAQG](${IAQG_ARTICLE})). So the workflow should open the follow-up FAI, tied to the next production run.`,
+              text: `A disposition for the part does not finish the FAI. Suppose the customer accepts a bore that is 0.03 mm too large. That part has an answer, but the process still has not shown that it can meet the drawing. AS9102C calls for corrective action and then a partial or full FAI that covers at least the corrected characteristics ([Boeing](${BOEING})). L3Harris asks for that follow-up "regardless" of how it dispositions the part ([L3Harris](${L3HARRIS})). So the workflow should open the follow-up FAI at once, link it to the corrective action and schedule it for the next production run after the fix.`,
             },
           ],
         },
@@ -290,7 +308,7 @@ export const firstArticleInspectionApprovalWorkflowAutomation: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'Some customers approve every FAI. Others want the report kept on file, and some review only certain parts. Store the rule with the customer or contract. When a submission is needed, the workflow prepares the package in the required format, records what was sent and when, turns each comment into a task, and stores the reply as evidence. Silence is not approval. An unanswered submission stays "awaiting customer" and is followed up.',
+              text: `Customers differ. Some want the report kept on file, and some review only certain parts. L3Harris, when it requests an FAI, requires an approved report before parts ship ([L3Harris](${L3HARRIS})). Store the rule with the customer or contract. When a submission is needed, the workflow prepares the package in the required format, records what was sent and when, turns each comment into a task, and stores the reply as evidence. Silence is not approval. An unanswered submission stays "awaiting customer" and is followed up.`,
             },
             {
               type: 'p',
@@ -313,6 +331,7 @@ export const firstArticleInspectionApprovalWorkflowAutomation: BlogArticle = {
                 ['Open', 'Evidence is being collected', 'On hold'],
                 ['In review', 'The package is complete, and the decision is pending', 'On hold'],
                 ['Awaiting customer', 'Submitted, with no recorded reply', 'On hold, unless the contract and an authorized person allow otherwise'],
+                ['Nonconformance open', 'A characteristic failed. The part may have a disposition, but the corrected process is not verified yet', 'On hold, unless authorized people and the customer agree to written controls'],
                 ['Approved with conditions', 'Specific actions remain', 'Only within the written conditions'],
                 ['Approved', 'An authorized decision is recorded', 'May be released under your procedure'],
                 ['Rejected', 'Correction and a new FAI decision are needed', 'On hold'],
@@ -366,9 +385,9 @@ export const firstArticleInspectionApprovalWorkflowAutomation: BlogArticle = {
                 '**Trigger:** a change order releases revision D, which moves one hole and tightens one tolerance.',
                 '**Information collected:** the change record, both revisions, the approved FAI for revision C and the affected open orders.',
                 '**Workflow:** marks the revision C plan as not valid for revision D orders, and lists the characteristics that changed.',
-                '**People:** design engineer, quality engineer and production planner.',
+                '**People:** design engineer, manufacturing engineer, quality engineer and production planner.',
                 '**Evidence:** the evaluation, new results for the affected characteristics and a link to the earlier FAI.',
-                '**Decision point:** full or partial? The quality engineer checks the customer’s rules and whether the new fixture affects other features.',
+                '**Decision point:** full or partial? The team checks the customer’s rules. The manufacturing engineer points out that the moved hole needs a new fixture, which locates other features too. The quality engineer records the decision.',
                 '**Disposition:** a partial FAI covering the two changed features and everything located by the new fixture, approved against revision D.',
               ],
             },
@@ -496,7 +515,7 @@ export const firstArticleInspectionApprovalWorkflowAutomation: BlogArticle = {
         },
         {
           type: 'table',
-          caption: 'Ten measures and how to read them',
+          caption: 'Eleven measures and how to read them',
           head: ['KPI', 'How to calculate it', 'What it tells you'],
           rows: [
             ['Package preparation time', 'Record opened to package complete', 'Where evidence is slow to arrive'],
@@ -506,6 +525,7 @@ export const firstArticleInspectionApprovalWorkflowAutomation: BlogArticle = {
             ['Approval cycle time', 'Submission to recorded decision, internal and customer separately', 'Whose queue is the constraint'],
             ['Revision-related errors', 'Mismatches found, before and after approval', 'After approval, each one is serious'],
             ['Outstanding review tasks', 'Open tasks, with the age of the oldest', 'Reviewer workload'],
+            ['FAIs with an open nonconformance', 'Number open, with the age of the oldest', 'Processes that are not yet proven'],
             ['Traceability completeness', 'Records with every link working ÷ records sampled', 'Audit readiness'],
             ['Repeat findings', 'Findings seen on an earlier FAI ÷ all findings', 'Corrective actions that did not hold'],
             ['Supplier completeness', 'Complete supplier packages ÷ packages received', 'Which suppliers need clearer requirements'],
@@ -642,11 +662,13 @@ export const firstArticleInspectionApprovalWorkflowAutomation: BlogArticle = {
   sources: [
     { label: 'SAE International: AS9102C, First Article Inspection Requirements', url: SAE, checked: '2027-01-01' },
     { label: 'IAQG: 9102 summary of changes, Rev B to Rev C', url: IAQG_CHANGES, checked: '2027-01-01' },
-    { label: 'IAQG: Standard Issues article on the 9102 revision', url: IAQG_ARTICLE, checked: '2027-01-01' },
+    { label: 'Quality Progress: Flight Worthy, changes to AS9102 (November 2022, before release)', url: QP_2022, checked: '2027-01-01' },
     { label: 'IAQG: 9102B frequently asked questions (2015, previous revision)', url: IAQG_FAQ, checked: '2027-01-01' },
     { label: 'Boeing: FAI planning requirements for suppliers', url: BOEING, checked: '2027-01-01' },
     { label: 'Lockheed Martin RMS: Supplier first article inspection guidelines', url: LM_RMS, checked: '2027-01-01' },
-    { label: 'Lockheed Martin MFC: FAI guidebook', url: LM_MFC, checked: '2027-01-01' },
+    { label: 'L3Harris: Supplier first article inspection requirements, QA-01.1.1 (2024)', url: L3HARRIS, checked: '2027-01-01' },
+    { label: 'IAQG: IA9100:2026 announcement', url: IA9100_NEWS, checked: '2027-01-01' },
+    { label: 'IAQG: IA9100 key change summary (November 2023 draft)', url: IA9100_CHANGES, checked: '2027-01-01' },
     { label: 'FAR 52.209-3, First Article Approval: Contractor Testing', url: FAR_3, checked: '2027-01-01' },
     { label: '22 CFR 120.33, Technical data (ITAR)', url: ITAR, checked: '2027-01-01' },
     { label: 'AIAG: Production Part Approval Process manual', url: AIAG, checked: '2027-01-01' },
