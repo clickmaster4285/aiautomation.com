@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+  <rect width="1280" height="420" fill="#F4F4F4"/>
+
+  <!-- The signed checklist -->
+  <rect x="36" y="44" width="360" height="252" rx="12" fill="#FFFFFF" stroke="#1C1A1A" stroke-width="4"/>
+  <text x="62" y="84" font-size="19" font-weight="700" fill="#4D4A4A">CLEANING CHECKLIST</text>
+  <g fill="#1F7A4D"><circle cx="78" cy="126" r="16"/><circle cx="78" cy="182" r="16"/><circle cx="78" cy="238" r="16"/></g>
+  <path d="M 70 126 l 6 7 l 11 -13 M 70 182 l 6 7 l 11 -13 M 70 238 l 6 7 l 11 -13" stroke="#FFFFFF" stroke-width="3.5" fill="none"/>
+  <g font-size="22" fill="#1C1A1A">
+    <text x="110" y="134">Equipment washed</text><text x="110" y="190">Surfaces rinsed</text><text x="110" y="246">Checklist signed</text>
+  </g>
+  <text x="216" y="334" font-size="21" font-weight="700" fill="#1C1A1A" text-anchor="middle">Every box is ticked</text>
+
+  <path d="M 412 170 H 448" stroke="#4D4A4A" stroke-width="5"/><path d="M 444 159 L 464 170 L 444 181 z" fill="#4D4A4A"/>
+
+  <!-- What the review finds -->
+  <rect x="480" y="44" width="412" height="252" rx="12" fill="#FFFFFF" stroke="#1C1A1A" stroke-width="4"/>
+  <text x="506" y="84" font-size="19" font-weight="700" fill="#4D4A4A">THE REVIEW FINDS</text>
+  <g font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    <circle cx="522" cy="126" r="16" fill="#C93431"/><text x="522" y="134">!</text>
+    <circle cx="522" cy="182" r="16" fill="#C93431"/><text x="522" y="190">!</text>
+    <circle cx="522" cy="238" r="16" fill="#C93431"/><text x="522" y="246">!</text>
+  </g>
+  <g font-size="22" fill="#1C1A1A">
+    <text x="554" y="134">Next product was changed</text><text x="554" y="190">One swab has no result</text><text x="554" y="246">Old labels still on the line</text>
+  </g>
+  <text x="686" y="334" font-size="21" font-weight="700" fill="#C93431" text-anchor="middle">Gaps the checklist did not show</text>
+  <path d="M 36 356 H 892" stroke="#BDBDBD" stroke-width="2"/>
+  <text x="464" y="390" font-size="21" fill="#4D4A4A" text-anchor="middle">Did this cleaning meet the criteria for this changeover?</text>
+
+  <!-- Changeover record -->
+  <rect x="926" y="34" width="318" height="352" rx="16" fill="#FFFFFF" stroke="#E2E2E2" stroke-width="2"/>
+  <text x="950" y="76" font-size="19" font-weight="700" fill="#4D4A4A">CHANGEOVER RECORD</text>
+  <g fill="#1F7A4D"><circle cx="964" cy="116" r="15"/><circle cx="964" cy="164" r="15"/></g>
+  <path d="M 957 116 l 5 6 l 10 -12 M 957 164 l 5 6 l 10 -12" stroke="#FFFFFF" stroke-width="3.5" fill="none"/>
+  <g fill="#FFFFFF" stroke="#4D4A4A" stroke-width="3"><circle cx="964" cy="212" r="14"/><circle cx="964" cy="260" r="14"/></g>
+  <g font-size="21" fill="#1C1A1A">
+    <text x="992" y="123">Cleaning recorded</text><text x="992" y="171">Gaps assigned</text>
+    <text x="992" y="219" font-weight="700">Checks verified</text><text x="992" y="267" font-weight="700">Release approved</text>
+  </g>
+  <rect x="946" y="306" width="278" height="58" rx="12" fill="#FCECEB" stroke="#E0423F" stroke-width="2"/>
+  <text x="1085" y="343" font-size="25" font-weight="700" fill="#C93431" text-anchor="middle">Line on hold</text>
+</svg>
