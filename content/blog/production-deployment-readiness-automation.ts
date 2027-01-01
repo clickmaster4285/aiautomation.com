@@ -3,10 +3,12 @@
 // Images: hand-written SVG in public/images/blog/production-deployment-readiness-automation/ (the WebP generator could not be run
 // when this was written). No ogImage yet, so the site's default share image is used; scripts/content-images/pages/
 // blog-production-deployment-readiness-automation.mjs renders og.webp.
-// Primary keyword: "production deployment readiness automation". No volume, difficulty or CPC was available and none is stated.
-// Angle: the cross-functional workflow that decides whether one software change may go to production: evidence tied to one
-// version, approvals, recovery plan, and proof of what is running afterward. Not a CI/CD tutorial, tool comparison, flag guide or
-// general change management guide.
+// Primary keyword: "production deployment readiness checklist" (a real Google US suggestion; the same phrase with "automation" has
+// none, so automation is the angle and the slug, not the title). Say "production" or "software": plain "deployment readiness" is
+// mostly US military searches. No volume, difficulty or CPC was available and none is stated.
+// Angle: a usable checklist, then the workflow that runs it for one software change: evidence tied to one version, approvals,
+// gates that fail open or closed, recovery, and proof of what is running afterward. Not a CI/CD tutorial, tool comparison, flag
+// guide or general change management guide.
 // Boundaries: /blog/ai-automation-monitoring owns monitoring of live automations; /blog/ai-agent-evaluation-checklist owns AI agent
 // go-live; /blog/it-service-request-fulfillment-automation owns IT requests; /blog/engineering-change-order-management-automation owns
 // product/BOM changes; the enterprise workflow automation product page owns deploying automations (Power Platform, n8n).
@@ -31,66 +33,83 @@ const AWS_ORR = 'https://docs.aws.amazon.com/wellarchitected/latest/operational-
 const LD_KILL = 'https://launchdarkly.com/docs/home/flags/killswitch';
 const DORA_METRICS = 'https://dora.dev/guides/dora-metrics/';
 const DORA_APPROVAL = 'https://dora.dev/capabilities/streamlining-change-approval/';
+const SRE_CANARY = 'https://sre.google/workbook/canarying-releases/';
+const DD_GATES = 'https://docs.datadoghq.com/deployment_gates/';
+const AWS_RISK = 'https://docs.aws.amazon.com/devopsagent/latest/userguide/code-change-risk-analysis-reviewing-code-changes.html';
+const NIST_CM3 = 'https://csf.tools/reference/nist-sp-800-53/r5/cm/cm-3/cm-3-2/';
 
 const IMG = '/images/blog/production-deployment-readiness-automation';
 
 export const productionDeploymentReadinessAutomation: BlogArticle = {
   slug: 'production-deployment-readiness-automation',
-  title: 'Production Deployment Readiness Automation | Clickmasters',
+  title: 'Production Deployment Readiness Checklist | Clickmasters',
   metaDescription:
-    'Production deployment readiness automation, step by step: gather test and security evidence, route approvals, check rollback plans and verify the release.',
+    'Production deployment readiness checklist with go/no-go criteria, approval gates in GitHub, GitLab and Azure DevOps, rollback rules and how to automate it.',
   keywords:
-    'production deployment readiness automation, deployment readiness checklist, production deployment approval workflow, software deployment readiness checks, deployment risk assessment, CI/CD approval workflow, deployment verification',
+    'production deployment readiness checklist, production deployment checklist, production deployment readiness automation, go no go criteria, CI/CD approval gates, deployment approval process, rollback vs roll forward, post deployment verification, production readiness review',
   banner: {
     src: `${IMG}/banner.svg`,
     alt: 'Release stopped at a closed gate: build, test and scan passed, but the recovery plan is missing',
     width: 1280,
     height: 420,
   },
-  h1: 'Production Deployment Readiness Automation: Verify Every Change',
+  h1: 'Production Deployment Readiness: The Checklist and How to Automate It',
   excerpt:
-    'A green pipeline shows that the pipeline finished. It does not show that the change is safe to release. How US engineering and IT teams can connect test, security, approval and recovery evidence to one version, and confirm what is running afterward.',
+    'A green pipeline shows that the pipeline finished, not that the change is ready. A before, during and after checklist, go/no-go criteria, the approval gates that quietly let changes through, and a workflow that runs it all.',
   category: 'AI Workflow Automation',
   datePublished: '2027-01-01',
   dateModified: '2027-01-01',
-  readMinutes: 26,
+  readMinutes: 32,
   intro: [
     'The pipeline is green. Every test passed, and the release goes out at 4 p.m. At 4:20 the error rate climbs. The on-call engineer did not know a release was planned. The migration changed a column that the previous version still reads, so redeploying that version would make things worse. The security review was still open in another tool.',
-    'Nothing was wrong with the pipeline. It answered the question it was built to answer: did these jobs finish? **Production deployment readiness automation** answers a different one: does this change meet our technical, security, operational, approval and recovery requirements, and can we prove it?',
-    'This guide is for DevOps and platform teams, engineering and release managers, IT operations, security teams and CTOs. It covers the workflow around your pipeline, from the change request to a verified release. It is not a CI/CD tutorial or a tool comparison.',
+    'Nothing was wrong with the pipeline. It answered the question it was built to answer: did these jobs finish? **Production deployment readiness** is a different question: does this change meet our technical, security, operational, approval and recovery requirements, and can we prove it? It is worth asking. Google reports that in its own experience "a majority of incidents are triggered by binary or configuration pushes" ([Google SRE Workbook](' + SRE_CANARY + ')).',
+    'This guide starts with a checklist you can copy today. It then shows how to automate it around the pipeline you already have. It is written for DevOps and platform teams, engineering and release managers, IT operations, security teams and CTOs.',
   ],
   keyTakeaways: [
     '**A green pipeline is one piece of evidence,** not a decision to release.',
     '**Missing is not passing.** An absent test report, scan or approval should block the change like a failure does.',
+    '**Check what each gate does when it has no answer.** Some widely used tools let the change through.',
     '**Tie every check and approval to one exact version.** If the version changes, they no longer apply.',
-    '**Not every change can be rolled back.** Decide how you would recover before you deploy.',
+    '**Decide how you would recover before you deploy.** Not every change can be rolled back.',
     '**Finish with proof from production,** not with a "deployment succeeded" message.',
   ],
   sections: [
     {
-      heading: 'What is production deployment readiness automation?',
+      heading: 'What is production deployment readiness?',
       blocks: [
         {
           type: 'p',
-          text: 'Production deployment readiness automation is a workflow that collects evidence about one proposed change, checks it against the rules for that type of change, routes the open decisions to the right people, and releases the change to your deployment system only when every mandatory condition is met. Afterward, it confirms what is running and closes the record.',
+          text: 'Production deployment readiness means that one specific software change has met every requirement you set for going live: it is built, tested, secured, approved, supportable and recoverable, with evidence for each. **Production deployment readiness automation** is the workflow that collects that evidence, checks it against your rules, sends open decisions to the right people and releases the change only when every mandatory condition is met. Afterward, it confirms what is running.',
         },
         {
           type: 'p',
-          text: 'It usually becomes necessary when the facts live in different tools. Tests are in the pipeline, findings are in a scanner, approval is in a chat thread, the change record is in Jira or ServiceNow, and the rollback plan is in someone’s head. The result is familiar:',
-        },
-        {
-          type: 'list',
-          items: [
-            'Approvals are requested by hand and chased in chat.',
-            'Nobody can say who owns an open item.',
-            'Two teams book the same window, or a dependent service is not ready.',
-            'The recovery steps were written once and never tried.',
-            'After release, nobody is clearly responsible for watching it.',
-            'An audit means rebuilding the story from five systems.',
-          ],
+          text: 'Teams usually need the automation when the facts live in different tools. Tests are in the pipeline, findings are in a scanner, approval is in a chat thread, the change record is in Jira or ServiceNow, and the rollback plan is in someone’s head. Approvals get chased by hand, two teams book the same window, and an audit means rebuilding the story from five systems.',
         },
       ],
       subsections: [
+        {
+          heading: 'Deployment readiness, release readiness and production readiness review',
+          blocks: [
+            {
+              type: 'p',
+              text: 'These terms overlap, and teams use them differently. This is how we separate them here:',
+            },
+            {
+              type: 'table',
+              caption: 'Three reviews with different questions',
+              head: ['Term', 'Question', 'When'],
+              rows: [
+                ['Production readiness review (PRR), or operational readiness review', 'Is this service fit to run and support in production?', 'Before a service launches, and again when it changes a lot'],
+                ['Release readiness', 'Is this version good enough for customers, including quality, documentation and support?', 'Before each release'],
+                ['Deployment readiness', 'May this exact change go to production now, and can we recover if it fails?', 'Before every production deployment'],
+              ],
+            },
+            {
+              type: 'p',
+              text: 'AWS runs a form of the first one. Its Operational Readiness Review turns lessons from incidents into "curated questions with best practices guidance" ([AWS](' + AWS_ORR + ')). A service can pass that review in March and still receive an unsafe change in June, so mature teams do both.',
+            },
+          ],
+        },
         {
           heading: 'CI/CD execution versus deployment governance',
           blocks: [
@@ -106,16 +125,128 @@ export const productionDeploymentReadinessAutomation: BlogArticle = {
                 ['Typical gap', 'Cannot see work that happens outside the pipeline', 'Cannot see technical results unless they are connected'],
               ],
             },
+          ],
+        },
+      ],
+    },
+    {
+      heading: 'Production deployment readiness checklist',
+      blocks: [
+        {
+          type: 'p',
+          text: 'Use this as a template. Select the tables and paste them into Excel, Google Sheets or your ticket, then add an owner and a status column. Remove what does not apply, add what your architecture, risk and policies require, and keep a shorter version for routine changes. An item is done when its evidence exists, not when someone ticks it.',
+        },
+      ],
+      subsections: [
+        {
+          heading: 'Before deployment',
+          blocks: [
+            {
+              type: 'table',
+              caption: 'Pre-deployment checklist',
+              head: ['Category', 'Verify', 'Evidence', 'Checked by'],
+              rows: [
+                ['Change record', 'Owner, scope and affected service identified', 'Change ID and linked commits', 'Automated'],
+                ['Build', 'Correct artifact and version available', 'Artifact digest', 'Automated'],
+                ['Testing', 'Required suites completed on this version', 'Report with counts, including skipped tests', 'Automated'],
+                ['Security', 'Required scans reviewed', 'Scan results; any exception, with approver and expiry', 'Automated; exceptions by a person'],
+                ['Database', 'Previous version still works after the migration', 'Migration review, and a tested restore if data changes', 'Person'],
+                ['Dependencies', 'Upstream and downstream impact understood', 'Linked changes and their status', 'Automated, if recorded'],
+                ['Infrastructure', 'Target environment, configuration and capacity ready', 'Configuration comparison and capacity check', 'Automated'],
+                ['Operations', 'Monitoring, alerts and runbook available', 'Links, and a named on-call owner', 'Automated; runbook quality by a person'],
+                ['Recovery', 'Method chosen, written and rehearsed where risk requires it', 'Steps, owner, last rehearsal, trigger to use it', 'Person'],
+                ['Approvals', 'Required decisions recorded for this version', 'Name, role, time and conditions', 'Person; counted automatically'],
+                ['Scheduling', 'Window confirmed with no open conflict or freeze', 'Calendar entry and freeze check', 'Automated'],
+              ],
+            },
+          ],
+        },
+        {
+          heading: 'During deployment',
+          blocks: [
+            {
+              type: 'table',
+              caption: 'Deployment checklist',
+              head: ['Category', 'Verify', 'Evidence', 'Checked by'],
+              rows: [
+                ['Final check', 'Nothing has changed since approval', 'Same version, no new blocker, window still open', 'Automated'],
+                ['People', 'The recovery owner is available now', 'Acknowledgment in the change record', 'Person'],
+                ['Execution', 'Deployment status recorded', 'Pipeline run and logs', 'Automated'],
+                ['Exposure', 'Each rollout stage is healthy before the next one', 'Metrics for the new version beside the old one', 'Automated, with a person able to stop it'],
+              ],
+            },
+          ],
+        },
+        {
+          heading: 'After deployment',
+          blocks: [
+            {
+              type: 'table',
+              caption: 'Post-deployment checklist',
+              head: ['Category', 'Verify', 'Evidence', 'Checked by'],
+              rows: [
+                ['Version', 'The approved version is running everywhere', 'Version reported by every instance or region', 'Automated'],
+                ['Verification', 'Smoke tests pass; errors and latency stay within limits', 'Results for the full watch period', 'Automated'],
+                ['Business check', 'A key action still works, such as sign-in or checkout', 'Completed test, or normal volume', 'Automated or person'],
+                ['Closure', 'Outcome recorded and follow-ups assigned', 'Closed change with its evidence', 'Person, or policy for routine changes'],
+              ],
+            },
+          ],
+        },
+        {
+          heading: 'Go/no-go criteria examples',
+          blocks: [
             {
               type: 'p',
-              text: 'AWS runs a related practice for whole services. Its Operational Readiness Review turns lessons from incidents into "curated questions with best practices guidance" ([AWS](' + AWS_ORR + ')). That asks whether a **service** is fit to operate. This guide asks whether **one change** is fit to deploy. Mature teams do both.',
+              text: 'A checklist lists the facts. Go/no-go criteria say what each fact means for the decision. Agree on them before the release, when nobody is under pressure. These are examples, not industry standards:',
+            },
+            {
+              type: 'table',
+              caption: 'Example go/no-go criteria for a production deployment',
+              head: ['Area', 'Go', 'Go with conditions', 'No-go'],
+              rows: [
+                ['Tests', 'All required suites passed on this version', 'A known, unrelated failure, accepted by a named owner', 'A required suite failed, was skipped or is missing'],
+                ['Security', 'No open finding above your limit', 'An approved exception with an expiry date', 'A critical finding, or no scan of this version'],
+                ['Recovery', 'Method proven on a recent release', 'Forward fix only, with specialists on hand', 'Nobody can say how you would recover'],
+                ['Operations', 'Alerts reach a named person', 'Extra staff watching while one alert is added', 'No alerts, or no on-call owner'],
+                ['Schedule', 'Window open, no conflicts', 'Shared window, agreed by both owners', 'Freeze in force, or a dependency is not live'],
+              ],
+            },
+            {
+              type: 'p',
+              text: '"Go with conditions" needs the most care. Give each condition an owner and a deadline, and turn it into a check. Otherwise it is a no-go that someone talked their way past.',
+            },
+          ],
+        },
+        {
+          heading: 'A completed example',
+          blocks: [
+            {
+              type: 'table',
+              caption: 'Readiness record for a fictional release',
+              head: ['Field', 'Value'],
+              rows: [
+                ['Change', 'CHG-2214: booking service 5.8.0, commit 9f3c1ab'],
+                ['Risk', 'Standard: user-facing, no data change'],
+                ['Tests', '1,204 passed, 0 failed, 3 skipped (reviewed by QA)'],
+                ['Security', 'Image scanned today; no critical or high findings'],
+                ['Recovery', 'Turn off the new-calendar flag; fallback is version 5.7.2'],
+                ['Recovery trigger', 'Booking errors above the team’s limit for five minutes'],
+                ['Approvals', 'Peer review and service owner, both for 5.8.0'],
+                ['Open item', 'On-call owner not confirmed for the window'],
+                ['Decision', '**Blocked** until on-call is confirmed'],
+              ],
+            },
+            {
+              type: 'p',
+              text: 'Almost everything here is green. The record still says blocked, and it says why in one line. That is the output you want from the process.',
             },
           ],
         },
       ],
     },
     {
-      heading: 'The deployment readiness workflow, step by step',
+      heading: 'How to automate deployment readiness, step by step',
       blocks: [
         {
           type: 'figure',
@@ -221,7 +352,7 @@ export const productionDeploymentReadinessAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'The operations row is the one most often skipped. Readiness includes being able to notice a problem and respond to it. If a new endpoint has no alert, customers will report the fault before your tools do.',
+          text: 'The operations row is the easiest one to skip, because the pipeline passes without it. Readiness includes being able to notice a problem and respond to it. If a new endpoint has no alert, customers will report the fault before your tools do.',
         },
       ],
       subsections: [
@@ -266,26 +397,79 @@ export const productionDeploymentReadinessAutomation: BlogArticle = {
       ],
       subsections: [
         {
-          heading: 'What your platform already does',
+          heading: 'Deployment approval in GitHub, GitLab, Azure DevOps and Jenkins',
           blocks: [
             {
               type: 'p',
-              text: 'Use built-in gates first, and read the small print:',
+              text: 'Use built-in deployment gates first, and read the small print:',
             },
             {
               type: 'table',
               caption: 'Approval behavior that surprises teams (official docs, read January 1, 2027)',
               head: ['Platform', 'Useful feature', 'Know this'],
               rows: [
-                ['GitHub Actions', 'Environments with required reviewers', `You can list up to six, but "Only one of the required reviewers needs to approve the job for it to proceed." Administrators can bypass the rules by default ([docs](${GH_ENV}))`],
-                ['GitLab', 'Deployment approvals on protected environments (Premium and Ultimate)', `"Deployment approval doesn’t automatically start the corresponding deployment job" ([docs](${GL_APPROVE}))`],
-                ['Azure DevOps', 'Approvals and checks, including business hours, REST calls and Azure Monitor alerts', `If a group is the approver, one member is enough. An approval that times out leaves the stage skipped ([docs](${ADO_CHECKS}))`],
+                ['GitHub Actions', 'Environments with required reviewers', `On Free, Pro and Team plans, required reviewers "are only available for public repositories." You can list up to six, but one approval is enough, and administrators can bypass the rules by default ([docs](${GH_ENV}))`],
+                ['GitLab', 'Deployment approvals on protected environments (Premium and Ultimate)', `"Deployment approval doesn’t automatically start the corresponding deployment job." By default, the person who triggered the pipeline cannot approve it ([docs](${GL_APPROVE}))`],
+                ['Azure DevOps', 'Approvals and checks, including business hours, REST calls and Azure Monitor alerts', `If a group is the approver, one member is enough. Administrators of the resource can bypass a check, and the bypass is shown ([docs](${ADO_CHECKS}))`],
                 ['Jenkins', 'The input directive pauses a stage', `Without a submitter list, any user can respond ([docs](${JENKINS}))`],
               ],
             },
             {
               type: 'p',
-              text: 'So if policy says both security **and** the service owner must approve, listing both as GitHub reviewers does not enforce it. Something has to count the two decisions separately. Review who holds bypass and approval rights on a schedule as well, as covered in our guide to [user access reviews](/blog/user-access-review-automation).',
+              text: 'The first row catches many growing companies. With a private repository on the GitHub Team plan, there is no required-reviewer gate to switch on. And if policy says both security **and** the service owner must approve, listing both as GitHub reviewers does not enforce it. Something has to count the two decisions separately. Review who holds bypass and approval rights on a schedule as well, as covered in our guide to [user access reviews](/blog/user-access-review-automation).',
+            },
+          ],
+        },
+        {
+          heading: 'Does your gate fail open or fail closed?',
+          blocks: [
+            {
+              type: 'p',
+              text: 'Ask this about every automated gate: **what happens when it has no answer?** A gate that fails closed stops the change. A gate that fails open lets it through, often with a green mark that looks like a pass. The defaults differ:',
+            },
+            {
+              type: 'table',
+              caption: 'What happens without a clear answer (official docs, read January 1, 2027)',
+              head: ['Gate', 'Situation', 'Documented result', 'Effect'],
+              rows: [
+                ['Datadog Deployment Gates, monitor rule', 'A monitor has no data', `The rule fails ([docs](${DD_GATES}))`, 'Closed'],
+                ['Datadog Deployment Gates, dry run', 'Any result', `The gate "always returns pass to your pipeline" ([docs](${DD_GATES}))`, 'Open, by design'],
+                ['AWS Ops Agent (formerly DevOps Agent), code change risk analysis', 'The review fails, times out or is canceled', `AWS says "the status passes and a comment asks you to review the change manually" ([docs](${AWS_RISK}))`, 'Open'],
+                ['Azure Pipelines approval', 'Nobody responds in time', `The stage is skipped ([docs](${ADO_CHECKS}))`, 'Closed'],
+                ['GitLab deploy freeze', 'The job does not test the freeze variable', `The job runs ([docs](${GL_RELEASES}))`, 'Open'],
+              ],
+            },
+            {
+              type: 'p',
+              text: 'The AWS entry deserves a closer look, because AI release reviews are new and easy to trust. Its status fails only when the recommendation is BLOCK. AWS lists "Insufficient Data" as another possible recommendation, and that one passes. This can be a sensible choice for an advisory reviewer. It is a poor choice for the only gate before production. Read the recommendation itself, and treat "no answer" as blocked in your own workflow.',
+            },
+          ],
+        },
+        {
+          heading: 'Emergency changes and hotfixes',
+          blocks: [
+            {
+              type: 'p',
+              text: 'Some changes cannot wait for the full process. Without an official fast route, people will invent one. Define it in advance:',
+            },
+            {
+              type: 'list',
+              items: [
+                '**What qualifies.** A live outage or an actively exploited vulnerability does. A missed deadline does not.',
+                '**Who can authorize it,** with a backup, and how the decision is recorded at the time. A chat message linked to the change can be enough.',
+                '**What is never skipped.** Keep a second person, a known version, a recovery method and post-deployment verification.',
+                '**What happens afterward.** Run the skipped checks, review the change within a deadline you set, and link it to the incident.',
+                '**How often it is used.** A growing share of emergency changes may mean the normal route is too slow.',
+              ],
+            },
+          ],
+        },
+        {
+          heading: 'Audit evidence and separation of duties',
+          blocks: [
+            {
+              type: 'p',
+              text: 'If you follow NIST SP 800-53, control enhancement CM-3(2) asks you to "test, validate, and document changes to the system before finalizing the implementation" ([CM-3(2)](' + NIST_CM3 + ')). SOC 2 has a change management criterion too, CC8.1. Neither one names a tool. Expect to show, for a sample of production changes, the request, the review, the test results, the approval and the deployment record. That is easier when one change ID connects them. Ask your auditor what they will accept, especially for automated approvals and small teams.',
             },
           ],
         },
@@ -342,6 +526,32 @@ export const productionDeploymentReadinessAutomation: BlogArticle = {
         },
       ],
       subsections: [
+        {
+          heading: 'Rollback vs roll forward: which one to plan for',
+          blocks: [
+            {
+              type: 'p',
+              text: 'Rolling back returns to a version you know. Rolling forward ships a new version that corrects the fault. Under pressure, rollback is usually the calmer choice, because the old version has already run in production. But that only holds if the data still fits it.',
+            },
+            {
+              type: 'table',
+              caption: 'Choosing between rollback and roll forward',
+              head: ['Situation', 'Lean toward'],
+              rows: [
+                ['Cause unknown, customers affected, no data change', 'Rollback'],
+                ['Fault sits behind a feature flag', 'Turn the flag off, then decide'],
+                ['Migration already ran and the old version cannot read the new data', 'Roll forward, or restore if the data is damaged'],
+                ['Cause clear, and the fix is small and tested', 'Roll forward'],
+                ['Other systems already depend on the new behavior', 'Roll forward, with their owners'],
+                ['The old version has a serious security hole', 'Roll forward, or limit access while you fix it'],
+              ],
+            },
+            {
+              type: 'p',
+              text: 'Write down the trigger as well as the method: which measure, what limit, for how long, and who decides. "Errors look high" starts a debate. "Checkout errors above our limit for five minutes" starts a recovery.',
+            },
+          ],
+        },
         {
           heading: 'Why database changes need their own check',
           blocks: [
@@ -419,6 +629,10 @@ export const productionDeploymentReadinessAutomation: BlogArticle = {
             {
               type: 'p',
               text: 'The engineering team sets the limits and how long to watch. A busy checkout may show a fault in minutes. A nightly job needs until morning. If a result is unknown when the time is up, the status is "not verified."',
+            },
+            {
+              type: 'p',
+              text: 'For higher-risk changes, verify in stages. Google defines canarying as "a partial and time-limited deployment of a change in a service and its evaluation," and suggests choosing a few metrics, "perhaps no more than a dozen," that reflect what users experience ([Google SRE Workbook](' + SRE_CANARY + ')). A canary limits who is affected. It does not replace the checks before it, and it does not undo a shared database change.',
             },
           ],
         },
@@ -610,34 +824,6 @@ export const productionDeploymentReadinessAutomation: BlogArticle = {
       ],
     },
     {
-      heading: 'Deployment readiness checklist',
-      blocks: [
-        {
-          type: 'p',
-          text: 'Use this as a starting point. Remove what does not apply, add what your architecture, risk and policies require, and keep a shorter version for routine changes.',
-        },
-        {
-          type: 'table',
-          caption: 'An illustrative deployment readiness checklist',
-          head: ['Category', 'Verify', 'Evidence'],
-          rows: [
-            ['Change record', 'Owner, scope and affected service identified', 'Change ID and linked commits'],
-            ['Build', 'Correct artifact and version available', 'Artifact digest'],
-            ['Testing', 'Required suites completed on this version', 'Test report with counts, including skipped tests'],
-            ['Security', 'Required scans reviewed', 'Scan results; any exception, with approver and expiry'],
-            ['Dependencies', 'Upstream and downstream impact understood', 'Linked changes and their status'],
-            ['Infrastructure', 'Target environment ready', 'Configuration and capacity check'],
-            ['Operations', 'Monitoring, alerts and runbook available', 'Links, and a named on-call owner'],
-            ['Recovery', 'Suitable procedure documented and compatible with the data', 'Steps, owner, last rehearsal or restore test'],
-            ['Approvals', 'Required decisions recorded for this version', 'Name, role, time and conditions'],
-            ['Scheduling', 'Window confirmed with no open conflict', 'Calendar entry and freeze check'],
-            ['Execution', 'Deployment status recorded', 'Pipeline run and logs'],
-            ['Verification', 'Post-deployment checks completed', 'Running version, smoke tests, error rate and latency'],
-          ],
-        },
-      ],
-    },
-    {
       heading: 'KPIs for production release governance',
       blocks: [
         {
@@ -738,7 +924,7 @@ export const productionDeploymentReadinessAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Start with one deployment type and a few controls that always work. If a gate blocks good changes for bad reasons, people will find a way around it. Decide early how emergency changes work, too: fewer steps before release, a named approver, and a full review afterward. Once the workflow is live, [monitor it](/blog/ai-automation-monitoring) like any other production system.',
+          text: 'Start with one deployment type and a few controls that always work. If a gate blocks good changes for bad reasons, people will find a way around it. Once the workflow is live, [monitor it](/blog/ai-automation-monitoring) like any other production system.',
         },
       ],
     },
@@ -763,9 +949,9 @@ export const productionDeploymentReadinessAutomation: BlogArticle = {
   ],
   faqs: [
     {
-      question: 'What is production deployment readiness automation?',
+      question: 'What is the difference between production readiness and deployment readiness?',
       answer:
-        'It is a workflow that gathers the test, security, operational, approval and recovery evidence for one software change, checks it against your rules and allows deployment only when every mandatory condition is met. After release, it confirms the running version and service health, then closes the change record.',
+        'Production readiness usually describes a whole service: can it be run, monitored and supported? Deployment readiness describes one change: may this exact version go live now, and can you recover if it fails? A service can be production ready while a particular change to it is not ready to deploy.',
     },
     {
       question: 'Is a successful CI/CD pipeline enough to deploy to production?',
@@ -773,9 +959,14 @@ export const productionDeploymentReadinessAutomation: BlogArticle = {
         'It can be for a low-risk change, if your policy says so and the pipeline covers every required check. For other changes, a green pipeline does not show that security review is finished, on-call is informed, dependencies are ready or the recovery plan works.',
     },
     {
-      question: 'What should a deployment readiness checklist include?',
+      question: 'What should a production deployment checklist include?',
       answer:
-        'Most cover the change record, build artifact, tests, security, dependencies, infrastructure, monitoring and runbooks, recovery plan, approvals, schedule, deployment status and post-deployment verification. Each item should have evidence tied to the exact version, and the list should vary with risk.',
+        'Before deployment: change record, build, tests, security, database compatibility, dependencies, infrastructure, monitoring, recovery plan, approvals and schedule. During: a final check, execution status and staged exposure. After: running version, smoke tests, error rate, latency and closure. Tie the evidence to the exact version.',
+    },
+    {
+      question: 'Who should make the go/no-go decision?',
+      answer:
+        'One named person, usually the service owner or release manager, using criteria agreed in advance. Security, QA, operations and the business supply evidence or approvals in their own areas. For routine changes, a written policy can make the decision automatically when every required check passes.',
     },
     {
       question: 'Does every production change need manual approval?',
@@ -818,5 +1009,9 @@ export const productionDeploymentReadinessAutomation: BlogArticle = {
     { label: 'LaunchDarkly docs: Kill switch flags', url: LD_KILL, checked: '2027-01-01' },
     { label: 'DORA: Software delivery performance metrics', url: DORA_METRICS, checked: '2027-01-01' },
     { label: 'DORA: Streamlining change approval', url: DORA_APPROVAL, checked: '2027-01-01' },
+    { label: 'Google SRE Workbook: Canarying releases', url: SRE_CANARY, checked: '2027-01-01' },
+    { label: 'Datadog Docs: Deployment Gates', url: DD_GATES, checked: '2027-01-01' },
+    { label: 'AWS Ops Agent: Reviewing code changes', url: AWS_RISK, checked: '2027-01-01' },
+    { label: 'NIST SP 800-53 Rev. 5, CM-3(2) (CSF Tools copy)', url: NIST_CM3, checked: '2027-01-01' },
   ],
 };
