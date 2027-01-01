@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="2628" viewBox="0 0 960 2628" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+  <style>
+    .t { font-size: 32px; font-weight: 700; fill: #1C1A1A }
+    .d { font-size: 25px; fill: #4D4A4A }
+    .f { font-size: 25px; font-weight: 700; fill: #E0423F }
+    .n { font-size: 28px; font-weight: 700; fill: #FFFFFF; text-anchor: middle }
+    .k { font-size: 23px; font-weight: 700; text-anchor: end }
+    .auto { fill: #F4F4F4; stroke: #E2E2E2; stroke-width: 2 }
+    .person { fill: #E7F4ED; stroke: #1F7A4D; stroke-width: 2 }
+    .run { fill: #1C1A1A }
+    .fail { fill: #FFFFFF; stroke: #E0423F; stroke-width: 1.5 }
+  </style>
+  <defs>
+    <g id="down"><path d="M 0 0 V 22" stroke="#4D4A4A" stroke-width="3"/><path d="M -8 18 L 0 31 L 8 18 z" fill="#4D4A4A"/></g>
+  </defs>
+  <rect width="960" height="2628" fill="#FFFFFF"/>
+  <text x="60" y="70" font-size="21" font-weight="700" fill="#E0423F">PRODUCTION DEPLOYMENT READINESS</text>
+  <text x="60" y="124" font-size="40" font-weight="700" fill="#1C1A1A" font-family="'Playfair Display', Georgia, 'Times New Roman', serif">From change request to verified release</text>
+  <text x="60" y="168" font-size="26" fill="#4D4A4A">The red line in a step is its blocker or failure path.</text>
+
+  <g transform="translate(60 210)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">1</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Change request</text>
+    <text class="d" x="100" y="86">One record with service, version and owner</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Duplicate event: linked, not run twice</text>
+  </g>
+  <use href="#down" x="110" y="379"/>
+
+  <g transform="translate(60 412)">
+    <rect class="person" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1F7A4D"/><text class="n" x="50" y="66">2</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">RULES + PERSON</text>
+    <text class="t" x="100" y="48">Risk classification</text>
+    <text class="d" x="100" y="86">Rules propose a level; a person can raise it</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Risk unknown: treat as higher risk</text>
+  </g>
+  <use href="#down" x="110" y="581"/>
+
+  <g transform="translate(60 614)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">3</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED CHECK</text>
+    <text class="t" x="100" y="48">Build and test evidence</text>
+    <text class="d" x="100" y="86">Results collected for this exact version</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Report failed or missing: blocked</text>
+  </g>
+  <use href="#down" x="110" y="783"/>
+
+  <g transform="translate(60 816)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">4</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED CHECK</text>
+    <text class="t" x="100" y="48">Security checks</text>
+    <text class="d" x="100" y="86">Code, dependency, secret and image scans</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Critical finding open: blocked</text>
+  </g>
+  <use href="#down" x="110" y="985"/>
+
+  <g transform="translate(60 1018)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">5</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED CHECK</text>
+    <text class="t" x="100" y="48">Operational readiness</text>
+    <text class="d" x="100" y="86">Alerts, runbook, on-call and recovery plan</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">No owner or recovery plan: blocked</text>
+  </g>
+  <use href="#down" x="110" y="1187"/>
+
+  <g transform="translate(60 1220)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">6</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED CHECK</text>
+    <text class="t" x="100" y="48">Dependency review</text>
+    <text class="d" x="100" y="86">Other changes, services and windows compared</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Conflict found: owners decide</text>
+  </g>
+  <use href="#down" x="110" y="1389"/>
+
+  <g transform="translate(60 1422)">
+    <rect class="person" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1F7A4D"/><text class="n" x="50" y="66">7</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">PERSON DECIDES</text>
+    <text class="t" x="100" y="48">Approval gates</text>
+    <text class="d" x="100" y="86">Reviewers chosen by risk see all the evidence</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">No response: escalate, never approve</text>
+  </g>
+  <use href="#down" x="110" y="1591"/>
+
+  <g transform="translate(60 1624)">
+    <rect class="person" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1F7A4D"/><text class="n" x="50" y="66">8</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">PERSON OR POLICY</text>
+    <text class="t" x="100" y="48">Deployment authorization</text>
+    <text class="d" x="100" y="86">One version, one environment, one window</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Version changed: checks and approvals expire</text>
+  </g>
+  <use href="#down" x="110" y="1793"/>
+
+  <g transform="translate(60 1826)">
+    <rect class="run" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#FFFFFF"/><text class="n" x="50" y="66" style="fill:#1C1A1A">9</text>
+    <text class="k" x="816" y="44" fill="#FFFFFF">CI/CD SYSTEM</text>
+    <text class="t" x="100" y="48" style="fill:#FFFFFF">CI/CD execution</text>
+    <text class="d" x="100" y="86" style="fill:#FFFFFF">Your existing pipeline runs the deployment</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Failed or timed out: alert on-call</text>
+  </g>
+  <use href="#down" x="110" y="1995"/>
+
+  <g transform="translate(60 2028)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="65" style="font-size:25px">10</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED CHECK</text>
+    <text class="t" x="100" y="48">Production verification</text>
+    <text class="d" x="100" y="86">Running version, health, errors and latency</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Unhealthy or unknown: go to recovery</text>
+  </g>
+  <use href="#down" x="260" y="2197"/>
+  <use href="#down" x="700" y="2197"/>
+
+  <g transform="translate(60 2230)">
+    <rect class="person" width="410" height="150" rx="18"/>
+    <text x="26" y="40" font-size="23" font-weight="700" fill="#1F7A4D">11. VERIFIED</text>
+    <text class="t" x="26" y="82">Closure</text>
+    <text class="d" x="26" y="120">Evidence kept in one record</text>
+  </g>
+  <g transform="translate(490 2230)">
+    <rect width="410" height="150" rx="18" fill="#FCECEB" stroke="#E0423F" stroke-width="2"/>
+    <text x="26" y="40" font-size="23" font-weight="700" fill="#E0423F">11. NOT VERIFIED</text>
+    <text class="t" x="26" y="82">Recovery</text>
+    <text class="d" x="26" y="120">A person picks the action</text>
+  </g>
+
+  <rect x="60" y="2416" width="840" height="110" rx="18" fill="#1C1A1A"/>
+  <text x="480" y="2464" font-size="31" font-weight="700" fill="#FFFFFF" text-anchor="middle">Scheduled is not authorized</text>
+  <text x="480" y="2504" font-size="31" font-weight="700" fill="#FFFFFF" text-anchor="middle">Deployed is not verified</text>
+
+  <path d="M 60 2562 H 900" stroke="#E2E2E2" stroke-width="2"/>
+  <text x="60" y="2598" font-size="21" font-weight="700" fill="#1C1A1A">Clickmasters AI Automation</text>
+  <text x="900" y="2598" font-size="21" fill="#4D4A4A" text-anchor="end">clickmastersaiautomation.com</text>
+</svg>
