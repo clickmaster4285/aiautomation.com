@@ -33,7 +33,7 @@ export const retailPlanogramComplianceAutomation: BlogArticle = {
   metaDescription:
     'Planogram compliance automation, step by step: check shelf photos against the right plan, tell stockouts from misplaced products, and verify every fix.',
   keywords:
-    'planogram compliance, planogram compliance automation, retail planogram compliance, planogram compliance software, planogram compliance AI, planogram compliance computer vision, planogram audit, shelf audit, planogram execution, planogram vs realogram, planogram example',
+    'planogram compliance, planogram compliance automation, retail planogram compliance, planogram compliance software, planogram compliance AI, planogram compliance computer vision, planogram audit, shelf audit, planogram execution, planogram vs realogram, planogram example, planogram compliance vs on-shelf availability',
   banner: {
     src: `${IMG}/banner.svg`,
     alt: 'Approved planogram beside a shelf photo with one product missing and two swapped',
@@ -46,7 +46,7 @@ export const retailPlanogramComplianceAutomation: BlogArticle = {
   category: 'AI Workflow Automation',
   datePublished: '2027-01-01',
   dateModified: '2027-01-01',
-  readMinutes: 30,
+  readMinutes: 32,
   intro: [
     'Head office approves a planogram, sends it to 200 stores and marks the reset complete. On the shelf, something else happens. One store has no stock of a new product and fills the gap with its neighbor. Another is still using last season’s layout. A third builds the promotional display a week late.',
     'Researchers measured that last problem. They tracked nearly 15,000 promotional displays from one large US retailer with sensors. About 29% never reached the sales floor, and the rest were out for only 62% of the planned time ([Zeng, Agarwal and Stamatopoulos, 2024](' + MSOM + ')). Just 2% went up and came down on schedule ([Phys.org summary](' + PHYS + ')). That is one chain in 2017 and 2018, and it covers displays rather than regular shelves. Still, it shows how far a plan and a store can drift apart.',
@@ -154,6 +154,56 @@ export const retailPlanogramComplianceAutomation: BlogArticle = {
             {
               type: 'p',
               text: '**What is a good score?** We found published "typical" figures from 40% to over 90%. They came from vendors and rarely linked to a study we could check. Measure your own stores for a few weeks and improve on that.',
+            },
+            {
+              type: 'p',
+              text: 'Settle three rules before the first score, because each one changes the result:',
+            },
+            {
+              type: 'list',
+              items: [
+                '**Score the shelf as found.** Take the audit photo before anyone fixes anything. If staff tidy first, you measure the tidying.',
+                '**Report hidden positions separately.** If 10 of 100 positions cannot be seen, say "90 checked, 10 not visible." Do not count them as right or wrong.',
+                '**Write down the tolerance.** Decide whether 2 facings instead of 3 is a failure, and for which products.',
+              ],
+            },
+          ],
+        },
+        {
+          heading: 'Planogram compliance vs on-shelf availability',
+          blocks: [
+            {
+              type: 'p',
+              text: '**On-shelf availability** asks whether shoppers can buy the product. **Planogram compliance** asks whether it is where the plan says. The two can move apart. If all six coffees are on the shelf in the wrong order, availability is 100% and placement is poor. If five are perfectly placed and one is sold out, placement looks good and shoppers still leave without the sixth.',
+            },
+            {
+              type: 'p',
+              text: 'Report both, because different people fix them. Store or merchandising teams correct a layout. Replenishment solves missing stock. One blended score hides which team should act.',
+            },
+          ],
+        },
+        {
+          heading: 'How often should you audit planogram compliance?',
+          blocks: [
+            {
+              type: 'p',
+              text: 'We found no independent standard. Vendor guides suggest anything from weekly to monthly, and most agree on a check after every reset. Let change and value set the pace:',
+            },
+            {
+              type: 'table',
+              caption: 'A starting schedule to adjust with your own results',
+              head: ['When', 'Which stores', 'Why'],
+              rows: [
+                ['Once the reset deadline has passed', 'Every store that received the new layout', 'Catches wrong versions and missing fixtures early'],
+                ['First day of a promotion', 'Every store in the campaign', 'A late display cannot win back its lost days'],
+                ['Between resets, often', 'Fast-moving categories and high-sales stores', 'These shelves change most and matter most'],
+                ['Between resets, less often', 'A rotating sample of the other stores', 'Shows slow drift without auditing everything'],
+                ['Every cycle', 'A few random stores that passed', 'Tests whether the good scores are real'],
+              ],
+            },
+            {
+              type: 'p',
+              text: 'Two things make a sample misleading. One is choosing stores that are easy to reach. The other is letting people check only their own work. Mix regions, store sizes and formats, and have someone from outside the store review part of the photos. If a category passes several times in a row, audit it less. If it keeps failing, find the cause before you add more audits.',
             },
           ],
         },
@@ -294,6 +344,10 @@ export const retailPlanogramComplianceAutomation: BlogArticle = {
             {
               type: 'p',
               text: 'A useful task leaves no questions: "Bay 3, shelf 2. Swap Dark Roast and Breakfast Blend. Dark Roast goes third from the left with 3 facings. Due today at 4 p.m. Photo attached." "Fix coffee shelf" is not a task.',
+            },
+            {
+              type: 'p',
+              text: '**The cause decides the owner.** The store manager owns placement and facings. Replenishment owns missing stock. Merchandising owns a layout that does not fit the fixture, and the product data team owns a wrong code or size. In some categories, a supplier or distributor fills the shelf, so agree in advance who receives those tasks.',
             },
             {
               type: 'p',
@@ -500,7 +554,7 @@ export const retailPlanogramComplianceAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Published results can be impressive. They also show why review matters. In a 2025 study designed for 7-Eleven stores, product detection reached 94.6% precision and 93.0% recall ([Scientific Reports](' + SCI_REPORTS + ')). Recall of 93% means that about 7 of every 100 products were not detected. In a real audit, each of those can look like a missing product. The same authors write that "product occlusion is common in retail shelves, affecting accurate planogram compliance checks."',
+          text: 'Published results can be impressive. They also show why review matters. A 2025 study of a system designed for 7-Eleven stores in Taiwan reported 94.6% precision and 93.0% recall for product detection ([Scientific Reports](' + SCI_REPORTS + ')). Recall of 93% means that about 7 of every 100 products were not detected. In a real audit, each of those can look like a missing product. Detection only finds a product. Deciding which product it is comes next, and that step can add errors of its own. The same authors write that "product occlusion is common in retail shelves, affecting accurate planogram compliance checks."',
         },
         {
           type: 'table',
@@ -512,14 +566,14 @@ export const retailPlanogramComplianceAutomation: BlogArticle = {
             ['Poor lighting or glare', 'Labels cannot be read', 'Retake the photo'],
             ['Blocked or partly visible shelf', 'Hidden products count as missing', 'Mark the area as not visible, and retake'],
             ['Wrong camera angle', 'Positions and facings are miscounted', 'Guide the shot, and retake'],
-            ['Product moved by a shopper', 'A one-minute mess becomes a violation', 'Let staff tidy up first; act on repeats'],
+            ['Product moved by a shopper', 'A one-minute mess becomes a violation', 'Record it as found, fix it on the spot, and act only on repeats'],
             ['Store-specific layout', 'A correct shelf fails', 'Fix the link between store and planogram'],
             ['Outdated reference data', 'Delisted items expected, new ones unknown', 'Update references with each assortment change'],
           ],
         },
         {
           type: 'p',
-          text: 'The choice of tool matters as well. Microsoft says its general Custom Vision service "isn’t optimal for detecting subtle differences in images" ([Microsoft Learn](' + AZ_CUSTOM + ')). Two flavors of the same brand can be exactly that.',
+          text: 'The choice of tool matters as well. Microsoft says its general Custom Vision service "isn’t optimal for detecting subtle differences in images" ([Microsoft Learn](' + AZ_CUSTOM + ')). Its example is small cracks and dents, but two flavors of one brand can be just as close. The service also has a setting tuned for retail items, so test any tool on your own look-alike packs before you decide.',
         },
       ],
       subsections: [
@@ -547,7 +601,7 @@ export const retailPlanogramComplianceAutomation: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'Microsoft once offered product recognition for shelf photos, with planogram matching. The preview was retired on March 31, 2025, and calls to it now fail ([Microsoft Learn](' + AZ_PRODUCT + ')). A Microsoft moderator confirmed that the planogram API was included, and pointed users to Custom Vision ([Microsoft Q&A](' + AZ_PLANOGRAM + ')). Custom Vision now has its own planned retirement, with support for existing customers until September 25, 2028.',
+              text: 'Microsoft once offered product recognition for shelf photos, with planogram matching. The preview was retired on March 31, 2025, and calls to it now fail ([Microsoft Learn](' + AZ_PRODUCT + ')). A Microsoft moderator confirmed that the planogram API was included, and pointed users to Custom Vision ([Microsoft Q&A](' + AZ_PLANOGRAM + ')). Custom Vision now has its own planned retirement, with support for existing customers until [September 25, 2028](' + AZ_CUSTOM + '). The wider Image Analysis service is due to [shut down on the same day](' + AZ_PRODUCT + '). A team that followed the advice would have to move twice in less than four years.',
             },
             {
               type: 'p',
@@ -617,7 +671,7 @@ export const retailPlanogramComplianceAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Two cautions. First, leave unreadable photos out of the compliance rate and report them separately. Second, be careful with sales claims. Better execution may help sales, but price, season and weather change them too. If you want to know, compare similar stores with and without the new process. Our [reporting automation services](/services/ai-reporting-automation) can help once the definitions are agreed.',
+          text: 'Two cautions. First, leave unreadable photos out of the compliance rate and report them separately. Second, be careful with sales claims. In the display study from the introduction, displays lifted sales of the promoted products 2.3% more when they were up during the campaign than during a non-campaign week ([Phys.org](' + PHYS + ')). That is a real effect, but far smaller than many vendor promises, and it covers displays at one retailer. Price, season and weather change sales too. To learn your own number, compare similar stores with and without the new process. Our [reporting automation services](/services/ai-reporting-automation) can help once the definitions are agreed.',
         },
       ],
     },
@@ -656,6 +710,7 @@ export const retailPlanogramComplianceAutomation: BlogArticle = {
               type: 'list',
               items: [
                 'The planogram ID and version match this store and today’s date.',
+                'The first photo shows the shelf as found, before any fixes.',
                 'The fixture has the same number of shelves as the plan.',
                 'Every planned product is visible. Each missing one has a reason: stockroom, no stock, not found or not carried.',
                 'Products are in the planned order, in the right section.',
