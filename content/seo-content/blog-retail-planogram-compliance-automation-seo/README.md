@@ -154,7 +154,44 @@ Inbound link opportunities (not made, because the brief says not to change unrel
 | Blog listing | In the "AI workflow automation" topic. "Latest articles" shows four posts, and older entries with the same date come first |
 | Length | Well above the 2,500 to 3,500 word target. The brief asks for six details on each of 14 stages, three scenarios, twelve KPIs and nine FAQs |
 
-## 10. Next, when data is available
+## 10. Audit, second pass (1 Jan 2027)
+
+Every cited claim was checked again, and five more US searches were read: planogram compliance automation, planogram compliance software, how to measure planogram compliance, audit frequency, compliance vs on-shelf availability.
+
+Pages added to the comparison. Results come from a page reader that summarizes, so treat details as notes:
+
+| Page | Adds | Still unanswered |
+|---|---|---|
+| TROC | Include difficult stores; auditors should not check themselves | How the fix is verified; no mention of AI |
+| Neurolabs | One strict formula with reason codes | Sampling, accuracy, AI limits |
+| DigitalPlace | Compliance vs on-shelf availability | No sources; no review of uncertain results |
+| BitReport | Plan version first, unassessed positions reported | How often to check |
+| ShopWithEileen | Check 7 to 14 days after a reset, recheck at 35 to 45 days | No independent source |
+| AisleStock, Taqtics, LEAFIO, jeCheck | Weekly to monthly checks, more after resets | No shared standard; the advice differs |
+| Umbrex | Above 90% high, below 80% low | No source for the thresholds |
+| PlanoHero, implementation problems | Fixture mismatch, missed or wrong versions | How a fix is proved |
+
+| Problem found | Fix |
+|---|---|
+| No advice on how often to audit or which stores | New H3 with a schedule and sampling rules |
+| Compliance and on-shelf availability not compared (section 2 had set it aside, but several ranking pages cover it) | New H3 |
+| "Let staff tidy up first" would distort the score | Changed to "record it as found"; added to the scoring rules and checklist |
+| Hidden positions and tolerances not covered in scoring | Three rules after the formulas |
+| Owners by cause not stated | Paragraph in stages 9 to 12 |
+| 7-Eleven study: country missing; detection could be read as full recognition | Wording corrected |
+| Custom Vision quote lacked context (Microsoft's example is cracks and dents; a retail setting exists) | Context added |
+| Image Analysis also shuts down on 25 Sep 2028 | Added, with sources beside both dates |
+| No independent figure on sales | 2.3% from the display study, with its limits |
+
+Checked and left out:
+
+- **Google Vertex AI Vision (Product Recognizer, Tag Recognizer).** Search excerpts quote a notice: deprecated 15 Jun 2026, end of life 30 Sep 2026. The notice did not appear when Google's own pages were read. Open https://docs.cloud.google.com/vision-ai/docs/product-recognizer in a browser; if the banner is there, it belongs in the section on vision services changing.
+- **Dreze, Hoch and Purk (1994),** sales changes of 5 to 6% from reorganizing shelves. Seen only as an excerpt, and it is about better layouts, not compliance.
+- **"Compliance drops about 10% a week" and "7.8% more sales".** Repeated by many pages; the original study was not found.
+
+Limits of this pass: the M&SOM and HBS pages were confirmed through search excerpts, and the Scientific Reports figures through excerpts of the paper, because those sites blocked the reader. Quant Retail still returns 403.
+
+## 11. Next, when data is available
 
 1. Sign in to Ubersuggest and add volume and difficulty to section 3. Retry Google Trends.
 2. Four to six weeks after publishing, compare Search Console queries with section 2. If "how to read a planogram" appears, consider a separate post for store staff.
