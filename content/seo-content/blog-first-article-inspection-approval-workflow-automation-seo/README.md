@@ -82,11 +82,17 @@ There is no new product launch readiness article on the site, although the brief
 | PPAP purpose | AIAG manual page |
 | Quotes on ballooning and first production run | Quality Magazine, 2019 and 2021 |
 | CMM import | Ideagen and Net-Inspect product pages |
-| **Rev C form changes; two different signers; repeat FAI until no nonconformances; Boeing evaluation; Lockheed Martin RMS two-year rule; ballooned drawings not mandatory (Rev B FAQ)** | **Search excerpts of the official PDFs only.** The PDFs could not be opened as text. Confirm these against the PDFs |
+| Rev C changes: sign-off on Form 1 only, second sign-off required, FAIR identifier required, one-off exemption removed, not a product acceptance document, software revision | IAQG change summary (11 Jul 2023), PDF read in the audit |
+| Evaluation triggers, two-year gap, units, "Pass" errors, requirements from design, corrective action and repeat FAI | Boeing FAI planning requirements (2025), which quotes AS9102C, PDF read in the audit |
+| Two signers, ballooned document, approval before shipment, follow-up FAI regardless of disposition | L3Harris QA-01.1.1 (20 Feb 2024), PDF read in the audit |
+| First production run, self-inspection, ballooning not required under Rev B | IAQG 9102B FAQ (19 Feb 2015), PDF read in the audit |
+| Multidisciplinary review of changes | Quality Progress, Nov 2022, PDF read in the audit. Written before release; the IAQG summary confirms a multidisciplinary reference was added |
+| IA9100 draft: process verification is "more than FAI" | IAQG key change summary, Nov 2023, PDF read in the audit. It is a draft summary, not the published text |
+| **Lockheed Martin RMS two-year rule; IA9100:2026 announcement on iaqg.org** | **Search excerpts only (both pages returned 403).** Two consultant pages that were read give the same IA9100 date, 18 Dec 2026 |
 
-- **AS9102C itself is paywalled and was not read.** The article says so and tells readers to buy it.
-- Sources disagree on the name of Form 1 field 20 ("Verified By" or "Reviewed By"). The article follows IAQG and gives no field numbers.
-- "Should not be the same individual" is a recommendation in the Lockheed Martin guidebook. Some vendor pages call it mandatory. The article quotes the guidebook.
+- **AS9102C itself is paywalled and was not read in full.** The article says so and tells readers to buy it.
+- "Should not be the same individual" is a recommendation, not a "shall". IAQG's draft Rev C forms use the same words. The article quotes L3Harris.
+- No 9102 revision after Rev C was found. Check again when IAQG issues the IA9100 transition plan.
 - Lockheed Martin RMS's general quality document (Procure-2-011) is looser on the two-year gap than its FAI guidelines. The article cites the FAI guidelines.
 
 Our own reasoning, not sourced: status model, routing table, KPI definitions, system ownership table, and every value in the examples.
@@ -107,7 +113,8 @@ Inbound link opportunity (not made, because the brief says not to change other p
 | Title, H1 and meta description length | Within the limits in `types.ts` |
 | Production build, type check, page render, SVG render, JSON-LD validation | Not run: the commands were not permitted in the session |
 | Share image (og.webp) | Not generated; the site default is used until the image script is run and ogImage is set |
-| Length | About 5,000 words with tables and FAQs, above the 2,800 to 3,500 target, because of the number of sections the brief requires |
+| Audit, 1 Jan 2027 | Corrected: the repeat-FAI source was called an IAQG article but is from Quality Progress; change decisions were given to one quality engineer; customer approval was listed as a Rev C change; the prototype statement had no supporting source. Added: missing triggers, self-inspection check, approved sources, units and "Pass" checks, open-nonconformance status and KPI, IA9100 note. The Lockheed Martin MFC source was replaced, because it could not be opened |
+| Length | About 5,500 words with tables and FAQs, above the 2,800 to 3,500 target, because of the number of sections the brief requires |
 
 ## 9. Next
 
