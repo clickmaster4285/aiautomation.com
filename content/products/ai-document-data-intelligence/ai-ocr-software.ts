@@ -31,7 +31,8 @@
 // 1 January 2027: assigned "AI-native OCR software" as a secondary keyword. Two sections added: what the label means, and
 // what happens after reading (classification, extraction, validation, scores, exceptions, APIs). They stay short and link
 // to the pages that own extraction and document workflows. "AI-native" has no agreed definition: say so, and never
-// present it as a certification or a Clickmasters product.
+// present it as a certification or a Clickmasters product. The comparison section's 500-value example is invented and says so;
+// it is not an accuracy claim about any tool.
 //
 // Inline links use [anchor text](/path) and only work in rich fields: paragraphs, features.intro and
 // gettingStarted.intro. Every link used is listed in `internalLinks`. No links to noindex /solutions/*/for-* pages.
@@ -275,6 +276,22 @@ export const aiOcrSoftware: ProductPageContent = {
         { title: 'Validate', description: 'Dates, sums and references checked by rules.' },
         { title: 'Handle Exceptions', description: 'A person corrects it with the page in view.' },
         { title: 'Integrate', description: 'Values, scores and positions sent by API.' },
+      ],
+    },
+    {
+      eyebrow: 'Comparing Tools',
+      heading: 'How to Compare AI-Native OCR Software on Your Own Pages',
+      accentWords: 4,
+      paragraphs: [
+        'Most comparisons ask which tool reads the most values correctly. A better question is how many wrong values it lets through without a warning. Take an invented example with 500 values. Tool A gets 480 right and 20 wrong, and flags 18 of the wrong ones for review. Tool B gets 490 right and 10 wrong, but flags only one. Tool B is the more accurate reader, yet it puts nine wrong values into your system and Tool A puts in two.',
+        'So record four numbers for each tool: values read correctly, wrong values that were not flagged, values a person had to check, and minutes spent checking. The third matters because a tool can look safe by flagging nearly everything, which only moves the typing to a review screen.',
+        'Then make the test harder on purpose. Include a layout the tool has not seen, a two-page table, a page photographed at an angle, a stamp over a number and a page where the value you want is missing. The last one is the most revealing: a good tool returns nothing, and a poor one returns something that looks right. Run the same pages twice as well, because some AI models can give a different answer the second time.',
+      ],
+      points: [
+        { title: 'Silent Errors', description: 'Wrong values that no one was warned about.' },
+        { title: 'Review Load', description: 'How many values a person must still check.' },
+        { title: 'Missing Values', description: 'Does it leave a gap, or make one up?' },
+        { title: 'Repeat Runs', description: 'The same page should give the same answer.' },
       ],
     },
     {
@@ -530,6 +547,11 @@ export const aiOcrSoftware: ProductPageContent = {
       question: 'What is AI-native OCR software?',
       answer:
         'OCR built around trained models, so it reads text, layout and document type together instead of relying on a template for each form. The term has no official definition, so test any tool on your own pages and check that it gives a score for each value.',
+    },
+    {
+      question: 'How do I compare two OCR tools fairly?',
+      answer:
+        'Run the same real pages through both and count the wrong values that were not flagged, not only the total read correctly. Include new layouts, poor photos and pages where a value is missing, and note how much checking each tool leaves for a person.',
     },
     {
       question: 'Can OCR read handwriting?',

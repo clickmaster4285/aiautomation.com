@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="2846" viewBox="0 0 960 2846" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+  <style>
+    .t { font-size: 32px; font-weight: 700; fill: #1C1A1A }
+    .d { font-size: 25px; fill: #4D4A4A }
+    .f { font-size: 25px; font-weight: 700; fill: #E0423F }
+    .n { font-size: 28px; font-weight: 700; fill: #FFFFFF; text-anchor: middle }
+    .k { font-size: 23px; font-weight: 700; text-anchor: end }
+    .auto { fill: #F4F4F4; stroke: #E2E2E2; stroke-width: 2 }
+    .person { fill: #E7F4ED; stroke: #1F7A4D; stroke-width: 2 }
+    .run { fill: #1C1A1A }
+    .fail { fill: #FFFFFF; stroke: #E0423F; stroke-width: 1.5 }
+    .ex { fill: #FCECEB; stroke: #E0423F; stroke-width: 2 }
+  </style>
+  <defs>
+    <g id="down"><path d="M 0 0 V 22" stroke="#4D4A4A" stroke-width="3"/><path d="M -8 18 L 0 31 L 8 18 z" fill="#4D4A4A"/></g>
+  </defs>
+  <rect width="960" height="2846" fill="#FFFFFF"/>
+  <text x="60" y="70" font-size="21" font-weight="700" fill="#E0423F">CLOUD SECURITY MISCONFIGURATION REMEDIATION</text>
+  <text x="60" y="124" font-size="40" font-weight="700" fill="#1C1A1A" font-family="'Playfair Display', Georgia, 'Times New Roman', serif">From finding to verified fix</text>
+  <text x="60" y="168" font-size="26" fill="#4D4A4A">Each red line leads to the exception path below.</text>
+
+  <g transform="translate(60 210)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">1</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Finding detection</text>
+    <text class="d" x="100" y="86">Collected from posture tools and cloud services</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Source stops reporting: raise an alert</text>
+  </g>
+  <use href="#down" x="110" y="379"/>
+
+  <g transform="translate(60 412)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">2</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Normalization</text>
+    <text class="d" x="100" y="86">One format; duplicates join one case</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Match unclear: a person decides</text>
+  </g>
+  <use href="#down" x="110" y="581"/>
+
+  <g transform="translate(60 614)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">3</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Asset and owner</text>
+    <text class="d" x="100" y="86">Account, environment, application and team</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">No owner found: goes to the cloud team</text>
+  </g>
+  <use href="#down" x="110" y="783"/>
+
+  <g transform="translate(60 816)">
+    <rect class="person" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1F7A4D"/><text class="n" x="50" y="66">4</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">RULES + PERSON</text>
+    <text class="t" x="100" y="48">Risk prioritization</text>
+    <text class="d" x="100" y="86">Exposure, data, business role and signs of use</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Data type unknown: treat as sensitive</text>
+  </g>
+  <use href="#down" x="110" y="985"/>
+
+  <g transform="translate(60 1018)">
+    <rect class="person" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1F7A4D"/><text class="n" x="50" y="66">5</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">DRAFT + REVIEW</text>
+    <text class="t" x="100" y="48">Remediation planning</text>
+    <text class="d" x="100" y="86">The fix, what it could break, how to undo it</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">No safe fix yet: temporary mitigation</text>
+  </g>
+  <use href="#down" x="110" y="1187"/>
+
+  <g transform="translate(60 1220)">
+    <rect class="person" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1F7A4D"/><text class="n" x="50" y="66">6</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">PERSON OR POLICY</text>
+    <text class="t" x="100" y="48">Approval</text>
+    <text class="d" x="100" y="86">One exact change, approved by the right role</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">No reply: escalate, never approve</text>
+  </g>
+  <use href="#down" x="110" y="1389"/>
+
+  <g transform="translate(60 1422)">
+    <rect class="run" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#FFFFFF"/><text class="n" x="50" y="66" style="fill:#1C1A1A">7</text>
+    <text class="k" x="816" y="44" fill="#FFFFFF">WITHIN SET LIMITS</text>
+    <text class="t" x="100" y="48" style="fill:#FFFFFF">Controlled execution</text>
+    <text class="d" x="100" y="86" style="fill:#FFFFFF">Through code, a cloud API or an assigned task</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Failed or partial: stop, a person takes over</text>
+  </g>
+  <use href="#down" x="110" y="1591"/>
+
+  <g transform="translate(60 1624)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">8</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED CHECK</text>
+    <text class="t" x="100" y="48">Security verification</text>
+    <text class="d" x="100" y="86">Is the exposure really gone? Test the resource</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Still exposed: reopen the case</text>
+  </g>
+  <use href="#down" x="110" y="1793"/>
+
+  <g transform="translate(60 1826)">
+    <rect class="person" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1F7A4D"/><text class="n" x="50" y="66">9</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">CHECK + OWNER</text>
+    <text class="t" x="100" y="48">Functional verification</text>
+    <text class="d" x="100" y="86">Does the service still work for its users?</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Service broken: roll back and plan again</text>
+  </g>
+  <use href="#down" x="110" y="1995"/>
+
+  <g transform="translate(60 2028)">
+    <rect width="840" height="110" rx="18" fill="#1F7A4D"/>
+    <circle cx="50" cy="55" r="28" fill="#FFFFFF"/><text class="n" x="50" y="64" style="font-size:25px;fill:#1F7A4D">10</text>
+    <text class="t" x="100" y="48" style="fill:#FFFFFF">Closure and evidence</text>
+    <text class="d" x="100" y="86" style="fill:#FFFFFF">Finding, decision, change and both results kept</text>
+  </g>
+
+  <text x="60" y="2200" font-size="23" font-weight="700" fill="#E0423F">EXCEPTION PATH</text>
+  <g transform="translate(60 2220)">
+    <rect class="ex" width="410" height="126" rx="18"/>
+    <text x="24" y="50" font-size="28" font-weight="700" fill="#1C1A1A">Human review required</text>
+    <text class="d" x="24" y="92">Unclear, sensitive or shared</text>
+  </g>
+  <g transform="translate(490 2220)">
+    <rect class="ex" width="410" height="126" rx="18"/>
+    <text x="24" y="50" font-size="28" font-weight="700" fill="#1C1A1A">Remediation failed</text>
+    <text class="d" x="24" y="92">Back to planning</text>
+  </g>
+  <g transform="translate(60 2364)">
+    <rect class="ex" width="410" height="126" rx="18"/>
+    <text x="24" y="50" font-size="28" font-weight="700" fill="#1C1A1A">Risk accepted</text>
+    <text class="d" x="24" y="92">Named owner and expiry date</text>
+  </g>
+  <g transform="translate(490 2364)">
+    <rect class="ex" width="410" height="126" rx="18"/>
+    <text x="24" y="50" font-size="28" font-weight="700" fill="#1C1A1A">Temporary mitigation</text>
+    <text class="d" x="24" y="92">The real fix stays scheduled</text>
+  </g>
+  <text x="480" y="2536" font-size="26" font-weight="700" fill="#1C1A1A" text-anchor="middle">Exception ended? The case returns to step 4.</text>
+
+  <rect x="60" y="2570" width="840" height="110" rx="18" fill="#1C1A1A"/>
+  <text x="480" y="2618" font-size="31" font-weight="700" fill="#FFFFFF" text-anchor="middle">Changed is not fixed</text>
+  <text x="480" y="2658" font-size="31" font-weight="700" fill="#FFFFFF" text-anchor="middle">Closed is not verified</text>
+
+  <path d="M 60 2770 H 900" stroke="#E2E2E2" stroke-width="2"/>
+  <g font-size="23" fill="#1C1A1A">
+    <rect class="auto" x="60" y="2706" width="30" height="30" rx="6"/><text x="102" y="2729">Automated</text>
+    <rect class="person" x="262" y="2706" width="30" height="30" rx="6"/><text x="304" y="2729">Person involved</text>
+    <rect class="run" x="520" y="2706" width="30" height="30" rx="6"/><text x="562" y="2729">Changes the cloud</text>
+  </g>
+  <text x="60" y="2810" font-size="21" font-weight="700" fill="#1C1A1A">Clickmasters AI Automation</text>
+  <text x="900" y="2810" font-size="21" fill="#4D4A4A" text-anchor="end">clickmastersaiautomation.com</text>
+</svg>

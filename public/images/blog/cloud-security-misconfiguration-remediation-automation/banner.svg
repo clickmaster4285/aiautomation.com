@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+  <rect width="1280" height="420" fill="#F4F4F4"/>
+
+  <!-- Closed ticket -->
+  <rect x="36" y="66" width="230" height="214" rx="12" fill="#FFFFFF" stroke="#1C1A1A" stroke-width="4"/>
+  <rect x="36" y="66" width="230" height="46" rx="12" fill="#1C1A1A"/><rect x="36" y="96" width="230" height="16" fill="#1C1A1A"/>
+  <text x="56" y="97" font-size="20" font-weight="700" fill="#FFFFFF">TICKET</text>
+  <path d="M 58 140 H 220 M 58 166 H 190 M 58 192 H 206" stroke="#BDBDBD" stroke-width="8" stroke-linecap="round"/>
+  <rect x="58" y="218" width="186" height="44" rx="10" fill="#E7F4ED" stroke="#1F7A4D" stroke-width="2"/>
+  <text x="151" y="248" font-size="23" font-weight="700" fill="#1F7A4D" text-anchor="middle">Closed</text>
+  <text x="151" y="326" font-size="20" font-weight="700" fill="#1C1A1A" text-anchor="middle">What the ticket says</text>
+
+  <!-- Cloud with an open storage bucket -->
+  <path d="M 398 280 C 330 280 322 196 386 184 C 388 108 496 84 530 146 C 588 116 648 156 634 212 C 680 226 672 280 622 280 z" fill="#FFFFFF" stroke="#1C1A1A" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 452 176 L 466 254 C 468 264 544 264 546 254 L 560 176 z" fill="#1C1A1A"/>
+  <ellipse cx="506" cy="176" rx="54" ry="13" fill="#4D4A4A" stroke="#1C1A1A" stroke-width="4"/>
+  <rect x="488" y="212" width="36" height="28" rx="5" fill="#E0423F"/>
+  <path d="M 495 212 V 202 C 495 188 515 188 517 198" stroke="#E0423F" stroke-width="5" fill="none" stroke-linecap="round"/>
+
+  <!-- Still reachable from the internet -->
+  <path d="M 752 214 H 582" stroke="#E0423F" stroke-width="6" stroke-dasharray="14 9"/>
+  <path d="M 588 202 L 566 214 L 588 226 z" fill="#E0423F"/>
+  <g fill="none" stroke="#1C1A1A" stroke-width="4"><circle cx="806" cy="214" r="48" fill="#FFFFFF"/><ellipse cx="806" cy="214" rx="20" ry="48"/><path d="M 758 214 H 854 M 766 190 H 846 M 766 238 H 846"/></g>
+  <text x="506" y="326" font-size="20" font-weight="700" fill="#1C1A1A" text-anchor="middle">Storage bucket</text>
+  <text x="806" y="326" font-size="20" font-weight="700" fill="#E0423F" text-anchor="middle">Still public</text>
+  <path d="M 36 352 H 874" stroke="#BDBDBD" stroke-width="2"/>
+  <text x="455" y="386" font-size="21" fill="#4D4A4A" text-anchor="middle">The ticket is closed. The exposure is not.</text>
+
+  <!-- Verification board -->
+  <rect x="916" y="34" width="328" height="352" rx="16" fill="#FFFFFF" stroke="#E2E2E2" stroke-width="2"/>
+  <text x="942" y="76" font-size="19" font-weight="700" fill="#4D4A4A">FIX VERIFICATION</text>
+  <g fill="#1F7A4D"><circle cx="956" cy="116" r="15"/><circle cx="956" cy="164" r="15"/></g>
+  <path d="M 949 116 l 5 6 l 10 -12 M 949 164 l 5 6 l 10 -12" stroke="#FFFFFF" stroke-width="3.5" fill="none"/>
+  <circle cx="956" cy="212" r="15" fill="#E0423F"/>
+  <path d="M 950 206 l 12 12 M 962 206 l -12 12" stroke="#FFFFFF" stroke-width="3.5"/>
+  <circle cx="956" cy="260" r="14" fill="#FFFFFF" stroke="#4D4A4A" stroke-width="3"/>
+  <g font-size="21" fill="#1C1A1A">
+    <text x="984" y="123">Change applied</text><text x="984" y="171">Ticket closed</text>
+    <text x="984" y="219" font-weight="700">Public access test</text><text x="984" y="267">Service check</text>
+  </g>
+  <rect x="938" y="306" width="284" height="58" rx="12" fill="#FCECEB" stroke="#E0423F" stroke-width="2"/>
+  <text x="1080" y="343" font-size="25" font-weight="700" fill="#E0423F" text-anchor="middle">Not resolved</text>
+</svg>

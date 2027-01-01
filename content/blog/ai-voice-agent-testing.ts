@@ -34,7 +34,7 @@ export const aiVoiceAgentTesting: BlogArticle = {
   category: 'AI Voice Agents',
   datePublished: '2026-12-12',
   dateModified: '2027-01-01',
-  readMinutes: 17,
+  readMinutes: 19,
   intro: [
     'A voice agent can sound perfect in a browser demo and still fail its first real caller: a pause long enough that the caller says "hello?", a cut-off while someone reads out their phone number, a transfer that rings a voicemail box, or a date of birth heard wrong. None of these shows up in a transcript review. They happen in the audio, in the timing and on the phone network.',
     'This voice agent testing guide covers those voice-only problems, whichever platform you build on: seven tests, what to measure in each, which setting each one tunes, and how to work out the cost of a call that actually did its job. It then covers tool calls, made-up answers and security, and ends with a test plan you can follow. For the general method of building a test set and setting pass marks, it links to our guides on chatbot and agent testing rather than repeating them.',
@@ -206,6 +206,21 @@ export const aiVoiceAgentTesting: BlogArticle = {
           ],
         },
       ],
+      subsections: [
+        {
+          heading: 'Word error rate, and why it is not enough',
+          blocks: [
+            {
+              type: 'p',
+              text: 'Speech tools are usually compared by word error rate: the words added, missed or swapped, divided by the words actually spoken ([Microsoft](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-custom-speech-evaluate-data)). It is useful for comparing two speech models on the same recordings. It is a poor pass mark for a phone agent, because every word counts the same. If a caller says 20 words and the agent gets one digit of the phone number wrong, the error rate is only 5%, and the callback still goes to a stranger.',
+            },
+            {
+              type: 'p',
+              text: 'The type of error does help you find the cause. Microsoft links many missed words to a weak audio signal, added words to noise or other people talking, and swapped words to names and terms the model has not learned. Report results by caller group too, such as accent, age and type of phone. An average can look healthy while one group of customers is misheard on most calls.',
+            },
+          ],
+        },
+      ],
     },
     {
       heading: 'Test 6: The legal moments, spoken and logged',
@@ -345,6 +360,32 @@ export const aiVoiceAgentTesting: BlogArticle = {
           text: 'Keep one sheet with the scenario, the pass mark, the result, the recording and who signed it off. That record is what turns a voice agent testing guide into evidence you can show a manager, a client or a regulator.',
         },
       ],
+      subsections: [
+        {
+          heading: 'How many test calls are enough?',
+          blocks: [
+            {
+              type: 'p',
+              text: 'Fewer clean runs prove less than people expect. A rule of thumb from statistics, the rule of three, says that if a scenario passes every time, its real failure rate could still be as high as about three divided by the number of runs (with 95% confidence):',
+            },
+            {
+              type: 'table',
+              caption: 'What a perfect result can and cannot rule out',
+              head: ['Runs with no failure', 'The real failure rate could still be up to', 'Reasonable for'],
+              rows: [
+                ['10', 'About 30%', 'Finding obvious faults early'],
+                ['30', 'About 10%', 'Everyday questions, where a slip is easy to put right'],
+                ['100', 'About 3%', 'Bookings and changes to a record'],
+                ['300', 'About 1%', 'Identity checks, emergencies and disclosures'],
+              ],
+            },
+            {
+              type: 'p',
+              text: 'The rule assumes that the runs are independent and resemble real calls, so 300 copies of one clean script prove less than the table suggests. Nobody can place 300 calls by hand either. Use simulated callers for the volume, keep real calls for the phone network, and protect the highest-risk moments with a fixed rule or a person as well as a test.',
+            },
+          ],
+        },
+      ],
     },
     {
       heading: 'Worked example: an after-hours line for a dental practice',
@@ -356,7 +397,7 @@ export const aiVoiceAgentTesting: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'The test plan: 40 scripted scenarios, each run three times by a simulated caller; 20 recordings of staff reading patient names, dates of birth and phone numbers for replay; and 30 real calls by staff from mobiles and a landline, some in a noisy room. Pass marks are agreed before the first run. Test bookings go into a copy of the diary with made-up patients, not the live one.',
+          text: 'The test plan: 40 scripted scenarios, each run three times by a simulated caller; 20 recordings of staff reading patient names, dates of birth and phone numbers for replay; and 30 real calls by staff from mobiles and a landline, some in a noisy room. Three runs are enough to find faults, not to prove there are none, so the emergency and identity scenarios are repeated many more times before launch. Pass marks are agreed before the first run. Test bookings go into a copy of the diary with made-up patients, not the live one.',
         },
         {
           type: 'p',
@@ -498,6 +539,7 @@ export const aiVoiceAgentTesting: BlogArticle = {
     { label: 'ElevenLabs: Conversation flow', url: 'https://elevenlabs.io/docs/eleven-agents/customization/conversation-flow', checked: '2026-12-12' },
     { label: 'OpenAI: Voice activity detection', url: 'https://developers.openai.com/api/docs/guides/realtime-vad', checked: '2026-12-12' },
     { label: 'FCC 24-17 Declaratory Ruling (AI voices under the TCPA)', url: 'https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf', checked: '2026-12-12' },
+    { label: 'Microsoft Learn: Test accuracy of a custom speech model (word error rate)', url: 'https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-custom-speech-evaluate-data', checked: '2027-01-01' },
     { label: 'OWASP: LLM01 Prompt Injection', url: 'https://genai.owasp.org/llmrisk/llm01-prompt-injection/', checked: '2027-01-01' },
     { label: 'European Commission AI Act Service Desk: Article 50', url: 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50', checked: '2026-12-12' },
     { label: 'European Commission AI Act Service Desk: Article 113', url: 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113', checked: '2026-12-12' },

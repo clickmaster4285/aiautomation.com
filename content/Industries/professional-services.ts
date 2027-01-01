@@ -297,6 +297,63 @@ export const professionalServices: ServiceContent = {
       ],
     },
     {
+      type: 'grid',
+      eyebrow: 'Who you write to',
+      tone: 'ink',
+      heading: 'Five Contact Groups, and How to Treat Each One',
+      subheading:
+        'Most firms hold one mailing list and send it everything. Splitting it by relationship matters more than splitting it by industry.',
+      columns: ['Group', 'What automation can do', 'What to avoid'],
+      items: [
+        {
+          title: 'Current clients',
+          columns: [
+            'Tell the engagement lead about a renewal date, a new contact or a change in the client\'s business',
+            'Sales emails that the engagement lead has not seen',
+          ],
+        },
+        {
+          title: 'Past clients',
+          columns: [
+            'Remind the partner who led the work to check in, with a summary of what was done and when',
+            'Treating them as new leads. They know you already',
+          ],
+        },
+        {
+          title: 'Referrers',
+          columns: [
+            'Record who sent whom, and prompt a thank-you and an update',
+            'Sharing anything about the client they introduced without permission',
+          ],
+        },
+        {
+          title: 'People who asked but did not buy',
+          columns: [
+            'Send an occasional article on the problem they described, and alert the partner if they return',
+            'Weekly emails. Long decisions need patience, not volume',
+          ],
+        },
+        {
+          title: 'Former staff',
+          columns: [
+            'Keep details current and invite them to events, where they have agreed to hear from you',
+            'Assuming that a leaver wants to stay on the list',
+          ],
+        },
+      ],
+    },
+    {
+      type: 'text',
+      eyebrow: 'Partner approval',
+      tone: 'paper',
+      heading: 'Getting Partner Approval Without Creating a Queue',
+      content: [
+        'Approval is where marketing in a firm usually stops. An article waits three weeks for a partner who is busy with a client, and the event it was about has passed. The answer is not to skip the partner. It is to ask less of them, and to ask in time:',
+        '• **Sort by risk.** An event invitation in approved wording needs one check. A case study, a view on new regulation or a message to a key client needs the partner every time.\n• **Show only what matters.** The partner sees the draft, who will receive it and the two claims that need checking, not the whole campaign.\n• **Set a deadline and a deputy.** After two working days, a reminder goes out; after four, a named deputy is asked. Silence never counts as approval.\n• **Keep the record.** The approved version, the approver and the date are saved, which helps if a client or your professional body asks.',
+        'Start with one practice group and one moment, such as event follow-up. Once two or three partners trust it, the others are easier to convince.',
+      ],
+    },
+    {
       type: 'text',
       eyebrow: 'Measuring marketing',
       tone: 'secondary',

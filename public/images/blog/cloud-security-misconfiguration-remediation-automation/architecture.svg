@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1550" viewBox="0 0 960 1550" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+  <style>
+    .l { font-size: 23px; font-weight: 700; fill: #E0423F }
+    .s { font-size: 29px; font-weight: 700; fill: #1C1A1A; text-anchor: middle }
+    .w { font-size: 28px; fill: #FFFFFF }
+    .t { font-size: 29px; font-weight: 700; fill: #1C1A1A }
+    .d { font-size: 24px; fill: #4D4A4A }
+    .src { fill: #F4F4F4; stroke: #E2E2E2; stroke-width: 2 }
+    .sys { fill: #FFFFFF; stroke: #BDBDBD; stroke-width: 2 }
+  </style>
+  <rect width="960" height="1550" fill="#FFFFFF"/>
+  <text x="60" y="70" font-size="21" font-weight="700" fill="#E0423F">INTEGRATION ARCHITECTURE</text>
+  <text x="60" y="124" font-size="40" font-weight="700" fill="#1C1A1A" font-family="'Playfair Display', Georgia, 'Times New Roman', serif">Where the remediation workflow sits</text>
+
+  <text class="l" x="60" y="182">1. WHERE FINDINGS COME FROM</text>
+  <rect class="src" x="60" y="200" width="840" height="66" rx="14"/><text class="s" x="480" y="243">CSPM and CNAPP platforms</text>
+  <rect class="src" x="60" y="278" width="840" height="66" rx="14"/><text class="s" x="480" y="321">AWS, Azure and Google Cloud checks</text>
+  <rect class="src" x="60" y="356" width="840" height="66" rx="14"/><text class="s" x="480" y="399">Vulnerability scanners and SIEM</text>
+
+  <path d="M 480 430 V 474" stroke="#4D4A4A" stroke-width="3"/><path d="M 472 470 L 480 485 L 488 470 z" fill="#4D4A4A"/>
+  <text class="d" x="504" y="464">Webhook, API or scheduled sync</text>
+
+  <text class="l" x="60" y="526">2. REMEDIATION WORKFLOW</text>
+  <rect x="60" y="544" width="840" height="288" rx="18" fill="#1C1A1A"/>
+  <g fill="#E0423F"><circle cx="106" cy="594" r="7"/><circle cx="106" cy="642" r="7"/><circle cx="106" cy="690" r="7"/><circle cx="106" cy="738" r="7"/><circle cx="106" cy="786" r="7"/></g>
+  <text class="w" x="132" y="604">Join duplicate findings into one case</text>
+  <text class="w" x="132" y="652">Look up the asset and its owner</text>
+  <text class="w" x="132" y="700">Apply priority and approval rules</text>
+  <text class="w" x="132" y="748">Hold the verified state, set by testing</text>
+  <text class="w" x="132" y="796">Log every decision</text>
+
+  <path d="M 460 840 V 882" stroke="#4D4A4A" stroke-width="3"/><path d="M 452 879 L 460 894 L 468 879 z" fill="#4D4A4A"/>
+  <path d="M 500 894 V 852" stroke="#4D4A4A" stroke-width="3"/><path d="M 492 855 L 500 840 L 508 855 z" fill="#4D4A4A"/>
+  <text class="d" x="528" y="875">Updates both ways</text>
+
+  <text class="l" x="60" y="936">3. SYSTEMS THAT FIX AND RECORD</text>
+  <rect x="60" y="954" width="410" height="106" rx="14" fill="#E7F4ED" stroke="#1F7A4D" stroke-width="2"/><text class="t" x="86" y="1000">Infrastructure code</text><text class="d" x="86" y="1034">Makes the lasting fix</text>
+  <rect x="490" y="954" width="410" height="106" rx="14" fill="#E7F4ED" stroke="#1F7A4D" stroke-width="2"/><text class="t" x="516" y="1000">Cloud APIs</text><text class="d" x="516" y="1034">Limited, approved fixes</text>
+  <rect class="sys" x="60" y="1080" width="410" height="106" rx="14"/><text class="t" x="86" y="1126">Jira or ServiceNow</text><text class="d" x="86" y="1160">Tasks and change records</text>
+  <rect class="sys" x="490" y="1080" width="410" height="106" rx="14"/><text class="t" x="516" y="1126">Slack or Teams</text><text class="d" x="516" y="1160">Approvals and alerts</text>
+  <rect class="sys" x="60" y="1206" width="410" height="106" rx="14"/><text class="t" x="86" y="1252">Identity system</text><text class="d" x="86" y="1286">Roles, owners, approvers</text>
+  <rect class="sys" x="490" y="1206" width="410" height="106" rx="14"/><text class="t" x="516" y="1252">Reporting and audit</text><text class="d" x="516" y="1286">Evidence and trends</text>
+
+  <rect x="60" y="1338" width="840" height="110" rx="18" fill="#FCECEB" stroke="#E0423F" stroke-width="2"/>
+  <text x="480" y="1385" font-size="30" font-weight="700" fill="#E0423F" text-anchor="middle">Tool offline, or two systems disagree?</text>
+  <text x="480" y="1422" font-size="26" fill="#1C1A1A" text-anchor="middle">The case stays open and an owner is alerted.</text>
+
+  <path d="M 60 1484 H 900" stroke="#E2E2E2" stroke-width="2"/>
+  <text x="60" y="1520" font-size="21" font-weight="700" fill="#1C1A1A">Clickmasters AI Automation</text>
+  <text x="900" y="1520" font-size="21" fill="#4D4A4A" text-anchor="end">clickmastersaiautomation.com</text>
+</svg>

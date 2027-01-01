@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="2334" viewBox="0 0 960 2334" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+  <style>
+    .t { font-size: 32px; font-weight: 700; fill: #1C1A1A }
+    .d { font-size: 25px; fill: #4D4A4A }
+    .f { font-size: 25px; font-weight: 700; fill: #E0423F }
+    .n { font-size: 28px; font-weight: 700; fill: #FFFFFF; text-anchor: middle }
+    .k { font-size: 23px; font-weight: 700; text-anchor: end }
+    .auto { fill: #F4F4F4; stroke: #E2E2E2; stroke-width: 2 }
+    .person { fill: #E7F4ED; stroke: #1F7A4D; stroke-width: 2 }
+    .safety { fill: #FCECEB; stroke: #E0423F; stroke-width: 2 }
+    .fail { fill: #FFFFFF; stroke: #E0423F; stroke-width: 1.5 }
+  </style>
+  <defs>
+    <g id="down"><path d="M 0 0 V 22" stroke="#4D4A4A" stroke-width="3"/><path d="M -8 18 L 0 31 L 8 18 z" fill="#4D4A4A"/></g>
+  </defs>
+  <rect width="960" height="2334" fill="#FFFFFF"/>
+  <text x="60" y="70" font-size="21" font-weight="700" fill="#E0423F">FLEET DEFECT RESOLUTION</text>
+  <text x="60" y="124" font-size="40" font-weight="700" fill="#1C1A1A" font-family="'Playfair Display', Georgia, 'Times New Roman', serif">From driver inspection to audit record</text>
+  <text x="60" y="168" font-size="26" fill="#4D4A4A">The red line in a step shows what happens when it fails.</text>
+
+  <g transform="translate(60 210)">
+    <rect class="person" width="840" height="112" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1F7A4D"/><text class="n" x="50" y="66">1</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">PERSON</text>
+    <text class="t" x="100" y="48">Driver inspection</text>
+    <text class="d" x="100" y="86">Driver checks the vehicle and finds a defect</text>
+  </g>
+  <use href="#down" x="110" y="325"/>
+
+  <g transform="translate(60 358)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">2</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Defect submission</text>
+    <text class="d" x="100" y="86">Vehicle, driver, defect and photos in one record</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Fields missing: driver is asked for them</text>
+  </g>
+  <use href="#down" x="110" y="527"/>
+
+  <g transform="translate(60 560)">
+    <rect class="person" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1F7A4D"/><text class="n" x="50" y="66">3</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">PERSON DECIDES</text>
+    <text class="t" x="100" y="48">Classification and triage</text>
+    <text class="d" x="100" y="86">Rules route the defect; a reviewer decides</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">No response: escalate, stay restricted</text>
+  </g>
+  <use href="#down" x="110" y="729"/>
+
+  <g transform="translate(60 762)">
+    <rect class="safety" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#E0423F"/><text class="n" x="50" y="66">4</text>
+    <text class="k" x="816" y="44" fill="#E0423F">SAFETY CONTROL</text>
+    <text class="t" x="100" y="48">Vehicle status control</text>
+    <text class="d" x="100" y="86">Assignment blocked while a restriction is active</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Dispatch sync fails: restriction stays, alert sent</text>
+  </g>
+  <use href="#down" x="110" y="931"/>
+
+  <g transform="translate(60 964)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">5</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Repair work order</text>
+    <text class="d" x="100" y="86">Every defect ID is tied to one work order</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Duplicate report: link to the open defect</text>
+  </g>
+  <use href="#down" x="110" y="1133"/>
+
+  <g transform="translate(60 1166)">
+    <rect class="person" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1F7A4D"/><text class="n" x="50" y="66">6</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">PERSON DECIDES</text>
+    <text class="t" x="100" y="48">Approval and parts</text>
+    <text class="d" x="100" y="86">Estimate approved; parts and vendor arranged</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Estimate revised: new approval needed</text>
+  </g>
+  <use href="#down" x="110" y="1335"/>
+
+  <g transform="translate(60 1368)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">7</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED CHECK</text>
+    <text class="t" x="100" y="48">Repair evidence</text>
+    <text class="d" x="100" y="86">Technician or vendor submits; rules check it</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Incomplete: back to technician or vendor</text>
+  </g>
+  <use href="#down" x="110" y="1537"/>
+
+  <g transform="translate(60 1570)">
+    <rect class="safety" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#E0423F"/><text class="n" x="50" y="66">8</text>
+    <text class="k" x="816" y="44" fill="#E0423F">SAFETY CONTROL</text>
+    <text class="t" x="100" y="48">Verification</text>
+    <text class="d" x="100" y="86">Result reviewed; other open defects checked</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Check fails: repair is reopened</text>
+  </g>
+  <use href="#down" x="110" y="1739"/>
+
+  <g transform="translate(60 1772)">
+    <rect class="person" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1F7A4D"/><text class="n" x="50" y="66">9</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">PERSON DECIDES</text>
+    <text class="t" x="100" y="48">Authorized return to service</text>
+    <text class="d" x="100" y="86">A named person releases; dispatch is updated</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Not authorized: vehicle not available</text>
+  </g>
+  <use href="#down" x="110" y="1941"/>
+
+  <g transform="translate(60 1974)">
+    <rect class="auto" width="840" height="112" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="65" style="font-size:25px">10</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Audit record</text>
+    <text class="d" x="100" y="86">Every step kept with time, person and status</text>
+  </g>
+
+  <rect x="60" y="2122" width="840" height="110" rx="18" fill="#1C1A1A"/>
+  <text x="480" y="2170" font-size="31" font-weight="700" fill="#FFFFFF" text-anchor="middle">Repair complete is not cleared for service</text>
+  <text x="480" y="2206" font-size="25" fill="#FFFFFF" text-anchor="middle">Only step 9 makes the vehicle available again.</text>
+
+  <path d="M 60 2268 H 900" stroke="#E2E2E2" stroke-width="2"/>
+  <text x="60" y="2304" font-size="21" font-weight="700" fill="#1C1A1A">Clickmasters AI Automation</text>
+  <text x="900" y="2304" font-size="21" fill="#4D4A4A" text-anchor="end">clickmastersaiautomation.com</text>
+</svg>
