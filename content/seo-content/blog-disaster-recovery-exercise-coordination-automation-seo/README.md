@@ -76,7 +76,14 @@ Read through a page reader that summarizes.
 | Drill or recovery mode, instances not cleaned up | AWS DRS docs |
 | Test failover and isolated network | Microsoft Learn, updated 29 Nov 2026 |
 | Calendar availability APIs | Microsoft Graph and Google Calendar docs |
-| **CISA Volume 6** quotes and default frequency; **FEMA** tracking quote; **SP 800-34** and **SP 800-84** frequency | **Search excerpts of the official PDFs only.** The PDFs could not be opened as text in the session. Confirm these against the PDFs |
+| **CISA Volume 6** quotes and frequency; **FEMA** tracking quote; **SP 800-34** and **SP 800-84** frequency | **Search excerpts of the official PDFs only,** searched again in the audit. The PDFs could not be opened as text in either session. Confirm these against the PDFs |
+
+Audit, 1 Jan 2027:
+
+- Removed "CISA uses once a year as a default". No excerpt supports it: the yearly minimum seen is for plan reviews, and yearly testing appears only in a sample policy. Section V, Step 2 of the guide was not visible.
+- SP 800-34 also contains yearly wording, apparently in its sample templates. The article follows the main text, which says "organization-defined frequency".
+- HIPAA testing is now described as addressable, and the USENIX "too obvious to list" point follows the source more closely.
+- Fixed in the article: sign-in finding wording, who receives overdue actions, no override of the safety check, and drill permissions that could also start a real recovery.
 
 Our own reasoning, not sourced: the go or no-go rules, when to require a retest, the KPI definitions, the controls by exercise type, and every value in the examples.
 

@@ -106,7 +106,7 @@ export const disasterRecoveryExerciseCoordinationAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: `In 2024, an infrastructure team at the University of Michigan ran tabletop exercises on its own recovery plans and published the results. Most plans assumed natural disasters. Most services had no current build guide. Some authors had left out shared services such as power, networking and authentication because they seemed "too obvious to list" ([USENIX](${USENIX})). Capable teams have these gaps, because plans are written separately and systems keep changing.`,
+          text: `In 2024, an infrastructure team at the University of Michigan ran tabletop exercises on its own recovery plans and published the results. Most plans assumed natural disasters. Most services had no current build guide. Some participants felt that shared services such as power, networking and authentication were "too obvious to list," but the team added them to the plans ([USENIX](${USENIX})). Capable teams have these gaps, because plans are written separately and systems keep changing.`,
         },
         {
           type: 'p',
@@ -234,7 +234,7 @@ export const disasterRecoveryExerciseCoordinationAutomation: BlogArticle = {
             },
             {
               type: 'p',
-              text: 'The workflow should hold the exercise at this gate instead of sending a warning that people can ignore. If someone overrides it, keep the name and reason. Access is often the slowest item, so request it early through your normal [IT service request process](/blog/it-service-request-fulfillment-automation).',
+              text: 'The workflow should hold the exercise at this gate instead of sending a warning that people can ignore. If someone with authority overrides it, keep the name and reason. Do not allow an override of the safety line. Access is often the slowest item, so request it early through your normal [IT service request process](/blog/it-service-request-fulfillment-automation).',
             },
           ],
         },
@@ -298,7 +298,7 @@ export const disasterRecoveryExerciseCoordinationAutomation: BlogArticle = {
               caption: 'Example corrective action record (fictional)',
               head: ['Field', 'Entry'],
               rows: [
-                ['Finding', 'Users could not sign in for 45 minutes after the servers were running'],
+                ['Finding', 'Users could not sign in after the servers were running. Found at 12:50, and service confirmed at 13:35'],
                 ['Evidence', 'Sign-in error log, timeline entries 12:50 to 13:35'],
                 ['Affected service and impact', 'Order system. Main cause of the missed RTO'],
                 ['Root cause', 'Confirmed: recovery servers pointed to the identity service at the failed site'],
@@ -311,7 +311,7 @@ export const disasterRecoveryExerciseCoordinationAutomation: BlogArticle = {
             },
             {
               type: 'p',
-              text: 'If the root cause is not established, write "unknown" and make finding it the first action. Automation routes the finding, sends reminders and escalates overdue items to whoever accepted the risk. "Done" should only move a finding to review. The reviewer accepts the evidence, rejects it or asks for a retest. Require a retest when the finding caused a missed objective or changed a technical procedure. A corrected phone number needs only a test call.',
+              text: 'If the root cause is not established, write "unknown" and make finding it the first action. Automation routes the finding, sends reminders and escalates overdue items to the risk owner, the person accountable for the affected service. "Done" should only move a finding to review. The reviewer accepts the evidence, rejects it or asks for a retest. Require a retest when the finding caused a missed objective or changed a technical procedure. A corrected phone number needs only a test call.',
             },
           ],
         },
@@ -331,11 +331,11 @@ export const disasterRecoveryExerciseCoordinationAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: `There is no single interval that fits every organization. NIST’s CP-4 control leaves the frequency to the organization ([SP 800-53](${NIST_CP4})), and so does its contingency planning guide ([SP 800-34](${NIST_34})). CISA’s guide uses once a year as a default, and more often for very critical or fast-changing services ([CISA](${CISA_SC})). NIST’s exercise guide adds that exercises should follow organizational changes and plan updates as well as a regular cycle ([SP 800-84](${NIST_84})).`,
+          text: `There is no single interval that fits every organization. NIST’s CP-4 control leaves the frequency to the organization ([SP 800-53](${NIST_CP4})). Its contingency planning guide does too, but it scales the type of exercise: a tabletop is enough for low-impact systems, while high-impact systems need a full-scale exercise that includes failover to the alternate site ([SP 800-34](${NIST_34})). CISA’s guide makes frequency part of each organization’s exercise strategy, and notes that highly critical services may need testing more often ([CISA](${CISA_SC})). NIST’s exercise guide adds that exercises should follow organizational changes and plan updates as well as a regular cycle ([SP 800-84](${NIST_84})).`,
         },
         {
           type: 'p',
-          text: `Your regulators, contracts and insurers may set their own terms. The HIPAA Security Rule, for example, asks for "periodic testing and revision of contingency plans," without naming an interval ([45 CFR 164.308](${HIPAA})). Set the frequency by business impact, then bring an exercise forward after a major change, a failed objective or a real incident.`,
+          text: `Your regulators, contracts and insurers may set their own terms. The HIPAA Security Rule, for example, lists "periodic testing and revision of contingency plans" as an addressable specification, without naming an interval ([45 CFR 164.308](${HIPAA})). Set the frequency by business impact, then bring an exercise forward after a major change, a failed objective or a real incident.`,
         },
       ],
     },
@@ -501,7 +501,7 @@ export const disasterRecoveryExerciseCoordinationAutomation: BlogArticle = {
           type: 'list',
           items: [
             '**Mark every message** "EXERCISE" so that nobody mistakes it for a real event, and agree on a phrase that means a real incident has begun.',
-            '**Keep failover rights out of the workflow account.** It does not need them to coordinate.',
+            '**Keep failover rights out of the workflow account.** It does not need them to coordinate. Before you let it start a drill, check whether the same permission could also start a real recovery. If so, a person should start the drill.',
             '**Use least privilege and time limits** for participants and suppliers, and remove the access afterward.',
             '**Never store passwords** in plans, tickets or evidence. Link to the vault.',
             '**Protect recovery documents.** They describe your weak points and how to reach critical systems.',
@@ -624,7 +624,7 @@ export const disasterRecoveryExerciseCoordinationAutomation: BlogArticle = {
     {
       question: 'How often should an organization test its disaster recovery plan?',
       answer:
-        'NIST lets each organization define the frequency. CISA’s guide uses once a year as a default, and more often for very critical or fast-changing services. Also hold one after a major system change, a failed objective or a real incident, and check whether a regulator, contract or insurer sets a stricter requirement.',
+        'There is no universal interval. NIST lets each organization define the frequency, so set it by business impact and exercise the most critical services more often. Also hold one after a major system change, a failed objective or a real incident, and check whether a regulator, contract or insurer sets a stricter requirement.',
     },
     {
       question: 'What should a disaster recovery exercise checklist include?',
