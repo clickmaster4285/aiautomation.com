@@ -4,7 +4,7 @@
     .d { font-size: 25px; fill: #4D4A4A }
     .f { font-size: 25px; font-weight: 700; fill: #E0423F }
     .n { font-size: 28px; font-weight: 700; fill: #FFFFFF; text-anchor: middle }
-    .k { font-size: 17px; font-weight: 700; text-anchor: end }
+    .k { font-size: 23px; font-weight: 700; text-anchor: end }
     .auto { fill: #F4F4F4; stroke: #E2E2E2; stroke-width: 2 }
     .person { fill: #E7F4ED; stroke: #1F7A4D; stroke-width: 2 }
     .safety { fill: #FCECEB; stroke: #E0423F; stroke-width: 2 }
@@ -65,7 +65,7 @@
     <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">5</text>
     <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
     <text class="t" x="100" y="48">Repair work order</text>
-    <text class="d" x="100" y="86">One work order against one defect ID</text>
+    <text class="d" x="100" y="86">Every defect ID is tied to one work order</text>
     <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
     <text class="f" x="100" y="139">Duplicate report: link to the open defect</text>
   </g>

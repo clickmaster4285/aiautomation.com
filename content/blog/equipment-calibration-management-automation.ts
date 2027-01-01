@@ -344,7 +344,7 @@ export const equipmentCalibrationManagementAutomation: BlogArticle = {
             },
             {
               type: 'p',
-              text: 'Never return an instrument to active use because a repair task is marked complete. The instrument goes back into service only after the recalibration results are reviewed and the designated person authorizes it.',
+              text: 'Never return an instrument to active use because a repair task is marked complete. The instrument goes back into service only after the recalibration results are reviewed and the designated person authorizes it. Vehicles need the same separation between repair and release, which our guide to [returning fleet vehicles to service](/blog/fleet-defect-resolution-automation) covers.',
             },
           ],
         },
