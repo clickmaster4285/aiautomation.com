@@ -323,7 +323,7 @@ export const userAccessReviewAutomation: BlogArticle = {
                 ENTRA_CREATE +
                 ')). APIs do not always return the new state either. Under the SCIM protocol, a successful PATCH may return the resource or “HTTP status code 204 (No Content)” ([RFC 7644](' +
                 SCIM_PROTOCOL +
-                ')), so a separate read is the reliable check.',
+                ')), so a separate read is the reliable check. Insecure cloud settings need the same discipline, as our guide to [proving a cloud misconfiguration is fixed](/blog/cloud-security-misconfiguration-remediation-automation) shows.',
             },
           ],
         },

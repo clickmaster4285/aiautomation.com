@@ -109,9 +109,11 @@ Every source is listed at the end of the article file with its URL. The ones mos
 | Security Hub CSPM statuses and the 12 or 24 hour schedule | AWS user guide |
 | AWS Config acts on a snapshot; a failed action creates a blocking exception | AWS developer guide and API reference |
 | Azure Policy: about 15 minutes after an update, 24 hour cycle | Microsoft Learn |
-| Defender for Cloud: "mitigated" exemptions raise the secure score in Azure | Microsoft Learn, updated 20 Dec 2026 |
-| Security Health Analytics: daily, or 48 hours on Standard | Google Cloud docs |
-| Security group changes and open connections | Amazon EC2 user guide |
+| Defender for Cloud: a "mitigated" exemption counts as healthy. The page says both "secure score increases" and "you don't gain points", so the article only says it stops lowering the score | Microsoft Learn, updated 20 Dec 2026 |
+| Security Health Analytics: some detectors on change; batch daily, or 48 hours on Standard | Google Cloud docs |
+| Security group changes: sessions allowed by a rule open to all addresses (with open outbound rules) drop at once; tracked ones survive | Amazon EC2 user guide |
+| Public storage checks: S3 policy status; Azure 30 seconds, 401 or 409; Google up to 10 minutes, 401 or 403 | Amazon S3, Microsoft Learn and Google Cloud docs |
+| Logs that may not exist: S3 object reads, Google Data Access logs, 90-day event history | CloudTrail and Google Cloud docs |
 
 NIST SP 800-53 text was read on the CSF Tools copy. NIST SP 800-40 Rev. 4 could not be read in this session, so it is not cited.
 
@@ -133,12 +135,12 @@ Searched the live blog and the repository for cloud security, CSPM, misconfigura
 Services: ai-workflow-automation, data-and-integration, business-process-automation, ai-agents-and-assistants, and /free-automation-audit. The strategy advisory page was reviewed and left out, because it does not support any passage.
 Posts: data-reconciliation-between-systems, ai-security-questionnaire-automation, ai-automation-monitoring, user-access-review-automation, production-deployment-readiness-automation, it-service-request-fulfillment-automation (related). The deployment readiness post ships from the same branch.
 
-Inbound link opportunities (not implemented):
+Inbound links (added in the audit, one sentence each):
 
 | Page | Where |
 |---|---|
 | /blog/user-access-review-automation | "Verify the change took effect" |
-| /blog/production-deployment-readiness-automation | Security row of the readiness checks |
+| /blog/production-deployment-readiness-automation | After the table of readiness checks |
 | /blog/ai-security-questionnaire-automation | "Build an approved security evidence library first" |
 
 ## 9. Checks
@@ -150,6 +152,19 @@ Inbound link opportunities (not implemented):
 | `tsc`, `next build`, local render, mobile render | Not run: the commands were not permitted in the session |
 | Share image (og.webp) | Not generated; the site default is used until the image script is run and ogImage is set |
 | Length | Above the 2,500 to 3,500 word target. The brief asks for six details on each of 15 stages, three scenarios, ten KPIs and eight FAQs |
+
+### Audit, 1 Jan 2027
+
+| Found | Fixed |
+|---|---|
+| Example 2 implied that open sessions survive closing a rule open to the internet | Rewritten: with open outbound rules, AWS drops them at once |
+| BOD 25-01 described as requiring agencies to fix deviations | Agencies apply mandatory policies; officials may accept a deviation's risk and must explain it |
+| Security Hub and Google rows left out checks triggered by a change | Added |
+| Azure secure score "increases" | Reworded (see section 6) |
+| The meta description promises proof on three clouds, but only AWS was shown | New public storage table for S3, Azure and Google Cloud |
+| No statement of what the workflow cannot prove; examples assumed logs existed | New limits section; both examples state that logging was already on |
+| Diagram steps (10) and stage numbers (15) did not match | Explained under the diagram |
+| CISA SSVC paragraph was off topic | Removed, with its source |
 
 ## 10. Next, when data is available
 
