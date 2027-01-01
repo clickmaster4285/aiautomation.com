@@ -14,12 +14,17 @@
 // deadline. No carrier-specific windows (carrier claim pages returned 403/404). Not legal advice; contract terms read by
 // AI are never treated as authoritative. No statistics, benchmarks, vendor figures, Clickmasters clients or results.
 // The Northfield Supply example and every number in it are fictional and labeled. No links in FAQ answers.
+// 1 Jan 2027: assigned "cargo claims management" and "claims automation shipping" (the second is a search phrase, not
+// normal English, so it is used only where a sentence can carry it). Added the road, ocean and air comparison: COGSA
+// section 3(6) and 4(5) from the note to 46 U.S.C. 30701 (Cornell LII); Montreal Convention Articles 31 and 35.
 import type { BlogArticle } from './types';
 
 const USC_14706 = 'https://www.law.cornell.edu/uscode/text/49/14706';
 const USC_14101 = 'https://www.law.cornell.edu/uscode/text/49/14101';
 const CFR_370 = 'https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-370';
 const REGAL = 'https://www.law.cornell.edu/supct/html/08-1553.ZO.html';
+const COGSA = 'https://www.law.cornell.edu/uscode/text/46/30701';
+const MONTREAL = 'https://www.cargoclaims.aero/cms?path=%2Fcargoclaims%2Fmontreal-convention';
 
 const IMG = '/images/blog/freight-claims-management-automation';
 const srcSet = (name: string) => `${IMG}/${name}-960.webp 960w, ${IMG}/${name}-1920.webp 1920w, ${IMG}/${name}-2560.webp 2560w`;
@@ -28,21 +33,21 @@ export const freightClaimsManagementAutomation: BlogArticle = {
   slug: 'freight-claims-management-automation',
   title: 'Freight Claims Management Automation | Clickmasters',
   metaDescription:
-    'Freight claims management automation: capture loss and damage reports, match shipments, check evidence and deadlines, then track carrier replies.',
+    'Freight and cargo claims management, automated: capture loss and damage reports, match shipments, check evidence and deadlines, track carrier replies.',
   keywords:
-    'freight claims management, freight claims management automation, freight claim process, how to file a freight claim, freight damage claim, freight claims processing, cargo claims management, concealed damage freight claims, carmack amendment freight claims, freight claim documentation, freight claim tracking, freight claims management software',
+    'freight claims management, freight claims management automation, freight claim process, how to file a freight claim, freight damage claim, freight claims processing, cargo claims management, claims automation shipping, concealed damage freight claims, carmack amendment freight claims, freight claim documentation, freight claim tracking, freight claims management software',
   h1: 'Freight Claims Management: From Damage Report to Carrier Recovery',
   excerpt:
     'How to automate freight claims management from the first damage, loss or shortage report to carrier recovery: shipment matching, evidence checks, carrier rules and deadlines under 49 CFR Part 370, human authorization, carrier follow-up, partial settlements, finance reconciliation and root-cause reporting.',
   ogImage: `${IMG}/og.webp`,
   category: 'Business Process Automation',
   datePublished: '2026-12-28',
-  dateModified: '2026-12-28',
-  readMinutes: 25,
+  dateModified: '2027-01-01',
+  readMinutes: 28,
   intro: [
     'A pallet arrives with three crushed cartons. The driver is waiting, so the receiver writes "3 cartons damaged" on the delivery receipt, takes two photos on a phone and moves on. Two days later, customer service hears from the end customer about two more damaged cartons found when the boxes were opened. Transportation has the PRO number. Finance has the invoice. The photos are in someone’s email. Six weeks on, nobody has filed a claim, and the person who knows the most about the shipment is on vacation.',
-    'That is how most freight claims stall: not because the case is weak, but because the facts sit in five places and nobody owns the next step. **Freight claims management** is the work of turning those scattered facts into a written claim, getting it to the right carrier in time, following it to a decision and recording the money that comes back. This guide shows how to automate that work end to end, while people keep control of what is claimed, what is accepted and what is written off.',
-    'It is written for US manufacturers, distributors, wholesalers, shippers and third-party logistics providers, and for the transportation, warehouse, customer service and finance teams who share the job. It covers shipper-side claims for lost, damaged, short or delayed freight, mainly interstate truckload and less-than-truckload moves. It is not legal advice.',
+    'That is how most freight claims stall: not because the case is weak, but because the facts sit in five places and nobody owns the next step. **Freight claims management** is the work of turning those scattered facts into a written claim, getting it to the right carrier in time, following it to a decision and recording the money that comes back. This guide sets out the kind of claims automation shipping teams can rely on: software does the gathering, checking and chasing, while people keep control of what is claimed, what is accepted and what is written off.',
+    'It is written for US manufacturers, distributors, wholesalers, shippers and third-party logistics providers, and for the transportation, warehouse, customer service and finance teams who share the job. It covers shipper-side claims for lost, damaged, short or delayed freight, mainly interstate truckload and less-than-truckload moves, with a short section on cargo claims management for ocean and air. It is not legal advice.',
   ],
   keyTakeaways: [
     'A **damage note on a delivery receipt is not a claim.** Federal rules say such notations, standing alone, do not meet the claim filing requirements.',
@@ -57,7 +62,7 @@ export const freightClaimsManagementAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Freight claims management is the process a shipper, consignee or logistics provider uses to recover money from a carrier when freight is lost, damaged, short or delayed. It runs from the first report of a problem, through evidence gathering, a written claim, carrier correspondence and settlement, to the moment the recovery is recorded in the books and the case is closed.',
+          text: 'Freight claims management is the process a shipper, consignee or logistics provider uses to recover money from a carrier when freight is lost, damaged, short or delayed. It runs from the first report of a problem, through evidence gathering, a written claim, carrier correspondence and settlement, to the moment the recovery is recorded in the books and the case is closed. Cargo claims management is the same job under another name; the phrase is more common for ocean, air and insurance work.',
         },
         {
           type: 'p',
@@ -85,6 +90,44 @@ export const freightClaimsManagementAutomation: BlogArticle = {
             {
               type: 'p',
               text: 'Concealed damage is the hardest type to recover, because the delivery receipt was signed clean and the carrier will ask whether the damage happened in transit or afterward. Carrier rules and your contract can set their own notice and inspection procedures for it, so the workflow should hold each carrier’s procedure as a reviewed setting rather than a guess.',
+            },
+          ],
+        },
+        {
+          heading: 'Cargo claims management by road, ocean and air',
+          blocks: [
+            {
+              type: 'p',
+              text: 'The steps are alike in every mode, but the clocks are not. A workflow built for trucking will miss an ocean or air deadline, so record the mode and the governing document on every case before any date is calculated:',
+            },
+            {
+              type: 'table',
+              caption: 'Time limits by mode (starting points; the contract and route decide)',
+              head: ['Mode', 'Typical governing rules', 'Telling the carrier', 'Going to court'],
+              rows: [
+                [
+                  'US interstate truck',
+                  'Carmack Amendment and your bill of lading or contract',
+                  'A written claim, within a period that cannot be set below 9 months',
+                  'A period that cannot be set below 2 years from written disallowance',
+                ],
+                [
+                  'Ocean, to or from US ports',
+                  '[Carriage of Goods by Sea Act](' + COGSA + ')',
+                  'Written notice by delivery, or within 3 days if the damage is not apparent',
+                  'Within 1 year of delivery, or of the date the goods should have been delivered',
+                ],
+                [
+                  'International air',
+                  '[Montreal Convention](' + MONTREAL + '), where it applies',
+                  'A written complaint within 14 days of receipt for damage, or 21 days of the goods being made available for delay',
+                  'Within 2 years of arrival, or of the date the aircraft should have arrived',
+                ],
+              ],
+            },
+            {
+              type: 'p',
+              text: 'A late notice has different effects as well. Under the ocean law it does not by itself stop you suing within the year; under the Montreal Convention a late complaint usually ends the claim. Limits on the amount also differ: the ocean law caps liability at $500 per package unless a higher value was declared in the bill of lading. And a door-to-door move can cross several modes, so the place where the damage happened may decide which rules apply. Send those cases to a claims specialist or maritime counsel. The rest of this guide follows US trucking.',
             },
           ],
         },
@@ -130,7 +173,7 @@ export const freightClaimsManagementAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'The workflow below runs every claim through nine stages. Each one has a clear output, and the stages that involve money or legal positions end with a person, not a machine.',
+          text: 'Good cargo claims management comes down to a clear order of work. The workflow below runs every claim through nine stages. Each one has a clear output, and the stages that involve money or legal positions end with a person, not a machine.',
         },
         {
           type: 'figure',
@@ -217,7 +260,7 @@ export const freightClaimsManagementAutomation: BlogArticle = {
             },
             {
               type: 'p',
-              text: 'AI document extraction reads these files and fills structured fields: PRO number, piece counts, dates, item lines, unit prices and notations. Then rules compare them. The delivery date on the receipt should match the TMS. The damaged quantity should not exceed what was shipped. The items on the invoice should match the packing list for the damaged cartons. The photo dates should fall after delivery. How far extraction can be trusted depends on the document; our guide to [document extraction accuracy](/blog/document-extraction-accuracy) explains how to measure it. Delivery evidence in particular is covered in [proof of delivery automation](/blog/proof-of-delivery-automation).',
+              text: '[AI data extraction](/products/ai-document-data-intelligence/ai-data-extraction-software) reads these files and fills structured fields: PRO number, piece counts, dates, item lines, unit prices and notations. Then rules compare them. The delivery date on the receipt should match the TMS. The damaged quantity should not exceed what was shipped. The items on the invoice should match the packing list for the damaged cartons. The photo dates should fall after delivery. How far extraction can be trusted depends on the document; our guide to [document extraction accuracy](/blog/document-extraction-accuracy) explains how to measure it. Delivery evidence in particular is covered in [proof of delivery automation](/blog/proof-of-delivery-automation).',
             },
             {
               type: 'callout',
@@ -401,7 +444,7 @@ export const freightClaimsManagementAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Not every step needs AI, and some steps should not use it. A reliable freight claims system uses AI to read and draft, rules to check and calculate, and people to decide.',
+          text: 'The claims automation shipping departments need is mostly rules, with AI in a few places. Not every step needs AI, and some steps should not use it. A reliable freight claims system uses AI to read and draft, rules to check and calculate, and people to decide.',
         },
         {
           type: 'table',
@@ -430,7 +473,7 @@ export const freightClaimsManagementAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Freight claims processing touches most of the systems a shipper runs. The workflow does not replace them; it reads from them and writes back only what it is allowed to. Most of the shipment facts a claim needs, such as the carrier, the agreed rate and the pickup details, were first recorded when the load was tendered, which is why a clean [load tender workflow](/blog/load-tender-management-automation) makes claims easier later.',
+          text: 'Cargo claims management touches most of the systems a shipper runs. The workflow does not replace them; it reads from them and writes back only what it is allowed to. Most of the shipment facts a claim needs, such as the carrier, the agreed rate and the pickup details, were first recorded when the load was tendered, which is why a clean [load tender workflow](/blog/load-tender-management-automation) makes claims easier later.',
         },
         {
           type: 'table',
@@ -506,7 +549,7 @@ export const freightClaimsManagementAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Measure the current process before you automate, so the change can be judged on your own numbers rather than vendor claims. These are the metrics that tell you whether the process works:',
+          text: 'Any claims automation shipping managers approve should come with a before-and-after comparison. Measure the current process first, so the change can be judged on your own numbers rather than vendor claims. These are the metrics that tell you whether the process works:',
         },
         {
           type: 'table',
@@ -531,7 +574,7 @@ export const freightClaimsManagementAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Start small. One claim type, one business unit or one group of carriers is enough to test the data, the rules and the approvals before every claim depends on them.',
+          text: 'Start small. The claims automation shipping teams trust is usually the kind they could check by hand in the first month. One claim type, one business unit or one group of carriers is enough to test the data, the rules and the approvals before every claim depends on them.',
         },
         {
           type: 'list',
@@ -555,7 +598,7 @@ export const freightClaimsManagementAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Automation tends to pay off when several of these are true:',
+          text: 'Automating cargo claims management tends to pay off when several of these are true:',
         },
         {
           type: 'list',
@@ -603,6 +646,11 @@ export const freightClaimsManagementAutomation: BlogArticle = {
       question: 'What is freight claims management automation?',
       answer:
         'It is the use of workflow software, integrations and AI to run the freight claim process: opening a case when damage, loss or shortage is reported, matching it to the shipment, gathering and checking evidence, tracking deadlines, preparing the claim, recording carrier replies and reconciling recoveries. People still authorize filing and accept settlements.',
+    },
+    {
+      question: 'Is cargo claims management the same as freight claims management?',
+      answer:
+        'Largely, yes. Both mean recovering money when goods are lost, damaged, short or late. Freight claim is the usual term in US trucking, while cargo claim is common in ocean and air transport and in insurance. What changes is the governing law: notice periods, time limits and liability caps differ by mode, so each case should record which rules apply.',
     },
     {
       question: 'How can AI help process freight damage claims?',
@@ -668,5 +716,7 @@ export const freightClaimsManagementAutomation: BlogArticle = {
     { label: '49 U.S.C. 14101: Providing transportation and service (Cornell LII)', url: USC_14101, checked: '2026-12-28' },
     { label: '49 CFR Part 370: Principles and practices for the investigation and voluntary disposition of loss and damage claims (eCFR)', url: CFR_370, checked: '2026-12-28' },
     { label: 'Kawasaki Kisen Kaisha Ltd. v. Regal-Beloit Corp., Nos. 08-1553 and 08-1554, decided June 21, 2010 (Cornell LII)', url: REGAL, checked: '2026-12-28' },
+    { label: 'Carriage of Goods by Sea Act, note to 46 U.S.C. 30701 (Cornell LII)', url: COGSA, checked: '2027-01-01' },
+    { label: 'Montreal Convention, Articles 31 and 35 (text reproduced by CargoClaims.aero)', url: MONTREAL, checked: '2027-01-01' },
   ],
 };

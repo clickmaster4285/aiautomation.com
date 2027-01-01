@@ -5,7 +5,7 @@
 // Primary keyword: "AI automation for ecommerce", with "AI automation for ecommerce businesses", "ecommerce
 // automation services", "AI automation for online stores", "ecommerce workflow automation", "ecommerce operations
 // automation" and "ecommerce business automation".
-// Since the 11 Dec 2026 site audit this page also owns "AI e-commerce automation", "ecommerce automation",
+// Since the 11 Dec 2026 site audit this page also owns "AI ecommerce automation", "ecommerce automation",
 // "AI for online stores" and "ecommerce automation agency" (they return the same results as the primary).
 // NOT targeted here (owned elsewhere, linked instead): /products/ai-ecommerce-automation owns "AI product data and
 // catalog automation", catalog enrichment and "Shopify automation"; its children own software, order processing, inventory, recommendations and shopping assistant terms;
@@ -18,6 +18,11 @@
 // partner status or certifications. Laws and platform facts re-verified on primary sources on 11 Dec 2026
 // (file 06). Not stated (unverified): UK PECR fine levels after the Data (Use and Access) Act, the EU
 // transposition deadline for the withdrawal function, exact webhook topic names, Flow "Run code" plan limits.
+// 1 Jan 2027: assigned "AI customs automation for ecommerce businesses"; customs sections added, and the page now
+// spells "ecommerce" without a hyphen throughout. Customs facts read 1 Jan 2027: CBP e-commerce FAQs (de minimis
+// suspended, informal entry), European Commission (EUR 3 duty), 19 CFR 141.86 and 19 U.S.C. 1484 (Cornell LII), Shopify
+// Help and WooCommerce developer docs. We prepare documents and data only: no customs brokerage, no entry filing, no
+// duty calculation, and AI never has the final say on a code.
 import { ServiceContent } from '../type';
 
 const IMG = '/images/industries/ai-automation-for-ecommerce';
@@ -36,18 +41,18 @@ export const ecommerce: ServiceContent = {
   template: 'pillar',
   faqSchema: true,
   ogImage: `${IMG}/og.webp`,
-  title: 'AI Automation for E-commerce Businesses | Clickmasters',
+  title: 'AI Automation for Ecommerce Businesses | Clickmasters',
   metaDescription:
-    'AI automation for e-commerce: orders, customer support, returns, product listings and follow-ups automated in your store and tools, with people in charge.',
+    'AI automation for ecommerce: orders, customer support, returns, listings and customs paperwork automated in your store and tools, with people in charge.',
   keywords:
-    'ai automation for ecommerce, ai automation for ecommerce businesses, ecommerce automation services, ai automation for online stores, ecommerce workflow automation, ecommerce operations automation, ecommerce business automation, automated returns management, woocommerce automation',
+    'ai automation for ecommerce, ai customs automation for ecommerce businesses, ai automation for ecommerce businesses, ecommerce automation services, ai automation for online stores, ecommerce workflow automation, ecommerce operations automation, ecommerce business automation, automated returns management, woocommerce automation',
   sections: [
     // ========== HERO ==========
     {
       type: 'hero',
-      heading: 'AI Automation for E-commerce: Orders, Support and Store Operations',
+      heading: 'AI Automation for Ecommerce: Orders, Support and Store Operations',
       subheading:
-        'We design, build, connect and maintain automation for online stores. Order checks, delivery updates, customer questions, returns, product listings and follow-up emails run inside the store and tools you already use, such as Shopify, WooCommerce, your help desk and your email platform. Rules and integrations do the exact work, AI reads messages and drafts text, and refunds, pricing, fraud and complaints stay with your team. It starts with a free audit that shows what to automate first and what it will cost to run.',
+        'We design, build, connect and maintain automation for online stores. Order checks, delivery updates, customer questions, returns, product listings, customs paperwork and follow-up emails run inside the store and tools you already use, such as Shopify, WooCommerce, your help desk and your email platform. Rules and integrations do the exact work, AI reads messages and drafts text, and refunds, pricing, fraud and complaints stay with your team. It starts with a free audit that shows what to automate first and what it will cost to run.',
       stats: [
         { label: 'ORDERS', value: 'Checks, delays and updates handled in order' },
         { label: 'CUSTOMERS', value: 'Order questions answered from real data' },
@@ -55,8 +60,8 @@ export const ecommerce: ServiceContent = {
         { label: 'START', value: 'Free audit before anything is built' },
       ],
       ctas: [
-        { text: 'Book Your Free E-commerce Automation Audit', link: '/free-automation-audit', primary: true },
-        { text: 'See AI E-commerce Automation', link: '/products/ai-ecommerce-automation' },
+        { text: 'Book Your Free Ecommerce Automation Audit', link: '/free-automation-audit', primary: true },
+        { text: 'See AI Ecommerce Automation', link: '/products/ai-ecommerce-automation' },
       ],
     },
 
@@ -65,9 +70,9 @@ export const ecommerce: ServiceContent = {
       type: 'text',
       eyebrow: 'At a glance',
       tone: 'ink',
-      heading: 'AI Automation for E-commerce Businesses at a Glance',
+      heading: 'AI Automation for Ecommerce Businesses at a Glance',
       content: [
-        '• **What we offer:** e-commerce automation services, from the audit to design, build, integration and support after launch.\n• **What it covers:** order and fulfilment updates, customer questions, returns and refunds, catalogue upkeep, and review, back-in-stock and lifecycle email.\n• **What it connects:** your store platform, help desk, email and SMS platform, accounting tool, marketplaces and spreadsheets, through their built-in features, APIs and webhooks.\n• **What stays with a person:** refunds outside policy, fraud decisions, pricing, supplier commitments, compensation and any customer who is upset.\n• **Where to start:** a [free automation audit](/free-automation-audit). For the software side of the same work, starting with your product data, see [AI product data and catalog automation](/products/ai-ecommerce-automation).',
+        '• **What we offer:** ecommerce automation services, from the audit to design, build, integration and support after launch.\n• **What it covers:** order and fulfilment updates, customer questions, returns and refunds, catalogue upkeep, and review, back-in-stock and lifecycle email.\n• **If you ship abroad:** AI customs automation for ecommerce businesses prepares product codes, invoices and shipment data for a person or your broker to check.\n• **What it connects:** your store platform, help desk, email and SMS platform, accounting tool, marketplaces and spreadsheets, through their built-in features, APIs and webhooks.\n• **What stays with a person:** refunds outside policy, fraud decisions, pricing, supplier commitments, compensation and any customer who is upset.\n• **Where to start:** a [free automation audit](/free-automation-audit). For the software side of the same work, starting with your product data, see [AI product data and catalog automation](/products/ai-ecommerce-automation).',
       ],
     },
 
@@ -80,7 +85,7 @@ export const ecommerce: ServiceContent = {
       content: [
         'A store owner usually feels the problem as "too many tickets" or "not enough hours". Looked at closely, the work sits in two places:',
         '• **Along the order.** Orders arrive with problems: a missing house number, a gift note, a fraud flag, an item that sold out between checkout and packing. Someone checks them, fixes them and tells the customer. When the parcel is late, someone notices and writes. After delivery, someone handles the return.\n• **Around the order.** Customers ask the same questions in email, chat and social messages. Listings need descriptions, attributes and safety details. Review requests and back-in-stock messages need to go out on time. Finance needs payouts, refunds and fees matched to orders.',
-        'This work grows with sales, not with team size. A store that doubles its orders doubles its "where is my order?" emails. E-commerce workflow automation is how lean teams break that link without making customers feel they are talking to a machine.',
+        'This work grows with sales, not with team size. A store that doubles its orders doubles its "where is my order?" emails. Ecommerce workflow automation is how lean teams break that link without making customers feel they are talking to a machine.',
       ],
       figure: fig(
         'store-anatomy',
@@ -143,10 +148,10 @@ export const ecommerce: ServiceContent = {
       type: 'grid',
       eyebrow: 'AI or rules',
       tone: 'paper',
-      heading: 'AI vs Rule-Based E-commerce Automation: Which Does Each Job',
+      heading: 'AI vs Rule-Based Ecommerce Automation: Which Does Each Job',
       subheading:
-        'Most store automation does not need AI. We use the simplest tool that does the job reliably, and AI only where it reads or writes language.',
-      columns: ['Approach', 'Use it for', 'E-commerce example', 'Not for'],
+        'Good AI automation for ecommerce is mostly not AI. We use the simplest tool that does the job reliably, and AI only where it reads or writes language.',
+      columns: ['Approach', 'Use it for', 'Ecommerce example', 'Not for'],
       items: [
         {
           title: 'Native store automation',
@@ -196,7 +201,7 @@ export const ecommerce: ServiceContent = {
       type: 'text',
       eyebrow: 'How it connects',
       tone: 'ink',
-      heading: 'How E-commerce Automation Connects Your Store and Tools',
+      heading: 'How Ecommerce Automation Connects Your Store and Tools',
       content: [
         'Store automation works by listening for events and moving data between systems. Shopify, WooCommerce and BigCommerce can each send a webhook when something happens, such as a new order, and each has an API that other systems use to read and update records. Help desks, CRMs, email and SMS platforms and accounting tools work the same way. A workflow tool or a small piece of code sits in the middle and decides what happens next.',
         'Five typical data flows:',
@@ -212,7 +217,7 @@ export const ecommerce: ServiceContent = {
       type: 'grid',
       eyebrow: 'Workflow examples',
       tone: 'paper',
-      heading: 'E-commerce Workflow Automation Examples',
+      heading: 'Ecommerce Workflow Automation Examples',
       subheading:
         'Six common workflows, step by step. Illustrations of typical builds, not client results; the gain depends on your volumes and data.',
       columns: ['Workflow', 'Trigger and data', 'Steps and systems', 'Exceptions and who approves', 'What changes for the team'],
@@ -274,12 +279,81 @@ export const ecommerce: ServiceContent = {
       ],
     },
 
+    // ========== CUSTOMS ==========
+    {
+      type: 'text',
+      eyebrow: 'Customs paperwork',
+      tone: 'ink',
+      heading: 'AI Customs Automation for Ecommerce Businesses That Ship Abroad',
+      content: [
+        'Small parcels used to cross many borders with very little paperwork. That has changed, and the work now lands on the store: every product needs a code, an origin, a plain description and a value that match on every document. AI customs automation for ecommerce businesses gathers that data, drafts the documents and stops the shipments that are not ready. It does not guarantee compliance, and it does not replace a customs broker.',
+        'What changed, as of January 2027:',
+        '• **Into the United States.** The duty-free exemption for goods worth $800 or less is suspended for all countries, according to [US Customs and Border Protection](https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs). Shipments of $2,500 or less can generally use informal entry, though some goods need formal entry at any value.\n• **Into the European Union.** Since 1 July 2026, goods sold to EU consumers from outside in consignments up to €150 carry a [temporary €3 customs duty](https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en) per item. One T-shirt and one watch in a parcel count as two items; five identical T-shirts count as one. Some goods covered by trade agreements are excluded.\n• **Who answers for mistakes.** US law requires the importer of record to use [reasonable care](https://www.law.cornell.edu/uscode/text/19/1484) when declaring value, classification and duty rate. Software does not take on that duty.',
+        'Three kinds of data cause most of the work:',
+        '• **HS codes.** The Harmonized System gives each type of product a six-digit code, and countries add their own digits. AI can read the material, use and photos of a product and suggest likely codes with its reasons. A trained person or your broker confirms each new code, which is then saved against the SKU and reused.\n• **Commercial invoices.** A US invoice must include a detailed description, quantities, the price of each item, the currency, charges such as freight and insurance, and the country of origin, among [other details](https://www.law.cornell.edu/cfr/text/19/141.86). "Gift" or "accessories" is not a detailed description.\n• **Supplier and shipment documents.** Packing lists, supplier invoices and origin statements arrive as PDFs in different layouts. [Data extraction software](/products/ai-document-data-intelligence/ai-data-extraction-software) reads them, and rules compare weights, quantities and values with the order.',
+        'Your store can already hold part of this. Shopify calculates duties at checkout from each product\'s [HS code and country of origin](https://help.shopify.com/en/manual/international/duties-and-import-taxes/charging-duties), and falls back on the description and category if the code is missing. WooCommerce documents [product fields](https://developer.woocommerce.com/docs/features/products/product-customs-data/) for the code, the origin and a customs description of up to 35 characters, which other systems can read through its API; we check whether your version has them. Neither confirms that a code is right. Rules and rates change often, so your broker confirms what applies to your goods. This is general information, not legal or customs advice.',
+      ],
+    },
+    {
+      type: 'grid',
+      eyebrow: 'Customs workflow',
+      tone: 'paper',
+      heading: 'From Product Record to Customs Documents, Step by Step',
+      subheading:
+        'AI customs automation for ecommerce businesses usually follows these six steps, whether you send parcels to customers or stock to a warehouse abroad. Your carrier or broker still files the declaration.',
+      columns: ['Step', 'What the automation does', 'When it stops for a person'],
+      items: [
+        {
+          title: '1. Check the product record',
+          columns: [
+            'Finds products with no HS code, origin, material or usable description before they are offered abroad.',
+            'The supplier has not confirmed the origin or material.',
+          ],
+        },
+        {
+          title: '2. Suggest a code',
+          columns: [
+            'AI proposes candidate codes with the product facts behind each one.',
+            'Always, for a new product or a changed material. Approved codes are reused.',
+          ],
+        },
+        {
+          title: '3. Build the invoice',
+          columns: [
+            'Fills the commercial invoice and packing list from the order: descriptions, quantities, values, currency and origin.',
+            'A discount, free item or bundle makes the value unclear.',
+          ],
+        },
+        {
+          title: '4. Compare the documents',
+          columns: [
+            'Checks that the order, invoice, packing list and shipment weight agree.',
+            'Any mismatch, a restricted product, or a value above the limit you set.',
+          ],
+        },
+        {
+          title: '5. Hand over to the carrier or broker',
+          columns: [
+            'Sends the approved data in the format they accept, and saves a copy with the order.',
+            'The broker asks a question or rejects a field.',
+          ],
+        },
+        {
+          title: '6. Handle customs exceptions',
+          columns: [
+            'Spots a customs hold in the tracking data, opens a case with the documents attached and drafts a message to the customer.',
+            'Every hold. A person replies to customs or the broker. See [shipment exception management](/blog/shipment-exception-management-automation).',
+          ],
+        },
+      ],
+    },
+
     // ========== BY STORE STAGE ==========
     {
       type: 'grid',
       eyebrow: 'By store stage',
       tone: 'secondary',
-      heading: 'E-commerce Automation by Store Stage',
+      heading: 'Ecommerce Automation by Store Stage',
       subheading:
         'What to automate depends less on what you sell than on how the business runs today.',
       columns: ['Store stage', 'Common problem', 'Best first automation', 'Data or integration needed', 'Keep with a person'],
@@ -339,7 +413,7 @@ export const ecommerce: ServiceContent = {
       tone: 'ink',
       heading: 'What to Automate First: Follow the Questions and the Copying',
       content: [
-        'The best first automation in most stores is not the most impressive one. It is the step your team repeats most often, with clear rules and data that already exists in your systems. We look for six signals in the audit; where several point to the same process, that is where we start.',
+        'The best place to begin with AI automation for ecommerce is rarely the most impressive one. It is the step your team repeats most often, with clear rules and data that already exists in your systems. We look for six signals in the audit; where several point to the same process, that is where we start.',
         'If your store data is not ready, for example tracking numbers that never reach the store, we fix that first. Automation built on missing data only answers faster with the wrong information.',
       ],
       figure: fig(
@@ -371,7 +445,7 @@ export const ecommerce: ServiceContent = {
       heading: 'Listings, Reviews and Marketing Email: The Rules to Build In',
       content: [
         'Catalogue and marketing automation is where AI drafting and sending at scale meet the most rules:',
-        '• **EU product safety.** The [General Product Safety Regulation](https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng) has applied since 13 December 2024. Online offers to EU consumers must show the manufacturer\'s name and contact details, a responsible person in the EU where the manufacturer is outside it, information identifying the product including a picture, and any warnings or safety information. Checks for those fields are easy to automate and easy to forget by hand.\n• **EU accessibility.** The [European Accessibility Act](https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/accessibility/index_en.htm) has applied to e-commerce services since 28 June 2025, with an exemption for micro-enterprises providing services. AI-drafted alt text and product information still need a person to check them.\n• **EU environmental claims.** Changes to EU consumer law on environmental claims, durability and repair information entered into application on 27 September 2026, so AI drafts must not add "eco-friendly" style claims you cannot support.\n• **Reviews.** The FTC\'s [rule on consumer reviews and testimonials](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) took effect on 21 October 2024 and bans fake reviews, rewards conditioned on positive or negative sentiment and review suppression. In the UK, fake reviews and hidden incentivised reviews became banned practices under the [Digital Markets, Competition and Consumers Act](https://www.legislation.gov.uk/ukpga/2024/13/schedule/20) on 6 April 2025. We automate requests to genuine buyers after delivery, never the reviews themselves, and never send requests only to happy customers.\n• **Cart recovery.** [Baymard Institute](https://baymard.com/blog/cart-abandonment-rate) puts the average documented cart abandonment rate at 70.22%, from 50 studies published between 2006 and 2025. Many of those shoppers were only browsing, so a recovery sequence helps but does not fix checkout problems such as unexpected costs.\n• **Who you may email.** In the US, [CAN-SPAM](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) requires a working opt-out honoured within 10 business days. In the UK, [PECR](https://www.legislation.gov.uk/uksi/2003/2426/regulation/22) requires consent for marketing email to individuals, with a "soft opt-in" for existing customers. In the EU, national rules apply.\n• **Getting delivered.** Since February 2024, [Gmail](https://support.google.com/mail/answer/81126) and Yahoo require bulk senders to authenticate their mail, offer one-click unsubscribe and keep spam complaints low, and Gmail stepped up enforcement in November 2025.',
+        '• **EU product safety.** The [General Product Safety Regulation](https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng) has applied since 13 December 2024. Online offers to EU consumers must show the manufacturer\'s name and contact details, a responsible person in the EU where the manufacturer is outside it, information identifying the product including a picture, and any warnings or safety information. Checks for those fields are easy to automate and easy to forget by hand.\n• **EU accessibility.** The [European Accessibility Act](https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/accessibility/index_en.htm) has applied to ecommerce services since 28 June 2025, with an exemption for micro-enterprises providing services. AI-drafted alt text and product information still need a person to check them.\n• **EU environmental claims.** Changes to EU consumer law on environmental claims, durability and repair information entered into application on 27 September 2026, so AI drafts must not add "eco-friendly" style claims you cannot support.\n• **Reviews.** The FTC\'s [rule on consumer reviews and testimonials](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) took effect on 21 October 2024 and bans fake reviews, rewards conditioned on positive or negative sentiment and review suppression. In the UK, fake reviews and hidden incentivised reviews became banned practices under the [Digital Markets, Competition and Consumers Act](https://www.legislation.gov.uk/ukpga/2024/13/schedule/20) on 6 April 2025. We automate requests to genuine buyers after delivery, never the reviews themselves, and never send requests only to happy customers.\n• **Cart recovery.** [Baymard Institute](https://baymard.com/blog/cart-abandonment-rate) puts the average documented cart abandonment rate at 70.22%, from 50 studies published between 2006 and 2025. Many of those shoppers were only browsing, so a recovery sequence helps but does not fix checkout problems such as unexpected costs.\n• **Who you may email.** In the US, [CAN-SPAM](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) requires a working opt-out honoured within 10 business days. In the UK, [PECR](https://www.legislation.gov.uk/uksi/2003/2426/regulation/22) requires consent for marketing email to individuals, with a "soft opt-in" for existing customers. In the EU, national rules apply.\n• **Getting delivered.** Since February 2024, [Gmail](https://support.google.com/mail/answer/81126) and Yahoo require bulk senders to authenticate their mail, offer one-click unsubscribe and keep spam complaints low, and Gmail stepped up enforcement in November 2025.',
         'Email platforms such as Klaviyo price email by active profiles, so a list full of people who never engage costs money as well as deliverability.',
       ],
     },
@@ -381,7 +455,7 @@ export const ecommerce: ServiceContent = {
       type: 'grid',
       eyebrow: 'Platforms and tools',
       tone: 'paper',
-      heading: 'Shopify, WooCommerce and Other E-commerce Automation Tools',
+      heading: 'Shopify, WooCommerce and Other Ecommerce Automation Tools',
       subheading:
         'The right approach depends on the tools your store already runs. We use what you have before adding anything. Facts as published by each vendor in December 2026; we confirm what your plan includes during the audit.',
       columns: ['Tool', 'Good for', 'How it connects', 'Watch out for'],
@@ -474,7 +548,7 @@ export const ecommerce: ServiceContent = {
       heading: 'Example: A Homewares Store Getting Ready for Its Busiest Quarter',
       content: [
         'An illustration, not a client case. A homewares store sells on Shopify to customers in the US and the EU, with a support team of three. Last year\'s peak season left a backlog of order emails, a supplier delay that nobody told customers about until they complained, and returns handled in a shared inbox.',
-        '• **Audit.** Most tickets in the busiest weeks were order-status questions. Tracking numbers from one warehouse reached the store a day late, so answers were wrong even when someone looked them up.\n• **Fix the data.** The warehouse connection is changed so tracking reaches the store when the parcel is labelled.\n• **Answer order questions.** The help desk replies to order-status questions with the live status and tracking link, and passes anything unusual to the team with the order attached.\n• **Delay notices.** Each morning, orders past their promised ship date are listed. US customers receive a notice with a revised date and the option to cancel; cancellations go to the team for a refund.\n• **Returns.** A return form checks the window and exclusions. EU customers reach it through the store\'s withdrawal function and receive the acknowledgement it requires. Approved returns get a label from the returns app; refunds are released by the team when the item is checked in.\n• **Test before the peak.** Every automation runs on past orders and test orders weeks before the sale period, and a person can switch each one off.',
+        '• **Audit.** Most tickets in the busiest weeks were order-status questions. Tracking numbers from one warehouse reached the store a day late, so answers were wrong even when someone looked them up.\n• **Fix the data.** The warehouse connection is changed so tracking reaches the store when the parcel is labelled.\n• **Answer order questions.** The help desk replies to order-status questions with the live status and tracking link, and passes anything unusual to the team with the order attached.\n• **Delay notices.** Each morning, orders past their promised ship date are listed. US customers receive a notice with a revised date and the option to cancel; cancellations go to the team for a refund.\n• **Returns.** A return form checks the window and exclusions. EU customers reach it through the store\'s withdrawal function and receive the acknowledgement it requires. Approved returns get a label from the returns app; refunds are released by the team when the item is checked in.\n• **Customs data.** A check of the catalogue finds 60 products with no confirmed code. A broker approves the codes once, and invoices for EU parcels are then drafted from the order.\n• **Test before the peak.** Every automation runs on past orders and test orders weeks before the sale period, and a person can switch each one off.',
         'The team still handles the hard conversations. What changes is that the routine ones arrive already answered, and the late orders are found by a rule instead of by an angry email.',
       ],
     },
@@ -490,7 +564,7 @@ export const ecommerce: ServiceContent = {
       ],
       figure: fig(
         'process-phases',
-        'Six phases of an e-commerce automation project with the gate after each: discovery reviews tickets, orders, returns and tools to find where work piles up (gate: first process agreed); design sets data sources, rules, messages, approvals and costs (gate: you approve the design and wording); build works in your store and tools in test mode (gate: runs on test orders); testing uses past orders, edge cases and failures (gate: your team signs off); launch switches on one process at a time, outside peak weeks (gate: named owner and alerts on); and monitoring tracks errors, hand-offs and complaints.',
+        'Six phases of an ecommerce automation project with the gate after each: discovery reviews tickets, orders, returns and tools to find where work piles up (gate: first process agreed); design sets data sources, rules, messages, approvals and costs (gate: you approve the design and wording); build works in your store and tools in test mode (gate: runs on test orders); testing uses past orders, edge cases and failures (gate: your team signs off); launch switches on one process at a time, outside peak weeks (gate: named owner and alerts on); and monitoring tracks errors, hand-offs and complaints.',
         1127
       ),
     },
@@ -500,13 +574,13 @@ export const ecommerce: ServiceContent = {
       type: 'text',
       eyebrow: 'Common mistakes',
       tone: 'ink',
-      heading: 'Three E-commerce Automation Mistakes That Cost Customers',
+      heading: 'Three Ecommerce Automation Mistakes That Cost Customers',
       content: [
         'Most store automation problems we are asked to fix come from three habits. Each is easy to avoid at the start and painful to discover at peak.',
       ],
       figure: fig(
         'failure-modes',
-        'Three common e-commerce automation mistakes: automating answers on top of missing or late order data, so customers get confident wrong answers, avoided by fixing tracking and order data first; letting automation make promises your policy does not allow, such as refunds or delivery dates, avoided by keeping money and commitments with a person and wording messages with your team; and switching on new automations just before or during a sale period, so failures hit at the worst time, avoided by testing on past orders weeks ahead and launching one process at a time.',
+        'Three common ecommerce automation mistakes: automating answers on top of missing or late order data, so customers get confident wrong answers, avoided by fixing tracking and order data first; letting automation make promises your policy does not allow, such as refunds or delivery dates, avoided by keeping money and commitments with a person and wording messages with your team; and switching on new automations just before or during a sale period, so failures hit at the worst time, avoided by testing on past orders weeks ahead and launching one process at a time.',
         910
       ),
     },
@@ -516,11 +590,11 @@ export const ecommerce: ServiceContent = {
       type: 'text',
       eyebrow: 'Cost',
       tone: 'paper',
-      heading: 'What E-commerce Automation Costs',
+      heading: 'What Ecommerce Automation Costs',
       content: [
-        'We do not publish fixed prices, because one store needs a single delay-notice rule and another needs order questions, returns and catalogue checks across several channels. Every proposal ties the fee to concrete deliverables: the audit, the design, the build and any ongoing support. You pay your store platform, apps and AI providers directly, with no mark-up from us.',
+        'We do not publish fixed prices for AI automation for ecommerce, because one store needs a single delay-notice rule and another needs order questions, returns and catalogue checks across several channels. Every proposal ties the fee to concrete deliverables: the audit, the design, the build and any ongoing support. You pay your store platform, apps and AI providers directly, with no mark-up from us.',
         'What moves the cost:',
-        '• **Data quality.** Missing tracking, inconsistent product fields or orders split across channels need fixing first.\n• **Number of processes and channels.** One store and one help desk is simpler than a store, two marketplaces and a wholesale portal.\n• **AI steps.** Drafting replies and listings needs instructions, review steps and cost estimates.\n• **Approvals and policies.** Returns and refunds with many exceptions take longer to design.\n• **Support after launch.** Monitoring, changes for new policies and preparation before each peak.',
+        '• **Data quality.** Missing tracking, inconsistent product fields or orders split across channels need fixing first.\n• **Number of processes and channels.** One store and one help desk is simpler than a store, two marketplaces and a wholesale portal.\n• **AI steps.** Drafting replies and listings needs instructions, review steps and cost estimates.\n• **Approvals and policies.** Returns and refunds with many exceptions take longer to design.\n• **Cross-border sales.** With AI customs automation for ecommerce businesses, the number of products to classify and countries to serve matters more than the number of orders.\n• **Support after launch.** Monitoring, changes for new policies and preparation before each peak.',
         'Running costs depend on your tools: help desk tickets or AI resolutions, email profiles, automation platform usage and AI model usage. We estimate them as part of the design.',
       ],
     },
@@ -533,7 +607,7 @@ export const ecommerce: ServiceContent = {
       heading: 'When We Are Not the Right Fit for Your Store',
       content: [
         'We would rather say no early than take on work we are not the best choice for. We are probably not the right fit if:',
-        '• **You need a new store, theme or replatforming.** We automate around your store; we do not design or migrate it.\n• **You need a warehouse, stock sync or shipping system.** Dedicated apps do those jobs better. We connect to them and automate the messages and alerts around them.\n• **You want AI to handle refunds, disputes or fraud decisions on its own.** Those stay with a person.\n• **You want reviews written or filtered.** We only automate genuine requests to real buyers.\n• **The job is one rule your platform already offers.** Shopify Flow templates or your help desk\'s built-in rules may be all you need.',
+        '• **You need a new store, theme or replatforming.** We automate around your store; we do not design or migrate it.\n• **You need a warehouse, stock sync or shipping system.** Dedicated apps do those jobs better. We connect to them and automate the messages and alerts around them.\n• **You want AI to handle refunds, disputes or fraud decisions on its own.** Those stay with a person.\n• **You want reviews written or filtered.** We only automate genuine requests to real buyers.\n• **The job is one rule your platform already offers.** Shopify Flow templates or your help desk\'s built-in rules may be all you need.\n• **You need a customs broker.** We prepare data and documents. We do not file entries, set duty rates or give customs advice.',
       ],
     },
 
@@ -542,19 +616,19 @@ export const ecommerce: ServiceContent = {
       type: 'text',
       eyebrow: 'Related',
       tone: 'paper',
-      heading: 'Related E-commerce Solutions, Products and Platforms',
+      heading: 'Related Ecommerce Solutions, Products and Platforms',
       content: [
-        '• **E-commerce software:** [AI product data and catalog automation](/products/ai-ecommerce-automation), [AI order processing automation](/products/ai-ecommerce-automation/ai-order-processing-automation), [AI inventory management software](/products/ai-ecommerce-automation/ai-inventory-management-software), [AI shopping assistants](/products/ai-ecommerce-automation/ai-shopping-assistant) and [AI product recommendation software](/products/ai-ecommerce-automation/ai-product-recommendation-software).\n• **The jobs in depth:** [customer support automation](/solutions/customer-support-automation), [AI chatbots](/solutions/ai-chatbots), [marketing automation](/solutions/marketing-automation), [invoice automation](/solutions/invoice-automation) and [reporting automation](/solutions/reporting-automation).\n• **Platforms we build on:** [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services), [n8n](/platforms/n8n-automation-services) and [Airtable](/platforms/airtable-automation-services).\n• **Connecting systems:** [data and integration services](/services/data-and-integration) and [AI workflow automation services](/services/ai-workflow-automation).\n• **A chatbot for your store:** [AI chatbot development](/services/ai-chatbots) for a customer chatbot that answers from your policies and looks up orders.\n• **Guides:** [testing a store chatbot before launch](/blog/ai-chatbot-testing), [ecommerce returns automation](/blog/ecommerce-returns-automation), [chargeback dispute automation](/blog/chargeback-dispute-automation), [shipment exception management automation](/blog/shipment-exception-management-automation) and [AI demand forecasting for inventory](/blog/ai-demand-forecasting).',
+        '• **Ecommerce software:** [AI product data and catalog automation](/products/ai-ecommerce-automation), [AI order processing automation](/products/ai-ecommerce-automation/ai-order-processing-automation), [AI inventory management software](/products/ai-ecommerce-automation/ai-inventory-management-software), [AI shopping assistants](/products/ai-ecommerce-automation/ai-shopping-assistant) and [AI product recommendation software](/products/ai-ecommerce-automation/ai-product-recommendation-software).\n• **The jobs in depth:** [customer support automation](/solutions/customer-support-automation), [AI chatbots](/solutions/ai-chatbots), [marketing automation](/solutions/marketing-automation), [invoice automation](/solutions/invoice-automation) and [reporting automation](/solutions/reporting-automation).\n• **Platforms we build on:** [Zapier](/platforms/zapier-automation-services), [Make](/platforms/make-automation-services), [n8n](/platforms/n8n-automation-services) and [Airtable](/platforms/airtable-automation-services).\n• **Connecting systems:** [data and integration services](/services/data-and-integration) and [AI workflow automation services](/services/ai-workflow-automation).\n• **A chatbot for your store:** [AI chatbot development](/services/ai-chatbots) for a customer chatbot that answers from your policies and looks up orders.\n• **Guides:** [testing a store chatbot before launch](/blog/ai-chatbot-testing), [ecommerce returns automation](/blog/ecommerce-returns-automation), [chargeback dispute automation](/blog/chargeback-dispute-automation), [shipment exception management automation](/blog/shipment-exception-management-automation), [claims for lost or damaged freight](/blog/freight-claims-management-automation) and [AI demand forecasting for inventory](/blog/ai-demand-forecasting).',
       ],
     },
 
     // ========== FAQ ==========
     {
       type: 'faq',
-      heading: 'AI Automation for E-commerce FAQs',
+      heading: 'AI Automation for Ecommerce FAQs',
       items: [
         {
-          title: 'What is AI automation for e-commerce?',
+          title: 'What is AI automation for ecommerce?',
           description:
             'It is the use of rules, integrations and AI to handle the repetitive work around online orders: order updates, customer questions, returns, listings and follow-up messages. Rules and integrations do the exact work, AI reads messages and drafts text, and a person makes the decisions that cost money.',
         },
@@ -584,7 +658,17 @@ export const ecommerce: ServiceContent = {
             'The administrative steps can: taking the request, checking it against your policy, routing exceptions, tracking the parcel and sending status updates. Releasing refunds outside agreed rules, and deciding unusual cases, stay with your team.',
         },
         {
-          title: 'What is the difference between AI and rule-based e-commerce automation?',
+          title: 'What does AI customs automation for ecommerce businesses actually do?',
+          description:
+            'It finds products with missing customs data, suggests HS codes for a person to confirm, fills commercial invoices from the order, compares the documents and flags shipments that are not ready. Your carrier or broker still files the declaration, and your business stays responsible for what it says.',
+        },
+        {
+          title: 'Can AI choose the right HS code for my products?',
+          description:
+            'It can suggest likely codes and show why, which saves research time. It can also be confidently wrong, especially for mixed materials, sets and products with several uses. A trained person or customs broker should confirm each new code before it is used, and again if the product or the tariff changes.',
+        },
+        {
+          title: 'What is the difference between AI and rule-based ecommerce automation?',
           description:
             'Rules follow exact conditions, such as tagging orders over a value or sending a delay notice. AI interprets language, such as reading a customer email or drafting a product description, and its output needs checks. Most store automation should be rules; AI is added only where language is involved.',
         },
@@ -594,7 +678,7 @@ export const ecommerce: ServiceContent = {
             'Usually. Help desks such as Gorgias and Zendesk have store integrations and APIs, so tickets can show order data, be routed by rules and receive drafted replies. Their AI features are billed separately, so we estimate that cost before switching anything on.',
         },
         {
-          title: 'How much does e-commerce automation cost?',
+          title: 'How much does ecommerce automation cost?',
           description:
             'It depends on the state of your data, how many processes and channels are involved, AI steps, approvals and support after launch. We do not publish fixed prices; the free automation audit ends with a scoped proposal if there is a fit. You pay your platform, apps and AI providers directly.',
         },
@@ -604,7 +688,7 @@ export const ecommerce: ServiceContent = {
             'It depends on the number of processes and tools, and how clean your order and product data is. A single delay-notice rule is much quicker than returns across several channels. The timeline is agreed in the proposal, and new automations are launched outside your peak weeks.',
         },
         {
-          title: 'How do you measure whether e-commerce automation is working?',
+          title: 'How do you measure whether ecommerce automation is working?',
           description:
             'We agree the measures before launch and record your current figures, so results are compared with your own store rather than an industry average. Typical measures are first-response time, the share of order and returns questions resolved without a person, how often customers ask again, refund handling time, errors and hand-offs. We review them after launch and adjust rules, wording and hand-off points.',
         },
@@ -629,11 +713,11 @@ export const ecommerce: ServiceContent = {
     // ========== CLOSING CTA ==========
     {
       type: 'cta',
-      heading: 'Find Out Which E-commerce Workflows You Should Automate First',
+      heading: 'Find Out Which Ecommerce Workflows You Should Automate First',
       subheading:
-        'We review your order flow, customer support, returns and existing tools to identify practical automation opportunities, integration requirements and ongoing costs. You get a review of your repetitive workflows, the integration options, a check of whether your data is ready, the approval and exception points, suggested priorities and initial cost considerations. There is no obligation to go further.',
+        'We review your order flow, customer support, returns, cross-border paperwork and existing tools to identify practical automation opportunities, integration requirements and ongoing costs. You get a review of your repetitive workflows, the integration options, a check of whether your data is ready, the approval and exception points, suggested priorities and initial cost considerations. There is no obligation to go further.',
       cta: {
-        text: 'Book Your Free E-commerce Automation Audit',
+        text: 'Book Your Free Ecommerce Automation Audit',
         link: '/free-automation-audit',
         primary: true,
       },

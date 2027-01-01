@@ -28,6 +28,11 @@
 //   Not used: Adobe Acrobat help pages (blocked), any Azure language total as a vendor figure (our count only,
 //   not stated), Mistral file limits (not fetched), every accuracy figure in the search results.
 //
+// 1 January 2027: assigned "AI-native OCR software" as a secondary keyword. Two sections added: what the label means, and
+// what happens after reading (classification, extraction, validation, scores, exceptions, APIs). They stay short and link
+// to the pages that own extraction and document workflows. "AI-native" has no agreed definition: say so, and never
+// present it as a certification or a Clickmasters product.
+//
 // Inline links use [anchor text](/path) and only work in rich fields: paragraphs, features.intro and
 // gettingStarted.intro. Every link used is listed in `internalLinks`. No links to noindex /solutions/*/for-* pages.
 
@@ -41,7 +46,7 @@ export const aiOcrSoftwareSeo: HubSeo = {
   path: AI_OCR_SOFTWARE_PATH,
   title: 'AI OCR Software for Scans, Photos and PDFs | Clickmasters',
   description:
-    'AI OCR software explained: classic OCR vs document services vs LLMs, scans and photos, tables, handwriting, searchable PDFs, accuracy checks, privacy.',
+    'AI-native OCR software explained: how it differs from classic OCR, scans and photos, tables, handwriting, confidence scores, human review and privacy.',
   crumbs: [
     { name: 'Home', path: '/' },
     { name: 'AI Document & Data Intelligence', path: '/products/ai-document-data-intelligence' },
@@ -51,6 +56,7 @@ export const aiOcrSoftwareSeo: HubSeo = {
 
 export const aiOcrSoftwareKeywords = [
   'AI OCR software',
+  'AI-native OCR software',
   'AI OCR vs traditional OCR',
   'OCR for scanned PDFs',
   'searchable PDF OCR',
@@ -75,6 +81,9 @@ export const internalLinks = [
   { anchor: 'AI data extraction software', href: '/products/ai-document-data-intelligence/ai-data-extraction-software', section: 'What Is AI OCR Software?' },
   { anchor: 'AI document processing software', href: '/products/ai-document-data-intelligence/ai-document-processing-software', section: 'What Is AI OCR Software?' },
   { anchor: 'intelligent document processing', href: '/products/ai-document-data-intelligence/intelligent-document-processing', section: 'What a Good AI OCR Workflow Does' },
+  { anchor: 'named-field extraction', href: '/products/ai-document-data-intelligence/ai-data-extraction-software', section: 'After Reading: Validation, Exceptions and Integrations' },
+  { anchor: 'measuring extraction accuracy', href: '/blog/document-extraction-accuracy', section: 'After Reading: Validation, Exceptions and Integrations' },
+  { anchor: 'freight claims', href: '/blog/freight-claims-management-automation', section: 'Example: A Freight Forwarder’s Scanned Delivery Notes' },
   { anchor: 'document automation', href: '/solutions/document-automation', section: 'OCR Table Recognition: Why Tables Break' },
   { anchor: 'AI invoice processing software', href: '/products/ai-finance-accounting/ai-invoice-processing-software', section: 'OCR Table Recognition: Why Tables Break' },
   { anchor: 'AI contract analysis', href: '/products/ai-document-data-intelligence/ai-contract-analysis', section: 'Searchable PDF OCR and Accessibility' },
@@ -101,7 +110,7 @@ export const aiOcrSoftware: ProductPageContent = {
     heading: 'AI OCR Software That Reads Your Scans and Shows Its Doubts',
     accentWords: 3,
     subheading:
-      'AI OCR software turns scans, phone photos and image-only PDFs into text you can search, copy and pass to other systems. The choice is between classic OCR engines, document OCR services that understand layout, and AI models that read pages like a person, and each fails differently. This page covers which to use, scan quality, tables, handwriting, searchable PDFs, checking accuracy and where your pages go.',
+      'AI OCR software turns scans, phone photos and image-only PDFs into text you can search, copy and pass to other systems. The choice is between classic OCR engines, document OCR services that understand layout, and AI models that read pages like a person, and each fails differently. This page covers which to use, what makes AI-native OCR software different, scan quality, tables, handwriting, searchable PDFs, checking accuracy and where your pages go.',
     primaryCta: { text: 'Book a Free OCR Audit', href: '/free-automation-audit' },
     secondaryCta: { text: 'See the Set-Up Steps', href: '#how-it-works' },
     image: '/images/products/ai-ocr-software/og.webp',
@@ -237,6 +246,38 @@ export const aiOcrSoftware: ProductPageContent = {
 
   extras: [
     {
+      eyebrow: 'AI-Native',
+      heading: 'What Makes OCR Software AI-Native?',
+      accentWords: 1,
+      paragraphs: [
+        'AI-native OCR software is built around trained models from the start, so reading the characters, understanding the layout and judging its own confidence happen together. Conventional OCR turns an image into characters first, and templates or rules then work out what they mean. The label has no agreed definition and no standard behind it. Vendors use it for document platforms, for tools that prepare files for language models and for invoice products, so ask what the software does, not what it is called.',
+        'The difference shows when a page changes. A supplier moves the total from the bottom right to a box at the top. A template that looks in the old place returns the wrong text or nothing. An AI-native tool can find the total by its label and its position in the table, without a new template. The price of that flexibility is less predictable errors: a template tends to fail the same way every time, while a model can fail on one page in a batch. For one fixed form, printed clearly, conventional OCR may be cheaper and easier to check.',
+        'Five questions separate real capability from a label. Does it tell a delivery note from an invoice without being told? Does it keep tables and reading order on a layout it has not seen? Does it mark handwriting as handwriting? Does it give a score for each value, not one for the whole page? Can it show where on the page each value came from?',
+      ],
+      points: [
+        { title: 'Layout', description: 'Conventional: set up per template. AI-native: read from the page.' },
+        { title: 'Document Type', description: 'Conventional: sorted first. AI-native: often recognised while reading.' },
+        { title: 'Errors', description: 'Conventional: repeated and visible. AI-native: fewer patterns, harder to spot.' },
+        { title: 'Best For', description: 'Conventional: one fixed form. AI-native: many senders and layouts.' },
+      ],
+    },
+    {
+      eyebrow: 'After Reading',
+      heading: 'After Reading: Validation, Exceptions and Integrations',
+      accentWords: 3,
+      paragraphs: [
+        'Good reading is not the same as data you can use. In a working set-up, AI-native OCR software is one stage of five. The page is classified, so a claim form and an invoice follow different rules. It is read. The values you need are picked out as [named-field extraction](/products/ai-document-data-intelligence/ai-data-extraction-software). Each one is validated: the date is possible, the lines add up, the order number exists in your system. Then it is passed on, or stopped.',
+        'A confidence score says how sure the model is, not whether it is right, so use it together with validation. A value that passes its checks with a high score can go through. A low score, a failed check or a missing field becomes an exception: a person sees the value beside that part of the page, corrects it, and the reason is recorded. Set the limit for each field, because a wrong bank reference costs more than a wrong comma. Our guide to [measuring extraction accuracy](/blog/document-extraction-accuracy) shows how to choose it from your own pages.',
+        'For integrations, check four things before buying AI-native OCR software: an API that returns values with their scores and page positions, a way to send results on when they are ready, a limit on pages per minute that suits your busiest day, and a log of who changed what. Larger organisations should also ask about single sign-on, regions and how long files are kept.',
+      ],
+      points: [
+        { title: 'Classify', description: 'The type of document decides the rules.' },
+        { title: 'Validate', description: 'Dates, sums and references checked by rules.' },
+        { title: 'Handle Exceptions', description: 'A person corrects it with the page in view.' },
+        { title: 'Integrate', description: 'Values, scores and positions sent by API.' },
+      ],
+    },
+    {
       eyebrow: 'Scanned PDFs',
       heading: 'OCR for Scanned PDFs: Know What You Have',
       accentWords: 4,
@@ -361,7 +402,7 @@ export const aiOcrSoftware: ProductPageContent = {
       heading: 'What AI OCR Costs',
       accentWords: 3,
       paragraphs: [
-        'OCR is billed in a few ways. Cloud services bill by usage, which for documents is usually counted in pages; check whether layout, tables or forms are billed separately. Free tiers have tight limits: Azure’s free tier reads only the first two pages of a PDF. Multimodal AI models bill by the size of each request, so long or image-heavy documents cost more. Desktop tools are sold as licences or subscriptions, and open-source engines are free but need someone to run them.',
+        'OCR is billed in a few ways, and AI-native OCR software can combine several of them. Cloud services bill by usage, which for documents is usually counted in pages; check whether layout, tables or forms are billed separately. Free tiers have tight limits: Azure’s free tier reads only the first two pages of a PDF. Multimodal AI models bill by the size of each request, so long or image-heavy documents cost more. Desktop tools are sold as licences or subscriptions, and open-source engines are free but need someone to run them.',
         'The larger costs are usually elsewhere: people reviewing flagged pages, fixing capture problems, and connecting the output. We do not quote third-party prices on this page, because they change; check each vendor’s current pricing against your page volume before choosing.',
       ],
       points: [
@@ -377,7 +418,7 @@ export const aiOcrSoftware: ProductPageContent = {
       accentWords: 5,
       paragraphs: [
         'An illustration, not a client case. A small freight forwarder receives signed delivery notes back from drivers as phone photos and scans: some printed, some with handwritten notes about damage or shortages, a few in Polish or Romanian. Staff retype the reference number, date and any notes into the transport system, and search old notes by scrolling through folders.',
-        'A test on 80 real pages, with hand-typed answers, compares a layout service and an AI model. The layout service is chosen for reading, because it returns confidence scores and flags handwritten lines. Drivers get a one-page photo guide; poor-quality photos are sent back automatically. Every page is saved as a searchable PDF. Reference numbers are checked against open jobs; handwritten damage notes and anything below the confidence threshold go to a person, with the photo beside the text. Billing documents follow a separate flow, covered on [invoice automation](/solutions/invoice-automation), and the old transport system without an API is updated by [RPA bots for systems without an API](/services/robotic-process-automation).',
+        'A test on 80 real pages, with hand-typed answers, compares a layout service and an AI model. The layout service is chosen for reading, because it returns confidence scores and flags handwritten lines. Drivers get a one-page photo guide; poor-quality photos are sent back automatically. Every page is saved as a searchable PDF. Reference numbers are checked against open jobs; handwritten damage notes and anything below the confidence threshold go to a person, with the photo beside the text. Confirmed damage can then start one of the [freight claims](/blog/freight-claims-management-automation) that depend on those notes. Billing documents follow a separate flow, covered on [invoice automation](/solutions/invoice-automation), and the old transport system without an API is updated by [RPA bots for systems without an API](/services/robotic-process-automation).',
       ],
       points: [
         { title: 'Starting Point', description: 'Photos and scans retyped; notes unsearchable.' },
@@ -467,7 +508,7 @@ export const aiOcrSoftware: ProductPageContent = {
     bandHeading: 'Find out how well your documents can be read',
     heading: 'Turn Scans and Photos Into Text You Can Trust',
     description:
-      'Book a free, no-obligation OCR audit. Bring a sample of your real pages, and we will show what reads well, what needs checking and what to fix at capture.',
+      'Book a free, no-obligation OCR audit. Bring a sample of your real pages, and we will show whether you need AI-native OCR software or something simpler, what reads well, what needs checking and what to fix at capture.',
     primary: { text: 'Book a Free Audit', href: '/free-automation-audit' },
     secondary: { text: 'Contact the Team', href: '/contact' },
   },
@@ -484,6 +525,11 @@ export const aiOcrSoftware: ProductPageContent = {
       question: 'How is AI OCR different from traditional OCR?',
       answer:
         'Traditional OCR matches character patterns line by line. AI OCR uses trained models, understands layout and gives confidence scores. Multimodal AI models go further but can write text that is not on the page.',
+    },
+    {
+      question: 'What is AI-native OCR software?',
+      answer:
+        'OCR built around trained models, so it reads text, layout and document type together instead of relying on a template for each form. The term has no official definition, so test any tool on your own pages and check that it gives a score for each value.',
     },
     {
       question: 'Can OCR read handwriting?',
