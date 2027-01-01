@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+  <rect width="1280" height="420" fill="#F4F4F4"/>
+
+  <!-- Backup job reported as completed -->
+  <rect x="36" y="66" width="230" height="214" rx="12" fill="#FFFFFF" stroke="#1C1A1A" stroke-width="4"/>
+  <rect x="36" y="66" width="230" height="46" rx="12" fill="#1C1A1A"/><rect x="36" y="96" width="230" height="16" fill="#1C1A1A"/>
+  <text x="56" y="97" font-size="20" font-weight="700" fill="#FFFFFF">BACKUP JOB</text>
+  <path d="M 58 140 H 220 M 58 166 H 190 M 58 192 H 206" stroke="#BDBDBD" stroke-width="8" stroke-linecap="round"/>
+  <rect x="58" y="218" width="186" height="44" rx="10" fill="#E7F4ED" stroke="#1F7A4D" stroke-width="2"/>
+  <text x="151" y="248" font-size="23" font-weight="700" fill="#1F7A4D" text-anchor="middle">Completed</text>
+  <text x="151" y="326" font-size="20" font-weight="700" fill="#1C1A1A" text-anchor="middle">What the job says</text>
+
+  <!-- Stored backup -->
+  <path d="M 286 173 H 372" stroke="#4D4A4A" stroke-width="5"/><path d="M 368 162 L 388 173 L 368 184 z" fill="#4D4A4A"/>
+  <g stroke="#1C1A1A" stroke-width="4">
+    <path d="M 412 96 V 250 C 412 288 562 288 562 250 V 96" fill="#FFFFFF"/>
+    <ellipse cx="487" cy="96" rx="75" ry="24" fill="#1C1A1A"/>
+    <path d="M 412 148 C 412 184 562 184 562 148 M 412 200 C 412 236 562 236 562 200" fill="none"/>
+  </g>
+  <text x="487" y="326" font-size="20" font-weight="700" fill="#1C1A1A" text-anchor="middle">Stored backup</text>
+
+  <!-- Restored copy with a gap in the data -->
+  <path d="M 584 173 H 670" stroke="#E0423F" stroke-width="5" stroke-dasharray="14 9"/><path d="M 666 162 L 686 173 L 666 184 z" fill="#E0423F"/>
+  <rect x="708" y="76" width="166" height="194" rx="12" fill="#FFFFFF" stroke="#1C1A1A" stroke-width="4"/>
+  <path d="M 730 112 H 852 M 730 142 H 852" stroke="#BDBDBD" stroke-width="10" stroke-linecap="round"/>
+  <rect x="726" y="166" width="130" height="84" rx="8" fill="#FCECEB" stroke="#E0423F" stroke-width="3" stroke-dasharray="9 6"/>
+  <path d="M 777 194 l 28 28 M 805 194 l -28 28" stroke="#E0423F" stroke-width="6" stroke-linecap="round"/>
+  <text x="791" y="326" font-size="20" font-weight="700" fill="#E0423F" text-anchor="middle">Recent data missing</text>
+  <path d="M 36 352 H 874" stroke="#BDBDBD" stroke-width="2"/>
+  <text x="455" y="386" font-size="21" fill="#4D4A4A" text-anchor="middle">The job succeeded. The recovery would not.</text>
+
+  <!-- Restore test board -->
+  <rect x="916" y="34" width="328" height="352" rx="16" fill="#FFFFFF" stroke="#E2E2E2" stroke-width="2"/>
+  <text x="942" y="76" font-size="19" font-weight="700" fill="#4D4A4A">RESTORE TEST</text>
+  <g fill="#1F7A4D"><circle cx="956" cy="116" r="15"/><circle cx="956" cy="164" r="15"/></g>
+  <path d="M 949 116 l 5 6 l 10 -12 M 949 164 l 5 6 l 10 -12" stroke="#FFFFFF" stroke-width="3.5" fill="none"/>
+  <circle cx="956" cy="212" r="15" fill="#E0423F"/>
+  <path d="M 950 206 l 12 12 M 962 206 l -12 12" stroke="#FFFFFF" stroke-width="3.5"/>
+  <circle cx="956" cy="260" r="14" fill="#FFFFFF" stroke="#4D4A4A" stroke-width="3"/>
+  <g font-size="21" fill="#1C1A1A">
+    <text x="984" y="123">Backup completed</text><text x="984" y="171">Database starts</text>
+    <text x="984" y="219" font-weight="700">Newest record date</text><text x="984" y="267">Application check</text>
+  </g>
+  <rect x="938" y="306" width="284" height="58" rx="12" fill="#FCECEB" stroke="#E0423F" stroke-width="2"/>
+  <text x="1080" y="343" font-size="25" font-weight="700" fill="#E0423F" text-anchor="middle">Not verified</text>
+</svg>
