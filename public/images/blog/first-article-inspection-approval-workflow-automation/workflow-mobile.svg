@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="2672" viewBox="0 0 400 2672" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+  <style>
+    .t { font-size: 22px; font-weight: 700; fill: #1C1A1A }
+    .k { font-size: 17px; font-weight: 700; fill: #4D4A4A }
+    .d { font-size: 19px; fill: #1C1A1A }
+    .f { font-size: 18px; font-weight: 700; fill: #C93431 }
+    .n { font-size: 18px; font-weight: 700; fill: #FFFFFF; text-anchor: middle }
+    .auto { fill: #F4F4F4; stroke: #E2E2E2; stroke-width: 2 }
+    .person { fill: #E7F4ED; stroke: #1F7A4D; stroke-width: 2 }
+    .box { fill: #FFFFFF; stroke: #E0423F; stroke-width: 1.5 }
+  </style>
+  <defs>
+    <g id="down"><path d="M 0 2 V 15" stroke="#4D4A4A" stroke-width="3"/><path d="M -7 13 L 0 25 L 7 13 z" fill="#4D4A4A"/></g>
+    <g id="auto"><rect class="auto" width="376" height="176" rx="12"/><circle cx="30" cy="36" r="17" fill="#1C1A1A"/><rect class="box" x="10" y="104" width="356" height="60" rx="8"/></g>
+    <g id="person"><rect class="person" width="376" height="176" rx="12"/><circle cx="30" cy="36" r="17" fill="#1F7A4D"/><rect class="box" x="10" y="104" width="356" height="60" rx="8"/></g>
+  </defs>
+  <rect width="400" height="2672" fill="#FFFFFF"/>
+  <text x="12" y="38" font-size="24" font-weight="700" fill="#1C1A1A" font-family="'Playfair Display', Georgia, 'Times New Roman', serif">From FAI Trigger to Record</text>
+  <text x="12" y="74" font-size="18" fill="#4D4A4A">White boxes show the exceptions.</text>
+
+  <g transform="translate(12 100)">
+    <use href="#person"/><text class="n" x="30" y="42">1</text>
+    <text class="t" x="58" y="36">FAI trigger</text><text class="k" x="58" y="60" style="fill:#1F7A4D">Person confirms</text>
+    <text class="d" x="16" y="90">New part, change, move or gap</text>
+    <text class="f" x="22" y="128">No FAI needed</text><text class="d" x="22" y="152">Record who decided, and why</text>
+  </g>
+  <use href="#down" x="42" y="276"/>
+
+  <g transform="translate(12 304)">
+    <use href="#auto"/><text class="n" x="30" y="42">2</text>
+    <text class="t" x="58" y="36">Record creation</text><text class="k" x="58" y="60">Automated</text>
+    <text class="d" x="16" y="90">Part, order, revision and owner</text>
+    <text class="f" x="22" y="128">Identifier missing</text><text class="d" x="22" y="152">Do not open the record</text>
+  </g>
+  <use href="#down" x="42" y="480"/>
+
+  <g transform="translate(12 508)">
+    <rect width="376" height="176" rx="12" fill="#1C1A1A"/><circle cx="30" cy="36" r="17" fill="#FFFFFF"/>
+    <rect class="box" x="10" y="104" width="356" height="60" rx="8"/>
+    <text class="n" x="30" y="42" style="fill:#1C1A1A">3</text>
+    <text class="t" x="58" y="36" style="fill:#FFFFFF">Source documents</text><text class="k" x="58" y="60" style="fill:#FFFFFF">AI may extract</text>
+    <text class="d" x="16" y="90" style="fill:#FFFFFF">Drawing, specs and certificates</text>
+    <text class="f" x="22" y="128">Document missing</text><text class="d" x="22" y="152">Assign an owner and a date</text>
+  </g>
+  <use href="#down" x="42" y="684"/>
+
+  <g transform="translate(12 712)">
+    <use href="#auto"/><text class="n" x="30" y="42">4</text>
+    <text class="t" x="58" y="36">Revision validation</text><text class="k" x="58" y="60">Automated</text>
+    <text class="d" x="16" y="90">All match the order’s revision</text>
+    <text class="f" x="22" y="128">Mismatch</text><text class="d" x="22" y="152">Stop, and ask engineering</text>
+  </g>
+  <use href="#down" x="42" y="888"/>
+
+  <g transform="translate(12 916)">
+    <use href="#person"/><text class="n" x="30" y="42">5</text>
+    <text class="t" x="58" y="36">Inspection planning</text><text class="k" x="58" y="60" style="fill:#1F7A4D">Quality engineer</text>
+    <text class="d" x="16" y="90">Characteristics and methods</text>
+    <text class="f" x="22" y="128">No method for a feature</text><text class="d" x="22" y="152">Back to planning</text>
+  </g>
+  <use href="#down" x="42" y="1092"/>
+
+  <g transform="translate(12 1120)">
+    <use href="#person"/><text class="n" x="30" y="42">6</text>
+    <text class="t" x="58" y="36">Measurement collection</text><text class="k" x="58" y="60" style="fill:#1F7A4D">Inspector</text>
+    <text class="d" x="16" y="90">Result, unit, gauge ID, serial</text>
+    <text class="f" x="22" y="128">Missing result or expired gauge</text><text class="d" x="22" y="152">Flag it</text>
+  </g>
+  <use href="#down" x="42" y="1296"/>
+
+  <g transform="translate(12 1324)">
+    <use href="#auto"/><text class="n" x="30" y="42">7</text>
+    <text class="t" x="58" y="36">FAIR package assembly</text><text class="k" x="58" y="60">Automated</text>
+    <text class="d" x="16" y="90">Forms, results and certificates</text>
+    <text class="f" x="22" y="128">Incomplete</text><text class="d" x="22" y="152">Do not send it to review</text>
+  </g>
+  <use href="#down" x="42" y="1500"/>
+
+  <g transform="translate(12 1528)">
+    <use href="#person"/><text class="n" x="30" y="42">8</text>
+    <text class="t" x="58" y="36">Quality review</text><text class="k" x="58" y="60" style="fill:#1F7A4D">Reviewer</text>
+    <text class="d" x="16" y="90">Does evidence support results?</text>
+    <text class="f" x="22" y="128">Technical question</text><text class="d" x="22" y="152">Send to a named expert</text>
+  </g>
+  <use href="#down" x="42" y="1704"/>
+
+  <g transform="translate(12 1732)">
+    <use href="#person"/><text class="n" x="30" y="42">9</text>
+    <text class="t" x="58" y="36">Exception resolution</text><text class="k" x="58" y="60" style="fill:#1F7A4D">Qualified people</text>
+    <text class="d" x="16" y="90">An owner and answer for each</text>
+    <text class="f" x="22" y="128">Out of tolerance</text><text class="d" x="22" y="152">Open a nonconformance</text>
+  </g>
+  <use href="#down" x="42" y="1908"/>
+
+  <g transform="translate(12 1936)">
+    <use href="#person"/><text class="n" x="30" y="42">10</text>
+    <text class="t" x="58" y="36">Customer review</text><text class="k" x="58" y="60" style="fill:#1F7A4D">Customer, where required</text>
+    <text class="d" x="16" y="90">Submission and written decision</text>
+    <text class="f" x="22" y="128">Comments</text><text class="d" x="22" y="152">Assign, correct and resubmit</text>
+  </g>
+  <use href="#down" x="42" y="2112"/>
+
+  <g transform="translate(12 2140)">
+    <use href="#person"/><text class="n" x="30" y="42">11</text>
+    <text class="t" x="58" y="36">Authorized disposition</text><text class="k" x="58" y="60" style="fill:#1F7A4D">Named authority</text>
+    <text class="d" x="16" y="90">Approved, conditional, rejected</text>
+    <text class="f" x="22" y="128">No recorded decision</text><text class="d" x="22" y="152">Production stays on hold</text>
+  </g>
+  <use href="#down" x="42" y="2316"/>
+
+  <g transform="translate(12 2344)">
+    <rect width="376" height="106" rx="12" fill="#1F7A4D"/><circle cx="30" cy="36" r="17" fill="#FFFFFF"/>
+    <text class="n" x="30" y="42" style="fill:#1F7A4D">12</text>
+    <text class="t" x="58" y="42" style="fill:#FFFFFF">Traceable record</text>
+    <text class="d" x="16" y="84" style="fill:#FFFFFF">Drawing, results and decisions</text>
+  </g>
+
+  <rect x="12" y="2474" width="376" height="74" rx="12" fill="#1C1A1A"/>
+  <g font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle"><text x="200" y="2505">Change or gap: return to step 1</text><text x="200" y="2532">“Complete” is not “conforming”</text></g>
+
+  <g font-size="17" fill="#1C1A1A">
+    <rect class="auto" x="12" y="2568" width="20" height="20" rx="4"/><text x="42" y="2584">Rules and data</text>
+    <rect class="person" x="212" y="2568" width="20" height="20" rx="4"/><text x="242" y="2584">People</text>
+    <rect x="12" y="2598" width="20" height="20" rx="4" fill="#1C1A1A"/><text x="42" y="2614">AI may assist</text>
+  </g>
+  <text x="12" y="2652" font-size="17" font-weight="700" fill="#1C1A1A">Clickmasters AI Automation</text>
+</svg>
