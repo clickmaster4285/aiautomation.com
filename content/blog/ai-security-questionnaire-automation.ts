@@ -152,7 +152,7 @@ export const aiSecurityQuestionnaireAutomation: BlogArticle = {
             SOC3 +
             ')). In practice SOC 2 reports go to specific customers rather than being published, so the library must record who may receive one. For ISO/IEC 27001, the Statement of Applicability notes which Annex A controls apply, and certification is valid for three years with annual audits in between ([CSA, from a certification body](' +
             ISO_CSA +
-            ')). A certificate also covers a defined scope: if that scope does not include the product the customer is buying, the answer must say so.',
+            ')). A certificate also covers a defined scope: if that scope does not include the product the customer is buying, the answer must say so. For questions about how you find and fix insecure cloud settings, the closure records from a [cloud remediation workflow](/blog/cloud-security-misconfiguration-remediation-automation) are stronger evidence than a policy alone.',
         },
         {
           type: 'callout',

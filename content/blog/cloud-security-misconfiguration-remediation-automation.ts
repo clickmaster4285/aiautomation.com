@@ -20,7 +20,6 @@ const NIST_TERM = 'https://csrc.nist.gov/glossary/term/misconfiguration';
 const NIST_CM4 = 'https://csf.tools/reference/nist-sp-800-53/r5/cm/cm-4/';
 const NIST_CM62 = 'https://csf.tools/reference/nist-sp-800-53/r5/cm/cm-6/cm-6-2/';
 const CISA_BOD = 'https://www.cisa.gov/news-events/directives/bod-25-01-implementing-secure-practices-cloud-services';
-const CISA_SSVC = 'https://www.cisa.gov/stakeholder-specific-vulnerability-categorization-ssvc';
 const NCSC = 'https://www.ncsc.gov.uk/collection/cloud/the-cloud-security-principles/principle-5-operational-security';
 const AWS_VM = 'https://docs.aws.amazon.com/prescriptive-guidance/latest/vulnerability-management/introduction.html';
 const AWS_OWNER = 'https://docs.aws.amazon.com/prescriptive-guidance/latest/vulnerability-management/define-ownership-of-security-findings.html';
@@ -32,7 +31,10 @@ const AWS_AUTO = 'https://docs.aws.amazon.com/config/latest/developerguide/setup
 const AWS_EXCEPT = 'https://docs.aws.amazon.com/config/latest/APIReference/API_PutRemediationExceptions.html';
 const AWS_APPROVE = 'https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-action-approve.html';
 const AWS_S3 = 'https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html';
-const AWS_SG = 'https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/security-group-connection-tracking.html';
+const AWS_S3_STATUS = 'https://docs.aws.amazon.com/AmazonS3/latest/API/API_GetBucketPolicyStatus.html';
+const AWS_DATA_EVENTS = 'https://docs.aws.amazon.com/awscloudtrail/latest/userguide/logging-data-events-with-cloudtrail.html';
+const AWS_HISTORY = 'https://docs.aws.amazon.com/awscloudtrail/latest/userguide/view-cloudtrail-events.html';
+const AWS_SG ='https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/security-group-connection-tracking.html';
 const AWS_LAST = 'https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_last-accessed.html';
 const AZ_REMEDIATE = 'https://learn.microsoft.com/en-us/azure/governance/policy/how-to/remediate-resources';
 const AZ_TIMING = 'https://learn.microsoft.com/en-us/azure/governance/policy/how-to/get-compliance-data';
@@ -41,7 +43,10 @@ const AZ_OWNER = 'https://learn.microsoft.com/en-us/azure/defender-for-cloud/gov
 const GC_FIX = 'https://docs.cloud.google.com/security-command-center/docs/how-to-remediate-security-health-analytics-findings';
 const GC_SCAN = 'https://docs.cloud.google.com/security-command-center/docs/concepts-security-health-analytics';
 const GC_MUTE = 'https://docs.cloud.google.com/security-command-center/docs/how-to-mute-findings';
-const TF_DRIFT = 'https://developer.hashicorp.com/terraform/tutorials/state/resource-drift';
+const AZ_BLOB = 'https://learn.microsoft.com/en-us/azure/storage/blobs/anonymous-read-access-prevent';
+const GC_PAP = 'https://docs.cloud.google.com/storage/docs/public-access-prevention';
+const GC_AUDIT = 'https://docs.cloud.google.com/logging/docs/audit';
+const TF_DRIFT ='https://developer.hashicorp.com/terraform/tutorials/state/resource-drift';
 const K8S_PSS = 'https://kubernetes.io/docs/concepts/security/pod-security-standards/';
 
 const IMG = '/images/blog/cloud-security-misconfiguration-remediation-automation';
@@ -65,7 +70,7 @@ export const cloudSecurityMisconfigurationRemediationAutomation: BlogArticle = {
   category: 'AI Workflow Automation',
   datePublished: '2027-01-01',
   dateModified: '2027-01-01',
-  readMinutes: 28,
+  readMinutes: 31,
   intro: [
     'A scanner reports that a storage bucket is public. Someone opens a ticket. An engineer changes a setting, the ticket closes, and the dashboard turns green. Three weeks later the bucket is public again, because the next infrastructure deployment put the old policy back.',
     'Every tool in that story did its job. Nobody owned the part in between: finding the right owner, checking what the fix would break, changing the right layer and proving that the exposure was gone. That is the work of **cloud misconfiguration remediation**, and it is harder than detection. Cloud resources change daily, many teams and pipelines create them, and one wrong fix can stop a working application.',
@@ -169,7 +174,7 @@ export const cloudSecurityMisconfigurationRemediationAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'The diagram shows the main path. The five groups below cover all 15 stages: what starts each one, what it needs, what the automation does, what a person decides and what to keep.',
+          text: 'The diagram condenses the 15 stages into ten steps, so its numbers differ from the stage numbers below. Step 4 covers stages 4 and 5, step 5 covers stages 7 and 8, and the exception path is stage 13. Handing the task to a team (stage 6) and preventing repeats (stage 15) appear only in the tables. For every stage, the tables show what starts it, what it needs, what the automation does, what a person decides and what to keep.',
         },
       ],
       subsections: [
@@ -234,10 +239,6 @@ export const cloudSecurityMisconfigurationRemediationAutomation: BlogArticle = {
                 ['Temporary mitigation', 'The proper fix is not possible yet', 'Reduce exposure, set an end date, keep the case open'],
                 ['Risk acceptance', 'The cost or harm of fixing outweighs the risk', 'A named business owner signs, with an expiry date'],
               ],
-            },
-            {
-              type: 'p',
-              text: 'CISA’s SSVC model works in a similar way for software vulnerabilities. It ends in a decision (Track, Track*, Attend or Act) instead of a score ([CISA](' + CISA_SSVC + ')). It was not written for misconfigurations, but choosing an action is a useful idea to borrow.',
             },
           ],
         },
@@ -321,20 +322,63 @@ export const cloudSecurityMisconfigurationRemediationAutomation: BlogArticle = {
           head: ['Platform', 'Documented behavior', 'What to do about it'],
           rows: [
             ['AWS Security Hub CSPM: resolved', `A person or an API call can set a finding to RESOLVED. A passed control check sets it automatically ([docs](${AWS_STATUS}))`, 'Read the compliance result as well as the workflow status'],
-            ['AWS Security Hub CSPM: timing', `Periodic checks run every 12 or 24 hours. If a fix is undone before the next check, the finding still shows RESOLVED ([docs](${AWS_SCHEDULE}))`, 'Test the resource directly after the change'],
+            ['AWS Security Hub CSPM: timing', `Some controls are checked when the resource changes. Periodic ones run every 12 or 24 hours, and if a fix is undone before the next run, the finding still shows RESOLVED ([docs](${AWS_SCHEDULE}))`, 'Test the resource directly after the change'],
             ['AWS Security Hub CSPM: suppressed', `A SUPPRESSED finding stays suppressed when its record returns from archived to active ([docs](${AWS_STATUS}))`, 'Keep an expiry date in your own system'],
             ['AWS Config: automatic remediation', `It works from a periodic snapshot, so it "can be initiated even for compliant resources" ([docs](${AWS_AUTO}))`, 'Recheck the live state before acting, and make the action safe to repeat'],
             ['AWS Config: failed remediation', `A problem while running the action creates an exception that blocks automatic remediation of that resource until it is cleared ([docs](${AWS_EXCEPT}))`, 'Alert on new exceptions, or the resource is quietly skipped'],
             ['Azure Policy: what can be fixed', `Remediation applies to policies with the deployIfNotExists or modify effect ([docs](${AZ_REMEDIATE}))`, 'Plan another route for audit-only policies'],
-            ['Azure Policy: timing', `Results appear about 15 minutes after a resource is updated. The full cycle runs every 24 hours ([docs](${AZ_TIMING}))`, 'Wait for a fresh result before closing'],
-            ['Microsoft Defender for Cloud: exemptions', `In Azure, a resource exempted as "mitigated" counts as healthy, and the secure score increases ([docs](${AZ_EXEMPT}))`, 'Never use the score alone as proof of fixes'],
-            ['Google Security Command Center: inactive', `Security Health Analytics sets a fixed finding to INACTIVE at its next scan ([docs](${GC_FIX})). Batch scans run daily, or every 48 hours on the Standard tier ([docs](${GC_SCAN}))`, 'Run your own check while you wait'],
-            ['Google Security Command Center: muted', `Static mute rules "act indefinitely." Dynamic rules can expire ([docs](${GC_MUTE}))`, 'Use dynamic rules with an end date'],
+            ['Azure Policy: timing', `Results appear about 15 minutes after a resource is updated. The full cycle runs every 24 hours ([docs](${AZ_TIMING}))`, 'Wait for a fresh result, or start an on-demand scan'],
+            ['Microsoft Defender for Cloud: exemptions', `In the Azure portal, a resource exempted as "mitigated" counts as healthy and stops lowering the secure score ([docs](${AZ_EXEMPT}))`, 'Never use the score alone as proof of fixes'],
+            ['Google Security Command Center: inactive', `Security Health Analytics sets a fixed finding to INACTIVE the next time it scans for it ([docs](${GC_FIX})). Some detectors scan when a resource changes. Others wait for a batch scan, which runs daily, or every 48 hours on the Standard tier ([docs](${GC_SCAN}))`, 'Run your own check while you wait'],
+            ['Google Security Command Center: muted', `Static mute rules "act indefinitely." Dynamic rules can expire, but only if you set a time ([docs](${GC_MUTE}))`, 'Use dynamic rules, always with an end date'],
           ],
         },
         {
           type: 'p',
           text: 'None of this is a fault in the products. Each status answers the question it was designed for. The mistake is to treat "nobody needs to look at this finding" as "this resource is safe." Keep two fields in your case record: **finding status**, copied from the platform, and **verified state**, set only by your own test.',
+        },
+      ],
+      subsections: [
+        {
+          heading: 'How to prove a public storage fix on each cloud',
+          blocks: [
+            {
+              type: 'p',
+              text: 'Public storage shows why one test is not enough. In each cloud, read the setting, send a request with no credentials for a file you know exists, and then check what the setting leaves open:',
+            },
+            {
+              type: 'table',
+              caption: 'Verifying that public access is gone (official docs, read January 1, 2027)',
+              head: ['Cloud', 'Read the setting', 'Request with no login', 'What can still catch you out'],
+              rows: [
+                ['Amazon S3', `The four Block Public Access settings at account and bucket level, and the bucket’s policy status, where IsPublic should be false ([docs](${AWS_S3_STATUS}))`, 'Should be refused', `Policy status describes the policy, so check access lists too. Blocking access does not delete a public policy, which works again if the block is removed ([docs](${AWS_S3}))`],
+                ['Azure Blob Storage', `AllowBlobPublicAccess on the storage account should be false. The change can take up to 30 seconds ([docs](${AZ_BLOB}))`, 'Error 401, or 409 for older service versions', `The $web container of a static website stays public ([docs](${AZ_BLOB}))`],
+                ['Google Cloud Storage', `Public access prevention should be enforced. It can take up to 10 minutes ([docs](${GC_PAP}))`, 'Error 401 or 403', `Signed URLs still work, cached copies may remain for a while, and the old public grants stay in place underneath ([docs](${GC_PAP}))`],
+              ],
+            },
+            {
+              type: 'p',
+              text: 'Wait out the delay before you record a result. A test that runs too early can fail a good fix. A "not found" error proves little, because a mistyped file name gives the same answer.',
+            },
+          ],
+        },
+        {
+          heading: 'What verification cannot tell you',
+          blocks: [
+            {
+              type: 'p',
+              text: 'This workflow has limits. Put them in the case record, so nobody reads more into "verified" than it means:',
+            },
+            {
+              type: 'list',
+              items: [
+                '**It does not show who got in earlier.** The records may not exist. CloudTrail trails do not log object reads in S3 by default ([AWS docs](' + AWS_DATA_EVENTS + ')). On Google Cloud, Data Access audit logs are off by default except for BigQuery, and resources open to all users do not generate audit logs ([Google Cloud docs](' + GC_AUDIT + ')). Turn on the logging you need before an incident. If it was off, record "unknown," not "no access."',
+                '**The trail to an owner goes cold.** CloudTrail event history covers the past 90 days, in one Region and one account at a time ([AWS docs](' + AWS_HISTORY + ')). For an older resource, you need a stored trail to see who created it.',
+                '**It covers the paths you tested, at the time you tested them.** Another route may be open, and someone can undo the fix tomorrow. Keep the detection rule running, and test again after the next deployment.',
+                '**It sees only what your scanners see.** An account nobody connected produces no findings, which looks the same as a clean one.',
+              ],
+            },
+          ],
         },
       ],
     },
@@ -408,7 +452,7 @@ export const cloudSecurityMisconfigurationRemediationAutomation: BlogArticle = {
               ordered: true,
               items: [
                 '**Detect and identify.** Two tools flag the same Amazon S3 bucket, **bw-order-exports**. The workflow opens one case, CMR-311. The tag is missing, but the code repository names the order systems team.',
-                '**Validate and assess.** A request with no login can read a test file. The bucket holds customer addresses, so the route is immediate action. Access logs are saved and reviewed for unknown readers.',
+                '**Validate and assess.** A request with no login can read a test file. The bucket holds customer addresses, so the route is immediate action. Object-level logging was already on, so the logs are saved and reviewed for unknown readers. Without it, the team could not rule out earlier access.',
                 '**Check the impact.** The bucket policy has two grants: one to everyone, and one to a shipping partner’s account that collects a file each night.',
                 '**Plan.** The obvious fix is to turn on all S3 Block Public Access settings. The reviewer spots a trap. While the policy still contains the public grant, the RestrictPublicBuckets setting also stops other accounts, including the partner ([AWS docs](' + AWS_S3 + ')). The plan is to remove the public grant first, then turn on the block.',
                 '**Approve and change.** The team lead approves. The public grant is removed at once, and the same change goes into the code.',
@@ -431,11 +475,15 @@ export const cloudSecurityMisconfigurationRemediationAutomation: BlogArticle = {
             },
             {
               type: 'p',
-              text: 'The workflow confirms that the server has a public address and pulls 30 days of connection records. Most sessions come from the VPN. One address belongs to an outside support vendor, who would be locked out by a VPN-only rule. The proposed change allows the VPN range and the vendor’s single address, with an expiry date on the vendor rule. The application owner approves it for that evening.',
+              text: 'The workflow confirms that the server has a public address. Flow logs were already on, so it can review 30 days of connections and compare them with the server’s login records. Administrators come in through the VPN. One other address logs in: an outside support vendor, who would be locked out by a VPN-only rule. The rest are scans that never got in. The proposed change allows the VPN range and the vendor’s single address, with an expiry date on the vendor rule.',
             },
             {
               type: 'p',
-              text: 'Verification needs care here. On AWS, a changed rule does not always cut off sessions that are already open. Tracked connections are "not immediately interrupted," while some untracked ones drop at once ([AWS docs](' + AWS_SG + ')). So the workflow tests a **new** connection from outside, which fails, and the engineer reviews open sessions and ends one that nobody recognizes. The vendor connects, the warehouse integration runs, and the case closes. A follow-up task moves the vendor to the VPN.',
+              text: 'Timing matters here, because the change can affect sessions that are already open. AWS does not track a connection when the rule allows every address and the outbound rules allow all replies. Close a rule like that, and existing SSH sessions are "immediately dropped." If the old rule was narrower, the connection is tracked and **survives** the change ([AWS docs](' + AWS_SG + ')). This server has the first kind, so the owner approves the change for that evening, when nobody is halfway through a maintenance job.',
+            },
+            {
+              type: 'p',
+              text: 'Afterward, a new connection from an unlisted address fails. The VPN and the vendor both connect, the warehouse integration runs, and the case closes. Had the sessions been tracked, the engineer would also have needed to find and end any that should not be there. A follow-up task moves the vendor to the VPN.',
             },
           ],
         },
@@ -564,7 +612,7 @@ export const cloudSecurityMisconfigurationRemediationAutomation: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'NIST SP 800-53 enhancement CM-4(2) asks for a check after a change that the affected controls are "implemented correctly, operating as intended" ([CM-4](' + NIST_CM4 + ')). CISA’s Binding Operational Directive 25-01 requires federal civilian agencies to fix deviations from its secure cloud baselines for covered services, and to "identify and explain deviations" in their reports ([CISA](' + CISA_BOD + ')). It does not bind private companies, but the habit is a good one. The UK’s NCSC tells cloud customers to expect providers to assess changes for security impact and track them "through to completion" ([NCSC](' + NCSC + ')). You can hold your own teams to the same standard.',
+              text: 'NIST SP 800-53 enhancement CM-4(2) asks for a check after a change that the affected controls are "implemented correctly, operating as intended" ([CM-4](' + NIST_CM4 + ')). CISA’s Binding Operational Directive 25-01 requires federal civilian agencies to apply its mandatory secure configuration policies to covered cloud services. An authorizing official may accept the risk of a deviation, but the agency must "identify and explain" it to CISA ([CISA](' + CISA_BOD + ')). The directive does not bind private companies, but the habit is a good one. The UK’s NCSC tells cloud customers to expect providers to assess changes for security impact and track them "through to completion" ([NCSC](' + NCSC + ')). You can hold your own teams to the same standard.',
             },
             {
               type: 'p',
@@ -725,7 +773,6 @@ export const cloudSecurityMisconfigurationRemediationAutomation: BlogArticle = {
     { label: 'NIST SP 800-53 Rev. 5, CM-4 Impact Analyses (CSF Tools copy)', url: NIST_CM4, checked: '2027-01-01' },
     { label: 'NIST SP 800-53 Rev. 5, CM-6(2) (CSF Tools copy)', url: NIST_CM62, checked: '2027-01-01' },
     { label: 'CISA: BOD 25-01, Implementing Secure Practices for Cloud Services', url: CISA_BOD, checked: '2027-01-01' },
-    { label: 'CISA: Stakeholder-Specific Vulnerability Categorization (SSVC)', url: CISA_SSVC, checked: '2027-01-01' },
     { label: 'UK NCSC: Cloud security principle 5, operational security', url: NCSC, checked: '2027-01-01' },
     { label: 'AWS Prescriptive Guidance: Vulnerability management program', url: AWS_VM, checked: '2027-01-01' },
     { label: 'AWS Prescriptive Guidance: Define ownership of security findings', url: AWS_OWNER, checked: '2027-01-01' },
@@ -746,6 +793,12 @@ export const cloudSecurityMisconfigurationRemediationAutomation: BlogArticle = {
     { label: 'Google Cloud: Remediating Security Health Analytics findings', url: GC_FIX, checked: '2027-01-01' },
     { label: 'Google Cloud: Security Health Analytics overview', url: GC_SCAN, checked: '2027-01-01' },
     { label: 'Google Cloud: Mute findings in Security Command Center', url: GC_MUTE, checked: '2027-01-01' },
+    { label: 'Amazon S3 API: GetBucketPolicyStatus', url: AWS_S3_STATUS, checked: '2027-01-01' },
+    { label: 'AWS CloudTrail: Logging data events', url: AWS_DATA_EVENTS, checked: '2027-01-01' },
+    { label: 'AWS CloudTrail: Event history', url: AWS_HISTORY, checked: '2027-01-01' },
+    { label: 'Microsoft Learn: Remediate anonymous read access to blob data', url: AZ_BLOB, checked: '2027-01-01' },
+    { label: 'Google Cloud: Public access prevention', url: GC_PAP, checked: '2027-01-01' },
+    { label: 'Google Cloud: Cloud Audit Logs overview', url: GC_AUDIT, checked: '2027-01-01' },
     { label: 'HashiCorp: Manage resource drift', url: TF_DRIFT, checked: '2027-01-01' },
     { label: 'Kubernetes: Pod Security Standards', url: K8S_PSS, checked: '2027-01-01' },
   ],

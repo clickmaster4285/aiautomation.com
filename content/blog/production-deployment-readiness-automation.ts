@@ -354,6 +354,10 @@ export const productionDeploymentReadinessAutomation: BlogArticle = {
           type: 'p',
           text: 'The operations row is the easiest one to skip, because the pipeline passes without it. Readiness includes being able to notice a problem and respond to it. If a new endpoint has no alert, customers will report the fault before your tools do.',
         },
+        {
+          type: 'p',
+          text: 'These checks cover the change you are about to release. Insecure settings already live in your cloud accounts need their own process, which our guide to [cloud misconfiguration remediation](/blog/cloud-security-misconfiguration-remediation-automation) describes.',
+        },
       ],
       subsections: [
         {
