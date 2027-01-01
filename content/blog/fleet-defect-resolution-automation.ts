@@ -50,7 +50,7 @@ export const fleetDefectResolutionAutomation: BlogArticle = {
     'fleet defect management automation, vehicle defect management workflow, DVIR defect tracking, driver vehicle inspection report automation, vehicle out of service tracking, fleet repair work order automation, fleet repair approval workflow, vehicle return to service verification',
   banner: {
     src: `${IMG}/banner.svg`,
-    alt: 'Commercial truck in a maintenance bay: side view of a fictional tractor and trailer parked over an inspection pit. Two defects are tagged on the vehicle, one at a trailer tire and one at a trailer light. A status board beside the truck shows that the repair is complete, the evidence is under review and the vehicle is not yet cleared for service.',
+    alt: 'Tractor-trailer in a maintenance bay with two tagged defects and a status board reading "Not yet cleared"',
     width: 1280,
     height: 420,
   },
@@ -60,7 +60,7 @@ export const fleetDefectResolutionAutomation: BlogArticle = {
   category: 'Business Process Automation',
   datePublished: '2027-01-01',
   dateModified: '2027-01-01',
-  readMinutes: 27,
+  readMinutes: 29,
   intro: [
     'A driver finishes a route, opens an inspection app and reports a damaged trailer tire. The report is complete, with a photo and a time. At 5:30 the next morning, dispatch assigns the same trailer to another driver. Nobody did anything wrong in the app. The report simply never reached the people who decide whether that trailer can move.',
     'Collecting an inspection report is not the same as resolving a defect. Resolution means someone accountable reviewed the problem, the vehicle was restricted if needed, the repair was done and checked, and a person with authority released the vehicle. **Fleet defect management automation** connects those steps, so a report cannot stall between systems.',
@@ -209,7 +209,7 @@ export const fleetDefectResolutionAutomation: BlogArticle = {
                 ['Available', 'Default, or after clearance', 'Yes'],
                 ['Defect reported', 'Workflow, on submission', 'Not until triaged'],
                 ['Under review', 'Workflow, when a reviewer is assigned', 'No'],
-                ['Restricted', 'Rule or reviewer', 'Only within limits a reviewer has written down'],
+                ['Restricted', 'Rule or reviewer', 'No, unless a reviewer has recorded specific limits for its use'],
                 ['Out of service', 'Authorized person, or an official order', 'No'],
                 ['Awaiting repair / Repair in progress', 'Maintenance system', 'No'],
                 ['Awaiting verification', 'Workflow, when the repair is marked complete', 'No'],
@@ -510,7 +510,7 @@ export const fleetDefectResolutionAutomation: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'Not every company vehicle is. The federal safety regulations generally apply to **commercial motor vehicles** in interstate commerce. In broad terms, that means a vehicle rated at 10,001 pounds or more, one built or used to carry more than 8 passengers for compensation or more than 15 without, or one carrying placarded hazardous materials ([49 CFR 390.5T](' + R390_5 + ')). There are exceptions, including government transportation and many school bus provisions ([49 CFR 390.3T](' + R390_3 + ')). States set rules for intrastate operations, and local or vehicle-specific rules may also apply.',
+              text: 'Not every company vehicle is. The federal safety regulations generally apply to **commercial motor vehicles** in interstate commerce. In broad terms, that means a vehicle or combination with a rated or actual weight of 10,001 pounds or more, one built or used to carry more than 8 people for compensation or more than 15 without (counting the driver), or one carrying placarded hazardous materials ([49 CFR 390.5T](' + R390_5 + ')). There are exceptions, including government transportation and many school bus provisions ([49 CFR 390.3T](' + R390_3 + ')). States set rules for intrastate operations, and local or vehicle-specific rules may also apply.',
             },
             {
               type: 'p',
@@ -529,7 +529,8 @@ export const fleetDefectResolutionAutomation: BlogArticle = {
                 '**Who is exempt.** Section 396.11 does not apply to private nonbusiness passenger carriers, driveaway-towaway operations or a carrier operating only one commercial motor vehicle.',
                 '**Repair.** Before the vehicle is operated again, the carrier or its agent must repair any listed defect likely to affect safe operation, and certify that it "has been repaired or that repair is unnecessary." So your workflow needs a documented "repair unnecessary" outcome as well as "repaired."',
                 '**Who certifies.** The rule names the motor carrier or its agent, not a mechanic. A mechanic’s signature may be your policy.',
-                '**Next driver.** Where a report was required, the next driver reviews it and signs to acknowledge the review and the certification.',
+                '**Next driver.** Where a report was required, the next driver reviews it and signs to acknowledge the review and the certification. The signature does not cover defects on a towed unit that is no longer part of the combination, so link each defect to the trailer as well as the tractor.',
+                '**Intermodal equipment.** Chassis and other equipment tendered by an intermodal equipment provider follow a separate process in section 396.11(b). Known defects are reported to the provider when the equipment is returned, and the provider handles repair and certification. Route these defects to the provider, not to your own shop by default.',
                 '**Electronic reports.** Since a 2026 amendment, sections 396.11 and 396.13 state directly that reports may be created and kept electronically under 49 CFR 390.32.',
               ],
             },
@@ -549,11 +550,11 @@ export const fleetDefectResolutionAutomation: BlogArticle = {
           blocks: [
             {
               type: 'p',
-              text: 'A vehicle "shall not be operated in such a condition as to likely cause an accident or a breakdown of the vehicle" ([49 CFR 396.7](' + R396_7 + ')). When authorized inspectors declare a vehicle out of service, nobody may operate it "until all repairs required by the ‘out-of-service notice’ have been satisfactorily completed" ([49 CFR 396.9](' + R396_9 + ')). That is different from an internal hold. Your workflow should record the source of the order and demand proof of every listed repair.',
+              text: 'A vehicle "shall not be operated in such a condition as to likely cause an accident or a breakdown of the vehicle" ([49 CFR 396.7](' + R396_7 + ')). When authorized inspectors declare a vehicle out of service, nobody may operate it "until all repairs required by the ‘out-of-service notice’ have been satisfactorily completed" ([49 CFR 396.9](' + R396_9 + ')). Under the same section, towing counts as operating, except when a crane or hoist is used to tow the vehicle away, and the out-of-service sticker stays on until the required repairs are complete. That is different from an internal hold. Your workflow should record the source of the order, demand proof of every listed repair and stop anyone from booking an ordinary tow to the shop.',
             },
             {
               type: 'p',
-              text: 'After a roadside inspection, the carrier certifies correction of the noted violations within 15 days. Since July 22, 2026, the completed form goes back to the State only if the State asks for it ([Federal Register](' + FR_2026 + ')). If your workflow still sends every form, update the rule but keep the certification and the copy.',
+              text: 'After a roadside inspection, the driver hands the report to the carrier at the next terminal or facility, or sends it right away if that is more than 24 hours off. The carrier then certifies correction of the noted violations within 15 days. Since July 22, 2026, the completed form goes back to the State only if the State asks for it ([Federal Register](' + FR_2026 + ')). If your workflow still sends every form, update the rule but keep the certification and the copy.',
             },
             {
               type: 'p',
@@ -573,6 +574,7 @@ export const fleetDefectResolutionAutomation: BlogArticle = {
                 ['Roadside inspection form', '12 months from the inspection date', `[396.9(d)(3)](${R396_9})`],
                 ['Periodic inspection report', '14 months from the report date', `[396.21(b)](${R396_21})`],
                 ['Inspection, repair and maintenance records, for vehicles controlled 30 consecutive days or more', '1 year, and 6 months after the vehicle leaves the carrier’s control', `[396.3(c)](${R396_3})`],
+                ['Evidence of brake inspector qualifications (an exception applies to some air brake inspections by CDL holders)', 'While employed in that role, and 1 year after', `[396.25](${R396_25})`],
               ],
             },
             {
@@ -588,7 +590,7 @@ export const fleetDefectResolutionAutomation: BlogArticle = {
       blocks: [
         {
           type: 'p',
-          text: 'Pick a measurement window, such as a calendar month, and count each defect in the month it closes. For the time measures, report the median as well as the average, because one long parts delay can distort an average.',
+          text: 'Pick a measurement window, such as a calendar month, and count each event in the month it happens: an acknowledgment when it is made, a repair when it is completed, a clearance when it is given. Averages of finished work hide defects that are still waiting, so always show them beside the count and age of open defects. For the time measures, report the median as well as the average, because one long parts delay can distort an average.',
         },
         {
           type: 'table',
@@ -599,7 +601,7 @@ export const fleetDefectResolutionAutomation: BlogArticle = {
             ['Defect triage time', 'Sum of (classification recorded − submitted) ÷ defects triaged', 'Report by category'],
             ['Average repair cycle time', 'Sum of (repair completed − repair authorized) ÷ repairs completed', 'Excludes triage and approval delay'],
             ['Verification cycle time', 'Sum of (cleared − repair completed) ÷ vehicles cleared', 'Shows missing evidence'],
-            ['Repeat defect rate', 'Defects recurring on the same vehicle and component within your set period ÷ defects closed', 'State the period, such as 60 days'],
+            ['Repeat defect rate', 'Defects recurring on the same vehicle and component within your set period ÷ defects closed', 'State the period, such as 60 days, and report only once it has passed'],
             ['Open safety-related defects', 'Count of unresolved safety-related defects, by age', 'A count at a point in time, not a rate'],
             ['Repair documentation completeness', 'Work orders with all required evidence at first submission ÷ work orders submitted', 'Report by vendor and shop'],
             ['Preventive vs corrective share', 'Preventive work orders ÷ all maintenance work orders', 'The corrective share is the remainder'],
@@ -656,6 +658,27 @@ export const fleetDefectResolutionAutomation: BlogArticle = {
         {
           type: 'p',
           text: 'These approaches build on each other. A small fleet with one shop and one dispatcher may need only good fleet software and a written policy.',
+        },
+      ],
+      subsections: [
+        {
+          heading: 'What workflow automation cannot fix',
+          blocks: [
+            {
+              type: 'p',
+              text: 'Know these limits before you commit budget. Each one needs a person, a policy or a different tool:',
+            },
+            {
+              type: 'list',
+              items: [
+                '**Defects nobody reports.** The workflow starts with a report or a fault code. It cannot replace careful inspections, driver training or a culture where reporting is welcome.',
+                '**Reports stuck offline.** A phone without signal cannot alert anyone. Give drivers a number to call for anything serious, and show them whether a report has been sent or is only saved.',
+                '**Systems that do not accept updates.** If dispatch software has no way to write a status, the workflow can warn people but cannot block an assignment.',
+                '**Evidence that is wrong.** Rules can confirm that a photo or test record is attached. Only a reviewer can judge whether it shows a sound repair.',
+                '**Rules that age.** Regulations, vehicles and staff change. Name an owner for the critical list and review it on a fixed schedule.',
+              ],
+            },
+          ],
         },
       ],
     },

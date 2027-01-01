@@ -78,13 +78,13 @@ Could not be read (403): both FMCSA documents in the brief (Safety Planner and t
 Services: business-process-automation, ai-workflow-automation, data-and-integration, ai-agents-and-assistants, ai-reporting-automation, and /free-automation-audit. ai-automation was not linked: the two closer service pages cover the same need.
 Posts: field-service-work-order, warranty-claim, equipment-calibration (related), purchase-requisition-approval-workflow, document-extraction-accuracy, data-reconciliation-between-systems, ai-automation-monitoring.
 
-Inbound link opportunities (not implemented):
+Inbound links:
 
-| Page | Where |
-|---|---|
-| /blog/field-service-work-order-automation | Table of neighboring processes: add a fleet defect row |
-| /blog/warranty-claim-automation | Where a repair work order is one of the remedies |
-| /blog/equipment-calibration-management-automation | Stage 10, repair and return to service |
+| Page | Where | Status |
+|---|---|---|
+| /blog/field-service-work-order-automation | Table of neighboring processes, fleet defect row | Added in the follow-up audit |
+| /blog/equipment-calibration-management-automation | Stage 10, repair and return to service | Added in the follow-up audit |
+| /blog/warranty-claim-automation | Where a repair work order is one of the remedies | Not added: customer claims, weak fit |
 
 ## 7. Checks
 
@@ -94,3 +94,23 @@ Inbound link opportunities (not implemented):
 | Meta description 140 to 155 characters, H1 up to 70 | Pass |
 | `tsc`, `next build`, local render, mobile render | Not run: the commands were not permitted in the session |
 | Share image (og.webp) | Not generated; the site default is used until the image script is run and ogImage is set |
+
+## 8. Follow-up audit, 1 Jan 2027
+
+396.3, 396.9, 396.11, 396.13, 396.25 and 390.5T were re-read on Cornell LII. Both FMCSA pages in the brief still return 403.
+
+| Problem | Fix |
+|---|---|
+| Towing limits and sticker on out-of-service vehicles missing (396.9(c)) | Added |
+| Driver's duty to deliver the roadside report missing (396.9(d)) | Added |
+| Intermodal equipment process missing (396.11(b)) | Added |
+| Towed-unit exception to the next driver's signature missing (396.13(c)) | Added |
+| Brake inspector evidence missing from the retention table (396.25) | Added |
+| CMV weight test described as rating only | Now rated or actual weight, vehicle or combination |
+| "Restricted" row conflicted with the text and diagram | Not assignable unless limits are recorded |
+| KPI window (month closed) conflicted with the formulas | Each event counts in the month it happens; open defects shown beside averages |
+| No section on the limits of automation | "What workflow automation cannot fix" added |
+| Workflow diagram: small step labels; step 5 conflicted with the text | Labels 17px to 23px; wording corrected |
+| Banner alt text too long | Shortened |
+
+Still open: `tsc`, `next build`, local and mobile render, and og.webp (commands not permitted in the session).
