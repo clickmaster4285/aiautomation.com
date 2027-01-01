@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="3186" viewBox="0 0 960 3186" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+  <style>
+    .t { font-size: 32px; font-weight: 700; fill: #1C1A1A }
+    .d { font-size: 25px; fill: #4D4A4A }
+    .f { font-size: 25px; font-weight: 700; fill: #E0423F }
+    .n { font-size: 28px; font-weight: 700; fill: #FFFFFF; text-anchor: middle }
+    .k { font-size: 23px; font-weight: 700; text-anchor: end }
+    .h { font-size: 27px; font-weight: 700; fill: #1C1A1A }
+    .auto { fill: #F4F4F4; stroke: #E2E2E2; stroke-width: 2 }
+    .person { fill: #E7F4ED; stroke: #1F7A4D; stroke-width: 2 }
+    .run { fill: #1C1A1A }
+    .fail { fill: #FFFFFF; stroke: #E0423F; stroke-width: 1.5 }
+    .ex { fill: #FCECEB; stroke: #E0423F; stroke-width: 2 }
+  </style>
+  <defs>
+    <g id="down"><path d="M 0 0 V 22" stroke="#4D4A4A" stroke-width="3"/><path d="M -8 18 L 0 31 L 8 18 z" fill="#4D4A4A"/></g>
+  </defs>
+  <rect width="960" height="3186" fill="#FFFFFF"/>
+  <text x="60" y="66" font-size="21" font-weight="700" fill="#E0423F">AUTOMATED BACKUP FAILURE MANAGEMENT</text>
+  <text x="60" y="120" font-size="40" font-weight="700" fill="#1C1A1A" font-family="'Playfair Display', Georgia, 'Times New Roman', serif">and Restore Verification</text>
+  <text x="60" y="168" font-size="26" fill="#4D4A4A">Each red line leads to the exception path below.</text>
+
+  <g transform="translate(60 210)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">1</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Backup event</text>
+    <text class="d" x="100" y="86">Job results collected from every platform</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Expected job sends nothing: raise an alert</text>
+  </g>
+  <use href="#down" x="110" y="379"/>
+
+  <g transform="translate(60 412)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">2</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Failure detection</text>
+    <text class="d" x="100" y="86">Failed, missed or partial; repeats join one case</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Late or unusually small: flag it too</text>
+  </g>
+  <use href="#down" x="110" y="581"/>
+
+  <g transform="translate(60 614)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">3</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">BY RULES</text>
+    <text class="t" x="100" y="48">Failure classification</text>
+    <text class="d" x="100" y="86">Temporary, persistent or unknown</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Cause unknown: do not retry, ask a person</text>
+  </g>
+  <use href="#down" x="110" y="783"/>
+
+  <g transform="translate(60 816)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">4</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">BY RULES</text>
+    <text class="t" x="100" y="48">Workload prioritization</text>
+    <text class="d" x="100" y="86">How long until the data-loss limit is passed?</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">No owner found: goes to a named default</text>
+  </g>
+  <use href="#down" x="110" y="985"/>
+
+  <g transform="translate(60 1018)">
+    <rect class="person" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1F7A4D"/><text class="n" x="50" y="66">5</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">EVIDENCE + PERSON</text>
+    <text class="t" x="100" y="48">Investigation</text>
+    <text class="d" x="100" y="86">Logs, job history and recent changes attached</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Backup looks corrupted: keep it as evidence</text>
+  </g>
+  <use href="#down" x="110" y="1187"/>
+
+  <g transform="translate(60 1220)">
+    <rect class="run" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#FFFFFF"/><text class="n" x="50" y="66" style="fill:#1C1A1A">6</text>
+    <text class="k" x="816" y="44" fill="#FFFFFF">SET LIMITS</text>
+    <text class="t" x="100" y="48" style="fill:#FFFFFF">Controlled retry or escalation</text>
+    <text class="d" x="100" y="86" style="fill:#FFFFFF">Temporary faults retry; the rest go to an owner</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Retry limit reached: stop, a person takes over</text>
+  </g>
+  <use href="#down" x="110" y="1389"/>
+
+  <g transform="translate(60 1422)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">7</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Backup completion check</text>
+    <text class="d" x="100" y="86">Recovery point exists, recent and normal size</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">No usable recovery point: case stays open</text>
+  </g>
+  <use href="#down" x="110" y="1591"/>
+
+  <g transform="translate(60 1624)">
+    <rect class="run" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#FFFFFF"/><text class="n" x="50" y="66" style="fill:#1C1A1A">8</text>
+    <text class="k" x="816" y="44" fill="#FFFFFF">ISOLATED</text>
+    <text class="t" x="100" y="48" style="fill:#FFFFFF">Restore test</text>
+    <text class="d" x="100" y="86" style="fill:#FFFFFF">Restored away from production, and timed</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Restore fails: reopen the case</text>
+  </g>
+  <use href="#down" x="110" y="1793"/>
+
+  <g transform="translate(60 1826)">
+    <rect class="person" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1F7A4D"/><text class="n" x="50" y="66">9</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">CHECK + OWNER</text>
+    <text class="t" x="100" y="48">Data integrity validation</text>
+    <text class="d" x="100" y="86">Complete, current and usable in the application?</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Data missing or old: mark backup unverified</text>
+  </g>
+  <use href="#down" x="110" y="1995"/>
+
+  <g transform="translate(60 2028)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="65" style="font-size:25px">10</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Recovery evidence</text>
+    <text class="d" x="100" y="86">Results and times compared with RTO and RPO</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Objective missed: the business owner decides</text>
+  </g>
+  <use href="#down" x="110" y="2197"/>
+
+  <g transform="translate(60 2230)">
+    <rect width="840" height="110" rx="18" fill="#1F7A4D"/>
+    <circle cx="50" cy="55" r="28" fill="#FFFFFF"/><text class="n" x="50" y="64" style="font-size:25px;fill:#1F7A4D">11</text>
+    <text class="t" x="100" y="48" style="fill:#FFFFFF">Verified closure</text>
+    <text class="d" x="100" y="86" style="fill:#FFFFFF">Cause, fix, test and decision kept together</text>
+  </g>
+
+  <text x="60" y="2402" font-size="23" font-weight="700" fill="#E0423F">EXCEPTION PATH</text>
+  <g transform="translate(60 2422)">
+    <rect class="ex" width="410" height="126" rx="18"/>
+    <text class="h" x="24" y="50">Persistent backup failure</text>
+    <text class="d" x="24" y="92">Named owner and deadline</text>
+  </g>
+  <g transform="translate(490 2422)">
+    <rect class="ex" width="410" height="126" rx="18"/>
+    <text class="h" x="24" y="50">Restore failure</text>
+    <text class="d" x="24" y="92">Try an earlier point</text>
+  </g>
+  <g transform="translate(60 2566)">
+    <rect class="ex" width="410" height="126" rx="18"/>
+    <text class="h" x="24" y="50">Data-integrity failure</text>
+    <text class="d" x="24" y="92">Find the last good backup</text>
+  </g>
+  <g transform="translate(490 2566)">
+    <rect class="ex" width="410" height="126" rx="18"/>
+    <text class="h" x="24" y="50">Human approval required</text>
+    <text class="d" x="24" y="92">No reply means escalate</text>
+  </g>
+  <g transform="translate(60 2710)">
+    <rect class="ex" width="840" height="126" rx="18"/>
+    <text class="h" x="24" y="50">Recovery objective not met</text>
+    <text class="d" x="24" y="92">Improve recovery, or accept a new target in writing</text>
+  </g>
+  <text x="480" y="2882" font-size="26" font-weight="700" fill="#1C1A1A" text-anchor="middle">Problem fixed? The case returns to step 7.</text>
+
+  <rect x="60" y="2910" width="840" height="110" rx="18" fill="#1C1A1A"/>
+  <text x="480" y="2958" font-size="31" font-weight="700" fill="#FFFFFF" text-anchor="middle">Completed is not recoverable</text>
+  <text x="480" y="2998" font-size="31" font-weight="700" fill="#FFFFFF" text-anchor="middle">Restored is not verified</text>
+
+  <g font-size="23" fill="#1C1A1A">
+    <rect class="auto" x="60" y="3046" width="30" height="30" rx="6"/><text x="102" y="3069">Automated</text>
+    <rect class="person" x="262" y="3046" width="30" height="30" rx="6"/><text x="304" y="3069">Person involved</text>
+    <rect class="run" x="520" y="3046" width="30" height="30" rx="6"/><text x="562" y="3069">Runs a backup or restore</text>
+  </g>
+  <path d="M 60 3110 H 900" stroke="#E2E2E2" stroke-width="2"/>
+  <text x="60" y="3150" font-size="21" font-weight="700" fill="#1C1A1A">Clickmasters AI Automation</text>
+  <text x="900" y="3150" font-size="21" fill="#4D4A4A" text-anchor="end">clickmastersaiautomation.com</text>
+</svg>

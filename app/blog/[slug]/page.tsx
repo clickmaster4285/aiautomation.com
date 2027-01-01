@@ -124,23 +124,33 @@ function Block({ block }: { block: ArticleBlock }) {
       );
     case 'figure': {
       const alt = splitAlt(block.alt);
+      const image = (
+        // Served as-is (no next/image re-encoding) so the diagram text stays sharp.
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={block.src}
+          srcSet={block.srcSet}
+          // The article column is max-w-3xl (48rem) inside a 6-unit padded container.
+          sizes="(min-width: 832px) 48rem, calc(100vw - 3rem)"
+          alt={alt.short}
+          width={block.width}
+          height={block.height}
+          loading="lazy"
+          decoding="async"
+          className="h-auto w-full"
+        />
+      );
       return (
         <figure className="mb-8">
           <div className="border border-border bg-white p-2 md:p-3">
-            {/* Served as-is (no next/image re-encoding) so the diagram text stays sharp. */}
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={block.src}
-              srcSet={block.srcSet}
-              // The article column is max-w-3xl (48rem) inside a 6-unit padded container.
-              sizes="(min-width: 832px) 48rem, calc(100vw - 3rem)"
-              alt={alt.short}
-              width={block.width}
-              height={block.height}
-              loading="lazy"
-              decoding="async"
-              className="h-auto w-full"
-            />
+            {block.mobile ? (
+              <picture>
+                <source media="(max-width: 767px)" srcSet={block.mobile.src} width={block.mobile.width} height={block.mobile.height} />
+                {image}
+              </picture>
+            ) : (
+              image
+            )}
           </div>
           {block.caption && <figcaption className="eyebrow mt-3 text-xs text-muted-foreground">{block.caption}</figcaption>}
           {alt.long && (

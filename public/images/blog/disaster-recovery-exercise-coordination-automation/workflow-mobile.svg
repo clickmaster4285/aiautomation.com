@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="2672" viewBox="0 0 400 2672" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+  <style>
+    .t { font-size: 22px; font-weight: 700; fill: #1C1A1A }
+    .k { font-size: 17px; font-weight: 700; fill: #4D4A4A }
+    .d { font-size: 19px; fill: #1C1A1A }
+    .f { font-size: 18px; font-weight: 700; fill: #C93431 }
+    .n { font-size: 18px; font-weight: 700; fill: #FFFFFF; text-anchor: middle }
+    .auto { fill: #F4F4F4; stroke: #E2E2E2; stroke-width: 2 }
+    .person { fill: #E7F4ED; stroke: #1F7A4D; stroke-width: 2 }
+    .box { fill: #FFFFFF; stroke: #E0423F; stroke-width: 1.5 }
+  </style>
+  <defs>
+    <g id="down"><path d="M 0 2 V 15" stroke="#4D4A4A" stroke-width="3"/><path d="M -7 13 L 0 25 L 7 13 z" fill="#4D4A4A"/></g>
+    <g id="auto"><rect class="auto" width="376" height="176" rx="12"/><circle cx="30" cy="36" r="17" fill="#1C1A1A"/><rect class="box" x="10" y="104" width="356" height="60" rx="8"/></g>
+    <g id="person"><rect class="person" width="376" height="176" rx="12"/><circle cx="30" cy="36" r="17" fill="#1F7A4D"/><rect class="box" x="10" y="104" width="356" height="60" rx="8"/></g>
+  </defs>
+  <rect width="400" height="2672" fill="#FFFFFF"/>
+  <text x="12" y="38" font-size="24" font-weight="700" fill="#1C1A1A" font-family="'Playfair Display', Georgia, 'Times New Roman', serif">From Exercise Plan to Proof</text>
+  <text x="12" y="74" font-size="18" fill="#4D4A4A">White boxes show the exceptions.</text>
+
+  <g transform="translate(12 100)">
+    <use href="#auto"/><text class="n" x="30" y="42">1</text>
+    <text class="t" x="58" y="36">Recovery plan inventory</text><text class="k" x="58" y="60">Automated</text>
+    <text class="d" x="16" y="90">Services, owners, dependencies</text>
+    <text class="f" x="22" y="128">Owner or system changed</text><text class="d" x="22" y="152">Review the plan</text>
+  </g>
+  <use href="#down" x="42" y="276"/>
+
+  <g transform="translate(12 304)">
+    <use href="#auto"/><text class="n" x="30" y="42">2</text>
+    <text class="t" x="58" y="36">Exercise scheduling</text><text class="k" x="58" y="60">Automated</text>
+    <text class="d" x="16" y="90">From policy, risk and calendars</text>
+    <text class="f" x="22" y="128">Key person away</text><text class="d" x="22" y="152">Use an alternate, or a new date</text>
+  </g>
+  <use href="#down" x="42" y="480"/>
+
+  <g transform="translate(12 508)">
+    <use href="#person"/><text class="n" x="30" y="42">3</text>
+    <text class="t" x="58" y="36">Objective definition</text><text class="k" x="58" y="60" style="fill:#1F7A4D">Person decides</text>
+    <text class="d" x="16" y="90">What is tested, target and proof</text>
+    <text class="f" x="22" y="128">Cannot be measured</text><text class="d" x="22" y="152">Rewrite it</text>
+  </g>
+  <use href="#down" x="42" y="684"/>
+
+  <g transform="translate(12 712)">
+    <rect width="376" height="176" rx="12" fill="#1C1A1A"/><circle cx="30" cy="36" r="17" fill="#FFFFFF"/>
+    <rect class="box" x="10" y="104" width="356" height="60" rx="8"/>
+    <text class="n" x="30" y="42" style="fill:#1C1A1A">4</text>
+    <text class="t" x="58" y="36" style="fill:#FFFFFF">Scenario preparation</text><text class="k" x="58" y="60" style="fill:#FFFFFF">AI may draft</text>
+    <text class="d" x="16" y="90" style="fill:#FFFFFF">Scope, event and safety limits</text>
+    <text class="f" x="22" y="128">Touches production</text><text class="d" x="22" y="152">Get separate approval</text>
+  </g>
+  <use href="#down" x="42" y="888"/>
+
+  <g transform="translate(12 916)">
+    <use href="#auto"/><text class="n" x="30" y="42">5</text>
+    <text class="t" x="58" y="36">Participant coordination</text><text class="k" x="58" y="60">Automated</text>
+    <text class="d" x="16" y="90">Invitations, roles and alternates</text>
+    <text class="f" x="22" y="128">No reply</text><text class="d" x="22" y="152">Remind, then escalate</text>
+  </g>
+  <use href="#down" x="42" y="1092"/>
+
+  <g transform="translate(12 1120)">
+    <use href="#person"/><text class="n" x="30" y="42">6</text>
+    <text class="t" x="58" y="36">Prerequisite validation</text><text class="k" x="58" y="60" style="fill:#1F7A4D">Person says go</text>
+    <text class="d" x="16" y="90">Access, environment, safety</text>
+    <text class="f" x="22" y="128">Anything critical missing</text><text class="d" x="22" y="152">Postpone</text>
+  </g>
+  <use href="#down" x="42" y="1296"/>
+
+  <g transform="translate(12 1324)">
+    <use href="#person"/><text class="n" x="30" y="42">7</text>
+    <text class="t" x="58" y="36">Exercise execution</text><text class="k" x="58" y="60" style="fill:#1F7A4D">People recover</text>
+    <text class="d" x="16" y="90">The workflow keeps the time</text>
+    <text class="f" x="22" y="128">Safety limit reached</text><text class="d" x="22" y="152">Stop the exercise</text>
+  </g>
+  <use href="#down" x="42" y="1500"/>
+
+  <g transform="translate(12 1528)">
+    <use href="#auto"/><text class="n" x="30" y="42">8</text>
+    <text class="t" x="58" y="36">Evidence collection</text><text class="k" x="58" y="60">Automated</text>
+    <text class="d" x="16" y="90">Logs, timings and decisions</text>
+    <text class="f" x="22" y="128">Step without proof</text><text class="d" x="22" y="152">Mark it unproven</text>
+  </g>
+  <use href="#down" x="42" y="1704"/>
+
+  <g transform="translate(12 1732)">
+    <use href="#person"/><text class="n" x="30" y="42">9</text>
+    <text class="t" x="58" y="36">Results evaluation</text><text class="k" x="58" y="60" style="fill:#1F7A4D">Evaluator</text>
+    <text class="d" x="16" y="90">Results against each objective</text>
+    <text class="f" x="22" y="128">Unclear result</text><text class="d" x="22" y="152">Never count it as passed</text>
+  </g>
+  <use href="#down" x="42" y="1908"/>
+
+  <g transform="translate(12 1936)">
+    <use href="#auto"/><text class="n" x="30" y="42">10</text>
+    <text class="t" x="58" y="36">Corrective actions</text><text class="k" x="58" y="60">Automated</text>
+    <text class="d" x="16" y="90">Finding, owner, date and proof</text>
+    <text class="f" x="22" y="128">Overdue</text><text class="d" x="22" y="152">Escalate to the risk owner</text>
+  </g>
+  <use href="#down" x="42" y="2112"/>
+
+  <g transform="translate(12 2140)">
+    <use href="#person"/><text class="n" x="30" y="42">11</text>
+    <text class="t" x="58" y="36">Verification and retest</text><text class="k" x="58" y="60" style="fill:#1F7A4D">Reviewer, not the owner</text>
+    <text class="d" x="16" y="90">Check the proof, or test again</text>
+    <text class="f" x="22" y="128">Still failing</text><text class="d" x="22" y="152">Reopen the finding</text>
+  </g>
+  <use href="#down" x="42" y="2316"/>
+
+  <g transform="translate(12 2344)">
+    <rect width="376" height="106" rx="12" fill="#1F7A4D"/><circle cx="30" cy="36" r="17" fill="#FFFFFF"/>
+    <text class="n" x="30" y="42" style="fill:#1F7A4D">12</text>
+    <text class="t" x="58" y="42" style="fill:#FFFFFF">Readiness reporting</text>
+    <text class="d" x="16" y="84" style="fill:#FFFFFF">Proven, not proven, still open</text>
+  </g>
+
+  <rect x="12" y="2474" width="376" height="74" rx="12" fill="#1C1A1A"/>
+  <g font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle"><text x="200" y="2505">Update the plan, return to step 1</text><text x="200" y="2532">“Held” is not “ready”</text></g>
+
+  <g font-size="17" fill="#1C1A1A">
+    <rect class="auto" x="12" y="2568" width="20" height="20" rx="4"/><text x="42" y="2584">Rules and data</text>
+    <rect class="person" x="212" y="2568" width="20" height="20" rx="4"/><text x="242" y="2584">People</text>
+    <rect x="12" y="2598" width="20" height="20" rx="4" fill="#1C1A1A"/><text x="42" y="2614">AI may assist</text>
+  </g>
+  <text x="12" y="2652" font-size="17" font-weight="700" fill="#1C1A1A">Clickmasters AI Automation</text>
+</svg>

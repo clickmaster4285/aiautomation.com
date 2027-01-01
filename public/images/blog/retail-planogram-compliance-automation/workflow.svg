@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="3600" viewBox="0 0 960 3600" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+  <style>
+    .t { font-size: 32px; font-weight: 700; fill: #1C1A1A }
+    .d { font-size: 25px; fill: #4D4A4A }
+    .f { font-size: 25px; font-weight: 700; fill: #E0423F }
+    .n { font-size: 28px; font-weight: 700; fill: #FFFFFF; text-anchor: middle }
+    .k { font-size: 23px; font-weight: 700; text-anchor: end }
+    .h { font-size: 27px; font-weight: 700; fill: #1C1A1A }
+    .auto { fill: #F4F4F4; stroke: #E2E2E2; stroke-width: 2 }
+    .person { fill: #E7F4ED; stroke: #1F7A4D; stroke-width: 2 }
+    .ai { fill: #1C1A1A }
+    .fail { fill: #FFFFFF; stroke: #E0423F; stroke-width: 1.5 }
+    .ex { fill: #FCECEB; stroke: #E0423F; stroke-width: 2 }
+  </style>
+  <defs>
+    <g id="down"><path d="M 0 0 V 22" stroke="#4D4A4A" stroke-width="3"/><path d="M -8 18 L 0 31 L 8 18 z" fill="#4D4A4A"/></g>
+  </defs>
+  <rect width="960" height="3600" fill="#FFFFFF"/>
+  <text x="60" y="66" font-size="21" font-weight="700" fill="#E0423F">AUTOMATED RETAIL PLANOGRAM COMPLIANCE</text>
+  <text x="60" y="120" font-size="40" font-weight="700" fill="#1C1A1A" font-family="'Playfair Display', Georgia, 'Times New Roman', serif">and Corrective Action Workflow</text>
+  <text x="60" y="168" font-size="26" fill="#4D4A4A">Each red line leads to the exception path below.</text>
+
+  <g transform="translate(60 210)">
+    <rect class="person" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1F7A4D"/><text class="n" x="50" y="66">1</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">PERSON APPROVES</text>
+    <text class="t" x="100" y="48">Approved planogram</text>
+    <text class="d" x="100" y="86">Version, store, fixture and effective date</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">No version valid for this store: stop the audit</text>
+  </g>
+  <use href="#down" x="110" y="379"/>
+
+  <g transform="translate(60 412)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">2</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Store audit assignment</text>
+    <text class="d" x="100" y="86">By store, category, campaign and priority</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Nobody starts it in time: remind, then escalate</text>
+  </g>
+  <use href="#down" x="110" y="581"/>
+
+  <g transform="translate(60 614)">
+    <rect class="person" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1F7A4D"/><text class="n" x="50" y="66">3</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">STORE TEAM</text>
+    <text class="t" x="100" y="48">Shelf image capture</text>
+    <text class="d" x="100" y="86">Live photos, with store, bay and time recorded</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Shelf blocked or mid-reset: postpone, give reason</text>
+  </g>
+  <use href="#down" x="110" y="783"/>
+
+  <g transform="translate(60 816)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">4</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Image quality check</text>
+    <text class="d" x="100" y="86">Sharp, well lit, straight and complete?</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Poor image: retake it, and do not score the store</text>
+  </g>
+  <use href="#down" x="110" y="985"/>
+
+  <g transform="translate(60 1018)">
+    <rect class="ai" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#FFFFFF"/><text class="n" x="50" y="66" style="fill:#1C1A1A">5</text>
+    <text class="k" x="816" y="44" fill="#FFFFFF">COMPUTER VISION</text>
+    <text class="t" x="100" y="48" style="fill:#FFFFFF">Product recognition</text>
+    <text class="d" x="100" y="86" style="fill:#FFFFFF">Products, positions and facings, with confidence</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Uncertain match: a person decides</text>
+  </g>
+  <use href="#down" x="110" y="1187"/>
+
+  <g transform="translate(60 1220)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">6</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">BY RULES</text>
+    <text class="t" x="100" y="48">Planogram comparison</text>
+    <text class="d" x="100" y="86">Actual shelf against the version in force</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Nearly everything differs: suspect the version</text>
+  </g>
+  <use href="#down" x="110" y="1389"/>
+
+  <g transform="translate(60 1422)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">7</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">BY RULES</text>
+    <text class="t" x="100" y="48">Discrepancy classification</text>
+    <text class="d" x="100" y="86">Placement, facings, missing, substitute, display</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Fits no category: send to a reviewer</text>
+  </g>
+  <use href="#down" x="110" y="1591"/>
+
+  <g transform="translate(60 1624)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">8</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">DATA + RULES</text>
+    <text class="t" x="100" y="48">Inventory context check</text>
+    <text class="d" x="100" y="86">Is the missing product in the building?</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Not in stock: replenishment case, not a store fault</text>
+  </g>
+  <use href="#down" x="110" y="1793"/>
+
+  <g transform="translate(60 1826)">
+    <rect class="auto" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1C1A1A"/><text class="n" x="50" y="66">9</text>
+    <text class="k" x="816" y="44" fill="#1C1A1A">AUTOMATED</text>
+    <text class="t" x="100" y="48">Corrective task assignment</text>
+    <text class="d" x="100" y="86">One fix, one owner, one due date, with the photo</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Owner is away: reassign, never leave it open</text>
+  </g>
+  <use href="#down" x="110" y="1995"/>
+
+  <g transform="translate(60 2028)">
+    <rect class="person" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1F7A4D"/><text class="n" x="50" y="65" style="font-size:25px">10</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">STORE TEAM</text>
+    <text class="t" x="100" y="48">Store correction</text>
+    <text class="d" x="100" y="86">The shelf is fixed, or the blocker is reported</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Not done by the due date: escalate</text>
+  </g>
+  <use href="#down" x="110" y="2197"/>
+
+  <g transform="translate(60 2230)">
+    <rect class="person" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#1F7A4D"/><text class="n" x="50" y="65" style="font-size:25px">11</text>
+    <text class="k" x="816" y="44" fill="#1F7A4D">STORE TEAM</text>
+    <text class="t" x="100" y="48">Follow-up image</text>
+    <text class="d" x="100" y="86">A new photo of the same bay, after the fix</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Old photo or wrong bay: reject it</text>
+  </g>
+  <use href="#down" x="110" y="2399"/>
+
+  <g transform="translate(60 2432)">
+    <rect class="ai" width="840" height="166" rx="18"/>
+    <circle cx="50" cy="56" r="28" fill="#FFFFFF"/><text class="n" x="50" y="65" style="font-size:25px;fill:#1C1A1A">12</text>
+    <text class="k" x="816" y="44" fill="#FFFFFF">VISION + REVIEWER</text>
+    <text class="t" x="100" y="48" style="fill:#FFFFFF">Compliance verification</text>
+    <text class="d" x="100" y="86" style="fill:#FFFFFF">The new photo is compared with the planogram</text>
+    <rect class="fail" x="16" y="108" width="808" height="44" rx="10"/>
+    <text class="f" x="100" y="139">Still wrong: reopen the same task</text>
+  </g>
+  <use href="#down" x="110" y="2601"/>
+
+  <g transform="translate(60 2634)">
+    <rect width="840" height="110" rx="18" fill="#1F7A4D"/>
+    <circle cx="50" cy="55" r="28" fill="#FFFFFF"/><text class="n" x="50" y="64" style="font-size:25px;fill:#1F7A4D">13</text>
+    <text class="t" x="100" y="48" style="fill:#FFFFFF">Closure and reporting</text>
+    <text class="d" x="100" y="86" style="fill:#FFFFFF">Finding, fix and proof stay in one record</text>
+  </g>
+
+  <text x="60" y="2806" font-size="23" font-weight="700" fill="#E0423F">EXCEPTION PATH</text>
+  <g transform="translate(60 2826)">
+    <rect class="ex" width="410" height="126" rx="18"/>
+    <text class="h" x="24" y="50">Poor image quality</text>
+    <text class="d" x="24" y="92">Retake, no score yet</text>
+  </g>
+  <g transform="translate(490 2826)">
+    <rect class="ex" width="410" height="126" rx="18"/>
+    <text class="h" x="24" y="50">Uncertain recognition</text>
+    <text class="d" x="24" y="92">A trained reviewer decides</text>
+  </g>
+  <g transform="translate(60 2970)">
+    <rect class="ex" width="410" height="126" rx="18"/>
+    <text class="h" x="24" y="50">Product unavailable</text>
+    <text class="d" x="24" y="92">Goes to replenishment</text>
+  </g>
+  <g transform="translate(490 2970)">
+    <rect class="ex" width="410" height="126" rx="18"/>
+    <text class="h" x="24" y="50">Wrong planogram version</text>
+    <text class="d" x="24" y="92">Fix the plan, compare again</text>
+  </g>
+  <g transform="translate(60 3114)">
+    <rect class="ex" width="410" height="126" rx="18"/>
+    <text class="h" x="24" y="50">Correction not completed</text>
+    <text class="d" x="24" y="92">Regional manager steps in</text>
+  </g>
+  <g transform="translate(490 3114)">
+    <rect class="ex" width="410" height="126" rx="18"/>
+    <text class="h" x="24" y="50">Verification failure</text>
+    <text class="d" x="24" y="92">Reopen, and ask why</text>
+  </g>
+
+  <rect x="60" y="3276" width="840" height="110" rx="18" fill="#1C1A1A"/>
+  <text x="480" y="3324" font-size="31" font-weight="700" fill="#FFFFFF" text-anchor="middle">Finding a problem is not fixing it</text>
+  <text x="480" y="3364" font-size="31" font-weight="700" fill="#FFFFFF" text-anchor="middle">“Done” is not verified</text>
+
+  <g font-size="23" fill="#1C1A1A">
+    <rect class="auto" x="60" y="3426" width="30" height="30" rx="6"/><text x="102" y="3449">Rules and data</text>
+    <rect class="person" x="330" y="3426" width="30" height="30" rx="6"/><text x="372" y="3449">People</text>
+    <rect class="ai" x="520" y="3426" width="30" height="30" rx="6"/><text x="562" y="3449">Computer vision involved</text>
+  </g>
+  <path d="M 60 3500 H 900" stroke="#E2E2E2" stroke-width="2"/>
+  <text x="60" y="3546" font-size="21" font-weight="700" fill="#1C1A1A">Clickmasters AI Automation</text>
+  <text x="900" y="3546" font-size="21" fill="#4D4A4A" text-anchor="end">clickmastersaiautomation.com</text>
+</svg>

@@ -11,8 +11,18 @@ export type ArticleBlock =
    * A diagram from scripts/content-images (public/images/blog/<slug>/). src is the 1920px file, srcSet the
    * 960/1920/2560 files. Alt text over ~100 characters is written "Short name: full description"; the page
    * shows the short name as alt and the full description as a text version under the image.
+   * mobile: optional narrow drawing of the same diagram, used below 768px so its text stays readable.
    */
-  | { type: 'figure'; src: string; srcSet?: string; alt: string; width: number; height: number; caption?: string };
+  | {
+      type: 'figure';
+      src: string;
+      srcSet?: string;
+      mobile?: { src: string; width: number; height: number };
+      alt: string;
+      width: number;
+      height: number;
+      caption?: string;
+    };
 
 export interface ArticleSection {
   /** H2. An id is derived from it for the table of contents. */
