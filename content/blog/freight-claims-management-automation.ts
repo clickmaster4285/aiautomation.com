@@ -17,6 +17,8 @@
 // 1 Jan 2027: assigned "cargo claims management" and "claims automation shipping" (the second is a search phrase, not
 // normal English, so it is used only where a sentence can carry it). Added the road, ocean and air comparison: COGSA
 // section 3(6) and 4(5) from the note to 46 U.S.C. 30701 (Cornell LII); Montreal Convention Articles 31 and 35.
+// Second pass, same day: parcel timing (USPS page read; UPS and FedEx pages were blocked, so their windows are not stated),
+// a dated Part 370 calendar, and the options table.
 import type { BlogArticle } from './types';
 
 const USC_14706 = 'https://www.law.cornell.edu/uscode/text/49/14706';
@@ -24,7 +26,8 @@ const USC_14101 = 'https://www.law.cornell.edu/uscode/text/49/14101';
 const CFR_370 = 'https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-370';
 const REGAL = 'https://www.law.cornell.edu/supct/html/08-1553.ZO.html';
 const COGSA = 'https://www.law.cornell.edu/uscode/text/46/30701';
-const MONTREAL = 'https://www.cargoclaims.aero/cms?path=%2Fcargoclaims%2Fmontreal-convention';
+const USPS_CLAIMS = 'https://www.usps.com/help/claims.htm';
+const MONTREAL ='https://www.cargoclaims.aero/cms?path=%2Fcargoclaims%2Fmontreal-convention';
 
 const IMG = '/images/blog/freight-claims-management-automation';
 const srcSet = (name: string) => `${IMG}/${name}-960.webp 960w, ${IMG}/${name}-1920.webp 1920w, ${IMG}/${name}-2560.webp 2560w`;
@@ -43,7 +46,7 @@ export const freightClaimsManagementAutomation: BlogArticle = {
   category: 'Business Process Automation',
   datePublished: '2026-12-28',
   dateModified: '2027-01-01',
-  readMinutes: 28,
+  readMinutes: 31,
   intro: [
     'A pallet arrives with three crushed cartons. The driver is waiting, so the receiver writes "3 cartons damaged" on the delivery receipt, takes two photos on a phone and moves on. Two days later, customer service hears from the end customer about two more damaged cartons found when the boxes were opened. Transportation has the PRO number. Finance has the invoice. The photos are in someone’s email. Six weeks on, nobody has filed a claim, and the person who knows the most about the shipment is on vacation.',
     'That is how most freight claims stall: not because the case is weak, but because the facts sit in five places and nobody owns the next step. **Freight claims management** is the work of turning those scattered facts into a written claim, getting it to the right carrier in time, following it to a decision and recording the money that comes back. This guide sets out the kind of claims automation shipping teams can rely on: software does the gathering, checking and chasing, while people keep control of what is claimed, what is accepted and what is written off.',
@@ -128,6 +131,17 @@ export const freightClaimsManagementAutomation: BlogArticle = {
             {
               type: 'p',
               text: 'A late notice has different effects as well. Under the ocean law it does not by itself stop you suing within the year; under the Montreal Convention a late complaint usually ends the claim. Limits on the amount also differ: the ocean law caps liability at $500 per package unless a higher value was declared in the bill of lading. And a door-to-door move can cross several modes, so the place where the damage happened may decide which rules apply. Send those cases to a claims specialist or maritime counsel. The rest of this guide follows US trucking.',
+            },
+          ],
+        },
+        {
+          heading: 'Parcel claims run on shorter clocks',
+          blocks: [
+            {
+              type: 'p',
+              text: 'If you also ship by parcel, do not apply freight timing to it. Parcel carriers publish their own claim windows, and they can be much shorter than nine months. The US Postal Service, for example, requires claims for damaged or missing contents [no later than 60 days after the mailing date](' +
+                USPS_CLAIMS +
+                '), and for most domestic services a lost item cannot be claimed until at least 7 or 15 days have passed. So claims automation shipping departments share across parcel and freight needs two dates per case: the earliest day you can file and the last. Read both from the carrier’s current terms, and have a person review them when the terms change.',
             },
           ],
         },
@@ -383,7 +397,21 @@ export const freightClaimsManagementAutomation: BlogArticle = {
               type: 'p',
               text: 'Federal rules require the carrier to "pay, decline, or make a firm compromise settlement offer in writing" within 120 days of receiving the claim, and if it cannot, to send a written status update at that point and every 60 days after while the claim is pending ([49 CFR 370.9](' +
               CFR_370 +
-              ')). The workflow tracks those dates and routes each outcome:',
+              ')). Here is how the dates fall for a claim the carrier receives on March 1, 2027:',
+            },
+            {
+              type: 'table',
+              caption: 'Example claim calendar under 49 CFR Part 370 (claim received March 1, 2027)',
+              head: ['Date', 'What is due from the carrier', 'What the workflow does if it is missing'],
+              rows: [
+                ['March 31 (day 30)', 'Written acknowledgment, unless the claim is already paid or declined', 'Sends proof of filing and asks for the claim number'],
+                ['June 29 (day 120)', 'Payment, a written refusal, a firm written offer or a status update', 'Escalates to the case owner with the full history'],
+                ['August 28 (60 days later)', 'Another status update, and one every 60 days while the claim is open', 'Asks the case owner whether to press, negotiate or get legal advice'],
+              ],
+            },
+            {
+              type: 'p',
+              text: 'These are the carrier’s dates, not yours. Your own filing deadline comes from the bill of lading or contract and is tracked separately. The workflow then routes each outcome:',
             },
             {
               type: 'table',
@@ -619,6 +647,31 @@ export const freightClaimsManagementAutomation: BlogArticle = {
       ],
     },
     {
+      heading: 'Claims software, a connected workflow or an outside service?',
+      blocks: [
+        {
+          type: 'p',
+          text: 'Products sold for cargo claims management fall into a few groups, and each suits a different kind of shipper. Many comparison lists are written by a company that appears in them, so start from your own volume and systems:',
+        },
+        {
+          type: 'table',
+          caption: 'Ways to run freight and cargo claims',
+          head: ['Option', 'Good fit when', 'Ask before you commit'],
+          rows: [
+            ['Claims module in your TMS', 'Nearly all your freight is already in that TMS', 'Can it take in photos, customer tickets and warehouse counts from other systems?'],
+            ['Dedicated claims software', 'Claims are somebody’s full-time job and you use many carriers', 'Which of your carriers can it file with directly, and can you export every case?'],
+            ['Outside claims service', 'You have claims to recover but nobody to run them', 'Is the fee fixed or a share of recoveries, and who approves a settlement?'],
+            ['Workflow across your own systems', 'The facts sit in email, a TMS, an ERP and a help desk that do not talk to each other', 'Who will maintain the carrier rules and the connections?'],
+            ['Checklist and calendar', 'You file a handful of claims a year', 'Who covers when that person is away?'],
+          ],
+        },
+        {
+          type: 'p',
+          text: 'Whichever you choose, test it with three old claims before you sign: one paid in full, one settled for less and one refused. If the tool cannot show why each ended as it did, it will not help you win the next one.',
+        },
+      ],
+    },
+    {
       heading: 'How Clickmasters can help',
       blocks: [
         {
@@ -718,5 +771,6 @@ export const freightClaimsManagementAutomation: BlogArticle = {
     { label: 'Kawasaki Kisen Kaisha Ltd. v. Regal-Beloit Corp., Nos. 08-1553 and 08-1554, decided June 21, 2010 (Cornell LII)', url: REGAL, checked: '2026-12-28' },
     { label: 'Carriage of Goods by Sea Act, note to 46 U.S.C. 30701 (Cornell LII)', url: COGSA, checked: '2027-01-01' },
     { label: 'Montreal Convention, Articles 31 and 35 (text reproduced by CargoClaims.aero)', url: MONTREAL, checked: '2027-01-01' },
+    { label: 'USPS: File a claim (domestic filing periods)', url: USPS_CLAIMS, checked: '2027-01-01' },
   ],
 };

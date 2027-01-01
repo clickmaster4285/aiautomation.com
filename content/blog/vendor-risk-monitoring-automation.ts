@@ -21,6 +21,8 @@ const INTERAGENCY = 'https://www.govinfo.gov/content/pkg/FR-2023-06-09/html/2023
 const OFAC_FAQ5 = 'https://ofac.treasury.gov/faqs/5';
 const SEC_8K = 'https://www.sec.gov/newsroom/press-releases/2023-139';
 const GDPR_28 = 'https://gdpr-info.eu/art-28-gdpr/';
+const SOC2_TYPES = 'https://cloud.google.com/security/compliance/soc-2';
+const SOC2_USER = 'https://learn.microsoft.com/en-us/compliance/regulatory/offering-soc-2';
 
 const IMG = '/images/blog/vendor-risk-monitoring-automation';
 const srcSet = (name: string) => `${IMG}/${name}-960.webp 960w, ${IMG}/${name}-1920.webp 1920w, ${IMG}/${name}-2560.webp 2560w`;
@@ -39,7 +41,7 @@ export const vendorRiskMonitoringAutomation: BlogArticle = {
   category: 'Business Process Automation',
   datePublished: '2026-12-29',
   dateModified: '2027-01-01',
-  readMinutes: 23,
+  readMinutes: 25,
   intro: [
     'The payroll provider emailed to say it was adding a new subprocessor. The message went to a shared inbox under the provider’s parent company name, and nobody recognized it. Its security report had also gone out of date a month earlier, which only the person who filed it could have known. Neither problem was hidden. They were in two places, under two names, with no owner.',
     'Vendor risk monitoring is how you notice that an approved vendor has changed, and do something about it. Many guides on the subject assume you will buy a dedicated platform. This one is for US operations, IT, procurement and compliance teams that have a vendor list in one system, documents in another and alerts in several inboxes, and want one dependable process across all of them.',
@@ -422,6 +424,35 @@ export const vendorRiskMonitoringAutomation: BlogArticle = {
           ],
         },
         {
+          heading: 'What to check in a SOC 2 report and other evidence',
+          blocks: [
+            {
+              type: 'p',
+              text: 'Having a document on file proves very little. Much of the value of automating vendor risk assessments comes from checking the same points on every document, including the ones a busy reviewer skips:',
+            },
+            {
+              type: 'table',
+              caption: 'Vendor evidence: what rules can check and what a person must read',
+              head: ['Evidence', 'Rules can check', 'A person reads'],
+              rows: [
+                ['SOC 2 report', 'Type I or Type II, the company and product named, the end of the period', 'The auditor’s opinion, each exception and the vendor’s response to it'],
+                ['Bridge letter', 'That it starts where the report ended, and its date', 'Any change it mentions. It is the vendor’s own statement, not an audit'],
+                ['ISO 27001 certificate', 'Issuer, expiry date and company name', 'Whether the scope covers the service and locations you use'],
+                ['Penetration test summary', 'Test date and the name of the tester', 'What was tested, and which serious findings are still open'],
+                ['Completed questionnaire', 'Blank answers, and answers changed since last time', 'Answers that do not fit the other evidence'],
+              ],
+            },
+            {
+              type: 'p',
+              text: 'Two details are often missed. A Type I report covers how controls were designed at one point in time, while a Type II also covers whether they worked over a period ([Google Cloud](' +
+                SOC2_TYPES +
+                ')). And a SOC 2 report can list controls that **you** must run, often called user entity responsibilities or complementary user entity controls. Microsoft, for example, puts them at the very end of its report and describes them as necessary for the whole system to meet the standard ([Microsoft](' +
+                SOC2_USER +
+                ')). Give each one an owner on your side. If the vendor expects you to remove leavers’ accounts and nobody does, a clean report will not protect you.',
+            },
+          ],
+        },
+        {
           heading: 'Risk scoring that people can check',
           blocks: [
             {
@@ -648,6 +679,11 @@ export const vendorRiskMonitoringAutomation: BlogArticle = {
         'It is an assessment where software chooses the questions by vendor tier, requests and checks the evidence, applies fixed scoring rules and sends gaps to the right reviewer. A person still judges the gaps and makes the decision. The record shows the evidence, the score and who approved it.',
     },
     {
+      question: 'Can AI review a vendor’s SOC 2 report?',
+      answer:
+        'It can find the report type, the period, the services covered, the exceptions and the controls you are expected to run, and show the page for each. A person should then read the exceptions and decide whether they matter for how you use the vendor. Check your agreement with the vendor before uploading a confidential report to an AI tool.',
+    },
+    {
       question: 'What should you prepare before automating vendor risk assessments?',
       answer:
         'A single vendor list with an owner for each vendor, a short set of tiers, the evidence each tier requires, written scoring rules and a list of who may approve what. If those are not agreed, software will only send inconsistent questions faster.',
@@ -687,5 +723,7 @@ export const vendorRiskMonitoringAutomation: BlogArticle = {
     { label: 'OFAC FAQ 5: how to determine a valid match when screening for sanctions', url: OFAC_FAQ5, checked: '2026-12-29' },
     { label: 'SEC press release 2023-139: cybersecurity incident disclosure rules', url: SEC_8K, checked: '2026-12-29' },
     { label: 'GDPR Article 28, Processor', url: GDPR_28, checked: '2026-12-29' },
+    { label: 'Google Cloud: SOC 2 (Type I and Type II, bridge letters)', url: SOC2_TYPES, checked: '2027-01-01' },
+    { label: 'Microsoft Learn: SOC 2 Type 2 (bridge letters, user entity responsibilities)', url: SOC2_USER, checked: '2027-01-01' },
   ],
 };

@@ -23,6 +23,8 @@
 // suspended, informal entry), European Commission (EUR 3 duty), 19 CFR 141.86 and 19 U.S.C. 1484 (Cornell LII), Shopify
 // Help and WooCommerce developer docs. We prepare documents and data only: no customs brokerage, no entry filing, no
 // duty calculation, and AI never has the final say on a code.
+// Second pass, 1 Jan 2027: added who pays duty (DDP/DAP, Shopify Help), IOSS (European Commission, Nov 2026 notice), importing
+// stock, returns from abroad and stock mismatch alerts. Stock sync itself stays with the inventory app (scope rule above).
 import { ServiceContent } from '../type';
 
 const IMG = '/images/industries/ai-automation-for-ecommerce';
@@ -219,7 +221,7 @@ export const ecommerce: ServiceContent = {
       tone: 'paper',
       heading: 'Ecommerce Workflow Automation Examples',
       subheading:
-        'Six common workflows, step by step. Illustrations of typical builds, not client results; the gain depends on your volumes and data.',
+        'Seven common workflows, step by step. Illustrations of typical builds, not client results; the gain depends on your volumes and data.',
       columns: ['Workflow', 'Trigger and data', 'Steps and systems', 'Exceptions and who approves', 'What changes for the team'],
       items: [
         {
@@ -247,6 +249,15 @@ export const ecommerce: ServiceContent = {
             'The request is checked against the window and exclusions, approved by rule or routed, then tracked until the item is checked in.',
             'High-value items, repeat returners and anything outside policy go to a person, who releases the refund.',
             'No returns waiting in a shared inbox.',
+          ],
+        },
+        {
+          title: 'Stock mismatch alerts',
+          columns: [
+            'A scheduled comparison of stock counts in the store, the warehouse and each marketplace.',
+            'Your inventory app keeps the counts in sync. The workflow lists products where they still disagree, or where stock is low, and alerts the right person.',
+            'A person finds the cause and approves any correction. See [inventory discrepancy resolution](/blog/inventory-discrepancy-resolution-automation).',
+            'Overselling is caught from a list, not from a cancelled order.',
           ],
         },
         {
@@ -343,6 +354,58 @@ export const ecommerce: ServiceContent = {
           columns: [
             'Spots a customs hold in the tracking data, opens a case with the documents attached and drafts a message to the customer.',
             'Every hold. A person replies to customs or the broker. See [shipment exception management](/blog/shipment-exception-management-automation).',
+          ],
+        },
+      ],
+    },
+
+    {
+      type: 'grid',
+      eyebrow: 'Duty and direction',
+      tone: 'ink',
+      heading: 'Who Pays the Duty, and Which Way the Goods Move',
+      subheading:
+        'The right set-up depends on who pays at the border and whether you are sending parcels, bringing in stock or taking a return. Settle this first; it decides what the documents must say.',
+      columns: ['Situation', 'What it means', 'What we can automate', 'Who decides'],
+      items: [
+        {
+          title: 'Parcels sent duty paid (DDP)',
+          columns: [
+            'You take on the import costs and can [collect them at checkout](https://help.shopify.com/en/manual/international/duties-and-import-taxes/carriers-and-shipping-terms), so the customer sees one total.',
+            'Checks that each product has a code and origin before checkout uses them, and a report of duty collected against duty billed.',
+            'You choose the countries and the prices.',
+          ],
+        },
+        {
+          title: 'Parcels sent duty unpaid (DAP)',
+          columns: [
+            'The customer pays the carrier on delivery, sometimes with a collection fee. Surprised customers may refuse the parcel.',
+            'A clear message before payment and again at dispatch, and a case when a parcel is refused.',
+            'Your team decides on refunds for refused parcels.',
+          ],
+        },
+        {
+          title: 'EU orders up to €150',
+          columns: [
+            'The Import One-Stop Shop (IOSS) lets sellers collect VAT at the time of sale. EU ministers have backed removing the limit [from 1 July 2028](https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-removing-eur150-threshold-vat-import-one-stop-shop-2026-11-09_en).',
+            'A check that the order is within the limit and that the IOSS number is in the shipment data.',
+            'Your tax adviser confirms whether to register.',
+          ],
+        },
+        {
+          title: 'Stock you import',
+          columns: [
+            'One shipment holds many products, and supplier papers decide the duty you pay.',
+            'Supplier invoice, packing list and purchase order compared line by line, with missing papers chased before the goods leave.',
+            'Your broker files the entry. You approve values and codes.',
+          ],
+        },
+        {
+          title: 'Returns from abroad',
+          columns: [
+            'Goods cross a border again. Without the right papers, they may be charged as new imports.',
+            'The return linked to the original order, invoice and tracking number, with a return document drafted.',
+            'Your broker confirms whether any duty can be reclaimed.',
           ],
         },
       ],
@@ -666,6 +729,11 @@ export const ecommerce: ServiceContent = {
           title: 'Can AI choose the right HS code for my products?',
           description:
             'It can suggest likely codes and show why, which saves research time. It can also be confidently wrong, especially for mixed materials, sets and products with several uses. A trained person or customs broker should confirm each new code before it is used, and again if the product or the tariff changes.',
+        },
+        {
+          title: 'When is customs automation not worth it for a store?',
+          description:
+            'When you sell a few products to one or two countries. A broker can approve those codes once, and your platform can reuse them. AI customs automation for ecommerce businesses starts to pay off when the catalogue changes often, suppliers send papers in many layouts, or held parcels take up time every week.',
         },
         {
           title: 'What is the difference between AI and rule-based ecommerce automation?',
