@@ -106,7 +106,7 @@ export const phishingReportInvestigationResponseAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'Tell employees to use the approved channel and nothing else. They should not click the link to check it, open the attachment, reply, or forward the email to colleagues as a warning. CISA’s public advice is the same: report it, and do not click ([CISA](' + CISA + ')).',
+          text: 'Tell employees to use the approved channel and nothing else. They should not click the link to check it, open the attachment, reply, or forward the email to colleagues as a warning. CISA’s public advice also says to report it and never click. It then tells people to delete the message ([CISA](' + CISA + ')). At work, report first, because a deleted email that nobody reported helps no one.',
         },
       ],
     },
@@ -124,8 +124,8 @@ export const phishingReportInvestigationResponseAutomation: BlogArticle = {
           rows: [
             ['Spam filter', 'Blocks unwanted email before delivery', 'The reported email already got past it'],
             ['Email threat detection', 'Finds malicious messages and links', 'Supplies evidence and carries out removals'],
-            ['SIEM', 'Collects and searches security logs', 'Shows sign-ins and other activity'],
-            ['SOAR', 'Runs security workflows across tools', 'One place to build this workflow'],
+            ['SIEM (security information and event management)', 'Collects and searches security logs', 'Shows sign-ins and other activity'],
+            ['SOAR (security orchestration, automation and response)', 'Runs security workflows across tools', 'One place to build this workflow'],
             ['Manual investigation', 'An analyst checks each email by hand', 'Still needed for unclear cases'],
             ['IT ticket automation', 'Sorts and routes service requests', 'Can hold the case, but does not judge threats'],
           ],
@@ -171,7 +171,7 @@ export const phishingReportInvestigationResponseAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'The tables below explain the same work in more detail. In the text, case creation is stage 10, because that is where ownership becomes firm. In practice, open a draft case as soon as the first report arrives.',
+          text: 'The tables below explain the same work in more detail, and the numbers differ slightly from the diagram. The tables combine evidence and normalization in stage 2, so duplicates are stage 3 and indicators are stage 4. They also split classification and priority into stages 6 and 7. Stages 8 and 9 match. Stage 10 covers the case and its owner, because that is where ownership becomes firm. In practice, open a draft case as soon as the first report arrives.',
         },
       ],
       subsections: [
@@ -234,7 +234,7 @@ export const phishingReportInvestigationResponseAutomation: BlogArticle = {
             {
               type: 'list',
               items: [
-                '**Passing authentication does not make an email safe.** Microsoft explains that an attacker can register a domain, set up SPF or DKIM for it, and pass those checks while showing a different sender ([Microsoft Learn](' + MS_AUTH + ')). DMARC compares the two, but a lookalike domain can pass DMARC too, because the attacker owns it.',
+                '**Passing authentication does not make an email safe.** SPF, DKIM and DMARC are checks on which domain sent an email, not on whether the sender is honest. Microsoft explains that an attacker can register a domain, set up SPF or DKIM for it, and pass those checks while showing a different sender ([Microsoft Learn](' + MS_AUTH + ')). DMARC checks that the domains match, but a lookalike domain can pass DMARC too, because the attacker owns it.',
                 '**A clean reputation does not make a link safe.** It may only mean that nobody has reported the site yet. Check again later, and record the time of every check.',
               ],
             },
@@ -334,7 +334,7 @@ export const phishingReportInvestigationResponseAutomation: BlogArticle = {
             ['Removed', '36', 'Nothing more for the mailbox'],
             ['Already removed earlier', '2', 'Confirm who removed them, and when'],
             ['Failed', '1', 'Retry, then check that mailbox by hand'],
-            ['Forwarded to a personal address', '2', 'Out of reach. Contact both people directly'],
+            ['Not actionable: delivered to an outside mailbox', '2', 'Out of reach. Contact both people directly'],
             ['**Total**', '**41**', '**Three copies are still a risk**'],
           ],
         },
@@ -376,7 +376,7 @@ export const phishingReportInvestigationResponseAutomation: BlogArticle = {
             ['Received or opened it', 'Usually no harm on its own', 'Remove the email if it is confirmed malicious. Keep watching'],
             ['Clicked the link', 'They reached the page. Nothing else is proven', 'Ask what they saw and typed. Check sign-ins and the device'],
             ['Opened or ran an attachment', 'The device may be affected', 'Endpoint investigation. Isolate the device if evidence supports it'],
-            ['Entered a password', 'Treat the account as exposed', 'Identity team now: block or reset, end sessions, review the account'],
+            ['Entered a password', 'Treat the account as exposed', 'Identity team now: disable the account or reset the password, end sessions, review the account'],
             ['Approved an unexpected sign-in request', 'Someone may be signed in right now', 'Same as above, at the highest urgency'],
             ['Replied with information', 'Data may be exposed', 'Record exactly what was sent. Involve the data owner'],
             ['Paid, or changed payment details', 'Possible fraud', 'Call the bank immediately, then finance, legal and law enforcement'],
@@ -384,7 +384,7 @@ export const phishingReportInvestigationResponseAutomation: BlogArticle = {
         },
         {
           type: 'p',
-          text: 'A password reset alone is not enough. Microsoft’s guide for a compromised mailbox also covers ending sessions and reviewing sign-in methods, connected applications, administrator roles, forwarding settings and hidden inbox rules. It adds a warning: do not email the new password, because the attacker may be reading the mailbox ([Microsoft Learn](' + MS_COMPROMISED + ')). In Google Workspace, suspending the user resets their sign-in cookies and OAuth tokens, and the checklist then covers app passwords ([Google](' + G_COMPROMISED + ')).',
+          text: 'A password reset alone is not enough. Microsoft’s guide for a compromised mailbox prefers disabling the account until the investigation is complete, and treats a reset as the next best step. It also covers ending sessions and reviewing sign-in methods, connected applications, administrator roles, forwarding settings and hidden inbox rules. It adds a warning: do not email the new password, because the attacker may be reading the mailbox ([Microsoft Learn](' + MS_COMPROMISED + ')). In Google Workspace, suspending the user resets their sign-in cookies and OAuth tokens, and the checklist then covers app passwords ([Google](' + G_COMPROMISED + ')).',
         },
         {
           type: 'p',
@@ -435,7 +435,7 @@ export const phishingReportInvestigationResponseAutomation: BlogArticle = {
                 '**Compare.** The new bank details do not match the approved supplier record. That is a strong warning, but not proof of fraud, because suppliers do change banks.',
                 '**Confirm by phone.** Finance calls the supplier on the number already in its records, and never the one in the email. The supplier did not send the message. Its mailbox has been hacked.',
                 '**Look for payments.** One $18,400 payment was approved that morning. Finance calls the bank at once to ask for a recall, and the company files a report with IC3.',
-                '**Contain with care.** The team blocks the lookalike domain and removes the emails. It does not block the real supplier. Messages from that supplier are held for review until its mailbox is secure.',
+                '**Contain with care.** The team removes the emails and blocks the lookalike domain. In Microsoft 365, a domain block checks the From address ([Microsoft Learn](' + MS_BLOCK + ')). These emails show the real supplier there, so the block will not stop new ones. It does stop staff from replying to the attacker. To cover the gap without blocking the real supplier, messages from that supplier are held for review until its mailbox is secure.',
                 '**Verify.** The search is clean, the supplier record is unchanged, and the bank confirms in writing what happened to the payment. Until that answer arrives, the case stays open.',
               ],
             },
@@ -511,12 +511,12 @@ export const phishingReportInvestigationResponseAutomation: BlogArticle = {
           rows: [
             ['Microsoft: reporting', `Reports go to a reporting mailbox, to Microsoft, or to both ([docs](${MS_MAILBOX}))`, 'If they go only to your mailbox, submit them to Microsoft yourself'],
             ['Microsoft: grouping', `Same or similar messages from several users join one incident ([docs](${MS_SECOPS}))`, 'Do not rebuild this. Use the incident ID in your case'],
-            ['Microsoft: automated investigation', `Needs Defender for Office 365 Plan 2. Queues actions for approval, and can auto-remediate some malicious clusters ([docs](${MS_AIR}))`, 'Write down which actions run without approval'],
-            ['Microsoft: Phishing Triage Agent', `Also needs Security Copilot capacity. It skips alerts that are resolved by alert tuning ([docs](${MS_AGENT}))`, 'Turn off the built-in rule that auto-resolves user reports'],
-            ['Microsoft: reply to the reporter', `An admin marks the message, and a template email is sent ([docs](${MS_NOTIFY}))`, 'Add your own wording'],
+            ['Microsoft: automated investigation', `Needs Defender for Office 365 Plan 2. Queues most actions for approval, but approves its own actions on malicious file and link clusters. It also resolves alerts where it finds no threat ([docs](${MS_AIR}))`, 'Write down what runs without approval, and sample the reports it closes'],
+            ['Microsoft: Phishing Triage Agent', `Needs Plan 2 and Security Copilot capacity. It is the same agent as the Security Alert Triage Agent, and it skips alerts that are resolved by alert tuning ([docs](${MS_AGENT}))`, 'Turn off the built-in rule that auto-resolves user reports'],
+            ['Microsoft: reply to the reporter', `With Defender for Office 365, an admin marks the message and a template email is sent ([docs](${MS_NOTIFY})). Plan 2 can also email automated investigation results ([docs](${MS_MAILBOX}))`, 'Add your own wording, and check that automatic results are turned on'],
             ['Google: alerts', `Alerts on a spike in user-reported phishing. Gmail alerts may take up to 4 hours ([docs](${G_ALERTS}))`, 'A single report may not raise this alert. Add your own route'],
             ['Google: search and delete', `The investigation tool finds and deletes messages. Gmail log events need certain editions ([docs](${G_INVESTIGATE}))`, 'Check your edition first'],
-            ['Google: second approval', `A super admin can require a reviewer for actions on more than 300 items. Requests expire after 72 hours ([docs](${G_REVIEWER}))`, 'Smaller actions need your own approval step'],
+            ['Google: second approval', `A super admin can require a reviewer for actions on more than 300 items. Requests expire after 72 hours. Certain editions only ([docs](${G_REVIEWER}))`, 'Smaller actions need your own approval step'],
           ],
         },
         {

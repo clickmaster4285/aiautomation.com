@@ -147,6 +147,24 @@ Inbound link opportunities (not made, because the brief says not to change unrel
 | Share image (og.webp) | Not generated; the site default is used until the image script is run and ogImage is set |
 | Length | Well above the 2,500 to 3,500 word target. The brief asks for six details on each of 14 stages, three scenarios, 13 KPIs and ten FAQs |
 
+### Audit, 1 Jan 2027
+
+All 26 cited sources were reopened and compared with the article (the study in its ar5iv copy). Corrected:
+
+| Found | Fix |
+|---|---|
+| Scenario 2 blocked a lookalike reply-to domain as if that stopped the emails. Microsoft's block list checks the From address | Explained what the block does (stops replies) and does not do |
+| Automated investigation also resolves alerts with no threat found, and approves its own actions on malicious clusters | Platform table |
+| Phishing Triage Agent is now the same agent as the Security Alert Triage Agent | Platform table |
+| Microsoft prefers disabling a compromised account over a password reset | "Employee clicked" section |
+| Reporter replies need Defender for Office 365; Plan 2 can send results automatically. Google reviewer approval is limited to certain editions | Platform table |
+| CISA also tells people to delete the message | Reporting section |
+| Removal example mixed forwarding with job results | Row now uses Microsoft's "not actionable" outcome |
+| Stage numbers in the tables and the diagram differ | Explained under the diagram |
+| SIEM, SOAR, SPF, DKIM and DMARC were not explained | Explained at first use |
+
+Open: diagram text is small on phones (960 px wide, like the site's other workflow SVGs). The page shows a text version under it.
+
 ## 10. Next, when data is available
 
 1. Sign in to Ubersuggest and add volume and difficulty to section 3.
