@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="2866" viewBox="0 0 400 2866" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+  <style>
+    .t { font-size: 22px; font-weight: 700; fill: #1C1A1A }
+    .k { font-size: 17px; font-weight: 700; fill: #4D4A4A }
+    .d { font-size: 19px; fill: #1C1A1A }
+    .f { font-size: 18px; font-weight: 700; fill: #C93431 }
+    .n { font-size: 18px; font-weight: 700; fill: #FFFFFF; text-anchor: middle }
+    .p { font-size: 18px; font-weight: 700; fill: #1C1A1A; text-anchor: middle }
+    .auto { fill: #F4F4F4; stroke: #E2E2E2; stroke-width: 2 }
+    .person { fill: #E7F4ED; stroke: #1F7A4D; stroke-width: 2 }
+    .stop { fill: #FCECEB; stroke: #E0423F; stroke-width: 2.5 }
+    .box { fill: #FFFFFF; stroke: #E0423F; stroke-width: 1.5 }
+  </style>
+  <defs>
+    <g id="down"><path d="M 0 2 V 15" stroke="#4D4A4A" stroke-width="3"/><path d="M -7 13 L 0 25 L 7 13 z" fill="#4D4A4A"/></g>
+    <path id="next" d="M -7 0 H 7 L 0 9 z" fill="#C93431"/>
+    <g id="auto"><rect class="auto" width="376" height="176" rx="12"/><circle cx="30" cy="36" r="17" fill="#1C1A1A"/><rect class="box" x="10" y="104" width="356" height="60" rx="8"/></g>
+    <g id="person"><rect class="person" width="376" height="176" rx="12"/><circle cx="30" cy="36" r="17" fill="#1F7A4D"/><rect class="box" x="10" y="104" width="356" height="60" rx="8"/></g>
+  </defs>
+  <rect width="400" height="2866" fill="#FFFFFF"/>
+  <text x="12" y="38" font-size="24" font-weight="700" fill="#1C1A1A" font-family="'Playfair Display', Georgia, 'Times New Roman', serif">From Last Run to Restart</text>
+  <text x="12" y="74" font-size="18" fill="#4D4A4A">White boxes show the exceptions.</text>
+
+  <g transform="translate(12 100)">
+    <use href="#auto"/><text class="n" x="30" y="42">1</text>
+    <text class="t" x="58" y="36">Previous product</text><text class="k" x="58" y="60">Rules and data</text>
+    <text class="d" x="16" y="90">Allergens, recipe and rework</text>
+    <text class="f" x="22" y="128">Profile missing or outdated</text><text class="d" x="22" y="152">Hold and ask QA</text>
+  </g>
+  <use href="#down" x="42" y="276"/>
+
+  <g transform="translate(12 304)">
+    <use href="#auto"/><text class="n" x="30" y="42">2</text>
+    <text class="t" x="58" y="36">Next product</text><text class="k" x="58" y="60">Rules and data</text>
+    <text class="d" x="16" y="90">Allergens, recipe and labels</text>
+    <text class="f" x="22" y="128">Schedule or recipe changes</text><text class="d" x="22" y="152">Reassess</text>
+  </g>
+  <use href="#down" x="42" y="480"/>
+
+  <g transform="translate(12 508)">
+    <use href="#person"/><text class="n" x="30" y="42">3</text>
+    <text class="t" x="58" y="36">Risk assessment</text><text class="k" x="58" y="60" style="fill:#1F7A4D">QA decides</text>
+    <text class="d" x="16" y="90">What could carry over, and where</text>
+    <text class="f" x="22" y="128">No approved rule for this pair</text><text class="d" x="22" y="152">QA decides first</text>
+  </g>
+  <use href="#down" x="42" y="684"/>
+
+  <g transform="translate(12 712)">
+    <use href="#auto"/><text class="n" x="30" y="42">4</text>
+    <text class="t" x="58" y="36">Approved procedure</text><text class="k" x="58" y="60">Rules and data</text>
+    <text class="d" x="16" y="90">Current version for this line</text>
+    <text class="f" x="22" y="128">Expired or wrong version</text><text class="d" x="22" y="152">Do not start</text>
+  </g>
+  <use href="#down" x="42" y="888"/>
+
+  <g transform="translate(12 916)">
+    <use href="#person"/><text class="n" x="30" y="42">5</text>
+    <text class="t" x="58" y="36">Sanitation tasks</text><text class="k" x="58" y="60" style="fill:#1F7A4D">Sanitation team</text>
+    <text class="d" x="16" y="90">Disassembly and cleaning</text>
+    <text class="f" x="22" y="128">Step skipped or not possible</text><text class="d" x="22" y="152">Stop and report</text>
+  </g>
+  <use href="#down" x="42" y="1092"/>
+
+  <g transform="translate(12 1120)">
+    <use href="#auto"/><text class="n" x="30" y="42">6</text>
+    <text class="t" x="58" y="36">Parameter capture</text><text class="k" x="58" y="60">Rules and data</text>
+    <text class="d" x="16" y="90">Values from forms or sensors</text>
+    <text class="f" x="22" y="128">Missing or out of range</text><text class="d" x="22" y="152">Flag it, never guess</text>
+  </g>
+  <use href="#down" x="42" y="1296"/>
+
+  <g transform="translate(12 1324)">
+    <use href="#person"/><text class="n" x="30" y="42">7</text>
+    <text class="t" x="58" y="36">Pre-op inspection</text><text class="k" x="58" y="60" style="fill:#1F7A4D">Inspector</text>
+    <text class="d" x="16" y="90">Visibly clean, labels cleared</text>
+    <text class="f" x="22" y="128">Residue or old packaging</text><text class="d" x="22" y="152">The check fails</text>
+  </g>
+  <use href="#down" x="42" y="1500"/>
+
+  <g transform="translate(12 1528)">
+    <use href="#person"/><text class="n" x="30" y="42">8</text>
+    <text class="t" x="58" y="36">Verification evidence</text><text class="k" x="58" y="60" style="fill:#1F7A4D">QA technician</text>
+    <text class="d" x="16" y="90">Checks your procedure requires</text>
+    <text class="f" x="22" y="128">Wrong test, lot or location</text><text class="d" x="22" y="152">Not accepted</text>
+  </g>
+  <use href="#down" x="42" y="1704"/>
+
+  <g transform="translate(12 1732)">
+    <use href="#person"/><text class="n" x="30" y="42">9</text>
+    <text class="t" x="58" y="36">Pass or fail decision</text><text class="k" x="58" y="60" style="fill:#1F7A4D">QA decides</text>
+    <text class="d" x="16" y="90">Results against the criteria</text>
+    <text class="f" x="22" y="128">Fail: go to step 10</text><text class="f" x="22" y="152" style="fill:#1F7A4D">Pass: go to step 11</text>
+  </g>
+  <use href="#down" x="42" y="1908"/>
+
+  <!-- Failed-check path -->
+  <g transform="translate(12 1936)">
+    <rect class="stop" width="376" height="370" rx="12"/>
+    <circle cx="30" cy="36" r="17" fill="#C93431"/><text class="n" x="30" y="42">10</text>
+    <text class="t" x="58" y="36">Corrective action</text><text class="k" x="58" y="60" style="fill:#C93431">Only if a check fails</text>
+    <g class="box"><rect x="16" y="78" width="344" height="42" rx="8"/><rect x="16" y="135" width="344" height="42" rx="8"/><rect x="16" y="192" width="344" height="42" rx="8"/><rect x="16" y="249" width="344" height="42" rx="8"/><rect x="16" y="306" width="344" height="42" rx="8"/></g>
+    <use href="#next" x="188" y="123"/><use href="#next" x="188" y="180"/><use href="#next" x="188" y="237"/><use href="#next" x="188" y="294"/>
+    <text class="p" x="188" y="105" style="fill:#C93431">Failed check: restart blocked</text>
+    <text class="p" x="188" y="162">Record the deviation</text>
+    <text class="p" x="188" y="219">Corrective clean or investigate</text>
+    <text class="p" x="188" y="276">Reassess: inspect, test again</text>
+    <text class="p" x="188" y="333">Authorized review (step 11)</text>
+  </g>
+  <use href="#down" x="42" y="2306"/>
+
+  <g transform="translate(12 2334)">
+    <use href="#person"/><text class="n" x="30" y="42">11</text>
+    <text class="t" x="58" y="36">Quality review</text><text class="k" x="58" y="60" style="fill:#1F7A4D">Named reviewer</text>
+    <text class="d" x="16" y="90">Evidence and both run numbers</text>
+    <text class="f" x="22" y="128">No recorded release</text><text class="d" x="22" y="152">The line stays on hold</text>
+  </g>
+  <use href="#down" x="42" y="2510"/>
+
+  <g transform="translate(12 2538)">
+    <rect width="376" height="106" rx="12" fill="#1F7A4D"/><circle cx="30" cy="36" r="17" fill="#FFFFFF"/>
+    <text class="n" x="30" y="42" style="fill:#1F7A4D">12</text>
+    <text class="t" x="58" y="42" style="fill:#FFFFFF">Production restart</text>
+    <text class="d" x="16" y="84" style="fill:#FFFFFF">For the named next run only</text>
+  </g>
+
+  <rect x="12" y="2668" width="376" height="74" rx="12" fill="#1C1A1A"/>
+  <g font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle"><text x="200" y="2699">Any change: back to step 1</text><text x="200" y="2726">“Cleaned” is not “released”</text></g>
+
+  <g font-size="17" fill="#1C1A1A">
+    <rect class="auto" x="12" y="2762" width="20" height="20" rx="4"/><text x="42" y="2778">Rules and data</text>
+    <rect class="person" x="212" y="2762" width="20" height="20" rx="4"/><text x="242" y="2778">People</text>
+    <rect class="stop" x="12" y="2792" width="20" height="20" rx="4"/><text x="42" y="2808">Failed-check path</text>
+  </g>
+  <text x="12" y="2846" font-size="17" font-weight="700" fill="#1C1A1A">Clickmasters AI Automation</text>
+</svg>
