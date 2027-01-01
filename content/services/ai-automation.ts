@@ -11,6 +11,8 @@
 // run it again and update them here, in the FAQ and in the ai-automation-monitoring blog post). The six services were explained four times;
 // one table now does it. Merged: "At a glance", approaches table, phase gates, after launch, mistakes, ways to work, "Not a fit", related
 // links. Removed: EU AI Act dates, NIST and OWASP ranking detail (not needed on an overview page). Sources re-read 30 Dec 2026.
+// 1 Jan 2027: assigned "AI marketing automation" as a secondary keyword. /products/ai-marketing-automation stays the owner, so
+// the phrase is kept out of the title and H1 here; the industry page for professional services covers firms.
 import { ServiceContent } from '../type';
 import { COMPANY_FACTS } from '@/lib/company-facts';
 
@@ -31,7 +33,7 @@ export const aiAutomation: ServiceContent = {
   faqSchema: true,
   ogImage: `${IMG}/og.webp`,
   schema: { serviceType: 'AI process automation', areaServed: ['United States', 'United Kingdom', 'Pakistan'] },
-  lastReviewed: '2026-12-30',
+  lastReviewed: '2027-01-01',
   singleTables: true,
   conversion: {
     formIntro: 'No pitch. A free call about one process: what it does, which systems it touches and where it goes wrong.',
@@ -41,9 +43,9 @@ export const aiAutomation: ServiceContent = {
   },
   title: 'AI Process Automation Services | Clickmasters',
   metaDescription:
-    'AI process automation: workflows, RPA bots, reporting, custom AI and strategy, built in your own tools, with a person approving judgment calls.',
+    'AI process automation and AI marketing automation: workflows, bots, reports and custom AI built in your own tools, with people approving judgment calls.',
   keywords:
-    'ai process automation, ai process automation services, ai automation, ai workflow automation vs rpa, automate business processes with ai, process automation with ai, ai automation consulting, ai automation services for small businesses, ai process automation consultant',
+    'ai process automation, ai process automation services, ai marketing automation, ai automation, ai workflow automation vs rpa, automate business processes with ai, process automation with ai, ai automation consulting, ai automation services for small businesses, ai process automation consultant',
   sections: [
     // ========== HERO ==========
     // The hero shows only each stat's value, so every value must make sense without its label.
@@ -118,6 +120,13 @@ export const aiAutomation: ServiceContent = {
           columns: [
             '[AI reporting automation](/services/ai-reporting-automation) collects, checks and sends it',
             'Nobody acts on the report. Stop making it',
+          ],
+        },
+        {
+          title: 'Leads wait, and campaigns are run by hand',
+          columns: [
+            'AI marketing automation connects your forms, CRM and email platform. [See what it covers](#ai-marketing-automation-what-we-connect-and-automate)',
+            'Nobody has agreed what a good lead is',
           ],
         },
         {
@@ -215,6 +224,75 @@ export const aiAutomation: ServiceContent = {
         'This is an illustration, not a client case. A finance team gets supplier invoices by email and types them into an old accounting program.',
         'A workflow collects each invoice and AI reads it. Rules check the result, and an RPA bot enters it, because the program has no API. At month end, the same data feeds the payables report. Our [invoice automation](/solutions/invoice-automation) page covers this in full.',
         'The rule in step three is the kind that did best in our test. It caught a misread total that looked perfectly normal. See the same idea in [accounting firms](/industries/ai-automation-for-finance-accounting) and [professional services](/industries/ai-automation-for-professional-services).',
+      ],
+    },
+
+    // ========== MARKETING ==========
+    {
+      type: 'grid',
+      eyebrow: 'Marketing workflows',
+      tone: 'ink',
+      heading: 'AI Marketing Automation: What We Connect and Automate',
+      subheading:
+        'The same method applied to marketing: rules decide who gets what and when, AI reads and drafts, and your team approves what customers see. We work in the CRM and email platform you already have.',
+      columns: ['Workflow', 'What runs by itself', 'What a person decides'],
+      items: [
+        {
+          title: 'Lead qualification',
+          columns: [
+            'AI reads the inquiry and notes the need, size and urgency. Rules compare them with [your qualifying questions](/blog/lead-qualification-questions) and route the lead',
+            'What counts as a good lead, and any unclear case',
+          ],
+        },
+        {
+          title: 'CRM synchronization',
+          columns: [
+            'Forms, ads and events create or update one contact record, with duplicates and unsubscribes checked. See [CRM automation](/solutions/crm-automation)',
+            'Which system is right when two disagree',
+          ],
+        },
+        {
+          title: 'Campaign workflows',
+          columns: [
+            'A brief becomes tasks, drafts, approvals and a launch checklist, so nothing goes out with a missing link or the wrong list',
+            'The offer, the audience and the launch',
+          ],
+        },
+        {
+          title: 'Email and personalization',
+          columns: [
+            'AI drafts versions by industry or interest, using only fields you hold. Messages stop when someone replies, buys or opts out',
+            'Every new template and claim, before it is sent',
+          ],
+        },
+        {
+          title: 'Segmentation',
+          columns: [
+            'Rules group contacts by what they bought, asked or did, and update the groups daily',
+            'Which groups exist, and who must never be contacted',
+          ],
+        },
+        {
+          title: 'Reporting and attribution',
+          columns: [
+            'Spend, leads and sales are joined in one report, with the first and last source kept on each deal',
+            'What the numbers mean and where the budget goes',
+          ],
+        },
+      ],
+    },
+    {
+      type: 'text',
+      eyebrow: 'Marketing in practice',
+      tone: 'secondary',
+      heading: 'Where Marketing Automation Helps, and Where It Does Not',
+      content: [
+        'The clearest value of AI marketing automation is speed and consistency: an inquiry gets an answer while the person still cares, and follow-up no longer depends on who is in the office.',
+        'Take an illustration, not a client case. A training company gets 200 inquiries a month from a web form, two ad accounts and email. Today someone copies them into the CRM twice a week. After the build, each inquiry becomes a record within minutes. AI notes the course and group size, a rule sends groups of ten or more to a salesperson, and the rest receive an approved reply with dates. The manager reviews anything the AI could not place.',
+        'Know the limits before you spend money:',
+        '• **It cannot fix a weak offer.** AI marketing automation sends the message you have, more often and faster.\n• **Scores need history.** With few past sales, simple rules beat a predictive lead score.\n• **Attribution is a guide.** Blocked cookies, phone calls and word of mouth leave gaps, so treat reports as evidence, not proof.\n• **Permission still applies.** Consent and opt-out rules differ by country, and every workflow checks them before sending.',
+        'Agree the measures first: time to first reply, the share of leads that become meetings, unsubscribes and the sales that follow. Opens alone say little.',
+        'To go deeper, see our product page on [AI marketing automation](/products/ai-marketing-automation), the [marketing automation workflows](/solutions/marketing-automation) we set up, or how [sales and marketing automation differ](/blog/sales-automation-vs-marketing-automation). Firms that sell advice work differently, with long decisions and partner approval; we cover that under [marketing for professional services firms](/industries/ai-automation-for-professional-services#ai-marketing-automation-for-firms-that-sell-expertise).',
       ],
     },
 
@@ -412,6 +490,11 @@ export const aiAutomation: ServiceContent = {
             'You do. They run in your accounts, and you receive the guide and full access. You can keep us for changes, use your own team or move to another provider.',
         },
         {
+          title: 'Does your service include AI marketing automation?',
+          description:
+            'Yes. We connect your forms, CRM, email platform and reports, then add AI where messages need reading or drafting. Your team approves templates, offers and audiences. We do not sell a marketing platform or run your ad accounts.',
+        },
+        {
           title: 'Is AI process automation the same as an AI agent?',
           description:
             'No. Process automation follows a path you set, with AI in certain steps. An AI agent chooses its own next step, which suits open-ended work but is harder to test and control. We suggest an agent only when the path varies too much to map.',
@@ -424,7 +507,7 @@ export const aiAutomation: ServiceContent = {
       type: 'cta',
       heading: 'Start With One Process',
       subheading:
-        'Tell us about one process that wastes your team\'s time. In a free audit we will say what is worth automating, what is not, and which method we would use. If there is a fit, you get a scoped proposal.',
+        'Tell us about one process that wastes your team\'s time, from supplier invoices to AI marketing automation. In a free audit we will say what is worth automating, what is not, and which method we would use. If there is a fit, you get a scoped proposal.',
       cta: {
         text: 'Book a Free Automation Audit',
         link: '/free-automation-audit',

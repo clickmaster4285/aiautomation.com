@@ -17,6 +17,9 @@
 // utilisation or revenue. Drafts (proposals, invoices, reports) are reviewed before they reach a client.
 // Rules: no prices, durations, statistics about Clickmasters, client names, testimonials, case results, partner
 // status or certifications. Laws, rules and platform facts are dated and sourced in file 06; re-check them.
+// 1 Jan 2027: assigned "AI marketing automation" as a secondary keyword, covered only as it applies to firms (long
+// decisions, referrals, partner approval, confidentiality). General workflows stay on /services/ai-automation and the
+// product owner page /products/ai-marketing-automation; do not repeat them here.
 import { ServiceContent } from '../type';
 
 const IMG = '/images/industries/ai-automation-for-professional-services';
@@ -37,9 +40,9 @@ export const professionalServices: ServiceContent = {
   ogImage: `${IMG}/og.webp`,
   title: 'AI Automation for Professional Services Firms | Clickmasters',
   metaDescription:
-    'AI automation for professional services firms: proposals, onboarding, time, change requests and invoicing automated, with advice kept with people.',
+    'AI automation for professional services firms: marketing follow-up, proposals, onboarding, time and invoicing automated, with advice kept with people.',
   keywords:
-    'ai automation for professional services, ai automation for professional services firms, professional services automation, ai for professional services, consulting firm automation, engineering firm automation, architecture firm automation, msp automation, recruitment agency automation',
+    'ai automation for professional services, ai marketing automation, ai automation for professional services firms, professional services automation, ai for professional services, consulting firm automation, engineering firm automation, architecture firm automation, msp automation, recruitment agency automation',
   sections: [
     // ========== HERO ==========
     {
@@ -66,7 +69,7 @@ export const professionalServices: ServiceContent = {
       tone: 'ink',
       heading: 'AI Automation for Professional Services at a Glance',
       content: [
-        '• **What it covers:** the repeatable work around each client engagement: enquiries, proposals and statements of work, onboarding, resourcing requests, kickoff, time capture, change requests, status reports, invoicing and close-out.\n• **Who it suits:** consultancies, engineering and architecture practices, IT services firms and managed service providers, recruitment agencies and other firms that bill by the hour, day, project or retainer. Accounting firms, law firms and marketing agencies have their own pages, linked below.\n• **What it never does:** give advice to your clients, commit scope or price without a person, decide who is hired, score or reject candidates, or send, approve or redirect a payment.\n• **What shapes it:** client contracts and confidentiality, GDPR, worker status rules for contractors, rules on automated hiring tools, and the security expectations clients write into their contracts.\n• **How it starts:** a free audit of one client journey, from first conversation to final invoice, showing where hours leak and which steps need a person.',
+        '• **What it covers:** the repeatable work around each client engagement: enquiries, proposals and statements of work, onboarding, resourcing requests, kickoff, time capture, change requests, status reports, invoicing and close-out.\n• **Before the engagement:** AI marketing automation for the slow part of winning work: enquiries, referrals, event follow-up and staying in touch.\n• **Who it suits:** consultancies, engineering and architecture practices, IT services firms and managed service providers, recruitment agencies and other firms that bill by the hour, day, project or retainer. Accounting firms, law firms and marketing agencies have their own pages, linked below.\n• **What it never does:** give advice to your clients, commit scope or price without a person, decide who is hired, score or reject candidates, or send, approve or redirect a payment.\n• **What shapes it:** client contracts and confidentiality, GDPR, worker status rules for contractors, rules on automated hiring tools, and the security expectations clients write into their contracts.\n• **How it starts:** a free audit of one client journey, from first conversation to final invoice, showing where hours leak and which steps need a person.',
       ],
     },
 
@@ -234,11 +237,82 @@ export const professionalServices: ServiceContent = {
       ),
     },
 
+    // ========== MARKETING ==========
+    {
+      type: 'text',
+      eyebrow: 'Marketing',
+      tone: 'ink',
+      heading: 'AI Marketing Automation for Firms That Sell Expertise',
+      content: [
+        'A firm rarely wins work from one email. A buyer meets a partner at an event, reads two articles, goes quiet for eight months and calls when a problem becomes urgent. AI marketing automation helps a firm stay present through that gap without asking partners to remember everyone.',
+        'That makes it different from marketing a product. Fewer people are involved, each one matters more, and a clumsy automated message can cost a relationship that took years to build. Four rules shape what we set up:',
+        '• **The relationship has an owner.** Every contact is linked to the partner or consultant who knows them. Nothing goes to a key client or referrer without that person seeing it.\n• **Expertise comes from people.** AI can turn a partner\'s talk or notes into a draft article and short posts. The partner corrects it and puts their name to it, or it is not published.\n• **Client work is confidential.** Case studies, client names and project details are used only with written permission. AI tools never get client files to "find something to write about".\n• **Permission is checked first.** Business addresses are not exempt everywhere. In the UK, the [Information Commissioner\'s Office](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/) treats sole traders and some partnerships like individuals for marketing email. Your own professional body may add advertising rules.',
+        'If contact records are out of date, we start there: our guide to [keeping CRM data clean](/blog/crm-data-quality-automation) explains how. For lead scoring, campaigns and reporting in any business, see [our wider AI automation services](/services/ai-automation).',
+      ],
+    },
+    {
+      type: 'grid',
+      eyebrow: 'Marketing workflows',
+      tone: 'paper',
+      heading: 'Marketing Workflows for a Professional Services Firm',
+      subheading:
+        'Five places where AI marketing automation fits the way firms win work. Each runs in your CRM, calendar and email platform.',
+      columns: ['Moment', 'What is automated', 'What stays with a partner'],
+      items: [
+        {
+          title: 'A new enquiry arrives',
+          columns: [
+            'AI sorts it by service line, sector and urgency, looks for an existing relationship and flags names for your conflict check. The right partner gets a summary, and the person gets a reply with a booking link',
+            'Whether to take the meeting, the conflict decision and any view on the problem',
+          ],
+        },
+        {
+          title: 'Someone refers a client',
+          columns: [
+            'The referrer is recorded on the opportunity, a thank-you is drafted, and a reminder is set to tell them what happened',
+            'The thank-you itself, and how much can be shared',
+          ],
+        },
+        {
+          title: 'An event or webinar ends',
+          columns: [
+            'Attendees are matched to contacts and grouped by role and interest. Each group gets a follow-up with the material they came for',
+            'Personal notes to the people a partner spoke to',
+          ],
+        },
+        {
+          title: 'A proposal goes quiet',
+          columns: [
+            'After an agreed time, the partner gets a reminder with the history and a suggested next message',
+            'Whether to call, wait or close it. Nothing is sent automatically',
+          ],
+        },
+        {
+          title: 'An engagement closes',
+          columns: [
+            'A feedback request goes out, and a check-in is booked for six months later. Permission for a case study is requested and recorded',
+            'What the firm asks for, and what it publishes',
+          ],
+        },
+      ],
+    },
+    {
+      type: 'text',
+      eyebrow: 'Measuring marketing',
+      tone: 'secondary',
+      heading: 'How a Firm Can Tell Whether Its Marketing Works',
+      content: [
+        'Clicks and opens say little when a sale takes a year. Judge AI marketing automation by the work it leads to, and record three things on each opportunity: where the person first heard of you, what prompted them to call, and who referred them. The second often has to be asked, so make it a question in the first meeting.',
+        'An illustration, not a client case: a 25-person engineering practice finds that its newsletter produces few direct enquiries. But nine of its last twenty new clients had read it before a referrer mentioned the firm. The practice keeps the newsletter, sends it less often and puts the time into thanking referrers.',
+        'Useful measures are enquiries by service line, time to first reply, meetings held, proposals sent and fees won by source. Do not read too much into small numbers: with thirty new clients a year, one good month proves nothing. If referrals already fill your order book, you may not need AI marketing automation at all, and proposals or billing are a better first project.',
+      ],
+    },
+
     // ========== PROPOSALS AND ONBOARDING ==========
     {
       type: 'text',
       eyebrow: 'Winning work',
-      tone: 'secondary',
+      tone: 'ink',
       heading: 'Proposals, Statements of Work and Onboarding',
       content: [
         'Winning and starting work is usually the first place a firm feels the difference, because it happens for every client and every engagement:',
@@ -419,7 +493,7 @@ export const professionalServices: ServiceContent = {
       tone: 'paper',
       heading: 'Related Industries, Solutions and Services',
       content: [
-        '• **Sector pages:** [AI automation for accounting firms](/industries/ai-automation-for-finance-accounting), [AI automation for law firms](/industries/ai-automation-for-law-firms), [AI automation for marketing agencies](/industries/ai-automation-for-marketing-agencies) and [AI automation for SaaS companies](/industries/ai-automation-for-saas).\n• **Solutions:** [business process automation](/solutions/business-process-automation), [document automation](/solutions/document-automation), [CRM automation](/solutions/crm-automation), [invoice automation](/solutions/invoice-automation), [reporting automation](/solutions/reporting-automation) and [appointment booking automation](/solutions/appointment-booking-automation).\n• **Recruitment and HR:** [AI recruitment software](/products/ai-hr-recruitment/ai-recruitment-software), [AI interview scheduling software](/products/ai-hr-recruitment/ai-interview-scheduling-software) and [AI HR automation](/products/ai-hr-recruitment/ai-hr-automation).\n• **Platforms:** [HubSpot automation services](/platforms/hubspot-automation-services), [Zapier automation services](/platforms/zapier-automation-services), [Make automation services](/platforms/make-automation-services) and [n8n automation services](/platforms/n8n-automation-services).\n• **Planning:** [AI strategy and advisory](/services/ai-strategy-advisory) for AI policy and governance, and [AI knowledge assistants](/services/ai-knowledge-assistants) for answers from your own methods and past work.',
+        '• **Sector pages:** [AI automation for accounting firms](/industries/ai-automation-for-finance-accounting), [AI automation for law firms](/industries/ai-automation-for-law-firms), [AI automation for marketing agencies](/industries/ai-automation-for-marketing-agencies) and [AI automation for SaaS companies](/industries/ai-automation-for-saas).\n• **Solutions:** [business process automation](/solutions/business-process-automation), [document automation](/solutions/document-automation), [CRM automation](/solutions/crm-automation), [invoice automation](/solutions/invoice-automation), [reporting automation](/solutions/reporting-automation) and [appointment booking automation](/solutions/appointment-booking-automation).\n• **Marketing and leads:** [marketing tools that draft, sort and report](/products/ai-marketing-automation), [AI lead generation](/services/ai-lead-generation) and our guide to [B2B lead routing](/blog/b2b-lead-routing).\n• **Recruitment and HR:** [AI recruitment software](/products/ai-hr-recruitment/ai-recruitment-software), [AI interview scheduling software](/products/ai-hr-recruitment/ai-interview-scheduling-software) and [AI HR automation](/products/ai-hr-recruitment/ai-hr-automation).\n• **Platforms:** [HubSpot automation services](/platforms/hubspot-automation-services), [Zapier automation services](/platforms/zapier-automation-services), [Make automation services](/platforms/make-automation-services) and [n8n automation services](/platforms/n8n-automation-services).\n• **Planning:** [AI strategy and advisory](/services/ai-strategy-advisory) for AI policy and governance, and [AI knowledge assistants](/services/ai-knowledge-assistants) for answers from your own methods and past work.',
       ],
     },
 
@@ -447,6 +521,11 @@ export const professionalServices: ServiceContent = {
           title: 'Can AI write our proposals?',
           description:
             'It can draft them. Proposals are assembled from an approved library of scope clauses, rates and terms, and AI can draft the client-specific background from discovery notes. A partner reviews every proposal before it is sent, and anything outside the library is flagged. Scope and price are always a person\'s decision.',
+        },
+        {
+          title: 'How do professional services firms use AI marketing automation?',
+          description:
+            'Mostly to reply to enquiries quickly, follow up after events, look after referrers and remind partners about quiet proposals. AI sorts enquiries and drafts messages and articles. Partners approve what is published and decide how to handle each relationship.',
         },
         {
           title: 'How does automation help with utilisation?',
@@ -496,7 +575,7 @@ export const professionalServices: ServiceContent = {
       type: 'cta',
       heading: 'Find Where Hours Leak in Your Firm',
       subheading:
-        'Book a free automation audit. We follow one client journey from first conversation to final invoice, then tell you what to automate first, what to agree before automating, which contract and data rules to check and what it will cost to run. There is no obligation to go further.',
+        'Book a free automation audit. We follow one client journey from first conversation to final invoice, then tell you whether to start with AI marketing automation, proposals or billing, what to agree before automating, which contract and data rules to check and what it will cost to run. There is no obligation to go further.',
       cta: {
         text: 'Book a Free Automation Audit',
         link: '/free-automation-audit',
