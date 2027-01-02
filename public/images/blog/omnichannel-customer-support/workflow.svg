@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1060" viewBox="0 0 960 1060" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+  <style>
+    .t { font-size: 21px; font-weight: 700; fill: #1C1A1A }
+    .k { font-size: 16px; font-weight: 700; fill: #4D4A4A }
+    .g { font-size: 16px; font-weight: 700; fill: #1F7A4D }
+    .d { font-size: 18px; fill: #1C1A1A }
+    .f { font-size: 17px; font-weight: 700; fill: #1C1A1A }
+    .h { font-size: 16px; font-weight: 700; fill: #4D4A4A }
+    .n { font-size: 18px; font-weight: 700; fill: #FFFFFF; text-anchor: middle }
+  </style>
+  <defs>
+    <g id="auto"><rect width="912" height="100" rx="12" fill="#F4F4F4" stroke="#E2E2E2" stroke-width="2"/><circle cx="36" cy="50" r="19" fill="#1C1A1A"/><rect x="632" y="12" width="268" height="76" rx="8" fill="#FFFFFF" stroke="#4D4A4A" stroke-width="1.5"/></g>
+    <g id="person"><rect width="912" height="100" rx="12" fill="#E7F4ED" stroke="#1F7A4D" stroke-width="2"/><circle cx="36" cy="50" r="19" fill="#1F7A4D"/><rect x="632" y="12" width="268" height="76" rx="8" fill="#FFFFFF" stroke="#4D4A4A" stroke-width="1.5"/></g>
+    <path id="down" d="M -8 0 H 8 L 0 12 z" fill="#4D4A4A"/>
+  </defs>
+  <rect width="960" height="1060" fill="#FFFFFF"/>
+  <text x="24" y="48" font-size="30" font-weight="700" fill="#1C1A1A" font-family="'Playfair Display', Georgia, 'Times New Roman', serif">One Case Across Chat, WhatsApp and Phone</text>
+  <g class="h"><text x="92" y="92">STEP</text><text x="336" y="92">WHAT HAPPENS</text><text x="668" y="92">SAFEGUARD</text></g>
+
+  <g transform="translate(24 108)"><use href="#auto"/><text class="n" x="36" y="56">1</text>
+    <text class="t" x="68" y="46">Chat, Monday</text><text class="k" x="68" y="72">AI chatbot</text>
+    <text class="d" x="312" y="46">Customer reports a</text><text class="d" x="312" y="71">cracked lamp</text>
+    <text class="f" x="646" y="44">Customer signs in</text><text class="d" x="646" y="70">Identity is verified</text></g>
+  <use href="#down" x="60" y="212"/>
+
+  <g transform="translate(24 228)"><use href="#auto"/><text class="n" x="36" y="56">2</text>
+    <text class="t" x="68" y="46">Save</text><text class="k" x="68" y="72">Support system</text>
+    <text class="d" x="312" y="46">Case C-2071 is opened,</text><text class="d" x="312" y="71">with the chat attached</text>
+    <text class="f" x="646" y="44">Next step is recorded</text><text class="d" x="646" y="70">Customer to send a photo</text></g>
+  <use href="#down" x="60" y="332"/>
+
+  <g transform="translate(24 348)"><use href="#auto"/><text class="n" x="36" y="56">3</text>
+    <text class="t" x="68" y="46">WhatsApp, Tuesday</text><text class="k" x="68" y="72">AI chatbot</text>
+    <text class="d" x="312" y="46">A photo arrives from an</text><text class="d" x="312" y="71">unknown WhatsApp ID</text>
+    <text class="f" x="646" y="44">Say nothing yet</text><text class="d" x="646" y="70">Sign in, then link the ID</text></g>
+  <use href="#down" x="60" y="452"/>
+
+  <g transform="translate(24 468)"><use href="#auto"/><text class="n" x="36" y="56">4</text>
+    <text class="t" x="68" y="46">Continue</text><text class="k" x="68" y="72">AI chatbot</text>
+    <text class="d" x="312" y="46">Open case is found, and a</text><text class="d" x="312" y="71">new lamp is ordered</text>
+    <text class="f" x="646" y="44">No second case</text><text class="d" x="646" y="70">Promise saved: Friday</text></g>
+  <use href="#down" x="60" y="572"/>
+
+  <g transform="translate(24 588)"><use href="#auto"/><text class="n" x="36" y="56">5</text>
+    <text class="t" x="68" y="46">Call, Wednesday</text><text class="k" x="68" y="72">AI voice agent</text>
+    <text class="d" x="312" y="46">The calling number</text><text class="d" x="312" y="71">matches one record</text>
+    <text class="f" x="646" y="44">Only a possible match</text><text class="d" x="646" y="70">Check a code first</text></g>
+  <use href="#down" x="60" y="692"/>
+
+  <g transform="translate(24 708)"><use href="#person"/><text class="n" x="36" y="56">6</text>
+    <text class="t" x="68" y="46">Handover</text><text class="g" x="68" y="72">Support agent</text>
+    <text class="d" x="312" y="46">Reads the summary and</text><text class="d" x="312" y="71">changes the address</text>
+    <text class="f" x="646" y="44">Earlier check is shown</text><text class="d" x="646" y="70">With its method and time</text></g>
+  <use href="#down" x="60" y="812"/>
+
+  <g transform="translate(24 828)"><use href="#auto"/><text class="n" x="36" y="56">7</text>
+    <text class="t" x="68" y="46">Close</text><text class="k" x="68" y="72">Support system</text>
+    <text class="d" x="312" y="46">Customer confirms the</text><text class="d" x="312" y="71">new lamp has arrived</text>
+    <text class="f" x="646" y="44">One full history</text><text class="d" x="646" y="70">Three contacts, one case</text></g>
+
+  <rect x="24" y="956" width="22" height="22" rx="4" fill="#E7F4ED" stroke="#1F7A4D" stroke-width="2"/><text class="d" x="56" y="974">Done by a person</text>
+  <rect x="260" y="956" width="22" height="22" rx="4" fill="#F4F4F4" stroke="#4D4A4A" stroke-width="2"/><text class="d" x="292" y="974">Done by software</text>
+  <text class="d" x="24" y="1022">Matching finds a record. Only verification opens it. The example is fictional.</text>
+</svg>

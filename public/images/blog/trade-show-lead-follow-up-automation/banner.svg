@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+  <rect width="1280" height="420" fill="#F4F4F4"/>
+
+  <!-- The scanner export -->
+  <rect x="36" y="44" width="320" height="300" rx="12" fill="#FFFFFF" stroke="#1C1A1A" stroke-width="4"/>
+  <text x="62" y="84" font-size="19" font-weight="700" fill="#4D4A4A">SCANNER EXPORT</text>
+  <text x="62" y="160" font-size="66" font-weight="700" fill="#1C1A1A">412</text>
+  <text x="62" y="194" font-size="22" fill="#1C1A1A">rows called “leads”</text>
+  <g fill="#E2E2E2"><rect x="62" y="222" width="268" height="18" rx="4"/><rect x="62" y="252" width="230" height="18" rx="4"/><rect x="62" y="282" width="252" height="18" rx="4"/><rect x="62" y="312" width="196" height="10" rx="4"/></g>
+
+  <path d="M 372 194 H 408" stroke="#4D4A4A" stroke-width="5"/><path d="M 404 183 L 424 194 L 404 205 z" fill="#4D4A4A"/>
+
+  <!-- What the match finds -->
+  <rect x="440" y="44" width="400" height="300" rx="12" fill="#FFFFFF" stroke="#1C1A1A" stroke-width="4"/>
+  <text x="466" y="84" font-size="19" font-weight="700" fill="#4D4A4A">HIDDEN INSIDE IT</text>
+  <g font-size="26" font-weight="700" fill="#C93431" text-anchor="end">
+    <text x="512" y="134">31</text><text x="512" y="184">42</text><text x="512" y="234">54</text><text x="512" y="284">23</text>
+  </g>
+  <g font-size="22" fill="#1C1A1A">
+    <text x="532" y="133">scanned twice</text><text x="532" y="183">not prospects</text><text x="532" y="233">existing customers</text><text x="532" y="283">already in open deals</text>
+  </g>
+  <text x="466" y="322" font-size="18" fill="#4D4A4A">Match first, then email</text>
+
+  <path d="M 856 194 H 892" stroke="#4D4A4A" stroke-width="5"/><path d="M 888 183 L 908 194 L 888 205 z" fill="#4D4A4A"/>
+
+  <!-- Show ledger -->
+  <rect x="924" y="44" width="320" height="300" rx="12" fill="#FFFFFF" stroke="#1F7A4D" stroke-width="4"/>
+  <text x="950" y="84" font-size="19" font-weight="700" fill="#4D4A4A">SHOW LEDGER</text>
+  <g fill="#1F7A4D"><circle cx="964" cy="124" r="15"/><circle cx="964" cy="172" r="15"/><circle cx="964" cy="220" r="15"/></g>
+  <path d="M 957 124 l 5 6 l 10 -12 M 957 172 l 5 6 l 10 -12 M 957 220 l 5 6 l 10 -12" stroke="#FFFFFF" stroke-width="3.5" fill="none"/>
+  <g font-size="21" fill="#1C1A1A"><text x="992" y="131">Owner assigned</text><text x="992" y="179">Promise recorded</text><text x="992" y="227">Opt-outs checked</text></g>
+  <rect x="946" y="262" width="276" height="58" rx="12" fill="#E7F4ED" stroke="#1F7A4D" stroke-width="2"/>
+  <text x="1084" y="298" font-size="22" font-weight="700" fill="#1F7A4D" text-anchor="middle">412 of 412 accounted for</text>
+
+  <text x="640" y="390" font-size="20" fill="#4D4A4A" text-anchor="middle">Illustrative example. The numbers are fictional.</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+  <rect width="1280" height="420" fill="#F4F4F4"/>
+
+  <!-- Three contacts -->
+  <g fill="#FFFFFF" stroke="#1C1A1A" stroke-width="4">
+    <rect x="36" y="36" width="376" height="140" rx="12"/><rect x="452" y="36" width="376" height="140" rx="12"/><rect x="868" y="36" width="376" height="140" rx="12"/>
+  </g>
+  <g font-size="19" font-weight="700" fill="#4D4A4A"><text x="62" y="74">MONDAY</text><text x="478" y="74">TUESDAY</text><text x="894" y="74">WEDNESDAY</text></g>
+  <g font-size="32" font-weight="700" fill="#1C1A1A"><text x="62" y="116">Website chat</text><text x="478" y="116">WhatsApp</text><text x="894" y="116">Phone call</text></g>
+  <g font-size="21" fill="#1C1A1A"><text x="62" y="150">“My lamp arrived cracked”</text><text x="478" y="150">“Here’s the photo”</text><text x="894" y="150">“Can I change the address?”</text></g>
+
+  <!-- Into one case -->
+  <g stroke="#1F7A4D" stroke-width="5"><path d="M 224 180 V 212"/><path d="M 640 180 V 212"/><path d="M 1056 180 V 212"/></g>
+  <g fill="#1F7A4D"><path d="M 213 208 L 224 228 L 235 208 z"/><path d="M 629 208 L 640 228 L 651 208 z"/><path d="M 1045 208 L 1056 228 L 1067 208 z"/></g>
+
+  <rect x="36" y="234" width="1208" height="120" rx="12" fill="#E7F4ED" stroke="#1F7A4D" stroke-width="4"/>
+  <text x="62" y="272" font-size="19" font-weight="700" fill="#1F7A4D">ONE CASE</text>
+  <text x="62" y="320" font-size="40" font-weight="700" fill="#1C1A1A">C-2071</text>
+  <g font-size="19" font-weight="700" fill="#4D4A4A"><text x="300" y="280">Problem</text><text x="530" y="280">Done</text><text x="790" y="280">Promised</text><text x="1000" y="280">Still open</text></g>
+  <g font-size="22" fill="#1C1A1A"><text x="300" y="318">Cracked lamp</text><text x="530" y="318">New lamp ordered</text><text x="790" y="318">Ships Friday</text><text x="1000" y="318">Delivery address</text></g>
+
+  <text x="640" y="394" font-size="20" fill="#4D4A4A" text-anchor="middle">Illustrative example. The customer explains the problem once.</text>
+</svg>
