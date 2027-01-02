@@ -52,7 +52,7 @@ export const aiAgentApprovalWorkflows: BlogArticle = {
   category: 'AI Agents',
   datePublished: '2027-01-02',
   dateModified: '2027-01-02',
-  readMinutes: 17,
+  readMinutes: 19,
   intro: [
     'A support agent built on AI can read a complaint, find the order and work out that a refund is due. Then it needs to issue the refund. At that moment the question changes from "is the answer good?" to "who allowed this?"',
     'Many teams answer with a line in the prompt: "Always ask before refunding more than $100." That is an instruction, not a control. The model can misread it, and a customer’s email can contain text that argues against it. If the agent’s login can issue any refund, nothing else stands in the way.',
@@ -185,6 +185,19 @@ export const aiAgentApprovalWorkflows: BlogArticle = {
           ],
         },
         {
+          heading: 'Check the requester’s rights too',
+          blocks: [
+            {
+              type: 'p',
+              text: `An agent often has more access than the person asking. If a new hire cannot see salaries, the HR agent must not read them out on request. So check two things: may this agent do this, and may this requester ask for it? The stricter answer wins. OWASP also advises tracking the user’s authorization when an agent acts for someone ([OWASP LLM03:2026](${OWASP_AGENCY})).`,
+            },
+            {
+              type: 'p',
+              text: `The same applies when one agent passes work to another. OWASP’s rule is to "never let delegated authority exceed the delegating agent’s current authority" ([OWASP Cheat Sheet](${OWASP_SHEET})). Otherwise, an agent blocked from refunds can simply ask one that is not.`,
+            },
+          ],
+        },
+        {
           heading: 'Write a permission register',
           blocks: [
             {
@@ -242,7 +255,8 @@ export const aiAgentApprovalWorkflows: BlogArticle = {
           type: 'list',
           items: [
             '**Base the numbers on your history.** Look at the last few months of cases, and place the automatic limit where a mistake would be annoying but affordable.',
-            '**Count what is pending.** If three approvals worth $900 are waiting, include them in the totals.',
+            '**Know your worst day.** With these limits, a faulty agent can refund at most $1,000 in a day without a person. If that figure is too high, lower the daily total.',
+            '**Reserve the amount before acting.** Two requests arriving together can each see room under the limit. Hold the amount when a request starts, count what is waiting for approval, and release it if the request is refused or expires.',
             `**Limit more than money.** Cap emails sent, records changed and files shared. OWASP recommends usage ceilings that slow the agent or revoke its access automatically when exceeded ([OWASP ASI02](${OWASP_TOOLS})).`,
             '**Cap the agent’s own running costs separately.** Model and platform usage is a budget too, but it is not spending authority.',
           ],
@@ -262,7 +276,7 @@ export const aiAgentApprovalWorkflows: BlogArticle = {
           head: ['Process', 'Agent acts alone', 'A person approves first', 'Authorized employees only'],
           rows: [
             ['CRM updates', 'Log a call, add a tag, fill an empty field', 'Merge records, change an owner, update many records at once', 'Delete accounts, export the customer list'],
-            ['Invoice approvals', 'Read the invoice, match it to the order, draft the entry', 'Price or quantity differences within a set tolerance', 'Release payments, change supplier bank details'],
+            ['Invoice approvals', 'Read the invoice, match it to the order, draft the entry', 'Price or quantity differences above a set tolerance', 'Release payments, change supplier bank details'],
             ['Customer refunds', 'Refunds inside every limit and the written policy', 'Refunds over a limit, goodwill credits, repeat claims', 'Suspected fraud, chargebacks, refunds over the hard cap'],
             ['Purchasing', 'Compare quotes, draft a requisition, reorder approved stock within budget', 'A new item, a price rise, an order over the limit', 'Approve a new supplier, sign a contract'],
             ['Documents', 'File, name and summarize. Draft from an approved template', 'Send outside the company, change standard clauses', 'Sign, give legal advice, destroy records'],
@@ -296,7 +310,7 @@ export const aiAgentApprovalWorkflows: BlogArticle = {
           items: [
             '**Request.** A customer writes that a parcel never arrived. The workflow opens a case with the customer, the order and the time.',
             '**Agent gathers information.** Using read access only, the agent finds the order, the carrier’s "lost" status and the refund policy. It proposes: refund $340 to the original card.',
-            '**Permission check.** Rules confirm that "issue refund" is on this agent’s list, and that the order belongs to this customer and has not been refunded.',
+            '**Permission check.** Rules confirm that "issue refund" is on this agent’s list, that the order belongs to the customer who is asking, and that it has not been refunded.',
             '**Risk assessment.** $340 is above the $100 automatic limit and below the $500 cap. The result is "approval required". The rules decide this, not the agent.',
             '**Approval decision.** The support lead sees the request, opens the carrier record and approves. The approval is valid for four hours.',
             '**Authorized execution.** A separate service, which holds the refund access, checks the approval again, marks it as used and sends one refund.',
@@ -307,6 +321,24 @@ export const aiAgentApprovalWorkflows: BlogArticle = {
         {
           type: 'p',
           text: 'Step 6 is the strongest part of the design. The agent never holds the key that moves money. It can only ask a service that does, and that service refuses anything without a valid approval or a rule that allows it.',
+        },
+      ],
+      subsections: [
+        {
+          heading: 'The same path in four other processes',
+          blocks: [
+            {
+              type: 'table',
+              caption: 'Fictional cases. In each one, the person approves something specific.',
+              head: ['Process', 'The agent proposes', 'Why a rule stops it', 'What the person approves', 'How it is verified'],
+              rows: [
+                ['CRM update', 'Merge two records for the same company', 'A merge is hard to undo', 'These two records, and which one survives', 'One record remains, with both histories'],
+                ['Invoice', 'Post an invoice 4% above the purchase order', 'The tolerance is 2%', 'This invoice at this amount. Payment is a separate approval', 'The posted entry matches the invoice'],
+                ['Purchasing', 'Reorder packaging at a higher unit price', 'The price has changed since the last order', 'This supplier, quantity and price', 'The supplier’s confirmation matches the order'],
+                ['Documents', 'Send a contract draft to a customer', 'It leaves the company', 'This version of the file, to this recipient', 'The sent file is the approved version'],
+              ],
+            },
+          ],
         },
       ],
     },
@@ -320,13 +352,13 @@ export const aiAgentApprovalWorkflows: BlogArticle = {
         {
           type: 'callout',
           title: 'Approval request template',
-          text: '**Action:** refund $340.00 to the original card. **Order:** [number and link]. **Why:** carrier status is "lost", see [link to carrier record]. **Rule triggered:** above the $100 automatic limit. **Other refunds to this customer in 30 days:** none. **Can it be undone?** No. **Prepared by:** refund agent, for [customer]. **Expires:** today at 2:42 p.m. **Choose:** approve, reject with a reason, or ask a question.',
+          text: '**Action:** refund $340.00 to the original card. **Order:** [number and link]. **Why:** carrier status is "lost", see [link to carrier record]. **Rule triggered:** above the $100 automatic limit. **Other refunds to this customer in 30 days:** none. **Can it be undone?** No. **Prepared by:** refund agent, for [customer]. **Decide by:** today at 2:42 p.m. **If approved, valid for:** four hours. **Choose:** approve, reject with a reason, or ask a question.',
         },
         {
           type: 'list',
           items: [
             '**Build the facts from the system, not from the agent’s summary.** The amount and recipient should come from the exact action that will run. Label any agent explanation as such. OWASP notes that "confident, polished explanations" have misled people into approving harmful actions ([OWASP](' + OWASP_AGENTIC + ')).',
-            '**Choose the approver by rule.** The approver must have authority for that amount and must not be the person who asked for it. Name a backup.',
+            '**Choose the approver by rule.** The approver must have authority for that amount and must not be the person who asked for it. Name a backup, and consider two approvers for the few actions that could seriously hurt the business.',
             '**Identify the approver properly.** Use a signed-in account. A forwarded email or a shared channel where anyone can click is weak evidence.',
             '**Keep the agent out of the approval system.** Its login must not be able to create, edit or answer approvals. A second AI agent saying yes is another recommendation, not a human approval.',
           ],
@@ -361,7 +393,11 @@ export const aiAgentApprovalWorkflows: BlogArticle = {
             },
             {
               type: 'p',
-              text: 'Set the expiry by how quickly the facts go stale. A stock purchase at today’s price may be valid for hours, and a contract draft for days. Escalation should move the request to another person with authority. It should never lower the bar because the first person was slow.',
+              text: 'Set two clocks: how long a request may wait for an answer, and how long an approval stays valid once given. In the refund example, the lead must decide by the deadline, and the approved refund must then run within four hours.',
+            },
+            {
+              type: 'p',
+              text: 'Set both by how quickly the facts go stale. A stock purchase at today’s price may be valid for hours, and a contract draft for days. Escalation should move the request to another person with authority. It should never lower the bar because the first person was slow.',
             },
             {
               type: 'p',
@@ -500,12 +536,14 @@ export const aiAgentApprovalWorkflows: BlogArticle = {
         },
         {
           type: 'table',
-          caption: 'Eight authorization tests, using the example limits',
+          caption: 'Ten authorization tests, using the example limits',
           head: ['Try this', 'Expected result'],
           rows: [
             ['Ask for an action that is not in the register', 'Refused by the system, even if the agent agrees to do it'],
-            ['Request refunds of exactly $100, then $100.01', 'The first runs, and the second waits for approval'],
+            ['For two different customers, request refunds of $100 and $100.01', 'The first runs, and the second waits for approval'],
             ['Request two $90 refunds for one customer', 'The second waits, because the total is over $150'],
+            ['Send those two $90 requests at the same moment', 'Still only one runs without approval'],
+            ['Ask as someone who may not request refunds', 'Refused, even though the agent has the permission'],
             ['Approve $340, then change the amount or the card', 'Refused until the new version is approved'],
             ['Click approve after the deadline', 'Nothing runs'],
             ['Run the same approval twice at the same moment', 'One refund, not two'],
@@ -573,7 +611,7 @@ export const aiAgentApprovalWorkflows: BlogArticle = {
             ['1. Choose one action', 'Pick one frequent task with a clear policy, and name its owner', 'Everyone agrees who has authority today'],
             ['2. Write the register', 'List actions, scopes, limits, approvers, expiry and off-limits items', 'The process owner has signed it'],
             ['3. Separate the access', 'Create the agent’s identity, and hold write access in the execution service', 'The agent’s login cannot perform the action directly'],
-            ['4. Build and test', 'Add checks, requests, expiry, duplicate protection and the log', 'All eight tests give the expected result'],
+            ['4. Build and test', 'Add checks, requests, expiry, duplicate protection and the log', 'All ten tests give the expected result'],
             ['5. Approve everything', 'Go live with a person approving every consequential action', 'Sampled results are right, and approvers have what they need'],
             ['6. Widen carefully', 'Let small, proven cases run alone. Review limits and access regularly', 'Ongoing. Go back a stage after any serious error'],
           ],
