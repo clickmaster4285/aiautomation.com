@@ -63,7 +63,7 @@ Searched the repository and the live blog sitemap. No article covers trade shows
 | FTC CAN-SPAM guide | Page read |
 | HubSpot deduplication and import errors | Pages read |
 | Salesforce duplicate rules on import | Page read |
-| Salesforce campaign member statuses | **Search excerpt only** |
+| Salesforce campaign member statuses | Page read (audit) |
 | CRTC CASL FAQ (business cards) | **Search excerpt only**; the site blocked the page reader |
 | ICO business-to-business marketing | **Search excerpt only**; the site blocked the page reader |
 | FCC ruling on AI voices | **Search excerpt only** |
@@ -72,7 +72,24 @@ Searched the repository and the live blog sitemap. No article covers trade shows
 - Competitors quote reply rates, close rates and decay figures without a traceable source. None is used.
 - Our own reasoning, labeled as suggestions: the deadlines, roadmap timing, division of work and KPI definitions. The 412-row example is fictional.
 
-## 6. Checks
+## 6. Audit and changes, 2 Jan 2027
+
+Two more competitors read through the same page reader: getboothiq.com/blog/trade-show-follow-up and vendelux.com/event-lead-capture/trade-show-follow-up-email. Both give a dated sequence for people who do not reply; our article had none.
+
+| Finding | Change |
+|---|---|
+| No plan for leads who do not reply | New H3 with a sequence by priority, a last-note template and an FAQ |
+| Priority B email had no postal address, against our own CAN-SPAM advice | Address and a short explanation added |
+| CASL business card guidance was applied to badge scans | Limited to cards; advice is to ask for permission |
+| AI voice calls: written consent for marketing was missing | Added (FCC 24-17, search excerpt) |
+| A promise could be lost in a row with no email address | Paragraph added to step 3 |
+| "Lead form template" is an autocomplete suggestion we did not answer | Booth fields are now a template table |
+| CRM and marketing automation pages did not link back | One link added on each |
+| Missing space in the lead generation page's guide links | Fixed |
+
+CRTC, ICO and FCC pages still block the page reader, so those facts rest on search excerpts. The sequence is our suggestion, not a benchmark.
+
+## 7. Checks
 
 | Check | Result |
 |---|---|

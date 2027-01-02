@@ -30,7 +30,7 @@ export const tradeShowLeadFollowUpAutomation: BlogArticle = {
   metaDescription:
     'Automate trade show lead follow-up: match badge scans to CRM accounts, assign owners, send approved emails, respect opt-outs and track every lead.',
   keywords:
-    'trade show lead follow-up, trade show follow up, trade show follow up email, trade show follow up email template, trade show follow up best practices, post trade show follow up, trade show leads, trade show lead capture, trade show lead retrieval, trade show lead follow-up automation',
+    'trade show lead follow-up, trade show follow up, trade show follow up email, trade show follow up email template, trade show follow up best practices, post trade show follow up, trade show leads, trade show lead capture, trade show lead form template, trade show lead retrieval, trade show lead follow-up automation',
   banner: {
     src: `${IMG}/banner.svg`,
     alt: 'A scanner export of 412 rows, the duplicates, customers and open deals hidden inside it, and a show ledger where every row has a status',
@@ -43,7 +43,7 @@ export const tradeShowLeadFollowUpAutomation: BlogArticle = {
   category: 'Business Growth Automation',
   datePublished: '2027-01-02',
   dateModified: '2027-01-02',
-  readMinutes: 16,
+  readMinutes: 18,
   intro: [
     'The show closes on Thursday. On Monday the badge scanner export arrives: 412 rows and one column of hurried notes. Marketing sends everyone the same "Great to meet you" email. One copy reaches a customer with an open complaint. Another reaches a buyer who is already negotiating with your sales team. The visitor who asked for a quote by Wednesday gets it too, and never gets the quote.',
     'Speed would not have fixed that. The email went out on time, to people nobody had sorted. Good **trade show lead follow-up** means knowing who each person already is to your company, what you promised them at the booth, and who will act on it.',
@@ -153,12 +153,14 @@ export const tradeShowLeadFollowUpAutomation: BlogArticle = {
               text: 'A badge tells you who stood there. It does not tell you why. Give booth staff four quick fields, mostly taps:',
             },
             {
-              type: 'list',
-              items: [
-                '**Type of contact:** conversation, scan only, customer, partner, or not a prospect.',
-                '**Need:** one product or problem from a short list.',
-                '**Next step promised:** quote, demo, sample, call, document or none, with a date.',
-                '**Permission:** whether the person agreed to marketing email, and the wording they saw.',
+              type: 'table',
+              caption: 'A trade show lead form template: four fields',
+              head: ['Field', 'Options to tap', 'What it decides later'],
+              rows: [
+                ['Type of contact', 'Conversation, scan only, customer, partner, not a prospect', 'Whether a person or an approved email follows up'],
+                ['Need', 'One product or problem from a short list', 'Which rep, document or nurture topic fits'],
+                ['Next step promised', 'Quote, demo, sample, call, document or none, with a date', 'The priority and the deadline'],
+                ['Permission', 'Yes or no to marketing email, with the wording the person saw', 'Whether nurture email is allowed'],
               ],
             },
             {
@@ -177,6 +179,10 @@ export const tradeShowLeadFollowUpAutomation: BlogArticle = {
             {
               type: 'p',
               text: `This matters because CRMs do not always fail loudly. HubSpot lists import errors after the import finishes and lets you download the affected rows, and some errors skip a whole row while others drop a single value ([HubSpot](${HS_ERRORS})). Salesforce duplicate rules can show users an alert on screen, but records added through import tools or the API are blocked with no alert to click past ([Salesforce Help](${SF_DUPES})). Send those failures to a named person, not to a log nobody opens.`,
+            },
+            {
+              type: 'p',
+              text: 'Read the notes on held rows the same day. A row with no email address can still contain a promised quote, and the booth rep may have a phone number or remember the company. Repair those rows first.',
             },
           ],
         },
@@ -329,7 +335,11 @@ export const tradeShowLeadFollowUpAutomation: BlogArticle = {
             {
               type: 'callout',
               title: 'Subject: [Need], from our conversation at [show]',
-              text: 'Hi [name], you mentioned that [problem in their words]. This short guide shows how others approach it: [link]. Is this something you plan to work on in the next few months? If not, tell me and I will leave it there.',
+              text: 'Hi [name], you mentioned that [problem in their words]. This short guide shows how others approach it: [link]. Is this something you plan to work on in the next few months? If not, tell me and I will leave it there. [Signature with company postal address]',
+            },
+            {
+              type: 'p',
+              text: 'Keep the address and the easy way out, even though a rep sends this one. A personal email that promotes your product can still count as commercial email under US law.',
             },
           ],
         },
@@ -340,6 +350,34 @@ export const tradeShowLeadFollowUpAutomation: BlogArticle = {
               type: 'callout',
               title: 'Subject: [Topic] resources from [show]',
               text: 'Hi [name], you stopped by our booth at [show]. We help [type of company] with [problem]. Here is the demonstration we showed there: [link]. If this is not relevant, you can unsubscribe below. [Company postal address and unsubscribe link]',
+            },
+          ],
+        },
+        {
+          heading: 'If nobody replies: when to try again and when to stop',
+          blocks: [
+            {
+              type: 'p',
+              text: 'One unanswered email is not a no. People come home from a show to a full inbox too. Plan the next attempts in advance, so that a busy rep does not have to decide each time:',
+            },
+            {
+              type: 'table',
+              caption: 'A suggested sequence, counted in days from the first message',
+              head: ['When', 'Priority A', 'Priority B', 'Priority C'],
+              rows: [
+                ['Day 3', 'The owner calls to check that the promised item arrived', 'No contact', 'No contact'],
+                ['Day 5 to 7', 'A short reply in the same email thread, with one question', 'One useful answer or document about their need', 'No contact'],
+                ['Day 14', 'A last personal note, then nurture if permitted or close', 'A last personal note, then nurture if permitted or close', 'Nurture if permitted, otherwise close'],
+              ],
+            },
+            {
+              type: 'callout',
+              title: 'Last note, in the same email thread',
+              text: 'Hi [name], I have not heard back about [need], so I will assume the timing is not right and leave it with you. If it comes up again, reply to this email and it will reach me directly. [Signature with company postal address]',
+            },
+            {
+              type: 'p',
+              text: 'The workflow creates each task, and cancels the rest when the person replies, books a meeting or opts out. Each message should add something new. "Just checking in" gives a buyer no reason to answer.',
             },
           ],
         },
@@ -390,9 +428,9 @@ export const tradeShowLeadFollowUpAutomation: BlogArticle = {
           type: 'list',
           items: [
             `**US email.** CAN-SPAM has no exception for business-to-business email. Marketing messages need honest headers and subject lines, a valid postal address and a working opt-out, and you must honor opt-outs within 10 business days ([FTC](${FTC})).`,
-            `**Canada.** Under CASL, a business card can support implied consent if your message relates to the person’s role and they did not say they want no marketing ([CRTC](${CRTC})). You may have to prove consent, so record when and how you got the address.`,
+            `**Canada.** Under CASL, a business card can support implied consent if your message relates to the person’s role and they did not say they want no marketing ([CRTC](${CRTC})). That guidance is about cards, so do not assume a badge scan counts. Ask for permission at the booth, and record when and how you got it, because the sender has to prove consent.`,
             `**UK.** Marketing email to people at limited companies does not need prior consent under the electronic marketing rules, but sole traders and some partnerships are protected like consumers. UK GDPR still covers a named person’s data, and they can object ([ICO](${ICO})). EU countries have their own rules, so check each market.`,
-            `**AI phone calls in the US.** The FCC treats AI-generated voices as artificial voices under the TCPA, so these calls need prior consent ([FCC](${FCC})). Do not point an AI caller at a badge list.`,
+            `**AI phone calls in the US.** The FCC treats AI-generated voices as artificial voices under the TCPA, so these calls generally need prior consent, and marketing calls need it in writing ([FCC](${FCC})). Do not point an AI caller at a badge list.`,
           ],
         },
         {
@@ -523,6 +561,11 @@ export const tradeShowLeadFollowUpAutomation: BlogArticle = {
       question: 'How soon should you follow up after a trade show?',
       answer:
         'Keep any date you promised. Otherwise, a reasonable starting target is the next business day when a next step was agreed, two business days after a real conversation, and the first week for scan-only contacts. Adjust these to your own sales cycle.',
+    },
+    {
+      question: 'How many times should you follow up after a trade show?',
+      answer:
+        'As a starting point, plan up to four contacts over about two weeks when you promised something, three after a real conversation and one for a scan-only contact. Stop as soon as the person replies or opts out. After that, use nurture email only if it is permitted.',
     },
     {
       question: 'What should a trade show follow-up email say?',
