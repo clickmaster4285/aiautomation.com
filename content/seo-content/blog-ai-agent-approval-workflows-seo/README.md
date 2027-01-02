@@ -69,11 +69,27 @@ All sixteen sources listed in the article were opened through the page reader. I
 - Stripe key behavior differs between API v1 and v2. The article describes v1.
 - The refund example, its amounts and the four-hour expiry are fictional. Limits, KPIs and roadmap are our suggestions, not benchmarks.
 
-## 6. Checks
+## 6. Audit and changes, 2 Jan 2027
+
+| Limitation found | Change |
+|---|---|
+| Only the agent's permission was checked, not the requester's, and nothing covered work passed between agents | New H3, step 3 updated, one test added (OWASP LLM03:2026 and cheat sheet re-read) |
+| Two simultaneous requests could both pass a cumulative limit | Advice to reserve the amount, one test added |
+| The largest possible automatic loss was not stated | "Know your worst day" added |
+| The decision deadline and the approval's validity were treated as one expiry | Two clocks explained, request template updated |
+| Only the refund had a full example | Table with fictional CRM, invoice, purchasing and document cases |
+| The $100 and $100.01 test could be stopped by the customer total instead | Now uses two customers |
+| Invoice row sent differences "within" tolerance to a person | Corrected to "above" |
+| No mention of two approvers for the most serious actions | Added to the approver advice |
+| None of the three solution pages linked to the article | One link added in "Related Solutions and Guides" on each |
+
+The article is longer than the 2,500 to 3,500 words in the brief, which also lists twenty topics to cover.
+
+## 7. Checks
 
 | Check | Result |
 |---|---|
-| ESLint (article, index) | Pass |
+| ESLint (article, index, three solution files) | Pass |
 | Title, H1 and meta description limits in `types.ts` | Within limits |
 | Internal link targets | Present in the repository, none on the noindex list |
 | Type check and production build | Not run: not permitted in the session |
