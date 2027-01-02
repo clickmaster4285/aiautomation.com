@@ -123,3 +123,4 @@ https://clickmastersaiautomation.com/blog/cloud-cost-anomaly-investigation-remed
 https://clickmastersaiautomation.com/blog/disaster-recovery-exercise-coordination-automation
 https://clickmastersaiautomation.com/blog/first-article-inspection-approval-workflow-automation
 https://clickmastersaiautomation.com/blog/allergen-changeover-verification-automation
+https://clickmastersaiautomation.com/blog/trade-show-lead-follow-up-automation
