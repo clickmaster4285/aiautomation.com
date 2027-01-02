@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1180" viewBox="0 0 960 1180" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+  <style>
+    .t { font-size: 21px; font-weight: 700; fill: #1C1A1A }
+    .k { font-size: 16px; font-weight: 700; fill: #4D4A4A }
+    .g { font-size: 16px; font-weight: 700; fill: #1F7A4D }
+    .d { font-size: 18px; fill: #1C1A1A }
+    .f { font-size: 17px; font-weight: 700; fill: #C93431 }
+    .h { font-size: 16px; font-weight: 700; fill: #4D4A4A }
+    .n { font-size: 18px; font-weight: 700; fill: #FFFFFF; text-anchor: middle }
+  </style>
+  <defs>
+    <g id="auto"><rect width="912" height="100" rx="12" fill="#F4F4F4" stroke="#E2E2E2" stroke-width="2"/><circle cx="36" cy="50" r="19" fill="#1C1A1A"/><rect x="632" y="12" width="268" height="76" rx="8" fill="#FFFFFF" stroke="#E0423F" stroke-width="1.5"/></g>
+    <g id="person"><rect width="912" height="100" rx="12" fill="#E7F4ED" stroke="#1F7A4D" stroke-width="2"/><circle cx="36" cy="50" r="19" fill="#1F7A4D"/><rect x="632" y="12" width="268" height="76" rx="8" fill="#FFFFFF" stroke="#E0423F" stroke-width="1.5"/></g>
+    <path id="down" d="M -8 0 H 8 L 0 12 z" fill="#4D4A4A"/>
+  </defs>
+  <rect width="960" height="1180" fill="#FFFFFF"/>
+  <text x="24" y="48" font-size="30" font-weight="700" fill="#1C1A1A" font-family="'Playfair Display', Georgia, 'Times New Roman', serif">From Badge Scan to Outcome</text>
+  <g class="h"><text x="92" y="92">STEP</text><text x="336" y="92">WHAT HAPPENS</text><text x="668" y="92">IF SOMETHING GOES WRONG</text></g>
+
+  <g transform="translate(24 108)"><use href="#auto"/><text class="n" x="36" y="56">1</text>
+    <text class="t" x="68" y="46">Prepare</text><text class="k" x="68" y="72">Before the show</text>
+    <text class="d" x="312" y="46">Fields, owners and emails</text><text class="d" x="312" y="71">are agreed and approved</text>
+    <text class="f" x="646" y="44">Test import fails</text><text class="d" x="646" y="70">Fix the field mapping</text></g>
+  <use href="#down" x="60" y="212"/>
+
+  <g transform="translate(24 228)"><use href="#person"/><text class="n" x="36" y="56">2</text>
+    <text class="t" x="68" y="46">Capture</text><text class="g" x="68" y="72">Booth staff</text>
+    <text class="d" x="312" y="46">Badge, need, permission and</text><text class="d" x="312" y="71">the next step promised</text>
+    <text class="f" x="646" y="44">No note was taken</text><text class="d" x="646" y="70">Treat as scan only</text></g>
+  <use href="#down" x="60" y="332"/>
+
+  <g transform="translate(24 348)"><use href="#auto"/><text class="n" x="36" y="56">3</text>
+    <text class="t" x="68" y="46">Import and count</text><text class="k" x="68" y="72">Every show day</text>
+    <text class="d" x="312" y="46">Rows exported must equal</text><text class="d" x="312" y="71">rows accounted for</text>
+    <text class="f" x="646" y="44">Rows fail to import</text><text class="d" x="646" y="70">Hold and repair them</text></g>
+  <use href="#down" x="60" y="452"/>
+
+  <g transform="translate(24 468)"><use href="#auto"/><text class="n" x="36" y="56">4</text>
+    <text class="t" x="68" y="46">Match to the CRM</text><text class="k" x="68" y="72">Before any email</text>
+    <text class="d" x="312" y="46">Customer, open deal,</text><text class="d" x="312" y="71">known contact or new</text>
+    <text class="f" x="646" y="44">The match is uncertain</text><text class="d" x="646" y="70">A person decides</text></g>
+  <use href="#down" x="60" y="572"/>
+
+  <g transform="translate(24 588)"><use href="#auto"/><text class="n" x="36" y="56">5</text>
+    <text class="t" x="68" y="46">Assign</text><text class="k" x="68" y="72">Owner and deadline</text>
+    <text class="d" x="312" y="46">Existing owner first,</text><text class="d" x="312" y="71">then the routing rules</text>
+    <text class="f" x="646" y="44">The owner is away</text><text class="d" x="646" y="70">Use the named backup</text></g>
+  <use href="#down" x="60" y="692"/>
+
+  <g transform="translate(24 708)"><use href="#person"/><text class="n" x="36" y="56">6</text>
+    <text class="t" x="68" y="46">First follow-up</text><text class="g" x="68" y="72">Lead owner</text>
+    <text class="d" x="312" y="46">Keep the promise made</text><text class="d" x="312" y="71">at the booth</text>
+    <text class="f" x="646" y="44">The task is overdue</text><text class="d" x="646" y="70">Remind, then tell manager</text></g>
+  <use href="#down" x="60" y="812"/>
+
+  <g transform="translate(24 828)"><use href="#auto"/><text class="n" x="36" y="56">7</text>
+    <text class="t" x="68" y="46">Nurture or close</text><text class="k" x="68" y="72">If not ready yet</text>
+    <text class="d" x="312" y="46">Permitted email that stops</text><text class="d" x="312" y="71">when the person replies</text>
+    <text class="f" x="646" y="44">The person opted out</text><text class="d" x="646" y="70">Send no marketing email</text></g>
+  <use href="#down" x="60" y="932"/>
+
+  <g transform="translate(24 948)"><use href="#person"/><text class="n" x="36" y="56">8</text>
+    <text class="t" x="68" y="46">Report outcomes</text><text class="g" x="68" y="72">Sales and marketing</text>
+    <text class="d" x="312" y="46">Meetings, deals and the</text><text class="d" x="312" y="71">reasons leads were closed</text>
+    <text class="f" x="646" y="44">A row has no status</text><text class="d" x="646" y="70">Reopen it and assign it</text></g>
+
+  <rect x="24" y="1070" width="912" height="48" rx="12" fill="#1C1A1A"/>
+  <text x="480" y="1101" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">Customers and open deals go to their own contact, never to a mass email</text>
+
+  <g font-size="16" fill="#1C1A1A">
+    <rect x="24" y="1138" width="20" height="20" rx="4" fill="#F4F4F4" stroke="#BDBDBD" stroke-width="2"/><text x="54" y="1154">Rules and data</text>
+    <rect x="200" y="1138" width="20" height="20" rx="4" fill="#E7F4ED" stroke="#1F7A4D" stroke-width="2"/><text x="230" y="1154">People</text>
+    <text x="936" y="1154" font-weight="700" text-anchor="end">Clickmasters AI Automation</text>
+  </g>
+</svg>
