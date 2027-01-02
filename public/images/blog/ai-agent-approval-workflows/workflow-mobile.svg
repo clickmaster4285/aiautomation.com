@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="1900" viewBox="0 0 400 1900" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif">
+  <style>
+    .t { font-size: 22px; font-weight: 700; fill: #1C1A1A }
+    .k { font-size: 17px; font-weight: 700; fill: #4D4A4A }
+    .g { font-size: 17px; font-weight: 700; fill: #1F7A4D }
+    .d { font-size: 19px; fill: #1C1A1A }
+    .f { font-size: 18px; font-weight: 700; fill: #C93431 }
+    .n { font-size: 18px; font-weight: 700; fill: #FFFFFF; text-anchor: middle }
+  </style>
+  <defs>
+    <g id="auto"><rect width="376" height="176" rx="12" fill="#F4F4F4" stroke="#E2E2E2" stroke-width="2"/><circle cx="30" cy="36" r="17" fill="#1C1A1A"/><rect x="10" y="104" width="356" height="60" rx="8" fill="#FFFFFF" stroke="#E0423F" stroke-width="1.5"/></g>
+    <g id="person"><rect width="376" height="176" rx="12" fill="#E7F4ED" stroke="#1F7A4D" stroke-width="2"/><circle cx="30" cy="36" r="17" fill="#1F7A4D"/><rect x="10" y="104" width="356" height="60" rx="8" fill="#FFFFFF" stroke="#E0423F" stroke-width="1.5"/></g>
+    <g id="down"><path d="M 0 2 V 15" stroke="#4D4A4A" stroke-width="3"/><path d="M -7 13 L 0 25 L 7 13 z" fill="#4D4A4A"/></g>
+  </defs>
+  <rect width="400" height="1900" fill="#FFFFFF"/>
+  <text x="12" y="38" font-size="23" font-weight="700" fill="#1C1A1A" font-family="'Playfair Display', Georgia, 'Times New Roman', serif">From Request to Audit Record</text>
+  <text x="12" y="74" font-size="18" fill="#4D4A4A">White boxes: if the check fails.</text>
+
+  <g transform="translate(12 100)"><use href="#auto"/><text class="n" x="30" y="42">1</text>
+    <text class="t" x="58" y="36">Request</text><text class="k" x="58" y="60">Workflow</text>
+    <text class="d" x="16" y="90">Record who asked, and why</text>
+    <text class="f" x="22" y="128">Requester is unknown</text><text class="d" x="22" y="152">Do not start</text></g>
+  <use href="#down" x="42" y="276"/>
+
+  <g transform="translate(12 304)"><use href="#auto"/><text class="n" x="30" y="42">2</text>
+    <text class="t" x="58" y="36">Gather and propose</text><text class="k" x="58" y="60">AI agent, read access</text>
+    <text class="d" x="16" y="90">Look up order and policy</text>
+    <text class="f" x="22" y="128">Facts are missing</text><text class="d" x="22" y="152">Ask, do not guess</text></g>
+  <use href="#down" x="42" y="480"/>
+
+  <g transform="translate(12 508)"><use href="#auto"/><text class="n" x="30" y="42">3</text>
+    <text class="t" x="58" y="36">Permission check</text><text class="k" x="58" y="60">Workflow rules</text>
+    <text class="d" x="16" y="90">Is the action allowed?</text>
+    <text class="f" x="22" y="128">Not on the list</text><text class="d" x="22" y="152">Block it and log it</text></g>
+  <use href="#down" x="42" y="684"/>
+
+  <g transform="translate(12 712)"><use href="#auto"/><text class="n" x="30" y="42">4</text>
+    <text class="t" x="58" y="36">Risk check</text><text class="k" x="58" y="60">Workflow rules</text>
+    <text class="d" x="16" y="90">Compare with the limits</text>
+    <text class="f" x="22" y="128">Over the hard cap</text><text class="d" x="22" y="152">An employee takes over</text></g>
+  <use href="#down" x="42" y="888"/>
+
+  <g transform="translate(12 916)"><use href="#person"/><text class="n" x="30" y="42">5</text>
+    <text class="t" x="58" y="36">Approval</text><text class="g" x="58" y="60">Person, if required</text>
+    <text class="d" x="16" y="90">Decide on the exact action</text>
+    <text class="f" x="22" y="128">Rejected or expired</text><text class="d" x="22" y="152">Nothing runs</text></g>
+  <use href="#down" x="42" y="1092"/>
+
+  <g transform="translate(12 1120)"><use href="#auto"/><text class="n" x="30" y="42">6</text>
+    <text class="t" x="58" y="36">Execute</text><text class="k" x="58" y="60">Separate service</text>
+    <text class="d" x="16" y="90">Check again, then act once</text>
+    <text class="f" x="22" y="128">Details have changed</text><text class="d" x="22" y="152">Get a new approval</text></g>
+  <use href="#down" x="42" y="1296"/>
+
+  <g transform="translate(12 1324)"><use href="#auto"/><text class="n" x="30" y="42">7</text>
+    <text class="t" x="58" y="36">Verify</text><text class="k" x="58" y="60">Workflow</text>
+    <text class="d" x="16" y="90">Read the record back</text>
+    <text class="f" x="22" y="128">Result is unknown</text><text class="d" x="22" y="152">Look it up, do not resend</text></g>
+  <use href="#down" x="42" y="1500"/>
+
+  <g transform="translate(12 1528)"><use href="#auto"/><text class="n" x="30" y="42">8</text>
+    <text class="t" x="58" y="36">Record</text><text class="k" x="58" y="60">Audit log</text>
+    <text class="d" x="16" y="90">Store decision and result</text>
+    <text class="f" x="22" y="128">Logging fails</text><text class="d" x="22" y="152">Pause the agent</text></g>
+
+  <rect x="12" y="1740" width="22" height="22" rx="4" fill="#E7F4ED" stroke="#1F7A4D" stroke-width="2"/><text class="d" x="44" y="1758">Done by a person</text>
+  <rect x="12" y="1774" width="22" height="22" rx="4" fill="#F4F4F4" stroke="#4D4A4A" stroke-width="2"/><text class="d" x="44" y="1792">Done by software</text>
+  <text class="d" x="12" y="1838">The agent only proposes. It never</text>
+  <text class="d" x="12" y="1864">holds the access used in step 6.</text>
+</svg>
